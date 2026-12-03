@@ -233,9 +233,9 @@ people:
       name: "Steve Atha"
       person_id: "101472"
     - department: "design"
-      role: "Sound Designer"
-      name: "Otts Munderloh"
-      person_id: "86389"
+      role: "Associate Lighting Design by"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
   producers:
     - role: "producer"
       name: "Alfie Productions"
@@ -310,10 +310,26 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
-  orchestra: []
+    - role: "Assistant Company Manager"
+      name: "Lauren Somlyo"
+      person_id: "65097"
+    - role: "Assistant Stage Manager"
+      name: "Betsy Nicholson"
+      person_id: "10400"
+    - role: "Assistant to Mr. Jenkins"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - role: "Assistant to Mr. Munderloh"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - role: "Sound Consultant"
+      name: "Otts Munderloh"
+      person_id: "86389"
+  orchestra:
+    - instrument: "Assistant to Mr. Morgan"
+      performer: "Lorraine Calvert"
+      person_id: "ibdbp-lorrainecalvert"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -441,7 +457,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -536,6 +551,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design by | Mimi Jordan Sherin |
 | Costume Design | Robert Morgan |
 | Costume Designer | Robert Morgan |
 | Hair Design | Steve Atha |
@@ -546,7 +562,6 @@ No guest appearances recorded.
 | Scenic Design | David Jenkins |
 | Scenic Designer | David Jenkins |
 | Sound Design | Otts Munderloh |
-| Sound Designer | Otts Munderloh |
 | costume designer | Robert Morgan |
 | lighting designer | Pat Collins |
 | scenic designer | David Jenkins |
@@ -564,12 +579,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Lauren Somlyo |
+| Assistant Stage Manager | Betsy Nicholson |
+| Assistant to Mr. Jenkins | Leigh Rand |
+| Assistant to Mr. Munderloh | Kurt Fischer |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Jodi Moss |
 | General Manager | Roy A Somlyo |
 | General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Alan Hall |
+| Sound Consultant | Otts Munderloh |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -583,7 +603,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant to Mr. Morgan | Lorraine Calvert |
 
 ## Other Credits
 
@@ -625,7 +647,6 @@ Dr. Watson gives us the truth about Arthur Conan Doyle's legendary detective She
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

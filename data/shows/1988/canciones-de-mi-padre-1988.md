@@ -159,11 +159,19 @@ people:
       name: "Jules Fisher"
       person_id: "60857"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Charlie Beal"
+      person_id: "17198"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
       role: "Revolutionary / Album Cover Scene costume design by"
       name: "Dona Granata"
       person_id: "24149"
     - department: "design"
-      role: "Linda & Danny's Mariachi costume design by"
+      role: "Danny's Mariachi costume design by"
       name: "Manuel"
       person_id: "ibdbp-manuel"
   producers:
@@ -380,12 +388,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Peggy Eisenhauer |
+| Assistant Lighting Design by | Peggy Eisenhauer |
 | Assistant Scenic Design | Charlie Beal |
+| Assistant Scenic Design by | Charlie Beal |
 | Costume Design | Arturo Ceballos |
 | Costume Designer | Arturo Ceballos |
+| Danny's Mariachi costume design by | Manuel |
 | Lighting Design | Jules Fisher |
 | Lighting Designer | Jules Fisher |
-| Linda & Danny's Mariachi costume design by | Manuel |
 | Revolutionary / Album Cover Scene Costume Design | Dona Granata |
 | Revolutionary / Album Cover Scene costume design by | Dona Granata |
 | Scenic Design | Tony Walton |

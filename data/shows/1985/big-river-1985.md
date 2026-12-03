@@ -605,11 +605,11 @@ people:
       name: "Roger Miller"
       person_id: "95426"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Steven Margoshes"
       person_id: "101686"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -620,10 +620,6 @@ people:
       role: "Vocal arrangements by"
       name: "Linda Twine"
       person_id: "67833"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Kenneth Kosek"
-      person_id: "63378"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Mark Twain"
@@ -768,6 +764,10 @@ people:
       role: "Make-up Designer"
       name: "Ann Belsky"
       person_id: "5196"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Robert Shaw"
+      person_id: "94803"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -811,9 +811,6 @@ people:
     - role: "Producer"
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
-    - role: "Associate Producer"
-      name: "Fred Mayerson"
-      person_id: "36542"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -923,9 +920,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neal Jones"
       person_id: "84014"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Mrs Watson"
+      name: "Andrew Asnes"
+      person_id: "4639"
+    - role: "Vocal Coach"
+      name: "Marge Rivingston"
+      person_id: "72755"
+    - role: "Assistant to Mr. Riddell"
+      name: "Susan A White"
+      person_id: "102020"
   orchestra:
     - instrument: "Harmonica"
       performer: "Don Brooks"
@@ -2224,16 +2227,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Kenneth Kosek, Kenny Kosek |
+| Assistant Conductor | Kenny Kosek |
 | Composer | Roger Miller |
 | Dance Music | John Lewis |
 | Dance and Incidental Music | John Richard Lewis |
 | Incidental Music | John Lewis |
 | Lyricist | Roger Miller |
 | Music Orchestrations | Danny Troob, Steve Margoshes |
-| Music orchestrated by | Danny Troob, Steven Margoshes |
 | Musical Director | Linda Twine |
 | Musical Supervisor | Danny Troob |
+| Orchestrator | Danny Troob, Steven Margoshes |
 | Vocal Arrangements | Linda Twine |
 | Vocal arrangements by | Linda Twine |
 | assistant conductor | Kenneth Kosek |
@@ -2259,6 +2262,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Scenic Design | Robert Shaw |
+| Associate Scenic Design by | Robert Shaw |
 | Costume Design | Patricia McGourty |
 | Costume Designer | Patricia McGourty |
 | Hair Design | Angela Gari |
@@ -2288,7 +2292,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Arthur Katz, Emily Landau, Fred Mayerson, Frederic H Mayerson, TM Productions, Inc. |
+| Associate Producer | Arthur Katz, Emily Landau, Frederic H Mayerson, TM Productions, Inc. |
 | Producer | Dodger Productions, Heidi Ettinger, Heidi Landesman, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
 | associate producer | Fred Mayerson |
 | producer | Deaf West Theatre |
@@ -2298,8 +2302,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Karen Armstrong, Marianne Cane, Neal Jones |
+| Assistant to Mr. Riddell | Susan A White |
+| Assistant to Mrs Watson | Andrew Asnes |
 | Casting | Jason La Padura, Stanley Soble |
 | Company Manager | Sandra Carlson |
 | Dialect Coach | Tim Monich |
@@ -2307,7 +2313,7 @@ No guest appearances recorded.
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Steven Adler |
-| Vocal Coach | Marjorie Rivingston |
+| Vocal Coach | Marge Rivingston, Marjorie Rivingston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marianne Cane |
 | assistant to mr. riddell | Susan A White |

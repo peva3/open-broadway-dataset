@@ -92,6 +92,10 @@ people:
       role: "Writer"
       name: "AR Gurney"
       person_id: "429"
+    - department: "writing"
+      role: "Writer"
+      name: "A. R. Gurney, Jr."
+      person_id: "ibdbp-argurneyjr"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -126,6 +130,18 @@ people:
       person_id: "55077"
     - department: "design"
       role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
   producers:
@@ -202,6 +218,12 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Production Stage Manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
+    - role: "Assistant to Mr. Billington"
+      name: "John McKernon"
+      person_id: "58124"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,8 +354,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Jess Goldstein |
 | lighting designer | Ken Billington |
 | scenic designer | Santo Loquasto |
@@ -353,11 +378,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Golden Group |
+| Assistant to Mr. Billington | John McKernon |
 | Casting | Donna Isaacson, John Lyons |
 | Company Manager | Marion Finkler |
 | General Manager | Kingwill &amp; Goossen, Inc. |
 | General Press Representative | David Powers |
-| Production Stage Manager | Edwin Aldridge |
+| Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Noel Stern |
 | advertising | The Golden Group |
 | assistant to mr. billington | John McKernon |
@@ -411,3 +437,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Sue (play)](https://en.wikipedia.org/wiki/Sweet_Sue_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweet-sue-4438): opening-night credits, orchestra and understudies.

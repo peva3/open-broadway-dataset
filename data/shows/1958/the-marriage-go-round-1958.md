@@ -148,6 +148,9 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,6 +328,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Paul Ashley |
+| Assistant to Mr. Oenslager | Klaus Holm |
 | Company Manager | Helen Hoerle |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Ben Kornzweig, Robert E Feinberg |

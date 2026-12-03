@@ -357,11 +357,11 @@ people:
       name: "Roger Jay"
       person_id: "95401"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Nanzi Adzima"
       person_id: "83654"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Patricia McGourty"
       person_id: "87050"
   producers:
@@ -586,7 +586,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Nanzi Adzima, Patricia McGourty |
+| Assistant Costume Design by | Nanzi Adzima, Patricia McGourty |
 | Assistant Costume Designer | Nanzi Adzima, Patricia McGourty |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |

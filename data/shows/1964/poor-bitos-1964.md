@@ -187,6 +187,10 @@ people:
       role: "Director"
       name: "Shirley Butler"
       person_id: "99895"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Shirley Rich"
+      person_id: "99948"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -211,6 +215,10 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -240,6 +248,24 @@ people:
     - role: "Press Representative"
       name: "Louise Weiner"
       person_id: "69655"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Rich"
+      person_id: "ibdbp-stephenrich"
+    - role: "Assistant to Mr. Fisher"
+      name: "Larry Alpert"
+      person_id: "64637"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant to Miss Rosenthal"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Maxine S Taylor"
+      person_id: "77508"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,6 +409,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Shirley Rich |
 | Director | Shirley Butler |
 | director | Shirley Butler |
 
@@ -392,6 +419,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Donald Brooks |
 | Costume Designer | Donald Brooks |
+| Hair Styles by | D Rusty Bonaccorso |
 | Lighting Design | Jean Rosenthal |
 | Lighting Designer | Jean Rosenthal |
 | costume designer | Donald Brooks |
@@ -409,8 +437,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
 | American Production Supervisor | Jean Rosenthal |
+| Assistant Stage Manager | Stephen Rich |
+| Assistant to Miss Rosenthal | Richard Burns |
+| Assistant to Mr. Fisher | Larry Alpert |
+| General Manager | Carl Fisher |
 | Press Representative | Louise Weiner, Mary Bryant |
+| Production Assistant to Miss Rosenthal | Maxine S Taylor |
 | Production Stage Manager | Ruth Mitchell |
 | press representative | Louise Weiner |
 | production stage manager | Ruth Mitchell |

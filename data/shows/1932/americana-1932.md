@@ -168,10 +168,34 @@ people:
       role: "lyricist"
       name: "Irving Caesar"
       person_id: "48728"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Composer"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
     - department: "writing"
       role: "bookwriter"
       name: "J P McEvoy"
       person_id: "49670"
+    - department: "writing"
+      role: "Book Writer"
+      name: "JP McEvoy"
+      person_id: "49972"
     - department: "direction"
       role: "director"
       name: "Harold Johnsrud"
@@ -186,6 +210,10 @@ people:
       person_id: "2202"
     - department: "design"
       role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Albert R Johnson"
       person_id: "2202"
   producers:
@@ -327,6 +355,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen, Herman Hupfeld, Jay Gorney, Richard Myers |
+| Lyricist | EY Harburg |
 | composer | Henry Souvaine |
 | lyricist | Irving Caesar |
 
@@ -342,6 +372,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
@@ -401,3 +432,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Americana (revue)](https://en.wikipedia.org/wiki/Americana_%28revue%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/americana-11637): opening-night credits, orchestra and understudies.

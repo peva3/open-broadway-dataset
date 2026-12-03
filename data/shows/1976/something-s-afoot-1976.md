@@ -245,7 +245,7 @@ people:
       name: "Robert Gerlach"
       person_id: "pbp-robertgerlach"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Peter M Larson"
       person_id: "89307"
     - department: "writing"
@@ -550,8 +550,8 @@ No guest appearances recorded.
 | Composer | David Vos, James McDonald, Robert Gerlach |
 | Lyricist | David Vos, James McDonald, Robert Gerlach |
 | Music Orchestrator | Peter Larson |
-| Music orchestrated by | Peter M Larson |
 | Musical Director | Buster Davis |
+| Orchestrator | Peter M Larson |
 | bookwriter/composer/lyricist | David Vos |
 | composer | Davis Vos |
 | composer (additional music) | Ed Linderman |

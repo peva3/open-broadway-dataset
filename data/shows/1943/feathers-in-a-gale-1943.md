@@ -152,6 +152,10 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "costume designer"
       name: "Aline Bernstein"
@@ -166,6 +170,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -298,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
@@ -306,7 +319,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Aline Bernstein |
 | scenic designer | Raymond Sovey |
 
@@ -361,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/feathers-in-a-gale-1370): opening-night credits, orchestra and understudies.

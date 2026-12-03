@@ -654,6 +654,9 @@ people:
     - role: "Advertising Consultant"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Oliver Messel"
+      name: "Robert O'Hearn"
+      person_id: "94613"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -900,6 +903,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising Consultant | Ingram Ash |
+| Assistant to Oliver Messel | Robert O'Hearn |
 | Casting Consultant | Monte Kay |
 | General Manager | C Edwin Knill |
 | General Press Representative | Dorothy Ross |

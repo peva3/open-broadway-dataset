@@ -142,6 +142,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "Village Woman"
+      performer: "Margo Ann Berdeshevsky"
+      person_id: "ibdbp-margoannberdeshevsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Mask"
+      performer: "Barbara Conrad"
+      person_id: "ibdbp-barbaraconrad"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Marketa Kimbrell"
+      person_id: "74859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Vera Lockwood"
+      person_id: "106888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Anthony Mainionis"
+      person_id: "ibdbp-anthonymainionis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Glenn Mazen"
+      person_id: "pbp-glennmazen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Ronnie Misa"
+      person_id: "ibdbp-ronniemisa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Michael Parish"
+      person_id: "79045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Judith Propper"
+      person_id: "pbp-judithpropper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Emily Ruhberg"
+      person_id: "ibdbp-emilyruhberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "John P Ryan"
+      person_id: "58290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Barry Symonds"
+      person_id: "8597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Mask"
+      performer: "Arthur Thompson"
+      person_id: "7350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Villager"
+      performer: "Erica Yohn"
+      person_id: "31315"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "Elizabeth Huddle"
@@ -149,9 +247,43 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Alegria"
+      performer: "Virgilia Chew"
+      person_id: "107773"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Pamela Dunlap"
+      person_id: "86628"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolores' Daughter"
+      performer: "Beatrice Manley"
+      person_id: "8837"
+      covers: null
+      start: null
+      end: null
+    - character: "Juan"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor"
+      performer: "John P Ryan"
+      person_id: "58290"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Frederico Garcia Lorca"
@@ -168,6 +300,10 @@ people:
       role: "Director"
       name: "John Hirsch"
       person_id: "57730"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jean Erdman"
+      person_id: "53538"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -188,6 +324,18 @@ people:
       role: "Costume Design"
       name: "James Hart Stearns"
       person_id: "51626"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -195,8 +343,30 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
+  crew:
+    - role: "Stage Manager"
+      name: "Timothy Ward"
+      person_id: "105112"
+  orchestra:
+    - instrument: "Guitar"
+      performer: "Stanley Silverman"
+      person_id: "100953"
+      chair: null
+    - instrument: "Harpsichord"
+      performer: "Michael Sahl"
+      person_id: "ibdbp-michaelsahl"
+      chair: null
+    - instrument: "Percussion"
+      performer: "John Bergamo"
+      person_id: "ibdbp-johnbergamo"
+      chair: null
+    - instrument: "Bass"
+      performer: "Buell Niedlinger"
+      person_id: "ibdbp-buellniedlinger"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -234,8 +404,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -285,6 +453,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Child | Barry Symonds |
+| Child | Ronnie Misa |
+| Female Mask | Barbara Conrad |
+| Male Mask | Arthur Thompson |
 | Performer | Tom Rosqui |
 | Performer | Virgilia Chew |
 | Performer | Elizabeth Huddle |
@@ -301,6 +473,16 @@ No pre-Broadway engagement recorded.
 | Performer | Robert Phalen |
 | Performer | Ruth Attaway |
 | Performer | Ruth Manning |
+| Village Woman | Margo Ann Berdeshevsky |
+| Villager | Vera Lockwood |
+| Villager | Erica Yohn |
+| Villager | John P Ryan |
+| Villager | Marketa Kimbrell |
+| Villager | Michael Parish |
+| Villager | Anthony Mainionis |
+| Villager | Emily Ruhberg |
+| Villager | Glenn Mazen |
+| Villager | Judith Propper |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -308,7 +490,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alegria | Virgilia Chew | Understudy/Swing |
+| Dolores' Daughter | Beatrice Manley | Understudy/Swing |
+| Juan | Robert Phalen | Understudy/Swing |
+| Maria | Pamela Dunlap | Understudy/Swing |
 | Understudy | Elizabeth Huddle | Understudy/Swing |
+| Victor | John P Ryan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -320,12 +507,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jean Erdman |
 | Director | John Hirsch |
 | director | John Hirsch |
 
@@ -334,8 +524,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | James Hart Stearns |
 | scenic designer | David Hays |
 
@@ -343,16 +536,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Timothy Ward |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Buell Niedlinger |
+| Guitar | Stanley Silverman |
+| Harpsichord | Michael Sahl |
+| Percussion | John Bergamo |
 
 ## Other Credits
 
@@ -397,8 +597,6 @@ The scene begins near a hermitage high in the mountains, a place to which many b
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -410,3 +608,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yerma](https://en.wikipedia.org/wiki/Yerma) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yerma-3359): opening-night credits, orchestra and understudies.

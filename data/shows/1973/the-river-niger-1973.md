@@ -194,6 +194,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jeff Williams"
+      performer: "Dean Irby"
+      person_id: "22573"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Downing"
+      person_id: "21679"
+      covers: null
+      start: null
+      end: null
+    - character: "Mattie Williams"
+      performer: "Roxie Roker"
+      person_id: "96471"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,6 +231,10 @@ people:
       role: "Writer"
       name: "Joseph A Walker"
       person_id: "59371"
+    - department: "writing"
+      role: "NEC Playwrights Workshop Director and Production Coordinator"
+      name: "Steve Carter"
+      person_id: "101494"
     - department: "direction"
       role: "director"
       name: "Douglas Turner Ward"
@@ -289,9 +311,36 @@ people:
     - role: "Press Representative"
       name: "Chuck Artesona"
       person_id: "pbp-chuckartesona"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "ibdbp-dorothyolimassociatesinc"
+    - role: "Production Coordinator"
+      name: "Gerald S. Krone"
+      person_id: "ibdbp-geraldskrone"
+    - role: "Assistant Stage Manager"
+      name: "Wyatt Davis"
+      person_id: "112142"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
     - role: "Press Associate"
       name: "Clarence Allsopp"
       person_id: "ibdbp-clarenceallsopp"
+    - role: "Press Assistant"
+      name: "Charles E. House"
+      person_id: "pbp-charlesehouse"
+    - role: "Press Assistant"
+      name: "Chuck Artesona"
+      person_id: "pbp-chuckartesona"
+    - role: "Advertising"
+      name: "Sheldon Baron"
+      person_id: "ibdbp-sheldonbaron"
+    - role: "Advertising"
+      name: "Krone-Olim Advertising, Inc."
+      person_id: "ibdbp-kroneolimadvertisinginc"
+    - role: "Costume Supervisor"
+      name: "Edward Burbridge"
+      person_id: "27734"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -473,10 +522,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Jeff Williams | Dean Irby | Understudy/Swing |
+| Mattie Williams | Roxie Roker | Understudy/Swing |
 | Understudy | Taurean Blacque | Understudy/Swing |
 | Understudy | Arthur French | Understudy/Swing |
 | Understudy | Barbara Clarke | Understudy/Swing |
 | Understudy | Luise Heath | Understudy/Swing |
+| Understudy/Swing | David Downing | Understudy/Swing |
 | Understudy/Swing | Louise Heath | Understudy/Swing |
 
 ## Cast Replacements
@@ -526,8 +578,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Krone-Olim Advertising, Inc., Sheldon Baron |
+| Assistant Stage Manager | Wyatt Davis |
+| Costume Supervisor | Edward Burbridge |
+| General Manager | Dorothy Olim Associates, Inc. |
+| General Press Representative | Howard Atlee |
+| Press Assistant | Charles E. House, Chuck Artesona |
 | Press Associate | Clarence Allsopp |
 | Press Representative | Charles E. House, Chuck Artesona, Clarence Alsopp, Howard Atlee |
+| Production Coordinator | Gerald S. Krone |
 | Production Stage Manager | Garland Lee Thompson |
 | costume supervisor | Edward Burbridge |
 | press representative | Howard Atlee |

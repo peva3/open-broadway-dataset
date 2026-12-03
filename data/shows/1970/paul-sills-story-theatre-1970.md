@@ -218,7 +218,7 @@ people:
       name: "Michael Devine"
       person_id: "pbp-michaeldevine"
     - department: "design"
-      role: "Settings and Projections by"
+      role: "Settings by"
       name: "Michael Devine"
       person_id: "pbp-michaeldevine"
     - department: "design"
@@ -229,6 +229,10 @@ people:
       role: "Lighting Designer"
       name: "H R Poindexter"
       person_id: "42697"
+    - department: "design"
+      role: "Projections by"
+      name: "Michael Devine"
+      person_id: "pbp-michaeldevine"
   producers:
     - role: "assistant to the producer"
       name: "Lesly Horn"
@@ -248,9 +252,6 @@ people:
     - role: "Producer"
       name: "Zev Bufman"
       person_id: "112585"
-    - role: "Assistant to the Producer"
-      name: "Lesly Horn"
-      person_id: "66797"
   crew:
     - role: "production stage manager"
       name: "David Barber"
@@ -285,15 +286,21 @@ people:
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
+    - role: "Production Stage Manager"
+      name: "Don Winton"
+      person_id: "ibdbp-donwinton"
     - role: "Press Representative"
-      name: "Springer Associates, Inc."
-      person_id: "ibdbp-springerassociatesinc"
-    - role: "Advertising"
-      name: "Blaine Thompson"
-      person_id: "11690"
-    - role: "Advertising"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Agent"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Advertising Representative"
       name: "Jeff Ash"
       person_id: "54137"
+    - role: "Advertising Representative"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -593,8 +600,9 @@ No guest appearances recorded.
 | Costume Designer | Stephanie Kline |
 | Lighting Design | H R Poindexter |
 | Lighting Designer | H R Poindexter |
+| Projections by | Michael Devine |
 | Settings and Projections | Michael Devine |
-| Settings and Projections by | Michael Devine |
+| Settings by | Michael Devine |
 | costume designer | Stephanie Kline |
 | lighting designer | H R Poindexter |
 
@@ -602,7 +610,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Producer | Lesly Horn |
 | Producer | Viola Spolin, Zev Buffman, Zev Bufman |
 | assistant to the producer | Lesly Horn |
 | producer | Zev Bufman |
@@ -612,11 +619,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Blaine Thompson, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency |
+| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| Advertising Representative | Blaine Thompson, Jeff Ash |
 | General Manager | Robert Kamlot |
-| Press Representative | Springer Associates PR, Springer Associates, Inc. |
+| Press Agent | Howard Haines |
+| Press Representative | John Springer Associates, Springer Associates PR |
 | Production Assistant | Gladys Simmons |
-| Production Stage Manager | David Barber |
+| Production Stage Manager | David Barber, Don Winton |
 | advertising | Jeff Ash |
 | general manager | Robert Kamlot |
 | press representative | Inc. Springer Associates |

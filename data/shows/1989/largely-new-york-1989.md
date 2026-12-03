@@ -278,6 +278,14 @@ people:
       role: "Sound Designer"
       name: "Bob Bielecki"
       person_id: "11935"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jeffrey MacDonald"
+      person_id: "ibdbp-jeffreymacdonald"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Steven L Shelley"
+      person_id: "101670"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
@@ -370,12 +378,12 @@ people:
     - role: "General Manager"
       name: "Fremont Associates, Inc."
       person_id: "ibdbp-fremontassociatesinc"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
+    - role: "Production Associate"
+      name: "Susan West"
+      person_id: "102219"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -740,6 +748,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Steven L Shelley |
+| Assistant Scenic Design by | Jeffrey MacDonald |
 | Costume Design | Rose Pederson |
 | Costume Designer | Rose Pederson |
 | Lighting Design | Nancy Schertler |
@@ -767,15 +777,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Mitchell Hamilton |
 | Company Manager | Dana Sherman |
 | Dance Captain | Lori Vadino |
 | General Manager | Fremont Associates, Fremont Associates, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Press Representative | Marc Thibodeau |
+| Production Associate | Susan West |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Anna Jo Gender |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | LeDonne  Wilner |
 | assistant stage manager | Mitchell Hamilton |
 | company manager | Dana Sherman |

@@ -740,8 +740,28 @@ people:
       role: "Orchestration"
       name: "Edward Powell"
       person_id: "28218"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Edward Powell"
+      person_id: "28218"
     - department: "writing"
       role: "bookwriter"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
       name: "Morrie Ryskind"
       person_id: "81837"
     - department: "direction"
@@ -770,6 +790,18 @@ people:
       person_id: "pbp-kiviette"
     - department: "design"
       role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Booth Jr."
       person_id: "56931"
   producers:
@@ -990,8 +1022,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | William Daly |
 | Orchestration | Edward Powell |
+| Orchestrator | Edward Powell |
 | composer | George Gershwin |
 | musical director | William Daly |
 | orchestrator | Edward Powell |
@@ -1008,7 +1043,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Booth Jr., Kiviette |
+| Costume Designer | John Booth Jr., Kiviette |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | John Booth Jr. |
 | scenic designer | Albert R Johnson |
 
@@ -1072,3 +1109,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Let 'Em Eat Cake](https://en.wikipedia.org/wiki/Let_%27Em_Eat_Cake) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/let-em-eat-cake-11773): opening-night credits, orchestra and understudies.

@@ -219,11 +219,25 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Constance Fry"
+      performer: "Gale Dixon"
+      person_id: "37543"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer"
+      name: "John Sebastian"
+      person_id: "58526"
+    - department: "music"
+      role: "Composer"
+      name: "John Sebastian"
+      person_id: "58526"
+    - department: "music"
+      role: "Lyricist"
       name: "John Sebastian"
       person_id: "58526"
     - department: "writing"
@@ -266,6 +280,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Claire Nichtern"
@@ -276,6 +302,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "press representative"
       name: "Ben Kornzweig"
@@ -477,6 +506,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Constance Fry | Gale Dixon | Understudy/Swing |
 | Elizabeth Evans; Miss Green | Dorothy Emmerson | Understudy/Swing |
 | Jimmy Shine | John Pleshette | Understudy/Swing |
 | Lee Haines | Arnold Wilkerson | Understudy/Swing |
@@ -498,6 +528,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Sebastian |
+| Lyricist | John Sebastian |
 | composer | John Sebastian |
 
 ## Direction and Choreography
@@ -512,8 +544,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lewis Brown |
+| Costume Designer | Lewis Brown |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Lewis Brown |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -522,7 +557,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Claire Nichtern, Zev Buffman |
+| Producer | Claire Nichtern, Zev Buffman, Zev Bufman |
 | producer | Claire Nichtern |
 
 ## Stage Crew
@@ -592,4 +627,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jimmy Shine](https://en.wikipedia.org/wiki/Jimmy_Shine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jimmy-shine-3441): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

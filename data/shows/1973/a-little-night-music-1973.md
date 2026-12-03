@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Malla (Desiree Armfeldt's maid)"
+      performer: "Despo"
+      person_id: "pbp-despo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Petra"
+      performer: "D Jamin Bartlett"
+      person_id: "20343"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Madame Armfeldt"
       performer: "Despo"
@@ -220,6 +234,18 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
       name: "Hugh Wheeler"
@@ -228,6 +254,10 @@ people:
       role: "source material (suggested by film)"
       name: "Ingmar Bergman"
       person_id: "48293"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -248,6 +278,10 @@ people:
       role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -278,6 +312,22 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Hair Design"
+      name: "Charles La France"
+      person_id: "16605"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
       name: "Charles La France"
       person_id: "16605"
   producers:
@@ -338,7 +388,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Supervisor"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -375,6 +425,24 @@ people:
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
+    - role: "Assistant to Mr. Hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Aronson"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - role: "Assistant to Mr. Aronson"
+      name: "robert mitchell"
+      person_id: "112671"
+    - role: "Assistant to Miss Klotz"
+      name: "David Toser"
+      person_id: "22355"
+    - role: "Assistant to Miss Musser"
+      name: "R S Winkler"
+      person_id: "90746"
   orchestra:
     - instrument: "Musician"
       performer: "William Daniels"
@@ -851,6 +919,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anne Egerman | Victoria Mallory |
 | Bertrand | Will Sharpe Marshall |
+| Broadway debut Petra | D Jamin Bartlett |
 | Count Carl-Magnus Malcolm | Laurence Guittard |
 | Count Carl-Magnus Malcolm | Len Gochman |
 | Countess Charlotte Malcolm | Patricia Elliott |
@@ -860,6 +929,7 @@ No pre-Broadway engagement recorded.
 | Frid | George Lee Andrews |
 | Henrik Egerman | Mark Lambert |
 | Madame Armfeldt | Hermione Gingold |
+| Malla (Desiree Armfeldt's maid) | Despo |
 | Mr. Erlanson | Gene Varrone |
 | Mr. Lindquist | Benjamin Rayson |
 | Mrs. Anderssen | Barbara Lang |
@@ -893,8 +963,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Harold Hastings, Paul Gemignani |
+| Orchestrator | Jonathan Tunick |
 | lyricist | Stephen Sondheim |
 | musical director | Harold Hastings |
 | orchestrator | Jonathan Tunick |
@@ -903,6 +976,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Annette Brafman Meyers |
 | Choreographer | Patricia Birch |
 | Director | Harold Prince |
 | assistant to the director | Annette Brafman Meyers |
@@ -914,9 +988,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Charles La France |
+| Hair Designer | Charles La France |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Florence Klotz |
 | hair designer | Charles La France |
 | lighting designer | Tharon Musser |
@@ -934,6 +1012,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash, Jeffrey Ash |
+| Assistant to Miss Klotz | David Toser |
+| Assistant to Miss Musser | R S Winkler |
+| Assistant to Mr. Aronson | John J. Moore, Lisa Jalowetz, robert mitchell |
+| Assistant to Mr. Hastings | Arthur Wagner |
 | Casting | Joanna Merlin |
 | Company Manager | Ralph Roseman |
 | First Assistant Stage Manager | John Grigas |
@@ -1060,5 +1142,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-little-night-music-3176): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

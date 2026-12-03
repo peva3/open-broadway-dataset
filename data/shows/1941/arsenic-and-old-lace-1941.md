@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mortimer Brewster"
+      performer: "Allyn Joslyn"
+      person_id: "ibdbp-allynjoslyn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -449,6 +456,7 @@ No pre-Broadway engagement recorded.
 | Martha Brewster | Jean Adair |
 | Mortimer | Allyn Morgan Joslyn |
 | Mortimer Brewster | Allan Joslyn |
+| Mortimer Brewster | Allyn Joslyn |
 | Mr. Gibbs | Henry Herbert |
 | Mr. Witherspoon | William Parke |
 | Officer Brophy | John Quigg |

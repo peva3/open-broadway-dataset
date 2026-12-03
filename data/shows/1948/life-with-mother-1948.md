@@ -258,9 +258,18 @@ people:
     - role: "Advertising"
       name: "Clifford Strohl Associates"
       person_id: "pbp-cliffordstrohlassociates"
+    - role: "Assistant to Mr. Serlin"
+      name: "Barna Ostertag"
+      person_id: "8449"
     - role: "Advertising"
       name: "Clifford Strohl Assoc"
       person_id: "19120"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Frederick Stover"
+      person_id: "37059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -494,8 +503,10 @@ No guest appearances recorded.
 | Advertising | Clifford Strohl Assoc, Clifford Strohl Associates |
 | Assistant Stage Manager | John Armstrong |
 | Assistant to Mr. McClintic | James Neilson |
+| Assistant to Mr. Oenslager | Frederick Stover, Joseph Fretwell III |
 | Assistant to Mr. Oenslager (Costumes) | Joseph Fretwell III |
 | Assistant to Mr. Oenslager (Setting) | Frederick Stover |
+| Assistant to Mr. Serlin | Barna Ostertag |
 | General Manager | John Tuerk |
 | Press Assistant | Raymond Ericson |
 | Press Representative | Harry Forwood |

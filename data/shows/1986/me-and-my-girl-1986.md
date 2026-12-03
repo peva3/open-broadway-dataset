@@ -758,6 +758,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bob Barking"
+      performer: "Michael Duran"
+      person_id: "78614"
+      covers: null
+      start: null
+      end: null
     - character: "Sir John Tremayne"
       performer: "Herb Foster"
       person_id: "46490"
@@ -824,6 +830,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bill Snibson, The Hon. Gerald Bolingbroke"
+      performer: "James Young"
+      person_id: "52320"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -879,6 +891,10 @@ people:
       role: "Orchestrator"
       name: "Chris Walker"
       person_id: "17780"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Tom Helm"
+      person_id: "105437"
     - department: "writing"
       role: "Book Writer"
       name: "L Arthur Rose"
@@ -987,6 +1003,10 @@ people:
       role: "Hair Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant to Lighting Designers"
+      name: "Tina Charney"
+      person_id: "105122"
   producers:
     - role: "assistant to the producer"
       name: "Jenny Montefiore"
@@ -1003,9 +1023,6 @@ people:
     - role: "Producer"
       name: "Stage Promotions Ltd. &amp; Co."
       person_id: "pbp-stagepromotionsltdampco"
-    - role: "Producer"
-      name: "Stage Promotions Ltd. & Co."
-      person_id: "ibdbp-stagepromotionsltdco"
     - role: "Assistant to the Producer"
       name: "Jenny Montefiore"
       person_id: "54666"
@@ -1130,9 +1147,12 @@ people:
     - role: "General Press Representative"
       name: "Susan Chicoine"
       person_id: "102057"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Victor Jorowey"
+      person_id: "ibdbp-victorjorowey"
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -1148,6 +1168,18 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Assistant to Mr. Johns"
+      name: "Duke Durfee"
+      person_id: "ibdbp-dukedurfee"
+    - role: "Assistant to Miss Curtis"
+      name: "Cynthia Hamilton"
+      person_id: "20203"
+    - role: "Assistant to Miss Curtis"
+      name: "Bushy Westfallen"
+      person_id: "13594"
+    - role: "Assistant to Miss Curtis"
+      name: "Richard von Ernst"
+      person_id: "93286"
   orchestra:
     - instrument: "Trombone"
       performer: "Larry Farrell"
@@ -2896,8 +2928,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bill Snibson, The Hon. Gerald Bolingbroke | James Young | Understudy/Swing |
 | Bill Snibson; The Hon. Gerald Bolingbroke | James Brennan | Understudy/Swing |
 | Bob Barking | Jonathan Brody | Understudy/Swing |
+| Bob Barking | Michael Duran | Understudy/Swing |
 | Charles Heathersett | Eric Johnson | Understudy/Swing |
 | Charles Heathersett; Lord Battersby; Sir Jasper Tring | Kenneth H Waller | Understudy/Swing |
 | Constable | Michael Hayward Jones | Understudy/Swing |
@@ -2978,6 +3012,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Sue Anderson |
+| Associate Musical Director | Tom Helm |
 | Composer | Noel Gay |
 | Lyricist | Douglas Furber, L Arthur Rose |
 | Music Orchestrations | Chris Walker |
@@ -3005,6 +3040,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Tina Charney |
+| Assistant to Lighting Designers | Tina Charney |
 | Costume Design | Ann Curtis |
 | Costume Designer | Ann Curtis |
 | Hair Design | Paul Huntley |
@@ -3026,7 +3062,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Jenny Montefiore, Robert Neal Marshall |
-| Producer | James M Nederlander, Richard Armitage, Stage Promotions Ltd. & Co., Stage Promotions Ltd. &amp; Co., Terry Allen Kramer |
+| Producer | James M Nederlander, Richard Armitage, Stage Promotions Ltd. &amp; Co., Terry Allen Kramer |
 | assistant to the producer | Jenny Montefiore |
 
 ## Stage Crew
@@ -3035,13 +3071,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Cheryl Mintz, John J Bonanni, Tracy Crum |
-| Casting | Howard Feuer, Johnson Liff  Zerman, Johnson Liff Associates |
+| Assistant to Miss Curtis | Bushy Westfallen, Cynthia Hamilton, Richard von Ernst |
+| Assistant to Mr. Johns | Duke Durfee |
+| Casting | Howard Feuer, Johnson Liff Associates |
 | Company Manager | Robb Lady |
 | Dance Captain | Tony Parise |
 | Dialect Coach | Elizabeth Smith |
 | General Manager | Ralph Roseman |
 | General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Jeffrey Richards Associates, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee, Susan Lee |
 | Music Preparation | Chelsea Music Services, Inc. |
+| Music Preparation Supervisor | Mathilde Pincus, Victor Jorowey |
 | Press Assistant | Jillana Devine, Roger Lane |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |

@@ -329,6 +329,14 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "George Sullivan"
+      person_id: "39451"
   producers:
     - role: "producer"
       name: "Mildred Freed Alberg"
@@ -397,6 +405,9 @@ people:
     - role: "Casting Consultant"
       name: "Tom H Sand"
       person_id: "105424"
+    - role: "Production Assistant"
+      name: "Bruce W Stark"
+      person_id: "13259"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,7 +566,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | George Sullivan |
+| Assistant Costume Design by | George Sullivan |
 | Assistant Scenic Design | Richard Casler |
+| Assistant Scenic Design by | Richard Casler |
 | Associate Designer to Jo Mielziner | John Harvey |
 | Costume Design | Noel Taylor |
 | Costume Designer | Noel Taylor |
@@ -585,6 +598,7 @@ No music credits recorded.
 | General Manager | Herman Bernstein |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
+| Production Assistant | Bruce W Stark |
 | Production Stage Manager | Howard Whitfield |
 | assistant stage manager | Roy Pritchard |
 | casting consultant | Tom H Sand |

@@ -251,6 +251,24 @@ people:
     - role: "Press Representative"
       name: "Barclay McCarty"
       person_id: "8439"
+    - role: "Business Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Business Manager"
+      name: "Robert Foulk"
+      person_id: "94117"
+    - role: "Press Representative"
+      name: "Charles Washburn"
+      person_id: "17126"
+    - role: "Press Representative"
+      name: "Kenneth White"
+      person_id: "63478"
+    - role: "Production Assistant"
+      name: "Edith Van Cleve"
+      person_id: "27222"
+    - role: "Production Assistant"
+      name: "Ezra Stone"
+      person_id: "99419"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -428,8 +446,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Business Manager | Carl Fisher |
-| Press Representative | Barclay McCarty |
+| Business Manager | Carl Fisher, Charles Harris, Robert Foulk |
+| Press Representative | Barclay McCarty, Charles Washburn, Kenneth White |
+| Production Assistant | Edith Van Cleve, Ezra Stone |
 | Stage Manager | George W Smith |
 | business manager | Carl Fisher |
 | press representative | Barclay McCarty |
@@ -479,3 +498,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What a Life (play)](https://en.wikipedia.org/wiki/What_a_Life_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-a-life-7948): opening-night credits, orchestra and understudies.

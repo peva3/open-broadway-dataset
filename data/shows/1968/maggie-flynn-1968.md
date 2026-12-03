@@ -667,6 +667,9 @@ people:
     - role: "Production Stage Manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Assistant to the Eckarts"
+      name: "John Jay Moore"
+      person_id: "57835"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -906,6 +909,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Nick Malekos |
+| Assistant to the Eckarts | John Jay Moore |
 | Casting | Paul Phillips |
 | Company Manager | Seth L Schapiro |
 | General Manager | Joseph Harris, Joseph P Harris |

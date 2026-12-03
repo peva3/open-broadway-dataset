@@ -205,6 +205,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rosamund"
+      performer: "Mary Murray"
+      person_id: "76137"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -311,9 +317,6 @@ people:
     - role: "Producer"
       name: "Porter Van Zandt"
       person_id: "90351"
-    - role: "Associate Producer"
-      name: "Porter Van Zandt"
-      person_id: "90351"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -360,9 +363,6 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -726,6 +726,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jamie Lockhart | George Deloy | Understudy/Swing |
 | Little Harp | Ernie Sabella | Understudy/Swing |
 | Rosamund | Mary Gordon Murray | Understudy/Swing |
+| Rosamund | Mary Murray | Understudy/Swing |
 | Salome | Carolyn McCurry | Understudy/Swing |
 
 ## Cast Replacements
@@ -774,7 +775,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Porter Van Zandt |
 | Producer | John Houseman, Margot Harley, Michael B Kapon, Porter Van Zandt |
 | associate producer | Porter Van Zandt |
 | producer | Michael B Kapon |
@@ -785,7 +785,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting | Johnson Liff Associates |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Representative | Sandra Manley |
 | Production Stage Manager | Mary Porter Hall |

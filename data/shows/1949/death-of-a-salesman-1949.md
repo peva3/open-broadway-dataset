@@ -149,7 +149,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Linda"
+      performer: "Ann Driscoll"
+      person_id: "5250"
+      covers: null
+      start: null
+      end: null
+    - character: "Willy Loman"
+      performer: "Robert Simon"
+      person_id: "94818"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,10 +201,6 @@ people:
       role: "Director"
       name: "Elia Kazan"
       person_id: "29305"
-    - department: "direction"
-      role: "Assistant to the Director"
-      name: "Robert Simon"
-      person_id: "94818"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -225,6 +233,10 @@ people:
       role: "Costume Designer"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Walter Fried"
@@ -287,6 +299,21 @@ people:
     - role: "Assistant Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Music Contractor"
+      name: "Joseph Haber"
+      person_id: "59645"
+    - role: "Assistant to Mr. Kazan"
+      name: "Robert Simon"
+      person_id: "94818"
+    - role: "Production Assistant"
+      name: "Ethel Winant"
+      person_id: "32237"
   orchestra:
     - instrument: "cello"
       performer: "Abe Kessler"
@@ -716,11 +743,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -799,7 +824,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Linda | Ann Driscoll | Understudy/Swing |
+| Willy Loman | Robert Simon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -823,7 +851,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | Robert Simon |
 | Director | Elia Kazan |
 | Staging | Elia Kazan |
 | assistant to the director | Robert Simon |
@@ -833,6 +860,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Julia Sze |
 | Costume Designer | Julia Sze |
 | Lighting Design | Jo Mielziner |
@@ -854,12 +882,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Anne Sloper |
-| Assistant Stage Manager | Gene Lyons, James Gregory |
+| Assistant Stage Manager | Gene Lyons, James Gregory, Leonard Patrick |
+| Assistant to Mr. Kazan | Robert Simon |
 | Assistant to Mr. Mielziner | John Harvey |
 | General Manager | Max Allentuck |
+| Music Contractor | Joseph Haber |
 | Press Representative | James D Proctor |
+| Production Assistant | Ethel Winant |
 | Production Stage Manager | Del Hughes |
-| Stage Manager | Leonard Patrick |
+| Stage Manager | Del Hughes, Leonard Patrick |
 | assistant press representative | Anne Sloper |
 | assistant stage manager | James Gregory |
 | assistant to mr. mielziner | John Harvey |
@@ -936,11 +967,8 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

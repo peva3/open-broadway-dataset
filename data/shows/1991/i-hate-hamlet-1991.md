@@ -86,6 +86,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Barrymore"
+      performer: "Richard M Davidson"
+      person_id: "92937"
+      covers: null
+      start: null
+      end: null
+    - character: "Felicia Dantine, Deirdre McDavey"
+      performer: "Deanna Dunagan"
+      person_id: "22615"
+      covers: null
+      start: null
+      end: null
+    - character: "Felicia Dantine, Lillian Troy"
+      performer: "Marilyn Pasekoff"
+      person_id: "73866"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -125,10 +143,6 @@ people:
       role: "Fight Director"
       name: "BH Barry"
       person_id: "7994"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Michael Sexton"
-      person_id: "79164"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -190,23 +204,23 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "David Charles"
       person_id: "21614"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kim Davis"
       person_id: "63790"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Robert Jared"
       person_id: "94302"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Hadley Taylor"
       person_id: "ibdbp-hadleytaylor"
   producers:
@@ -289,9 +303,6 @@ people:
     - role: "General Manager"
       name: "Fremont Associates, Inc."
       person_id: "ibdbp-fremontassociatesinc"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,6 +572,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Andrew Rally; Gary Peter Lefkowitz | Andrew Mutnick | Understudy/Swing |
+| Felicia Dantine, Deirdre McDavey | Deanna Dunagan | Understudy/Swing |
+| Felicia Dantine, Lillian Troy | Marilyn Pasekoff | Understudy/Swing |
+| John Barrymore | Richard M Davidson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -582,7 +596,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Michael Sexton |
 | Director | Michael Engler |
 | Fight Director | BH Barry |
 | director | Michael Engler |
@@ -592,10 +605,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | David Charles |
-| Assistant Lighting Design | Kim Davis, Robert Jared |
-| Assistant Scenic Design | Richard Jaris |
-| Assistant Sound Design | Hadley Taylor |
+| Assistant Costume Design by | David Charles |
+| Assistant Lighting Design by | Kim Davis, Robert Jared |
+| Assistant Scenic Design by | Richard Jaris |
+| Assistant Sound Design by | Hadley Taylor |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Paul Gallo |
@@ -625,7 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Casting | John Lyons, Randy Carrig |
 | Company Manager | Sally Campbell Morse |
 | General Manager | Fremont Associates, Fremont Associates, Inc. |

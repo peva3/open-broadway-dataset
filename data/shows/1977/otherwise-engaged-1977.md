@@ -291,12 +291,18 @@ people:
     - role: "Company Manager"
       name: "James Mennen"
       person_id: "51914"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Press Assistant"
+      name: "Warren Knowlton"
+      person_id: "109521"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Miss Greenwood"
+      name: "David Charles"
+      person_id: "21614"
+    - role: "Assistant to Mr. Jampolis"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,8 +605,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Jeff Rubin |
+| Assistant to Miss Greenwood | David Charles |
+| Assistant to Mr. Jampolis | Carole Lee Carroll |
 | Company Manager | James Mennen, Susan Gustafson |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Press Assistant | Warren Knowlton |
 | Press Associate | Warren Knowlton |
 | Press Representative | Marilynn LeVine, Michael Alpert |
 | Production Stage Manager | Ben Janney |

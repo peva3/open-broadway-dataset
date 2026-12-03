@@ -326,10 +326,6 @@ people:
       name: "Will Holt"
       person_id: "109980"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
       role: "Vocal arrangements by"
       name: "William Cox"
       person_id: "110437"
@@ -738,7 +734,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Adler |
 | Lyricist | Will Holt |
-| Music orchestrated by | Hershy Kay |
 | Musical Director | Paul Gemignani |
 | Orchestrator | Hershy Kay |
 | Vocal Arrangements | William Cox |

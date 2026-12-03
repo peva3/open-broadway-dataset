@@ -179,6 +179,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Andrew Eden, Dr. Paul Travers, Peter Kershaw, Philip Hill, Dr. Barr"
+      performer: "John Bergstrom"
+      person_id: "56896"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Barr, Mr. Justice Millhouse"
+      performer: "FJ O'Neil"
+      person_id: "33335"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -234,6 +246,10 @@ people:
       role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -332,10 +348,34 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant to Mr. Azenberg"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "Assistant to Mr. Nederlander"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Assistant to the Company Manager"
+      name: "Louise Bendall"
+      person_id: "ibdbp-louisebendall"
+    - role: "Press Assistant"
+      name: "Claudia McAllister"
+      person_id: "18850"
     - role: "Advertising"
       name: "The Entertainment Group of J. Walter Thompson"
       person_id: "ibdbp-theentertainmentgroupofjwalterthompson"
-    - role: "For her effort and support, Emanuel Azenberg & Iron Mountain Prods express special thanks to"
+    - role: "Production Assistant"
+      name: "Gary Zabinski"
+      person_id: "37790"
+    - role: "Assistant to Ms. Somner"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - role: "Assistant to Ms. Musser"
+      name: "Jo Mayer"
+      person_id: "55768"
+    - role: "Iron Mountain Prods express special thanks to"
       name: "Dasha Epstein"
       person_id: "21373"
   orchestra: []
@@ -531,8 +571,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Andrew Eden, Dr. Paul Travers, Peter Kershaw, Philip Hill, Dr. Barr | John Bergstrom | Understudy/Swing |
 | Andrew Eden; Dr. Paul Travers; Peter Kershaw; Philip Hill | Edmond Genest | Understudy/Swing |
 | Dr. Barr | Russell Leib | Understudy/Swing |
+| Dr. Barr, Mr. Justice Millhouse | FJ O'Neil | Understudy/Swing |
 | Dr. Emerson; Mr. Justice Millhouse | James Higgins | Understudy/Swing |
 | Dr. Scott; Mrs. Boyle; Sister Anderson | Catherine Gaffigan | Understudy/Swing |
 | Kay Sadler | Dianne Trulock | Understudy/Swing |
@@ -567,6 +609,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Pearl Somner |
 | Costume Designer | Pearl Somner |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Tharon Musser |
 | Lighting Designer | Tharon Musser |
 | Scenic Design | Alan Tagg |
@@ -589,15 +632,21 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Entertainment Group of J. W. Thompson, The Entertainment Group of J. Walter Thompson |
 | Assistant Stage Manager | Dianne Trulock |
+| Assistant to Mr. Azenberg | Leslie Butler |
+| Assistant to Mr. Nederlander | Stewart F Lane |
+| Assistant to Ms. Musser | Jo Mayer |
+| Assistant to Ms. Somner | Judith Dolan |
+| Assistant to the Company Manager | Louise Bendall |
 | Casting | Barry Moss, Julie Hughes, Theatre Now, Inc. |
 | Company Manager | Laurel Ann Wilson |
-| For her effort and support, Emanuel Azenberg & Iron Mountain Prods express special thanks to | Dasha Epstein |
 | General Manager | Jose Véga |
+| Iron Mountain Prods express special thanks to | Dasha Epstein |
+| Press Assistant | Claudia McAllister |
 | Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
-| Production Assistant | Gary M Zabinski |
+| Production Assistant | Gary M Zabinski, Gary Zabinski |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
 | assistant to mr. nederlander | Stewart F Lane |

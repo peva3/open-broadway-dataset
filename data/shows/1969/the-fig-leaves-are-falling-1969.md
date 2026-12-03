@@ -390,6 +390,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Le Roy"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother-in-Law"
+      performer: "Mara Landi"
+      person_id: "71956"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimsy"
+      performer: "Jocelyn McKay"
+      person_id: "56170"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Mittleman"
+      performer: "Patrick Spohn"
+      person_id: "87260"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -430,7 +454,7 @@ people:
       name: "Allan Sherman"
       person_id: "3713"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Manny Albam"
       person_id: "71879"
     - department: "music"
@@ -715,7 +739,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Billy | Edmund Gaynes | Understudy/Swing |
 | Cecelia | Sherry Lambert | Understudy/Swing |
 | Charley Montgomery; Harry Stone | Jack Drummond | Understudy/Swing |
+| Le Roy | Pi Douglass | Understudy/Swing |
 | Lillian Stone | Ellen Hanley | Understudy/Swing |
+| Mimsy | Jocelyn McKay | Understudy/Swing |
+| Mother-in-Law | Mara Landi | Understudy/Swing |
+| Mr. Mittleman | Patrick Spohn | Understudy/Swing |
 | Pookie Chapman | Marilyne Mason | Understudy/Swing |
 
 ## Cast Replacements
@@ -734,8 +762,8 @@ No guest appearances recorded.
 | Conductor | Jack Lee |
 | Lyricist | Allan Sherman |
 | Music Orchestrations | Manny Albam |
-| Music orchestrated by | Manny Albam |
 | Musical Director | Abba Bogin |
+| Orchestrator | Manny Albam |
 | composer | Albert Hague |
 | conductor | Jack Lee |
 | lyricist | Allan Sherman |

@@ -526,10 +526,22 @@ people:
       role: "Musical Director"
       name: "Oscar Radin"
       person_id: "86260"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
     - department: "writing"
       role: "Source Material (from the play \"Barbara Frietchie\")"
       name: "Clyde Fitch"
       person_id: "19207"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
     - department: "direction"
       role: "director (staging)"
       name: "J C Huffman"
@@ -550,6 +562,10 @@ people:
       role: "Staging Supervision"
       name: "JJ Shubert"
       person_id: "49938"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -566,6 +582,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -573,6 +597,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -754,6 +781,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Dorothy Donnelly |
 | Musical Director | Oscar Radin |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 | lyricist | Dorothy Donnelly |
@@ -763,6 +792,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JC Huffman |
 | Musical Staging | Jack Mason |
 | Staging | JC Huffman |
 | Staging Supervision | JJ Shubert |
@@ -774,7 +804,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -782,7 +814,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -835,3 +867,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Maryland](https://en.wikipedia.org/wiki/My_Maryland) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-maryland-10363): opening-night credits, orchestra and understudies.

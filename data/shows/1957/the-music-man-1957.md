@@ -514,6 +514,126 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Zaneeta Shinn"
+      performer: "Lynda Lynch"
+      person_id: "70378"
+      covers: null
+      start: null
+      end: null
+    - character: "Gracie Shinn"
+      performer: "Pat Mariano"
+      person_id: "86823"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Hill"
+      performer: "Norwood Smith"
+      person_id: "85557"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Hix"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      covers: null
+      start: null
+      end: null
+    - character: "Zaneeta Shinn"
+      performer: "Pixie Bowman"
+      person_id: "ibdbp-pixiebowman"
+      covers: null
+      start: null
+      end: null
+    - character: "Winthrop Paroo"
+      performer: "Paul Floyd"
+      person_id: "87605"
+      covers: null
+      start: null
+      end: null
+    - character: "Olin Britt"
+      performer: "James Fox"
+      person_id: "51524"
+      covers: null
+      start: null
+      end: null
+    - character: "Olin Britt"
+      performer: "James Gannon"
+      person_id: "51547"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacey Squires"
+      performer: "Robert Gorman"
+      person_id: "94164"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Paroo"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      covers: null
+      start: null
+      end: null
+    - character: "Ewart Dunlop"
+      performer: "Richard Hermany"
+      person_id: "92814"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis"
+      performer: "Patti Lee Hilka"
+      person_id: "pbp-pattileehilka"
+      covers: null
+      start: null
+      end: null
+    - character: "Zaneeta Shinn"
+      performer: "Marion Hunter"
+      person_id: "pbp-marionhunter"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Hill"
+      performer: "Jack Irwin"
+      person_id: "50352"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacey Squires"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      covers: null
+      start: null
+      end: null
+    - character: "Winthrop Paroo"
+      performer: "Thomas Norden"
+      person_id: "104678"
+      covers: null
+      start: null
+      end: null
+    - character: "Winthrop Paroo"
+      performer: "Glenn Richards"
+      person_id: "pbp-glennrichards"
+      covers: null
+      start: null
+      end: null
+    - character: "Winthrop Paroo"
+      performer: "Ronald Tourso"
+      person_id: "pbp-ronaldtourso"
+      covers: null
+      start: null
+      end: null
+    - character: "Amaryllis"
+      performer: "Frances Underhill"
+      person_id: "34852"
+      covers: null
+      start: null
+      end: null
+    - character: "Marian Paroo"
+      performer: "Barbara Williams"
+      person_id: "8421"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -572,7 +692,43 @@ people:
     - department: "music"
       role: "Additional Orchestrations"
       name: "Walter Eiger"
-      person_id: "pbp-waltereiger"
+      person_id: "ibdbp-waltereiger"
+    - department: "music"
+      role: "Composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Sidney Fine"
+      person_id: "pbp-sidneyfine"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Walter Eiger"
+      person_id: "ibdbp-waltereiger"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Meredith Willson"
+      person_id: "78243"
     - department: "direction"
       role: "director (staging)"
       name: "Morton Da Costa"
@@ -601,6 +757,10 @@ people:
       role: "Assistant to the Director"
       name: "Robert Merriman"
       person_id: "94536"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -629,6 +789,22 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Heather Bair"
       person_id: "pbp-heatherbair"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Frank Productions"
@@ -724,6 +900,18 @@ people:
     - role: "General Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Assistant to Mr. Da Costa"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - role: "Assistant to Ms. White"
+      name: "Tom Panko"
+      person_id: "105550"
+    - role: "Assistant to Mr. Bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
   orchestra:
     - instrument: "Musician"
       performer: "Eddie Albert"
@@ -1250,19 +1438,39 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alma Hix; Ethel Toffelmier; Maud Dunlop | Martha Flynn | Understudy/Swing |
+| Amaryllis | Frances Underhill | Understudy/Swing |
 | Amaryllis | Barbara Travis | Understudy/Swing |
+| Amaryllis | Patti Lee Hilka | Understudy/Swing |
 | Charlie Cowell | Hal Norman | Understudy/Swing |
 | Eulalie Mackecknie Shinn; Mrs. Paroo | Adnia Rice | Understudy/Swing |
+| Ewart Dunlop | Richard Hermany | Understudy/Swing |
 | Ewart Dunlop | Robert Lenn | Understudy/Swing |
+| Gracie Shinn | Pat Mariano | Understudy/Swing |
 | Gracie Shinn | Patti Mariano | Understudy/Swing |
+| Harold Hill | Jack Irwin | Understudy/Swing |
 | Harold Hill | Larry Douglas | Understudy/Swing |
+| Harold Hill | Norwood Smith | Understudy/Swing |
+| Jacey Squires | Carl Nicholas | Understudy/Swing |
+| Jacey Squires | Robert Gorman | Understudy/Swing |
 | Jacey Squires | Art Rubin | Understudy/Swing |
 | Marcellus Washburn; Mayor Shinn | Paul Reed | Understudy/Swing |
+| Marian Paroo | Janet Hayes | Understudy/Swing |
 | Marian Paroo | Marlys Watters | Understudy/Swing |
+| Marian Paroo | Barbara Williams | Understudy/Swing |
+| Olin Britt | James Fox | Understudy/Swing |
+| Olin Britt | James Gannon | Understudy/Swing |
 | Olin Britt | Robert Howard | Understudy/Swing |
+| Oliver Hix | Ken Ayers | Understudy/Swing |
 | Oliver Hix | Russell Goodwin | Understudy/Swing |
 | Tommy Djilas | John Sharpe | Understudy/Swing |
+| Winthrop Paroo | Thomas Norden | Understudy/Swing |
 | Winthrop Paroo | Bob Mariano | Understudy/Swing |
+| Winthrop Paroo | Paul Floyd | Understudy/Swing |
+| Winthrop Paroo | Glenn Richards | Understudy/Swing |
+| Winthrop Paroo | Ronald Tourso | Understudy/Swing |
+| Zaneeta Shinn | Lynda Lynch | Understudy/Swing |
+| Zaneeta Shinn | Pixie Bowman | Understudy/Swing |
+| Zaneeta Shinn | Marion Hunter | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1315,10 +1523,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Irwin Kostal, Seymour Ginzler, Sidney Fine, Walter Eiger |
+| Additional orchestrations by | Irwin Kostal, Seymour Ginzler, Sidney Fine, Walter Eiger |
+| Composer | Meredith Willson |
 | Conductor | Carl Nicholas |
+| Lyricist | Meredith Willson |
 | Music Orchestrations | Don Walker |
 | Musical Director | Herbert Greene |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | associate conductor | Ben Steinberg |
 | composer | Meredith Willson |
 | dance music arranger | Laurence Rosenthal |
@@ -1332,6 +1545,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Director | Robert Merriman |
 | Choreographer | Onna White |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | assistant to the choreographer | Tom Panko |
 | assistant to the director | Robert Merriman |
@@ -1344,9 +1558,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Costume Designer | Heather Bair |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | hair designer | Ronald De Mann |
 | scenic designer | Howard Bay |
 
@@ -1363,8 +1581,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Robert Howard, Vernon Lusby |
+| Assistant Stage Manager | Arthur Rubin, Robert Howard, Vernon Lusby |
+| Assistant to Mr. Bay | Ralph Holmes |
+| Assistant to Mr. Da Costa | Robert Merriman |
 | Assistant to Mr. Du Bois | Willa Kim |
+| Assistant to Ms. White | Tom Panko |
 | Casting | Vaughan Bellaver |
 | Company Manager | Albert H Rosen, Milton Pollack |
 | General Manager | Max Allentuck |
@@ -1478,5 +1699,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-music-man-majestic-theatre-vault-0000007849): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-music-man-2664): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

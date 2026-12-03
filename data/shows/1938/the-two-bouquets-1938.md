@@ -297,6 +297,10 @@ people:
       role: "Scenic Designer"
       name: "Robert Barnhart"
       person_id: "93741"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer (in association with)"
       name: "Bela Blau"
@@ -455,6 +459,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Robert Barnhart |
 | Scenic Designer | Robert Barnhart |
 | costume designer | Raoul Pène+Du+Bois |

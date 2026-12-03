@@ -691,7 +691,7 @@ people:
       name: "Laurence Rosenthal"
       person_id: "65140"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -852,9 +852,18 @@ people:
     - role: "Press Representative"
       name: "Maurice Turet"
       person_id: "77242"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Oliver Smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Production Assistant to Jean Rosenthal"
+      name: "Anne Sullivan"
+      person_id: "ibdbp-annesullivan"
     - role: "Chief Electrician"
       name: "Al Alloy"
       person_id: "1532"
@@ -1289,9 +1298,9 @@ No guest appearances recorded.
 | Ballet and incidental music by | Laurence Rosenthal |
 | Composer | Bob Merrill |
 | Lyricist | Bob Merrill |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Lehman Engel |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Lehman Engel |
 | Vocal arrangements by | Lehman Engel |
 | lyricist | Bob Merrill |
@@ -1335,13 +1344,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant to Miles White | Ann Roth |
+| Assistant to Oliver Smith | William Pitkin |
 | Casting | Michael Shurtleff |
 | Chief Electrician | Al Alloy |
 | Company Manager | Richard Horner, Vince McKnight |
 | General Manager | Jack Schlissel |
 | Press Representative | David Powers, Harvey B Sabinson, Maurice Turet, Samuel J Friedman, Ted Goldsmith |
+| Production Assistant to Jean Rosenthal | Anne Sullivan |
 | Production Stage Manager | Lucia Victor |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Charles Blackwell, Frank Dudley |
 | advertising | Fred Golden |
 | assistant to miles white | Ann Roth |

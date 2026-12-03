@@ -99,6 +99,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jim Bolton"
+      performer: "Barnard Hughes"
+      person_id: "8451"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Owen"
+      performer: "James Rado"
+      person_id: "52060"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -348,7 +360,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Doris Owen | Lynn Morris | Understudy/Swing |
+| Jim Bolton | Barnard Hughes | Understudy/Swing |
 | Ken Powell; Stan Herman | Joseph Bernard | Understudy/Swing |
+| Walter Owen | James Rado | Understudy/Swing |
 
 ## Cast Replacements
 

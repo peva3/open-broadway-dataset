@@ -328,12 +328,12 @@ people:
     - role: "Circle in the Square General Manager"
       name: "Don Roe"
       person_id: "24090"
+    - role: "Production Assistant"
+      name: "Lisa Luongo"
+      person_id: "68021"
     - role: "Properties"
       name: "Vera Aman"
       person_id: "ibdbp-veraaman"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -544,12 +544,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting | Amy Schecter, Stuart Howard |
 | Circle in the Square General Manager | Don Roe |
 | Company Manager | Gordon G Forbes |
 | General Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
+| Production Assistant | Lisa Luongo |
 | Production Stage Manager | Wm. Hare |
 | Production Supervisor | Christopher D Buckley |
 | Properties | Vera Aman |

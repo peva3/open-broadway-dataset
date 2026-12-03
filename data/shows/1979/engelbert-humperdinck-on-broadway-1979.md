@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Opening Act"
+      performer: "Dick Capri"
+      person_id: "23447"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,6 +144,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Opening Act | Dick Capri |
 | Performer | Englebert Humperdinck |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -217,3 +225,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/engelbert-humperdinck-on-broadway-3818): opening-night credits, orchestra and understudies.

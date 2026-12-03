@@ -253,7 +253,7 @@ people:
       person_id: "50744"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"

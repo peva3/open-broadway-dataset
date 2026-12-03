@@ -71,6 +71,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Thelma Cates"
+      performer: "Georgine Hall"
+      person_id: "39835"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie Cates"
+      performer: "Joan Pape"
+      person_id: "56001"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,12 +222,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,7 +447,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Jessie Cates | Joan Pape | Understudy/Swing |
 | Jessie Cates | Phyllis Somerville | Understudy/Swing |
+| Thelma Cates | Georgine Hall | Understudy/Swing |
 | Thelma Cates | Helen Harrelson | Understudy/Swing |
 
 ## Cast Replacements
@@ -493,10 +501,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Mary Colquhoun |
 | Company Manager | Sam Pagliaro |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Jack Gianino |

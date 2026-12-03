@@ -498,7 +498,7 @@ people:
       name: "Jay Blackton"
       person_id: "53245"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -515,8 +515,8 @@ people:
       person_id: "pbp-johnpascal"
     - department: "writing"
       role: "Book Writer"
-      name: "Francine Pascal"
-      person_id: "pbp-francinepascal"
+      name: "Fran Pascal"
+      person_id: "ibdbp-franpascal"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -660,12 +660,21 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to Mr. Layton"
+      name: "Wakefield Poole"
+      person_id: "108766"
     - role: "Press Assistant"
       name: "Abby Quinn Hirsch"
       person_id: "542"
+    - role: "Production Assistant"
+      name: "Paula Lorge"
+      person_id: "88154"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. John"
+      name: "Jay Moore"
+      person_id: "53326"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -920,9 +929,9 @@ No guest appearances recorded.
 | Composer | George M Cohan |
 | Lyricist | George M Cohan |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Jay Blackton |
 | Musical Supervisor | Laurence Rosenthal |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Jay Blackton |
 | Vocal arrangements by | Jay Blackton |
 | assistant conductor | Robert Stanley |
@@ -970,12 +979,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Lee Welling, William Falkner |
+| Assistant to Mr. John | Jay Moore |
+| Assistant to Mr. Layton | Wakefield Poole |
 | Casting | Carol Capelletti |
 | Company Manager | R. Tyler Gatchell, Jr. |
 | General Manager | Allentuck, Azenberg, and Wolsk |
 | Head Music Copyist | Thomas Brown |
 | Press Assistant | Abby Quinn Hirsch |
 | Press Representative | Frank Goodman, Martin Shwartz |
+| Production Assistant | Paula Lorge |
 | Production Supervisor | Jose Véga |
 | Stage Manager | Tony Manzi |
 | advertising | Fred Golden |

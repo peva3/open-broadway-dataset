@@ -149,7 +149,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baron Dauphol a rival of Alfredo"
+    - character: "Baron Dauphol (a rival of Alfredo)"
       performer: "Hamilton Benz"
       person_id: "43006"
       billing: null
@@ -170,28 +170,28 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alfredo Germont Violetta's lover"
+    - character: "Alfredo Germont (Violetta's lover)"
       performer: "John Hamill"
       person_id: "57645"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Giorgio Germont Alfredo's father"
+    - character: "Giorgio Germont (Alfredo's father)"
       performer: "Mack Harrell"
       person_id: "71189"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Flora Bervoix Violetta's friend"
+    - character: "Flora Bervoix (Violetta's friend)"
       performer: "Marjorie King"
       person_id: "74424"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Violetta Vallery a courtesan"
+    - character: "Violetta Vallery (a courtesan)"
       performer: "Dorothy Kirsten"
       person_id: "25199"
       billing: null
@@ -226,14 +226,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Annina confidante of Violetta"
+    - character: "Annina (confidante of Violetta)"
       performer: "Nina Sanya"
       person_id: "84971"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Flora Bervoix Violetta's friend"
+    - character: "Flora Bervoix (Violetta's friend)"
       performer: "Ilona Szendy"
       person_id: "48155"
       billing: null
@@ -319,7 +319,10 @@ people:
     - role: "Producer"
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
-  crew: []
+  crew:
+    - role: "Technical Supervisor"
+      name: "Hans Sondheimer"
+      person_id: "43125"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,7 +365,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -418,32 +420,32 @@ No pre-Broadway engagement recorded.
 | Alfredo Germont | Rafael La Gares |
 | Alfredo Germont | Rafael Lagares |
 | Alfredo Germont | Pvt. Eugene Conley |
-| Alfredo Germont Violetta's lover | John Hamill |
+| Alfredo Germont (Violetta's lover) | John Hamill |
 | Annina | Blanche Archembault |
 | Annina | Elsa Rosner |
-| Annina confidante of Violetta | Nina Sanya |
+| Annina (confidante of Violetta) | Nina Sanya |
 | Baron Dauphol | Grant Garnell |
-| Baron Dauphol a rival of Alfredo | Hamilton Benz |
+| Baron Dauphol (a rival of Alfredo) | Hamilton Benz |
 | Doctor Grenvil | Alexander Lorber |
 | Doctor Grenvil | Arthur Newman |
 | Doctor Grenvil | Ralph Leonard |
 | Flora Bervoix | Susan Griska |
-| Flora Bervoix Violetta's friend | Ilona Szendy |
-| Flora Bervoix Violetta's friend | Marjorie King |
+| Flora Bervoix (Violetta's friend) | Ilona Szendy |
+| Flora Bervoix (Violetta's friend) | Marjorie King |
 | Gastone de Letorieres | Frank Murray |
 | Gastone de Letorieres | Henry Cordy |
 | Gastone de Letorieres | John Harrold |
 | Gastone de Letorieres | Nathaniel Sprinzena |
 | Giorgio Germont | Daniel Duno |
 | Giorgio Germont | Gordon Dilworth |
-| Giorgio Germont Alfredo's father | Mack Harrell |
+| Giorgio Germont (Alfredo's father) | Mack Harrell |
 | Marquis d'Obigny | Edward Visca |
 | Marquis d'Obigny | Gil Gallagher |
 | Marquis d'Obigny | Morton Davenport |
 | Solo Dancer | Giovanni Rozzino |
 | Solo Dancer | Pilar Gomez |
 | Violetta Vallery | Rosemarie Brancato |
-| Violetta Vallery a courtesan | Dorothy Kirsten |
+| Violetta Vallery (a courtesan) | Dorothy Kirsten |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -493,7 +495,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Technical Supervisor | Hans Sondheimer |
 
 ## Orchestra
 
@@ -528,7 +532,6 @@ Time: Beginning of the 19th century
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -379,6 +379,18 @@ people:
       role: "Lighting Designer"
       name: "Kevin Rigdon"
       person_id: "63705"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Cynthia Boty"
+      person_id: "pbp-cynthiaboty"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Leslie McGovern"
+      person_id: "66732"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -444,6 +456,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Associate Company Manager"
+      name: "William Schaeffer"
+      person_id: "111456"
     - role: "Circle in the Square Senior Press Agent"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -662,7 +677,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Cynthia Boty, Leslie McGovern |
+| Assistant Costume Design by | Cynthia Boty, Leslie McGovern |
 | Assistant Scenic Design | Sharon Sprague |
+| Assistant Scenic Design by | Sharon Sprague |
 | Costume Design | Edna Sobol |
 | Costume Designer | Edna Sobol |
 | Lighting Design | Kevin Rigdon |
@@ -687,7 +704,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Golden Group |
-| Associate Company Manager | Bill Schaeffer |
+| Associate Company Manager | Bill Schaeffer, William Schaeffer |
 | Casting | Hughes / Moss Casting |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |

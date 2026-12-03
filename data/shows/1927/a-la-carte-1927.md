@@ -436,6 +436,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Girl (in 'Stepping out with Lulu')"
+      performer: "Marion Herson"
+      person_id: "74091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl (in 'Stepping out with Lulu')"
+      performer: "Miss Ojala"
+      person_id: "ibdbp-missojala"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl (in 'Stepping out with Lulu')"
+      performer: "Gilda Paradies"
+      person_id: "ibdbp-gildaparadies"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby Doll (in 'The Fairy Doll')"
+      performer: "Grace Robinson"
+      person_id: "41678"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl (in 'Stepping out with Lulu')"
+      performer: "Mae Russel"
+      person_id: "71574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy (in 'The Fairy Doll')"
+      performer: "Coly Worth"
+      person_id: "19397"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -486,6 +528,10 @@ people:
       person_id: "pbp-creamerandjohnson"
     - department: "music"
       role: "Lyricist"
+      name: "Herman Hupfeld"
+      person_id: "pbp-hermanhupfeld"
+    - department: "music"
+      role: "Lyricist"
       name: "Louis Alter"
       person_id: "68983"
     - department: "music"
@@ -494,20 +540,32 @@ people:
       person_id: "pbp-normagregg"
     - department: "music"
       role: "Lyricist"
-      name: "Herman Hupfeld"
-      person_id: "pbp-hermanhupfeld"
-    - department: "music"
-      role: "Lyricist"
       name: "Paul Lannin"
       person_id: "87772"
     - department: "music"
       role: "Lyricist"
-      name: "Henry Creamer"
-      person_id: "46064"
-    - department: "music"
-      role: "Lyricist"
       name: "Creamer and Johnson"
       person_id: "pbp-creamerandjohnson"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Morris de Pact"
+      person_id: "ibdbp-morrisdepact"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hilding Anderson"
+      person_id: "47050"
     - department: "music"
       role: "Orchestrator"
       name: "Charles Grant"
@@ -517,7 +575,7 @@ people:
       name: "George Kelly"
       person_id: "38959"
     - department: "writing"
-      role: "Book Writer"
+      role: "Sketches by"
       name: "George Kelly"
       person_id: "38959"
     - department: "writing"
@@ -552,6 +610,14 @@ people:
       role: "costume designer"
       name: "Maria Willenz"
       person_id: "73168"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maria Willenz"
+      person_id: "73168"
   producers:
     - role: "producer"
       name: "Rosalie Stewart"
@@ -559,7 +625,19 @@ people:
     - role: "Producer"
       name: "Rosalie Stewart"
       person_id: "95961"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "CG Stewart"
+      person_id: "13903"
+    - role: "Stage Manager"
+      name: "Larry Beck"
+      person_id: "64644"
+    - role: "Assistant Stage Manager"
+      name: "Cornish Beck"
+      person_id: "19839"
+    - role: "Stage Manager for 'The Fairy Doll'"
+      name: "Alex Ivanoff"
+      person_id: "ibdbp-alexivanoff"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -603,7 +681,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -645,6 +722,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Baby Doll (in 'The Fairy Doll') | Grace Robinson |
+| Cowboy (in 'The Fairy Doll') | Coly Worth |
 | Girl (Ensemble) | Sydele Bry |
 | Girl (Ensemble) | Una Daly |
 | Girl (Ensemble) | Betty Rourke |
@@ -664,6 +743,10 @@ No pre-Broadway engagement recorded.
 | Girl (Ensemble) | Rosalie Milan |
 | Girl (Ensemble) | Ruth Marcus |
 | Girl (Ensemble) | Berry Earle |
+| Girl (in 'Stepping out with Lulu') | Mae Russel |
+| Girl (in 'Stepping out with Lulu') | Marion Herson |
+| Girl (in 'Stepping out with Lulu') | Gilda Paradies |
+| Girl (in 'Stepping out with Lulu') | Miss Ojala |
 | Performer | Shura Dante |
 | Performer | Simeon Karavaeff |
 | Performer | Vernon Wallace |
@@ -723,8 +806,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Creamer and Johnson, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
-| Lyricist | Creamer and Johnson, Henry Creamer, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
-| Orchestrator | Charles Grant |
+| Lyricist | Creamer and Johnson, Herman Hupfeld, Louis Alter, Norma Gregg, Paul Lannin |
+| Orchestrator | Charles Grant, Hans Spialek, Hilding Anderson, Louis Katzman, Morris de Pact, Stephen Jones |
 | composer/lyricist | Paul Lanin |
 | composer/lyricist (additional) | Joseph Bayer |
 | conductor | Milton Schwarzwald |
@@ -746,6 +829,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Maria Willenz |
+| Scenic Designer | Livingston Platt |
 | costume designer | Maria Willenz |
 | scenic designer | Livingston Platt |
 
@@ -758,7 +843,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Cornish Beck |
+| General Manager | CG Stewart |
+| Stage Manager | Larry Beck |
+| Stage Manager for 'The Fairy Doll' | Alex Ivanoff |
 
 ## Orchestra
 
@@ -794,7 +884,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

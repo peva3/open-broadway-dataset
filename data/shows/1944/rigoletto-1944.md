@@ -99,12 +99,20 @@ people:
       role: "Conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "music"
+      role: "Composer"
+      name: "Giuseppe Verdi"
+      person_id: "40699"
     - department: "writing"
       role: "librettist"
       name: "Francesco Maria Piave"
       person_id: "34925"
     - department: "writing"
       role: "Libretto"
+      name: "Francesco Maria Piave"
+      person_id: "34925"
+    - department: "writing"
+      role: "Libretto by"
       name: "Francesco Maria Piave"
       person_id: "34925"
     - department: "direction"
@@ -121,6 +129,10 @@ people:
       person_id: "37370"
     - department: "direction"
       role: "Staging"
+      name: "Mario Valle"
+      person_id: "73940"
+    - department: "direction"
+      role: "Director"
       name: "Mario Valle"
       person_id: "73940"
   producers:
@@ -253,6 +265,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giuseppe Verdi |
 | Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Giuseppe Verdi |
 | conductor | Paolo Giaquinto |
@@ -261,7 +274,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | G S Eyssell |
+| Director | G S Eyssell, Mario Valle |
 | Staging | Mario Valle |
 | director | G S Eyssell |
 | director (staging) | Mario Valle |
@@ -327,3 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rigoletto](https://en.wikipedia.org/wiki/Rigoletto) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rigoletto-12707): opening-night credits, orchestra and understudies.

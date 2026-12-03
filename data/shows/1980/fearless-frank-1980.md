@@ -225,7 +225,7 @@ people:
       name: "Andrew Davies"
       person_id: "4684"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Reed"
       person_id: "79104"
     - department: "writing"
@@ -482,8 +482,8 @@ No guest appearances recorded.
 | Composer | Dave Brown |
 | Lyricist | Andrew Davies |
 | Music Orchestrations | Michael Reed |
-| Music orchestrated by | Michael Reed |
 | Musical Director | Michael Rose |
+| Orchestrator | Michael Reed |
 | composer | Dave Brown |
 | lyricist | Andrew Davies |
 | music arranger (additional arrangements) | Michael Rose |

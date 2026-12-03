@@ -218,6 +218,18 @@ people:
       role: "Men's hair by"
       name: "Hiram Ortiz"
       person_id: "47086"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jefferson Sage"
+      person_id: "54257"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Donna Zakowska"
+      person_id: "24489"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +298,9 @@ people:
     - role: "Company Manager"
       name: "Helen Meier"
       person_id: "45444"
+    - role: "Sound Consultant"
+      name: "Tony Meola"
+      person_id: "105935"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -726,8 +741,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Donna Zakowska |
+| Assistant Costume Design by | Donna Zakowska |
 | Assistant Lighting Design | Howard Werner |
+| Assistant Lighting Design by | Howard Werner |
 | Assistant Scenic Design | Jefferson Sage |
+| Assistant Scenic Design by | Jefferson Sage |
 | Costume Design | Nan Cibula Jenkins |
 | Costume Designer | Nan Cibula |
 | Lighting Design | Kevin Rigdon |
@@ -767,6 +785,7 @@ No music credits recorded.
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Thomas A Kelly |
+| Sound Consultant | Tony Meola |
 | Stage Manager | Charles Kindl |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |

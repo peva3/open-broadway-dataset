@@ -570,6 +570,10 @@ people:
       role: "Sound Designer"
       name: "Serge Ossorguine"
       person_id: "99288"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -910,6 +914,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Lewis Brown |
 | Costume Designer | Lewis Brown |
 | Lighting Design | Allen Lee Hughes |

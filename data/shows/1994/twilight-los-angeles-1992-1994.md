@@ -49,10 +49,6 @@ people:
       role: "Incidental Music"
       name: "Wendy Blackstone"
       person_id: "109684"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Wendy Blackstone"
-      person_id: "109684"
     - department: "writing"
       role: "playwright"
       name: "Anna Deavere Smith"
@@ -150,13 +146,17 @@ people:
       name: "John Gromada"
       person_id: "57599"
     - department: "design"
-      role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      role: "Projections and Video"
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Projections Programmer"
       name: "Bob Westerfield"
       person_id: "pbp-bobwesterfield"
+    - department: "design"
+      role: "Associate Designer of Projections and Video"
+      name: "Julie Overskei"
+      person_id: "ibdbp-julieoverskei"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,15 +273,36 @@ people:
     - role: "General Manager"
       name: "Elisabeth Ford"
       person_id: "pbp-elisabethford"
-    - role: "General Manager"
-      name: "Benjamin Mordecai & Associates"
-      person_id: "ibdbp-benjaminmordecaiassociates"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Vocal Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
+    - role: "Vocal Coach"
+      name: "Joan MacIntosh"
+      person_id: "55965"
+    - role: "Korean Language Coach"
+      name: "Nora Choi-Lee"
+      person_id: "ibdbp-norachoilee"
+    - role: "Assistant to Mr. Arnone"
+      name: "Mark Fitzgibbons"
+      person_id: "ibdbp-markfitzgibbons"
+    - role: "Assistant to Mr. Arnone"
+      name: "Sheri Adler"
+      person_id: "ibdbp-sheriadler"
+    - role: "Assistant to Mr. Arnone"
+      name: "David Kutos"
+      person_id: "21941"
+    - role: "Assistant to Ms. James"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - role: "Assistant to Mr. Fisher"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -577,7 +598,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Wendy Blackstone |
-| Incidental music by | Wendy Blackstone |
 | composer (incidental music) | Wendy Blackstone |
 
 ## Direction and Choreography
@@ -592,13 +612,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer of Projections and Video | Julie Overskei |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
 | Projections Programmer | Bob Westerfield |
+| Projections and Video | Batwin + Robin Productions, Inc. |
 | Scenic Design | John Arnone |
 | Scenic Designer | John Arnone |
 | Sound Design | John Gromada |
@@ -625,12 +646,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Mr. Arnone | David Kutos, Mark Fitzgibbons, Sheri Adler |
+| Assistant to Mr. Fisher | Jeffrey Whitsett |
+| Assistant to Ms. James | Veronica Worts |
 | Company Manager | Susan Sampliner |
-| General Manager | Benjamin Mordecai, Benjamin Mordecai & Associates, Caroline F Turner, Elisabeth Ford, James Triner |
+| General Manager | Benjamin Mordecai, Caroline F Turner, Elisabeth Ford, James Triner |
+| Korean Language Coach | Nora Choi-Lee |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jane E Neufeld |
 | Production Supervisor | Neil A Mazzella |
 | Stage Manager | Jane Gorey |
+| Vocal Coach | Deborah Hecht, Joan MacIntosh |
 | advertising | Inc. Serino Coyne |
 | company manager | Susan Sampliner |
 | general manager | Caroline F Turner |

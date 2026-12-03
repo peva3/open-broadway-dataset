@@ -553,9 +553,17 @@ people:
       name: "Tommy Tune"
       person_id: "105772"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Grover Dale"
       person_id: "42124"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tommy Tune"
+      person_id: "105772"
     - department: "direction"
       role: "Assistant to the Director"
       name: "Robert Peitscher"
@@ -644,6 +652,10 @@ people:
       role: "Sound Designer"
       name: "Lou Gonzales"
       person_id: "68889"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "John Kasarda"
+      person_id: "57861"
   producers:
     - role: "producer"
       name: "Lorin E Price"
@@ -760,15 +772,27 @@ people:
     - role: "General Manager"
       name: "Phil Adler"
       person_id: "89545"
+    - role: "Assistant Company Manager"
+      name: "Paul Rackley"
+      person_id: "ibdbp-paulrackley"
     - role: "Production Stage Manager"
       name: "Robert Borod"
       person_id: "93788"
-    - role: "Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Assistant to Mr. Dale"
+      name: "Anita Morris"
+      person_id: "5144"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Wagner"
+      name: "William Stabile"
+      person_id: "111526"
+    - role: "Assistant to Miss Roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "Assistant to Mr. Fisher"
+      name: "Maxine Glorsky"
+      person_id: "77482"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1255,9 +1279,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Robert Peitscher |
+| Associate Choreographed by | Bob Avian, Tommy Tune |
 | Associate Choreographer | Bob Avian, Tommy Tune |
-| Choreographer | Grover Dale, Michael Bennett |
+| Choreographer | Michael Bennett |
 | Co - Choreographer | Grover Dale |
+| Co-Choreographed by | Grover Dale |
 | Director | Michael Bennett |
 | assistant to the director | Robert Peitscher |
 | associate choreographer | Tommy Tune |
@@ -1269,6 +1295,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | John Kasarda |
+| Assistant Scenic Design by | John Kasarda |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hairstyles | Ernest Adler |
@@ -1297,13 +1324,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant Company Manager | Paul Rackley |
 | Assistant Stage Manager | Gerry O'Hara |
+| Assistant to Miss Roth | Robert Pusilo |
+| Assistant to Mr. Dale | Anita Morris |
+| Assistant to Mr. Fisher | Maxine Glorsky |
+| Assistant to Mr. Wagner | William Stabile |
 | Company Manager | Max Allentuck |
 | Dance Captain | Baayork Lee |
 | General Manager | Phil Adler, Philip Adler |
 | General Manager for the Uris Theatre | Paul Vroom |
 | Music Preparation | John Mical |
-| Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
+| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
 | Production Associate | Charlotte Dicker |
 | Production Stage Manager | Robert Borod, Robert L Borod |
 | Stage Manager | Marc B Weiss, Nicholas Russiyan, Tony Manzi |

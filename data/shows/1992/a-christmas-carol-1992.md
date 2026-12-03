@@ -114,9 +114,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Associate Company Manager"
+      name: "Joanne Heyman"
+      person_id: "56126"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -271,7 +271,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Nina Lannan |
+| Associate Company Manager | Joanne Heyman |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Kate Elliott |
 | advertising | Inc. Serino Coyne |

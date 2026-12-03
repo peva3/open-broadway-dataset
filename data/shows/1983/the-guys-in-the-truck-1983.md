@@ -172,6 +172,10 @@ people:
       role: "Sound Designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Gail Brassard"
+      person_id: "37509"
   producers:
     - role: "producer"
       name: "James Conley"
@@ -231,9 +235,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,6 +362,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Gail Brassard |
+| Assistant Costume Design by | Gail Brassard |
 | Costume Design | John Falabella |
 | Costume Designer | John Falabella |
 | Lighting Design | John Gleason |
@@ -384,12 +389,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Laura Gleason |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Burnham Callaghan Associates |
 | Production Stage Manager | Frank Marino |
-| Production Supervisor | Jeremiah J Harris |
+| Production Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Laura Gleason |

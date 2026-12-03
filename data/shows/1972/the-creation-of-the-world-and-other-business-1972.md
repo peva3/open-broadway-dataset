@@ -246,6 +246,9 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Assistant to Mr. Aronson"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -410,6 +413,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | John J. Moore |
 | Press Representative | James D Proctor |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |

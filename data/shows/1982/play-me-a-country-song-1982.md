@@ -306,6 +306,10 @@ people:
       role: "Hair Designer"
       name: "Vincenzo Prestia"
       person_id: "107497"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Frederick R Selch"
@@ -513,6 +517,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Carol Oditz |
 | Costume Designer | Carol Oditz |
 | Hair Design | Vincent Prestia |

@@ -517,6 +517,15 @@ people:
     - role: "Assistant to General Manager"
       name: "Sam Pagliaro"
       person_id: "98168"
+    - role: "Production Associate"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Assistant to Mr. Ter-Arutunian"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "Assistant Properties"
+      name: "Abe Einhorn"
+      person_id: "557"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -740,11 +749,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Assistant Properties | Abe Einhorn |
 | Assistant Stage Manager | Arnold Margolin, Frank Roberts |
 | Assistant to General Manager | Sam Pagliaro |
+| Assistant to Mr. Ter-Arutunian | Klaus Holm |
 | Company Manager | David Lawlor |
 | General Manager | Ben F Stein |
 | Press Representative | Betty Lee Hunt |
+| Production Associate | Robert Linden |
 | Production Stage Manager | Ross Bowman |
 | advertising | Fred Golden |
 | assistant stage manager | Frank Roberts |

@@ -703,6 +703,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pepita Padilla"
+      performer: "Vannessi"
+      person_id: "ibdbp-vannessi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -983,6 +990,7 @@ No pre-Broadway engagement recorded.
 | Lijah | Lois Deppe |
 | Mazie Brown | Maude Eburne |
 | Pepita Padilla | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Pepita Padilla | Vannessi |
 | Pepita Padilla | Vanessi |
 | Pete | Frank Daley |
 | Phil Randolph | Billy Taylor |

@@ -315,9 +315,6 @@ people:
     - role: "Producer"
       name: "Burton Kaiser"
       person_id: "ibdbp-burtonkaiser"
-    - role: "Associate Producer"
-      name: "Marjorie Martin"
-      person_id: "74444"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -364,9 +361,6 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -679,7 +673,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Marjorie Martin |
 | Original Presenter | Great Lakes Theater Festival |
 | Producer | Act III Productions, Act III Productions (Norman Lear, Founder), Burton C. Kaiser, Burton Kaiser, Elliot Martin, James M Nederlander |
 | associate producer | Marjorie Martin |
@@ -689,7 +682,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Marjorie Martin |
 | Company Manager | Mitchell Brower |
 | General Manager | Ralph Roseman |

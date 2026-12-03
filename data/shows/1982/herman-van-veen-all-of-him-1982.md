@@ -153,9 +153,6 @@ people:
     - role: "Associate Producer/Translator"
       name: "Patricia Braun"
       person_id: "pbp-patriciabraun"
-    - role: "Associate Producer"
-      name: "Patricia Braun"
-      person_id: "pbp-patriciabraun"
   crew:
     - role: "General Manager"
       name: "Frank Scardino"
@@ -169,9 +166,6 @@ people:
     - role: "Press Representative"
       name: "Jan Greenberg"
       person_id: "pbp-jangreenberg"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Keyboards"
       performer: "Erik Van Der Wurff"
@@ -323,7 +317,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Patricia Braun |
 | Associate Producer/Translator | Patricia Braun |
 | Producer | Joost Taverne, Michael Frazier, Ron Van Eeden |
 | producer | Joost Taverne |
@@ -333,7 +326,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi |
 | General Manager | Frank Scardino |
 | Press Representative | Jan Greenberg, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Luc Hemeleers |

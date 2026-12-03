@@ -184,12 +184,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
-    - role: "Properties"
-      name: "Doug Nelson"
-      person_id: "ibdbp-dougnelson"
     - role: "Press Representative"
       name: "Stephen Adler"
       person_id: "101186"
+    - role: "Properties"
+      name: "Doug Nelson"
+      person_id: "ibdbp-dougnelson"
   orchestra: []
   replacements: []
   guest_appearances: []

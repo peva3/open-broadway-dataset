@@ -439,7 +439,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "writing"
@@ -523,7 +523,15 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Scenic Design by"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "Frank Spencer"
       person_id: "35974"
   producers:
@@ -533,9 +541,6 @@ people:
     - role: "Producer"
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
-    - role: "Producer"
-      name: "Rodgers  Hammerstein"
-      person_id: "95297"
   crew:
     - role: "assistant stage manager"
       name: "Beau Tilden"
@@ -615,6 +620,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "Assistant to Mr. Hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
+    - role: "Assistant to Mr. Dell'Isola"
+      name: "Robert Stanley"
+      person_id: "94835"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -643,7 +657,7 @@ people:
       character: "Hazel"
     - role: "Replacement Performer"
       name: "Stokely Gray"
-      person_id: "pbp-stokelygray"
+      person_id: "ibdbp-stokelygray"
       character: "Jim Blaikey"
     - role: "Replacement Performer"
       name: "Jerry LaZarre"
@@ -1024,9 +1038,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Rodgers |
 | Lyricist | Oscar Hammerstein II |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Salvatore Dell'Isola |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 
 ## Direction and Choreography
 
@@ -1042,8 +1056,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Florence Klotz, Frank Spencer |
+| Assistant Costume Design | Florence Klotz |
+| Assistant Costume Design by | Florence Klotz, Frank Spencer |
 | Assistant Scenic Design | John Harvey |
+| Assistant Scenic Design by | John Harvey |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
@@ -1059,7 +1075,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Rodgers  Hammerstein, Rodgers &amp; Hammerstein |
+| Producer | Rodgers &amp; Hammerstein |
 | producer | Richard Rodgers |
 
 ## Stage Crew
@@ -1069,6 +1085,9 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Casting | Barbara Wolferman |
 | Assistant Stage Manager | Beau Tilden |
+| Assistant to Mr. Dell'Isola | Robert Stanley |
+| Assistant to Mr. Hammerstein | Mary Steele |
+| Assistant to Mr. Rodgers | Margot Hopkins |
 | Casting | John Fearnley |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |

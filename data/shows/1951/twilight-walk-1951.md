@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Little Girl"
+      performer: "Rosemari Sheer"
+      person_id: "ibdbp-rosemarisheer"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -430,6 +437,7 @@ No pre-Broadway engagement recorded.
 | Rosie Callahan | Virginia Vincent |
 | Sam Dundee | Walter Matthau |
 | Second Little Girl | Rosemarie Sheer |
+| Second Little Girl | Rosemari Sheer |
 | Second Old Man | Nathaniel Sack |
 | Shoeshine Boy | Philip Hepburn |
 | Woman | Genevieve Frizzell |

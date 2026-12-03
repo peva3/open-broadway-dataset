@@ -704,10 +704,6 @@ people:
       role: "Assistant Choral Director"
       name: "Louvinia White"
       person_id: "69677"
-    - department: "music"
-      role: "Assistant Choral Dir"
-      name: "Louvinia White"
-      person_id: "69677"
     - department: "writing"
       role: "bookwriter"
       name: "Marc Connelly"
@@ -801,6 +797,9 @@ people:
     - role: "Production Stage Manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Casting Consultant"
+      name: "Lina Abarbanell"
+      person_id: "67695"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1024,7 +1023,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choral Dir | Louvinia White |
 | Assistant Choral Director | Louvinia White |
 | Choral Director | Hall Johnson |
 | choral director | Hall Johnson |
@@ -1056,6 +1054,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Herman Magidson |
 | Casting | Lina Abarbanell |
+| Casting Consultant | Lina Abarbanell |
 | Company Manager | Edward A Haas |
 | General Manager | JH Del Bondio, John H. Del Bondio |
 | General Press Representative | Tom Weatherly |

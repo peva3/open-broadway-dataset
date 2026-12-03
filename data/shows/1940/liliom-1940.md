@@ -393,6 +393,10 @@ people:
       role: "Incidental Music"
       name: "Deems Taylor"
       person_id: "22783"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Deems Taylor"
+      person_id: "22783"
     - department: "writing"
       role: "playwright"
       name: "Ferenc Molnár"
@@ -421,6 +425,10 @@ people:
       role: "Stage Director"
       name: "Harry Howell"
       person_id: "44065"
+    - department: "direction"
+      role: "Director"
+      name: "Benno Schneider"
+      person_id: "9491"
     - department: "design"
       role: "lighting designer"
       name: "Nat Karson"
@@ -435,6 +443,18 @@ people:
       person_id: "83728"
     - department: "design"
       role: "Lighting Design"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Nat Karson"
       person_id: "83728"
   producers:
@@ -623,6 +643,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Deems Taylor |
+| Incidental music by | Deems Taylor |
 | Musical Director | Max Weiser |
 | composer (incidental music) | Deems Taylor |
 | musical director | Max Weiser |
@@ -631,6 +652,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benno Schneider |
 | Stage Director | Harry Howell |
 | Staging | Benno Schneider |
 | director (stage director) | Harry Howell |
@@ -641,8 +663,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nat Karson |
+| Costume Designer | Nat Karson |
 | Lighting Design | Nat Karson |
+| Lighting Designer | Nat Karson |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 | lighting designer | Nat Karson |
 
 ## Producing and Management
@@ -704,3 +729,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Liliom](https://en.wikipedia.org/wiki/Liliom) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/liliom-13244): opening-night credits, orchestra and understudies.

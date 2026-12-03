@@ -216,8 +216,8 @@ people:
       person_id: "31497"
     - department: "design"
       role: "Costume Designer"
-      name: "Ernest Schraps"
-      person_id: "31578"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "Producer"
       name: "Frank Mandel"
@@ -394,7 +394,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schraps |
-| Costume Designer | Ernest Schraps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Ernest Glover |
 | Scenic Designer | Ernest Glover |
 | costume designer | Ernest Schraps |

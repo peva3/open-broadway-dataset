@@ -806,7 +806,7 @@ people:
       person_id: "pbp-margaretcotter"
     - role: "Producer"
       name: "Meri Krassner"
-      person_id: "pbp-merikrassner"
+      person_id: "ibdbp-merikrassner"
     - role: "Producer"
       name: "Jean Cheever"
       person_id: "pbp-jeancheever"

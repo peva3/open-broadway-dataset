@@ -351,6 +351,204 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Doody, Danny Zuko, Roger, Kenickie, Sonny Latierri, Teen Angel, Johnny Casino"
+      performer: "Daniel Deitch"
+      person_id: "ibdbp-danieldeitch"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio"
+      performer: "Shelley Barre"
+      person_id: "pbp-shelleybarre"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Kenickie, Johnny Casino, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "Philip Casnoff"
+      person_id: "89686"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "Tom Demenkoff"
+      person_id: "ibdbp-tomdemenkoff"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Kenickie, Johnny Casino, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "John S. Driver"
+      person_id: "pbp-johnsdriver"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "John Everson"
+      person_id: "57403"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "Greg Evigan"
+      person_id: "pbp-gregevigan"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino"
+      performer: "John Fennessy"
+      person_id: "57440"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino"
+      performer: "Richard Gere"
+      person_id: "92758"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski"
+      performer: "Rebecca Gilchrist"
+      person_id: "91868"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "Malcolm Groome"
+      person_id: "ibdbp-malcolmgroome"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Vince Fontaine, Teen Angel"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Teen Angel, Vince Fontaine"
+      performer: "Scott Holmes"
+      person_id: "98991"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Vince Fontaine, Teen Angel"
+      performer: "Albert Insinnia"
+      person_id: "2121"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski"
+      performer: "Lori Ada Jaroslow"
+      person_id: "68632"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski"
+      performer: "Melody Meitrott"
+      person_id: "pbp-melodymeitrott"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski"
+      performer: "Linda Nenno"
+      person_id: "ibdbp-lindanenno"
+      covers: null
+      start: null
+      end: null
+    - character: "Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski, Betty Rizzo"
+      performer: "Adele Paige"
+      person_id: "pbp-adelepaige"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski"
+      performer: "Forbesy Russell"
+      person_id: "ibdbp-forbesyrussell"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "Tony Shultz"
+      person_id: "ibdbp-tonyshultz"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko"
+      performer: "Rex Smith"
+      person_id: "92333"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine"
+      performer: "Kelly St. John"
+      person_id: "pbp-kellystjohn"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino"
+      performer: "Barry J Tarallo"
+      person_id: "8544"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski"
+      performer: "Ann Travolta"
+      person_id: "ibdbp-anntravolta"
+      covers: null
+      start: null
+      end: null
+    - character: "Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Vince Fontaine, Danny Zuko"
+      performer: "Michael Tucci"
+      person_id: "pbp-michaeltucci"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio"
+      performer: "Alaina Warren"
+      person_id: "ibdbp-alainawarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine, Danny Zuko"
+      performer: "Ted Wass"
+      person_id: "pbp-tedwass"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino"
+      performer: "Greg Zadikov"
+      person_id: "41923"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio"
+      performer: "Lesley Berry"
+      person_id: "pbp-lesleyberry"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio"
+      performer: "Randy Graff"
+      person_id: "91366"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino"
+      performer: "Paul Greeno"
+      person_id: "pbp-paulgreeno"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino"
+      performer: "Bob Reynolds"
+      person_id: "pbp-bobreynolds"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko"
+      performer: "Tom Wiggin"
+      person_id: "105676"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -386,10 +584,42 @@ people:
       role: "Musical Supervisor"
       name: "Louis St Louis"
       person_id: "69275"
+    - department: "music"
+      role: "Composer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "music"
+      role: "Composer"
+      name: "Warren Casey"
+      person_id: "109481"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "music"
+      role: "Lyricist"
+      name: "Warren Casey"
+      person_id: "109481"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Leonard"
+      person_id: "78892"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Louis St Louis"
+      person_id: "69275"
     - department: "writing"
       role: "additional material (additional songs - 2007 broadway revival)"
       name: "Scott J Simon"
       person_id: "98997"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Warren Casey"
+      person_id: "109481"
     - department: "direction"
       role: "choreographer"
       name: "Patricia Birch"
@@ -450,6 +680,26 @@ people:
       role: "Sound Design"
       name: "Jack Shearing"
       person_id: "50650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bill Merrill"
+      person_id: "11211"
+    - department: "design"
+      role: "Hairstyles Created by"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer (in association with)"
       name: "Anthony D'Amato"
@@ -466,6 +716,9 @@ people:
     - role: "Producer"
       name: "Maxine Fox"
       person_id: "pbp-maxinefox"
+    - role: "Assistant to the Producer"
+      name: "Barbara Jean Block"
+      person_id: "pbp-barbarajeanblock"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -587,6 +840,24 @@ people:
     - role: "General Manager"
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
+    - role: "Assistant to Patricia Birch"
+      name: "Liz Thompson"
+      person_id: "68146"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Assistant Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Assistant to Miss Robbins"
+      name: "David James"
+      person_id: "21883"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1108,8 +1379,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski | Lori Ada Jaroslow | Understudy/Swing |
+| Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski | Rebecca Gilchrist | Understudy/Swing |
+| Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski | Ann Travolta | Understudy/Swing |
+| Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski | Forbesy Russell | Understudy/Swing |
+| Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski | Linda Nenno | Understudy/Swing |
+| Betty Rizzo, Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski | Melody Meitrott | Understudy/Swing |
 | Betty Rizzo; Cha-Cha Di Gregorio; Frenchy; Jan; Marty; Miss Lynch; Patty Simcox; Sandy Dumbrowski | Joy Rinaldi | Understudy/Swing |
+| Cha-Cha Di Gregorio, Frenchy, Jan, Marty, Miss Lynch, Patty Simcox, Sandy Dumbrowski, Betty Rizzo | Adele Paige | Understudy/Swing |
+| Danny Zuko | Tom Wiggin | Understudy/Swing |
+| Danny Zuko | Rex Smith | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | John Everson | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | Malcolm Groome | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | Tom Demenkoff | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | Tony Shultz | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | Greg Evigan | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | Kelly St. John | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Vince Fontaine, Teen Angel | Albert Insinnia | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Vince Fontaine, Teen Angel | John Herrera | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Teen Angel, Vince Fontaine | Scott Holmes | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Kenickie, Johnny Casino, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | Philip Casnoff | Understudy/Swing |
+| Danny Zuko, Doody, Eugene Florczyk, Kenickie, Johnny Casino, Roger, Sonny Latierri, Teen Angel, Vince Fontaine | John S. Driver | Understudy/Swing |
 | Danny Zuko; Doody; Eugene Florczyk; Johnny Casino; Kenickie; Roger; Sonny Latierri; Teen Angel; Vince Fontaine | Jeff Conaway | Understudy/Swing |
+| Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Teen Angel, Vince Fontaine, Danny Zuko | Ted Wass | Understudy/Swing |
+| Doody, Eugene Florczyk, Johnny Casino, Kenickie, Roger, Sonny Latierri, Vince Fontaine, Danny Zuko | Michael Tucci | Understudy/Swing |
+| Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio | Randy Graff | Understudy/Swing |
+| Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio | Alaina Warren | Understudy/Swing |
+| Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio | Lesley Berry | Understudy/Swing |
+| Miss Lynch, Patty Simcox, Jan, Marty, Betty Rizzo, Frenchy, Sandy Dumbrowski, Cha-Cha Di Gregorio | Shelley Barre | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Doody, Danny Zuko, Roger, Kenickie, Sonny Latierri, Teen Angel, Johnny Casino | Daniel Deitch | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino | Greg Zadikov | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino | John Fennessy | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino | Barry J Tarallo | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino | Bob Reynolds | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Doody, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino | Paul Greeno | Understudy/Swing |
+| Vince Fontaine, Eugene Florczyk, Roger, Kenickie, Sonny Latierri, Danny Zuko, Teen Angel, Johnny Casino | Richard Gere | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1180,10 +1484,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jim Jacobs, Warren Casey |
+| Lyricist | Jim Jacobs, Warren Casey |
 | Music Orchestrations | Michael Leonard |
 | Musical Director | Louis St Louis |
 | Musical Supervisor | Louis St Louis, Michael Leonard |
+| Orchestrator | Michael Leonard |
 | Vocal Arrangements | Louis St Louis |
+| Vocal arrangements by | Louis St Louis |
 | composer | Jim Jacobs |
 | musical director | Jeremy Stone |
 | musical supervisor | Louis St Louis |
@@ -1200,10 +1508,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Hair Design | Jim Sullivan, John Delaat, Nino Raffaello |
+| Hairstyles Created by | Jim Sullivan |
 | Lighting Design | Karl Eigsti |
+| Lighting Designer | Karl Eigsti |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Bill Merrill, Jack Shearing |
+| Sound Designer | Bill Merrill |
 | costume designer | Carrie F Robbins |
 | hair designer | Nino Raffaello |
 | lighting designer | Karl Eigsti |
@@ -1214,6 +1527,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Barbara Jean Block |
 | Producer | Kenneth Waissman, Maxine Fox |
 | assistant to the producer | Linda Scoullar |
 | producer | Kenneth Waissman |
@@ -1223,15 +1537,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi, The Blaine Thompson Agency |
-| Assistant Press Representative | Harriett Trachtenberg |
+| Advertising | Matthew Serino, Serino, Coyne &amp; Nappi, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant Press Representative | Harriett Trachtenberg, Maria Pucci |
 | Assistant Stage Manager | Greg Zadikov, Jim Langrall, John Fennessy, Tom Harris |
+| Assistant to Miss Robbins | David James |
+| Assistant to Patricia Birch | Liz Thompson |
 | Casting | Otto &amp; Windsor |
 | Company Manager | Camille Ranson, Leo K Cohen |
 | General Manager | Edward H Davis, Theatre Now, Inc. |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Press Associate | Henry Luhrman |
-| Press Representative | Maria Cristina Pucci |
+| Press Representative | Betty Lee Hunt Associates, Inc., Maria Cristina Pucci |
 | Production Assistant | Carolyn Ciplet |
 | Production Stage Manager | Gigi Cascio, Joe Calvan, Lynne Guerra, T Schuyler Smith |
 | Stage Manager | A. Robert Altshuler, Michael Martorella, Paul Bengston, Steven Beckler, T Schuyler Smith |
@@ -1318,5 +1634,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grease-eden-theatre-vault-0000002031): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grease-3641): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

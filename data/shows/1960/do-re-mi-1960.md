@@ -520,6 +520,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Casa Girl"
+      performer: "Nancy Van+Rhein"
+      person_id: "83607"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Hubert Cram"
       performer: "Bernie West"
@@ -569,6 +576,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Joshua Shelley"
+      person_id: "60372"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay Cram"
+      performer: "Marilyn Child"
+      person_id: "73817"
+      covers: null
+      start: null
+      end: null
+    - character: "John Henry Wheeler"
+      performer: "Seth Riggs"
+      person_id: "99345"
+      covers: null
+      start: null
+      end: null
+    - character: "Tilda Mullen"
+      performer: "Liza Stuart"
+      person_id: "68161"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay Cram"
+      performer: "Joan Kibrig"
+      person_id: "55946"
+      covers: null
+      start: null
+      end: null
+    - character: "Kay Cram"
+      performer: "Betty Kent"
+      person_id: "10676"
+      covers: null
+      start: null
+      end: null
+    - character: "Skin Demopoulos"
+      performer: "Albert Linville"
+      person_id: "2147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -608,8 +657,32 @@ people:
       role: "Vocal Arrangements and Vocal Direction"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal arrangements and vocal direction by"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "writing"
       role: "bookwriter"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "writing"
+      role: "Book Writer"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "direction"
@@ -656,6 +729,10 @@ people:
       role: "Casting Director"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - department: "direction"
+      role: "Assistant. to Choreographer"
+      name: "Chad Block"
+      person_id: "15763"
     - department: "design"
       role: "lighting designer"
       name: "Al Alloy"
@@ -676,6 +753,18 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -759,6 +848,36 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Assistant Stage Manager"
+      name: "Allan Stevenson"
+      person_id: "3717"
+    - role: "Assistant to Mr. Hartley"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant to Mr. Kanin"
+      name: "Joan Suny"
+      person_id: "56032"
+    - role: "Press Assistant"
+      name: "Jeanne Gilbert"
+      person_id: "53976"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Aronson"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - role: "Assistant to Miss Sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - role: "Production Carpenter"
+      name: "Teddy Van Bemmel"
+      person_id: "ibdbp-teddyvanbemmel"
+    - role: "Master Carpenter"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -997,6 +1116,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Casa Girl | Carol Stevens |
 | A Casa Girl | Diane Ball |
+| A Casa Girl | Nancy Van+Rhein |
 | A Casa Girl; An Animal Girl; Member of the Public | Diane Ball |
 | A Casa Girl; An Animal Girl; Member of the Public | Marilynn Allwyn |
 | A Casa Girl; An Animal Girl; Member of the Public | Nancy Van+Rijn |
@@ -1076,9 +1196,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fatso O'Rear | Al Lewis | Understudy/Swing |
 | Hubert Cram | Bernie West | Understudy/Swing |
 | James Russell Lowell, IV | David Gold | Understudy/Swing |
+| John Henry Wheeler | Seth Riggs | Understudy/Swing |
+| Kay Cram | Betty Kent | Understudy/Swing |
+| Kay Cram | Joan Kibrig | Understudy/Swing |
+| Kay Cram | Marilyn Child | Understudy/Swing |
 | Kay Cram | Patti Karr | Understudy/Swing |
 | Skin Demopoulos | Al Nesor | Understudy/Swing |
+| Skin Demopoulos | Albert Linville | Understudy/Swing |
 | Tilda Mullen | Dawn Nickerson | Understudy/Swing |
+| Tilda Mullen | Liza Stuart | Understudy/Swing |
+| Understudy/Swing | Joshua Shelley | Understudy/Swing |
 | Wolfie | Marc Jordan | Understudy/Swing |
 
 ## Cast Replacements
@@ -1108,9 +1235,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | John Passaretti |
+| Composer | Jule Styne |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Luther Henderson |
 | Musical Director | Lehman Engel |
+| Orchestrator | Luther Henderson |
 | Vocal Arrangements and Vocal Direction | Buster Davis |
+| Vocal arrangements and vocal direction by | Buster Davis |
 | assistant conductor | John Passaretti |
 | composer | Jule Styne |
 | lyricist | Adolph Green |
@@ -1121,6 +1252,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to Choreographer | Chad Block |
 | Associate Director | William Hammerstein |
 | Casting Director | Michael Shurtleff |
 | Choreographer | Deedee Wood, Marc Breaux |
@@ -1137,8 +1269,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | lighting designer | Al Alloy |
 | scenic designer | Boris Aronson |
 
@@ -1156,13 +1291,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency |
-| Assistant Stage Manager | Robert McClure |
+| Assistant Stage Manager | Allan Stevenson, Robert McClure |
+| Assistant to Miss Sharaff | Florence Klotz |
+| Assistant to Mr. Aronson | Lisa Jalowetz, Ming Cho Lee |
+| Assistant to Mr. Hartley | Robert Schear |
+| Assistant to Mr. Kanin | Joan Suny |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Stage Manager | Bernard Gersten |
+| Master Carpenter | Arthur Siccardi |
 | Music Contractor | Morris Stonzek |
+| Press Assistant | Jeanne Gilbert |
 | Press Representative | Bill Doll |
-| Production Supervisor | Neil C Hartley |
+| Production Carpenter | Teddy Van Bemmel |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | Bob McClure |
@@ -1237,5 +1379,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Do Re Mi (musical)](https://en.wikipedia.org/wiki/Do_Re_Mi_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/do-re-mi-2282): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

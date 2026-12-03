@@ -307,6 +307,9 @@ people:
     - role: "General Press Representative"
       name: "James Proctor"
       person_id: "52038"
+    - role: "Assistant to Mr. Ferrer"
+      name: "Robinson Stone"
+      person_id: "95208"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -640,6 +643,7 @@ No music credits recorded.
 | Assistant Press Representative | Johanna Grant |
 | Assistant Stage Manager | Peter Zeisler |
 | Assistant to Mr. Bay | Ralph Holmes |
+| Assistant to Mr. Ferrer | Robinson Stone |
 | Company Manager | Ben Rosenberg |
 | General Manager | Milton Baron |
 | General Press Representative | James D Proctor, James Proctor |

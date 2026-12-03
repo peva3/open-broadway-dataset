@@ -556,7 +556,7 @@ people:
       name: "Neil Warner"
       person_id: "84176"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Bankey"
       person_id: "18010"
     - department: "writing"
@@ -711,6 +711,34 @@ people:
       role: "Make-up Designer"
       name: "Masarone"
       person_id: "76420"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Assistant Projection Design by"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Glynda Neff"
+      person_id: "pbp-glyndaneff"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -761,9 +789,6 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "Bass"
       performer: "Raymond Kilday"
@@ -1027,9 +1052,9 @@ No guest appearances recorded.
 | Conductor | Nicholas Archer |
 | Lyricist | Lee Adams |
 | Music Orchestrations | Christopher Bankey |
-| Music orchestrated by | Christopher Bankey |
 | Musical Director | Nicholas Archer |
 | Musical Supervisor | Neil Warner |
+| Orchestrator | Christopher Bankey |
 | Vocal Arrangements | Neil Warner |
 | Vocal arrangements by | Neil Warner |
 | composer | Mitch Leigh |
@@ -1055,11 +1080,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Patrick Chevillot |
+| Assistant Costume Design by | Patrick Chevillot |
 | Assistant Lighting Design | Howard Werner |
+| Assistant Lighting Design by | Howard Werner |
 | Assistant Projection Design | Howard Werner |
+| Assistant Projection Design by | Howard Werner |
 | Assistant Scenic Design | Glynda Neff, Nancy Winters |
+| Assistant Scenic Design by | Glynda Neff, Nancy Winters |
 | Associate Lighting Design | Jason Kantrowitz |
+| Associate Lighting Design by | Jason Kantrowitz |
 | Associate Scenic Design | Brian Webb |
+| Associate Scenic Design by | Brian Webb |
 | Costume Design | Suzy Benzinger |
 | Costume Designer | Suzy Benzinger |
 | Hair Design | Jerry Masarone |
@@ -1094,7 +1125,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting | Gayle Kenerson |
 | Dance Captain | Kelli Barclay |
 | General Manager | Peter H Russell |

@@ -247,12 +247,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Properties Supervisor"
-      name: "Jan Marasek"
-      person_id: "ibdbp-janmarasek"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Properties Supervisor"
+      name: "Jan Marasek"
+      person_id: "ibdbp-janmarasek"
   orchestra: []
   replacements: []
   guest_appearances: []

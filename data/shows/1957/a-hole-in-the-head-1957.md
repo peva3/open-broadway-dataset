@@ -141,10 +141,6 @@ people:
       role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Kip Good"
-      person_id: "63896"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -189,6 +185,14 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -393,7 +397,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Kip Good |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 
@@ -402,6 +405,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Lisa Jalowetz, Robert Randolph |
+| Assistant Scenic Design by | Lisa Jalowetz, Robert Randolph |
 | Costume Design | Patton Campbell |
 | Costume Designer | Patton Campbell |
 | Lighting Design | Jean Rosenthal |

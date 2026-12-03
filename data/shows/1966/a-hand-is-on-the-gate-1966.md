@@ -114,10 +114,6 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
-    - department: "design"
-      role: "Lighting Designer"
-      name: "Jules Fisher"
-      person_id: "60857"
   producers:
     - role: "producer"
       name: "Ivor David Balding"
@@ -131,6 +127,9 @@ people:
     - role: "Associate Producer"
       name: "Stephen Aaron"
       person_id: "101185"
+    - role: "Producer"
+      name: "Establishment Theatre Co"
+      person_id: "ibdbp-establishmenttheatreco"
   crew:
     - role: "production manager"
       name: "Charles Maryan"
@@ -156,6 +155,18 @@ people:
     - role: "Press Representative"
       name: "Michael Gershman"
       person_id: "pbp-michaelgershman"
+    - role: "General Manager"
+      name: "Allentuck, Azenberg, and Wolsk"
+      person_id: "ibdbp-allentuckazenbergandwolsk"
+    - role: "Company Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Press Assistant"
+      name: "Mike Gershman"
+      person_id: "ibdbp-mikegershman"
+    - role: "Advertising"
+      name: "Brownstone Associates"
+      person_id: "13110"
   orchestra:
     - instrument: "bass"
       performer: "Bill Lee"
@@ -342,7 +353,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jules Fisher |
-| Lighting Designer | Jules Fisher |
 | lighting designer | Jules Fisher |
 
 ## Producing and Management
@@ -350,7 +360,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Stephen Aaron |
-| Producer | Ivor David Balding |
+| Producer | Establishment Theatre Co, Ivor David Balding |
 | associate producer | Stephen Aaron |
 | producer | Ivor David Balding |
 
@@ -358,6 +368,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Brownstone Associates |
+| Company Manager | Leonard Soloway |
+| General Manager | Allentuck, Azenberg, and Wolsk |
+| Press Assistant | Mike Gershman |
 | Press Representative | Dorothy Ross, Michael Gershman, Richard O'Brien |
 | Production Manager | Charles Maryan |
 | Stage Manager | Ed Cambridge |

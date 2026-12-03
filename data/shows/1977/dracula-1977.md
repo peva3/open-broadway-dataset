@@ -195,6 +195,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Count Dracula"
+      performer: "Lloyd Battista"
+      person_id: "68212"
+      covers: null
+      start: null
+      end: null
+    - character: "Abraham Van Helsing"
+      performer: "Stephen Scott"
+      person_id: "pbp-stephenscott"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Seward, Miss Wells"
+      performer: "Betsy Beard"
+      person_id: "10377"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Seward"
+      performer: "Jack Betts"
+      person_id: "50080"
+      covers: null
+      start: null
+      end: null
+    - character: "Jonathan Harker, Butterworth"
+      performer: "Dalton Cathey"
+      person_id: "20565"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Dracula"
+      performer: "Alan Coates"
+      person_id: "1784"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Seward, Miss Wells"
+      performer: "Johanna Leister"
+      person_id: "56695"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -250,6 +292,22 @@ people:
       role: "Make-Up Consultant"
       name: "Robert O'Bradovich"
       person_id: "94606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Gorey"
+      person_id: "27922"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edward Gorey"
+      person_id: "27922"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Men's Hair Styles by"
+      name: "Tommy DeMaio"
+      person_id: "105720"
   producers:
     - role: "producer"
       name: "John Wulp"
@@ -272,6 +330,12 @@ people:
     - role: "Producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
+    - role: "Producer"
+      name: "Jujamcyn Theaters (under the direction of Richard G. Wolff, President)"
+      person_id: "ibdbp-jujamcyntheatersunderthedirectionofrichardgwolffpresident"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -336,8 +400,18 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Stage Manager"
+      name: "Bill Dodds"
+      person_id: "11103"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "assistant to mr. morgan"
+      performer: "Robby Monk"
+      person_id: "93655"
+      chair: null
+    - instrument: "Assistant to Mr. Morgan"
       performer: "Robby Monk"
       person_id: "93655"
       chair: null
@@ -639,10 +713,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Abraham Van Helsing | Stephen Scott | Understudy/Swing |
 | Abraham Van Helsing; Butterworth; Dr. Seward; R. M. Renfield | Louis Beachner | Understudy/Swing |
 | Abraham Van Helsing; Dr. Seward; R. M. Renfield | Charles Kindl | Understudy/Swing |
 | Butterworth; Jonathan Harker | Malcolm Stewart | Understudy/Swing |
+| Count Dracula | Alan Coates | Understudy/Swing |
+| Count Dracula | Lloyd Battista | Understudy/Swing |
 | Count Dracula | Baxter Harris | Understudy/Swing |
+| Dr. Seward | Jack Betts | Understudy/Swing |
+| Jonathan Harker, Butterworth | Dalton Cathey | Understudy/Swing |
+| Lucy Seward, Miss Wells | Betsy Beard | Understudy/Swing |
+| Lucy Seward, Miss Wells | Johanna Leister | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -676,10 +757,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edward Gorey |
+| Costume Designer | Edward Gorey |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Make-Up Consultant | Robert O'Bradovich |
 | Men's Hair Styles | Tommy DeMaio |
+| Men's Hair Styles by | Tommy DeMaio |
 | Scenic Design | Edward Gorey |
+| Scenic Designer | Edward Gorey |
 | costume designer | Edward Gorey |
 | lighting designer | Roger Morgan |
 | make-up consultant | Robert O'Bradovich |
@@ -689,14 +774,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Elizabeth I McCann, John Wulp, Jujamcyn Theaters, Max Weitzenhoffer, Nelle Nugent, Victor Lurie |
+| Producer | Elizabeth I McCann, Elizabeth Ireland McCann, John Wulp, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), Max Weitzenhoffer, Nelle Nugent, Victor Lurie |
 | producer | John Wulp |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Tandy Cronyn |
 | Casting | Terry Fay |
 | Company Manager | Susan Gustafson |
@@ -704,7 +789,7 @@ No music credits recorded.
 | Production Stage Manager | Charles Kindl |
 | Production Supervisor | Ben Janney |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
-| Stage Manager | William Dodds |
+| Stage Manager | Bill Dodds, William Dodds |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tandy Cronyn |
 | casting | Terry Fay |
@@ -720,6 +805,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Morgan | Robby Monk |
 | assistant to mr. morgan | Robby Monk |
 
 ## Other Credits
@@ -787,5 +873,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dracula (1924 play)](https://en.wikipedia.org/wiki/Dracula_%281924_play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dracula-martin-beck-theatre-vault-0000008232): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dracula-4019): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

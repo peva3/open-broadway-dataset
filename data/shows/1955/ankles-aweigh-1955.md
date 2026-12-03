@@ -644,6 +644,24 @@ people:
     - role: "Stage Manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Assistant to Mr. Walker"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - role: "Assistant to Mr. Hoyt"
+      name: "William G. Costin, Jr."
+      person_id: "pbp-williamgcostinjr"
+    - role: "Assistant to Mr. Finklehoffe"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - role: "Production Assistant"
+      name: "Martin Cohen"
+      person_id: "75233"
+    - role: "Assistant to Mr. Charmoli"
+      name: "Gloria Hamilton"
+      person_id: "41075"
+    - role: "Assistant to Mr. White"
+      name: "Elinor Robbins"
+      person_id: "29358"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -914,9 +932,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Charmoli | Gloria Hamilton |
+| Assistant to Mr. Finklehoffe | Edward Clarke Lilley |
+| Assistant to Mr. Hoyt | William G. Costin, Jr. |
+| Assistant to Mr. Walker | Seymour Ginzler |
+| Assistant to Mr. White | Elinor Robbins |
 | General Manager | Jesse Long |
 | General Press Representative | George Ross |
 | Orchestra Personnel Manager | Sol Gusikoff |
+| Production Assistant | Martin Cohen |
 | Stage Manager | Herman Shapiro, Neil Hartley |
 | assistant to mr. charmoli | Gloria Hamilton |
 | assistant to mr. finklehoffe | Edward Clarke Lilley |

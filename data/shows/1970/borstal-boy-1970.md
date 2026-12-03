@@ -606,6 +606,9 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Prod. Assistant to Mr. Jamopolis"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1001,6 +1004,7 @@ No music credits recorded.
 | General Manager | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Jay Russell, Stanley F Kamkinsky, Stanley F. Kaminsky |
+| Prod. Assistant to Mr. Jamopolis | Judith Binus |
 | Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Bernard Pollock, William G Johnson |
 | advertising | Ingram Ash |

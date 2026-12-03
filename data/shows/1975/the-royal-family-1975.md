@@ -532,7 +532,7 @@ awards:
     result: "won"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32624"
+    person_id: "32623"
     productions:
       - "The Royal Family"
     production_ids:

@@ -234,6 +234,12 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Assistant to Mr. Scott"
+      name: "Nancy Meckler"
+      person_id: "83543"
+    - role: "Assistant to Mr. Hays"
+      name: "John Gleason"
+      person_id: "57561"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,6 +394,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Tom Leith |
+| Assistant to Mr. Hays | John Gleason |
+| Assistant to Mr. Scott | Nancy Meckler |
 | Company Manager | Helen Richards |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

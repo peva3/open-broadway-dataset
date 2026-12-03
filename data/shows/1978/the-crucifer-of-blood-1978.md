@@ -397,6 +397,9 @@ people:
     - role: "Stage Manager"
       name: "Alisa Jill Adler"
       person_id: "3575"
+    - role: "Stunt work Coached by"
+      name: "Martin LaPlatney"
+      person_id: "75295"
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
@@ -706,6 +709,7 @@ No music credits recorded.
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Alisa Adler, Alisa Jill Adler, Robert Charles |
 | Stunt Work Coached | Martin LaPlatney |
+| Stunt work Coached by | Martin LaPlatney |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Terry Fay |
 | company manager | Malcolm Allen |

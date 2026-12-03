@@ -809,6 +809,10 @@ people:
       role: "Assistant Choreographer"
       name: "Robert Linden"
       person_id: "94425"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Robert Linden"
+      person_id: "94425"
     - department: "design"
       role: "Scenic Design"
       name: "Norman Bel Geddes"
@@ -1065,6 +1069,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Robert Linden |
 | Assistant Choreographer | Robert Linden |
 | Choreographer | Catherine Littlefield |
 | Director | Leon Leonidoff |

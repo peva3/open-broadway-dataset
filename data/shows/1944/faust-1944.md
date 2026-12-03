@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Valentin (Marguerite's brother)"
+      performer: "Stephano Ballarini"
+      person_id: "ibdbp-stephanoballarini"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Siebel | Ivy Dale |
 | Valentin | Stephan Ballarini |
 | Valentin | Mostyn Thomas |
+| Valentin (Marguerite's brother) | Stephano Ballarini |
 | Wagner | Fausto Bozza |
 
 Roles are alphabetical; the source does not preserve billing order.

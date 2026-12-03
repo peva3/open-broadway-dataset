@@ -290,9 +290,6 @@ people:
     - role: "Producer"
       name: "Bernard Delfont"
       person_id: "9581"
-    - role: "Associate Producer"
-      name: "Roy Somlyo"
-      person_id: "96634"
   crew:
     - role: "stage manager"
       name: "Barbara Cohen"
@@ -469,7 +466,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Roy A Somlyo, Roy Somlyo |
+| Associate Producer | Roy A Somlyo |
 | Producer | Alexander H Cohen, Bernard Delfont |
 | producer | Bernard Delfont |
 

@@ -139,6 +139,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ellen Gordon"
+      performer: "Diane Kagan"
+      person_id: "23386"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen Gordon"
+      performer: "Loretta Swit"
+      person_id: "ibdbp-lorettaswit"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Cleves"
+      performer: "Mary K Wells"
+      person_id: "75939"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,6 +301,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Assistant"
+      name: "Nelle Nugent"
+      person_id: "84247"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -453,7 +474,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dorothy Cleves | Lucy Prentis | Understudy/Swing |
+| Dorothy Cleves | Mary K Wells | Understudy/Swing |
 | Ellen Gordon | Cynthia Harris | Understudy/Swing |
+| Ellen Gordon | Diane Kagan | Understudy/Swing |
+| Ellen Gordon | Loretta Swit | Understudy/Swing |
 | John Cleves | Charles Baxter | Understudy/Swing |
 | John Cleves | John Dutra | Understudy/Swing |
 
@@ -513,6 +537,7 @@ No music credits recorded.
 | General Manager | Edward H Davis |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Mel Kopp |
+| Production Assistant | Nelle Nugent |
 | Production Stage Manager | Porter Van Zandt |
 | Special Assistant to Miss Aldredge | Lohr Wilson |
 | advertising | Ingram Ash |

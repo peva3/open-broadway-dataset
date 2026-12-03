@@ -259,7 +259,7 @@ people:
       name: "Ian Gibson"
       person_id: "47917"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -336,15 +336,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
     - role: "Production Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Costume Supervisor"
+      name: "Jeanne Button"
+      person_id: "53941"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -571,7 +568,7 @@ No music credits recorded.
 | Costume Design | Stephen Doncaster |
 | Costume Designer | Stephen Doncaster |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Beverly Emmons |
 | Lighting Designer | Beverly Emmons |
 | Scenic Design | Laurie Dennett |
@@ -596,10 +593,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Carolyne A Jones |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Costume Supervisor | Jeanne Button |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Becky Flora, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Coordinator | Brent Peek |
 | Production Stage Manager | Steve Beckler, Steven Beckler |

@@ -545,6 +545,14 @@ people:
       role: "Assistant Choreographer"
       name: "Jo Jo Smith"
       person_id: "55763"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Leland Palmer"
+      person_id: "65892"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jo Jo Smith"
+      person_id: "55763"
     - department: "design"
       role: "costume designer"
       name: "Peter Joseph"
@@ -844,6 +852,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jo Jo Smith, Leland Palmer |
 | Assistant Choreographer | Jo Jo Smith, Leland Palmer |
 | Choreographer | Michael Bennett |
 | Director | Edward Padula |

@@ -257,10 +257,6 @@ people:
       role: "Director"
       name: "Gene Saks"
       person_id: "38031"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Bill Molloy"
-      person_id: "11216"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -321,6 +317,10 @@ people:
       role: "Hair Designer"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Monica Sweet"
+      person_id: "ibdbp-monicasweet"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -377,15 +377,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Photographer"
+      name: "Martha Swope and Associates"
+      person_id: "pbp-marthaswopeandassociates"
+    - role: "Assistant to Mr. Aulisi"
+      name: "Marsha Eck"
+      person_id: "ibdbp-marshaeck"
+    - role: "Assistant to Ms. Musser"
+      name: "Vivien Leone"
+      person_id: "108228"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -987,7 +987,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Bill Molloy |
 | Director | Gene Saks |
 | assistant director | Bill Molloy |
 | director | Gene Saks |
@@ -996,6 +995,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design by | Monica Sweet |
 | Costume Design | Joseph G Aulisi |
 | Costume Designer | Joseph G Aulisi |
 | Hair Design | J Roy Helland |
@@ -1023,11 +1023,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Steven Shaw |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Assistant to Mr. Aulisi | Marsha Eck |
+| Assistant to Ms. Musser | Vivien Leone |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Leslie Butler |
-| General Press Representative | Bill Evans, Bill Evans +Associates |
+| General Press Representative | Bill Evans |
+| Production Photographer | Martha Swope and Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Henry Velez |
 | Technical Supervisor | Theatrical Services, Inc. |

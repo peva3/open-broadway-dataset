@@ -132,6 +132,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lady Catherine Champion-Cheney"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -382,6 +388,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Clive Champion-Cheney; Lord Porteous | Louis Turenne | Understudy/Swing |
 | Edward Luton; Spaulding | Robertson Dean | Understudy/Swing |
 | Elizabeth; Mrs. Shenstone | Ellen Maguire | Understudy/Swing |
+| Lady Catherine Champion-Cheney | Patricia Conolly | Understudy/Swing |
 
 ## Cast Replacements
 

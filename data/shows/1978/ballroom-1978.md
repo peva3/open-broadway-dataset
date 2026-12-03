@@ -451,6 +451,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ken Urmston"
+      person_id: "63242"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny \"Lightfeet\""
+      performer: "Gene Kelton"
+      person_id: "37971"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea Asher"
+      performer: "Julienne Marie"
+      person_id: "61266"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -486,8 +504,28 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Billy Goldenberg"
+      person_id: "11523"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Bergman"
+      person_id: "1763"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marilyn Bergman"
+      person_id: "pbp-marilynbergman"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "Jerome Kass"
+      person_id: "54812"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jerome Kass"
       person_id: "54812"
     - department: "direction"
@@ -514,6 +552,14 @@ people:
       role: "Co-Choreographer"
       name: "Bob Avian"
       person_id: "11920"
+    - department: "direction"
+      role: "Co-Choreographed by"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "T Michael Reed"
+      person_id: "102819"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -552,6 +598,26 @@ people:
       person_id: "86389"
     - department: "design"
       role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ted Azar"
       person_id: "103171"
   producers:
@@ -631,6 +697,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -1027,6 +1096,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | "Scooter" | Rudy Tronto | Understudy/Swing |
 | Alfred Rossi | John J Martin | Understudy/Swing |
 | Angie | Mary Ann Niles | Understudy/Swing |
+| Bea Asher | Julienne Marie | Understudy/Swing |
 | Bea Asher | Liz Sheridan | Understudy/Swing |
 | David | Alfred Karl | Understudy/Swing |
 | Diane | Carol Flemming | Understudy/Swing |
@@ -1034,10 +1104,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Emily; Martha; Shirley | Adriana Keathley | Understudy/Swing |
 | Helen; Marlene | Marilyn Cooper | Understudy/Swing |
 | Jack | Joe Milan | Understudy/Swing |
+| Johnny "Lightfeet" | Gene Kelton | Understudy/Swing |
 | Nathan Bricker | Michael Vita | Understudy/Swing |
 | Pauline Krim | Jayne Turner | Understudy/Swing |
 | Swing | Kathie Dalton | Understudy/Swing |
 | Swing | Kenneth Urmston | Understudy/Swing |
+| Understudy/Swing | Ken Urmston | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1052,8 +1124,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Les Scott |
+| Composer | Billy Goldenberg |
+| Lyricist | Alan Bergman, Marilyn Bergman |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Don Jennings |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Les Scott |
 | composer | Billy Goldenberg |
 | lyricist | Alan Bergman |
@@ -1064,7 +1139,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | T Michael Reed |
 | Choreographer | Michael Bennett |
+| Co-Choreographed by | Bob Avian |
 | Co-Choreographer | Bob Avian |
 | Director | Michael Bennett |
 | assistant to the choreographer | T Michael Reed |
@@ -1076,10 +1153,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -1101,7 +1183,7 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Pat Trott |
 | Casting | Shirley Rich |
-| Company Manager | Sally Campbell Morse |
+| Company Manager | Sally Campbell, Sally Campbell Morse |
 | General Manager | Maurice Schaded |
 | General Press Representative | Merle Debuskey |
 | Music Contractor | Seymour Red Press |
@@ -1192,5 +1274,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ballroom (musical)](https://en.wikipedia.org/wiki/Ballroom_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ballroom-3907): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

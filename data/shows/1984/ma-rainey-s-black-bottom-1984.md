@@ -358,18 +358,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Kingwill & Goossen, Inc."
-      person_id: "ibdbp-kingwillgoosseninc"
-    - role: "Assistant to the General Managers"
-      name: "Susan Sampliner"
-      person_id: "102179"
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to the General Managers"
+      name: "Susan Sampliner"
+      person_id: "102179"
   orchestra:
     - instrument: "Musician"
       performer: "Angela Bassett"
@@ -659,10 +653,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant to the General Managers | Susan Sampliner |
 | Casting | Fran Kumin, Meg Simon |
-| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill &amp; Goossen, Inc. |
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | K White |

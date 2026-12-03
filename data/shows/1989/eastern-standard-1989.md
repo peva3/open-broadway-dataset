@@ -232,9 +232,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
-    - role: "General Manager"
-      name: "Kingwill & Goossen, Inc."
-      person_id: "ibdbp-kingwillgoosseninc"
+    - role: "Production Photographer"
+      name: "Gerry Goodstein"
+      person_id: "40109"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,9 +534,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Golden Group |
 | Casting | Lyons/ Isaacson |
-| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill &amp; Goossen, Inc. |
 | General Press Representative | David Powers |
 | Press Representative | David Roggensack |
+| Production Photographer | Gerry Goodstein |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Tammy Taylor |
 | advertising | The Golden Group |

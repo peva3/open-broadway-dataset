@@ -408,6 +408,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Neil Chirico"
+      person_id: "84111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Faith Dane"
+      person_id: "33379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Dubois"
+      person_id: "ibdbp-joandubois"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Delmar Horstmann"
+      person_id: "ibdbp-delmarhorstmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lao Lao"
+      performer: "Remington Olmsted"
+      person_id: "ibdbp-remingtonolmsted"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Igor Tamarin"
+      person_id: "ibdbp-igortamarin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Featured Female Dancer"
+      performer: "Vannessi"
+      person_id: "ibdbp-vannessi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -428,6 +477,50 @@ people:
       role: "Vocal Arrangements"
       name: "Vernon Duke"
       person_id: "106998"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Charles C Cooke"
+      person_id: "16034"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Walter Eiger"
+      person_id: "ibdbp-waltereiger"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John Klein"
+      person_id: "ibdbp-johnklein"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joseph Glover"
+      person_id: "pbp-josephglover"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Irving Landau"
+      person_id: "48774"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Julian Work"
+      person_id: "61117"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Choral Ensembles Trained by"
+      name: "Millard Gibson"
+      person_id: "ibdbp-millardgibson"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles G. Sanford"
+      person_id: "ibdbp-charlesgsanford"
     - department: "writing"
       role: "playwright"
       name: "Rouben Mamoulian"
@@ -472,6 +565,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "A P Waxman"
@@ -504,7 +605,36 @@ people:
     - role: "Press"
       name: "Regina Crewe"
       person_id: "pbp-reginacrewe"
-  orchestra: []
+    - role: "First Assistant Stage Manager"
+      name: "Alan Noel"
+      person_id: "1898"
+    - role: "Press Representative"
+      name: "William Fields"
+      person_id: "110608"
+    - role: "Press Representative"
+      name: "Regina Crewe"
+      person_id: "pbp-reginacrewe"
+  orchestra:
+    - instrument: "Polynesian Musician"
+      performer: "Wasantha Singh"
+      person_id: "ibdbp-wasanthasingh"
+      chair: null
+    - instrument: "Polynesian Musician"
+      performer: "Minakshi"
+      person_id: "ibdbp-minakshi"
+      chair: null
+    - instrument: "Polynesian Musician"
+      performer: "S.R. Mandel"
+      person_id: "ibdbp-srmandel"
+      chair: null
+    - instrument: "Polynesian Musician"
+      performer: "Frank De Silva"
+      person_id: "35368"
+      chair: null
+    - instrument: "Polynesian Musician"
+      performer: "Karla Margot Pries"
+      person_id: "ibdbp-karlamargotpries"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Harold Bayne"
@@ -549,7 +679,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -619,6 +748,7 @@ No pre-Broadway engagement recorded.
 | Dancer | William Lundy |
 | Dancer | William Vaux |
 | Dancer | Bob Gari |
+| Dancer | Faith Dane |
 | Dancer | Fred Bernaski |
 | Dancer | Alla Shishkina |
 | Dancer | Andrea Downing |
@@ -628,11 +758,14 @@ No pre-Broadway engagement recorded.
 | Dancer | Mary Grey |
 | Dancer | Mischa Pompianov |
 | Dancer | Ruth Sobotka |
+| Dancer | Joan Dubois |
 | Featured Female Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Featured Female Dancer | Vannessi |
 | Featured Female Dancer | Vanessi |
 | Honeypie | Beatrice Kraft |
 | Joe Horn | Ralph Dumke |
 | Lao Lao | Remington Olmstead |
+| Lao Lao | Remington Olmsted |
 | Mrs. Alfred Davidson | Zolya Talma |
 | Polynesian Boy | Chris Volkoff |
 | Polynesian Girl | Milada Mladova |
@@ -656,8 +789,11 @@ No pre-Broadway engagement recorded.
 | Singer | Linda White |
 | Singer | Marilyn Merkt |
 | Singer | Molly Cousley |
+| Singer | Neil Chirico |
 | Singer | Paula Carpino |
 | Singer | Robert Lawrence |
+| Singer | Delmar Horstmann |
+| Singer | Igor Tamarin |
 | Unnamed role | Ethel Merman |
 | Unnamed role | John Adair |
 
@@ -681,8 +817,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | Charles Sanford |
+| Choral Ensembles Trained by | Millard Gibson |
+| Composer | Vernon Duke |
+| Conductor | Charles G. Sanford, Charles Sanford |
+| Lyricist | Howard Dietz |
 | Vocal Arrangements | Vernon Duke |
+| Vocal arrangements by | Charles C Cooke, Irving Landau, John Klein, Joseph Glover, Julian Work, Vernon Duke, Walter Eiger |
 | conductor | Charles Sanford |
 | vocal music arranger | Vernon Duke |
 
@@ -700,7 +840,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Boris Aronson |
 
@@ -717,7 +859,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Alan Noel |
 | Company Manager | John H Potter |
+| First Assistant Stage Manager | Alan Noel |
 | Press | Regina Crewe, William Fields |
+| Press Representative | Regina Crewe, William Fields |
 | Stage Manager | Don Darcy |
 | company manager | John H Potter |
 | press representative | William Fields |
@@ -725,7 +869,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Polynesian Musician | Frank De Silva, Karla Margot Pries, Minakshi, S.R. Mandel, Wasantha Singh |
 
 ## Other Credits
 
@@ -758,7 +904,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -771,3 +916,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sadie Thompson](https://en.wikipedia.org/wiki/Sadie_Thompson) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sadie-thompson-1597): opening-night credits, orchestra and understudies.

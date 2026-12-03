@@ -279,12 +279,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "General Press Representative"
       name: "Louise Ment"
       person_id: "69553"
+    - role: "Production Assistant"
+      name: "Brenda Braxton"
+      person_id: "12704"
   orchestra:
     - instrument: "bass - lena's trio"
       performer: "Bob Cranshaw"
@@ -630,11 +630,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | Sheila R Phillips |
 | Dance Captain | Peter Oliver Norman |
 | General Manager | James Walsh |
 | General Press Representative | Joshua Ellis, Louise Ment, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Production Assistant | Brenda Braxton |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

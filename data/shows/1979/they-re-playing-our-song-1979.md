@@ -383,10 +383,6 @@ people:
       role: "Orchestrator"
       name: "Gene Page"
       person_id: "38008"
-    - department: "music"
-      role: "Assistant to Mr. Hamlisch & Associate Conductor"
-      name: "Fran Liebergall"
-      person_id: "34496"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -512,9 +508,25 @@ people:
       name: "Tom Morse"
       person_id: "105525"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Lighting Design by"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Woods Mackintosh"
+      person_id: "112108"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Darrell Keister"
       person_id: "21316"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mary Malin"
+      person_id: "76047"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -643,6 +655,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Linda Cohen"
       person_id: "67729"
+    - role: "Assistant Company Manager"
+      name: "Maria Anderson"
+      person_id: "ibdbp-mariaanderson"
+    - role: "Music Preparation Supervision"
+      name: "JoAnn Johnson"
+      person_id: "ibdbp-joannjohnson"
+    - role: "Music Preparation Supervision"
+      name: "Camillo Fidelibus"
+      person_id: "ibdbp-camillofidelibus"
     - role: "Advertising"
       name: "The Entertainment Group of J.W.T."
       person_id: "ibdbp-theentertainmentgroupofjwt"
@@ -1019,7 +1040,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to Mr. Hamlisch & Associate Conductor | Fran Liebergall |
 | Associate Conductor | Fran Liebergall |
 | Composer | Marvin Hamlisch |
 | Lyricist | Carole Bayer Sager |
@@ -1047,8 +1067,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Mary Malin |
+| Assistant Costume Design by | Mary Malin |
 | Assistant Lighting Design | Rick Belzer |
-| Assistant Scenic Design | Darrell Keister, Nancy Winters, Woods Mackintosh |
+| Assistant Lighting Design by | Rick Belzer |
+| Assistant Scenic Design | Nancy Winters, Woods Mackintosh |
+| Assistant Scenic Design by | Darrell Keister, Nancy Winters, Woods Mackintosh |
 | Assistant Scenic Designer | Darrell Keister |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
@@ -1083,11 +1106,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Dick Pell, Eugene Secunda, Gene Secunda, Regis Albrecht, The Entertainment Group of J. W. Thompson, The Entertainment Group of J.W.T. |
-| Assistant Company Manager | Linda Cohen |
+| Assistant Company Manager | Linda Cohen, Maria Anderson |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Maurice Schaded, Susan Bell |
 | Dance Captain | Lani Sundsten |
 | General Manager | Jose Véga |
+| Music Preparation Supervision | Camillo Fidelibus, JoAnn Johnson |
 | Musical Coordinator | Earl Shendell |
 | Press Assistant | Claudia McAllister |
 | Press Representative | Bill Evans, Howard Atlee |

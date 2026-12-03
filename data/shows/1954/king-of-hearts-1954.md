@@ -143,6 +143,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Elaine Perry"
@@ -190,6 +198,12 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Assistant to Mr. Fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,7 +340,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
@@ -341,10 +357,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Drew Devereaux |
+| Assistant to Mr. Fox | Margery Quitzau |
 | Business Manager | Edward Choate |
 | Company Manager | George Banyai |
 | National Press Representative | Bill Doll |
-| Press Representative | Bob Ullman |
+| Press Representative | Bob Ullman, Robert Ullman |
 | Production Stage Manager | Ben Kranz |
 | assistant stage manager | John Drew Devereaux |
 | assistant to mr. fox | Margery Quitzau |
@@ -398,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King of Hearts](https://en.wikipedia.org/wiki/King_of_Hearts) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-of-hearts-2445): opening-night credits, orchestra and understudies.

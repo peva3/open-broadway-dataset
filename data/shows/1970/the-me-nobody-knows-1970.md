@@ -392,6 +392,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Dunham"
+      name: "Sandi Marks"
+      person_id: "98452"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -748,6 +751,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Mr. Dunham | Sandi Marks |
 | Casting | Erlinda Zetlin |
 | General Manager | Jose Véga, Malcolm Allen |
 | Music Preparation | Scott Fisher |

@@ -618,6 +618,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Marvyne Raye"
+      person_id: "ibdbp-marvyneraye"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -695,13 +702,13 @@ people:
       name: "Kiviette"
       person_id: "pbp-kiviette"
     - department: "design"
-      role: "Costume Designer"
-      name: "Kiviette"
-      person_id: "pbp-kiviette"
-    - department: "design"
       role: "Scenic Designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -886,6 +893,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Penery |
 | Ensemble | Sam Simpson |
 | Ensemble | Sherry Gale |
+| Ensemble | Marvyne Raye |
 | First Mate | Stephen Francis |
 | Footman | Frank G Bond |
 | Jack Wrigley | Charles Barron |

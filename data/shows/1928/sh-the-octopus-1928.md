@@ -158,9 +158,6 @@ people:
     - role: "Producer"
       name: "J M Welch"
       person_id: "49618"
-    - role: "Producer"
-      name: "M & G Amusements, Inc."
-      person_id: "ibdbp-mgamusementsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -294,7 +291,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Donald Gallaher, J M Welch, M & G Amusements, Inc., M &amp; G Amusements, Inc. |
+| Producer | Donald Gallaher, J M Welch, M &amp; G Amusements, Inc. |
 | producer | J M Welch |
 
 ## Stage Crew
@@ -342,4 +339,3 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sh-the-octopus-10588): opening-night credits, orchestra and understudies.

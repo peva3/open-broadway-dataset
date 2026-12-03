@@ -246,7 +246,7 @@ people:
       person_id: "50635"
     - role: "Company Manager"
       name: "Manny Davis"
-      person_id: "pbp-mannydavis"
+      person_id: "ibdbp-mannydavis"
     - role: "Company Manager"
       name: "Eugene V Wolsk"
       person_id: "32461"
@@ -268,9 +268,15 @@ people:
     - role: "Company Manager"
       name: "Gene Wolsk"
       person_id: "38058"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Miss Aldredge"
+      name: "Sonia Lowenstein"
+      person_id: "100531"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -497,13 +503,14 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Warren Lyons |
+| Assistant to Miss Aldredge | Sonia Lowenstein |
 | Assistant to Mr. Armstrong | John Conklin |
 | Company Manager | Eugene V Wolsk, Gene Wolsk, Manny Davis, Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Frank Goodman |
 | Press Representative | Ben Washer |
 | Production Stage Manager | Joseph Brownstone, Lucia Victor |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Martin Gold |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to miss aldredge | Sonia Lowenstein |

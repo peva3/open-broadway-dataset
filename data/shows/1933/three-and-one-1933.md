@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Servant"
+      performer: "Lucian Self"
+      person_id: "69775"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -151,6 +158,9 @@ people:
     - role: "Press Representative"
       name: "Charles Washburn"
       person_id: "17126"
+    - role: "Stage Manager"
+      name: "Lucian Self"
+      person_id: "69775"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -239,6 +249,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Servant | Lucian Self |
 | A Servant | Lucien Self |
 | Arthur Valois | Paul McGrath |
 | Charles Valois | Brian Donlevy |
@@ -297,7 +308,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Howard Schnebbe |
 | Press Representative | Charles Washburn |
-| Stage Manager | Lucien Self |
+| Stage Manager | Lucian Self, Lucien Self |
 | general manager | Howard Schnebbe |
 | press representative | Charles Washburn |
 | stage manager | Lucien Self |

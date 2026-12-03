@@ -315,9 +315,9 @@ people:
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
-    - role: "Advertising"
-      name: "Diener / Hauser / Bates & Co., Inc."
-      person_id: "ibdbp-dienerhauserbatescoinc"
+    - role: "Assistant to Mr. Torres"
+      name: "Danny Aiello III"
+      person_id: "21142"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -496,8 +496,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Diener / Hauser / Bates & Co., Inc., Diener / Hauser / Bates &amp; Co., Inc. |
+| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
 | Assistant Stage Manager | Brad Gordon, Shyler Nepveux |
+| Assistant to Mr. Torres | Danny Aiello III |
 | Company Manager | Steven Suskin |
 | General Manager | Soloway  Francis |
 | General Press Representative | Patricia Krawitz, Seymour Krawitz |

@@ -209,6 +209,10 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Aristides Gazetas"
+      person_id: "6549"
+    - department: "design"
       role: "Associaterd with Designer to Mr. Mielziner"
       name: "Richard Casler"
       person_id: "92584"
@@ -262,6 +266,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Gothie"
       person_id: "94166"
+    - role: "Production Assistant"
+      name: "Michael Mabry"
+      person_id: "78922"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -410,6 +420,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Aristides Gazetas |
+| Assistant Scenic Design by | Aristides Gazetas |
 | Associate Designer to Mr. Mielziner | Richard Casler |
 | Associaterd with Designer to Mr. Mielziner | Richard Casler |
 | Costume Design | Noel Taylor |
@@ -434,9 +445,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Taylor | George Sullivan |
 | Casting | Terry Fay |
 | Company Manager | Charles Mooney |
 | Press Representative | Shirley Herz |
+| Production Assistant | Michael Mabry |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Bob Gothie, Robert Gothie |
 | assistant to mr. taylor | George Sullivan |

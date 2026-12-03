@@ -297,7 +297,7 @@ people:
       name: "Cleavant Derricks"
       person_id: "18944"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bert Keyes"
       person_id: "9879"
     - department: "music"
@@ -471,9 +471,6 @@ people:
     - role: "Press Representative"
       name: "Mark Goldstaub"
       person_id: "74639"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -620,9 +617,8 @@ No guest appearances recorded.
 | Incidental music by | Donald Johnston |
 | Lyricist | Bob Larimer |
 | Music Orchestrations | Bert Keyes |
-| Music orchestrated by | Bert Keyes |
 | Musical Director | Donald Johnston |
-| Orchestrator | Dick Loeb |
+| Orchestrator | Bert Keyes, Dick Loeb |
 | Special Orchestration | HB Barnum, Larry Blank |
 | Special Orchestration by | HB Barnum, Larry Blank |
 | composer | Bob Larimer |
@@ -671,7 +667,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Gerard Campbell |
 | Company Manager | James Kimo Gerald |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Robert L Borod |
 | Production Supervisor | Robert L Borod |

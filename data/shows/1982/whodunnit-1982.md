@@ -296,6 +296,18 @@ people:
       role: "Sound Designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Randy Drake"
+      person_id: "91362"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -364,12 +376,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Buckley  Urbanski"
-      person_id: "13363"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "Assistant to Mr. Jackness"
+      name: "Robert Shaw"
+      person_id: "94803"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -546,8 +558,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Whitney Blausen |
+| Assistant Costume Design by | Whitney Blausen |
 | Assistant Lighting Design | Lawrence Metzler |
+| Assistant Lighting Design by | Lawrence Metzler |
 | Assistant Scenic Design | Randy Drake |
+| Assistant Scenic Design by | Randy Drake |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
@@ -580,12 +595,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to Mr. Jackness | Robert Shaw |
 | Casting | Johnson Liff Associates |
 | Company Manager | Max Allentuck |
 | Dialect Coach | Elizabeth Smith |
-| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
+| General Manager | Buckley &amp; Urbanski |
 | General Press Representative | Alpert  LeVine |
+| Production Photographer | Martha Swope |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Judith Binus |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

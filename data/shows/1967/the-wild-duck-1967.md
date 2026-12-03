@@ -361,6 +361,18 @@ people:
       role: "Lighting Design"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
@@ -566,8 +578,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | James Tilton |
@@ -635,4 +650,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Duck](https://en.wikipedia.org/wiki/The_Wild_Duck) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-wild-duck-3367): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -1493,11 +1493,11 @@ people:
       name: "William David Brohn"
       person_id: "110475"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William D Brohn"
       person_id: "110457"
     - department: "writing"
@@ -1545,9 +1545,9 @@ people:
       name: "Cynthia Onrubia"
       person_id: "20226"
     - department: "direction"
-      role: "Director"
-      name: "Grover Dale"
-      person_id: "42124"
+      role: "Entire Production Choreographed and Directed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Cynthia Onrubia"
@@ -1741,6 +1741,18 @@ people:
       name: "Tony Walton"
       person_id: "105987"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - department: "design"
       role: "Costume Designer"
       name: "Joseph G Aulisi"
       person_id: "59605"
@@ -1749,11 +1761,47 @@ people:
       name: "Alvin Colt"
       person_id: "4089"
     - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mary L. Hayes"
+      person_id: "pbp-marylhayes"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
       role: "Lighting Designer"
       name: "Jennifer Tipton"
       person_id: "54612"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
+      name: "David Finn"
+      person_id: "21734"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "David Neville"
       person_id: "ibdbp-davidneville"
     - department: "design"
@@ -1902,12 +1950,24 @@ people:
     - role: "Dance Captain"
       name: "Luis Perez"
       person_id: "70137"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Executive Assistant to Mr. Robbins"
+      name: "Neel Keller"
+      person_id: "ibdbp-neelkeller"
+    - role: "Executive Assistant to Mr. Robbins"
+      name: "Magnus Ragnarsson"
+      person_id: "ibdbp-magnusragnarsson"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Aulisi"
+      name: "Douglas C Petitjean"
+      person_id: "25642"
   orchestra:
     - instrument: "trombone"
       performer: "Dean Plank"
@@ -3158,8 +3218,8 @@ No guest appearances recorded.
 | Assistant Conductor | Pamela Drews |
 | Conductor | Paul Gemignani |
 | Music Orchestrator | Sid Ramin, William David Brohn |
-| Music orchestrated by | Sid Ramin, William D Brohn |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Sid Ramin, William D Brohn |
 | assistant conductor | Pamela Drews |
 | composer | Jule Styne |
 | composer (incidental music) | Scott Frankel |
@@ -3177,7 +3237,8 @@ No guest appearances recorded.
 | Assistant. to the Choreographer | Cynthia Onrubia, Jerry Mitchell, Victor Castelli |
 | Choreographer | Jerome Robbins |
 | Co-Director | Grover Dale |
-| Director | Grover Dale, Jerome Robbins |
+| Director | Jerome Robbins |
+| Entire Production Choreographed and Directed by | Jerome Robbins |
 | assistant to the choreographer | Cynthia Onrubia |
 | choreographer | Jerome Robbins |
 | director (co-director) | Grover Dale |
@@ -3187,8 +3248,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Marsha L Eck, Mary L. Hayes, Richard Schurkamp |
-| Assistant Lighting Design | David Finn, David Neville |
+| Assistant Costume Design by | Marsha L Eck, Mary L. Hayes, Richard Schurkamp |
+| Assistant Lighting Design | David Finn |
+| Assistant Lighting Design by | David Finn, David Neville |
 | Assistant Scenic Design | Atkin Pace, Charles E McCarry, Thomas Peter Sarr |
+| Assistant Scenic Design by | Atkin Pace, Charles E McCarry, Thomas Peter Sarr |
 | Costume Design ("A Funny Thing Happened On The Way To The Forum") | Tony Walton |
 | Costume Design ("Billion Dollar Baby," "West Side Story," "The King and I") | Irene Sharaff |
 | Costume Design ("Fiddler on the Roof") | Patricia Zipprodt |
@@ -3196,7 +3260,7 @@ No guest appearances recorded.
 | Costume Design ("High Button Shoes") | Miles White |
 | Costume Design ("On The Town") | Alvin Colt |
 | Costume Design ("Peter Pan", "Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Joseph G Aulisi |
-| Costume Designer | Alvin Colt, Joseph G Aulisi |
+| Costume Designer | Alvin Colt, Irene Sharaff, Joseph G Aulisi, Miles White, Patricia Zipprodt, Raoul Pène+Du+Bois, Tony Walton |
 | Hair Design | J Roy Helland |
 | Hair Designer | J Roy Helland |
 | Lighting Design | Jennifer Tipton |
@@ -3244,14 +3308,17 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant General Manager | Abby Evans |
 | Assistant Stage Manager | Joe Konicki |
+| Assistant to Mr. Aulisi | Douglas C Petitjean |
 | Assistant to Mr. Munderloh | Serge Ossorguine |
 | Assistant to Oliver Smith | Campbell Baird |
 | Casting | Jay Binder |
 | Company Manager | Brian Dunbar |
 | Dance Captain | George Russell, Joe Konicki, Luis Perez, Susan Kikuchi |
+| Executive Assistant to Mr. Robbins | Magnus Ragnarsson, Neel Keller |
 | General Manager | Leonard Soloway |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Music Contractor | Ronald Sell |
+| Music Preparation Supervisor | Chelsea Music Services, Inc. |
 | Press Representative | Bert Fink |
 | Production Stage Manager | Beverley Randolph, Clayton Phillips |
 | Production Supervisor | Charles Blackwell |

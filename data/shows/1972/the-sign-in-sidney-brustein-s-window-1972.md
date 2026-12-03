@@ -191,7 +191,7 @@ people:
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "writing"
@@ -446,8 +446,8 @@ No guest appearances recorded.
 | --- | --- |
 | Music Arrangements | Gary William Friedman |
 | Music Orchestrations | Gary William Friedman |
-| Music orchestrated by | Gary William Friedman |
 | Musical Director | Mack Schlefer |
+| Orchestrator | Gary William Friedman |
 | music arranger | Gary William Friedman |
 | musical director | Mack Schlefer |
 

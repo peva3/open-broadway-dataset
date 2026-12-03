@@ -134,12 +134,6 @@ people:
     - role: "Producer"
       name: "Vancouver East Cultural Center (Christopher Wootten, executive producer)"
       person_id: "ibdbp-vancouvereastculturalcenterchristopherwoottenexecutiveproduc"
-    - role: "Associate Producer"
-      name: "Stephen Graham"
-      person_id: "pbp-stephengraham"
-    - role: "Associate Producer"
-      name: "Ventures West Capital, Inc."
-      person_id: "pbp-ventureswestcapitalinc"
   crew:
     - role: "press representative"
       name: "David Powers"
@@ -300,7 +294,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Stephen Graham, Ventures West Capital, Inc. |
 | Co-Producer | Vancouver East Cultural Center |
 | Producer | Lewis Allen, Mike Nichols, Vancouver East Cultural Center (Christopher Wootten, executive producer) |
 | producer | Mike Nichols |

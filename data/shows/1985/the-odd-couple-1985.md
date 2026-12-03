@@ -298,12 +298,12 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "Sound Consultant"
+      name: "Tom Morse"
+      person_id: "105525"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -656,12 +656,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Brian Dunbar |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Noel Gilmore |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Gold |
+| Sound Consultant | Tom Morse |
 | Stage Manager | Bonnie Panson, Steven Shaw |
 | Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

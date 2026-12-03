@@ -379,6 +379,10 @@ people:
       role: "Miss Tyson's make-up designed by"
       name: "Joey Mills"
       person_id: "pbp-joeymills"
+    - department: "design"
+      role: "Miss Tyson's Wig designed by"
+      name: "André Douglas"
+      person_id: "pbp-andredouglas"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -459,12 +463,6 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Press Representative for Elizabeth Theatre Group"
-      name: "Chen Sam & Associates"
-      person_id: "ibdbp-chensamassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -632,6 +630,7 @@ No guest appearances recorded.
 | Lighting Designer | Richard Nelson |
 | Miss Tyson's Make-Up Design | Joey Mills |
 | Miss Tyson's Wig Design | André Douglas |
+| Miss Tyson's Wig designed by | André Douglas |
 | Miss Tyson's make-up designed by | Joey Mills |
 | Scenic Design | William Ritman |
 | Scenic Designer | William Ritman |
@@ -662,8 +661,8 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Alexander Morr |
 | National Press Representative | Charles Cinnamon |
-| Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
-| Press Representative for Elizabeth Theatre Group | Chen Sam & Associates, Chen Sam &amp; Associates |
+| Press Representative | Fred Nathan &amp; Associates |
+| Press Representative for Elizabeth Theatre Group | Chen Sam &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
 | Technical Supervisor | Jeremiah J Harris |

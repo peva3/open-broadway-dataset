@@ -1024,8 +1024,24 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "bookwriter"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Book Writer"
       name: "Moss Hart"
       person_id: "81986"
     - department: "direction"
@@ -1048,6 +1064,14 @@ people:
       role: "Additional Choreography"
       name: "Tony De+Marco"
       person_id: "105872"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Additional Choreography by"
+      name: "Tony De+Marco"
+      person_id: "105872"
     - department: "design"
       role: "costume designer"
       name: "Connie DePinna"
@@ -1060,6 +1084,14 @@ people:
       role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "Producer"
       name: "Max Gordon"
@@ -1109,6 +1141,10 @@ people:
       person_id: "9235"
   orchestra:
     - instrument: "musician"
+      performer: "The Martinique Orchestra"
+      person_id: "103834"
+      chair: null
+    - instrument: "Musician"
       performer: "The Martinique Orchestra"
       person_id: "103834"
       chair: null
@@ -1360,8 +1396,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Richard Baravelle |
+| Composer | Cole Porter |
 | Conductor | Frank Tours |
+| Lyricist | Cole Porter |
 | Orchestration | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | assistant musical director | Richard Baravelle |
 | composer | Cole Porter |
 | conductor | Frank Tours |
@@ -1371,7 +1410,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Tony De+Marco |
+| Additional Choreography by | Tony De+Marco |
 | Choreographer | Albertina Rasch |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | choreographer (additional choreography) | Tony De+Marco |
 | director (dialogue) | Monty Woolley |
@@ -1381,7 +1422,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Connie DePinna |
 
 ## Producing and Management
@@ -1410,6 +1453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | The Martinique Orchestra |
 | musician | The Martinique Orchestra |
 
 ## Other Credits
@@ -1460,3 +1504,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jubilee (musical)](https://en.wikipedia.org/wiki/Jubilee_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jubilee-12000): opening-night credits, orchestra and understudies.

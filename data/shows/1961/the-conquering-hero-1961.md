@@ -515,7 +515,7 @@ people:
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Vocal arrangements by"
+      role: "Choral arrangements by"
       name: "Sherman Frank"
       person_id: "99788"
     - department: "writing"
@@ -546,6 +546,14 @@ people:
       role: "Unbilled Choreography"
       name: "Bob Fosse"
       person_id: "11992"
+    - department: "direction"
+      role: "Uncredited choreography by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "scenic designer"
       name: "Jean Rosenthal"
@@ -615,6 +623,30 @@ people:
     - role: "Press Representative"
       name: "Barry Hyams"
       person_id: "8543"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Company Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Assistant Stage Manager"
+      name: "Bob Kaliban"
+      person_id: "12045"
+    - role: "Assistant Stage Manager"
+      name: "Frank Hamilton"
+      person_id: "35530"
+    - role: "Music Copyist"
+      name: "Bert Clayton Williams"
+      person_id: "9832"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Assistant to Mr. Pitkin and Miss Rosenthal"
+      name: "William Strom"
+      person_id: "111550"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -785,6 +817,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral arrangements by | Sherman Frank |
 | Composer | Moose Charlap |
 | Lyricist | Norman Gimbel |
 | Music Arrangements | Robert Ginzler, Sid Ramin |
@@ -792,7 +825,6 @@ No guest appearances recorded.
 | Musical Director | Sherman Frank |
 | Orchestrator | Robert Ginzler, Sid Ramin |
 | Vocal Arrangements | Sherman Frank |
-| Vocal arrangements by | Sherman Frank |
 | composer | "Moose" Mark Charlap |
 | dance music arranger | Fred Werner |
 | lyricist | Norman Gimbel |
@@ -803,9 +835,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Terry Fay |
 | Choreographer | Todd Bolender |
 | Director | Albert Marre |
 | Unbilled Choreography | Bob Fosse |
+| Uncredited choreography by | Bob Fosse |
 | choreographer | Todd Bolender |
 | director | Albert Marre |
 
@@ -833,7 +867,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner And Associates |
+| Assistant Stage Manager | Bob Kaliban, Frank Hamilton |
+| Assistant to Mr. Pitkin and Miss Rosenthal | William Strom |
+| Company Manager | Irving Cooper |
+| General Manager | Oscar Olesen |
+| Music Copyist | Bert Clayton Williams |
 | Press Representative | Barry Hyams |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Walter Rinner |
 | press representative | Barry Hyams |

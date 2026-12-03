@@ -250,6 +250,10 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
     - department: "design"
+      role: "Scenic Designer"
+      name: "James F Göhl"
+      person_id: "51491"
+    - department: "design"
       role: "Costume Designer"
       name: "James Hart Stearns"
       person_id: "51626"
@@ -419,6 +423,7 @@ No guest appearances recorded.
 | Lighting Design | Martin Aronstein |
 | Lighting Designer | Martin Aronstein |
 | Scenic Design | James F Göhl |
+| Scenic Designer | James F Göhl |
 | costume designer | James Hart Stearns |
 | lighting designer | Martin Aronstein |
 | scenic designer | James F Göhl |

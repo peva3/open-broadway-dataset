@@ -577,6 +577,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
     - role: "Master Carpenter"
       name: "Joseph Harbuck"
       person_id: "ibdbp-josephharbuck"
@@ -877,6 +880,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Frank Roberts, Wally Mohr, Walter Riemer |
+| Assistant to Mr. Taylor | George Sullivan |
 | General Manager | Ben F Stein |
 | Master Carpenter | Joseph Harbuck |
 | Press Representative | Arthur Cantor |

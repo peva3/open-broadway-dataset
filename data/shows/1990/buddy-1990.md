@@ -443,6 +443,10 @@ people:
       role: "Book Writer"
       name: "Alan Janes"
       person_id: "1848"
+    - department: "writing"
+      role: "Additional Material by"
+      name: "Rob Bettinson"
+      person_id: "93586"
     - department: "direction"
       role: "director"
       name: "Rob Bettinson"
@@ -536,13 +540,17 @@ people:
       name: "Rick Price"
       person_id: "93350"
     - department: "design"
-      role: "Hair and Wig Design by"
-      name: "Lawrence Boyette"
-      person_id: "65256"
+      role: "Hair and Wig Designer"
+      name: "Larry Boyette"
+      person_id: "ibdbp-larryboyette"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Lazaro Arencibia"
       person_id: "65430"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Kevin Mahoney"
+      person_id: "63667"
   producers:
     - role: "executive producer"
       name: "Brian Sewell"
@@ -644,6 +652,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
   orchestra:
     - instrument: "guitars and basses provided from their reissue collection by"
       performer: "Fender Musical Instruments"
@@ -917,10 +928,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Kevin Mahoney |
+| Associate Lighting Design by | Kevin Mahoney |
 | Costume Design | Bill Butler, Carolyn Smith |
 | Costume Designer | Bill Butler, Carolyn Smith |
 | Hair Design | Lawrence Boyette, Lazaro Arencibia |
-| Hair and Wig Design by | Lawrence Boyette, Lazaro Arencibia |
+| Hair and Wig Designer | Larry Boyette, Lazaro Arencibia |
 | Lighting Design | Graham McLusky |
 | Lighting Designer | Graham McLusky |
 | Scenic Design | Andy Walmsley |
@@ -950,7 +962,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | David Auster |
 | Assistant Stage Manager | David Callander |
 | Casting | Pierce Casting, Inc. |

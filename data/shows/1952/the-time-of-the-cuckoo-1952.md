@@ -328,6 +328,9 @@ people:
     - role: "Associate Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Assistant to Mr. Clurman"
+      name: "Lewis Allen"
+      person_id: "66985"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -546,6 +549,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard H Fischer |
+| Assistant to Mr. Clurman | Lewis Allen |
 | Associate Press Representative | Martin Schwartz, Martin Shwartz |
 | Casting | Terry Fay |
 | Company Manager | Thomas Bodkin, Thomas V Bodkin |

@@ -547,10 +547,6 @@ people:
       role: "Lyricist"
       name: "Eddie Lawrence"
       person_id: "26770"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
     - department: "writing"
       role: "Book Writer"
       name: "Eddie Lawrence"
@@ -819,7 +815,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Moose Charlap |
 | Lyricist | Eddie Lawrence |
-| Music orchestrated by | Hershy Kay |
 | Musical Director | Samuel Matlovsky |
 | Orchestrator | Hershy Kay |
 | composer | Moose Charlap |

@@ -531,8 +531,8 @@ people:
       person_id: "32664"
     - department: "design"
       role: "Scenic Designer"
-      name: "Max Gorelik"
-      person_id: "77339"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
     - department: "design"
       role: "Costume Designer"
       name: "Eva Rapoport"
@@ -796,7 +796,7 @@ No music credits recorded.
 | Costume Design | Eva Rapoport |
 | Costume Designer | Eva Rapoport |
 | Scenic Design | Max Gorelik |
-| Scenic Designer | Max Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | costume designer | Eva Rapoport |
 | scenic designer | Max Gorelik |
 

@@ -221,11 +221,11 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "John Harvey"
       person_id: "57667"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Will Steven Armstrong"
       person_id: "110050"
   producers:
@@ -451,8 +451,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Will Steven Armstrong |
-| Associate Scenic Design | John Harvey |
+| Assistant Scenic Design by | Will Steven Armstrong |
+| Associate Scenic Design by | John Harvey |
 | Costume Design | Virginia Volland |
 | Costume Designer | Virginia Volland |
 | Lighting Design | Jo Mielziner |

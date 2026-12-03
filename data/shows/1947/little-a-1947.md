@@ -144,8 +144,8 @@ people:
       person_id: "66098"
     - department: "design"
       role: "Costume Designer"
-      name: "Ernest Schraps"
-      person_id: "31578"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "associate producer"
       name: "Harry Lambert"
@@ -159,9 +159,6 @@ people:
     - role: "Associate Producer"
       name: "Harry Lambart"
       person_id: "44154"
-    - role: "Associate Producer"
-      name: "Harry Lambert"
-      person_id: "44155"
   crew: []
   orchestra: []
   replacements: []
@@ -288,7 +285,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schraps |
-| Costume Designer | Ernest Schraps |
+| Costume Designer | Ernest Schrapps |
 | Lighting Design | Leo Kerz |
 | Lighting Designer | Leo Kerz |
 | Scenic Design | Watson Barratt |
@@ -301,7 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Harry Lambart, Harry Lambert |
+| Associate Producer | Harry Lambart |
 | Producer | Sam Nasser |
 | associate producer | Harry Lambert |
 | producer | Sam Nasser |

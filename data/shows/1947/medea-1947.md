@@ -331,6 +331,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Production Associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -532,7 +538,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | Ben Morse |
 | Business Manager | Edward Choate |
 | Company Manager | Thomas V Bodkin |
+| Music Contractor | Morris Stonzek |
 | Press Representative | Barry Hyams |
+| Production Associate | Virginia Bolen |
 | Stage Manager | Jean Barrere |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Ben Morse |

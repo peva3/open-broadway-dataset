@@ -215,6 +215,15 @@ people:
     - role: "Press Assistant"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Associate"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Production Assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -468,11 +477,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Bender |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Company Manager | Morton Gottlieb |
 | General Manager | Victor Samrock |
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
+| Production Assistant | Edward H Davis |
+| Production Associate | George Banyai |
 | Production Stage Manager | Lucia Victor |
 | Stage Manager | Frank Dudley |
 | assistant stage manager | Richard Bender |

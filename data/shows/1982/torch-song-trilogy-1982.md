@@ -204,6 +204,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arnold Beckoff"
+      performer: "Charles Adler"
+      person_id: "15882"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Blues"
+      performer: "Billie McBride"
+      person_id: "11394"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan, David"
+      performer: "Grant Shaud"
+      person_id: "41823"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -377,9 +395,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -636,12 +651,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alan, David | Grant Shaud | Understudy/Swing |
 | Alan; David | Christopher Stryker | Understudy/Swing |
+| Arnold Beckoff | Charles Adler | Understudy/Swing |
 | Arnold Beckoff | Donald Corren | Understudy/Swing |
 | Arnold Beckoff | Richard DeFabees | Understudy/Swing |
 | Arnold Beckoff | Philip Astor | Understudy/Swing |
 | Ed | Peter Ratray | Understudy/Swing |
 | Keyboard understudy | Scott Oakley | Keyboard understudy |
+| Lady Blues | Billie McBride | Understudy/Swing |
 | Lady Blues | Diane Tarleton | Understudy/Swing |
 | Laurel | Susan Edwards | Understudy/Swing |
 | Mrs. Beckoff | Sylvia Kauders | Understudy/Swing |
@@ -715,7 +733,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Billie McBride |
 | Casting | Hughes / Moss Casting |
 | General Manager | Edward H Davis, Theatre Now, Inc. |

@@ -444,6 +444,9 @@ people:
     - role: "General Stage Manager"
       name: "Stephan Eugene Cole"
       person_id: "101107"
+    - role: "Production Assistant"
+      name: "Marjorie Winfield"
+      person_id: "74522"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,6 +653,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Stage Manager | Stephan Eugene Cole |
+| Production Assistant | Marjorie Winfield |
 | Stage Manager | Henry Guettel, Marguerite Lewis, Thomas Noyes |
 | general stage manager | Stephan Eugene Cole |
 | production assistant | Marjorie Winfield |

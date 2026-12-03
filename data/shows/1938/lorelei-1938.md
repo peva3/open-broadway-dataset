@@ -197,12 +197,20 @@ people:
       role: "Staging"
       name: "Jacques Deval"
       person_id: "51016"
+    - department: "direction"
+      role: "Director"
+      name: "Jacques Deval"
+      person_id: "51016"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
       person_id: "65733"
     - department: "design"
       role: "Scenic Design"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -348,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jacques Deval |
 | Staging | Jacques Deval |
 | director (staging) | Jacques Deval |
 
@@ -356,6 +365,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -413,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lorelei-11219): opening-night credits, orchestra and understudies.

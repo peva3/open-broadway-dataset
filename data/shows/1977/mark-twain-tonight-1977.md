@@ -117,6 +117,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Associate"
+      name: "Cathy Blaser"
+      person_id: "15513"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -260,7 +263,7 @@ No design credits recorded.
 | Press Associate | Susan Bell |
 | Press Representative | Bill Evans |
 | Production Assistant | Karen Wood, Mary Jo Slater |
-| Production Associate | Cathy B Blaser |
+| Production Associate | Cathy B Blaser, Cathy Blaser |
 | Production Supervisor | Bennett Thomson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Earl Shendell |

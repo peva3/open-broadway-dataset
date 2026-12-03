@@ -320,6 +320,12 @@ people:
     - role: "Press Representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Mr. Brooks"
+      name: "Connie Wexler"
+      person_id: "19480"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -561,6 +567,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Brooks | Connie Wexler |
+| Assistant to Mr. Smith | David Guthrie |
 | Casting | Jessica Levy |
 | Company Manager | James Turner |
 | General Manager | C Edwin Knill |

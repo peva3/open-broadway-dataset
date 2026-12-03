@@ -163,7 +163,13 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Clark, M.P., Hinson, M.P., Martin, M.P. Officer"
+    - character: "Carlyle, Roger"
+      performer: "Howard E. Rollins, Jr."
+      person_id: "pbp-howarderollinsjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Clark, M.P., Hinson, M.P., Martin, M.P. Officer, Richie"
       performer: "Thomas A Stewart"
       person_id: "104329"
       covers: null
@@ -241,10 +247,6 @@ people:
       name: "Ronald Wallace"
       person_id: "95820"
     - department: "design"
-      role: "Assistant to Set Designer"
-      name: "William Sohmer"
-      person_id: "111519"
-    - department: "design"
       role: "Wigmaster"
       name: "J Roy Helland"
       person_id: "49744"
@@ -252,6 +254,10 @@ people:
       role: "Graphics Designer"
       name: "Susan Frank"
       person_id: "102088"
+    - department: "design"
+      role: "Assistant to Set Designer"
+      name: "William Sohmer"
+      person_id: "111519"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -265,9 +271,6 @@ people:
     - role: "Producer"
       name: "Joseph Papp"
       person_id: "59906"
-    - role: "Associate Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -308,15 +311,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Miklos Horvath"
       person_id: "79674"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
     - role: "NYSF General Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
     - role: "Press Representative"
       name: "Faith Greer"
       person_id: "33382"
-    - role: "Advertising"
-      name: "Case  McGrath"
-      person_id: "15228"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,8 +462,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Billy, Martin, M.P. Officer | Ted LePlat | Understudy/Swing |
+| Carlyle, Roger | Howard E. Rollins, Jr. | Understudy/Swing |
 | Clark, M.P. | Miklos Horvath | Understudy/Swing |
-| Clark, M.P., Hinson, M.P., Martin, M.P. Officer | Thomas A Stewart | Understudy/Swing |
+| Clark, M.P., Hinson, M.P., Martin, M.P. Officer, Richie | Thomas A Stewart | Understudy/Swing |
 | Martin | Mark Metcalf | Understudy/Swing |
 | Richie | Michael Kell | Understudy/Swing |
 | Roger | Les Roberts | Understudy/Swing |
@@ -512,7 +516,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bernard Gersten |
 | Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | producer | Joseph Papp |
@@ -522,11 +525,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case  McGrath |
 | Assistant Stage Manager | Miklos Horvath |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Faith Greer |
 | Production Stage Manager | Nina Seely |
 | advertising | Case  McGrath |

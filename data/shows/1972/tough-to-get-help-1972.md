@@ -114,7 +114,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clifford Grant, Abe Lincoln, Mr. Charlie"
+      performer: "John Hallow"
+      person_id: "57641"
+      covers: null
+      start: null
+      end: null
+    - character: "Elaine Grant"
+      performer: "Mari Nettum"
+      person_id: "73046"
+      covers: null
+      start: null
+      end: null
+    - character: "Beulah Jackson"
+      performer: "Lil Henderson"
+      person_id: "67184"
+      covers: null
+      start: null
+      end: null
+    - character: "Leroy Jackson, Young Luther, Pee Wee"
+      performer: "Jack Landron"
+      person_id: "50403"
+      covers: null
+      start: null
+      end: null
+    - character: "Luther Jackson"
+      performer: "Jimmy Pelham"
+      person_id: "55691"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy Ghost"
+      performer: "Troy Warren"
+      person_id: "ibdbp-troywarren"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +206,14 @@ people:
       role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Hairstyles by"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "associate producer"
       name: "Larry Rosen"
@@ -208,6 +252,21 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "General Manager"
+      name: "Elias Goldin"
+      person_id: "29311"
+    - role: "Company Manager"
+      name: "Robert P. Cohen"
+      person_id: "ibdbp-robertpcohen"
+    - role: "Production Stage Manager"
+      name: "Lee Murray"
+      person_id: "65687"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -244,11 +303,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -308,7 +365,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beulah Jackson | Lil Henderson | Understudy/Swing |
+| Boy Ghost | Troy Warren | Understudy/Swing |
+| Clifford Grant, Abe Lincoln, Mr. Charlie | John Hallow | Understudy/Swing |
+| Elaine Grant | Mari Nettum | Understudy/Swing |
+| Leroy Jackson, Young Luther, Pee Wee | Jack Landron | Understudy/Swing |
+| Luther Jackson | Jimmy Pelham | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -335,8 +399,10 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
 | Costume Designer | Joseph G Aulisi |
+| Hairstyles by | Joe Tubens |
 | Lighting Design | John Gleason |
 | Lighting Designer | John Gleason |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | Ed Wittstein |
 | Scenic Designer | Ed Wittstein |
 | costume designer | Joseph G Aulisi |
@@ -357,7 +423,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Company |
+| Company Manager | Robert P. Cohen |
+| General Manager | Elias Goldin |
+| General Press Representative | Seymour Krawitz |
 | Press Representative | Martin Shwartz, Seymour Krawitz |
+| Production Stage Manager | Lee Murray |
 | Stage Manager | Lee Murray, Stephen P Pokart |
 | press representative | Martin Shwartz |
 | stage manager | Stephen P Pokart |
@@ -390,7 +461,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -398,7 +468,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -161,10 +161,34 @@ people:
       role: "composer"
       name: "Percy Wenrich"
       person_id: "88900"
+    - department: "music"
+      role: "Composer"
+      name: "Percy Wenrich"
+      person_id: "88900"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Clarke"
+      person_id: "pbp-harryclarke"
     - department: "writing"
       role: "bookwriter"
       name: "Kenneth Webb"
       person_id: "63474"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bertrand Robinson"
+      person_id: "10104"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kenneth Webb"
+      person_id: "63474"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Cantwell"
+      person_id: "57071"
     - department: "direction"
       role: "director"
       name: "George Vivian"
@@ -181,6 +205,10 @@ people:
       role: "Director"
       name: "George Vivian"
       person_id: "39526"
+    - department: "direction"
+      role: "Director"
+      name: "E. Clarke Lilley"
+      person_id: "ibdbp-eclarkelilley"
   producers:
     - role: "producer"
       name: "Inc. The Satirists"
@@ -310,6 +338,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Percy Wenrich |
+| Lyricist | Harry Clarke |
 | composer | Percy Wenrich |
 | lyricist | "i" Harry Clarke |
 
@@ -317,7 +347,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Edward Clarke Lilley, George Vivian, William Holbrook |
+| Director | E. Clarke Lilley, Edward Clarke Lilley, George Vivian, William Holbrook |
 | director | George Vivian |
 
 ## Design
@@ -380,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/who-cares-11132): opening-night credits, orchestra and understudies.

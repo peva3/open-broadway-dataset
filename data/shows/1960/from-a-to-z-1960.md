@@ -273,11 +273,11 @@ people:
       name: "Milton Greene"
       person_id: "80080"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jay Brower"
       person_id: "53253"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -324,10 +324,6 @@ people:
       role: "Choreographer"
       name: "Ray Harrison"
       person_id: "91530"
-    - department: "direction"
-      role: "Associate Director"
-      name: "Tom Hansen"
-      person_id: "105430"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
@@ -569,8 +565,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Jay Brower, Jonathan Tunick |
-| Music orchestrated by | Jay Brower, Jonathan Tunick |
 | Musical Director | Milton Greene |
+| Orchestrator | Jay Brower, Jonathan Tunick |
 | Vocal Arrangements | Milton Greene |
 | Vocal arrangements by | Milton Greene |
 | dance music arranger | Jack Holmes |
@@ -581,7 +577,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | Tom Hansen |
 | Choreographer | Ray Harrison |
 | Director | Christopher Hewett |
 | associate director | Tom Hansen |

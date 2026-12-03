@@ -646,6 +646,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Breezy Cunningham"
+      performer: "Roy Roberts"
+      person_id: "96616"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -774,6 +781,10 @@ people:
       role: "Scenic Designer"
       name: "Vincente Minnelli"
       person_id: "107491"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
@@ -783,6 +794,9 @@ people:
       person_id: "ibdbp-messrsshubertleeandjj"
   crew:
     - role: "Singing Ensemble Coach"
+      name: "Kay Thompson"
+      person_id: "62890"
+    - role: "Singing ensemble coached by"
       name: "Kay Thompson"
       person_id: "62890"
   orchestra: []
@@ -882,6 +896,7 @@ No pre-Broadway engagement recorded.
 | Annabel Lewis | June Clyde |
 | Benjamin Benedict; Benjy | Robert Shafer |
 | Breezy Cunningham | Jack Whiting |
+| Breezy Cunningham | Roy Roberts |
 | Chuckles | Ed Wynn |
 | Comrade Popikoff | Don Popikoff |
 | Dancing Ensemble | Sid Salzer |
@@ -1012,6 +1027,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Vincente Minnelli |
 | Scenic Designer | Vincente Minnelli |
 | scenic designer | Vincente Minnelli |
@@ -1029,6 +1045,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Singing Ensemble Coach | Kay Thompson |
+| Singing ensemble coached by | Kay Thompson |
 
 ## Orchestra
 

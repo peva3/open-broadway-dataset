@@ -682,14 +682,6 @@ people:
       name: "Jerry Herman"
       person_id: "54944"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Eddie Sauter"
-      person_id: "26814"
-    - department: "music"
       role: "Choral music arranged by"
       name: "Robert DeCormier"
       person_id: "93973"
@@ -856,6 +848,21 @@ people:
     - role: "Company Manager"
       name: "SM Handelsman"
       person_id: "97709"
+    - role: "Production Associate"
+      name: "Rose Kovner"
+      person_id: "96144"
+    - role: "Assistant to Mr. Saddler"
+      name: "Stuart Hodes"
+      person_id: "101836"
+    - role: "Production Assistant"
+      name: "Eugene Secunda"
+      person_id: "32445"
+    - role: "Assistant to Mr. Bay"
+      name: "Joe Weishar"
+      person_id: "56540"
+    - role: "Assistant to Mr. White"
+      name: "Connie Ross"
+      person_id: "19469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1255,7 +1262,6 @@ No guest appearances recorded.
 | Choral music arranged by | Robert DeCormier |
 | Composer | Jerry Herman |
 | Lyricist | Jerry Herman |
-| Music orchestrated by | Eddie Sauter, Hershy Kay |
 | Musical Director | Max Goberman, Theodore Saidenberg |
 | Orchestrator | Eddie Sauter, Hershy Kay |
 | assistant conductor | Theodore Saidenberg |
@@ -1306,11 +1312,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Brownstone Associates |
 | Assistant Stage Manager | John Ford, Marnel Sumner |
+| Assistant to Mr. Bay | Joe Weishar |
+| Assistant to Mr. Saddler | Stuart Hodes |
+| Assistant to Mr. White | Connie Ross |
 | Casting | Louis Criss |
 | Company Manager | SM Handelsman, Sam Handelsman |
 | General Manager | Philip Adler |
 | General Press Representative | Dick Weaver, Reuben Rabinovitch |
 | Orchestra Personnel Manager | Sol Gusikoff |
+| Production Assistant | Eugene Secunda |
+| Production Associate | Rose Kovner |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Burry Fredrik |
 | advertising | Brownstone Associates |

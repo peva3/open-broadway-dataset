@@ -213,6 +213,10 @@ people:
       role: "Writer"
       name: "HS Kraft"
       person_id: "42821"
+    - department: "writing"
+      role: "Writer"
+      name: "Hy S Kraft"
+      person_id: "47831"
     - department: "direction"
       role: "director (staging)"
       name: "Elia Kazan"
@@ -229,12 +233,20 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
       role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
@@ -275,6 +287,9 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Press Representative"
+      name: "J D Proctor"
+      person_id: "49351"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -425,6 +440,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Orchestra Director | Morris Stonzek |
 | Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
@@ -435,6 +451,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -450,7 +467,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Brand Harvey |
 | General Manager | Milton Baron |
-| Press Representative | James D Proctor, Peggy Phillips |
+| Press Representative | J D Proctor, James D Proctor, Peggy Phillips |
 | Stage Manager | Wil Washcoe |
 | assistant stage manager | Brand Harvey |
 | general manager | Milton Baron |
@@ -502,3 +519,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cafe Crown](https://en.wikipedia.org/wiki/Cafe_Crown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cafe-crown-1164): opening-night credits, orchestra and understudies.

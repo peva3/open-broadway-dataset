@@ -211,10 +211,17 @@ people:
       role: "Staging"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - department: "direction"
+      role: "Director"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   producers:
     - role: "Producer"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - role: "Producer"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   crew: []
   orchestra: []
   replacements: []
@@ -354,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William H. Harris Jr. |
 | Staging | William Harris, Jr. |
 | director (staging) | William H. Harris Jr. |
 
@@ -365,7 +373,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | William Harris, Jr. |
+| Producer | William H. Harris Jr., William Harris, Jr. |
 
 ## Stage Crew
 
@@ -415,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Criminal Code](https://en.wikipedia.org/wiki/The_Criminal_Code) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-criminal-code-10942): opening-night credits, orchestra and understudies.

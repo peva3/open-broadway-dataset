@@ -171,7 +171,7 @@ people:
       name: "FDM Productions"
       person_id: "33352"
     - role: "Producer"
-      name: "Warner Theatre Productions, Inc./Claire Nichtern"
+      name: "Warner Theatre Productions, Inc. / Claire Nichtern"
       person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
     - role: "general manager"
@@ -228,15 +228,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Roger Gindi"
       person_id: "95384"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,17 +393,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | FDM Productions, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc./Claire Nichtern |
+| Producer | FDM Productions, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc. / Claire Nichtern |
 | producer | FDM Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Mary Colquhoun |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Musical Coordinator | Jack Feldman |
 | Production Stage Manager | Craig Jacobs |

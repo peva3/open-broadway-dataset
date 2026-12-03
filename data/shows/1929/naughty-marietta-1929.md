@@ -771,8 +771,16 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
     - department: "writing"
       role: "Libretto"
+      name: "Rida Johnson Young"
+      person_id: "93393"
+    - department: "writing"
+      role: "Libretto by"
       name: "Rida Johnson Young"
       person_id: "93393"
     - department: "direction"
@@ -785,6 +793,10 @@ people:
       person_id: "80047"
     - department: "design"
       role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+    - department: "design"
+      role: "Costume Designer"
       name: "Tams"
       person_id: "pbp-tams"
   producers:
@@ -999,6 +1011,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
 | Musical Director | Louis Kroll |
 | composer | Victor Herbert |
 | lyricist | Rida Johnson Young |
@@ -1016,6 +1029,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tams |
+| Costume Designer | Tams |
 
 ## Producing and Management
 
@@ -1070,3 +1084,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/naughty-marietta-10965): opening-night credits, orchestra and understudies.

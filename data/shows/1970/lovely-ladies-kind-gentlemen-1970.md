@@ -590,7 +590,7 @@ people:
       name: "Theodore Saidenberg"
       person_id: "104191"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -619,6 +619,10 @@ people:
       person_id: "71984"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Gary Menteer"
+      person_id: "37741"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Gary Menteer"
       person_id: "37741"
     - department: "design"
@@ -922,9 +926,9 @@ No guest appearances recorded.
 | Composer | Franklin Underwood, Stan Freeman |
 | Lyricist | Franklin Underwood, Stan Freeman |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Direction and Choral Arrangements | Theodore Saidenberg |
 | Musical Director | Julian Stein |
+| Orchestrator | Philip J Lang |
 | composer | Franklin Underwood |
 | dance music arranger | Albert Mello |
 | musical director | Julian Stein |
@@ -935,6 +939,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Gary Menteer |
 | Associate Choreographer | Gary Menteer |
 | Choreographer | Marc Breaux |
 | Director | Lawrence Kasha |

@@ -182,6 +182,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jones Harris"
       person_id: "59227"
+    - role: "Assistant to Mr. Kanin"
+      name: "Kip Good"
+      person_id: "63896"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -333,6 +339,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jones Harris |
+| Assistant to Mr. Kanin | Kip Good |
+| Assistant to Mr. Oenslager | Charles Elson |
 | assistant to mr. kanin | Kip Good |
 | assistant to mr. oenslager | Charles Elson |
 

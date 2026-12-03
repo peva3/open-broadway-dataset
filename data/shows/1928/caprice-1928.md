@@ -114,6 +114,10 @@ people:
       role: "Director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Guild"
@@ -244,7 +248,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | Aline Bernstein |
 
 ## Producing and Management
 

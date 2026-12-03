@@ -169,6 +169,10 @@ people:
       role: "Staging"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto L Preminger"
+      person_id: "86361"
     - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
@@ -185,6 +189,14 @@ people:
       role: "Costume Design"
       name: "Peggy Morrison"
       person_id: "88638"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Morrison"
+      person_id: "88638"
   producers:
     - role: "Producer"
       name: "Otto Preminger"
@@ -198,6 +210,12 @@ people:
     - role: "Producer"
       name: "Julius Fleischmann"
       person_id: "61341"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
+    - role: "Producer"
+      name: "Otto L Preminger"
+      person_id: "86361"
   crew:
     - role: "stage manager"
       name: "John Effrat"
@@ -329,6 +347,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto L Preminger |
 | Staging | Otto Preminger |
 | director (staging) | Otto L Preminger |
 
@@ -337,7 +356,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Morrison |
+| Costume Designer | Peggy Morrison |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Peggy Morrison |
 | scenic designer | Raymond Sovey |
 
@@ -345,7 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Julius Fleischmann, Otto Preminger, Richard Aldrich, Richard Meyers |
+| Producer | Julius Fleischmann, Otto L Preminger, Otto Preminger, Richard Aldrich, Richard Meyers, Richard Myers |
 
 ## Stage Crew
 
@@ -394,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/four-twelves-are-48-1906): opening-night credits, orchestra and understudies.

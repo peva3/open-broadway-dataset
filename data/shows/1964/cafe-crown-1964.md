@@ -469,7 +469,7 @@ people:
       name: "Marty Brill"
       person_id: "75408"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
     - department: "music"
@@ -779,8 +779,8 @@ No guest appearances recorded.
 | Composer | Albert Hague |
 | Lyricist | Marty Brill |
 | Music Orchestrations | Hershy Kay |
-| Music orchestrated by | Hershy Kay |
 | Musical Director | Gershon Kingsley |
+| Orchestrator | Hershy Kay |
 | Vocal Arrangements | Gershon Kingsley |
 | Vocal arrangements by | Gershon Kingsley |
 | composer | Albert Hague |

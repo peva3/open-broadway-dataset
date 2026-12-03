@@ -465,10 +465,34 @@ people:
       role: "Music Arrangements"
       name: "Joseph Nussbaum"
       person_id: "59889"
+    - department: "music"
+      role: "Composer"
+      name: "Lee David"
+      person_id: "65598"
+    - department: "music"
+      role: "Composer"
+      name: "Jesse Greer"
+      person_id: "pbp-jessegreer"
+    - department: "music"
+      role: "Composer"
+      name: "Henry H Tobias"
+      person_id: "46164"
+    - department: "music"
+      role: "Lyricist"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
     - department: "writing"
       role: "bookwriter"
       name: "Paul Gerard Smith"
       person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Gerard Smith"
+      person_id: "87633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ballard MacDonald"
+      person_id: "8091"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -499,6 +523,18 @@ people:
       person_id: "pbp-mahieu"
     - department: "design"
       role: "Costume Design"
+      name: "Orry Kelly"
+      person_id: "86174"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
+    - department: "design"
+      role: "Costume Designer"
       name: "Orry Kelly"
       person_id: "86174"
   producers:
@@ -670,8 +706,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Milton Ager |
+| Composer | Henry H Tobias, Jesse Greer, Lee David, Milton Ager |
 | Conductor | Anthony Giannitto |
+| Lyricist | Billy Rose |
 | Music Arrangements | Joseph Nussbaum |
 | Musical Director | Carlton Kelsey |
 | composer | Henry H Tobias |
@@ -693,6 +730,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mahieu, Orry Kelly, Robert Stevenson |
+| Costume Designer | Mahieu, Orry Kelly, Robert Stevenson |
 | costume designer | Robert Stevenson |
 
 ## Producing and Management
@@ -754,3 +792,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/padlocks-of-1927-10337): opening-night credits, orchestra and understudies.

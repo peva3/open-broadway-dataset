@@ -539,29 +539,25 @@ people:
       name: "Howard Ashman"
       person_id: "47350"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dick Hazard"
       person_id: "ibdbp-dickhazard"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
     - department: "music"
       role: "Vocal arrangements by"
       name: "Buster Davis"
       person_id: "13598"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Ronald Melrose"
-      person_id: "95783"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Heifner"
@@ -603,7 +599,7 @@ people:
       name: "Liza Gennaro"
       person_id: "68152"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Liza Gennaro Evans"
       person_id: "68153"
     - department: "design"
@@ -758,15 +754,18 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Roger Gindi"
       person_id: "95384"
+    - role: "Music Contractor"
+      name: "Mike Berkowitz"
+      person_id: "79569"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Dance Captain"
+      name: "Liza Gennaro Evans"
+      person_id: "68153"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1034,12 +1033,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Ronald Melrose |
 | Composer | Marvin Hamlisch |
 | Lyricist | Howard Ashman |
 | Music Orchestrations | Bill Byers, Richard Hazard, Sid Ramin, Torrie Zito |
-| Music orchestrated by | Bill Byers, Dick Hazard, Sid Ramin, Torrie Zito |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Bill Byers, Dick Hazard, Sid Ramin, Torrie Zito |
 | Vocal Arrangements | Buster Davis |
 | Vocal arrangements by | Buster Davis |
 | associate conductor | Ronald Melrose |
@@ -1052,7 +1050,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Liza Gennaro, Liza Gennaro Evans |
+| Assistant Choreographed by | Liza Gennaro Evans |
+| Assistant Choreographer | Liza Gennaro |
 | Assistant Director | Albert Tavares |
 | Director | Howard Ashman |
 | Musical Staging | Mary Kyte |
@@ -1097,9 +1096,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Betsy Nicholson, Paul Mills Holmes |
 | Casting | Albert Tavares |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
-| Dance Captain | Liza Gennaro |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Dance Captain | Liza Gennaro, Liza Gennaro Evans |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Contractor | Mike Berkowitz |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Theatrical Services, Inc. |

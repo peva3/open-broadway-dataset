@@ -398,6 +398,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Earl Robinson"
+      person_id: "26429"
     - department: "writing"
       role: "playwright"
       name: "John Howard Lawson"
@@ -414,12 +418,20 @@ people:
       role: "Staging"
       name: "Lem Ward"
       person_id: "65910"
+    - department: "direction"
+      role: "Director"
+      name: "Lem Ward"
+      person_id: "65910"
     - department: "design"
       role: "scenic designer"
       name: "Manuel Essman"
       person_id: "71914"
     - department: "design"
       role: "Scenic Design"
+      name: "Manuel Essman"
+      person_id: "71914"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Manuel Essman"
       person_id: "71914"
   producers:
@@ -592,12 +604,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Earl Robinson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lem Ward |
 | Staging | Lem Ward |
 | director (staging) | Lem Ward |
 
@@ -606,6 +621,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Manuel Essman |
+| Scenic Designer | Manuel Essman |
 | scenic designer | Manuel Essman |
 
 ## Producing and Management
@@ -663,3 +679,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Processional (play)](https://en.wikipedia.org/wiki/Processional_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/processional-12355): opening-night credits, orchestra and understudies.

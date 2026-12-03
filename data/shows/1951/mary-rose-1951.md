@@ -115,6 +115,14 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Landau"
+      person_id: "50402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "\"i\" Helen Hayes"
@@ -125,6 +133,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "production stage manager"
       name: "Lucia Victor"
@@ -278,7 +289,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Jack Landau |
+| Scenic Designer | Jack Landau |
 | costume designer | Aline Bernstein |
 | scenic designer | Jack Landau |
 
@@ -286,7 +299,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Helen Hayes, The American National Theatre and Academy |
+| Producer | ANTA, Helen Hayes, The American National Theatre and Academy |
 | producer | "i" Helen Hayes |
 
 ## Stage Crew
@@ -342,4 +355,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mary Rose (play)](https://en.wikipedia.org/wiki/Mary_Rose_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mary-rose-1927): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

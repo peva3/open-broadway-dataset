@@ -188,6 +188,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bernard Zanville"
       person_id: "9712"
+    - role: "Technical assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,6 +361,7 @@ No music credits recorded.
 | Company Manager | Irving Schneider |
 | Press Representative | John Peter Toohey |
 | Stage Manager | Frank Coletti |
+| Technical assistant to Mr. Oenslager | Isaac Benesch |
 | assistant stage manager | Bernard Zanville |
 | company manager | Irving Schneider |
 | press representative | John Peter Toohey |

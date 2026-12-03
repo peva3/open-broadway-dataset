@@ -119,6 +119,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "Director"
       name: "Maurice Evans"
@@ -151,6 +155,18 @@ people:
       role: "Costume Design"
       name: "David Ffolkes"
       person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Stover"
+      person_id: "37059"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Schaefer"
+      person_id: "39374"
   producers:
     - role: "Producer"
       name: "Maurice Evans"
@@ -317,8 +333,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Lighting Design | George Schaefer |
+| Lighting Designer | George Schaefer |
 | Scenic Design | Frederick Stover |
+| Scenic Designer | Frederick Stover |
 | costume designer | David Ffolkes |
 | lighting designer | George Schaefer |
 | scenic designer | Frederick Stover |
@@ -389,4 +408,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man and Superman](https://en.wikipedia.org/wiki/Man_and_Superman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-and-superman-1575): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

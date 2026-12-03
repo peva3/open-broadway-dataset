@@ -502,6 +502,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Billington"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -700,6 +703,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Betty Lynd, Steven Kelly |
+| Assistant to Mr. Billington | Judith Binus |
 | Casting | Terry Fay |
 | Company Manager | James Mennen |
 | General Manager | Leonard Soloway |

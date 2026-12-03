@@ -127,6 +127,10 @@ people:
       role: "Director"
       name: "George Auerbach"
       person_id: "38308"
+    - department: "design"
+      role: "Settings by"
+      name: "Lewis Barrington"
+      person_id: "66993"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -262,7 +266,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Settings by | Lewis Barrington |
 
 ## Producing and Management
 

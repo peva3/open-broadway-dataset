@@ -694,7 +694,7 @@ people:
       person_id: "58333"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
@@ -707,6 +707,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Earl J Brisgal"
       person_id: "26396"
+    - role: "Assistant to Miss Sharaff"
+      name: "Brion"
+      person_id: "ibdbp-brion"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Lester Polakov"
@@ -963,6 +966,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Earl J Brisgal, Gene Ashley |
+| Assistant to Miss Sharaff | Brion |
 | Casting | Myra Hampton Streger |
 | Company Manager | John H Potter |
 | General Manager | Morris Jacobs |

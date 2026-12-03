@@ -772,6 +772,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Porter (Streamline)"
+      performer: "Pete Canova"
+      person_id: "ibdbp-petecanova"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "\"He Just Beats a Tom Tom\" Dancer"
       performer: "Peggy Taylor and Her Dancing Pirates"
       person_id: "ibdbp-peggytaylorandherdancingpirates"
@@ -1103,6 +1110,7 @@ No pre-Broadway engagement recorded.
 | Patient | Harry McNaughton |
 | Performer | Al Bernie |
 | Porter | Peter Canova |
+| Porter (Streamline) | Pete Canova |
 | Sara Mildred Strauss Dancer | Camilla Masters |
 | Sara Mildred Strauss Dancer | Dolores Campbell |
 | Sara Mildred Strauss Dancer | Elsie Mindell |

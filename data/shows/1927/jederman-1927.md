@@ -246,6 +246,10 @@ people:
       role: "Writer"
       name: "Hugo Von Hofmannstahl"
       person_id: "47782"
+    - department: "writing"
+      role: "Writer"
+      name: "Hugo Von Hofmannsthal"
+      person_id: "ibdbp-hugovonhofmannsthal"
   producers:
     - role: "producer"
       name: "Max Reinhardt"

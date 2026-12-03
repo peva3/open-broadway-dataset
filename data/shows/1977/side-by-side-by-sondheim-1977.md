@@ -181,6 +181,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "David Chaney"
+      person_id: "21612"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Barbara Heuman"
+      person_id: "8252"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Mary Louise"
+      person_id: "76012"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -585,6 +603,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | David Chaney | Understudy/Swing |
+| Performer | Mary Louise | Understudy/Swing |
+| Performer | Barbara Heuman | Understudy/Swing |
 | Standby | Bonnie Schon | Understudy/Swing |
 | Standby | Carol Swarbrick | Understudy/Swing |
 | Standby | Fernanda Maschwitz | Understudy/Swing |

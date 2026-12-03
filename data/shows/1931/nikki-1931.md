@@ -538,18 +538,6 @@ people:
       role: "Costume Designer"
       name: "Samuel Lorber"
       person_id: "98383"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Stein & Blaine"
-      person_id: "ibdbp-steinblaine"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Faye Graham"
-      person_id: "pbp-fayegraham"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Edith Faggen"
-      person_id: "pbp-edithfaggen"
   producers:
     - role: "producer"
       name: "Harrison Hall"
@@ -741,7 +729,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bergdorf Goodman, Edith Faggen, Faye Graham, Samuel Lorber, Stein &amp; Blaine |
-| Costume Designer | Bergdorf Goodman, Edith Faggen, Faye Graham, Samuel Lorber, Stein & Blaine |
+| Costume Designer | Bergdorf Goodman, Samuel Lorber |
 | Scenic Design | James Morcom, Karl O Amend, P Dodd Ackerman |
 | Scenic Designer | James Morcom, Karle O Amend, P Dodd Ackerman |
 | costume designer | Samuel Lorber |

@@ -295,7 +295,7 @@ people:
       name: "Harold J Rome"
       person_id: "43326"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Meyer Kupferman"
       person_id: "78365"
     - department: "music"
@@ -557,8 +557,8 @@ No guest appearances recorded.
 | Conductor | Michael Spivakowsky |
 | Lyricist | Harold J Rome |
 | Music Orchestrations | Meyer Kupferman |
-| Music orchestrated by | Meyer Kupferman |
 | Musical Supervisor | Meyer Kupferman |
+| Orchestrator | Meyer Kupferman |
 | lyricist | Harold J Rome |
 | musical director | Meyer Kupferman |
 | orchestrator | Michael Spivakowsky |

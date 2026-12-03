@@ -223,6 +223,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Henry Holt"
+      person_id: "46186"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -253,6 +257,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
@@ -391,7 +403,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Henry Holt |
 
 ## Direction and Choreography
 
@@ -405,7 +419,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -463,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/productions/as-you-like-it-mansfield-theatre-vault-0000008110): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-you-like-it-1118): opening-night credits, orchestra and understudies.

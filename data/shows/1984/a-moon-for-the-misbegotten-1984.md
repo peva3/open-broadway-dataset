@@ -122,6 +122,10 @@ people:
       role: "Incidental Music"
       name: "Stephen Endelman"
       person_id: "101256"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stephen Endelman"
+      person_id: "101256"
     - department: "writing"
       role: "Writer"
       name: "Eugene O'Neill"
@@ -164,6 +168,22 @@ people:
       person_id: "71979"
     - department: "design"
       role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Brien Vahey"
+      person_id: "ibdbp-brienvahey"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brien Vahey"
+      person_id: "ibdbp-brienvahey"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Susan A White"
       person_id: "102020"
   producers:
@@ -222,6 +242,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Stage Manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,6 +446,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stephen Endelman |
+| Incidental music by | Stephen Endelman |
 | composer (incidental music) | Stephen Endelman |
 
 ## Direction and Choreography
@@ -437,9 +461,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Brien Vehey |
+| Costume Designer | Brien Vahey |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Brien Vehey |
+| Scenic Designer | Brien Vahey |
 | assistant lighting designer | Susan A White |
 | lighting designer | Marc B Weiss |
 | logo designer | Frank Verlizzo |
@@ -461,7 +489,7 @@ No guest appearances recorded.
 | Company Manager | Max Allentuck |
 | General Manager | Robert Kamlot |
 | General Press Representative | Bill Evans &amp; Associates |
-| Production Stage Manager | Sally Jacobs |
+| Production Stage Manager | Sally J Jacobs, Sally Jacobs |
 | Stage Manager | Philip Cusack |
 | Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
@@ -527,5 +555,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-moon-for-the-misbegotten-cort-theatre-vault-0000003492): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-moon-for-the-misbegotten-4466): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

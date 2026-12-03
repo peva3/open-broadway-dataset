@@ -77,6 +77,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Charles Laughton"
@@ -129,6 +133,12 @@ people:
     - role: "Press Representative on Tour"
       name: "Helen Richards"
       person_id: "45551"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,8 +292,8 @@ No design credits recorded.
 | --- | --- |
 | Business Manager | Edward Choate |
 | Company Manager | Gerald O'Connell |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Anne Sloper, Harvey B Sabinson |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Press Representative | Anne Sloper, Harvey B Sabinson, Harvey Sabinson |
 | Press Representative on Tour | Helen Richards |
 | Stage Manager | William Cottrell |
 | business manager | Edward Choate |
@@ -348,4 +358,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/don-juan-in-hell-12833): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

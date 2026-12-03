@@ -567,6 +567,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Glinda"
+      performer: "Phylicia Ayers Allen"
+      person_id: "89990"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy"
+      performer: "Renée Harris"
+      person_id: "ibdbp-reneeharris"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "DeMarest Grey"
+      person_id: "22532"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carl Hardy"
+      person_id: "pbp-carlhardy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dyane Harvey"
+      person_id: "25994"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christina Kimball"
+      person_id: "pbp-christinakimball"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Al Peryman"
+      person_id: "pbp-alperyman"
+      covers: null
+      start: null
+      end: null
+    - character: "Addaperle, Evillene"
+      performer: "Ruth Brisbane"
+      person_id: "97072"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Em"
+      performer: "Deborah Burrell"
+      person_id: "22667"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Em"
+      performer: "Wendy Edmead"
+      person_id: "109690"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy"
+      performer: "Pat Estwick"
+      person_id: "pbp-patestwick"
+      covers: null
+      start: null
+      end: null
+    - character: "The Wiz"
+      performer: "Kwame Johnson"
+      person_id: "pbp-kwamejohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Lion, Lord High Underling"
+      performer: "Michael Leslie"
+      person_id: "78893"
+      covers: null
+      start: null
+      end: null
+    - character: "Scarecrow"
+      performer: "Alvin McDuffie"
+      person_id: "4105"
+      covers: null
+      start: null
+      end: null
+    - character: "Tinman"
+      performer: "Howard Porter"
+      person_id: "47511"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda"
+      performer: "Janyse M. Singleton"
+      person_id: "pbp-janysemsingleton"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy"
+      performer: "Gayle Turner"
+      person_id: "pbp-gayleturner"
+      covers: null
+      start: null
+      end: null
+    - character: "Scarecrow"
+      performer: "Carl Weaver"
+      person_id: "14410"
+      covers: null
+      start: null
+      end: null
+    - character: "Tinman, Lion, The Wiz"
+      performer: "Victor Willis"
+      person_id: "pbp-victorwillis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -602,12 +716,32 @@ people:
       role: "Vocal Arrangements"
       name: "Charles H Coleman"
       person_id: "16392"
+    - department: "music"
+      role: "Composer"
+      name: "Charlie Smalls"
+      person_id: "17239"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charlie Smalls"
+      person_id: "17239"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Charles H Coleman"
+      person_id: "16392"
     - department: "writing"
       role: "source material (based on novel)"
       name: "L Frank Baum"
       person_id: "64339"
     - department: "writing"
       role: "bookwriter"
+      name: "William F Brown"
+      person_id: "110576"
+    - department: "writing"
+      role: "Book Writer"
       name: "William F Brown"
       person_id: "110576"
     - department: "direction"
@@ -682,6 +816,30 @@ people:
       role: "Make-Up Supervisor"
       name: "Stanley James"
       person_id: "100899"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard JC Miller"
+      person_id: "92848"
   producers:
     - role: "producer"
       name: "Ken Harper"
@@ -728,7 +886,7 @@ people:
       person_id: "112443"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Music Preparation Supervisor"
       name: "Mathilde Pincus"
       person_id: "76532"
@@ -792,6 +950,18 @@ people:
     - role: "Press Associate"
       name: "Patt Dale"
       person_id: "87326"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1366,14 +1536,33 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Addaperle | Butterfly McQueen | Understudy/Swing |
 | Addaperle | Jozella Reed | Understudy/Swing |
+| Addaperle, Evillene | Ruth Brisbane | Understudy/Swing |
+| Aunt Em | Wendy Edmead | Understudy/Swing |
+| Aunt Em | Deborah Burrell | Understudy/Swing |
 | Aunt Em | Dee Dee Bridgewater | Understudy/Swing |
 | Dorothy | Arnetia Walker | Understudy/Swing |
+| Dorothy | Renée Harris | Understudy/Swing |
+| Dorothy | Gayle Turner | Understudy/Swing |
+| Dorothy | Pat Estwick | Understudy/Swing |
 | Evillene | Tasha Thomas | Understudy/Swing |
+| Glinda | Phylicia Ayers Allen | Understudy/Swing |
 | Glinda | Phylicia Rashad | Understudy/Swing |
+| Glinda | Janyse M. Singleton | Understudy/Swing |
+| Lion, Lord High Underling | Michael Leslie | Understudy/Swing |
+| Scarecrow | Carl Weaver | Understudy/Swing |
+| Scarecrow | Alvin McDuffie | Understudy/Swing |
 | Scarecrow | Pi Douglass | Understudy/Swing |
 | Swing | Cynthia Ashby | Understudy/Swing |
 | Swing | Otis Sallid | Understudy/Swing |
+| The Wiz | Kwame Johnson | Understudy/Swing |
+| Tinman | Howard Porter | Understudy/Swing |
 | Tinman | Ralph Wilcox | Understudy/Swing |
+| Tinman, Lion, The Wiz | Victor Willis | Understudy/Swing |
+| Understudy/Swing | DeMarest Grey | Understudy/Swing |
+| Understudy/Swing | Dyane Harvey | Understudy/Swing |
+| Understudy/Swing | Al Peryman | Understudy/Swing |
+| Understudy/Swing | Carl Hardy | Understudy/Swing |
+| Understudy/Swing | Christina Kimball | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1421,9 +1610,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charlie Smalls |
+| Lyricist | Charlie Smalls |
 | Musical Director | Charles H Coleman, Thomas Pierson |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | Charles H Coleman |
+| Vocal arrangements by | Charles H Coleman |
 | composer (additional) | Luther Vandross |
 | dance music arranger | Timothy Graphenreed |
 | lyricist | Charlie Smalls |
@@ -1445,11 +1638,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Geoffrey Holder |
+| Costume Designer | Geoffrey Holder |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Supervisor | Stanley James |
+| Make-up Designer | Stanley James |
 | Scenic Design | Tom H John |
+| Scenic Designer | Tom H John |
 | Sound Design | Richard JC Miller |
+| Sound Designer | Richard JC Miller |
 | Wig Design | Stanley James |
+| Wig Designer | Stanley James |
 | costume designer | Geoffrey Holder |
 | lighting designer | Tharon Musser |
 | make-up designer | Stanley James |
@@ -1468,17 +1667,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant to Mr. Faison | John Parks |
 | Assistant to Mr. John | Jack Brown |
 | Assistant to Ms. Musser | Richard Winkler |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Bell |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk, Jose Véga |
 | General Press Representative | The Merlin Group, Ltd. |
 | Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Musical Coordinator | Earl Shendell |
 | Press Associate | Patt Dale |
-| Press Representative | Sandra Manley |
+| Press Representative | Sandra Manley, The Merlin Group, Ltd. |
 | Production Photographer | Martha Swope |
 | Production Stage Manager | Charles Blackwell, Robert D Currie, Thomas A Kelly |
 | Stage Manager | Bob Burland, Donald Christy, Henry Velez, Jerry Laws |
@@ -1579,5 +1779,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wiz](https://en.wikipedia.org/wiki/The_Wiz) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wiz-3716): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

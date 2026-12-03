@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "1st Deputy"
+      performer: "Edward Chappel"
+      person_id: "27759"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -509,6 +516,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Deputy | Edward Chapel |
+| 1st Deputy | Edward Chappel |
 | 2nd Deputy | Ralph Sassano |
 | 3d Deputy | Donald Green |
 | 3rd Deputy | Donald Irving Green |

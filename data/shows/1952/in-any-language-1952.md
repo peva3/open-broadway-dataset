@@ -224,6 +224,14 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Jule Styne"
@@ -265,6 +273,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Scenic Assistant to Mr. du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "Costume Assistant to Mr. du Bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,7 +444,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -446,7 +462,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Lee Papell |
 | Business Manager | Carl Fisher |
+| Costume Assistant to Mr. du Bois | Waldo Angelo |
 | Press Representative | Arthur Cantor, John L Toohey |
+| Scenic Assistant to Mr. du Bois | Mason Arvold |
 | Stage Manager | Robert E Griffith, Robert Griffith |
 | assistant stage manager | Lee Papell |
 | business manager | Carl Fisher |

@@ -240,7 +240,7 @@ people:
       name: "Dennis Parichy"
       person_id: "23065"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -463,7 +463,7 @@ No music credits recorded.
 | Costume Design | David Murin |
 | Costume Designer | David Murin |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Dennis Parichy |
 | Lighting Designer | Dennis Parichy |
 | Scenic Design | Steven Rubin |

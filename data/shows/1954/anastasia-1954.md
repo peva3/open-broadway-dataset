@@ -265,6 +265,12 @@ people:
     - role: "Associate Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Assistant to Mr. Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Mr. Edwards"
+      name: "Ruth Morley"
+      person_id: "97332"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -462,6 +468,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Carl Low, George Cotton |
+| Assistant to Mr. Edwards | Richard Burns, Ruth Morley |
 | Associate Press Representative | Bob Ullman, Merle Debuskey, Robert Ullman |
 | Business Manager | Edward Choate |
 | Company Manager | Albert H Rosen |

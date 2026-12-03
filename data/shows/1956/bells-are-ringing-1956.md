@@ -666,6 +666,12 @@ people:
       start: null
       end: null
     - character: "Ella Peterson"
+      performer: "Allyn Ann McLerie"
+      person_id: "3894"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella Peterson"
       performer: "June Ericson"
       person_id: "pbp-juneericson"
       covers: null
@@ -795,7 +801,7 @@ people:
       name: "Jule Styne"
       person_id: "60836"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
@@ -810,10 +816,6 @@ people:
       role: "Incidental music by"
       name: "John Morris"
       person_id: "58197"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Frank Nowicki"
-      person_id: "35813"
     - department: "writing"
       role: "Book Writer"
       name: "Betty Comden"
@@ -843,7 +845,7 @@ people:
       name: "Bob Fosse"
       person_id: "11992"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Robert Tucker"
       person_id: "94909"
     - department: "design"
@@ -866,6 +868,14 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "design"
       role: "Lighting Designer"
       name: "Peggy Clark"
@@ -956,6 +966,12 @@ people:
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1357,6 +1373,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Carol; Gwynne | Beryl Towbin | Understudy/Swing |
 | Dr. Kitchell | Frank Milton | Understudy/Swing |
 | Dr. Kitchell | Marc Leon | Understudy/Swing |
+| Ella Peterson | Allyn Ann McLerie | Understudy/Swing |
 | Ella Peterson | Lynne Stuart | Understudy/Swing |
 | Ella Peterson | Marge Redmond | Understudy/Swing |
 | Ella Peterson | Phyllis Newman | Understudy/Swing |
@@ -1426,14 +1443,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Frank Nowicki, I Frank Nowicki |
+| Assistant Conductor | I Frank Nowicki |
 | Composer | Jule Styne |
 | Incidental Music | John Morris |
 | Incidental music by | John Morris |
 | Lyricist | Adolph Green, Betty Comden |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | Vocal Arrangements and Direction | Buster Davis, Herbert Greene |
 | Vocal arrangements and direction by | Buster Davis, Herbert Greene |
 | assistant conductor | Frank Nowicki |
@@ -1447,7 +1464,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Robert Tucker |
+| Assistant Choreographed by | Robert Tucker |
 | Choreographer | Bob Fosse, Jerome Robbins |
 | Director | Jerome Robbins |
 | assistant to the director | Robert Tucker |
@@ -1458,9 +1475,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | costume designer | Raoul Pène+Du+Bois |
 | lighting designer | Peggy Clark |
 
@@ -1475,6 +1494,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Fred Smith, Paul Davis |
+| Assistant to Mr. Du Bois | Waldo Angelo, Willa Kim |
 | Casting | Ruth Frankenstein |
 | General Manager | Peter Davis |
 | General Press Representative | Nat Dorfman, Nat N Dorfman |

@@ -185,17 +185,9 @@ people:
       name: "Chapman Roberts"
       person_id: "15817"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Neil McArthur"
       person_id: "84145"
-    - department: "music"
-      role: "Composer"
-      name: "Louis Jordan"
-      person_id: "pbp-louisjordan"
-    - department: "music"
-      role: "Lyricist"
-      name: "Louis Jordan"
-      person_id: "pbp-louisjordan"
     - department: "writing"
       role: "playwright"
       name: "Clarke Peters"
@@ -236,6 +228,10 @@ people:
       role: "Assistant Choreographer"
       name: "Linda Haberman"
       person_id: "67755"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "David Cameron"
+      person_id: "21596"
     - department: "design"
       role: "lighting designer"
       name: "Andrew Bridge"
@@ -305,17 +301,17 @@ people:
       name: "Marie Renee Foucher"
       person_id: "73672"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Designer"
       name: "Tim Goodchild"
       person_id: "104946"
-    - department: "design"
-      role: "Lighting Designer"
-      name: "Andrew Bridge"
-      person_id: "4655"
     - department: "design"
       role: "Costume Designer"
       name: "Noel Howard"
       person_id: "85099"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
     - department: "design"
       role: "Sound Designer"
       name: "Tony Meola"
@@ -324,6 +320,22 @@ people:
       role: "Sound Designer"
       name: "Autograph"
       person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,12 +419,12 @@ people:
     - role: "Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Dance Captain"
+      name: "Roumel Reaux"
+      person_id: "96435"
   orchestra:
     - instrument: "drums"
       performer: "Brian Kirk"
@@ -461,6 +473,14 @@ people:
     - instrument: "Trumpet & Flugal Horn"
       performer: "Reggie Pittman"
       person_id: "91973"
+      chair: null
+    - instrument: "Flugal Horn"
+      performer: "Reggie Pittman"
+      person_id: "91973"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Mark Gross"
+      person_id: "74642"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -843,12 +863,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Gordon Twist, Joseph Joubert |
-| Composer | Louis Jordan |
-| Lyricist | Louis Jordan |
 | Music Orchestrator | Neil McArthur |
-| Music orchestrated by | Neil McArthur |
 | Musical Director | Reginald Royal |
 | Musical Supervisor | Chapman Roberts, Reginald Royal |
+| Orchestrator | Neil McArthur |
 | Vocal Arrangements | Chapman Roberts |
 | Vocal arrangements by | Chapman Roberts |
 | assistant musical director | Joseph Joubert |
@@ -860,6 +878,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Linda Haberman |
+| Associate Choreographed by | David Cameron |
 | Associate Choreographer | David Cameron |
 | Associate Director | Richard Jay Alexander |
 | Choreographer | Charles Augins |
@@ -873,15 +892,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Richard Schurkamp |
+| Associate Costume Design by | Richard Schurkamp |
 | Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Scenic Design | Paul Weimer |
+| Associate Scenic Design by | Paul Weimer |
 | Associate Sound Design | Marie Renee Foucher |
+| Associate Sound Design by | Marie Renee Foucher |
 | Costume Design | Noel Howard |
 | Costume Designer | Noel Howard |
+| Designer | Tim Goodchild |
 | Lighting Design | Andrew Bridge |
 | Lighting Designer | Andrew Bridge |
 | Scenic Design | Tim Goodchild |
-| Scenic Designer | Tim Goodchild |
 | Sound Design | Autograph, Tony Meola |
 | Sound Designer | Autograph, Tony Meola |
 | associate costume designer | Richard Schurkamp |
@@ -909,8 +932,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | Allan Williams |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Michael Sanfilippo |
+| Dance Captain | Roumel Reaux |
 | General Manager | Alan Wasser |
 | General Press Representative | The Publicity Office |
 | Production Assistant | Beverly Jenkins |
@@ -931,7 +955,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Luico Hopper |
+| Clarinet | Mark Gross |
 | Drums | Brian Kirk |
+| Flugal Horn | Reggie Pittman |
 | Piano | Reginald Royal |
 | Saxophone & Clarinet | Mark Gross |
 | Trombone | Gregory Charles Royal |

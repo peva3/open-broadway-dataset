@@ -174,9 +174,6 @@ people:
     - role: "Producer"
       name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
       person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
-    - role: "Associate Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
   crew:
     - role: "production assistant"
       name: "Daniel Koetting"
@@ -226,6 +223,15 @@ people:
     - role: "Press Representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "Assistant to Miss Aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "Personal Assistant to Mr. Loquasto"
+      name: "Fredda Slavin"
+      person_id: "36744"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,7 +370,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bernard Gersten |
 | Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -373,9 +378,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Aldredge | Hilary Rosenfeld |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
 | Company Manager | Patricia Carney |
 | General Manager | Robert Kamlot |
 | General Press Representative | Merle Debuskey |
+| Personal Assistant to Mr. Loquasto | Fredda Slavin |
 | Press Representative | Faith Geer |
 | Production Assistant | Daniel Koetting |
 | Production Stage Manager | Frank Bayer |

@@ -199,6 +199,34 @@ people:
       role: "Choreographic contributions"
       name: "Ronald Young"
       person_id: "95829"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Charles \"Honi\" Coles"
+      person_id: "pbp-charleshonicoles"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Tripp Hanson"
+      person_id: "106181"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Leslie J. Lockery"
+      person_id: "pbp-lesliejlockery"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Hal Shane"
+      person_id: "42936"
+    - department: "direction"
+      role: "Choreographic contributions by"
+      name: "Ron Young"
+      person_id: "ibdbp-ronyoung"
     - department: "design"
       role: "sound designer"
       name: "David Dansky"
@@ -260,11 +288,11 @@ people:
       name: "David Dansky"
       person_id: "21658"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Ann Waugh"
       person_id: "5457"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "John Brown"
       person_id: "56976"
   producers:
@@ -286,9 +314,6 @@ people:
     - role: "Associate Producer"
       name: "Phillip Oesterman"
       person_id: "89924"
-    - role: "Associate Producer"
-      name: "David Wolfe"
-      person_id: "22432"
   crew:
     - role: "company manager"
       name: "Alan R Markinson"
@@ -447,6 +472,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographic contributions | Alan Johnson, Ann Reinking, Charles "Honi" Coles, Hal Shane, Leslie J. Lockery, Ronald Young, Tripp Hanson |
+| Choreographic contributions by | Alan Johnson, Ann Reinking, Charles "Honi" Coles, Hal Shane, Leslie J. Lockery, Ron Young, Tripp Hanson |
 | Director | Jeff Calhoun |
 | director | Jeff Calhoun |
 
@@ -454,8 +480,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | John Brown |
-| Associate Scenic Design | Ann Waugh |
+| Assistant Scenic Design by | John Brown |
+| Associate Scenic Design by | Ann Waugh |
 | Costume Design | Willa Kim |
 | Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
@@ -474,7 +500,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | David Wolfe, Phillip Oesterman |
+| Associate Producer | Phillip Oesterman |
 | Producer | James M Nederlander, Pierre Cossette, William E Simon |
 | associate producer | David Wolfe |
 | producer | William E Simon |

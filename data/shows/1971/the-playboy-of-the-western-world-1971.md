@@ -185,6 +185,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "John Duffy"
+      person_id: "57323"
     - department: "writing"
       role: "playwright"
       name: "John Millington Synge"
@@ -221,6 +225,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -228,6 +244,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Frank Bayer"
@@ -398,7 +417,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | John Duffy |
 
 ## Direction and Choreography
 
@@ -412,8 +433,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Douglas W Schmidt |
+| Costume Designer | Douglas W Schmidt |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
 
@@ -421,7 +445,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -479,4 +503,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Playboy of the Western World](https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-playboy-of-the-western-world-3576): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

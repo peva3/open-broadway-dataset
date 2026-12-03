@@ -181,6 +181,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alan Manson"
+      person_id: "1875"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,6 +216,10 @@ people:
       role: "Director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jack Merigold"
+      person_id: "50499"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
@@ -224,6 +240,18 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "associate producer"
       name: "Caroline Swann"
@@ -240,6 +268,9 @@ people:
     - role: "Associate Producer"
       name: "Caroline Burke Swann"
       person_id: "14899"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "production stage manager"
       name: "David Kanter"
@@ -283,6 +314,12 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Production Assistant"
+      name: "Selma Tamber"
+      person_id: "99254"
+    - role: "Production Assistant to David Hays"
+      name: "Marshall Spiller"
+      person_id: "75001"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -481,6 +518,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Morris Strassberg | Understudy/Swing |
 | Understudy | Renee Haffner | Understudy/Swing |
 | Understudy | Sandra MacDonald | Understudy/Swing |
+| Understudy/Swing | Alan Manson | Understudy/Swing |
+| Understudy/Swing | Ben Hammer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -501,6 +540,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jack Merigold |
 | Director | Tyrone Guthrie |
 | assistant to the director | Jack Merigold |
 | director | Tyrone Guthrie |
@@ -510,8 +550,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Frank Thompson |
 | lighting designer | David Hays |
 
@@ -520,7 +563,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Caroline Burke Swann |
-| Producer | Arnold Saint Subber, Arthur Cantor |
+| Producer | Arnold Saint Subber, Arthur Cantor, Saint Subber |
 | associate producer | Caroline Swann |
 | producer | Subber |
 
@@ -531,6 +574,8 @@ No music credits recorded.
 | Company Manager | Ira Bernstein |
 | General Manager | Joseph Harris |
 | Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
+| Production Assistant | Selma Tamber |
+| Production Assistant to David Hays | Marshall Spiller |
 | Production Stage Manager | David Kanter |
 | Stage Manager | Paul Leaf |
 | company manager | Ira Bernstein |
@@ -593,5 +638,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tenth Man](https://en.wikipedia.org/wiki/The_Tenth_Man) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-tenth-man-2794): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

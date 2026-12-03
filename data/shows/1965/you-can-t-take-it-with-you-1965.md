@@ -406,6 +406,18 @@ people:
     - role: "Press Representative"
       name: "Anne Woll"
       person_id: "5946"
+    - role: "Assistant to Mr. Rabb"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - role: "Assistant to Mr. Tilton"
+      name: "Paula Salamone"
+      person_id: "88175"
+    - role: "Assistant to Miss Potts"
+      name: "Victor Leverett"
+      person_id: "ibdbp-victorleverett"
+    - role: "Assistant to Miss Potts"
+      name: "Ritchie Spencer"
+      person_id: "93558"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -622,6 +634,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant General Manager | Marilyn S Miller |
+| Assistant to Miss Potts | Ritchie Spencer, Victor Leverett |
+| Assistant to Mr. Rabb | Jack O'Brien |
+| Assistant to Mr. Tilton | Paula Salamone |
 | Dance Coach | Thomas Pazik |
 | General Manager | Norman Kean |
 | Press Representative | Anne Woll, Reginald Denenholz |

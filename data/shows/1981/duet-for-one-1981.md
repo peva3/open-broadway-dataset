@@ -71,6 +71,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Stephanie Abrahams"
+      performer: "Cristine Rose"
+      person_id: "ibdbp-cristinerose"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -223,12 +229,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,6 +330,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dr. Alfred Feldman | Ron Randell | Understudy/Swing |
 | Stephanie Abrahams | Christine Rose | Understudy/Swing |
+| Stephanie Abrahams | Cristine Rose | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -385,9 +386,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Cathy B Blaser |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

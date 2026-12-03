@@ -418,9 +418,6 @@ people:
     - role: "General Press Representative"
       name: "Joe Wolhandler Associates"
       person_id: "56554"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,7 +618,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Lynn Kressel |
 | Company Manager | Al Isaac, Al J Isaac |
 | General Manager | Jack Schlissel, Jay Kingwill |

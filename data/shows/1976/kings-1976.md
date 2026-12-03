@@ -111,7 +111,7 @@ people:
       name: "Norman Walker"
       person_id: "ibdbp-normanwalker"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Lynne Taylor"
       person_id: "pbp-lynnetaylor"
     - department: "design"
@@ -276,7 +276,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Lynne Taylor |
+| Assistant Choreographed by | Lynne Taylor |
 | Choreographer | Norman Walker |
 | Director | Emily Frankel |
 | director | Emily Frankel |

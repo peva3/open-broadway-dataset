@@ -283,6 +283,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Hawley"
       person_id: "110828"
+    - role: "Assistant to Mr. Bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
+    - role: "Assistant to Mr. Bay"
+      name: "Ellen Myers"
+      person_id: "29983"
+    - role: "Assistant to Miss Morley"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,6 +578,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Hawley |
+| Assistant to Miss Morley | Florence Klotz |
+| Assistant to Mr. Bay | Ellen Myers, Ralph Holmes |
 | Casting Consultant | Jane Broder |
 | Company Manager | Richard Seader |
 | General Press Representative | Arthur Cantor |

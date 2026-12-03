@@ -130,14 +130,26 @@ people:
       role: "Composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "music"
+      role: "Conductor"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "writing"
       role: "playwright"
       name: "Theodore Burt Sayre"
       person_id: "104123"
     - department: "writing"
-      role: "Book Writer"
-      name: "Marcel Prevost"
-      person_id: "pbp-marcelprevost"
+      role: "Libretto by"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Marco Praga"
+      person_id: "72209"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Domenico Oliva"
+      person_id: "ibdbp-domenicooliva"
     - department: "direction"
       role: "director (staging)"
       name: "José Ruben"
@@ -275,6 +287,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Giacomo Puccini |
+| Conductor | Laszlo Halasz |
 | Musical Director | Laszlo Halasz |
 | musical director | Laszlo Halasz |
 

@@ -51,7 +51,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Deirdre"
+      performer: "Karen Ludwig"
+      person_id: "61808"
+      covers: null
+      start: null
+      end: null
+    - character: "Henny"
+      performer: "Peg Murray"
+      person_id: "88454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -152,6 +164,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group"
       person_id: "103752"
+    - role: "General Manager"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -206,10 +221,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -271,7 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Deirdre | Karen Ludwig | Understudy/Swing |
+| Henny | Peg Murray | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -318,7 +334,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Entertainment Group |
 | Casting | Alixe Gordin |
-| General Manager | Max Allentuck |
+| General Manager | Emanuel Azenberg, Max Allentuck |
 | General Press Representative | Merle Debuskey |
 | Press | Leo Stern |
 | Press Representative | Leo Stern |
@@ -370,14 +386,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

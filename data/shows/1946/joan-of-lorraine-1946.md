@@ -210,6 +210,14 @@ people:
       role: "Writer"
       name: "Maxwell Anderson"
       person_id: "77521"
+    - department: "writing"
+      role: "The Playwrights' Company gratefully acknowledges the assistance in the direction given by"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - department: "writing"
+      role: "The Playwrights' Company gratefully acknowledges the assistance in the direction given by"
+      name: "Alan Anderson"
+      person_id: "1747"
     - department: "direction"
       role: "director"
       name: "Margo Jones"
@@ -287,6 +295,9 @@ people:
     - role: "Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Press Assistant"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -482,6 +493,7 @@ No music credits recorded.
 | Assistant Stage Manager | Gilmore Bush |
 | Business Manager | Victor Samrock |
 | Company Manager | William T Blair |
+| Press Assistant | Morton Gottlieb |
 | Press Representative | Walter Alford, William Fields |
 | Stage Manager | Alan Anderson |
 | assistant stage manager | Gilmore Bush |

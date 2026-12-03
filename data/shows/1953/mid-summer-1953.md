@@ -195,6 +195,9 @@ people:
     - role: "Press Representative"
       name: "Saul Richman"
       person_id: "98874"
+    - role: "Assistant to Mr. Bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -371,6 +374,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Douglas Conway |
+| Assistant to Mr. Bay | Ralph Holmes |
 | Press Representative | Saul Richman |
 | Stage Manager | Eddie Rissien |
 | assistant to mr. bay | Ralph Holmes |

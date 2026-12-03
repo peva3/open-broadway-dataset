@@ -149,6 +149,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tracy Samatha Lord"
+      performer: "Kate Warriner"
+      person_id: "62138"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -331,6 +337,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Tracy Samatha Lord | Dora Sayers | Understudy/Swing |
+| Tracy Samatha Lord | Kate Warriner | Understudy/Swing |
 
 ## Cast Replacements
 

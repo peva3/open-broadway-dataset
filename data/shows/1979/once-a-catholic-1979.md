@@ -327,12 +327,6 @@ people:
     - role: "Helen Hayes Theatre General Manager"
       name: "Richard Horner"
       person_id: "92828"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Representative"
       name: "Mark Goldstaub"
       person_id: "74639"
@@ -525,10 +519,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Linda Beckett |
 | Company Manager | Douglas C Baker |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Helen Hayes Theatre General Manager | Richard Horner |
 | Press Representative | Mark Goldstaub |

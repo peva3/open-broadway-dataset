@@ -1283,21 +1283,15 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Golde, Yente"
+      performer: "Helen Verbit"
+      person_id: "45668"
+      covers: null
+      start: null
+      end: null
     - character: "Understudy/Swing"
       performer: "David Lober"
       person_id: "22000"
-      covers: null
-      start: null
-      end: null
-    - character: "Grandma Tzeitel"
-      performer: "Lee Arthur"
-      person_id: "65552"
-      covers: null
-      start: null
-      end: null
-    - character: "Perchik"
-      performer: "John Bartholomew"
-      person_id: "pbp-johnbartholomew"
       covers: null
       start: null
       end: null
@@ -1313,27 +1307,9 @@ people:
       covers: null
       start: null
       end: null
-    - character: "The Fiddler"
-      performer: "Roger Briant"
-      person_id: "95358"
-      covers: null
-      start: null
-      end: null
     - character: "Chava"
       performer: "Felice Camargo"
       person_id: "pbp-felicecamargo"
-      covers: null
-      start: null
-      end: null
-    - character: "Mendel"
-      performer: "Peter DeNicola"
-      person_id: "89106"
-      covers: null
-      start: null
-      end: null
-    - character: "Tzeitel, Fruma-Sarah"
-      performer: "Gretchen Evans"
-      person_id: "pbp-gretchenevans"
       covers: null
       start: null
       end: null
@@ -1349,27 +1325,9 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Hodel"
-      performer: "Christine Jacobs"
-      person_id: "pbp-christinejacobs"
-      covers: null
-      start: null
-      end: null
-    - character: "Tevye, Lazar Wolf"
-      performer: "Jerry Jarrett"
-      person_id: "54951"
-      covers: null
-      start: null
-      end: null
     - character: "Shprintze, Bielke"
       performer: "Faye McDonald"
       person_id: "pbp-fayemcdonald"
-      covers: null
-      start: null
-      end: null
-    - character: "Motel"
-      performer: "James McDonald"
-      person_id: "51890"
       covers: null
       start: null
       end: null
@@ -1385,51 +1343,15 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Shandel"
-      performer: "Charlet Oberley"
-      person_id: "pbp-charletoberley"
-      covers: null
-      start: null
-      end: null
     - character: "The Fiddler"
       performer: "Larry Ross"
       person_id: "64789"
       covers: null
       start: null
       end: null
-    - character: "Rabbi, Avram"
-      performer: "Reuben Schafer"
-      person_id: "92293"
-      covers: null
-      start: null
-      end: null
-    - character: "Golde, Yente"
-      performer: "Laura Stuart"
-      person_id: "65023"
-      covers: null
-      start: null
-      end: null
-    - character: "Nachum"
-      performer: "Dan Tylor"
-      person_id: "20760"
-      covers: null
-      start: null
-      end: null
-    - character: "Golde, Yente"
-      performer: "Helen Verbit"
-      person_id: "45668"
-      covers: null
-      start: null
-      end: null
-    - character: "Shprintze, Bielke"
+    - character: "Shprintze, Bielke, Grandma Tzeitel"
       performer: "Phyllis Wallach"
       person_id: "90117"
-      covers: null
-      start: null
-      end: null
-    - character: "Fyedka"
-      performer: "Fred Weiss"
-      person_id: "pbp-fredweiss"
       covers: null
       start: null
       end: null
@@ -1439,9 +1361,81 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tevye"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Adrienne Barbeau"
+      person_id: "1209"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf, Tevye"
+      performer: "Joe Cusanelli"
+      person_id: "56282"
+      covers: null
+      start: null
+      end: null
     - character: "Tzeitel, Fruma-Sarah"
       performer: "Ann C Davies"
       person_id: "5210"
+      covers: null
+      start: null
+      end: null
+    - character: "Shprintze, Bielke, Fruma-Sarah"
+      performer: "Judith Doren"
+      person_id: "60684"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "Allan Gruet"
+      person_id: "3672"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel, Tzeitel"
+      performer: "Marta Heflin"
+      person_id: "75025"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Christine Jacobs"
+      person_id: "pbp-christinejacobs"
+      covers: null
+      start: null
+      end: null
+    - character: "Tevye, Lazar Wolf"
+      performer: "Jerry Jarrett"
+      person_id: "54951"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Dan Jasinsky"
+      person_id: "ibdbp-danjasinsky"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Elaine Kussack"
+      person_id: "28895"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Don Lawrence"
+      person_id: "24020"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Peggy Longo"
+      person_id: "pbp-peggylongo"
       covers: null
       start: null
       end: null
@@ -1457,9 +1451,87 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Grandma Tzeitel"
+      performer: "Jan Myers"
+      person_id: "pbp-janmyers"
+      covers: null
+      start: null
+      end: null
+    - character: "Shandel"
+      performer: "Charlet Oberley"
+      person_id: "pbp-charletoberley"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Samuel D. Ratcliffe"
+      person_id: "pbp-samueldratcliffe"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi, Avram"
+      performer: "Reuben Schafer"
+      person_id: "92293"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Marc Scott"
+      person_id: "72056"
+      covers: null
+      start: null
+      end: null
+    - character: "Fruma-Sarah"
+      performer: "Harriet Slaughter"
+      person_id: "43594"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Laura Stuart"
+      person_id: "65023"
+      covers: null
+      start: null
+      end: null
+    - character: "Nachum"
+      performer: "Dan Tylor"
+      person_id: "20760"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Lee Arthur"
+      person_id: "65552"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "John Bartholomew"
+      person_id: "pbp-johnbartholomew"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Roger Briant"
+      person_id: "95358"
+      covers: null
+      start: null
+      end: null
     - character: "Fyedka"
       performer: "Bill Bugh"
       person_id: "pbp-billbugh"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Peter DeNicola"
+      person_id: "89106"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel, Fruma-Sarah"
+      performer: "Gretchen Evans"
+      person_id: "pbp-gretchenevans"
       covers: null
       start: null
       end: null
@@ -1487,9 +1559,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Motel"
+      performer: "James McDonald"
+      person_id: "51890"
+      covers: null
+      start: null
+      end: null
     - character: "Shprintze, Bielke"
       performer: "Faye Menken"
       person_id: "pbp-fayemenken"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Fred Weiss"
+      person_id: "pbp-fredweiss"
       covers: null
       start: null
       end: null
@@ -1537,7 +1621,7 @@ people:
       name: "Sheldon Harnick"
       person_id: "99680"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -1577,13 +1661,21 @@ people:
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "direction"
+      role: "Assistant to the Director"
+      name: "Richard Altman"
+      person_id: "92467"
+    - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Tom Abbott"
       person_id: "105270"
     - department: "direction"
-      role: "Assistant to the Director"
-      name: "Richard Altman"
-      person_id: "92467"
+      role: "Casting Director"
+      name: "Jack Leigh"
+      person_id: "50413"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Shirley Rich"
+      person_id: "99948"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -1617,7 +1709,7 @@ people:
       name: "D Rusty Bonaccorso"
       person_id: "20367"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Settings by"
       name: "Boris Aronson"
       person_id: "12475"
     - department: "design"
@@ -1629,7 +1721,7 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
     - department: "design"
-      role: "Hair Designer"
+      role: "Hair Styles"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
   producers:
@@ -1739,6 +1831,24 @@ people:
     - role: "Dance Captain"
       name: "Steve Bohm"
       person_id: "101485"
+    - role: "Press Assistant"
+      name: "Earl Butler"
+      person_id: "ibdbp-earlbutler"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Anne Sullivan"
+      person_id: "ibdbp-annesullivan"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Connie Ross"
+      person_id: "19469"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Albert Wolsky"
+      person_id: "2293"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2376,26 +2486,36 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chava | Jennie Lou Blackton | Understudy/Swing |
 | Chava | Felice Camargo | Understudy/Swing |
 | Chava | Jill Harmon | Understudy/Swing |
+| Chava | Peggy Longo | Understudy/Swing |
 | Constable | Ross Gifford | Understudy/Swing |
+| Fruma-Sarah | Harriet Slaughter | Understudy/Swing |
 | Fruma-Sarah; Tzeitel | Irene Paris | Understudy/Swing |
+| Fyedka | Don Lawrence | Understudy/Swing |
 | Fyedka | Robert Berdeen | Understudy/Swing |
 | Fyedka | Bill Bugh | Understudy/Swing |
 | Fyedka | Fred Weiss | Understudy/Swing |
 | Fyedka | Robert Aberdeen | Understudy/Swing |
+| Fyedka | Samuel D. Ratcliffe | Understudy/Swing |
+| Golde, Yente | Elaine Kussack | Understudy/Swing |
 | Golde, Yente | Helen Verbit | Understudy/Swing |
 | Golde, Yente | Laura Stuart | Understudy/Swing |
 | Grandma Tzeitel | Sylvia Mann | Understudy/Swing |
 | Grandma Tzeitel | Lee Arthur | Understudy/Swing |
 | Grandma Tzeitel | Jane Bergère | Understudy/Swing |
+| Grandma Tzeitel | Jan Myers | Understudy/Swing |
+| Grandma Tzeitel, Tzeitel | Marta Heflin | Understudy/Swing |
 | Hodel | Tanny McDonald | Understudy/Swing |
+| Hodel | Adrienne Barbeau | Understudy/Swing |
 | Hodel | Sandra Kazan | Understudy/Swing |
 | Hodel | Christine Jacobs | Understudy/Swing |
 | Hodel | Victoria Wyndham | Understudy/Swing |
+| Lazar Wolf, Tevye | Joe Cusanelli | Understudy/Swing |
 | Lazar Wolf; Tevye | Paul Lipson | Understudy/Swing |
 | Mendel | Dan Jasin | Understudy/Swing |
 | Mendel | Danny Kasin | Understudy/Swing |
 | Mendel | Glen McClaskey | Understudy/Swing |
 | Mendel | Peter DeNicola | Understudy/Swing |
+| Mendel | Dan Jasinsky | Understudy/Swing |
 | Mordcha | Thom Koutsoukos | Understudy/Swing |
 | Mordcha | Tony Gardell | Understudy/Swing |
 | Motel | James McDonald | Understudy/Swing |
@@ -2403,17 +2523,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nachum | Dan Tylor | Understudy/Swing |
 | Nachum | John C Attle | Understudy/Swing |
 | Perchik | Ed Linderman | Understudy/Swing |
+| Perchik | Allan Gruet | Understudy/Swing |
 | Perchik | John Bartholomew | Understudy/Swing |
 | Rabbi, Avram | David Masters | Understudy/Swing |
 | Rabbi, Avram | Reuben Schafer | Understudy/Swing |
 | Shandel | Charlet Oberley | Understudy/Swing |
-| Shprintze, Bielke | Phyllis Wallach | Understudy/Swing |
 | Shprintze, Bielke | Faye McDonald | Understudy/Swing |
 | Shprintze, Bielke | Faye Menken | Understudy/Swing |
+| Shprintze, Bielke, Fruma-Sarah | Judith Doren | Understudy/Swing |
+| Shprintze, Bielke, Grandma Tzeitel | Phyllis Wallach | Understudy/Swing |
+| Tevye | Mitchell Jason | Understudy/Swing |
 | Tevye, Lazar Wolf | Harry Goz | Understudy/Swing |
 | Tevye, Lazar Wolf | Jerry Jarrett | Understudy/Swing |
 | The Fiddler | Carlos Gorbea | Understudy/Swing |
 | The Fiddler | Larry Ross | Understudy/Swing |
+| The Fiddler | Marc Scott | Understudy/Swing |
 | The Fiddler | Pat Matera | Understudy/Swing |
 | The Fiddler | Roger Briant | Understudy/Swing |
 | The Fiddler | Sammy Bayes | Understudy/Swing |
@@ -2476,8 +2600,8 @@ No guest appearances recorded.
 | Composer | Jerry Bock |
 | Lyricist | Sheldon Harnick |
 | Music Orchestrator | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Charles Jaffe, Milton Greene |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Milton Greene |
 | Vocal arrangements by | Milton Greene |
 | composer | Jerry Bock |
@@ -2491,6 +2615,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Director | Richard Altman |
 | Assistant. to the Choreographer | Tom Abbott |
+| Casting Director | Jack Leigh, Shirley Rich |
 | Choreographer | Jerome Robbins |
 | Director | Jerome Robbins |
 | assistant to the choreographer | Tom Abbott |
@@ -2504,11 +2629,11 @@ No guest appearances recorded.
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | D Rusty Bonaccorso |
-| Hair Designer | D Rusty Bonaccorso |
+| Hair Styles | D Rusty Bonaccorso |
 | Lighting Design | Jean Rosenthal |
 | Lighting Designer | Jean Rosenthal |
 | Scenic Design | Boris Aronson |
-| Scenic Designer | Boris Aronson |
+| Settings by | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -2526,12 +2651,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | David Wolf, Edward Preston, Robert D Currie, Steve Bohm |
+| Assistant to Miss Zipprodt | Albert Wolsky, Connie Ross |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Casting | Jack Leigh, Joanna Merlin, Shirley Rich |
 | Company Manager | Clarence Jacobson, Warren O'Hara |
 | Dance Captain | Kip Andrews, Sammy Bayes, Steve Bohm |
 | General Manager | Carl Fisher |
+| Press Assistant | Earl Butler |
 | Press Representative | Lewis Harmon, Sol Jacobson |
+| Production Assistant to Miss Rosenthal | Anne Sullivan |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Edmund Baylies, James Bronson, Jay B Jacobson, Paul Waigner |
 | advertising | Ingram Ash |

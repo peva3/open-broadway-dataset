@@ -127,6 +127,10 @@ people:
       role: "Staging"
       name: "Benn W Levy"
       person_id: "9463"
+    - department: "direction"
+      role: "Director"
+      name: "Benn W Levy"
+      person_id: "9463"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
@@ -254,6 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Benn W Levy |
 | Staging | Benn W Levy |
 | director (staging) | Benn W Levy |
 
@@ -313,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-devil-passes-11478): opening-night credits, orchestra and understudies.

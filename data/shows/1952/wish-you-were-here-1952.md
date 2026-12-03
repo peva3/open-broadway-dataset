@@ -502,15 +502,15 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Herman Fabricant, Lou Kandel, Schmutz"
-      performer: "Frank Aletter"
-      person_id: "35167"
-      covers: null
-      start: null
-      end: null
     - character: "Teddy Stern"
       performer: "Mardi Bayne"
       person_id: "72247"
+      covers: null
+      start: null
+      end: null
+    - character: "Herman Fabricant, Lou Kandel, Schmutz, Itchy Flexner"
+      performer: "Frank Aletter"
+      person_id: "35167"
       covers: null
       start: null
       end: null
@@ -644,13 +644,13 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Lighting Designer"
-      name: "Jo Mielziner"
-      person_id: "55771"
-    - department: "design"
       role: "Costume Designer"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "Joshua Logan"
@@ -737,6 +737,15 @@ people:
     - role: "Production Stage Manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Assistant to Mr. Rome"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Mr Mackintosh"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1141,7 +1150,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gussie | Gloria Van Deweel | Understudy/Swing |
 | Harry "Muscles" Green | Steve Wiland | Understudy/Swing |
 | Harry "Muscles" Green | Leo Kayeworth | Understudy/Swing |
-| Herman Fabricant, Lou Kandel, Schmutz | Frank Aletter | Understudy/Swing |
+| Herman Fabricant, Lou Kandel, Schmutz, Itchy Flexner | Frank Aletter | Understudy/Swing |
 | Itchy Flexner | Larry Blyden | Understudy/Swing |
 | Lenny | Wally Strauss | Understudy/Swing |
 | Lenny | Gus Giordano | Understudy/Swing |
@@ -1239,6 +1248,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joe Calvan |
+| Assistant to Mr Mackintosh | Florence Klotz |
+| Assistant to Mr. Mielziner | John Harvey |
+| Assistant to Mr. Rome | Margot Hopkins |
 | Casting | Marshall Jamison |
 | Company Manager | Carl Fisher |
 | General Manager | Herman Bernstein |

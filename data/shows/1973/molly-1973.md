@@ -293,6 +293,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Swing Dancer"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -336,6 +342,22 @@ people:
       role: "Vocal Arrangements"
       name: "Jerry Goldberg"
       person_id: "54933"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Livingston"
+      person_id: "54968"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leonard Adelson"
+      person_id: "pbp-leonardadelson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mack David"
+      person_id: "71183"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jerry Goldberg"
+      person_id: "54933"
     - department: "writing"
       role: "source material (based on characters)"
       name: "Gertrude Berg"
@@ -344,6 +366,14 @@ people:
       role: "bookwriter"
       name: "Louis Garfinkle"
       person_id: "69087"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Louis Garfinkle"
+      person_id: "69087"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leonard Adelson"
+      person_id: "pbp-leonardadelson"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -368,6 +398,10 @@ people:
       role: "Director"
       name: "Paul Aaron"
       person_id: "87410"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Jay Fox"
+      person_id: "53273"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -406,6 +440,26 @@ people:
       person_id: "37712"
     - department: "design"
       role: "Hair Design"
+      name: "Randy Coronato"
+      person_id: "91356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Designer"
       name: "Randy Coronato"
       person_id: "91356"
   producers:
@@ -503,6 +557,27 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Press Representative"
+      name: "Sara Altshul"
+      person_id: "pbp-saraaltshul"
+    - role: "Assistant to Mr. Aaron"
+      name: "Michael Zande"
+      person_id: "79309"
+    - role: "Production Assistant"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Coronato"
+      name: "Joe Blitz"
+      person_id: "56241"
+    - role: "Assistant to Miss Eck"
+      name: "Robert Hoppe"
+      person_id: "94260"
+    - role: "Assistant to Mr. Fisher"
+      name: "Maxine Glorsky Fouros"
+      person_id: "77483"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -642,6 +717,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sammy | Bob Heath | Understudy/Swing |
 | Stella Hazelcorn | Miriam Welch | Understudy/Swing |
 | Swing Dancer | Mimi B Wallace | Understudy/Swing |
+| Swing Dancer | Mimi Wallace | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -658,9 +734,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Woody Kessler |
+| Composer | Jerry Livingston |
+| Lyricist | Leonard Adelson, Mack David |
 | Musical Director | Jerry Goldberg |
 | Orchestrator | Eddie Sauter |
 | Vocal Arrangements | Jerry Goldberg |
+| Vocal arrangements by | Jerry Goldberg |
 | assistant conductor | Woody Kessler |
 | composer | Jerry Livingston |
 | dance music arranger | Arnold Gross |
@@ -672,6 +751,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Jay Fox |
 | Choreographer | Grover Dale |
 | Director | Alan Arkin, Paul Aaron |
 | assistant to the choreographer | Jay Fox |
@@ -683,10 +763,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Hair Design | Randy Coronato |
+| Hair Designer | Randy Coronato |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Marsha L Eck |
+| Scenic Designer | Marsha L Eck |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Carrie F Robbins |
 | hair designer | Randy Coronato |
 | lighting designer | Jules Fisher |
@@ -709,11 +794,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Gerald Teijelo |
+| Assistant to Miss Eck | Robert Hoppe |
+| Assistant to Mr. Aaron | Michael Zande |
+| Assistant to Mr. Coronato | Joe Blitz |
+| Assistant to Mr. Fisher | Maxine Glorsky Fouros |
 | Dance Captain | Don Bonnell |
 | General Manager | Paul B Berkowsky |
-| General Press Representative | Saul Richman |
+| General Press Representative | Sara Altshul, Saul Richman |
+| Production Assistant | Donald Oliver |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Jean Weigel |
 | advertising | Matthew Serino |
@@ -778,3 +868,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Molly (musical)](https://en.wikipedia.org/wiki/Molly_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/molly-3654): opening-night credits, orchestra and understudies.

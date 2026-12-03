@@ -146,9 +146,6 @@ people:
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
-    - role: "Producer"
-      name: "Linnit & Dunfee Ltd."
-      person_id: "ibdbp-linnitdunfeeltd"
   crew:
     - role: "stage manager"
       name: "Philippa Hastings"
@@ -315,7 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Linnit & Dunfee Ltd., Linnit &amp; Dunfee Ltd., Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
+| Producer | Linnit &amp; Dunfee Ltd., Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | John Krimsky |
 

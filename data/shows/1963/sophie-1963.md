@@ -477,17 +477,17 @@ people:
       name: "Steve Allen"
       person_id: "101464"
     - department: "music"
-      role: "Vocal arrangements by"
-      name: "Liza Redfield"
-      person_id: "68159"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Arthur Beck"
       person_id: "pbp-arthurbeck"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Liza Redfield"
+      person_id: "68159"
     - department: "writing"
       role: "bookwriter"
       name: "Phillip Pruneau"
@@ -557,7 +557,7 @@ people:
       name: "Robert Randolph"
       person_id: "94704"
     - department: "design"
-      role: "Hair Designer"
+      role: "Hair Styles by"
       name: "Colleen O'Connor"
       person_id: "19362"
   producers:
@@ -576,7 +576,7 @@ people:
     - role: "Producer"
       name: "Hal Grossman"
       person_id: "42893"
-    - role: "Assistant to the Producer"
+    - role: "Assistant to the Producers"
       name: "James Nygren"
       person_id: "51984"
   crew:
@@ -601,9 +601,21 @@ people:
     - role: "General Press Representative"
       name: "Marvin Kohn"
       person_id: "75471"
-    - role: "Production Stage Manager"
+    - role: "Production Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Music Contractor"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Mr. Saddler"
+      name: "Stuart Hodes"
+      person_id: "101836"
+    - role: "Assistant to Mr. Sydow"
+      name: "Paul Weidner"
+      person_id: "88080"
+    - role: "National Press Representative"
+      name: "Marvin Kohn"
+      person_id: "75471"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -767,8 +779,8 @@ No guest appearances recorded.
 | Lyricist | Steve Allen |
 | Music Arrangements | Arthur Beck, Sid Ramin |
 | Music Orchestrations | Arthur Beck, Sid Ramin |
-| Music orchestrated by | Arthur Beck, Sid Ramin |
 | Musical Director | Liza Redfield |
+| Orchestrator | Arthur Beck, Sid Ramin |
 | Vocal Arrangements | Liza Redfield |
 | Vocal arrangements by | Liza Redfield |
 | composer | Steve Allen |
@@ -792,7 +804,7 @@ No guest appearances recorded.
 | Costume Design | Fred Voelpel |
 | Costume Designer | Fred Voelpel |
 | Hair Design | Colleen O'Connor |
-| Hair Designer | Colleen O'Connor |
+| Hair Styles by | Colleen O'Connor |
 | Lighting Design | Robert Randolph |
 | Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
@@ -805,7 +817,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Producer | James Nygren |
+| Assistant to the Producers | James Nygren |
 | Producer | Hal Grossman, Len Bedsow |
 | assistant to the producer | James Nygren |
 | producer | Hal Grossman |
@@ -815,9 +827,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Saddler | Stuart Hodes |
+| Assistant to Mr. Sydow | Paul Weidner |
 | Company Manager | Boris Bernardi |
 | General Press Representative | Marvin Kohn |
-| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Music Contractor | Sol Gusikoff |
+| National Press Representative | Marvin Kohn |
+| Production Manager | Mortimer Halpern |
+| Production Stage Manager | Mortimer V Halpern |
 | Stage Manager | Julian Barry |
 | company manager | Boris Bernardi |
 | general press representative | Marvin Kohn |

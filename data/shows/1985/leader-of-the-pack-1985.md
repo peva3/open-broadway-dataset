@@ -310,6 +310,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Young Ellie Greenwich (1960s"
+      performer: "Pattie Darcy"
+      person_id: "87373"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -353,6 +359,22 @@ people:
       role: "Vocal Arrangements"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "music"
+      role: "Composer"
+      name: "Ellie Greenwich"
+      person_id: "30036"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ellie Greenwich"
+      person_id: "30036"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Opening dance sequence orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "bookwriter"
       name: "Melanie Mintz"
@@ -363,6 +385,10 @@ people:
       person_id: "55716"
     - department: "writing"
       role: "Additional Material"
+      name: "Jack Heifner"
+      person_id: "50324"
+    - department: "writing"
+      role: "Additional Material by"
       name: "Jack Heifner"
       person_id: "50324"
     - department: "direction"
@@ -381,6 +407,10 @@ people:
       role: "Choreographer"
       name: "Michael Peters"
       person_id: "79062"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Geneva Burke"
+      person_id: "38066"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -425,6 +455,26 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert De Mora"
+      person_id: "93968"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pamela Cooper"
+      person_id: "86623"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
@@ -450,6 +500,9 @@ people:
     - role: "Producer"
       name: "Richard M Kagan"
       person_id: "92938"
+    - role: "Producer"
+      name: "Roger H Hess"
+      person_id: "95391"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -547,7 +600,64 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
-  orchestra: []
+    - role: "Business Manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
+    - role: "Music Contractor"
+      name: "Artie Kaplan"
+      person_id: "ibdbp-artiekaplan"
+    - role: "Production Associate"
+      name: "Alan Palmer"
+      person_id: "1903"
+  orchestra:
+    - instrument: "Guitar"
+      performer: "Jimmy Vivino"
+      person_id: "55716"
+      chair: null
+    - instrument: "Guitar"
+      performer: "William Washer"
+      person_id: "ibdbp-williamwasher"
+      chair: null
+    - instrument: "Drums"
+      performer: "Leo Adamian"
+      person_id: "ibdbp-leoadamian"
+      chair: null
+    - instrument: "Piano"
+      performer: "Ed Alstrom"
+      person_id: "ibdbp-edalstrom"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dennis Espantman"
+      person_id: "ibdbp-dennisespantman"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gary Guzio"
+      person_id: "ibdbp-garyguzio"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jeff Venho"
+      person_id: "ibdbp-jeffvenho"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Artie Kaplan"
+      person_id: "ibdbp-artiekaplan"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Lenny Pickett"
+      person_id: "ibdbp-lennypickett"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Jerry Vivino"
+      person_id: "ibdbp-jerryvivino"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Frank Pagano"
+      person_id: "35831"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bob Smith"
+      person_id: "ibdbp-bobsmith"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Rick Negron"
@@ -638,7 +748,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -740,6 +849,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble | Lisa Grant | Understudy/Swing |
 | Gus Sharkey | Joey Sheck | Understudy/Swing |
 | Jeff Barry | Peter Neptune | Understudy/Swing |
+| Young Ellie Greenwich (1960s | Pattie Darcy | Understudy/Swing |
 | Young Ellie Greenwich (1960s) | Pattie Darcy Jones | Understudy/Swing |
 
 ## Cast Replacements
@@ -757,10 +867,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Daryl Waters |
+| Composer | Ellie Greenwich |
 | Conductor | Jimmy Vivino |
+| Lyricist | Ellie Greenwich |
 | Musical Director | Jimmy Vivino |
 | Opening Dance Sequence Orchestrated | Harold Wheeler |
+| Opening dance sequence orchestrated by | Harold Wheeler |
 | Vocal Arrangements | Marc Shaiman |
+| Vocal arrangements by | Marc Shaiman |
 | associate conductor | Daryl Waters |
 | composer/lyricist | Phil Spector |
 | conductor | Jimmy Vivino |
@@ -771,6 +885,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Geneva Burke |
 | Choreographer | Michael Peters |
 | Director | Michael Peters |
 | assistant to the director | Geneva Burke |
@@ -781,10 +896,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert De Mora |
+| Costume Designer | Robert De Mora |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Pamela Cooper |
+| Lighting Designer | Pamela Cooper |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Robert De Mora |
 | hair designer | Phyllis Della |
 | lighting designer | Pamela Cooper |
@@ -796,7 +916,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Clive Davis, Elizabeth I McCann, Francine LeFrak, John Hart Associates, Inc., Nelle Nugent, Richard M Kagan, Rodger Hess |
+| Producer | Clive Davis, Elizabeth I McCann, Francine LeFrak, John Hart Associates, Inc., Nelle Nugent, Richard M Kagan, Rodger Hess, Roger H Hess |
 | producer | Nelle Nugent |
 
 ## Stage Crew
@@ -806,13 +926,15 @@ No guest appearances recorded.
 | Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | Christopher Gregory |
 | Assistant to Mr. Peters | Karen Burke |
-| Business Manager | Daniel F Kearns |
+| Business Manager | Daniel F Kearns, Daniel Kearns |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Susan Gustafson |
 | Dance Captain | Keith McDaniel |
 | General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| Music Contractor | Artie Kaplan |
 | Musical Coordinator | Mel Rodnon |
+| Production Associate | Alan Palmer |
 | Production Coordinator | Mary T Nealon |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Kenneth Hanson |
@@ -833,7 +955,16 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Dennis Espantman |
+| Drums | Leo Adamian |
+| Guitar | Jimmy Vivino, William Washer |
+| Percussion | Frank Pagano |
+| Piano | Ed Alstrom |
+| Saxophone | Artie Kaplan, Jerry Vivino, Lenny Pickett |
+| Trombone | Bob Smith |
+| Trumpet | Gary Guzio, Jeff Venho |
 
 ## Other Credits
 
@@ -890,7 +1021,6 @@ After a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwi
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -898,5 +1028,6 @@ After a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwi
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leader of the Pack (musical)](https://en.wikipedia.org/wiki/Leader_of_the_Pack_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/leader-of-the-pack-4367): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

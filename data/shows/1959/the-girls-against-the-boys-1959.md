@@ -515,11 +515,11 @@ people:
       name: "John Morris"
       person_id: "58197"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "writing"
@@ -822,9 +822,9 @@ No guest appearances recorded.
 | Dance Music Arranged by | John Morris |
 | Dance Music Arrangements | John Morris |
 | Lyricist | Arnold B Horwitt |
-| Music orchestrated by | Robert Ginzler, Sid Ramin |
 | Musical Director | Irving Actman |
 | Orchestrations | Robert Ginzler, Sid Ramin |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | composer | Richard Lewine |
 | composer (additional music) | Albert Hague |
 | composer (additional) | Albert Hague |

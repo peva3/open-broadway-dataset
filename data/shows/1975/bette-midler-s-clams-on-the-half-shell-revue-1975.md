@@ -181,7 +181,7 @@ people:
       name: "Jimmie Haskell"
       person_id: "55615"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jimmie Haskell"
       person_id: "55615"
     - department: "writing"
@@ -214,6 +214,10 @@ people:
       person_id: "56380"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Andre De Shields"
+      person_id: "4528"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Andre De Shields"
       person_id: "4528"
     - department: "design"
@@ -264,6 +268,10 @@ people:
       role: "Lighting Designer"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "John Kasarda"
+      person_id: "57861"
     - department: "design"
       role: "Sound Designer"
       name: "Stan Miller"
@@ -433,8 +441,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Jimmie Haskell |
-| Music orchestrated by | Jimmie Haskell |
 | Musical Director | Donald York |
+| Orchestrator | Jimmie Haskell |
 | lyricist (additional) | Bette Midler |
 | musical director | Donald York |
 | orchestrator | Jimmie Haskell |
@@ -443,6 +451,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Andre De Shields |
 | Associate Choreographer | Andre De Shields |
 | Choreographer | Joe Layton |
 | Director | Joe Layton |
@@ -453,6 +462,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | John Kasarda |
+| Assistant Scenic Design by | John Kasarda |
 | Costume Design | Tony Walton |
 | Costume Designer | Tony Walton |
 | Lighting Design | Beverly Emmons |

@@ -735,10 +735,6 @@ people:
       name: "Irene Sharaff"
       person_id: "48549"
     - department: "design"
-      role: "Designer"
-      name: "Pauline Lawrence"
-      person_id: "ibdbp-paulinelawrence"
-    - department: "design"
       role: "Wig Designer"
       name: "A. Barris, Inc."
       person_id: "ibdbp-abarrisinc"
@@ -990,7 +986,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Irene Sharaff |
 | Costume Designer | Irene Sharaff, Varady |
-| Designer | Pauline Lawrence |
 | Lighting Design | Hassard Short |
 | Lighting Designer | Hassard Short |
 | Scenic Design | Albert R Johnson |

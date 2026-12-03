@@ -379,6 +379,9 @@ people:
     - role: "Business Manager"
       name: "Richard Highley"
       person_id: "92819"
+    - role: "Assistant to Mr. Bragdon"
+      name: "Emeline C Roche"
+      person_id: "30543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -547,6 +550,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Herbert Treitel, Jack Lescoulie |
+| Assistant to Mr. Bragdon | Emeline C Roche |
 | Business Manager | Richard Highley |
 | Stage Manager | Edwin Cushman |
 | assistant stage manager | Herbert Treitel |
@@ -596,3 +600,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/achilles-had-a-heel-12001): opening-night credits, orchestra and understudies.

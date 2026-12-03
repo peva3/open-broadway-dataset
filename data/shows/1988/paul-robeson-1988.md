@@ -58,7 +58,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Paul Robeson"
+      performer: "Herb Downer"
+      person_id: "46487"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -82,6 +88,10 @@ people:
       role: "Music Arrangements"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eva C Brooks"
+      person_id: "32580"
     - department: "writing"
       role: "playwright"
       name: "Philip Hayes Dean"
@@ -94,6 +104,10 @@ people:
       role: "Writer"
       name: "Philip Hayes Dean"
       person_id: "89740"
+    - department: "writing"
+      role: "Writer"
+      name: "Phillip Hayes Dean"
+      person_id: "89913"
     - department: "direction"
       role: "choreographer"
       name: "Dianne McIntyre"
@@ -128,6 +142,18 @@ people:
       person_id: "78942"
     - department: "design"
       role: "Lighting Design"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Massee"
+      person_id: "78942"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Massee"
+      person_id: "78942"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Shirley Prendergast"
       person_id: "99946"
   producers:
@@ -176,7 +202,7 @@ people:
       person_id: "87851"
     - role: "Company Manager"
       name: "Gail Bell"
-      person_id: "pbp-gailbell"
+      person_id: "ibdbp-gailbell"
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
@@ -236,10 +262,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -304,7 +328,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Paul Robeson | Herb Downer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -321,6 +347,7 @@ No guest appearances recorded.
 | Music Arrangements | Eva C Brooks |
 | Music Orchestrations | Eva C Brooks |
 | Musical Director | Ernie Scott |
+| Orchestrator | Eva C Brooks |
 | musical director | Ernie Scott |
 | orchestrator | Eva C Brooks |
 
@@ -338,8 +365,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Massee |
+| Costume Designer | Michael Massee |
 | Lighting Design | Shirley Prendergast |
+| Lighting Designer | Shirley Prendergast |
 | Scenic Design | Michael Massee |
+| Scenic Designer | Michael Massee |
 | costume designer | Michael Massee |
 | lighting designer | Shirley Prendergast |
 
@@ -415,17 +445,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
-
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paul Robeson](https://en.wikipedia.org/wiki/Paul_Robeson) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paul-robeson-4518): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

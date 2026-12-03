@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "American Girl"
+      performer: "Marguerite Lewis"
+      person_id: "72973"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,6 +234,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | American Girl | Marguerete Lewis |
+| American Girl | Marguerite Lewis |
 | American Girl | Penelope Sack |
 | Henrietta | Pauline Robinson |
 | Karen Michaels | Lorraine Clewes |

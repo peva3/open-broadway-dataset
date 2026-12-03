@@ -37,49 +37,49 @@ people:
       start: null
       end: null
       note: null
-    - character: "Duke Frederick living in banishment"
+    - character: "Duke Frederick (living in banishment)"
       performer: "Arnold Bankston III"
       person_id: "ibdbp-arnoldbankstoniii"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Oliver eldest son to Sir Rowland de Boys"
+    - character: "Oliver (eldest son to Sir Rowland de Boys)"
       performer: "Christian Baskous"
       person_id: "17805"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Amiens attending on the banished Duke"
+    - character: "Amiens (attending on the banished Duke)"
       performer: "Deborah Bremer"
       person_id: "ibdbp-deborahbremer"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Adam servant to Oliver"
+    - character: "Adam (servant to Oliver)"
       performer: "Rocky Carroll"
       person_id: "95247"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Rosalind daughter to the banished Duke"
+    - character: "Rosalind (daughter to the banished Duke)"
       performer: "Ivonne Coll"
       person_id: "49157"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Audrey a country wench"
+    - character: "Audrey (a country wench)"
       performer: "Bertila Damas"
       person_id: "ibdbp-bertiladamas"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Jaques attending on the banished Duke"
+    - character: "Jaques (attending on the banished Duke)"
       performer: "Keith David"
       person_id: "62974"
       billing: null
@@ -107,42 +107,42 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles wrestler to Frederick"
+    - character: "Charles (wrestler to Frederick)"
       performer: "Jordan Lund"
       person_id: "ibdbp-jordanlund"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Phoebe a shepherdess"
+    - character: "Phoebe (a shepherdess)"
       performer: "Judith Moreland"
       person_id: "ibdbp-judithmoreland"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Le Beau a courtier attending on Frederick"
+    - character: "Le Beau (a courtier attending on Frederick)"
       performer: "Rene Moreno"
       person_id: "ibdbp-renemoreno"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Touchstone a clown"
+    - character: "Touchstone (a clown)"
       performer: "James Puig"
       person_id: "52040"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Dennis servant to Oliver"
+    - character: "Dennis (servant to Oliver)"
       performer: "Mac Randall"
       person_id: "ibdbp-macrandall"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Orlando youngest son to Sir Rowland de Boys"
+    - character: "Orlando (youngest son to Sir Rowland de Boys)"
       performer: "Michael Rivera"
       person_id: "79113"
       billing: null
@@ -357,6 +357,9 @@ people:
     - role: "Casting"
       name: "James Mulkin"
       person_id: "pbp-jamesmulkin"
+    - role: "Fight Captain"
+      name: "Rocky Carroll"
+      person_id: "95247"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -438,25 +441,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adam servant to Oliver | Rocky Carroll |
-| Amiens attending on the banished Duke | Deborah Bremer |
-| Audrey a country wench | Bertila Damas |
+| Adam (servant to Oliver) | Rocky Carroll |
+| Amiens (attending on the banished Duke) | Deborah Bremer |
+| Audrey (a country wench) | Bertila Damas |
 | Celia | Regina Taylor |
+| Charles (wrestler to Frederick) | Jordan Lund |
 | Charles Manager | Mariye Inouye |
-| Charles wrestler to Frederick | Jordan Lund |
 | Court Entertainer | Jeffery Logan |
-| Dennis servant to Oliver | Mac Randall |
-| Duke Frederick living in banishment | Arnold Bankston III |
+| Dennis (servant to Oliver) | Mac Randall |
+| Duke Frederick (living in banishment) | Arnold Bankston III |
 | Father | René Rivera |
 | Forest Animal | Lloyd Davis Jr. |
-| Jaques attending on the banished Duke | Keith David |
-| Le Beau a courtier attending on Frederick | Rene Moreno |
-| Oliver eldest son to Sir Rowland de Boys | Christian Baskous |
-| Orlando youngest son to Sir Rowland de Boys | Michael Rivera |
-| Phoebe a shepherdess | Judith Moreland |
-| Rosalind daughter to the banished Duke | Ivonne Coll |
+| Jaques (attending on the banished Duke) | Keith David |
+| Le Beau (a courtier attending on Frederick) | Rene Moreno |
+| Oliver (eldest son to Sir Rowland de Boys) | Christian Baskous |
+| Orlando (youngest son to Sir Rowland de Boys) | Michael Rivera |
+| Phoebe (a shepherdess) | Judith Moreland |
+| Rosalind (daughter to the banished Duke) | Ivonne Coll |
 | Son | Ching Valdes Aran |
-| Touchstone a clown | James Puig |
+| Touchstone (a clown) | James Puig |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -530,6 +533,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Lloyd Davis Jr. |
 | Casting | James Mulkin, Rosemarie Tichler |
+| Fight Captain | Rocky Carroll |
 | General Manager | Bob MacDonald, Laurel Ann Wilson |
 | Production Stage Manager | Lisa Ledwich |
 

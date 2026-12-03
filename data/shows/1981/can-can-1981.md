@@ -526,17 +526,13 @@ people:
       name: "Stanley Lebowsky"
       person_id: "100910"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
       role: "Dance arrangments and new dance music by"
       name: "Donald York"
       person_id: "24412"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Nick Archer"
-      person_id: "84638"
     - department: "writing"
       role: "bookwriter"
       name: "Abe Burrows"
@@ -942,14 +938,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Nicholas Archer, Nick Archer |
+| Associate Conductor | Nicholas Archer |
 | Composer | Cole Porter |
 | Dance Arrangements and New Dance Music | Donald York |
 | Dance arrangments and new dance music by | Donald York |
 | Lyricist | Cole Porter |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Stanley Lebowsky |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Stanley Lebowsky |
 | Vocal arrangements by | Stanley Lebowsky |
 | associate conductor | Nick Archer |

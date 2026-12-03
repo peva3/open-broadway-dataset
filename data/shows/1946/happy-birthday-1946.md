@@ -358,6 +358,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Miss Ballard"
+      name: "Anna Johnston"
+      person_id: "5582"
+    - role: "Assistant to Miss Ballard"
+      name: "Frank Thompson"
+      person_id: "36014"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -590,6 +596,7 @@ No guest appearances recorded.
 | Assistant Casting | Ruth Bedford |
 | Assistant Press Representative | Abner D Klipstein |
 | Assistant Stage Manager | Philip Dakin |
+| Assistant to Miss Ballard | Anna Johnston, Frank Thompson |
 | Casting | John Fearnley |
 | Company Manager | Harry Essex |
 | General Manager | Morris Jacobs |

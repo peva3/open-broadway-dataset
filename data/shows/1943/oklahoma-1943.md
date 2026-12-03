@@ -1005,6 +1005,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Buster Burnell"
+      person_id: "13597"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jack Miller"
+      person_id: "50505"
+      covers: null
+      start: null
+      end: null
+    - character: "Curly, Will Parker"
+      performer: "Milton Watson"
+      person_id: "80158"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey"
+      performer: "Carolyn Adair"
+      person_id: "ibdbp-carolynadair"
+      covers: null
+      start: null
+      end: null
+    - character: "Ado Annie Carnes"
+      performer: "Vivienne Allen"
+      person_id: "pbp-vivienneallen"
+      covers: null
+      start: null
+      end: null
+    - character: "Ado Annie Carnes"
+      performer: "Pamela Britton"
+      person_id: "86615"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller"
+      performer: "Ellen Love"
+      person_id: "29961"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1044,10 +1098,30 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jacob Schwartzdorf"
+      person_id: "50901"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "source material (based on play)"
       name: "Lynn Riggs"
       person_id: "70467"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -1082,6 +1156,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
       name: "Miles White"
       person_id: "79944"
   producers:
@@ -1158,6 +1240,9 @@ people:
     - role: "Associate Press Representative"
       name: "June Greenwall"
       person_id: "61430"
+    - role: "Press Representative"
+      name: "Alfred Tamarin"
+      person_id: "ibdbp-alfredtamarin"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1722,6 +1807,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ado Annie Carnes | Pamela Britton | Understudy/Swing |
+| Ado Annie Carnes | Vivienne Allen | Understudy/Swing |
+| Aunt Eller | Ellen Love | Understudy/Swing |
+| Curly, Will Parker | Milton Watson | Understudy/Swing |
+| Laurey | Betty Jane Watson | Understudy/Swing |
+| Laurey | Carolyn Adair | Understudy/Swing |
 | Swing | Edmund Howland | Understudy/Swing |
 | Swing | Eric Kristen | Understudy/Swing |
 | Swing | Gary Fleming | Understudy/Swing |
@@ -1729,6 +1820,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Kenneth Buffett | Understudy/Swing |
 | Swing | Pat Meany | Understudy/Swing |
 | Swing | Ray Harrison | Understudy/Swing |
+| Understudy/Swing | Buster Burnell | Understudy/Swing |
+| Understudy/Swing | Jack Miller | Understudy/Swing |
+| Understudy/Swing | Kenneth LeRoy | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1822,8 +1916,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Conductor | Arthur Norris, Jay Blackton, Richard Baravelle |
+| Lyricist | Oscar Hammerstein II |
+| Musical Director | Jacob Schwartzdorf |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | composer | Richard Rodgers |
 | conductor | Arthur Norris |
 | lyricist | Oscar Hammerstein II |
@@ -1845,7 +1943,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
@@ -1866,7 +1966,7 @@ No guest appearances recorded.
 | Casting Assistant | Bettina Cerf |
 | Company Manager | Max A Meyer |
 | General Stage Manager | Reginald Hammerstein |
-| Press Representative | Alfred H Tamarin, Dick Weaver, Joseph Heidt |
+| Press Representative | Alfred H Tamarin, Alfred Tamarin, Dick Weaver, Joseph Heidt |
 | Production Manager | John Haggott |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Jerome Whyte, Ted Hammerstein |
@@ -1938,4 +2038,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-st-james-theatre-vault-0000004221): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oklahoma-1285): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

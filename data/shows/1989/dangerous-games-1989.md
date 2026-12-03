@@ -398,7 +398,7 @@ people:
       name: "Tina Paul"
       person_id: "105142"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Tina Paul"
       person_id: "105142"
     - department: "design"
@@ -450,15 +450,15 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "David Gotwald"
       person_id: "21784"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Trish Sarnataro"
       person_id: "ibdbp-trishsarnataro"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Randy Briggs"
       person_id: "ibdbp-randybriggs"
   producers:
@@ -565,9 +565,6 @@ people:
     - role: "Company Manager"
       name: "Beth Fremgen"
       person_id: "10300"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
     - role: "Press Representative"
       name: "Robert W Larkin"
       person_id: "94944"
@@ -829,7 +826,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Graciela Daniele, Tina Paul |
+| Choreographer | Graciela Daniele |
+| Co-Choreographed by | Tina Paul |
 | Co-Choreographer | Tina Paul |
 | Director | Graciela Daniele |
 | choreographer | Graciela Daniele |
@@ -839,9 +837,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Trish Sarnataro |
-| Assistant Lighting Design | Randy Briggs |
-| Assistant Scenic Design | David Gotwald |
+| Assistant Costume Design by | Trish Sarnataro |
+| Assistant Lighting Design by | Randy Briggs |
+| Assistant Scenic Design by | David Gotwald |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Lighting Design | Peggy Eisenhauer |
@@ -869,7 +867,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Casting | Brian Chavanne, Julie Mossberg |
 | Company Manager | Beth Fremgen, Beth Williams |
 | Dance Captain | John Mineo |

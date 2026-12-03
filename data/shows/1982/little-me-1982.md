@@ -441,13 +441,9 @@ people:
       name: "Cy Coleman"
       person_id: "20159"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Barry Gordon"
-      person_id: "8534"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -486,6 +482,10 @@ people:
       person_id: "89167"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Wisa D'Orso"
+      person_id: "112056"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Wisa D'Orso"
       person_id: "112056"
     - department: "direction"
@@ -545,7 +545,7 @@ people:
       name: "Tom Morse"
       person_id: "105525"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "John D Quaglia"
       person_id: "57215"
   producers:
@@ -655,15 +655,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Assistant Stage Manager"
-      name: "John Hillner"
-      person_id: "57727"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Reeds"
       performer: "Joel Kaye"
@@ -907,13 +898,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Barry Gordon |
 | Composer | Cy Coleman |
 | Conductor | Donald York |
 | Lyricist | Carolyn Leigh |
 | Music Orchestrations | Harold Wheeler |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Donald York |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | Cy Coleman |
 | Vocal arrangements by | Cy Coleman |
 | composer | Cy Coleman |
@@ -925,6 +915,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Wisa D'Orso |
 | Assistant Choreographer | Wisa D'Orso |
 | Assistant to the Director | Nancy Simon |
 | Choreographer | Peter Gennaro |
@@ -941,7 +932,7 @@ No guest appearances recorded.
 | Costume Design | Tony Walton |
 | Costume Designer | Tony Walton |
 | Hair and Wig Design | John D Quaglia |
-| Hair and Wig Design by | John D Quaglia |
+| Hair and Wig Designer | John D Quaglia |
 | Lighting Design | Beverly Emmons |
 | Lighting Designer | Beverly Emmons |
 | Scenic Design | Tony Walton |
@@ -966,13 +957,13 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd Assistant Stage Manager | John Hillner |
 | 2nd assistant stage manager | John Hillner |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
-| Assistant Stage Manager | John Hillner, Lani Sundsten |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Stage Manager | Lani Sundsten |
 | Casting | Marilyn Szatmary |
 | Company Manager | Bruce Birkenhead |
 | Dance Captain | Meredith Murray |
 | General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Music Contractor | John Miller |
 | Production Manager | Martin Herzer |
 | Stage Manager | Robert LoBianco |

@@ -85,6 +85,10 @@ people:
       role: "Sound Designer"
       name: "Duncan Edwards"
       person_id: "25927"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "John Clark"
@@ -135,9 +139,6 @@ people:
     - role: "Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +481,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Beverly Emmons |
+| Associate Lighting Design by | Beverly Emmons |
 | Lighting Design | Thomas R Skelton |
 | Lighting Designer | Thomas R Skelton |
 | Sound Design | Duncan Edwards |
@@ -499,7 +501,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Company Manager | Roy Gabay |
 | General Manager | Brent Peek, Elizabeth I McCann |
 | Press Representative | Springer Associates PR, Springer Associates, Inc. |

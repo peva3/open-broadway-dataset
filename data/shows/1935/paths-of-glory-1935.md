@@ -383,12 +383,20 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
     - department: "design"
       role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
   producers:
@@ -560,6 +568,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
@@ -568,6 +577,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Henry Dreyfuss |
+| Scenic Designer | Henry Dreyfuss |
 | scenic designer | Henry Dreyfuss |
 
 ## Producing and Management
@@ -627,3 +637,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paths of Glory](https://en.wikipedia.org/wiki/Paths_of_Glory) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paths-of-glory-11992): opening-night credits, orchestra and understudies.

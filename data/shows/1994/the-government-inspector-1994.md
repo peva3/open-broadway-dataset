@@ -478,10 +478,6 @@ people:
       role: "Managing Director"
       name: "Fred Walker"
       person_id: "36696"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Mark Vietor"
-      person_id: "74832"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -773,7 +769,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Marc Vietor, Mark Vietor |
+| Assistant Director | Marc Vietor |
 | Director | Michael Langham |
 | Managing Director | Fred Walker |
 | Technical Director | T Kevin Fisher |

@@ -169,9 +169,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
-    - role: "General Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Production Assistant"
+      name: "Jan Monkhouse"
+      person_id: "52418"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,8 +327,10 @@ No direction and choreography credits recorded.
 | Advertising | Ingram Ash |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
-| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Tsuji, Ted Goldsmith, Virginia Holden |
+| Production Assistant | Jan Monkhouse |
+| Production Associate | Hildy Parks |
 | Production Stage Manager | Jake Hamilton |
 | Production Supervisor | Jerry Adler |
 | Stage Manager | Paul Maloney |

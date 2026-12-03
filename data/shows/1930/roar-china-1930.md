@@ -320,6 +320,10 @@ people:
       role: "Director"
       name: "Herbert Biberman"
       person_id: "46530"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert J Biberman"
+      person_id: "46633"
   producers:
     - role: "producer"
       name: "Guild"
@@ -474,7 +478,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Herbert Biberman |
+| Director | Herbert Biberman, Herbert J Biberman |
 | director | Herbert J Biberman |
 
 ## Design
@@ -533,3 +537,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/roar-china-11246): opening-night credits, orchestra and understudies.

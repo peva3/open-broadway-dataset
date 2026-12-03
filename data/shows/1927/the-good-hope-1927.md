@@ -179,6 +179,9 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Civic Repertory Theatre, Inc."
+      person_id: "pbp-civicrepertorytheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -325,6 +328,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Civic Repertory Theatre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -379,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Good Hope (play)](https://en.wikipedia.org/wiki/The_Good_Hope_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-good-hope-7885): opening-night credits, orchestra and understudies.

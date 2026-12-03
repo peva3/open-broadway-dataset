@@ -264,6 +264,9 @@ people:
     - role: "Original Producer"
       name: "La+Mama Experimental+Theatre+Club"
       person_id: "64444"
+    - role: "Assistant to the Producers"
+      name: "Darrell Jonas"
+      person_id: "ibdbp-darrelljonas"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -303,7 +306,7 @@ people:
       person_id: "84924"
     - role: "Production Coordinator"
       name: "Ron Bunker"
-      person_id: "pbp-ronbunker"
+      person_id: "ibdbp-ronbunker"
     - role: "Production Coordinator"
       name: "Bob Skerry"
       person_id: "12152"
@@ -318,7 +321,7 @@ people:
       person_id: "pbp-marvinakraussassociates"
     - role: "Company Manager"
       name: "Gail Bell"
-      person_id: "pbp-gailbell"
+      person_id: "ibdbp-gailbell"
     - role: "General Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
@@ -571,6 +574,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Darrell Jonas |
 | Associate Producer | Charles Haid |
 | Original Producer | La+Mama Experimental+Theatre+Club |
 | Producer | Edgar Lansbury, Joseph Beruh, Stuart Duncan, The Shubert Organization |

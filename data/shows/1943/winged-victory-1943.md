@@ -2979,6 +2979,10 @@ people:
       name: "Sgt. David Rose"
       person_id: "ibdbp-sgtdavidrose"
     - department: "music"
+      role: "Assistant Musical Director"
+      name: "MSgt Norman Leyden"
+      person_id: "70886"
+    - department: "music"
       role: "Choral Director"
       name: "2nd Lt. Leonard de Paur"
       person_id: "ibdbp-2ndltleonarddepaur"
@@ -3063,7 +3067,7 @@ people:
       name: "Sgt. Abe Feder"
       person_id: "ibdbp-sgtabefeder"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "SSgt Ralph Alswang"
       person_id: "97719"
   producers:
@@ -3149,6 +3153,9 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Assistant Company Manager"
+      name: "Cpl. Paul Vroom"
+      person_id: "ibdbp-cplpaulvroom"
     - role: "Production Manager"
       name: "1st Lt. Irving P. Lazar"
       person_id: "ibdbp-1stltirvingplazar"
@@ -3703,7 +3710,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Musical Director | Norman Leyden |
+| Assistant Musical Director | MSgt Norman Leyden, Norman Leyden |
 | Choral Director | 2nd Lt. Leonard de Paur, Leonard De Paur |
 | Composer | Carmen Dragon, Franz Gruber, Joseph Mohr, Robert Crawford |
 | Conductor | David Rose, Sgt. David Rose |
@@ -3730,7 +3737,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Ralph Alswang, SSgt Ralph Alswang |
+| Assistant Lighting Design | Ralph Alswang |
+| Assistant Lighting Design by | SSgt Ralph Alswang |
 | Costume Design | Sgt. Howard Shoup |
 | Costume Designer | Sgt. Howard Shoup |
 | Lighting Design | Abe Feder |
@@ -3755,7 +3763,7 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Charles Atkin, Sgt. Charles Atkin |
 | 1st assistant stage manager | Charles Atkin |
-| Assistant Company Manager | Paul Vroom |
+| Assistant Company Manager | Cpl. Paul Vroom, Paul Vroom |
 | Assistant Stage Manager | Cpl. Emery Battis, Emery Battis, Gant Gaither, Herman Kantor, Pfc. Grant Gaither, Pvt. Alfred Ashley, Pvt. Alfred Moscowitz, Pvt. Herman Kantor, Pvt. Martin Mellon, Pvt. Russell Hinchliffe, Sgt. Irving Pincus |
 | Company Manager | Sgt. Sidney Goldman |
 | General Press Representative | Joseph Heidt, Pvt. Joseph Heidt |

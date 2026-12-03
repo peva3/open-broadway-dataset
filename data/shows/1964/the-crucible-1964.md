@@ -254,7 +254,10 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Robert Calhoun"
+      person_id: "pbp-robertcalhoun"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,7 +298,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -421,7 +423,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Robert Calhoun |
 
 ## Orchestra
 
@@ -456,7 +460,6 @@ Hale arrives at the …
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

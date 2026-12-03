@@ -367,6 +367,22 @@ people:
       role: "Music Arrangements"
       name: "Dan Kuramota"
       person_id: "20679"
+    - department: "music"
+      role: "Composer"
+      name: "Daniel Valdez"
+      person_id: "21085"
+    - department: "music"
+      role: "Composer"
+      name: "Lalo Guerrero"
+      person_id: "pbp-laloguerrero"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lalo Guerrero"
+      person_id: "pbp-laloguerrero"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Dan Kuramota"
+      person_id: "20679"
     - department: "writing"
       role: "playwright"
       name: "Luis Valdez"
@@ -403,6 +419,10 @@ people:
       role: "Technical Director"
       name: "Robert Routolo"
       person_id: "94759"
+    - department: "direction"
+      role: "Choreographic Sequences by"
+      name: "Patricia Birch"
+      person_id: "86926"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -443,6 +463,30 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Settings and Design Concept by"
+      name: "Thomas A Walsh"
+      person_id: "104330"
+    - department: "design"
+      role: "Scenic Design Concept by"
+      name: "Roberto Morales"
+      person_id: "pbp-robertomorales"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter J Hall"
+      person_id: "89242"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ron De Mann"
+      person_id: "95612"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -456,6 +500,9 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum"
+      person_id: "ibdbp-centertheatregroupmarktaperforum"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -697,6 +744,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Dan Kuramota |
+| Additional orchestrations by | Dan Kuramota |
+| Composer | Daniel Valdez, Lalo Guerrero |
+| Lyricist | Lalo Guerrero |
 | Music Arrangements | Dan Kuramota, Daniel Valdez |
 | composer | Daniel Valdez |
 | music arranger | Daniel Valdez |
@@ -708,6 +758,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Jack Bender |
 | Choreographic Sequences | Patricia Birch |
+| Choreographic Sequences by | Patricia Birch |
 | Director | Luis Valdez |
 | Technical Director | Robert Routolo |
 | assistant director | Jack Bender |
@@ -719,11 +770,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter J Hall |
+| Costume Designer | Peter J Hall |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ron De Mann |
 | Lighting Design | Dawn Chiang |
+| Lighting Designer | Dawn Chiang |
 | Scenic Design Concept | Roberto Morales |
+| Scenic Design Concept by | Roberto Morales |
 | Settings and Design Concept | Thomas A Walsh |
+| Settings and Design Concept by | Thomas A Walsh |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Peter J Hall |
 | hair designer | Ron De Mann |
 | lighting designer | Dawn Chiang |
@@ -733,7 +790,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Center Theatre Group, The Shubert Organization |
+| Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum, The Shubert Organization |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lou Adler |
 
@@ -812,5 +869,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/zoot-suit-3929): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

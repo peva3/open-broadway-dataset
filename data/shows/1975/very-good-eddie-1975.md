@@ -428,6 +428,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Music Contractor"
+      name: "Felix Giglio"
+      person_id: "33616"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -770,6 +773,7 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Helen L Nickerson |
 | General Press Representative | Max Eisen |
+| Music Contractor | Felix Giglio |
 | Press Representative | Warren Pincus |
 | Production Stage Manager | Don Judge |
 | Stage Manager | Mark Potter, Pat Trott |

@@ -362,9 +362,6 @@ people:
     - role: "Associate Producer"
       name: "Neil C Hartley"
       person_id: "84107"
-    - role: "Associate Producer"
-      name: "Neil Hartley"
-      person_id: "84128"
   crew:
     - role: "stage manager"
       name: "B Lester"
@@ -426,6 +423,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "House Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
     - role: "Company Manager"
       name: "Eugene Wolsk"
       person_id: "32479"
@@ -656,7 +656,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Neil C Hartley, Neil Hartley |
+| Associate Producer | Neil C Hartley |
 | Producer | David Merrick |
 | associate producer | Neil Hartley |
 | producer | David Merrick |
@@ -670,6 +670,7 @@ No guest appearances recorded.
 | Company Manager | Eugene V Wolsk, Eugene Wolsk |
 | General Manager | Jack Schlissel |
 | General Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| House Manager | Leon Spachner |
 | Press Representative | Mitchell Erickson |
 | Production Assistant | Jocelyn Tawse |
 | Production Stage Manager | Mitchell Erickson |

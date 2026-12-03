@@ -866,6 +866,10 @@ people:
       role: "Lighting Designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Settings Supervised by"
+      name: "Carl Kent"
+      person_id: "14318"
   producers:
     - role: "Producer"
       name: "Edwin Lester"
@@ -1248,6 +1252,7 @@ No guest appearances recorded.
 | Costume Designer | Robert Davison |
 | Lighting Design | Howard Bay |
 | Lighting Designer | Howard Bay |
+| Settings Supervised by | Carl Kent |
 | production designer | Lemuel Ayers |
 
 ## Producing and Management

@@ -470,7 +470,7 @@ people:
       name: "Sammy Cahn"
       person_id: "98270"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Fred Werner"
       person_id: "36710"
     - department: "writing"
@@ -572,9 +572,6 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "business manager"
       name: "Donald Loze"
@@ -890,8 +887,8 @@ No guest appearances recorded.
 | Composer | James Van+Heusen |
 | Lyricist | Sammy Cahn |
 | Music Orchestrations | Fred Werner |
-| Music orchestrated by | Fred Werner |
 | Musical Director | John Lesko |
+| Orchestrator | Fred Werner |
 | associate conductor | Fred Manzella |
 | composer | James Van+Heusen |
 | dance music arranger | Marvin Laird |
@@ -933,7 +930,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | producer | Ernest H Martin |
 
 ## Stage Crew

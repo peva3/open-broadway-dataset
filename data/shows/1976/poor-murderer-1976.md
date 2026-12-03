@@ -288,6 +288,10 @@ people:
       role: "Hair Designer"
       name: "Patrik Moreton"
       person_id: "87284"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
   producers:
     - role: "producer (in association with)"
       name: "Don Mark Enterprises"
@@ -383,6 +387,9 @@ people:
     - role: "General Press Representative"
       name: "John Springer Associates"
       person_id: "58589"
+    - role: "Production Assistant"
+      name: "Mitchell Weiss"
+      person_id: "81215"
   orchestra:
     - instrument: "musician"
       performer: "Stanley Wietrzychowski"
@@ -548,6 +555,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Hilary Rosenfeld |
+| Assistant Costume Design by | Hilary Rosenfeld |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
@@ -583,6 +591,7 @@ No guest appearances recorded.
 | General Press Representative | John Springer Associates |
 | Press | John Springer |
 | Press Representative | Louis Sica |
+| Production Assistant | Mitchell Weiss |
 | Production Associate | Dona D Vaughn |
 | Production Stage Manager | Frederic de Wilde, Frederick A. De Wilde |
 | Stage Manager | Harry Young |

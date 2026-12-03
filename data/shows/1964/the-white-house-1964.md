@@ -295,6 +295,9 @@ people:
     - role: "Henry Miller's Theatre General Manager"
       name: "George Banyai"
       person_id: "38339"
+    - role: "Assistant Company Manager"
+      name: "Ronald Lee"
+      person_id: "95779"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -451,7 +454,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
-| Assistant Company Manager | Ronald S Lee |
+| Assistant Company Manager | Ronald Lee, Ronald S Lee |
 | Company Manager | Richard Seader |
 | General Manager | George Banyai |
 | General Press Representative | Dorothy Ross |

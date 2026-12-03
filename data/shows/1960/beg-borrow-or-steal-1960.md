@@ -413,11 +413,11 @@ people:
       name: "Bud Freeman"
       person_id: "13376"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Peter Matz"
       person_id: "89326"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Hal Hidey"
       person_id: "pbp-halhidey"
     - department: "writing"
@@ -680,9 +680,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Leon Pober |
 | Lyricist | Bud Freeman |
-| Music orchestrated by | Hal Hidey, Peter Matz |
 | Musical Director | Hal Hidey |
 | Orchestrations | Hal Hidey, Peter Matz |
+| Orchestrator | Hal Hidey, Peter Matz |
 | composer | Leon Pober |
 | orchestrator | Peter Matz |
 

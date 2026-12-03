@@ -85,6 +85,14 @@ people:
       performer: "James Crawford"
       person_id: "ibdbp-jamescrawford"
       chair: null
+    - instrument: "Musician"
+      performer: "Edward Wilcox"
+      person_id: "ibdbp-edwardwilcox"
+      chair: null
+    - instrument: "Musician"
+      performer: "Aaron Bell"
+      person_id: "459"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -219,6 +227,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Drums | James Crawford |
+| Musician | Aaron Bell, Edward Wilcox |
 
 ## Other Credits
 

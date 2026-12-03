@@ -91,15 +91,15 @@ people:
     - role: "Press Representative"
       name: "Jim Baldassare"
       person_id: "55435"
+    - role: "Assistant Tour Manager"
+      name: "Alan Silfen"
+      person_id: "ibdbp-alansilfen"
     - role: "Production Manager"
       name: "Skip Rickert"
       person_id: "ibdbp-skiprickert"
     - role: "Press Representative"
       name: "Kevin Brockman"
       person_id: "ibdbp-kevinbrockman"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra:
     - instrument: "Bass"
       performer: "Cornelius Mims"
@@ -253,7 +253,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner |
+| Assistant Tour Manager | Alan Silfen |
 | Press Representative | David Gersten, Jim Baldassare, Kevin Brockman, Peter Cromarty |
 | Production Manager | Skip Rickert |
 

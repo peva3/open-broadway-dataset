@@ -395,21 +395,21 @@ people:
       name: "Benny Andersson"
       person_id: "pbp-bennyandersson"
     - department: "music"
+      role: "Composer"
+      name: "Björn Ulvaeus"
+      person_id: "pbp-bjornulvaeus"
+    - department: "music"
       role: "Lyricist"
       name: "Tim Rice"
       person_id: "104990"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Anders Eljas"
       person_id: "4502"
     - department: "music"
-      role: "Assistant Orchestrator"
+      role: "Assistant Music orchestrated by"
       name: "Steven Margoshes"
       person_id: "101686"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Nicholas Cerrato"
-      person_id: "84544"
     - department: "writing"
       role: "bookwriter"
       name: "Richard Nelson"
@@ -527,9 +527,21 @@ people:
       name: "Robin Wagner"
       person_id: "95189"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ron Kadri"
+      person_id: "pbp-ronkadri"
+    - department: "design"
       role: "Costume Designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Frank Krenz"
+      person_id: "35646"
     - department: "design"
       role: "Lighting Designer"
       name: "David Hersey"
@@ -539,15 +551,15 @@ people:
       name: "Andrew Bruce"
       person_id: "4658"
     - department: "design"
-      role: "Hair Designer"
-      name: "Schubert  DiNiro"
-      person_id: "98911"
+      role: "Associate Sound Design by"
+      name: "Tony Meola"
+      person_id: "105935"
     - department: "design"
-      role: "Make-up Designer"
-      name: "Schubert  DiNiro"
-      person_id: "98911"
+      role: "Assistant Sound Design by"
+      name: "Mark Menard"
+      person_id: "74729"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Gloria Rivera"
       person_id: "ibdbp-gloriarivera"
     - department: "design"
@@ -581,9 +593,6 @@ people:
     - role: "Producer"
       name: "Robert Fox Ltd"
       person_id: "94120"
-    - role: "Executive Producer"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -648,18 +657,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Tom Domenici"
+      person_id: "105359"
+    - role: "Music Contractor"
+      name: "Mel Rodnon Music Management, Inc."
+      person_id: "pbp-melrodnonmusicmanagementinc"
+    - role: "Music Preparation"
+      name: "Larry Abel"
+      person_id: "64632"
+    - role: "Music Preparation"
+      name: "John Knapp"
+      person_id: "57897"
   orchestra:
     - instrument: "clarinet, bass clarinet, flute"
       performer: "Charles Millard"
@@ -1190,15 +1199,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Orchestrator | Steven Margoshes |
-| Associate Conductor | Nicholas Cerrato |
-| Composer | Benny Andersson |
+| Assistant Music orchestrated by | Steven Margoshes |
+| Composer | Benny Andersson, Björn Ulvaeus |
 | Lyricist | Tim Rice |
 | Music Arrangements | Anders Eljas |
 | Music Orchestrations | Anders Eljas |
-| Music orchestrated by | Anders Eljas |
 | Musical Director | Paul Bogaev |
 | Musical Supervisor | Paul Bogaev |
+| Orchestrator | Anders Eljas |
 | composer | BjÃ¶rn Ulvaeus |
 | lyricist | Tim Rice |
 | musical director | Paul Bogaev |
@@ -1220,19 +1228,21 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer to Mr. Hersey | Jeffrey Whitsett, Ted Mather |
 | Assistant Designer to Mr. Wagner | David Peterson |
-| Assistant Hair Design | Gloria Rivera |
+| Assistant Hair Design by | Gloria Rivera |
 | Assistant Scenic Design | Charles E McCarry, Ron Kadri |
+| Assistant Scenic Design by | Charles E McCarry, Ron Kadri |
 | Assistant Sound Design | Mark Menard |
+| Assistant Sound Design by | Mark Menard |
 | Associate Costume Design | Frank Krenz |
+| Associate Costume Design by | Frank Krenz |
 | Associate Sound Design | Tony Meola |
+| Associate Sound Design by | Tony Meola |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Hair Design | Schubert &amp; DiNiro |
-| Hair Designer | Schubert  DiNiro |
 | Lighting Design | David Hersey |
 | Lighting Designer | David Hersey |
 | Make-Up Design | Schubert &amp; DiNiro |
-| Make-up Designer | Schubert  DiNiro |
 | Scenic Design | Robin Wagner |
 | Scenic Designer | Robin Wagner |
 | Sound Design | Andrew Bruce |
@@ -1252,7 +1262,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Executive Producer | Gatchell &amp; Neufeld, Ltd. |
 | Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
@@ -1261,12 +1271,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Tom Domenici |
+| Casting | Johnson Liff Associates |
 | Dance Captain | Karen Babcock |
 | Dialect Coach | Cindia Huppeler |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans, Bill Evans +Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans |
+| Music Contractor | Mel Rodnon Music Management, Inc. |
+| Music Preparation | John Knapp, Larry Abel |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jake Bell, Ruth E Rinklin, Zane Weiner |
 | Technical Supervisor | Theatrical Services, Inc. |

@@ -240,9 +240,6 @@ people:
     - role: "Associate Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
-    - role: "Associate Producer"
-      name: "Roy Somlyo"
-      person_id: "96634"
   crew:
     - role: "stage manager"
       name: "Gene Varrone"
@@ -418,7 +415,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Roy A Somlyo, Roy Somlyo |
+| Associate Producer | Roy A Somlyo |
 | Producer | Alexander H Cohen, Rocky A. Aoki |
 | associate producer | Roy Somlyo |
 | producer | Alexander H Cohen |

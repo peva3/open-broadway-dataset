@@ -291,6 +291,10 @@ people:
       role: "Sound Designer"
       name: "Ron Lorman"
       person_id: "95646"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Michael Chybowski"
+      person_id: "78536"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -371,9 +375,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Assistant Company Manager"
+      name: "Frier McCollister"
+      person_id: "ibdbp-friermccollister"
+    - role: "Production Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
   orchestra:
     - instrument: "Guitar"
       performer: "Sam Butler Jr."
@@ -592,6 +602,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Michael Chybowski |
 | Costume Design | Ghretta Hynd |
 | Costume Designer | Ghretta Hynd |
 | Lighting Design | Julie Archer |
@@ -619,11 +630,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Frier McCollister |
 | Assistant Stage Manager | Dwight R. B. Cook |
 | Company Manager | Douglas C Baker |
+| General Manager | Arthur Rubin |
 | General Press Representative | The Joshua Ellis Office |
 | Production Stage Manager | Peter Glazer |
+| Production Supervisor | Neil Mazzella |
 | Stage Manager | Susan Green |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

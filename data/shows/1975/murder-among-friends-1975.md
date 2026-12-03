@@ -259,9 +259,6 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "General Press Representative"
       name: "Betty Lee Hunt Associates, Inc."
       person_id: "pbp-bettyleehuntassociatesinc"
@@ -426,7 +423,7 @@ No music credits recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Andrew Bloch |
 | Company Manager | James Mennen |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Production Supervisor | Pat Tolson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

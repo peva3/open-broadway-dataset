@@ -686,10 +686,6 @@ people:
       role: "Lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Al Cavaliere"
-      person_id: "1549"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
@@ -858,6 +854,12 @@ people:
     - role: "Advertising"
       name: "SHOBIZADS"
       person_id: "pbp-shobizads"
+    - role: "Production Supervisor"
+      name: "Conwell Worthington II"
+      person_id: "19661"
+    - role: "Assistant to Mr. Leigh"
+      name: "Shelley Nadell"
+      person_id: "99717"
     - role: "Marketing"
       name: "SHOBIZADS"
       person_id: "pbp-shobizads"
@@ -1123,7 +1125,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Al Cavaliere |
 | Composer | Richard Rodgers |
 | Lyricist | Oscar Hammerstein II |
 | Musical Director | Richard Parrinello |
@@ -1176,6 +1177,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SHOBIZADS |
+| Assistant to Mr. Leigh | Shelley Nadell |
 | Casting | Mark Reiner |
 | Company Manager | Abbie M Strassler |
 | General Manager | Manny Kladitis |
@@ -1184,7 +1186,7 @@ No guest appearances recorded.
 | Musical Coordinator | Martin Grupp |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Kenneth L Peck |
-| Production Supervisor | Conwell S. Worthington II |
+| Production Supervisor | Conwell S. Worthington II, Conwell Worthington II |
 | Stage Manager | Charles Reif, John M Galo |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. leigh | Shelley Nadell |

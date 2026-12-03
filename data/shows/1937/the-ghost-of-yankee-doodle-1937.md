@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman"
+      performer: "Arthur Davison"
+      person_id: "6946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman"
+      performer: "George Goss"
+      person_id: "ibdbp-georgegoss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen"
+      performer: "Clementine Torell"
+      person_id: "ibdbp-clementinetorell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -188,6 +209,10 @@ people:
       person_id: "57187"
     - department: "direction"
       role: "Staging"
+      name: "John Cromwell"
+      person_id: "57187"
+    - department: "direction"
+      role: "Director"
       name: "John Cromwell"
       person_id: "57187"
     - department: "design"
@@ -209,6 +234,12 @@ people:
     - role: "production supervisor"
       name: "Lawrence Langner"
       person_id: "65337"
+    - role: "Stage Manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Assistant Stage Manager"
+      name: "Kendall Clark"
+      person_id: "63257"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,6 +330,7 @@ No pre-Broadway engagement recorded.
 | Doris Garrison | Kathleen Comegys |
 | Dr Miller | Howard A Roberts |
 | Dr. Miller | Howard Roberts |
+| Ellen | Clementine Torell |
 | James Madison Clevenger | Dudley Digges |
 | James Madison Clevenger | Dudley Digges |
 | Joan Garrison | Barbara Robbins |
@@ -308,6 +340,8 @@ No pre-Broadway engagement recorded.
 | Michael Garrison | Jack Kelly |
 | Ockleford | Don Costello |
 | Patience Garrison | Marilyn Erskine |
+| Policeman | Arthur Davison |
+| Policeman | George Goss |
 | Robert Garrison | Eliot Cabot |
 | Roger Garrison | John Drew Devereaux |
 | Sara Garrison | Ethel Barrymore |
@@ -336,6 +370,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cromwell |
 | Staging | John Cromwell |
 | director (staging) | John Cromwell |
 
@@ -357,6 +392,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kendall Clark |
+| Stage Manager | Edward McHugh |
 | production supervisor | Lawrence Langner |
 
 ## Orchestra
@@ -401,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-ghost-of-yankee-doodle-12319): opening-night credits, orchestra and understudies.

@@ -344,9 +344,33 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Assistant Company Manager"
+      name: "Louise Bendall"
+      person_id: "ibdbp-louisebendall"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant to Mr. Azenberg"
+      name: "Leslie Butler"
+      person_id: "66662"
+    - role: "Assistant to Mr. Nederlander"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Press Assistant"
+      name: "Leslie Anderson"
+      person_id: "66641"
+    - role: "Press Assistant"
+      name: "Jim Baldassare"
+      person_id: "55435"
     - role: "Advertising"
       name: "The Entertainment Group of J. Walter Thompson"
       person_id: "ibdbp-theentertainmentgroupofjwalterthompson"
+    - role: "Assistant to Ms. Somner"
+      name: "Joseph Bigelow"
+      person_id: "ibdbp-josephbigelow"
+    - role: "Assistant to Ms. Musser"
+      name: "Jo Mayer"
+      person_id: "55768"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,14 +562,20 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Entertainment Group of J. W. Thompson, The Entertainment Group of J. Walter Thompson |
+| Assistant Company Manager | Louise Bendall |
 | Assistant Stage Manager | Dianne Trulock |
+| Assistant to Mr. Azenberg | Leslie Butler |
+| Assistant to Mr. Nederlander | Stewart F Lane |
+| Assistant to Ms. Musser | Jo Mayer |
+| Assistant to Ms. Somner | Joseph Bigelow |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Max Allentuck |
 | General Manager | Jose Véga |
+| Press Assistant | Jim Baldassare, Leslie Anderson |
 | Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
 | casting | Barry Moss |

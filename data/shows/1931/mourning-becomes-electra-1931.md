@@ -181,6 +181,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Weiser"
+      person_id: "77434"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
@@ -228,7 +232,13 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Ferdinand Hast"
+      person_id: "33666"
+    - role: "Assistant Stage Manager"
+      name: "Grant Gordon"
+      person_id: "41811"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,7 +281,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -359,7 +368,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Max Weiser |
 
 ## Direction and Choreography
 
@@ -388,7 +399,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Grant Gordon |
+| Stage Manager | Ferdinand Hast |
 
 ## Orchestra
 
@@ -436,7 +450,6 @@ The night after Ezra's funeral, Brant's clipper ship …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -346,6 +346,14 @@ people:
       role: "lyricist"
       name: "Dorothy Fields"
       person_id: "25071"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "writing"
       role: "conceiver"
       name: "Lew Leslie"
@@ -519,6 +527,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy McHugh |
+| Lyricist | Dorothy Fields |
 | lyricist | Dorothy Fields |
 
 ## Direction and Choreography
@@ -587,3 +597,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blackbirds of 1928](https://en.wikipedia.org/wiki/Blackbirds_of_1928) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackbirds-of-1928-10390): opening-night credits, orchestra and understudies.

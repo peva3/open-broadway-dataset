@@ -242,6 +242,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Musical Interludes and Choreography Developed by"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair designer"
       name: "Paul Huntley"
@@ -290,6 +298,34 @@ people:
       role: "Make-Up Design"
       name: "Randy Houston Mercer"
       person_id: "91372"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jeremy Grody"
+      person_id: "54728"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,6 +333,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -352,6 +391,12 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Casting"
+      name: "Pat McCorkle, C.S.A."
+      person_id: "ibdbp-patmccorklecsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -586,7 +631,9 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Scott Ellis |
 | Fight Director | David S Leong |
+| Founding Director | Gene Feist |
 | Musical Interludes and Choreography | Susan Stroman |
+| Musical Interludes and Choreography Developed by | Susan Stroman |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Director of Planning and Development | Julia C Levy |
@@ -600,12 +647,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Design by | Jeremy Grody |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | William Ivey Long |
 | hair designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -617,7 +671,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -625,10 +679,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
-| Casting | Pat McCorkle |
+| Casting | Pat McCorkle, Pat McCorkle, C.S.A. |
 | Company Manager | Denys Baker |
 | Dialect Coach | Deborah Hecht |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Lori M Doyle |
 | Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
@@ -705,5 +759,6 @@ A sexy drifter shakes up a Kansas town, particularly its female inhabitants, inc
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/picnic-criterion-center-stage-right-vault-0000003823): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/picnic-4603): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -373,6 +373,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Marie"
+      performer: "Josie Intropidi"
+      person_id: "ibdbp-josieintropidi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -533,6 +540,7 @@ No pre-Broadway engagement recorded.
 | Frau Wolfram | Edith Andree |
 | Lillian Bunn | Joan Engel |
 | Madame Marie | Josie Intropodi |
+| Madame Marie | Josie Intropidi |
 | Miss Leland | Mary Howes |
 | Mr. Howard | Frank Conroy |
 | Mr. Strassberg | Edward Emerson |

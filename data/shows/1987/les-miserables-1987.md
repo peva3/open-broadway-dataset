@@ -2723,6 +2723,10 @@ people:
       name: "Robert Billig"
       person_id: "93771"
     - department: "music"
+      role: "Composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
       role: "Lyricist"
       name: "Herbert Kretzmer"
       person_id: "46650"
@@ -2750,6 +2754,14 @@ people:
       role: "Additional Material"
       name: "James Fenton"
       person_id: "51507"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alain Boublil"
+      person_id: "1729"
     - department: "direction"
       role: "resident director"
       name: "Jason Moore"
@@ -2883,19 +2895,19 @@ people:
       name: "Autograph"
       person_id: "pbp-autograph"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Richard Schurkamp"
       person_id: "93127"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sarah Lambert"
       person_id: "pbp-sarahlambert"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Abe Jacob"
       person_id: "562"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Keith Gonzales"
       person_id: "62978"
   producers:
@@ -2998,7 +3010,7 @@ people:
       person_id: "58990"
     - role: "Casting Associate"
       name: "Andrew M. Zerman"
-      person_id: "pbp-andrewmzerman"
+      person_id: "ibdbp-andrewmzerman"
     - role: "Casting Assistant"
       name: "The TRC Company"
       person_id: "pbp-thetrccompany"
@@ -3086,18 +3098,24 @@ people:
     - role: "Promotions"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
+    - role: "Associate Company Manager"
+      name: "Beth Riedmann"
+      person_id: "10337"
     - role: "Stage Manager"
       name: "Fredric Hanson"
       person_id: "37121"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
     - role: "Advertising and Logo Design by"
       name: "Dewynters, Limited"
       person_id: "pbp-dewynterslimited"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Photographer"
+      name: "Michael Le Poer Trench"
+      person_id: "pbp-michaellepoertrench"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -3338,6 +3356,10 @@ people:
     - instrument: "Violin"
       performer: "Sasha Vselensky"
       person_id: "98857"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Louann Montesi"
+      person_id: "pbp-louannmontesi"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -10030,6 +10052,7 @@ No guest appearances recorded.
 | Assistant Conductor | Beth Williams, Lawrence Yurman, Sariva Goetz |
 | Associate Conductor | Dan Riddle, Jim Laev, Matthew Sklar, Rob Meffe |
 | Associate Musical Director | Jeffrey Silverman |
+| Composer | Claude Michel Schönberg |
 | Conductor | Constantine Kitsopoulos, Dale Rieling, Jason Howland, Robert Billig |
 | Lyricist | Herbert Kretzmer |
 | Musical Director | Robert Billig |
@@ -10058,13 +10081,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Richard Schurkamp |
+| Assistant Costume Design by | Richard Schurkamp |
 | Assistant Costume Designer | Noel Howard, Richard Schurkamp |
-| Assistant Lighting Design | Sarah Lambert |
+| Assistant Lighting Design by | Sarah Lambert |
 | Assistant Lighting Designer | Ted Mather |
-| Associate Scenic Design | Keith Gonzales |
+| Associate Scenic Design by | Keith Gonzales |
 | Associate Scenic Designer | Keith Gonzales |
-| Associate Sound Design | Abe Jacob |
+| Associate Sound Design by | Abe Jacob |
 | Associate Sound Designer | Abe Jacob, Mark Menard |
 | Costume Design | Andreane Neofitou |
 | Costume Designer | Andreane Neofitou |
@@ -10101,11 +10124,12 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Advertising and Logo Design | Dewynters, Limited |
 | Advertising and Logo Design by | Dewynters, Limited |
 | Assistant Company Manager | Beth Riedmann |
 | Assistant to the General Manager | Thom Mitchell |
+| Associate Company Manager | Beth Riedmann |
 | Associate General Manager | Allan Williams, Barbara Seinfeld |
 | Casting | Johnson Liff Associates |
 | Casting Assistant | The TRC Company |
@@ -10114,10 +10138,12 @@ No guest appearances recorded.
 | Dance Captain | David Benoit, Joanna Glushak, Randy Glass |
 | General Manager | Alan Wasser |
 | General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Fred Nathan Company, Inc., The Publicity Office |
+| Music Contractor | Mel Rodnon |
 | Music Preparation | Chelsea Music Services, Inc., Mathilde Pincus, Victor Jaroway |
 | Press Assistant | Dennis Crowley |
 | Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
 | Press Representative | Michael S Borowski |
+| Production Photographer | Michael Le Poer Trench |
 | Production Stage Manager | Gregg N Kirsopp, Marybeth Abel, Sam Stickler |
 | Promotions | HHC Marketing, The Walton Group |
 | Stage Manager | Brent Peterson, Fred Hanson, Fredric Hanson, Jim Athens, Mitchell Lemsky |
@@ -10147,6 +10173,7 @@ No guest appearances recorded.
 | Bass Trombone | John Rojack |
 | Cello | Batia Lieberman, Clay C Ruede, David W Moore |
 | Clarinet and Alto Saxophone | Mitchell Weiss |
+| Concert Master | Louann Montesi |
 | Concertmaster | Louann Montesi |
 | Drums | Bill Lanham, Michael Hinton |
 | Flute and Piccolo | Jacqueline Giat, Joseph Piscitelli |

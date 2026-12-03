@@ -371,7 +371,7 @@ people:
   producers:
     - role: "Co-Producer"
       name: "Ted Chapin"
-      person_id: "pbp-tedchapin"
+      person_id: "ibdbp-tedchapin"
     - role: "Producer"
       name: "Tom Kirdahy"
       person_id: "pbp-tomkirdahy"

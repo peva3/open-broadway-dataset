@@ -281,6 +281,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -295,6 +299,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Billy Livingston"
       person_id: "11564"
   producers:
@@ -488,6 +500,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -496,7 +509,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston |
+| Costume Designer | Billy Livingston |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Billy Livingston |
 | scenic designer | Frederick Fox |
 
@@ -565,3 +580,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Naked Genius](https://en.wikipedia.org/wiki/The_Naked_Genius) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-naked-genius-1346): opening-night credits, orchestra and understudies.

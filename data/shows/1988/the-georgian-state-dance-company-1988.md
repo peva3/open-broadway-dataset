@@ -494,6 +494,9 @@ people:
     - role: "New York Press Representative"
       name: "Cromarty and Company"
       person_id: "20059"
+    - role: "Costume Supervisor"
+      name: "Emzari Gabeliya"
+      person_id: "31002"
   orchestra:
     - instrument: "musician"
       performer: "Bakhsho Yagutov"
@@ -728,6 +731,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Company Manager | Mark Napoletano |
+| Costume Supervisor | Emzari Gabeliya |
 | New York Press Representative | Cromarty and Company |
 | Production Stage Manager | Roger Franklin |
 | assistant company manager | Mark Napoletano |

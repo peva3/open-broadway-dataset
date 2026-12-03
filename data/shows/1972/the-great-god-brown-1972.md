@@ -281,7 +281,7 @@ people:
       person_id: "20925"
     - role: "Production Stage Manager"
       name: "Anne Sullivan"
-      person_id: "pbp-annesullivan"
+      person_id: "ibdbp-annesullivan"
     - role: "Press Representative"
       name: "Dan Langan"
       person_id: "20680"

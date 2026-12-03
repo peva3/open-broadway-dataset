@@ -331,9 +331,6 @@ people:
     - role: "Press"
       name: "William Fields"
       person_id: "110608"
-    - role: "Press Representative"
-      name: "William Fields"
-      person_id: "110608"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,7 +525,6 @@ No music credits recorded.
 | Business Manager | Victor Samrock |
 | Company Manager | Lawrence Farrell |
 | Press | William Fields |
-| Press Representative | William Fields |
 | Stage Manager | Charva Chester |
 
 ## Orchestra
@@ -577,5 +573,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [There Shall Be No Night](https://en.wikipedia.org/wiki/There_Shall_Be_No_Night) (CC BY-SA).
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/there-shall-be-no-night-1012): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/there-shall-be-no-night-1002): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

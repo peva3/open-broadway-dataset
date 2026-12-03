@@ -225,7 +225,7 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
     - role: "Producer"
-      name: "Warner Theatre Productions, Inc./Claire Nichtern"
+      name: "Warner Theatre Productions, Inc. / Claire Nichtern"
       person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
     - role: "advertising"
@@ -288,6 +288,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Raymond Kluga"
+      person_id: "91745"
+    - role: "Assistant to Ms. Fisher"
+      name: "Sam Fleming"
+      person_id: "98081"
   orchestra:
     - instrument: "banjo"
       performer: "Marc Horowitz"
@@ -561,7 +567,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Mary Lea Johnson, Robert Lussier, Sam Crothers, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc./Claire Nichtern |
+| Producer | Mary Lea Johnson, Robert Lussier, Sam Crothers, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc. / Claire Nichtern |
 | producer | Robert Lussier |
 
 ## Stage Crew
@@ -569,6 +575,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson |
+| Assistant to Mr. Mitchell | Raymond Kluga |
+| Assistant to Ms. Fisher | Sam Fleming |
 | Company Manager | Thomas Shovestull |
 | Dialect Coach | Katherine Lenel |
 | General Manager | Belbrook Management |

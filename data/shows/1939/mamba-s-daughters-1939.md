@@ -365,7 +365,10 @@ people:
     - role: "Producer"
       name: "Guthrie McClintic"
       person_id: "42299"
-  crew: []
+  crew:
+    - role: "Assistant to Mr. Watkins"
+      name: "Rita Hassan"
+      person_id: "93483"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,7 +411,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -546,7 +548,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant to Mr. Watkins | Rita Hassan |
 
 ## Orchestra
 
@@ -580,7 +584,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -245,11 +245,11 @@ people:
       name: "Luis Stazo"
       person_id: "70145"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "José Libertella"
       person_id: "pbp-joselibertella"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luis Stazo"
       person_id: "70145"
     - department: "direction"
@@ -401,9 +401,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
-    - role: "General Manager"
-      name: "Norman Rothstein & Associates, Inc."
-      person_id: "ibdbp-normanrothsteinassociatesinc"
+    - role: "Technical Supervisor"
+      name: "Val Medina"
+      person_id: "106534"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -447,6 +447,10 @@ people:
     - instrument: "The Sexteto Mayor - Bass"
       performer: "Osvaldo Aulicino"
       person_id: "86296"
+      chair: null
+    - instrument: "Musician - Bandoneón"
+      performer: "Tomás Giannini"
+      person_id: "pbp-tomasgiannini"
       chair: null
     - instrument: "Musician - Keyboards, Synthesizer"
       performer: "Juan Zunini"
@@ -642,8 +646,8 @@ No guest appearances recorded.
 | --- | --- |
 | Music Arrangements | José Libertella, Luis Stazo |
 | Music Orchestrations | José Libertella, Luis Stazo |
-| Music orchestrated by | José Libertella, Luis Stazo |
 | Musical Director | José Libertella, Luis Stazo |
+| Orchestrator | José Libertella, Luis Stazo |
 | musical director | Luis Stazo |
 
 ## Direction and Choreography
@@ -688,11 +692,12 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Company Manager | Julie Crosby |
 | Dance Captain | Alicia Cruzado |
-| General Manager | Norman Rothstein & Associates, Inc., Norman Rothstein &amp; Associates, Inc. |
+| General Manager | Norman Rothstein &amp; Associates, Inc. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Coordinator | Percy Gibson |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| Technical Supervisor | Val Medina |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |
 | dance captain | Alicia Cruzado |
@@ -709,6 +714,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Osvaldo Aulicino |
 | Keyboard | Juan Zunini |
+| Musician - Bandoneón | Tomás Giannini |
 | Musician - Keyboards, Synthesizer | Juan Zunini |
 | Musician - Percussion | Jorge Orlando |
 | Percussion | Jorge Orlando |

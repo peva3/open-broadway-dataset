@@ -270,6 +270,12 @@ people:
     - role: "Stage Manager"
       name: "Larry Buchanan"
       person_id: "64658"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Miss Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -429,6 +435,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Business Manager | Milton Baron |
 | General Manager | Alexander H Cohen |
 | Press Representative | George Ross |

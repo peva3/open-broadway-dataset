@@ -487,13 +487,21 @@ people:
       name: "Fred Werner"
       person_id: "36710"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Irwin Kostal"
-      person_id: "48834"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "music"
       role: "Vocal arrangements by"
       name: "Fred Werner"
       person_id: "36710"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "choreographer"
       name: "Joe Layton"
@@ -511,7 +519,7 @@ people:
       name: "Joe Layton"
       person_id: "56380"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Buddy Schwab"
       person_id: "13440"
     - department: "design"
@@ -786,7 +794,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music orchestrated by | Irwin Kostal |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Musical Director | Peter Matz |
 | Orchestrator | Irwin Kostal |
 | Vocal Arrangements | Fred Werner |
@@ -800,7 +809,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Buddy Schwab |
+| Assistant Choreographed by | Buddy Schwab |
 | Choreographer | Joe Layton |
 | Director | Noel Coward |
 | choreographer | Joe Layton |

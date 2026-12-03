@@ -554,7 +554,7 @@ people:
       person_id: "20711"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Additional Sound Design"
@@ -1961,7 +1961,7 @@ No guest appearances recorded.
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Projection Programmer | Paul Vershbow |
 | Scenic Design | Riccardo Hernandez |
 | Scenic Designer | Riccardo Hernandez |

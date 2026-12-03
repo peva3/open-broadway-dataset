@@ -293,6 +293,10 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Hugh Hardy"
+      person_id: "47673"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -618,6 +622,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Hugh Hardy |
+| Assistant Scenic Design by | Hugh Hardy |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Anna Hill Johnstone |
 | Costume Designer | Anna Hill Johnstone |

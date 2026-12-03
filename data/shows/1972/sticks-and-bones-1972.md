@@ -248,9 +248,6 @@ people:
     - role: "Producer"
       name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
       person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
-    - role: "Associate Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "David Eidenberg"
@@ -312,6 +309,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -634,7 +634,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bernard Gersten |
 | Producer | The Joseph Papp Public Theater / New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | The New York Shakespeare Festival Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
@@ -646,6 +645,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Tom Gardner |
+| Assistant to Mr. Loquasto | Marjorie Kellogg |
 | Casting | Vincent Gugleotti Jr. |
 | Company Manager | Michael Brandman |
 | General Manager | Emanuel Azenberg, Eugene V Wolsk, Eugene Wolsk |

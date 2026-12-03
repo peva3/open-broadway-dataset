@@ -169,6 +169,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Daughter"
+      performer: "Alma Cuervo"
+      person_id: "3922"
+      covers: null
+      start: null
+      end: null
+    - character: "Daughter"
+      performer: "Lynn Lobban"
+      person_id: "70449"
+      covers: null
+      start: null
+      end: null
+    - character: "Daughter"
+      performer: "Rosemary McNamara"
+      person_id: "96293"
+      covers: null
+      start: null
+      end: null
+    - character: "Daughter"
+      performer: "Jennifer Parsons"
+      person_id: "54581"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,10 +220,34 @@ people:
       role: "Music Orchestrations"
       name: "Michael Fauss"
       person_id: "78652"
+    - department: "music"
+      role: "Composer"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Barbara Damashek"
+      person_id: "8191"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Fauss"
+      person_id: "78652"
     - department: "writing"
       role: "bookwriter"
       name: "Molly Newman"
       person_id: "81553"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Molly Newman"
+      person_id: "81553"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barbara Damashek"
+      person_id: "8191"
     - department: "direction"
       role: "assistant director"
       name: "Charles Otte"
@@ -234,6 +282,18 @@ people:
       person_id: "29706"
     - department: "design"
       role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ursula Belden"
+      person_id: "106458"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elizabeth Palmer"
+      person_id: "29706"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Allen Lee Hughes"
       person_id: "3786"
   producers:
@@ -510,6 +570,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Daughter | Catherine Way | Understudy/Swing |
+| Daughter | Alma Cuervo | Understudy/Swing |
+| Daughter | Jennifer Parsons | Understudy/Swing |
+| Daughter | Lynn Lobban | Understudy/Swing |
+| Daughter | Rosemary McNamara | Understudy/Swing |
 | Daughter; Sarah | Eda Seasongood | Understudy/Swing |
 
 ## Cast Replacements
@@ -524,8 +588,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Barbara Damashek |
+| Lyricist | Barbara Damashek |
 | Music Orchestrations | Barbara Damashek, Michael Fauss |
 | Musical Director | Barbara Damashek, Michael Fauss |
+| Orchestrator | Barbara Damashek, Michael Fauss |
 | lyricist | Barbara Damashek |
 | orchestrator | Michael Fauss |
 
@@ -542,8 +609,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elizabeth Palmer |
+| Costume Designer | Elizabeth Palmer |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Ursula Belden |
+| Scenic Designer | Ursula Belden |
 | costume designer | Elizabeth Palmer |
 | lighting designer | Allen Lee Hughes |
 | scenic designer | Ursula Belden |
@@ -632,4 +702,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Quilters (musical)](https://en.wikipedia.org/wiki/Quilters_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/quilters-4344): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

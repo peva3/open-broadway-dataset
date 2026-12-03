@@ -404,6 +404,10 @@ people:
       role: "Costume Designer"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Forrest Thayer"
+      person_id: "34450"
   producers:
     - role: "associate producer"
       name: "Bea Lawrence"
@@ -463,6 +467,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,6 +657,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Forrest Thayer |
+| Assistant Costume Design by | Forrest Thayer |
 | Costume Design | Lester Polakov |
 | Costume Designer | Lester Polakov |
 | Scenic Design | Paul Sherriff |
@@ -676,6 +684,7 @@ No music credits recorded.
 | Business Manager | Edward Choate |
 | General Press Representative | Barry Hyams |
 | Press Representative | Lorella Val Mery |
+| Production Associate | Virginia Bolen |
 | Stage Manager | Paul Morrison |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Paton Price |

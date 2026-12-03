@@ -423,6 +423,10 @@ people:
       role: "Director"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Associate Stage Director"
+      name: "Allen Delano"
+      person_id: "3755"
     - department: "design"
       role: "scenic designer"
       name: "Kate Drain Lawson"
@@ -439,7 +443,19 @@ people:
     - role: "Producer"
       name: "Howard Lindsay"
       person_id: "47471"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Stage Manager"
+      name: "José Ferrer"
+      person_id: "60417"
+    - role: "Assistant Stage Manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Press Representative"
+      name: "David Wallace"
+      person_id: "22396"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,7 +498,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -606,6 +621,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Stage Director | Allen Delano |
 | Director | Damon Runyon, Howard Lindsay |
 | Staging | Damon Runyon, Howard Lindsay |
 | director (staging) | Damon Runyon |
@@ -626,7 +642,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Walter Wagner |
+| General Manager | JH Del Bondio |
+| Press Representative | David Wallace |
+| Stage Manager | José Ferrer |
 
 ## Orchestra
 
@@ -658,7 +679,6 @@ Marco's henchmen distribute the dead bodies in various places in the area as a g
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

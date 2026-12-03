@@ -518,11 +518,11 @@ people:
       name: "Adolph Green"
       person_id: "1121"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Leonard Bernstein"
       person_id: "66345"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
     - department: "writing"
@@ -555,6 +555,10 @@ people:
       person_id: "95623"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Michael Shawn"
+      person_id: "79168"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Michael Shawn"
       person_id: "79168"
     - department: "design"
@@ -738,15 +742,27 @@ people:
     - role: "Production Stage Manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Assistant to Mr. Schlossberg"
+      name: "Howard Feuer"
+      person_id: "47405"
     - role: "General Press Representative"
       name: "Betty Lee Hunt Associates, Inc."
       person_id: "pbp-bettyleehuntassociatesinc"
     - role: "Press Assistant"
       name: "Maria Pucci"
       person_id: "73141"
+    - role: "Assistant to Mr. Field"
+      name: "Marcia Hewitt"
+      person_id: "72156"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Trittipo"
+      name: "John Braden"
+      person_id: "56950"
+    - role: "Assistant to Miss Musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -971,8 +987,8 @@ No guest appearances recorded.
 | Conductor | Milton Rosenstock |
 | Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Hershy Kay, Leonard Bernstein |
-| Music orchestrated by | Hershy Kay, Leonard Bernstein |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Hershy Kay, Leonard Bernstein |
 | conductor | Milton Rosenstock |
 | orchestrator | Hershy Kay |
 
@@ -980,6 +996,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Michael Shawn |
 | Assistant Choreographer | Michael Shawn |
 | Choreographer | Ron Field |
 | Director | Ron Field |
@@ -1022,6 +1039,10 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | Nancy Van+Rijn |
 | Assistant Stage Manager | Martin Di Martino |
+| Assistant to Miss Musser | Spencer Mosse |
+| Assistant to Mr. Field | Marcia Hewitt |
+| Assistant to Mr. Schlossberg | Howard Feuer |
+| Assistant to Mr. Trittipo | John Braden |
 | Associate Press Representative | Henry Luhrman |
 | General Manager | George Thorn, Leonard A Mulhern |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |

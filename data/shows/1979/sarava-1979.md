@@ -408,7 +408,7 @@ people:
       name: "David Friedman"
       person_id: "21746"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Daniel Troob"
       person_id: "21081"
     - department: "writing"
@@ -570,6 +570,9 @@ people:
     - role: "Advertising"
       name: "Bill Hofstetter"
       person_id: "11158"
+    - role: "Musical Coordinator"
+      name: "Marty Grupp"
+      person_id: "75413"
     - role: "Advertising"
       name: "William Hofstetter, Inc."
       person_id: "ibdbp-williamhofstetterinc"
@@ -755,8 +758,8 @@ No guest appearances recorded.
 | Composer | Mitch Leigh |
 | Lyricist | N Richard Nash |
 | Music Orchestrations | Danny Troob |
-| Music orchestrated by | Daniel Troob |
 | Musical Director | David Friedman |
+| Orchestrator | Daniel Troob |
 | Vocal Arrangements | David Friedman |
 | Vocal arrangements by | David Friedman |
 | assistant conductor | Peter Larson |
@@ -813,7 +816,7 @@ No guest appearances recorded.
 | Casting | Mary Jo Slater |
 | Dance Captain | Frank Cruz |
 | General Manager | GRQ Productions, Ltd., Manny Kladitis |
-| Musical Coordinator | Martin Grupp |
+| Musical Coordinator | Martin Grupp, Marty Grupp |
 | Press Representative | MJ Boyer |
 | Production Manager | Nicholas Russiyan |
 | Stage Manager | Douglas F Goodman |

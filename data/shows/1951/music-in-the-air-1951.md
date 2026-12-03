@@ -506,6 +506,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "James Hammerstein"
       person_id: "51616"
+    - role: "Assistant to Mr. Ayers"
+      name: "Forrest Thayer"
+      person_id: "34450"
+    - role: "Assistant to Mr. Ayers"
+      name: "Eleanor Goldsmith"
+      person_id: "29056"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -739,6 +745,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Hammerstein, John M King |
+| Assistant to Mr. Ayers | Eleanor Goldsmith, Forrest Thayer |
 | Company Manager | Rube Bernstein |
 | General Stage Manager | Paul Shiers |
 | Press Representative | John L Toohey, Michel Mok |

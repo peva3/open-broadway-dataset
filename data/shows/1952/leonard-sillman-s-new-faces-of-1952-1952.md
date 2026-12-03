@@ -439,9 +439,17 @@ people:
       name: "Thomas Becher"
       person_id: "104357"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Costume Designer"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "assistant to the producer"
       name: "J M Stern"
@@ -507,9 +515,6 @@ people:
     - role: "Stage Manager"
       name: "Morty Halpern"
       person_id: "81961"
-    - role: "National Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -712,8 +717,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois, Thomas Becher |
-| Costume Designer | Thomas Becher |
+| Costume Designer | Raoul Pène+Du+Bois, Thomas Becher |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -731,7 +737,7 @@ No guest appearances recorded.
 | Assistant to Mr. Becher | Jocelyn |
 | Assistant to Mr. du Bois | Mason Arvold |
 | General Manager | Elias Goldin |
-| National Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| National Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Arthur Barkow |
 | Production Supervisor | Leonard Sillman |
 | Stage Manager | Mortimer V Halpern, Morty Halpern |

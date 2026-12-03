@@ -102,6 +102,10 @@ people:
       role: "Writer"
       name: "Norman Mitchell"
       person_id: "85457"
+    - department: "writing"
+      role: "Writer"
+      name: "Norma Mitchell"
+      person_id: "85322"
     - department: "direction"
       role: "director"
       name: "Ronald T Hammond"
@@ -120,6 +124,14 @@ people:
       person_id: "65915"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -254,7 +266,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -309,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/autumn-hill-1186): opening-night credits, orchestra and understudies.

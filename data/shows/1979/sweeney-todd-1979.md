@@ -718,7 +718,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Assistant to Mr. Prince"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -788,12 +788,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Advertising"
       name: "The Entertainment Group of J.W.T."
       person_id: "ibdbp-theentertainmentgroupofjwt"
+    - role: "Assistant to Mr. Lee"
+      name: "Darrell Keister"
+      person_id: "21316"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1484,12 +1484,13 @@ No guest appearances recorded.
 | Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson, The Entertainment Group of J.W.T. |
 | Assistant Stage Manager | Arthur Masella, Larry Mengden |
 | Assistant to Mr. Billington | Marcia Madeira |
+| Assistant to Mr. Lee | Darrell Keister |
 | Assistant to Mr. Prince | Ruth Mitchell |
 | Assistant to Ms. Lee | Carr Garnett, Karen Roston |
 | Casting | Joanna Merlin |
 | Company Manager | Drew Murphy, James Mennen |
 | Dance Captain | Duane Bodin |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
 | Music Preparation | Al Miller, Mathilde Pincus |
 | Press Assistant | Philip Rinaldi |
 | Press Associate | Patt Dale, Ruth V. Pivirotto |

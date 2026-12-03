@@ -148,7 +148,7 @@ people:
       name: "Jill Williams"
       person_id: "55416"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Holgate"
       person_id: "21177"
     - department: "writing"
@@ -379,8 +379,8 @@ No guest appearances recorded.
 | Composer | Jill Williams |
 | Lyricist | Jill Williams |
 | Music Orchestrations | Danny Holgate |
-| Music orchestrated by | Danny Holgate |
 | Musical Director | Danny Holgate |
+| Orchestrator | Danny Holgate |
 | lyricist | Jill Williams |
 | musical director | Danny Holgate |
 

@@ -378,7 +378,7 @@ people:
       person_id: "99012"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Hair and Wig Designer"
@@ -998,7 +998,7 @@ No music credits recorded.
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Scenic Design | David Rockwell |
 | Scenic Designer | David Rockwell |
 | Sound Design | Scott Lehrer |

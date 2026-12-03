@@ -65,6 +65,9 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Associate General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "Advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
@@ -207,6 +210,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Concerts on the Green Advertising |
+| Associate General Manager | Gary Gunas |
 | General Manager | Marvin A. Krauss Associates, Inc. |
 
 ## Orchestra

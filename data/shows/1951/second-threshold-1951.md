@@ -196,9 +196,15 @@ people:
     - role: "Press Representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "Production Associate"
+      name: "Philip Barry Jr."
+      person_id: "89662"
     - role: "Press Assistant"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Eldon Elder"
+      person_id: "28962"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,9 +393,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Eldon Elder |
 | General Manager | Samuel H Schwartz |
 | Press Assistant | Robert Ganshaw |
 | Press Representative | Bernard Simon |
+| Production Associate | Philip Barry Jr. |
 | Production Stage Manager | Philip Barry Jr. |
 | Stage Manager | Jack Luchsinger |
 | assistant to mr. oenslager | Eldon Elder |

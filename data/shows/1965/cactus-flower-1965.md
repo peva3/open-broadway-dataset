@@ -237,6 +237,12 @@ people:
       start: null
       end: null
     - character: "Stephanie"
+      performer: "Diana Douglas"
+      person_id: "23268"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephanie"
       performer: "Joan Eastman"
       person_id: "55890"
       covers: null
@@ -443,6 +449,12 @@ people:
     - role: "Casting"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Assistant to Mr. Schlissel"
+      name: "David W Payne"
+      person_id: "22389"
+    - role: "Assistant to Mr. Burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
@@ -634,6 +646,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Julian | Will Gregory | Understudy/Swing |
 | Julian | Donald Barton | Understudy/Swing |
 | Julian | James Karen | Understudy/Swing |
+| Stephanie | Diana Douglas | Understudy/Swing |
 | Stephanie | Eileen Letchworth | Understudy/Swing |
 | Stephanie | Joan Eastman | Understudy/Swing |
 | Toni | Susan Tyrrell | Understudy/Swing |
@@ -700,6 +713,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Donald Barton, Michael Fairman, Michael Norell, Will Gregory |
+| Assistant to Mr. Burrows | Evelyn Greene |
+| Assistant to Mr. Schlissel | David W Payne |
 | Casting | Hugh Fordin, Linda Otto, Mitchell Erickson |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |

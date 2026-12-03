@@ -372,6 +372,9 @@ people:
     - role: "General Press Representative"
       name: "Alfred H Tamarin"
       person_id: "2953"
+    - role: "Assistant to Mr. Chaney"
+      name: "Edward Gilbert"
+      person_id: "27913"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -574,6 +577,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bettina Cerf |
+| Assistant to Mr. Chaney | Edward Gilbert |
 | Company Manager | Max Allentuck |
 | Costume Supervisor | Emeline C Roche |
 | General Press Representative | Alfred H Tamarin |

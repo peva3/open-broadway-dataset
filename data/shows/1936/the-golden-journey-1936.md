@@ -152,6 +152,9 @@ people:
     - role: "Stage Manager"
       name: "Isham Keith"
       person_id: "49025"
+    - role: "Assistant to Mr. Gribble"
+      name: "Fred Harris"
+      person_id: "36436"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,6 +293,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Gribble | Fred Harris |
 | Stage Manager | Isham Keith |
 | assistant to mr. gribble | Fred Harris |
 | stage manager | Isham Keith |

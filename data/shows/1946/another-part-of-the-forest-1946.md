@@ -206,6 +206,9 @@ people:
     - role: "Production Stage Manager"
       name: "Richard Beckhard"
       person_id: "92510"
+    - role: "Assistant Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "Casting consultant"
       name: "Jane Broder"
       person_id: "52490"
@@ -419,6 +422,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jose Véga |
 | Casting consultant | Jane Broder |
 | General Manager | Max Allentuck |
 | Press Representative | Anne Woll, Richard Maney |

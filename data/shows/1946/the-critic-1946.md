@@ -267,6 +267,18 @@ people:
       role: "Lighting Design"
       name: "John Sullivan"
       person_id: "58623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
@@ -277,6 +289,9 @@ people:
     - role: "Producer"
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "The Old Vic Company"
+      person_id: "ibdbp-theoldviccompany"
   crew: []
   orchestra: []
   replacements: []
@@ -435,8 +450,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tanya Moiseiwitsch |
+| Costume Designer | Tanya Moiseiwitsch |
 | Lighting Design | John Sullivan |
+| Lighting Designer | John Sullivan |
 | Scenic Design | Tanya Moiseiwitsch |
+| Scenic Designer | Tanya Moiseiwitsch |
 | costume designer | Tanya Moiseiwitsch |
 | lighting designer | John Sullivan |
 
@@ -444,7 +462,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Old Vic Theatre, Theatre Incorporated |
+| Producer | The Old Vic Company, The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -493,3 +511,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Critic (play)](https://en.wikipedia.org/wiki/The_Critic_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-critic-1442): opening-night credits, orchestra and understudies.

@@ -379,6 +379,10 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Ndaba Mhlongo"
+      person_id: "83998"
     - department: "design"
       role: "lighting designer"
       name: "Mannie Manim"
@@ -1230,6 +1234,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Ndaba Mhlongo |
 | Associate Choreographer | Ndaba Mhlongo |
 | Director | Mbongeni Ngema |
 | LCT Artistic Director | Gregory Mosher |

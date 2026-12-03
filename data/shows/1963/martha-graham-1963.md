@@ -200,7 +200,7 @@ people:
   crew:
     - role: "Stage Manager"
       name: "Anne Sullivan"
-      person_id: "pbp-annesullivan"
+      person_id: "ibdbp-annesullivan"
     - role: "Stage Manager"
       name: "William H Batchelder"
       person_id: "110724"

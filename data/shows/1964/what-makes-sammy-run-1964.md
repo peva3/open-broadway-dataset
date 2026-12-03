@@ -662,6 +662,12 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Senn and Miss Pond"
+      name: "Robert Brand"
+      person_id: "ibdbp-robertbrand"
+    - role: "Assistant to Mr. Senn and Miss Pond"
+      name: "David Reppa"
+      person_id: "22196"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -973,6 +979,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Via |
+| Assistant to Mr. Senn and Miss Pond | David Reppa, Robert Brand |
 | Company Manager | Leonard A Mulhern, Leonard Mulhern |
 | Music Contractor | Morris Stonzek |
 | Press Representative | Gertrude Kirschner, Violet Welles |

@@ -168,7 +168,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -231,6 +231,10 @@ people:
       role: "Sound Designer"
       name: "Jon Weston"
       person_id: "59075"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Gregory Cohen"
+      person_id: "41955"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -250,7 +254,34 @@ people:
     - role: "LCT Executive Producer"
       name: "Bernard Gersten"
       person_id: "9601"
-  crew: []
+  crew:
+    - role: "Production Stage Manager"
+      name: "John M Galo"
+      person_id: "58017"
+    - role: "Stage Manager"
+      name: "Jane Seiler"
+      person_id: "52750"
+    - role: "Stage Manager"
+      name: "Scott T Stevens"
+      person_id: "99070"
+    - role: "Assistant Stage Manager"
+      name: "Joe Cappelli"
+      person_id: "56265"
+    - role: "Assistant Stage Manager"
+      name: "Mark Cole"
+      person_id: "ibdbp-markcole"
+    - role: "Assistant Stage Manager"
+      name: "Mark Meyer"
+      person_id: "ibdbp-markmeyer"
+    - role: "Assistant Stage Manager"
+      name: "David Schmittou"
+      person_id: "ibdbp-davidschmittou"
+    - role: "Assistant Stage Manager"
+      name: "Joel Vig"
+      person_id: "56627"
+    - role: "Assistant Stage Manager"
+      name: "Pat Weber"
+      person_id: "ibdbp-patweber"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,7 +324,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -380,8 +410,8 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | John McDaniel |
+| Orchestrator | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | musical director | John McDaniel |
 | orchestrator | Jonathan Tunick |
@@ -400,6 +430,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Gregory Cohen |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
 | Sound Design | Jon Weston |
@@ -419,7 +450,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | David Schmittou, Joe Cappelli, Joel Vig, Mark Cole, Mark Meyer, Pat Weber |
+| Production Stage Manager | John M Galo |
+| Stage Manager | Jane Seiler, Scott T Stevens |
 
 ## Orchestra
 
@@ -457,7 +492,6 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

@@ -321,6 +321,12 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "Assistant to Mr. Whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to Mr. Stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
@@ -505,6 +511,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Assistant to Mr. Stevens | Jean Bankier |
+| Assistant to Mr. Whitehead | Doris Blum |
 | Casting | Terry Fay |
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen |

@@ -165,6 +165,9 @@ people:
     - role: "Business Manager"
       name: "JH Del Bondio"
       person_id: "49908"
+    - role: "Assistant to Miss Lee"
+      name: "Kermit Love"
+      person_id: "63555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,6 +315,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | Howard Newman |
 | Assistant Stage Manager | Andy Anderson |
+| Assistant to Miss Lee | Kermit Love |
 | Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | Tom Weatherly |

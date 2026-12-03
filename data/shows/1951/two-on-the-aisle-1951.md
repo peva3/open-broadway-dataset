@@ -963,9 +963,18 @@ people:
     - role: "General Stage Manager"
       name: "John Sola"
       person_id: "58574"
+    - role: "Music Contractor"
+      name: "Morris Lefkowitz"
+      person_id: "81871"
+    - role: "Assistant to Mr. Burrows"
+      name: "Carin Burrows"
+      person_id: "14207"
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Miss Lutyens"
+      name: "Evelyn Erb"
+      person_id: "32864"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1455,12 +1464,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Richard Gray |
+| Assistant to Miss Lutyens | Evelyn Erb |
 | Assistant to Miss Personnette | Florence Klotz |
 | Assistant to Mr. Bay | May Callas |
+| Assistant to Mr. Burrows | Carin Burrows |
 | Associate Press Representative | Irvin Dorfman |
 | Company Manager | Joseph Harris |
 | General Manager | BH Segal |
 | General Stage Manager | John E Sola, John Sola |
+| Music Contractor | Morris Lefkowitz |
 | Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Perry Bruskin |
 | advertising | Lawrence Weiner |

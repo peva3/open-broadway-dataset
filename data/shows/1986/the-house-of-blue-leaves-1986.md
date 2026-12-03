@@ -383,6 +383,9 @@ people:
     - role: "Production Stage Manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Assistant to Mr. Walton"
+      name: "Dana Kenn"
+      person_id: "20795"
   orchestra:
     - instrument: "Piano Music Arrangements and Recordings"
       performer: "Rusty Magee"
@@ -938,6 +941,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Peter J Downing |
+| Assistant to Mr. Walton | Dana Kenn |
 | Casting | Billy Hopkins |
 | Company Manager | Lynn Landis |
 | LCT General Manager | Steven C Callahan |

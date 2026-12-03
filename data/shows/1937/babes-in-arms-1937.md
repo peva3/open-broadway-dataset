@@ -541,6 +541,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Verna Cedars"
+      person_id: "ibdbp-vernacedars"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -561,6 +568,26 @@ people:
       role: "Orchestration"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lorenz Hart"
+      person_id: "68556"
     - department: "direction"
       role: "choreographer"
       name: "George Balanchine"
@@ -577,6 +604,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
@@ -587,6 +618,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
   producers:
@@ -705,6 +744,7 @@ No pre-Broadway engagement recorded.
 | Elenore | Eleanor Tennis |
 | Elenore; The Priestess | Eleanor Tennis |
 | Emma Blackstone | Aileen Poe |
+| Ensemble | Verna Cedars |
 | Gus Fielding | Rolly Pickert |
 | Irving DeQuincy | Fayard Nicholas |
 | Ivor DeQuincy | Harold Nicholas |
@@ -784,8 +824,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Musical Director | Gene Salzer |
 | Orchestration | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | musical director | Gene Salzer |
 | orchestrator | Hans Spialek |
 
@@ -794,6 +837,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | choreographer | George Balanchine |
 | director (staging) | Robert B Sinclair |
@@ -803,7 +847,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -867,3 +913,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Babes in Arms](https://en.wikipedia.org/wiki/Babes_in_Arms) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/babes-in-arms-12218): opening-night credits, orchestra and understudies.

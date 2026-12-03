@@ -648,10 +648,22 @@ people:
       role: "Music Arrangements"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -670,6 +682,10 @@ people:
       person_id: "20013"
     - department: "direction"
       role: "Choreography Based On The Original"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "Choreography based on the original by"
       name: "Hanya Holm"
       person_id: "43141"
     - department: "design"
@@ -698,6 +714,18 @@ people:
       person_id: "57561"
     - department: "design"
       role: "Hair Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ray Iagnocco"
       person_id: "91545"
   producers:
@@ -765,6 +793,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Stage Manager"
+      name: "Alisa Jill Adler"
+      person_id: "3575"
+    - role: "Advertising"
+      name: "Lawrence Weiner Agency"
+      person_id: "ibdbp-lawrenceweineragency"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1124,6 +1158,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Music Arrangements | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Theodore Saidenberg |
 | composer | Frederick Loewe |
@@ -1139,6 +1175,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Crandall Diehl |
 | Choreography Based On The Original | Hanya Holm |
+| Choreography based on the original by | Hanya Holm |
 | Director | Jerry Adler |
 | choreographer | Hanya Holm |
 | director | Jerry Adler |
@@ -1148,8 +1185,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Hair Design | Ray Iagnocco |
+| Hair Designer | Ray Iagnocco |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | costume designer | Cecil Beaton |
 | hair designer | Ray Iagnocco |
 | lighting designer | John Gleason |
@@ -1166,7 +1206,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
+| Advertising | Lawrence Weiner Agency, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Robert O'Rourke |
 | Casting | Geri Windsor and Associates |
 | Company Manager | Malcolm Allen |
@@ -1174,7 +1214,7 @@ No guest appearances recorded.
 | General Manager | Philip Adler |
 | General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Nicholas Russiyan |
-| Stage Manager | Alisa Adler |
+| Stage Manager | Alisa Adler, Alisa Jill Adler |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Robert O'Rourke |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1259,5 +1299,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-lady-3981): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

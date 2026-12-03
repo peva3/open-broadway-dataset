@@ -173,9 +173,6 @@ people:
     - role: "Producer"
       name: "Barbour, Conrad &amp; Bryant"
       person_id: "pbp-barbourconradampbryant"
-    - role: "Producer"
-      name: "Barbour, Conrad & Bryant"
-      person_id: "ibdbp-barbourconradbryant"
   crew: []
   orchestra: []
   replacements: []
@@ -313,7 +310,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbour, Conrad & Bryant, Barbour, Conrad &amp; Bryant |
+| Producer | Barbour, Conrad &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

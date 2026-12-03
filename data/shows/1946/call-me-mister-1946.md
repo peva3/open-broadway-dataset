@@ -768,14 +768,6 @@ people:
       name: "Harold Rome"
       person_id: "43412"
     - department: "music"
-      role: "Assistant Music Arranger"
-      name: "Charles Huffine"
-      person_id: "pbp-charleshuffine"
-    - department: "music"
-      role: "Assistant Music Arranger"
-      name: "Julian Work"
-      person_id: "61117"
-    - department: "music"
       role: "Choral arrangements by"
       name: "Lehman Engel"
       person_id: "65787"
@@ -1158,7 +1150,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Music Arrangements | Charles Huffine, Julian Work |
-| Assistant Music Arranger | Charles Huffine, Julian Work |
 | Choral Arrangements | Lehman Engel |
 | Choral arrangements by | Lehman Engel |
 | Composer | Harold Rome |

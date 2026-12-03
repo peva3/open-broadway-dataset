@@ -523,6 +523,18 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Miss Dearing"
+      name: "Eugene Davis Caron"
+      person_id: "32336"
+    - role: "Assistant to Miss Dearing"
+      name: "Alonzer"
+      person_id: "ibdbp-alonzer"
+    - role: "Personal Assistant to Mr. Loquasto"
+      name: "Fredda Slavin"
+      person_id: "36744"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -763,6 +775,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
+| Assistant to Miss Dearing | Alonzer, Eugene Davis Caron |
+| Assistant to Mr. Loquasto | Edward Pisoni |
 | Company Manager | Patricia Carney |
 | Costume Supervisor | Edward Burbridge |
 | NYSF General Manager | David Black |
@@ -771,6 +785,7 @@ No music credits recorded.
 | NYSF Production Supervisor | David Eidenberg |
 | NYSF at Lincoln Center General Manager | Robert Kamlot |
 | NYSF at Lincoln Center Production Manager | Ron Abbott |
+| Personal Assistant to Mr. Loquasto | Fredda Slavin |
 | Press Representative | Faith Geer |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Fred Seagraves |

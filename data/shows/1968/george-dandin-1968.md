@@ -162,6 +162,10 @@ people:
       role: "Scenic Design"
       name: "René Allio"
       person_id: "92258"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "René Allio"
+      person_id: "92258"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -312,6 +316,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | René Allio |
+| Scenic Designer | René Allio |
 | scenic designer | René Allio |
 
 ## Producing and Management

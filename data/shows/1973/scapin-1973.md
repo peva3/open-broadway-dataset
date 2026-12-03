@@ -221,7 +221,7 @@ people:
       person_id: "57753"
     - role: "Producer"
       name: "City Center Acting Company"
-      person_id: "pbp-citycenteractingcompany"
+      person_id: "ibdbp-citycenteractingcompany"
     - role: "Producer"
       name: "John Houseman"
       person_id: "57753"

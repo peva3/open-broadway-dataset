@@ -590,6 +590,14 @@ people:
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "John Murray Anderson"
       person_id: "58216"
@@ -814,9 +822,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | John Murray Anderson |
 | Lighting Designer | John Murray Anderson |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 

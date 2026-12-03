@@ -146,6 +146,9 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "Production Assistant"
+      name: "Ethel Wald"
+      person_id: "32220"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,6 +370,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Max Siegel |
 | Press Representative | Ben Kornzweig |
+| Production Assistant | Ethel Wald |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Joseph Leon |
 | company manager | Max Siegel |

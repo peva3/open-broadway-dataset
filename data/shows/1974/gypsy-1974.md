@@ -496,13 +496,13 @@ people:
       name: "Robert Tucker"
       person_id: "94909"
     - department: "direction"
-      role: "Original New York production directed, choreographed by"
-      name: "Jerome Robbins"
-      person_id: "54836"
-    - department: "direction"
       role: "Choreography reproduced by"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Original New York production directed, choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "poster designer"
       name: "Hilary Knight"
@@ -551,6 +551,10 @@ people:
       role: "Lighting Designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "design"
       role: "Miss Lansbury's Hair Styles by"
       name: "Vincent Prestia"
@@ -648,6 +652,12 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Assistant to Mr. Laurents"
+      name: "Robert W Pitman"
+      person_id: "94947"
+    - role: "Assistant to Mr. du Bois"
+      name: "David Toser"
+      person_id: "22355"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -969,6 +979,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Robert Randolph |
 | Lighting Designer | Robert Randolph |
 | Miss Lansbury's Hair Styles | Vincent Prestia |
@@ -996,6 +1007,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Serhij Bohdan |
+| Assistant to Mr. Laurents | Robert W Pitman |
+| Assistant to Mr. du Bois | David Toser |
 | Casting | Amos Abrams |
 | Company Manager | Charles Willard |
 | Dance Captain | Bonnie Walker |

@@ -180,6 +180,10 @@ people:
       role: "Director"
       name: "Rene Claire"
       person_id: "92146"
+    - department: "direction"
+      role: "Director"
+      name: "René Clair"
+      person_id: "ibdbp-reneclair"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -363,7 +367,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Rene Claire |
+| Director | Rene Claire, René Clair |
 | director | Rene Claire |
 
 ## Design

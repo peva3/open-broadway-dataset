@@ -304,7 +304,7 @@ people:
       person_id: "83740"
     - role: "Press Associate"
       name: "Warren Caro"
-      person_id: "pbp-warrencaro"
+      person_id: "ibdbp-warrencaro"
     - role: "Press Associate"
       name: "Philip Langner"
       person_id: "89766"
@@ -317,6 +317,12 @@ people:
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Mr. Jenkins"
+      name: "William Wallace Bellin"
+      person_id: "111671"
+    - role: "Assistant to Mr. Coffin"
+      name: "Joe Codari"
+      person_id: "56273"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,6 +481,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Gumeny |
+| Assistant to Mr. Coffin | Joe Codari |
+| Assistant to Mr. Jenkins | William Wallace Bellin |
 | Casting | Ruth Frankenstein |
 | Company Manager | Arthur Waxman |
 | General Manager | Peter Davis |

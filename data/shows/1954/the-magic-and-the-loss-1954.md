@@ -162,6 +162,12 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Production Assistant"
+      name: "Mary Ellen Hecht"
+      person_id: "75739"
+    - role: "Assistant to Mr. Alswang"
+      name: "Carol Steiner"
+      person_id: "14828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,8 +308,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Alswang | Carol Steiner |
 | General Manager | Philip Adler |
 | Press Representative | Ben Washer, Frank Goodman |
+| Production Assistant | Mary Ellen Hecht |
 | Stage Manager | John Barry Ryan |
 | assistant to mr. alswang | Carol Steiner |
 | general manager | Philip Adler |

@@ -205,7 +205,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rena Seeger"
+      performer: "Ruth Nelson"
+      person_id: "97338"
+      covers: null
+      start: null
+      end: null
+    - character: "A Corporal"
+      performer: "Charles Dierkop"
+      person_id: "pbp-charlesdierkop"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Peck"
+      performer: "J. Nathan French"
+      person_id: "pbp-jnathanfrench"
+      covers: null
+      start: null
+      end: null
+    - character: "A Woman"
+      performer: "Elaine Hyman"
+      person_id: "28885"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Thibaudeau"
+      performer: "Thomas Maxwell"
+      person_id: "pbp-thomasmaxwell"
+      covers: null
+      start: null
+      end: null
+    - character: "Boyd McKay"
+      performer: "John O'Leary"
+      person_id: "58258"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Colonel Bonney"
+      performer: "Gerald Richards"
+      person_id: "pbp-geraldrichards"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -290,6 +332,24 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Company Manager"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Press Assistant"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "Sanders, Lowen, and Alexander"
+      person_id: "ibdbp-sanderslowenandalexander"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,11 +386,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -403,7 +461,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Corporal | Charles Dierkop | Understudy/Swing |
+| A Woman | Elaine Hyman | Understudy/Swing |
+| Boyd McKay | John O'Leary | Understudy/Swing |
+| Captain Peck | J. Nathan French | Understudy/Swing |
+| Captain Thibaudeau | Thomas Maxwell | Understudy/Swing |
+| Lt. Colonel Bonney | Gerald Richards | Understudy/Swing |
+| Rena Seeger | Ruth Nelson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -449,6 +515,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Sanders, Lowen, and Alexander |
+| Company Manager | Norman Kean |
+| General Press Representative | James D Proctor |
+| Press Assistant | Louise Weiner |
+| Press Associate | Leo Stern, Walter Alford |
 | Press Representative | James D Proctor |
 | Production Stage Manager | William Armitage |
 | Stage Manager | Robert Crawley |
@@ -482,7 +553,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -490,7 +560,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

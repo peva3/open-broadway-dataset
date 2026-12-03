@@ -774,7 +774,7 @@ people:
       name: "Viola Hill"
       person_id: "pbp-violahill"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Hazel Davis"
       person_id: "44739"
     - department: "design"
@@ -1061,7 +1061,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Hazel Davis |
+| Assistant Choreographed by | Hazel Davis |
 | Choreographer | Hazel Davis, Sammy Dyer |
 | Director | Harry Minturn |
 | Staging | Harry Minturn |

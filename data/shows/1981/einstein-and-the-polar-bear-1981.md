@@ -278,12 +278,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
     - role: "Press Representative"
       name: "Leslie Anderson"
       person_id: "66641"
@@ -444,14 +444,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Marilyn Szatmary |
 | General Manager | Max Allentuck |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Jim Baldassare, Leslie Anderson |
+| Production Photographer | Martha Swope |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Bill McIntyre |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | general manager | Max Allentuck |

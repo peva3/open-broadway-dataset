@@ -423,6 +423,9 @@ people:
     - role: "Press Assistant"
       name: "Francine L Trevens"
       person_id: "34945"
+    - role: "Assistant Company Manager"
+      name: "Dennis Purcell"
+      person_id: "23073"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -648,6 +651,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Great Scott Advertising |
+| Assistant Company Manager | Dennis Purcell |
 | Assistant Stage Manager | Jeff Daniels, Michael K Klingher |
 | Broadway Production Supervisor | Marshall W Mason |
 | Company Manager | Robert Lussier |

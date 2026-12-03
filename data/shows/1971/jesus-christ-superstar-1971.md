@@ -779,7 +779,7 @@ people:
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "writing"
@@ -862,6 +862,14 @@ people:
       role: "Stereo Sound Designed by"
       name: "Taplin Productions"
       person_id: "103073"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -881,9 +889,6 @@ people:
     - role: "Producer"
       name: "Robert Stigwood"
       person_id: "94850"
-    - role: "Associate Producer"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -935,7 +940,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Supervisor"
       name: "Charles Gray"
       person_id: "16370"
@@ -984,15 +989,21 @@ people:
     - role: "Mark Hellinger General Manager"
       name: "Arthur Rubin"
       person_id: "7274"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "General Press Representative for Robert Stigwood"
       name: "Solters / Sabinson / Roskin Inc."
       person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Wagner"
+      name: "Paula Kauffman"
+      person_id: "88140"
+    - role: "Assistant to Mr. Fisher"
+      name: "Lydia Winslow"
+      person_id: "70328"
+    - role: "Assistant to Mr. Barcelo"
+      name: "Frank Palinski"
+      person_id: "35832"
   orchestra:
     - instrument: "musician"
       performer: "Randall's Island"
@@ -1508,8 +1519,8 @@ No guest appearances recorded.
 | Composer | Andrew Lloyd+Webber |
 | Lyricist | Tim Rice |
 | Music Orchestrations | Andrew Lloyd+Webber |
-| Music orchestrated by | Andrew Lloyd+Webber |
 | Musical Director | Gordon Lowry Harrell, Marc Pressel |
+| Orchestrator | Andrew Lloyd+Webber |
 | assistant conductor | Seymour Miroff |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Tim Rice |
@@ -1530,6 +1541,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Marjorie Kellogg, Ralph Funicello |
+| Assistant Scenic Design by | Marjorie Kellogg, Ralph Funicello |
 | Costume Design | Randy Barcelo |
 | Costume Designer | Randy Barcelo |
 | Lighting Design | Jules Fisher |
@@ -1548,7 +1560,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Associate Producer | Gatchell &amp; Neufeld, Ltd. |
 | Producer | Robert Stigwood |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Stigwood |
@@ -1562,10 +1574,13 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | Maribeth Gilbert |
 | Assistant Stage Manager | Frank Marino, Robert W Pitman |
+| Assistant to Mr. Barcelo | Frank Palinski |
+| Assistant to Mr. Fisher | Lydia Winslow |
+| Assistant to Mr. Wagner | Paula Kauffman |
 | Casting | Michael Shurtleff |
 | Company Manager | John Corkill |
 | Dance Captain | David Allen Jones, Tom Stovall |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Merle Debuskey |
 | General Press Representative for Robert Stigwood | Solters / Sabinson / Roskin Inc. |
 | Mark Hellinger General Manager | Arthur Rubin |

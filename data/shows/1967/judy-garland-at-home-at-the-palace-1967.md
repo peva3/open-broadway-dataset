@@ -95,6 +95,10 @@ people:
       role: "Staging"
       name: "Richard Barstow"
       person_id: "92501"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Barstow"
+      person_id: "92501"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
@@ -105,6 +109,14 @@ people:
       person_id: "pbp-billsmithtravilla"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Smith Travilla"
+      person_id: "pbp-billsmithtravilla"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -243,6 +255,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Barstow |
 | Staging | Richard Barstow |
 | director | Richard Barstow |
 
@@ -251,7 +264,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Smith Travilla |
+| Costume Designer | Bill Smith Travilla |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -310,3 +325,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/judy-garland-at-home-at-the-palace-2947): opening-night credits, orchestra and understudies.

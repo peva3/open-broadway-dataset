@@ -168,6 +168,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miss Hodge, Grace Torrence, Helen Carver"
+      performer: "Laura Copland"
+      person_id: "64880"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -263,6 +269,10 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +332,9 @@ people:
     - role: "Production Stage Manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Assistant to Mr. Conn"
+      name: "Susan Elrod"
+      person_id: "102082"
   orchestra:
     - instrument: "Entre'acte music performed at the piano"
       performer: "Don Josephson"
@@ -462,6 +475,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ernest Friedman | Donald Buka | Understudy/Swing |
 | Gilda | Ann Swift | Understudy/Swing |
 | Leo; Otto | Mart Hulswit | Understudy/Swing |
+| Miss Hodge, Grace Torrence, Helen Carver | Laura Copland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -492,6 +506,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Lighting Design | Marc B Weiss |
@@ -518,6 +533,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher, The Golden Group |
+| Assistant to Mr. Conn | Susan Elrod |
 | Casting | Hughes / Moss Casting |
 | Circle in the Square Press Representative | David Roggensack |
 | Circle in the Square Senior Press Agent | Merle Debuskey |

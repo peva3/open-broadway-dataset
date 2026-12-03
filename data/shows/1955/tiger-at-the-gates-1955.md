@@ -384,6 +384,9 @@ people:
     - role: "Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Production Assistant"
+      name: "Jemison Hammond"
+      person_id: "54388"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,6 +678,7 @@ No guest appearances recorded.
 | Company Manager | George Oshrin, Morry Efron |
 | Music Contractor | Meyer Davis |
 | Press Representative | David Powers, Harvey B Sabinson, Karl Bernstein, Karl N Bernstein |
+| Production Assistant | Jemison Hammond |
 | Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Louis Criss |
 | assistant stage manager | Joanne Taylor |

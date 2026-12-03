@@ -175,6 +175,10 @@ people:
       role: "Composer"
       name: "Samuel Steinberg"
       person_id: "pbp-samuelsteinberg"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Alkiviades Steriopoulos"
+      person_id: "3637"
     - department: "writing"
       role: "conceiver"
       name: "Moishe Rosenfeld"
@@ -219,6 +223,46 @@ people:
       role: "Additional material"
       name: "Eleanor Reissa"
       person_id: "29144"
+    - department: "writing"
+      role: "Additional material by"
+      name: "E. Cecuona"
+      person_id: "pbp-ececuona"
+    - department: "writing"
+      role: "Additional material by"
+      name: "M. Makeba"
+      person_id: "pbp-mmakeba"
+    - department: "writing"
+      role: "Additional material by"
+      name: "B. Towne"
+      person_id: "pbp-btowne"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Bruce Adler"
+      person_id: "13115"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Robert Abelson"
+      person_id: "93674"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Mina Bern"
+      person_id: "80204"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Eleanor Reissa"
+      person_id: "29144"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Manos Hadjidakis"
+      person_id: "71893"
     - department: "direction"
       role: "choreographer"
       name: "Eleanor Reissa"
@@ -296,7 +340,7 @@ people:
       name: "Teddy Jenkins"
       person_id: "103341"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Mark O'Connor"
       person_id: "ibdbp-markoconnor"
   producers:
@@ -367,9 +411,6 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra:
     - instrument: "keyboards"
       performer: "Alkiviades Steriopoulos"
@@ -681,6 +722,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Alkiviades Steriopoulos |
 | Composer | Ben Yomen, Gioacchino Rossini, Joseph Rumshinsky, Lew Pollack, Samuel Steinberg, Sholom Secunda |
 | Conductor | Zalmen Mlotek |
 | Musical Director | Zalmen Mlotek |
@@ -699,7 +741,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Mark O'Connor |
+| Assistant Lighting Design by | Mark O'Connor |
 | Costume Design | Gail Cooper Hecht |
 | Costume Designer | Gail Cooper Hecht |
 | Hair Design | Teddy Jenkins |
@@ -727,7 +769,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Company Manager | Abby Evans |
 | General Manager | Leonard Soloway |
 | General Press Representative | Max Eisen |

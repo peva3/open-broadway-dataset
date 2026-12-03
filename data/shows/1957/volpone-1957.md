@@ -158,6 +158,14 @@ people:
       role: "Costume Design"
       name: "André Barsacq"
       person_id: "4836"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "André Barsacq"
+      person_id: "4836"
+    - department: "design"
+      role: "Costume Designer"
+      name: "André Barsacq"
+      person_id: "4836"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -363,7 +371,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | André Barsacq |
+| Costume Designer | André Barsacq |
 | Scenic Design | André Barsacq |
+| Scenic Designer | André Barsacq |
 | costume designer | André Barsacq |
 
 ## Producing and Management

@@ -351,7 +351,7 @@ people:
       name: "Jim Europe"
       person_id: "ibdbp-jimeurope"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Neal Tate"
       person_id: "84021"
     - department: "music"
@@ -520,6 +520,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Dance Captain"
+      name: "Lonnie McNeil"
+      person_id: "68491"
   orchestra:
     - instrument: "trombone"
       performer: "Arthur Hamilton"
@@ -899,9 +902,9 @@ No guest appearances recorded.
 | Lyricist | Andy Razaf, FE Miller, Jim Europe, Johnny Brandon, Noble Sissle |
 | Music Arrangements | Danny Holgate |
 | Music Orchestrations | Neal Tate |
-| Music orchestrated by | Neal Tate |
 | Musical Director | Vicki Carter |
 | Musical Supervisor | Danny Holgate |
+| Orchestrator | Neal Tate |
 | composer | Eubie Blake |
 | lyricist | Noble Sissle |
 | music arranger | Danny Holgate |
@@ -955,6 +958,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Terry Burrell |
 | Company Manager | Robert Ossenfort |
+| Dance Captain | Lonnie McNeil |
 | General Manager | Theatre Management Associates, Inc. |
 | General Press Representative | Max Eisen |
 | Press Assistant | Frances Trevens |

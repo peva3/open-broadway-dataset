@@ -496,11 +496,11 @@ people:
       name: "Jean Kerr"
       person_id: "53612"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Leroy Anderson"
       person_id: "66586"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -676,9 +676,21 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Assistant to Mr. Engel"
+      name: "Karen Gustafson"
+      person_id: "61786"
     - role: "Associate Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Assistant to Miss de Mille"
+      name: "Mavis Ray"
+      person_id: "77282"
+    - role: "Assistant to Walter and Jean Kerr"
+      name: "Joy Small"
+      person_id: "60469"
+    - role: "Assistant to Mr. Castillo"
+      name: "Joy Small"
+      person_id: "60469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -944,9 +956,9 @@ No guest appearances recorded.
 | Choral Assistant to Mr. Engel | Jonathan Anderson |
 | Composer | Leroy Anderson |
 | Lyricist | Jean Kerr, Joan Ford, Walter Kerr |
-| Music orchestrated by | Leroy Anderson, Philip J Lang |
 | Musical Director | Lehman Engel |
 | Orchestrations | Leroy Anderson, Philip J Lang |
+| Orchestrator | Leroy Anderson, Philip J Lang |
 | assistant conductor | John Passaretti |
 | composer | Leroy Anderson |
 | dance music arranger | Laurence Rosenthal |
@@ -989,6 +1001,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Beau Tilden, Howard Fischer |
+| Assistant to Miss de Mille | Mavis Ray |
+| Assistant to Mr. Castillo | Joy Small |
+| Assistant to Mr. Engel | Karen Gustafson |
+| Assistant to Walter and Jean Kerr | Joy Small |
 | Associate Press Representative | Lila Glaser, Lila Glaser King |
 | Casting | Terry Fay |
 | Company Manager | Richard Horner |

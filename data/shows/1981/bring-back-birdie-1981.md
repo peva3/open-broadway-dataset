@@ -486,8 +486,24 @@ people:
       role: "Vocal Arrangements"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Mark Hummel"
+      person_id: "74669"
     - department: "writing"
       role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
       name: "Michael Stewart"
       person_id: "79207"
     - department: "direction"
@@ -502,6 +518,10 @@ people:
       role: "Director"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Associate to the Director"
+      name: "Wakefield Poole"
+      person_id: "108766"
     - department: "design"
       role: "lighting designer"
       name: "David Hays"
@@ -542,6 +562,26 @@ people:
       role: "Hair Design"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "associate producer"
       name: "Jim Milford"
@@ -559,6 +599,12 @@ people:
       name: "L Slade Brown"
       person_id: "64400"
     - role: "Associate Producer"
+      name: "Jim Milford"
+      person_id: "55518"
+    - role: "Producer"
+      name: "Slade Brown"
+      person_id: "ibdbp-sladebrown"
+    - role: "Producer"
       name: "Jim Milford"
       person_id: "55518"
   crew:
@@ -628,6 +674,15 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Company Manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
+    - role: "Music Contractor"
+      name: "Seymour Press"
+      person_id: "99388"
+    - role: "Assistant to Mr. Mitchell"
+      name: "John Kasarda"
+      person_id: "57861"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -828,9 +883,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Linda Twine |
+| Composer | Charles Strouse |
+| Lyricist | Lee Adams |
 | Music Arrangements | Charles Strouse, Coleridge Taylor Perkinson, Danny Troob, Gary Anderson, Gerald Alters, Jim Tyler, Philip J Lang, Ralph Burns, Scott Kuney, Stanley Applebaum |
 | Musical Director | Mark Hummel |
 | Vocal Arrangements | Mark Hummel |
+| Vocal arrangements by | Mark Hummel |
 | assistant conductor | Linda Twine |
 | composer | Charles Strouse |
 | dance music arranger | Daniel Troob |
@@ -844,6 +902,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate to the Director | Wakefield Poole |
 | Director | Joe Layton |
 | choreographer | Christine Schwalenberg |
 | director | Joe Layton |
@@ -853,10 +912,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Fred Voelpel |
 | hair designer | Werner Sherer |
 | lighting designer | David Hays |
@@ -868,7 +932,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jim Milford |
-| Producer | L Slade Brown, Lee Guber, Shelly Gross |
+| Producer | Jim Milford, L Slade Brown, Lee Guber, Shelly Gross, Slade Brown |
 | associate producer | Jim Milford |
 | producer | Lee Guber |
 
@@ -878,12 +942,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Robert O'Rourke |
+| Assistant to Mr. Mitchell | John Kasarda |
 | Casting | Mary Jo Slater |
-| Company Manager | Stephen H Arnold |
+| Company Manager | Stephen Arnold, Stephen H Arnold |
 | Dance Captain | Zoya Leporska |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
-| Music Contractor | Seymour Red Press |
+| Music Contractor | Seymour Press, Seymour Red Press |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Tony Manzi |
 | advertising | Ash  LeDonne |
@@ -966,5 +1031,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring Back Birdie](https://en.wikipedia.org/wiki/Bring_Back_Birdie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bring-back-birdie-4100): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

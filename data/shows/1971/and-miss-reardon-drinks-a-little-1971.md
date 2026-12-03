@@ -232,6 +232,9 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Larry Metzler"
+      person_id: "64754"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,6 +424,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency |
+| Assistant to Mr. Aronstein | Larry Metzler |
 | General Manager | Ralph Roseman |
 | General Manager for the Morosco Theatre | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

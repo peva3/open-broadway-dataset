@@ -840,6 +840,18 @@ people:
     - role: "Company Manager"
       name: "Maurice Winters"
       person_id: "77252"
+    - role: "Assistant to Mr. Dell'Isola"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "Assistant to Mr. Hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
+    - role: "Assistant to Mr. Alton"
+      name: "Ernest Flatt"
+      person_id: "31490"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1091,6 +1103,10 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Casting | Barbara Wolferman |
 | Assistant Stage Manager | James Hammerstein |
+| Assistant to Mr. Alton | Ernest Flatt |
+| Assistant to Mr. Dell'Isola | Robert Stanley |
+| Assistant to Mr. Hammerstein | Mary Steele |
+| Assistant to Mr. Rodgers | Margot Hopkins |
 | Casting | John Fearnley |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |

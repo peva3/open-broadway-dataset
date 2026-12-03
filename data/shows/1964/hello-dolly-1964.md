@@ -759,6 +759,12 @@ people:
       start: null
       end: null
     - character: "Horace Vandergelder"
+      performer: "Burt Bier"
+      person_id: "13539"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
       performer: "George Blackwell"
       person_id: "38387"
       covers: null
@@ -851,6 +857,12 @@ people:
     - character: "Cornelius Hackl"
       performer: "Richard Hermany"
       person_id: "92814"
+      covers: null
+      start: null
+      end: null
+    - character: "Horace Vandergelder"
+      performer: "Nat Horne"
+      person_id: "83725"
       covers: null
       start: null
       end: null
@@ -1255,9 +1267,24 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "House Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Assistant"
+      name: "Mickey Kinsella"
+      person_id: "79490"
+    - role: "Production Carpenter"
+      name: "Theodore Van Bemmel"
+      person_id: "ibdbp-theodorevanbemmel"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Mickey Kinsella"
+      person_id: "79490"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2312,8 +2339,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ernestina | Laverne Ligon | Understudy/Swing |
 | Horace Vandergelder | Thomas Anderson | Understudy/Swing |
 | Horace Vandergelder | Walter P Brown | Understudy/Swing |
+| Horace Vandergelder | Burt Bier | Understudy/Swing |
 | Horace Vandergelder | George Blackwell | Understudy/Swing |
 | Horace Vandergelder | Gordon Connell | Understudy/Swing |
+| Horace Vandergelder | Nat Horne | Understudy/Swing |
 | Irene Molloy | Ernestine Jackson | Understudy/Swing |
 | Irene Molloy | Mary Ann Snow | Understudy/Swing |
 | Irene Molloy | Joyce Dahl | Understudy/Swing |
@@ -2561,12 +2590,15 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | General Stage Manager | Frank Dudley |
+| House Manager | Leon Spachner |
 | Music Contractor | Morris Stonzek |
 | Music Copyist | Thomas Brown |
 | Press Representative | David Powers, Leo Stern, Lila Glaser King |
-| Production Assistant to Miss Rosenthal | Marian Kinsella |
+| Production Assistant | Mickey Kinsella |
+| Production Assistant to Miss Rosenthal | Marian Kinsella, Mickey Kinsella |
+| Production Carpenter | Theodore Van Bemmel |
 | Production Stage Manager | Jack Timmers |
-| Production Supervisor | Neil C Hartley, Samuel Liff |
+| Production Supervisor | Neil C Hartley, Neil Hartley, Samuel Liff |
 | Stage Manager | Bob D Bernard, Pat Tolson, Tony Manzi |
 | advertising | Fred Golden |
 | assistant stage manager | E B Smith |

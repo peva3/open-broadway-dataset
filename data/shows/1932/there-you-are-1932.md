@@ -415,8 +415,32 @@ people:
       role: "Orchestration"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Composer"
+      name: "William Heagney"
+      person_id: "110833"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Heagney"
+      person_id: "110833"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Connell"
+      person_id: "pbp-tomconnell"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irving Schloss"
+      person_id: "48801"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "writing"
       role: "bookwriter"
+      name: "Carl Bartfield"
+      person_id: "14224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Carl Bartfield"
       person_id: "14224"
     - department: "direction"
@@ -455,6 +479,18 @@ people:
       role: "Costume Design"
       name: "Eaves Costume Company"
       person_id: "26502"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carlo Studios"
+      person_id: "14490"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves"
+      person_id: "ibdbp-eaves"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bertha Beres"
+      person_id: "9965"
   producers:
     - role: "producer"
       name: "Hyman Adler"
@@ -635,8 +671,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | William Heagney |
+| Lyricist | Tom Connell, William Heagney |
 | Musical Director | Fred Hoff |
 | Orchestration | Irving Schloss, Roy Webb |
+| Orchestrator | Irving Schloss, Roy Webb |
 | composer | William Heagney |
 | musical director | Fred Hoff |
 | orchestrator | Roy Webb |
@@ -655,7 +694,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bertha Beres, Eaves Costume Company |
+| Costume Designer | Bertha Beres, Eaves |
 | Scenic Design | Carlo Studios |
+| Scenic Designer | Carlo Studios |
 | costume designer | Bertha Beres |
 | scenic designer | Carlo Studios |
 
@@ -717,3 +758,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [There You Are](https://en.wikipedia.org/wiki/There_You_Are) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/there-you-are-11542): opening-night credits, orchestra and understudies.

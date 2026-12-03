@@ -192,6 +192,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Assistant"
+      name: "Iris O'Connor"
+      person_id: "48629"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,6 +359,7 @@ No design credits recorded.
 | Company Manager | Jack Potter |
 | General Manager | Morton Gottlieb |
 | Press Representative | Martin Shwartz, Richard Maney |
+| Production Assistant | Iris O'Connor |
 | Production Stage Manager | Warren Crane |
 | RSC Repertory Stage Manager | Peter Dalby |
 | advertising | Ingram Ash |

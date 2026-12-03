@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jennifer Dubedat - Jan 1928"
+      performer: "Lynn Fontanne"
+      person_id: "70432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter"
+      performer: "Edward Hartford"
+      person_id: "27956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cutler Walpole"
+      performer: "Earle Larimore"
+      person_id: "26476"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,7 +185,7 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Settings by"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -187,6 +208,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Barbara Bruce"
       person_id: "8156"
+    - role: "Stage Manager"
+      name: "Edward Hartford"
+      person_id: "27956"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,12 +304,15 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Secretary; Redpenny | Charles Romano |
+| A Waiter | Edward Hartford |
 | A Waiter | Leonard Perry |
 | Dr. Blenkinsop | Henry Travers |
+| Dr. Cutler Walpole | Earle Larimore |
 | Dr. Cutler Walpole | Philip Leigh |
 | Dr. Schultzmacher | Morris Carnovsky |
 | Emmy | Helen Westley |
 | Jennifer Dubedat | Margalo Gillmore |
+| Jennifer Dubedat - Jan 1928 | Lynn Fontanne |
 | Louis Dubedat | Alfred Lunt |
 | Minnie Tinwell | Phyllis Connard |
 | Redpenny | Charles Romano |
@@ -325,7 +352,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Jo Mielziner |
-| Scenic Designer | Jo Mielziner |
+| Settings by | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -340,7 +367,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Barbara Bruce |
-| Stage Manager | Albert Cowles |
+| Stage Manager | Albert Cowles, Edward Hartford |
 | assistant stage manager | Barbara Bruce |
 | stage manager | Albert Cowles |
 

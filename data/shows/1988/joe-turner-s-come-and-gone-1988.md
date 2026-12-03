@@ -330,15 +330,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -723,8 +717,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Mitchell Brower |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |

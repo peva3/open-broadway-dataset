@@ -325,7 +325,7 @@ people:
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
-      role: "Dance & incidental music by"
+      role: "incidental music by"
       name: "John Berkman"
       person_id: "56897"
     - department: "writing"
@@ -573,13 +573,13 @@ No guest appearances recorded.
 | Additional orchestrations by | Jonathan Tunick, Robert Russell Bennett |
 | Composer | Claibe Richardson |
 | Dance & incidental music | John Berkman |
-| Dance & incidental music by | John Berkman |
 | Lyricist | Kenward Elmslie |
 | Music Arrangements | J. |
 | Music arrangements | Claibe Richardson |
 | bookwriter/lyricist | Kenward Elmslie |
 | composer | Claibe Richardson |
 | dance/incidental music | John Berkman |
+| incidental music by | John Berkman |
 | music arrangements | j Ver Planck |
 | music arranger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestrator (additional orchestrations) | Robert Russell Bennett |

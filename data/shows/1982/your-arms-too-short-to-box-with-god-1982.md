@@ -234,17 +234,13 @@ people:
       name: "Alex Bradford"
       person_id: "2459"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "HB Barnum"
       person_id: "42762"
     - department: "music"
       role: "Dance music by"
       name: "HB Barnum"
       person_id: "42762"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Robert (Butch) Sam"
-      person_id: "ibdbp-robertbutchsam"
     - department: "writing"
       role: "bookwriter"
       name: "Vinnette Carroll"
@@ -348,12 +344,6 @@ people:
     - role: "Co-Producer"
       name: "Urban Arts Theatre"
       person_id: "106450"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
-    - role: "Producer"
-      name: "Urban Arts Theatre (Anita MacShane, Producing Director)"
-      person_id: "ibdbp-urbanartstheatreanitamacshaneproducingdirector"
   crew:
     - role: "general manager"
       name: "Alecia Parker"
@@ -656,7 +646,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Robert, Robert (Butch) Sam |
+| Assistant Conductor | Robert |
 | Composer | Alex Bradford |
 | Conductor | Michael Powell |
 | Dance Music | HB Barnum |
@@ -664,8 +654,8 @@ No guest appearances recorded.
 | Lyricist | Alex Bradford |
 | Music Arrangements | Michael Powell |
 | Music Orchestrations | HB Barnum |
-| Music orchestrated by | HB Barnum |
 | Musical Director | Michael Powell |
+| Orchestrator | HB Barnum |
 | assistant conductor | "Butch" Robert Sam |
 | composer (additional music) | Micki Grant |
 | composer/lyricist | Alex Bradford |
@@ -706,7 +696,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jerry R Moore |
 | Co-Producer | Urban Arts Theatre |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Urban Arts Theatre (Anita MacShane, Producing Director) |
+| Producer | Barry &amp; Fran Weissler |
 | associate producer | Jerry R Moore |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

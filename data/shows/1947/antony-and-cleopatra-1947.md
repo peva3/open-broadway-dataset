@@ -310,6 +310,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scarus Dercetas (a soldier of Antony)"
+      performer: "Anthony Randall"
+      person_id: "ibdbp-anthonyrandall"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -326,8 +333,16 @@ people:
       role: "Incidental Music"
       name: "Paul Nordoff"
       person_id: "87875"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Nordoff"
+      person_id: "87875"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -338,12 +353,20 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
     - department: "design"
       role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Leo Kerz"
       person_id: "66098"
   producers:
@@ -390,6 +413,9 @@ people:
     - role: "Press Representative"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "Production Assistant"
+      name: "James Neilson"
+      person_id: "51964"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -562,6 +588,7 @@ No pre-Broadway engagement recorded.
 | Pompey | Joseph Holland |
 | Proculeius | Charlton Heston |
 | Scarus Dercetas | Tony Randall |
+| Scarus Dercetas (a soldier of Antony) | Anthony Randall |
 | Silius | Charles Nolte |
 | Taurus | Gilbert Reade |
 | Thyreus | Robert Carricart |
@@ -589,6 +616,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Nordoff |
+| Incidental music by | Paul Nordoff |
 | composer | Mark Bennett |
 | composer (incidental music) | Paul Nordoff |
 
@@ -596,6 +624,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -604,6 +633,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
@@ -622,6 +652,7 @@ No guest appearances recorded.
 | General Manager | Gertrude Macy |
 | General Stage Manager | James Neilson |
 | Press Representative | Lorella Val Mery |
+| Production Assistant | James Neilson |
 | Stage Manager | Windsor Lewis |
 | assistant stage manager | James Grudier |
 | company manager | William G Tisdale |
@@ -690,5 +721,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Antony and Cleopatra](https://en.wikipedia.org/wiki/Antony_and_Cleopatra) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/antony-and-cleopatra-1803): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

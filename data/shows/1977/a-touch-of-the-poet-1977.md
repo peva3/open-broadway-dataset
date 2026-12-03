@@ -306,9 +306,6 @@ people:
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
-    - role: "Advertising"
-      name: "Matthew Serino & Associates"
-      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,7 +504,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
+| Advertising | Matthew Serino &amp; Associates |
 | Casting Consultant | Marjorie Martin |
 | Company Manager | Malcolm Allen |
 | General Manager | Leonard A Mulhern |

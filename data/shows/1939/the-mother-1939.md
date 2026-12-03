@@ -128,6 +128,10 @@ people:
       role: "Scenic Design"
       name: "Lester Polakov"
       person_id: "66863"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
   producers:
     - role: "producer (in association with)"
       name: "Kathleen Robinson"
@@ -285,6 +289,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | scenic designer | Lester Polakov |
 
 ## Producing and Management
@@ -344,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mother](https://en.wikipedia.org/wiki/The_Mother) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mother-12448): opening-night credits, orchestra and understudies.

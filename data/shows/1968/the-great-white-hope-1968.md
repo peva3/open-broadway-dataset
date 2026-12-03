@@ -960,6 +960,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eleanor Bachman"
+      performer: "Terrence O'Connor"
+      person_id: "103494"
+      covers: null
+      start: null
+      end: null
     - character: "Mrs. Jefferson"
       performer: "Ruby Greene Aspinall"
       person_id: "96727"
@@ -1548,6 +1554,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cuban Boy | Donald Girard | Understudy/Swing |
 | Deacon | Philip Lindsay | Understudy/Swing |
 | El Jefe | Edd K Gasper | Understudy/Swing |
+| Eleanor Bachman | Terrence O'Connor | Understudy/Swing |
 | Fred | Dan Priest | Understudy/Swing |
 | Government Agent | Tom Ellis | Understudy/Swing |
 | Jack Jefferson | J A Preston | Understudy/Swing |

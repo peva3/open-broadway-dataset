@@ -311,6 +311,9 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Production Assistant"
+      name: "Shirley Farmer"
+      person_id: "99908"
     - role: "Master Carpenter"
       name: "Howard McDonald"
       person_id: "47484"
@@ -531,6 +534,7 @@ No music credits recorded.
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Master Carpenter | Howard McDonald |
 | Press Representative | Anne Sloper, Glendon Allvine, Robert Feinberg |
+| Production Assistant | Shirley Farmer |
 | Production Coordinator | Ira Bernstein |
 | Production Manager | Louis Criss |
 | Production Stage Manager | Harry Young |

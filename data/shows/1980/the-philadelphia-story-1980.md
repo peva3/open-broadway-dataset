@@ -305,9 +305,6 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
       person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
-    - role: "Executive Producer"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -351,9 +348,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,7 +533,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Executive Producer | McCann &amp; Nugent Productions, Inc. |
 | Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -548,7 +542,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |
 | Press Representative | Hunt / Pucci Associates |

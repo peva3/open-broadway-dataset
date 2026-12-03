@@ -606,6 +606,15 @@ people:
     - role: "General Press Representative"
       name: "Solters / Roskin / Friedman, Inc."
       person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Assistant to Mr. Kidd"
+      name: "Bonnie Evans"
+      person_id: "12411"
+    - role: "Assistant to Mr. Kidd"
+      name: "Randy Doney"
+      person_id: "91361"
+    - role: "Production Assistant"
+      name: "Jay Binder"
+      person_id: "53242"
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -855,11 +864,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Kidd | Bonnie Evans, Randy Doney |
 | Company Manager | David Hedges |
 | Dance Captain | Dennis Batutis |
 | General Manager | Jack Schlissel, James Walsh |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Press Representative | Anne Obert Weinberg, Kevin Patterson, Milly Schoenbaum |
+| Production Assistant | Jay Binder |
 | Production Stage Manager | Conwell S. Worthington II |
 | Stage Manager | John M Galo |
 | assistant to mr. kidd | Bonnie Evans |

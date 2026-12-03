@@ -282,7 +282,7 @@ people:
       person_id: "22374"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Associate Scenic Design by"
@@ -880,7 +880,7 @@ No music credits recorded.
 | Lighting Design | David Weiner |
 | Lighting Designer | David Weiner |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Scenic Design | David Rockwell |
 | Scenic Designer | David Rockwell |
 | Sound Design | David Van+Tieghem |

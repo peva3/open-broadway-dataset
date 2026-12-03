@@ -365,6 +365,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Assistant"
+      name: "Doris Blum"
+      person_id: "24626"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -660,6 +663,7 @@ No music credits recorded.
 | Company Manager | Harold Kusell, Oscar E Olesen |
 | General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
+| Production Assistant | Doris Blum |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | John Maxtone Graham |
 | advertising | Lawrence Weiner And Associates |

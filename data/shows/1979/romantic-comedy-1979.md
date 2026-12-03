@@ -127,6 +127,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Phoebe Craddock"
+      performer: "Julia MacKenzie"
+      person_id: "ibdbp-juliamackenzie"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -245,12 +251,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,6 +361,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Jason Carmichael; Leo Janowitz | Wayne Carson | Understudy/Swing |
 | Phoebe Craddock | Ellen Tobie | Understudy/Swing |
+| Phoebe Craddock | Julia MacKenzie | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -409,10 +410,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
-| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Wayne Carson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

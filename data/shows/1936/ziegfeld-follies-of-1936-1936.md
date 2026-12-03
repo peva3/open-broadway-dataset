@@ -933,6 +933,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"He Hasn't A Thing Except Me\" Singer"
+      performer: "Fannie Brice"
+      person_id: "ibdbp-fanniebrice"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "Ben Yost's Varsity Eight"
       performer: "George Herman"
       person_id: "38887"
@@ -940,7 +947,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Bigley Dr. Fradler's Dilemma"
+    - character: "Mrs. Bigley (Dr. Fradler's Dilemma)"
       performer: "Marjorie Leach"
       person_id: "74430"
       billing: null
@@ -1476,6 +1483,7 @@ No pre-Broadway engagement recorded.
 | "(My) Red Letter Day" Performer; "Sentimental Weather" Singer/Dancer | Cherry Preisser |
 | "(My) Red Letter Day" Performer; "Sentimental Weather" Singer/Dancer | June Preisser |
 | "(My) Red Letter Day" Performer; "Sentimental Weather" Singer/Dancer; Aviator; Messenger Boy | Duke McHale |
+| "He Hasn't A Thing Except Me" Singer | Fannie Brice |
 | "He Hasn't A Thing Except Me" Singer; Baby Snooks; Myrtle Oppenshaw; Norma Shaeffer; Ruby Blondell; Zuleika | Fanny Brice |
 | "I Can't Get Started With You" Singer; "The Voice of Friendship" Performer; Bing Powell; Director; Operator; Rexford Givewell; Sir Robert | Bob Hope |
 | "Isle in the West Indies" Dancer; "Maharanee" Performer | Josephine Baker |
@@ -1540,7 +1548,7 @@ No pre-Broadway engagement recorded.
 | Lady De Vere; Miss Gherkin; Mrs. Higgins; "Dancing to Our Score" Performer; "I Can't Get Started With You" Singer; "The Economic Situation" Singer | Eve Arden |
 | Mistress | Lyn Leslie |
 | Mistress; The Girl in Blue; Ziegfeld Follies Show Girl | Lyn Leslie |
-| Mrs. Bigley Dr. Fradler's Dilemma | Marjorie Leach |
+| Mrs. Bigley (Dr. Fradler's Dilemma) | Marjorie Leach |
 | Nymph | Vera Haal |
 | Nymph | Peggy Quinn |
 | Nymph; Ziegfeld Follies Show Girl | Ula Love |

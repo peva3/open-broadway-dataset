@@ -236,9 +236,9 @@ people:
     - role: "Press Associate"
       name: "Susan L Schulman"
       person_id: "102126"
-    - role: "Press Associate"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Production Associate"
+      name: "Phyllis Dukore"
+      person_id: "90036"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,7 +463,8 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Joseph M Grossman |
 | General Manager | Philip Adler |
-| Press Associate | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Dick Williams, Susan L Schulman, Virginia Holden |
+| Press Associate | Bill Doll &amp; Company, Inc., Dick Williams, Susan L Schulman, Virginia Holden |
+| Production Associate | Phyllis Dukore |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Gene Tyburn |
 | company manager | Joseph M Grossman |

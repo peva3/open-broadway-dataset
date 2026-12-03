@@ -451,10 +451,30 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "bookwriter"
       name: "Laurence Schwab"
       person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "choreographer"
       name: "Charles Weidman"
@@ -471,12 +491,20 @@ people:
       role: "Choreographer"
       name: "Charles Weidman"
       person_id: "17134"
+    - department: "direction"
+      role: "Director"
+      name: "José Ruben"
+      person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
     - department: "design"
       role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Oliver Smith"
       person_id: "85993"
   producers:
@@ -658,6 +686,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Oscar Hammerstein II |
 | composer | Sigmund Romberg |
 
 ## Direction and Choreography
@@ -665,6 +695,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Charles Weidman |
+| Director | José Ruben |
 | Staging | José Ruben |
 | choreographer | Charles Weidman |
 | director (staging) | José Ruben |
@@ -674,6 +705,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | scenic designer | Oliver Smith |
 
 ## Producing and Management
@@ -732,3 +764,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The New Moon](https://en.wikipedia.org/wiki/The_New_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-new-moon-470656): opening-night credits, orchestra and understudies.

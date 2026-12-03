@@ -236,6 +236,9 @@ people:
     - role: "Press Representative"
       name: "Ruth D Smuckler"
       person_id: "97115"
+    - role: "General Manager"
+      name: "Jose Véga"
+      person_id: "59334"
     - role: "Company Manager"
       name: "R. Tyler Gatchell, Jr."
       person_id: "pbp-rtylergatchelljr"
@@ -418,6 +421,7 @@ No music credits recorded.
 | Assistant Press Representative | Harriett Trachtenberg |
 | Assistant Stage Manager | Garth Dolderer |
 | Company Manager | R. Tyler Gatchell, Jr. |
+| General Manager | Jose Véga |
 | General Press Representative | Betty Lee Hunt |
 | Press Representative | Betty Lee Hunt, Henry Luhrman, Ruth D Smuckler |
 | Production Manager | Charles Gray |

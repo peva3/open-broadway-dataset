@@ -179,7 +179,7 @@ people:
       name: "Jonathan Dove"
       person_id: "59122"
     - department: "music"
-      role: "Incidental music by"
+      role: "Composer"
       name: "Jonathan Dove"
       person_id: "59122"
     - department: "writing"
@@ -255,6 +255,10 @@ people:
       name: "John A Leonard"
       person_id: "56723"
     - department: "design"
+      role: "Lighting design in association with"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
       role: "Assistant Set Designer"
       name: "Giles Cadle"
       person_id: "40539"
@@ -314,6 +318,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "U.S. Casting Consultant"
+      name: "Pat McCorkle, C.S.A."
+      person_id: "ibdbp-patmccorklecsa"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,8 +657,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jonathan Dove |
 | Incidental Music | Jonathan Dove |
-| Incidental music by | Jonathan Dove |
 | composer (incidental music) | Jonathan Dove |
 
 ## Direction and Choreography
@@ -672,6 +679,7 @@ No guest appearances recorded.
 | Costume Designer | Paul Brown |
 | Lighting Design | Wayne Dowdeswell |
 | Lighting Designer | Wayne Dowdeswell |
+| Lighting design in association with | Rui Rita |
 | Scenic Design | Peter J Davison |
 | Scenic Designer | Peter J Davison |
 | Sound Design | John Leonard |
@@ -702,6 +710,7 @@ No guest appearances recorded.
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Dianne Trulock |
 | Technical Supervisor | Gene O'Donovan |
+| U.S. Casting Consultant | Pat McCorkle, C.S.A. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
 | general manager | Stuart Thompson Productions |

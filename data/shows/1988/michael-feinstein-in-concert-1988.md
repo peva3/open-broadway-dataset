@@ -132,7 +132,7 @@ people:
       person_id: "59192"
     - role: "Associate Producer"
       name: "Peter Kapp"
-      person_id: "ibdbp-peterkapp"
+      person_id: "pbp-peterkapp"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"

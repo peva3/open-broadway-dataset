@@ -224,9 +224,30 @@ people:
     - role: "Stage Manager"
       name: "Maxine Taylor"
       person_id: "77515"
+    - role: "Assistant to Mr. Freedman"
+      name: "Bolen High"
+      person_id: "12367"
+    - role: "Production Assistant"
+      name: "Meri Krassner"
+      person_id: "ibdbp-merikrassner"
+    - role: "Production Assistant"
+      name: "Johnny Clontz"
+      person_id: "ibdbp-johnnyclontz"
+    - role: "Production Assistant"
+      name: "Sue Kesselman"
+      person_id: "ibdbp-suekesselman"
+    - role: "Production Assistant"
+      name: "Vincent Sorrentino"
+      person_id: "107473"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Schmidt"
+      name: "John Beatty"
+      person_id: "56872"
+    - role: "Production Assistant for Mr. Schmidt"
+      name: "Maxine Klein"
+      person_id: "77490"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,9 +396,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
+| Assistant to Mr. Freedman | Bolen High |
+| Assistant to Mr. Schmidt | John Beatty |
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Susan L Schulman |
+| Production Assistant | Johnny Clontz, Meri Krassner, Sue Kesselman, Vincent Sorrentino |
+| Production Assistant for Mr. Schmidt | Maxine Klein |
 | Production Associate | EJ Oshins |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Maxine Taylor |

@@ -240,7 +240,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "A. Augustus McNeal of New York"
+    - character: "A. Augustus McNeal (of New York)"
       performer: "Charles D Brown"
       person_id: "16136"
       billing: null
@@ -415,7 +415,7 @@ No pre-Broadway engagement recorded.
 | A Stenographer | Gerrie Worthing |
 | A Stenographer | Helen Buck |
 | A. Augustus McNeal | Charles O Brown |
-| A. Augustus McNeal of New York | Charles D Brown |
+| A. Augustus McNeal (of New York) | Charles D Brown |
 | Assistant Camera Man | Delancey Cleveland |
 | Assistant Camera Man | Andy Anderson |
 | Baldy O'Mara | Jack Byrne |

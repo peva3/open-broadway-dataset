@@ -280,7 +280,7 @@ people:
       name: "Dean Fuller"
       person_id: "22570"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -321,6 +321,10 @@ people:
       person_id: "79168"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Bonnie Walker"
       person_id: "12453"
     - department: "design"
@@ -532,13 +536,14 @@ No guest appearances recorded.
 | Composer | Dean Fuller, Matt Dubey |
 | Lyricist | Dean Fuller, Matt Dubey |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Richard Parrinello |
+| Orchestrator | Jonathan Tunick |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Bonnie Walker |
 | Assistant Choreographer | Bonnie Walker |
 | Choreographer | Michael Shawn |
 | Director | Neal Kenyon |

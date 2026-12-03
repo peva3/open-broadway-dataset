@@ -511,7 +511,7 @@ people:
       name: "James Lipton"
       person_id: "51816"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
@@ -818,8 +818,8 @@ No guest appearances recorded.
 | Lyricist | James Lipton |
 | Music Arrangements | Robert Ginzler |
 | Music Orchestrations | Robert Ginzler |
-| Music orchestrated by | Robert Ginzler |
 | Musical Director | Herbert Greene |
+| Orchestrator | Robert Ginzler |
 | Vocal Arrangements | Herbert Greene |
 | Vocal arrangements by | Herbert Greene |
 | composer | Sol Berkowitz |

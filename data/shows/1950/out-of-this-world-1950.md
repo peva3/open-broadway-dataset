@@ -575,6 +575,21 @@ people:
     - role: "Press Representative"
       name: "Dorothy Ross"
       person_id: "25361"
+    - role: "Assistant to Mr. Davenport"
+      name: "Irving Schlein"
+      person_id: "48800"
+    - role: "Assistant to Miss de Mille"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - role: "Assistant to Miss Holm"
+      name: "Ray Harrison"
+      person_id: "91530"
+    - role: "Assistant to Mr. Ayers"
+      name: "Forrest Thayer"
+      person_id: "34450"
+    - role: "Assistant to Mr. Ayers"
+      name: "Frank Thompson"
+      person_id: "36014"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -851,6 +866,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Milton |
+| Assistant to Miss Holm | Ray Harrison |
+| Assistant to Miss de Mille | Dania Krupska |
+| Assistant to Mr. Ayers | Forrest Thayer, Frank Thompson |
+| Assistant to Mr. Davenport | Irving Schlein |
 | Ballet Captain | Glen Tetley |
 | General Manager | C Edwin Knill |
 | Music Contractor | Morris Stonzek |

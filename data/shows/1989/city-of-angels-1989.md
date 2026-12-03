@@ -520,6 +520,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Chrissy Faith"
+      person_id: "17795"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ray DeMattis"
+      person_id: "91498"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jan Maxwell"
+      person_id: "52411"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Millie Whiteside"
+      person_id: "pbp-milliewhiteside"
+      covers: null
+      start: null
+      end: null
+    - character: "Alaura Kingsley, Carla Haywood, Gabby, Bobbi, Oolie, Donna"
+      performer: "Alison Bevan"
+      person_id: "3582"
+      covers: null
+      start: null
+      end: null
+    - character: "Stine, Munoz, Buddy Fidler"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Six"
+      performer: "Lyle Kanouse"
+      person_id: "70340"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Fidler, Irwin S. Irving, Sonny, Luther Kingsley, Werner Kriegler, Dr. Mandril, Barber, Orderly, Mahoney, Del Dacosta, Commissioner Gaines"
+      performer: "William Linton"
+      person_id: "111081"
+      covers: null
+      start: null
+      end: null
+    - character: "Carla Haywood, Alaura Kingsley"
+      performer: "Marguerite MacIntyre"
+      person_id: "72979"
+      covers: null
+      start: null
+      end: null
+    - character: "Alaura Kingsley, Carla Haywood, Gabby, Bobbi"
+      performer: "Susan Terry"
+      person_id: "102207"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabby, Bobbi, Stand-In"
+      performer: "Elizabeth Ward"
+      person_id: "pbp-elizabethward"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Six, Luther Kingsley, Werner Kriegler, Dr. Mandril, Commissioner Gaines"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -563,8 +635,32 @@ people:
       role: "Vocal Arrangements"
       name: "Yaron Gershovsky"
       person_id: "112235"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Zippel"
+      person_id: "22452"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Billy Byers"
+      person_id: "11476"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Yaron Gershovsky"
+      person_id: "112235"
     - department: "writing"
       role: "bookwriter"
+      name: "Larry Gelbart"
+      person_id: "64702"
+    - department: "writing"
+      role: "Book Writer"
       name: "Larry Gelbart"
       person_id: "64702"
     - department: "direction"
@@ -593,6 +689,14 @@ people:
       person_id: "98509"
     - department: "direction"
       role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Sandy Roveta"
+      person_id: "98558"
+    - department: "direction"
+      role: "Fight Staging by"
       name: "BH Barry"
       person_id: "7994"
     - department: "design"
@@ -641,6 +745,38 @@ people:
       person_id: "87283"
     - department: "design"
       role: "Associate Lighting Design"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bernard Fox"
+      person_id: "9595"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Mr. Edelman's hair designed by"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Michael Lincoln"
       person_id: "78902"
   producers:
@@ -750,6 +886,39 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bruce A Hoover"
       person_id: "13111"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Mundinger"
+      person_id: "76742"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Casting Associate"
+      name: "Tara Jayne Rubin"
+      person_id: "ibdbp-tarajaynerubin"
+    - role: "Assistant to Mr. Wagner"
+      name: "David Peterson"
+      person_id: "22136"
+    - role: "Assistant to Mr. Wagner"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - role: "Assistant to Mr. Wagner"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - role: "Assistant to Ms. Klotz"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "Assistant to Ms. Klotz"
+      name: "Jan Finnell"
+      person_id: "ibdbp-janfinnell"
+    - role: "Assistant to Mr. Gallo"
+      name: "Kim Davis"
+      person_id: "63790"
   orchestra:
     - instrument: "guitar"
       performer: "Bob Rose"
@@ -842,6 +1011,34 @@ people:
     - instrument: "Violin"
       performer: "Cenovia Cummins"
       person_id: "15747"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dave Fink"
+      person_id: "pbp-davefink"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Byron Stripling"
+      person_id: "13658"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dave Rogers"
+      person_id: "ibdbp-daverogers"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Sy Berger"
+      person_id: "pbp-syberger"
+      chair: null
+    - instrument: "Trombones"
+      performer: "George Flynn"
+      person_id: "38730"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2155,14 +2352,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alaura Kingsley, Carla Haywood, Gabby, Bobbi | Susan Terry | Understudy/Swing |
+| Alaura Kingsley, Carla Haywood, Gabby, Bobbi, Oolie, Donna | Alison Bevan | Understudy/Swing |
 | Alaura Kingsley; Bobbi; Carla Haywood; Gabby | Carolee Carmello | Understudy/Swing |
 | Anna; Donna; Mallory Kingsley; Margie; Oolie | Jacquey Maltby | Understudy/Swing |
 | Barber | Alvin Lum | Understudy/Swing |
+| Big Six | Lyle Kanouse | Understudy/Swing |
+| Big Six, Luther Kingsley, Werner Kriegler, Dr. Mandril, Commissioner Gaines | Christopher Wynkoop | Understudy/Swing |
 | Big Six; Dr. Mandril; Luther Kingsley; Werner Kriegler | Evan Thompson | Understudy/Swing |
+| Buddy Fidler, Irwin S. Irving, Sonny, Luther Kingsley, Werner Kriegler, Dr. Mandril, Barber, Orderly, Mahoney, Del Dacosta, Commissioner Gaines | William Linton | Understudy/Swing |
 | Buddy Fidler; Irwin S. Irving; Munoz; Sonny; Stine | James Hindman | Understudy/Swing |
+| Carla Haywood, Alaura Kingsley | Marguerite MacIntyre | Understudy/Swing |
+| Gabby, Bobbi, Stand-In | Elizabeth Ward | Understudy/Swing |
 | Jimmy Powers; Stone | Tom Galantich | Understudy/Swing |
+| Stine, Munoz, Buddy Fidler | Adam Grupper | Understudy/Swing |
 | Swing; Bootsie; Margaret; Member of The Angel City 4 | Christine Faith | Understudy/Swing |
 | Swing; Commissioner Gaines; Del Dacosta; Gene; Mahoney; Member of The Angel City 4; Officer Pasco; Orderly | Marcus Neville | Understudy/Swing |
+| Understudy/Swing | Chrissy Faith | Understudy/Swing |
+| Understudy/Swing | Jan Maxwell | Understudy/Swing |
+| Understudy/Swing | Ray DeMattis | Understudy/Swing |
+| Understudy/Swing | Millie Whiteside | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2189,10 +2398,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Kathy Sommer |
+| Composer | Cy Coleman |
 | Conductor | Gordon Lowry Harrell |
+| Lyricist | David Zippel |
 | Music Orchestrations | Bill Byers |
 | Musical Director | Gordon Lowry Harrell |
+| Orchestrator | Billy Byers |
 | Vocal Arrangements | Cy Coleman, Yaron Gershovsky |
+| Vocal arrangements by | Cy Coleman, Yaron Gershovsky |
 | composer | Cy Coleman |
 | lyricist | David Zippel |
 | orchestrator | Billy Byers |
@@ -2202,9 +2415,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Sandy Roveta |
 | Assistant Choreographer | Sandra Roveta |
 | Director | Michael Blakemore |
 | Fight Director | BH Barry |
+| Fight Staging by | BH Barry |
 | assistant choreographer | Sandy Roveta |
 | choreographer | Walter Painter |
 | director | Michael Blakemore |
@@ -2215,12 +2430,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Michael Lincoln |
+| Associate Lighting Design by | Michael Lincoln |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Steve Atha |
+| Hair Styles by | Steve Atha |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Mr. Edelman's Hair Design | Patrik D Moreton |
+| Mr. Edelman's hair designed by | Patrik D Moreton |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Bernard Fox, Peter Fitzgerald |
+| Sound Designer | Bernard Fox, Peter Fitzgerald |
 | associate lighting designer | Michael Lincoln |
 | costume designer | Florence Klotz |
 | hair designer | Steve Atha |
@@ -2237,15 +2459,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Bruce A Hoover, John J Bonanni, Matthew T Mundinger |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Bruce A Hoover, John J Bonanni, Matthew Mundinger, Matthew T Mundinger |
+| Assistant to Mr. Gallo | Kim Davis |
+| Assistant to Mr. Wagner | Atkin Pace, Charles E McCarry, David Peterson |
+| Assistant to Ms. Klotz | Domingo Rodriguez, Jan Finnell |
 | Casting | Johnson Liff Associates |
+| Casting Associate | Tara Jayne Rubin |
 | Company Manager | Susan Gustafson |
 | Dance Captain | Jacquey Maltby |
 | Fight Captain | Herschel Sparber |
 | General Manager | Ralph Roseman |
 | General Press Representative | Bill Evans &amp; Associates |
 | Music Contractor | John Miller |
+| Press Representative | Becky Flora, Jim Randolph |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Brian Meister |
 | advertising | Inc. Serino Coyne |
@@ -2269,13 +2496,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Dave Fink |
 | Drums | Dave Fink, Dave Ratajczak |
 | French Horn | Peter Gordon |
 | Guitar | Bob Rose |
 | Keyboards | Kathy Sommer, Lee Musiker |
 | Percussion | Charles Descarfino |
 | Trombone | George Flynn, Jim Pugh, Sy Berger |
+| Trombones | George Flynn, Jim Pugh, Sy Berger |
 | Trumpet | Byron Stripling, David Rogers, Glenn Drewes |
+| Trumpets | Byron Stripling, Dave Rogers, Glenn Drewes |
 | Violin | Cenovia Cummins, Karl Kawahara |
 | drums | Dave Ratajczak |
 | french horn | Peter Gordon |
@@ -2382,6 +2612,7 @@ The setting is Hollywood, California in the late 1940s, with two stories occurri
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [City of Angels (musical)](https://en.wikipedia.org/wiki/City_of_Angels_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/city-of-angels-4261): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

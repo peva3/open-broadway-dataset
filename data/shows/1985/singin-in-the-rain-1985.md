@@ -545,13 +545,9 @@ people:
       name: "Arthur Freed"
       person_id: "7002"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Michael Dansicker"
-      person_id: "78581"
     - department: "writing"
       role: "Book Adaptation"
       name: "Betty Comden"
@@ -665,37 +661,33 @@ people:
       name: "Ann Belsky"
       person_id: "5196"
     - department: "design"
-      role: "Projection Consultants"
-      name: "Westerfield / Quitt Productions, Ltd."
-      person_id: "pbp-westerfieldquittproductionsltd"
-    - department: "design"
-      role: "Associate Sound Design"
-      name: "Richard Dunning"
-      person_id: "92677"
-    - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Speed Hopkins"
       person_id: "ibdbp-speedhopkins"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Michael Miller"
       person_id: "pbp-michaelmiller"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Robert Perdziola"
       person_id: "ibdbp-robertperdziola"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Loy Arcenas"
       person_id: "69701"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Glenn Lloyd"
       person_id: "ibdbp-glennlloyd"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Josie Caruso"
       person_id: "ibdbp-josiecaruso"
+    - department: "design"
+      role: "Projection Consultants"
+      name: "Westerfield / Quitt Productions, Ltd."
+      person_id: "pbp-westerfieldquittproductionsltd"
   producers:
     - role: "associate producer"
       name: "Eugene V Wolsk"
@@ -776,6 +768,21 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Assistant Company Manager"
+      name: "Jill Hurwitz"
+      person_id: "55386"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Acting Coach"
+      name: "Larry Moss"
+      person_id: "64760"
     - role: "Press Associate"
       name: "Peter Cromarty"
       person_id: "89086"
@@ -1378,14 +1385,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Michael Dansicker |
 | Composer | Arthur Freed, Nacio Herb Brown |
 | Lyricist | Arthur Freed |
 | Music Arrangements | Stanley Lebowsky |
 | Music Orchestrations | Larry Wilcox |
-| Music orchestrated by | Larry Wilcox |
 | Musical Director | Robert Billig |
 | Musical Supervisor | Stanley Lebowsky |
+| Orchestrator | Larry Wilcox |
 | associate conductor | Michael Dansicker |
 | composer | Nacio Herb Brown |
 | composer (additional) | Stanley Lebowsky |
@@ -1409,8 +1415,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Glenn Lloyd, Josie Caruso, Loy Arcenas, Michael Miller, Robert Perdziola, Speed Hopkins |
-| Associate Sound Design | Richard Dunning |
+| Assistant Scenic Design by | Glenn Lloyd, Josie Caruso, Loy Arcenas, Michael Miller, Robert Perdziola, Speed Hopkins |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair Design | Paul Huntley |
@@ -1445,11 +1450,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acting Coach | Larry Moss |
 | Advertising | Ash / LeDonne / Fisher, Jon Wilner |
+| Assistant Company Manager | Jill Hurwitz |
 | Assistant Stage Manager | Amy Pell |
 | Casting | Slater/MCL |
 | Company Manager | Steven Suskin |
 | General Press Representative | Shirley+Herz+Associates |
+| Music Contractor | Mel Rodnon |
+| Music Preparation Supervisor | Evan Morris, Mathilde Pincus |
 | Press Associate | Peter Cromarty |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |

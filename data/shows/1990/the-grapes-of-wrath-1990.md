@@ -492,10 +492,6 @@ people:
       role: "Incidental Music"
       name: "Michael Smith"
       person_id: "79188"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Michael Smith"
-      person_id: "79188"
     - department: "direction"
       role: "director"
       name: "Frank Galati"
@@ -553,17 +549,37 @@ people:
       name: "Kevin Rigdon"
       person_id: "63705"
     - department: "design"
-      role: "Lighting Designer"
-      name: "Kevin Rigdon"
-      person_id: "63705"
-    - department: "design"
       role: "Costume Designer"
       name: "Erin Quigley"
       person_id: "31388"
     - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
       role: "Sound Designer"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tim Oien"
+      person_id: "ibdbp-timoien"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mindy Wolfe"
+      person_id: "ibdbp-mindywolfe"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jennifer Carr"
+      person_id: "ibdbp-jennifercarr"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Valerie Spradling"
+      person_id: "106627"
   producers:
     - role: "producer"
       name: "Suntory International Corporation"
@@ -632,6 +648,12 @@ people:
     - role: "Company Manager"
       name: "Mitchell A Weiss"
       person_id: "81183"
+    - role: "Production Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
@@ -641,6 +663,9 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "Additional Casting"
+      name: "Susan Haskins"
+      person_id: "ibdbp-susanhaskins"
   orchestra:
     - instrument: "harmonica, saw, jaw harp, banjo"
       performer: "LJ Slavin"
@@ -1136,7 +1161,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael Smith |
-| Incidental music by | Michael Smith |
 | Musical Director | Michael Smith |
 
 ## Direction and Choreography
@@ -1152,7 +1176,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Mindy Wolfe |
+| Assistant Scenic Design by | Tim Oien |
+| Assistant Sound Design by | Jennifer Carr, Valerie Spradling |
 | Associate Lighting Design | Howard Werner |
+| Associate Lighting Design by | Howard Werner |
 | Costume Design | Erin Quigley |
 | Costume Designer | Erin Quigley |
 | Lighting Design | Kevin Rigdon |
@@ -1177,13 +1205,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting | Susan Haskins |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Mitchell A Weiss, Mitchell Weiss |
 | General Manager | Albert Poland |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative | Ellen Levene |
 | Production Stage Manager | Malcolm Ewen |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi, Theatre Services, Inc. |
 | Stage Manager | Janet Friedman, Robyn Karen Taylor |
 | advertising | Inc. Serino Coyne |
 | company manager | Mitchell A Weiss |

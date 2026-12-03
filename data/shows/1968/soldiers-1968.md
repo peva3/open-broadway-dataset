@@ -149,7 +149,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bell Bishop of Chichester"
+    - character: "Bell (Bishop of Chichester)"
       performer: "Tony Church"
       person_id: "ibdbp-tonychurch"
       billing: null
@@ -348,7 +348,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Actor (Kocjan) | James Luisi |
-| Bell Bishop of Chichester | Tony Church |
+| Bell (Bishop of Chichester) | Tony Church |
 | Churchill | John Colicos |
 | Dorland | Colin Fox |
 | Dorland's Son | Richard Monette |

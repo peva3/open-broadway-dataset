@@ -251,10 +251,6 @@ people:
       role: "Director"
       name: "Jed Harris"
       person_id: "54127"
-    - department: "direction"
-      role: "Assistant to the Director"
-      name: "Shirley Berick"
-      person_id: "99888"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -353,9 +349,21 @@ people:
     - role: "Company Manager"
       name: "SM Handelsman"
       person_id: "97709"
+    - role: "Assistant to Jed Harris"
+      name: "Shirley Berick"
+      person_id: "99888"
+    - role: "Casting Consultant"
+      name: "Jane Broder"
+      person_id: "52490"
     - role: "Press Representative"
       name: "James Proctor"
       person_id: "52038"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Edith Lutyens"
+      name: "Evelyn Erb"
+      person_id: "32864"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -607,7 +615,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | Shirley Berick |
 | Director | Jed Harris |
 | Staging | Jed Harris |
 | assistant to the director | Shirley Berick |
@@ -636,8 +643,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Donald Marye, Harry Young |
+| Assistant to Edith Lutyens | Evelyn Erb |
+| Assistant to Jed Harris | Shirley Berick |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Business Manager | Jack Schlissel |
 | Casting | Jane Broder |
+| Casting Consultant | Jane Broder |
 | Company Manager | SM Handelsman, Sam Handelsman, Tom Powers |
 | General Manager | Louis A Lotito |
 | Press Representative | James D Proctor, James Proctor, Merle Debuskey |

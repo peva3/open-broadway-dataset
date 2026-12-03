@@ -169,7 +169,7 @@ people:
       name: "James Raitt"
       person_id: "52064"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "James Raitt"
       person_id: "52064"
     - department: "writing"
@@ -257,7 +257,7 @@ people:
       name: "Dale Brownell"
       person_id: "20509"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Brian Monahan"
       person_id: "12916"
   producers:
@@ -586,9 +586,9 @@ No guest appearances recorded.
 | --- | --- |
 | Lyricist | Mitchell Parish |
 | Music Orchestrations | James Raitt |
-| Music orchestrated by | James Raitt |
 | Musical Director | James Raitt |
 | Musical Supervisor | James Raitt |
+| Orchestrator | James Raitt |
 | Vocal Arrangements | James Raitt |
 | Vocal arrangements by | James Raitt |
 | composer | Eleanor Young |
@@ -610,7 +610,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Brian Monahan |
+| Assistant Lighting Design by | Brian Monahan |
 | Costume Design | Mardi Philips |
 | Costume Designer | Mardi Philips |
 | Hair Design | Dale Brownell |

@@ -409,10 +409,6 @@ people:
       role: "Conductor"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Nick Cerrato"
-      person_id: "84651"
     - department: "writing"
       role: "bookwriter"
       name: "Bob Fosse"
@@ -447,6 +443,10 @@ people:
       person_id: "11992"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "direction"
@@ -514,23 +514,23 @@ people:
       name: "Romaine Greene"
       person_id: "95574"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "William Barclay"
       person_id: "110223"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Charles Beals"
       person_id: "ibdbp-charlesbeals"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Arnold S Levine"
       person_id: "6738"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Peggy Eisenhauer"
       person_id: "88542"
     - department: "design"
-      role: "Assistant Hair Design"
+      role: "Assistant Hair Design by"
       name: "Werner Sherer"
       person_id: "109731"
   producers:
@@ -628,12 +628,36 @@ people:
     - role: "General Manager"
       name: "Joseph Harris Associates, Inc."
       person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Music Preparation"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation"
+      name: "Christine Ambrose"
+      person_id: "ibdbp-christineambrose"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Synthesizer Programmer"
+      name: "Myles Chase"
+      person_id: "83101"
+    - role: "Synthesizer Programmer"
+      name: "Peter Phillips"
+      person_id: "89381"
+    - role: "Synthesizer Programmer"
+      name: "Jeffrey Halpern"
+      person_id: "ibdbp-jeffreyhalpern"
+    - role: "Synthesizer Programmer"
+      name: "Teese Gohl"
+      person_id: "ibdbp-teesegohl"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Myles Chase"
@@ -1054,7 +1078,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Nick Cerrato |
 | Conductor | Gordon Lowry Harrell |
 | Music Arrangements | Gordon Lowry Harrell |
 | Music Orchestrations | Ralph Burns |
@@ -1069,6 +1092,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Linda Haberman |
+| Associate Choreographed by | Christopher Chadman |
 | Associate Choreographer | Christopher Chadman |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
@@ -1080,11 +1104,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Arnold S Levine |
-| Assistant Hair Design | Werner Sherer |
-| Assistant Lighting Design | Peggy Eisenhauer |
-| Assistant Scenic Design | Charles Beals |
-| Associate Scenic Design | William Barclay |
+| Assistant Costume Design by | Arnold S Levine |
+| Assistant Hair Design by | Werner Sherer |
+| Assistant Lighting Design by | Peggy Eisenhauer |
+| Assistant Scenic Design by | Charles Beals |
+| Associate Scenic Design by | William Barclay |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Romaine Green |
@@ -1114,16 +1138,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Kenneth Hanson, Randall Whitescarver |
 | Casting | Howard Feuer |
 | Company Manager | Steven H David |
 | Dance Captain | Valarie Pettiford |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Contractor | Seymour Red Press |
+| Music Preparation | Chelsea Music Services, Inc., Christine Ambrose, Mathilde Pincus |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Barry Kearsley, Perry Cline |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Synthesizer Programmer | Jeffrey Halpern, Myles Chase, Peter Phillips, Teese Gohl |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
 | casting | Howard Feuer |

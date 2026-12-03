@@ -576,7 +576,7 @@ people:
       name: "Maxwell Anderson"
       person_id: "77521"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
     - department: "writing"
@@ -917,8 +917,8 @@ No guest appearances recorded.
 | Lyricist | Maxwell Anderson |
 | Music Orchestrations | Kurt Weill |
 | Music Orchestrator | Kurt Weill |
-| Music orchestrated by | Kurt Weill |
 | Musical Director | Karen Gustafson |
+| Orchestrator | Kurt Weill |
 | composer | Kurt Weill |
 | lyricist | Maxwell Anderson |
 | musical director | Karen Gustafson |

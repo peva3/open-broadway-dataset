@@ -168,6 +168,9 @@ people:
     - role: "Production Stage Manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Assistant to Jules Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,6 +322,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jules Fisher | Marc B Weiss |
 | General Press Representative | Jane Friedman, Samuel J Friedman |
 | Production Stage Manager | Ben D Kranz, Ben Kranz |
 | production stage manager | Ben D Kranz |

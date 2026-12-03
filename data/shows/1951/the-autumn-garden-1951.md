@@ -207,6 +207,9 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Assistant to Mr. Bay"
+      name: "May Callas"
+      person_id: "77585"
     - role: "Master Electrician"
       name: "Richard Raven"
       person_id: "93075"
@@ -381,6 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Leonard Patrick |
+| Assistant to Mr. Bay | May Callas |
 | General Manager | Max Allentuck |
 | Master Electrician | Richard Raven |
 | Press Representative | Richard Maney, Sol Jacobson |

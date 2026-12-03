@@ -306,7 +306,7 @@ people:
       person_id: "29619"
     - role: "Producer"
       name: "Stephen Graham"
-      person_id: "pbp-stephengraham"
+      person_id: "ibdbp-stephengraham"
     - role: "Associate Producer"
       name: "Sylvia Brennick"
       person_id: "102613"
@@ -371,9 +371,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Casting Consultant"
       name: "Johnson Liff Associates"
       person_id: "58990"
@@ -942,7 +939,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting Consultant | Johnson Liff Associates |
 | Company Manager | Jane Tamlyn |
 | General Manager | Next Wave Management |

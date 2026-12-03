@@ -147,12 +147,20 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director (staging)"
       name: "George Schaefer"
       person_id: "39374"
     - department: "direction"
       role: "Staging"
+      name: "George Schaefer"
+      person_id: "39374"
+    - department: "direction"
+      role: "Director"
       name: "George Schaefer"
       person_id: "39374"
     - department: "design"
@@ -181,6 +189,22 @@ people:
       person_id: "85110"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -370,6 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
@@ -378,9 +403,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Robert O'Hearn |
+| Lighting Designer | Robert O'Hearn |
 | Scenic Design | Robert O'Hearn |
+| Scenic Designer | Robert O'Hearn |
 | costume designer | Noel Taylor |
 | hair designer | Ronald De Mann |
 | lighting designer | Robert O'Hearn |
@@ -453,4 +482,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Apple Cart](https://en.wikipedia.org/wiki/The_Apple_Cart) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-apple-cart-2570): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

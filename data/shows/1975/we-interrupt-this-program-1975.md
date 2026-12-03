@@ -314,6 +314,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Al Seaver"
+      performer: "Howard Rollins Jr."
+      person_id: "47524"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -363,6 +369,22 @@ people:
       person_id: "71979"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Shearing"
       person_id: "50650"
   producers:
@@ -421,6 +443,9 @@ people:
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -548,6 +573,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Al Seaver | Howard Rollins Jr. | Understudy/Swing |
 | Al Seaver | Howard E. Rollins, Jr. | Understudy/Swing |
 | Albert Woodley; Patrolman Walker | Miller Lide | Understudy/Swing |
 | Amanda Williams; Mrs. Johnson | Esther Benson | Understudy/Swing |
@@ -584,9 +610,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Pearl Somner |
 | lighting designer | Marc B Weiss |
 | scenic designer | Robert Randolph |
@@ -606,7 +636,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash |
+| Advertising | Jeff Ash, Jeffrey Ash |
 | Assistant to Mr. Weiss | Judith Binus |
 | Company Manager | Joel Wyman |
 | Press Consultant | David Powers |
@@ -664,3 +694,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [We Interrupt This Program... (play)](https://en.wikipedia.org/wiki/We_Interrupt_This_Program..._%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/we-interrupt-this-program-3741): opening-night credits, orchestra and understudies.

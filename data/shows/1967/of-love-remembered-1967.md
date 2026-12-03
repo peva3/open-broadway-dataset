@@ -224,6 +224,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Associate"
+      name: "Barbara Rhodes"
+      person_id: "8363"
     - role: "General Press Representative"
       name: "Artie Solomon"
       person_id: "7427"
@@ -382,6 +385,7 @@ No guest appearances recorded.
 | Company Manager | Martin Cohen |
 | General Manager | Richard Osorio |
 | General Press Representative | Arthur Solomon, Artie Solomon, Irene Pinn |
+| Production Associate | Barbara Rhodes |
 | Production Manager | Stephen Gardner |
 | Stage Manager | William Chambers |
 | stage manager | William Chambers |

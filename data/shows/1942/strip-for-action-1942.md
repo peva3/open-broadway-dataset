@@ -506,6 +506,12 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Production Assistant"
+      name: "Anna Erskine"
+      person_id: "5542"
+    - role: "Assistant to Mr. Sovey"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -690,12 +696,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Downes, Milton Bronson |
+| Assistant to Mr. Sovey | Anna Hill Johnstone |
 | Company Manager | Leo Rose |
 | General Manager | Walter Fried |
 | General Stage Manager | Walter Wagner |
 | Press | Harry Forwood, John L Toohey |
 | Press Representative | Harry Forwood, John L Toohey |
-| Production Assistant | Anna Crouse |
+| Production Assistant | Anna Crouse, Anna Erskine |
 | assistant stage manager | Edward Downes |
 | assistant to mr. sovey | Anna Hill Johnstone |
 | company manager | Leo Rose |

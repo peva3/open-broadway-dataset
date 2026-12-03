@@ -403,6 +403,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ninotchka"
+      performer: "Christiane Felsmann"
+      person_id: "ibdbp-christianefelsmann"
+      covers: null
+      start: null
+      end: null
     - character: "Janice Dayton"
       performer: "Dee Harless"
       person_id: "22767"
@@ -551,11 +557,11 @@ people:
       name: "Lucinda Ballard"
       person_id: "69975"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "John Harvey"
       person_id: "57667"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Warren Clymer"
       person_id: "109484"
     - department: "design"
@@ -578,9 +584,6 @@ people:
     - role: "Associate Producer"
       name: "Arthur Lewis"
       person_id: "7145"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
@@ -930,6 +933,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Movie Director | Win Mayo | Understudy/Swing |
 | Ninotchka | Greb Lober | Understudy/Swing |
 | Ninotchka | Jan Sherwood | Understudy/Swing |
+| Ninotchka | Christiane Felsmann | Understudy/Swing |
 | Saleslady; Sonia | Pat McBride | Understudy/Swing |
 | Vera | Devra Kline | Understudy/Swing |
 
@@ -989,7 +993,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | John Harvey, Warren Clymer |
+| Assistant Lighting Design by | John Harvey, Warren Clymer |
 | Costume Design | Lucinda Ballard |
 | Costume Designer | Lucinda Ballard |
 | Hair Design | Ronald Demann |
@@ -1007,7 +1011,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Lewis, Monty Shaff |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | associate producer | Monty Shaff |
 | producer | Ernest Martin |
 

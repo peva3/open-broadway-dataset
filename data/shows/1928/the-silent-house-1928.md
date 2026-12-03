@@ -142,6 +142,10 @@ people:
       role: "Staging"
       name: "C W Hunt"
       person_id: "13859"
+    - department: "design"
+      role: "Settings by"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Lee Shubert"
@@ -276,7 +280,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Settings by | Watson Barratt |
 
 ## Producing and Management
 
@@ -330,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-silent-house-10573): opening-night credits, orchestra and understudies.

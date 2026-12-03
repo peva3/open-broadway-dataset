@@ -196,6 +196,12 @@ people:
     - role: "Stage Manager"
       name: "Howard Whitfield"
       person_id: "47567"
+    - role: "Production Assistant"
+      name: "Paul Bigelow"
+      person_id: "87461"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -510,8 +516,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Martin Shwartz |
 | Assistant Stage Manager | Roy Monsell |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Company Manager | Manning Gurian |
 | Press Representative | Barry Hyams |
+| Production Assistant | Paul Bigelow |
 | Stage Manager | Howard Whitfield, Jose Véga |
 | assistant press representative | Martin Shwartz |
 | assistant stage manager | Roy Monsell |

@@ -417,7 +417,7 @@ people:
       name: "Wally Harper"
       person_id: "108876"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ronald Frangipane"
       person_id: "95755"
     - department: "writing"
@@ -513,13 +513,13 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
     - department: "design"
-      role: "Associate Designer"
-      name: "Leigh Rand"
-      person_id: "65811"
-    - department: "design"
       role: "Sound Designer"
       name: "Admins, Ltd."
       person_id: "pbp-adminsltd"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Leigh Rand"
+      person_id: "65811"
   producers:
     - role: "producer"
       name: "Bruce W Stark"
@@ -603,6 +603,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Ming Cho Lee"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - role: "Assistant to Ming Cho Lee"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -832,8 +838,8 @@ No guest appearances recorded.
 | Incidental music by | Wally Harper |
 | Lyricist | Gene Allan, Ron Dante |
 | Music Orchestrations | Ronald Frangipane |
-| Music orchestrated by | Ronald Frangipane |
 | Musical Director | Jack Lee |
+| Orchestrator | Ronald Frangipane |
 | bookwriter/lyricist | Stephen Glassman |
 | dance music arranger | Coleridge Perkinson |
 | lyricist | Ron Dante |
@@ -886,6 +892,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Pascual Vaquer, Simm Landres |
+| Assistant to Ming Cho Lee | Douglas Higgins, Marjorie Kellogg |
 | Company Manager | Peter Neufeld |
 | Dance Captain | Steven Boockvor |
 | General Manager | Allentuck, Azenberg, and Wolsk |

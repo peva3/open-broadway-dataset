@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Konstantin Treplev"
+      performer: "Fred Ainsworth"
+      person_id: "36283"
+      covers: null
+      start: null
+      end: null
+    - character: "Trigorin"
+      performer: "Clinton Anderson"
+      person_id: "19152"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Arkadina"
+      performer: "Mary Hara"
+      person_id: "75837"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina"
+      performer: "Kelly Jean Peters"
+      person_id: "63088"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -168,6 +192,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Frances Ann Dougherty"
@@ -181,7 +217,10 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Robert Calhoun"
+      person_id: "pbp-robertcalhoun"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -218,13 +257,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -295,7 +331,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Konstantin Treplev | Fred Ainsworth | Understudy/Swing |
+| Madame Arkadina | Mary Hara | Understudy/Swing |
+| Nina | Kelly Jean Peters | Understudy/Swing |
+| Trigorin | Clinton Anderson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -321,8 +362,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -336,7 +380,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Robert Calhoun |
 
 ## Orchestra
 
@@ -378,18 +424,17 @@ It is winter two years later, in the drawing room that has been …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seagull](https://en.wikipedia.org/wiki/The_Seagull) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-seagull-belasco-theatre-vault-0000010806): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-seagull-3059): opening-night credits, orchestra and understudies.

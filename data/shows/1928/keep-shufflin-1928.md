@@ -476,6 +476,14 @@ people:
       name: "Jimmy Johnson"
       person_id: "55667"
     - department: "music"
+      role: "Composer"
+      name: "Thomas \"Fats\" Waller"
+      person_id: "pbp-thomasfatswaller"
+    - department: "music"
+      role: "Composer"
+      name: "Clarence Todd"
+      person_id: "pbp-clarencetodd"
+    - department: "music"
       role: "Lyricist"
       name: "Andy Razaf"
       person_id: "4896"
@@ -535,10 +543,6 @@ people:
       role: "Costume Design"
       name: "Hilarie Mahieu &amp; Co."
       person_id: "pbp-hilariemahieuampco"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Hilarie Mahieu & Co."
-      person_id: "ibdbp-hilariemahieuco"
     - department: "design"
       role: "Scenic Designer"
       name: "Karl O Amend"
@@ -717,7 +721,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Jimmy Johnson |
+| Composer | Clarence Todd, Jimmy Johnson, Thomas "Fats" Waller |
 | Lyricist | Andy Razaf, Henry Creamer |
 | Music Orchestrations | Will Vodery |
 | Musical Director | James P Johnson, Jimmy Johnson |
@@ -741,7 +745,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hilarie Mahieu &amp; Co. |
-| Costume Designer | Hilarie Mahieu & Co. |
 | Scenic Design | Karl O Amend |
 | Scenic Designer | Karl O Amend |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

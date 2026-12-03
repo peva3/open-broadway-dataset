@@ -177,10 +177,6 @@ people:
       role: "Scenic Design"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
   producers:
     - role: "producer"
       name: "John Golden"
@@ -340,7 +336,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cirker &amp; Robbins |
-| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -406,4 +401,3 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Let Us Be Gay](https://en.wikipedia.org/wiki/Let_Us_Be_Gay) (CC BY-SA).
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/let-us-be-gay-10854): opening-night credits, orchestra and understudies.

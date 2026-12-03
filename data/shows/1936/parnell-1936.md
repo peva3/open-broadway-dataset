@@ -184,6 +184,14 @@ people:
       role: "Assistant Director"
       name: "Winston O'Keefe"
       person_id: "112045"
+    - department: "direction"
+      role: "Director"
+      name: "Robinson Smith"
+      person_id: "95207"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Ayer"
+      person_id: "ibdbp-frederickayer"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -194,6 +202,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -331,6 +347,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Winston O'Keefe |
+| Director | Frederick Ayer, Robinson Smith |
 | Staging | Frederick W Ayer, Robinson Smith |
 | director (staging) | Robinson Smith |
 
@@ -339,7 +356,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -396,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/parnell-12123): opening-night credits, orchestra and understudies.

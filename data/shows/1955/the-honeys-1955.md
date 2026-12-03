@@ -153,6 +153,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Douglas McLean"
       person_id: "25713"
+    - role: "Production Assistant"
+      name: "Geoffrey Barr"
+      person_id: "38179"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,6 +326,7 @@ No music credits recorded.
 | Company Manager | Ben A Boyer, Ben Boyar |
 | General Manager | Samuel H Schwartz |
 | Press Representative | Ben Washer |
+| Production Assistant | Geoffrey Barr |
 | Stage Manager | Paul A Foley |
 | assistant stage manager | Douglas McLean |
 | company manager | Ben A Boyer |

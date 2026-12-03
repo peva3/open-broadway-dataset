@@ -132,10 +132,6 @@ people:
       role: "Orchestrator"
       name: "Joseph Joubert"
       person_id: "59705"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Willard Meeks"
-      person_id: "ibdbp-willardmeeks"
     - department: "writing"
       role: "Writer"
       name: "Esther Marrow"
@@ -322,6 +318,12 @@ people:
     - role: "General Manager"
       name: "Charlotte Wilcox"
       person_id: "ibdbp-charlottewilcox"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "Production Supervisor"
+      name: "Mortimer Halpern"
+      person_id: "81912"
     - role: "Press Representative"
       name: "Jackie Green"
       person_id: "50800"
@@ -477,7 +479,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Willard Meeks |
 | Composer | Queen Esther Marrow |
 | Conductor | Aaron Graves |
 | Lyricist | Queen Esther Marrow |
@@ -541,9 +542,9 @@ No guest appearances recorded.
 | Music Contractor | Seymour Red Press |
 | Press Representative | Jackie Green |
 | Production Stage Manager | Kenneth Hanson |
-| Production Supervisor | Mortimer V Halpern |
+| Production Supervisor | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Janice C Lane |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Russek Advertising |
 | assistant stage manager | Tina Fabrique |
 | casting | Jillian Childers Hewitt |

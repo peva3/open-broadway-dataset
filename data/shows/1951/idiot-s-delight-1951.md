@@ -267,6 +267,10 @@ people:
       role: "Staging"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Director"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
@@ -281,6 +285,14 @@ people:
       person_id: "28962"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -437,6 +449,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
@@ -445,7 +458,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Emeline C Roche |
 | scenic designer | Eldon Elder |
 
@@ -501,3 +516,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Idiot's Delight (play)](https://en.wikipedia.org/wiki/Idiot%27s_Delight_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/idiots-delight-477218): opening-night credits, orchestra and understudies.

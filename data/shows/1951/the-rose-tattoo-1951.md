@@ -311,6 +311,9 @@ people:
     - role: "Press Assistant"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Associate"
+      name: "Bea Lawrence"
+      person_id: "8715"
   orchestra:
     - instrument: "musician"
       performer: "Jack Linx"
@@ -623,6 +626,7 @@ No guest appearances recorded.
 | General Manager | John Yorke |
 | Press Assistant | Merle Debuskey |
 | Press Representative | Wolfe Kaufman |
+| Production Associate | Bea Lawrence |
 | Stage Manager | Albert Lipton, Ralph De Launey |
 | general manager | John Yorke |
 | press assistant | Merle Debuskey |

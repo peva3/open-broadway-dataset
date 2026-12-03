@@ -82,10 +82,30 @@ people:
       role: "Special Orchestrations"
       name: "Kirk Nurock"
       person_id: "63931"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Clifton"
+      person_id: "57138"
+    - department: "music"
+      role: "Special Orchestrations by"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Conductor"
+      name: "Herbert Kaplan"
+      person_id: "46643"
     - department: "writing"
       role: "bookwriter"
       name: "Phyllis Newman"
       person_id: "90088"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Phyllis Newman"
+      person_id: "90088"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -126,6 +146,22 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Philipp Jung"
+      person_id: "89879"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Gladys Rackmil"
@@ -145,6 +181,9 @@ people:
     - role: "Original Presenter"
       name: "The Studio Arena Theatre"
       person_id: "pbp-thestudioarenatheatre"
+    - role: "Producer"
+      name: "Gladys Rackmil"
+      person_id: "40857"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -197,6 +236,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Associate General Manager"
+      name: "Eric Angelson"
+      person_id: "31101"
+    - role: "Assistant Stage Manager"
+      name: "Rick Ralston"
+      person_id: "93351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,9 +355,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Bruce W Coyle |
+| Conductor | Herbert Kaplan |
 | Music Orchestrations | John Clifton |
 | Musical Director | Herbert Kaplan |
+| Orchestrator | John Clifton |
 | Special Orchestrations | Kirk Nurock |
+| Special Orchestrations by | Kirk Nurock |
 | assistant conductor | Bruce W Coyle |
 | composer | Stephen Sondheim |
 | lyricist | Bruce Sussman |
@@ -332,9 +380,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Philipp Jung |
+| Scenic Designer | Philipp Jung |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ken Billington |
 | scenic designer | Philipp Jung |
@@ -345,7 +397,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Presenter | The Studio Arena Theatre |
-| Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
+| Producer | Barry M Brown, Fritz Holt, Gladys Nederlander, Gladys Rackmil |
 | Producers' Associate | Amos Abrams |
 | producer | Gladys Rackmil |
 
@@ -354,7 +406,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Associate General Manager | Eric M. Angelson |
+| Assistant Stage Manager | Rick Ralston |
+| Associate General Manager | Eric Angelson, Eric M. Angelson |
 | Company Manager | Gary Gunas |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Shirley Herz |
@@ -422,3 +475,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Madwoman of Central Park West](https://en.wikipedia.org/wiki/The_Madwoman_of_Central_Park_West) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-madwoman-of-central-park-west-3800): opening-night credits, orchestra and understudies.

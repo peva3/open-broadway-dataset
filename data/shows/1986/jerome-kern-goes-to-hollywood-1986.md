@@ -133,10 +133,6 @@ people:
       role: "Composer"
       name: "Jerome Kern"
       person_id: "54814"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Arnold Gross"
-      person_id: "6711"
     - department: "writing"
       role: "conceiver"
       name: "David Kernan"
@@ -279,6 +275,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Production Associate"
+      name: "Eric Friedheim"
+      person_id: "31154"
   orchestra:
     - instrument: "Bass"
       performer: "Bruce Samuels"
@@ -454,7 +453,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Arnold Gross |
 | Composer | Jerome Kern |
 | Music Arrangements | Barry Booth, Chris Walker, Clive Chaplin, Jonathan Cohen, Peter Howard |
 | Musical Director | Peter Howard |
@@ -507,6 +505,7 @@ No guest appearances recorded.
 | Company Manager | Harvey Elliott |
 | General Manager | Harvey Elliott |
 | Press Representative | Arthur Cantor Associates, Ken Mandlebaum |
+| Production Associate | Eric Friedheim |
 | Production Stage Manager | Robert Schear |
 | Stage Manager | Kenneth L Peck |
 | advertising | The Golden Group |

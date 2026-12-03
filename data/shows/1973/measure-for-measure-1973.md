@@ -339,7 +339,7 @@ people:
       person_id: "pbp-citycenter"
     - role: "Producer"
       name: "City Center Acting Company"
-      person_id: "pbp-citycenteractingcompany"
+      person_id: "ibdbp-citycenteractingcompany"
     - role: "Producer"
       name: "John Houseman"
       person_id: "57753"
@@ -362,6 +362,9 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "Assistant to Mr. Houseman"
+      name: "Gerald Shaw"
+      person_id: "39941"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -545,6 +548,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Houseman | Gerald Shaw |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Peter B Mumford |
 | press representative | Sol Jacobson |

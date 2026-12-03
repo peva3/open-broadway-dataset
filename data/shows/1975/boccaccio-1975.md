@@ -235,11 +235,11 @@ people:
       name: "Ken Bichel"
       person_id: "63138"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Walt Levinsky"
       person_id: "pbp-waltlevinsky"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Richard Peaslee"
       person_id: "93038"
     - department: "direction"
@@ -521,8 +521,8 @@ No guest appearances recorded.
 | Lyricist | Kenneth Cavander |
 | Music Arrangements | Richard Peaslee, Walt Levinsky |
 | Music Orchestrations | Richard Peaslee, Walt Levinsky |
-| Music orchestrated by | Richard Peaslee, Walt Levinsky |
 | Musical Director | Ken Bichel, Kenneth Bichel |
+| Orchestrator | Richard Peaslee, Walt Levinsky |
 | composer | Richard Peaslee |
 | lyricist | Kenneth Cavander |
 | musical director | Ken Bichel |

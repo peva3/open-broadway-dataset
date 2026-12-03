@@ -222,6 +222,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Assistant"
+      name: "Susan Roy"
+      person_id: "102176"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,6 +375,7 @@ No music credits recorded.
 | Company Manager | Chandos Sweet |
 | General Manager | Charles Mooney |
 | Press Representative | David Powers, Harvey B Sabinson |
+| Production Assistant | Susan Roy |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | Jack Betts |
 | advertising | Ingram Ash |

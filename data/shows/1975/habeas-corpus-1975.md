@@ -311,9 +311,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
+    - role: "Music Contractor"
+      name: "Seymour Press"
+      person_id: "99388"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -555,11 +555,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Casting | Feuer &amp; Ritzer |
 | Company Manager | James Turner |
 | General Manager | Nelle Nugent |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
-| Music Contractor | Seymour Red Press |
+| Music Contractor | Seymour Press, Seymour Red Press |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | Louis Pulvino |

@@ -502,10 +502,30 @@ people:
       role: "Choral Arrangements"
       name: "Will Vodery"
       person_id: "110058"
+    - department: "music"
+      role: "Composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "music"
+      role: "Choral Arrangements by"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Will Vodery"
+      person_id: "110058"
     - department: "writing"
       role: "bookwriter"
       name: "Flournoy Miller"
       person_id: "34377"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Flournoy E. Miller"
+      person_id: "ibdbp-flournoyemiller"
     - department: "direction"
       role: "director (staging)"
       name: "Walter Brooks"
@@ -516,6 +536,10 @@ people:
       person_id: "pbp-careyanddavis"
     - department: "direction"
       role: "Staging"
+      name: "Walter Brooks"
+      person_id: "108954"
+    - department: "direction"
+      role: "Director"
       name: "Walter Brooks"
       person_id: "108954"
     - department: "design"
@@ -532,6 +556,14 @@ people:
       person_id: "61923"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Amend"
+      person_id: "61876"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Stevenson"
       person_id: "94848"
   producers:
@@ -720,8 +752,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Will Vodery |
+| Choral Arrangements by | Will Vodery |
+| Composer | Eubie Blake |
+| Lyricist | Noble Sissle |
 | Musical Director | Eubie Blake |
 | Orchestration | Will Vodery |
+| Orchestrator | Will Vodery |
 | musical director | Eubie Blake |
 | orchestrator | Will Vodery |
 
@@ -730,6 +766,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography | Carey and Davis |
+| Director | Walter Brooks |
 | Staging | Walter Brooks |
 | director (staging) | Walter Brooks |
 
@@ -738,7 +775,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Stevenson |
+| Costume Designer | Robert Stevenson |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl Amend |
 | costume designer | Robert Stevenson |
 | scenic designer | Karl Amend |
 
@@ -798,3 +837,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shuffle Along](https://en.wikipedia.org/wiki/Shuffle_Along) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shuffle-along-1933-11549): opening-night credits, orchestra and understudies.

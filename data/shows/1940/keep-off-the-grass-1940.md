@@ -730,14 +730,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bootblack The Fountain"
+    - character: "Bootblack (The Fountain)"
       performer: "Saint Subber"
       person_id: "ibdbp-saintsubber"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Joe DiMaggio Misinformation, Please"
+    - character: "Joe DiMaggio (Misinformation, Please)"
       performer: "Tony"
       person_id: "ibdbp-tony"
       billing: null
@@ -844,10 +844,6 @@ people:
       role: "Sketches by"
       name: "S Jay Kaufman"
       person_id: "97624"
-    - department: "writing"
-      role: "Sketches by"
-      name: "Panama & Frank"
-      person_id: "ibdbp-panamafrank"
     - department: "direction"
       role: "director (book direction)"
       name: "Edward Duryea Dowling"
@@ -940,6 +936,9 @@ people:
     - role: "Press Representative"
       name: "Reuben Rabinovitch"
       person_id: "92292"
+    - role: "Assistant to Mr. Balancine"
+      name: "Edward Sinclair"
+      person_id: "28299"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1083,7 +1082,7 @@ No pre-Broadway engagement recorded.
 | Bird Lover; Park Stroller; The Morelli Singers | Imogen Carpenter |
 | Bird Lover; Park Stroller; The Morelli Singers | Lynn Lawrence |
 | Bird Lover; The Morelli Singers | Martha Burnett |
-| Bootblack The Fountain | Saint Subber |
+| Bootblack (The Fountain) | Saint Subber |
 | Commissioner | Hal Neiman |
 | Dancing Young Lady | Billie Bernice |
 | Dancing Young Lady | Gloria Clare |
@@ -1112,7 +1111,7 @@ No pre-Broadway engagement recorded.
 | Dr. Cyclops | Sid Walker |
 | F.P.A | Jiggs |
 | Gypsy Rose Lee | Percy |
-| Joe DiMaggio Misinformation, Please | Tony |
+| Joe DiMaggio (Misinformation, Please) | Tony |
 | John Kieran | Slats |
 | Juliet | Ilka Chase |
 | Oscar Levant | Louie |
@@ -1201,6 +1200,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Leslie Vines |
+| Assistant to Mr. Balancine | Edward Sinclair |
 | Company Manager | John J Garrity |
 | General Press Representative | CP Greneker |
 | Press Representative | Reuben Rabinovitch |

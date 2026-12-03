@@ -555,6 +555,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Ginia Mason"
+      person_id: "ibdbp-giniamason"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Isabella"
       performer: "Jill Alexander"
@@ -984,6 +991,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roger Le Page |
 | Ensemble | Ross Miles |
 | Ensemble | Selma Marcus |
+| Ensemble | Ginia Mason |
 | Ensemble; Hot Potato Man; Mr. Leo Hunter | Gerrit de Beer |
 | Ensemble; Jackson | Keith Perry |
 | Ensemble; Usher | Taylor Reed |

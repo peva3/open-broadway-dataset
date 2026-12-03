@@ -599,7 +599,7 @@ people:
       name: "Milton Greene"
       person_id: "80080"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
     - department: "writing"
@@ -883,9 +883,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Jerry Bock |
 | Lyricist | Sheldon Harnick |
-| Music orchestrated by | Ted Royal |
 | Musical Director | Milton Greene |
 | Orchestration | Ted Royal |
+| Orchestrator | Ted Royal |
 | Vocal Arrangements | Milton Greene |
 | Vocal arrangements by | Milton Greene |
 | dance music arranger | Genevieve Pitot |

@@ -68,6 +68,10 @@ people:
       role: "General Costume Director"
       name: "Grace Houston"
       person_id: "41564"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Lucinda Ballard"
@@ -82,6 +86,14 @@ people:
       person_id: "97679"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Syrjala"
+      person_id: "ibdbp-syrjala"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -222,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | General Costume Director | Grace Houston |
 | Staging | José Ferrer |
 | director (staging) | José Ferrer |
@@ -231,7 +244,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | S Syrjala |
+| Scenic Designer | Syrjala |
 | costume designer | Lucinda Ballard |
 | scenic designer | S Syrjala |
 
@@ -292,3 +307,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Fourposter](https://en.wikipedia.org/wiki/The_Fourposter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-fourposter-478204): opening-night credits, orchestra and understudies.

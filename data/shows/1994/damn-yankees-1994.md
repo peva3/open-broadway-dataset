@@ -436,7 +436,7 @@ people:
       name: "Jerry Ross"
       person_id: "55013"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Douglas Besterman"
       person_id: "25634"
     - department: "music"
@@ -481,6 +481,10 @@ people:
       person_id: "110039"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Kathleen Marshall"
+      person_id: "62518"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Kathleen Marshall"
       person_id: "62518"
     - department: "design"
@@ -564,7 +568,7 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Susan A White"
       person_id: "102020"
   producers:
@@ -749,12 +753,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cosmo P. Hanson"
       person_id: "ibdbp-cosmophanson"
-    - role: "National Press Representative"
-      name: "Peter Cromarty & Company"
-      person_id: "ibdbp-petercromartycompany"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - role: "Assistant to Mr. Woolard"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - role: "Personal Assistant to Mr. Segal"
+      name: "Alexandra Pontone"
+      person_id: "2762"
   orchestra:
     - instrument: "french horn"
       performer: "Ann Yarbrough"
@@ -1709,8 +1719,8 @@ No guest appearances recorded.
 | Composer | Jerry Ross, Richard Adler |
 | Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrations | Doug Besterman |
-| Music orchestrated by | Douglas Besterman |
 | Musical Director | David Chase |
+| Orchestrator | Douglas Besterman |
 | Vocal Arrangements | James Raitt |
 | Vocal arrangements by | James Raitt |
 | dance music arranger | Tom Fay |
@@ -1723,6 +1733,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Kathleen Marshall |
 | Assistant Choreographer | Kathleen Marshall |
 | Assistant Director | Will Roberson |
 | Choreographer | Rob Marshall |
@@ -1735,7 +1746,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Susan A White |
+| Associate Lighting Design by | Susan A White |
 | Associate Lighting Designer | Susan A White |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
@@ -1774,13 +1785,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Cosmo P. Hanson, James Mountcastle, Peter Hanson |
+| Assistant to Mr. Schmidt | Randall K Richards |
+| Assistant to Mr. Woolard | Tracy Christensen |
 | Associate General Manager | Susan Sampliner |
 | Casting | Jay Binder |
 | Company Manager | Bruce Kagel, Robb Lady |
 | Dance Captain | Cynthia Onrubia |
 | General Manager | Charlotte W Wilcox |
 | Musical Coordinator | William Meade |
-| National Press Representative | Peter Cromarty, Peter Cromarty & Company |
+| National Press Representative | Peter Cromarty |
+| Personal Assistant to Mr. Segal | Alexandra Pontone |
 | Production Coordinator | Lesley Mazzotta |
 | Production Stage Manager | Douglas Pagliotti, Maureen F Gibson |
 | Production Supervisor | Alan Hall |

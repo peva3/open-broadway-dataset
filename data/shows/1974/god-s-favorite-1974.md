@@ -346,6 +346,18 @@ people:
     - role: "Press Representative"
       name: "Bud Westman"
       person_id: "13392"
+    - role: "Production Assistant"
+      name: "Helen Kira"
+      person_id: "45334"
+    - role: "Assistant to Mr. Rittman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
+    - role: "Assistant to Miss Musser"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Assistant to Miss Rich"
+      name: "Ellie Heller"
+      person_id: "30037"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -551,12 +563,16 @@ No music credits recorded.
 | --- | --- |
 | Assistant General Manager | Douglas C Baker |
 | Assistant Press Representative | Nini Finkelstein |
+| Assistant to Miss Musser | Richard Winkler |
+| Assistant to Miss Rich | Ellie Heller |
+| Assistant to Mr. Rittman | Carole Lee Carroll |
 | Casting | Shirley Rich |
 | Company Manager | Martin Cohen |
 | General Manager | Jose Véga |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
 | Press | Bud Westman |
 | Press Representative | Bud Westman, Milly Schoenbaum |
+| Production Assistant | Helen Kira |
 | Production Stage Manager | Tom Porter |
 | Production Supervisor | Tom Porter |
 | Stage Manager | Philip Cusack |

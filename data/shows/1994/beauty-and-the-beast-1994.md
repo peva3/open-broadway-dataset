@@ -1644,8 +1644,8 @@ people:
       start: null
       end: null
     - character: "Babette"
-      performer: "Tracey Generalovich"
-      person_id: "pbp-traceygeneralovich"
+      performer: "Tracy Generalovich"
+      person_id: "ibdbp-tracygeneralovich"
       covers: null
       start: null
       end: null
@@ -1758,8 +1758,8 @@ people:
       start: null
       end: null
     - character: "Babette"
-      performer: "Tracey Rae Wilson"
-      person_id: "ibdbp-traceyraewilson"
+      performer: "Tracy Rae Wilson"
+      person_id: "ibdbp-tracyraewilson"
       covers: null
       start: null
       end: null
@@ -1859,7 +1859,7 @@ people:
       name: "Tim Rice"
       person_id: "104990"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Troob"
       person_id: "21214"
     - department: "music"
@@ -1910,6 +1910,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Dan Mojica"
+      person_id: "20707"
     - department: "direction"
       role: "Assistant to the Director"
       name: "Michael Gans"
@@ -2027,9 +2031,21 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
       role: "Projection Effects"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Tracy Christensen"
+      person_id: "106065"
     - department: "design"
       role: "Audio Designer"
       name: "Bill Platt"
@@ -2065,9 +2081,6 @@ people:
     - role: "Producer"
       name: "Walt Disney Productions"
       person_id: "108892"
-    - role: "Associate Producer"
-      name: "Donald Frantz"
-      person_id: "24244"
   crew:
     - role: "general manager"
       name: "Alan Levey"
@@ -2267,6 +2280,24 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Production Assistant"
+      name: "Paul Michael"
+      person_id: "87844"
+    - role: "Production Assistant"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "Assistant to Mr. Meyer"
+      name: "Brigette Altenhaus"
+      person_id: "ibdbp-brigettealtenhaus"
+    - role: "Assistant to Mr. Meyer"
+      name: "Bill Sturrock"
+      person_id: "11297"
+    - role: "Assistant to Mr. Meyer"
+      name: "Scott Shaffer"
+      person_id: "ibdbp-scottshaffer"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "Mark Musters"
+      person_id: "ibdbp-markmusters"
   orchestra:
     - instrument: "clarinet/flute"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -6932,11 +6963,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Babette | Sally Mae Dunn | Understudy/Swing |
 | Babette | Sarah Solie | Understudy/Swing |
 | Babette | Sarah Solie Shannon | Understudy/Swing |
-| Babette | Tracey Rae Wilson | Understudy/Swing |
+| Babette | Tracy Generalovich | Understudy/Swing |
+| Babette | Tracy Rae Wilson | Understudy/Swing |
 | Babette | Elizabeth Polito | Understudy/Swing |
 | Babette | Jennifer Marcum | Understudy/Swing |
 | Babette | Michelle Lookadoo | Understudy/Swing |
-| Babette | Tracey Generalovich | Understudy/Swing |
 | Beast | Steve Blanchard | Understudy/Swing |
 | Beast | David Elder | Understudy/Swing |
 | Beast, Gaston | Graham Rowat | Understudy/Swing |
@@ -7139,9 +7170,9 @@ No guest appearances recorded.
 | Incidental music arranged by | Michael Kosarin |
 | Lyricist | Howard Ashman, Tim Rice |
 | Music Orchestrator | Danny Troob |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Michael Kosarin |
 | Musical Supervisor | David Friedman |
+| Orchestrator | Danny Troob |
 | Second Assistant Conductor | Steven Tyler |
 | Vocal Arrangements | David Friedman |
 | Vocal arrangements by | David Friedman |
@@ -7159,6 +7190,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dan Mojica |
 | Assistant Choreographer | Dan Mojica |
 | Assistant to the Director | Michael Gans |
 | Choreographer | Matt West |
@@ -7174,9 +7206,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Gregory Cohen, Maura Sheridan, Rob Cangemi |
+| Assistant Lighting Design by | Gregory Cohen |
 | Assistant to the Costume Designer | David C Paulin |
 | Associate Costume Design | Tracy Christensen |
+| Associate Costume Design by | Tracy Christensen |
 | Associate Lighting Design | Daniel L. Walker, Gregory Cohen, Ted Mather |
+| Associate Lighting Design by | Ted Mather |
 | Audio Designer | Bill Platt |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
@@ -7204,7 +7239,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Donald B. Frantz, Donald Frantz, Ken Silverman, Pam Young, Tony McLean |
+| Associate Producer | Donald B. Frantz, Ken Silverman, Pam Young, Tony McLean |
 | Producer | Disney Theatrical Productions, Walt Disney Productions |
 | Vice President and Producer, Walt Disney Theatrical Productions | Robert McTyre |
 | associate producer | Donald Frantz |
@@ -7219,7 +7254,8 @@ No guest appearances recorded.
 | Assistant Company Manager | Mark Rozzano |
 | Assistant Production Supervisor | Beth Riedmann |
 | Assistant to Mr. Lawrence | Linda Rice |
-| Assistant to Ms. Hould-Ward | Fabio Toblini, Markas Henry, Tracy Christensen |
+| Assistant to Mr. Meyer | Bill Sturrock, Brigette Altenhaus, Scott Shaffer |
+| Assistant to Ms. Hould-Ward | Fabio Toblini, Mark Musters, Markas Henry, Tracy Christensen |
 | Associate General Manager | Robert C Strickstein |
 | Associate Production Supervisor | Tom Shane Bussey |
 | Automated Lighting Programmer | Aland Henderson |
@@ -7234,7 +7270,7 @@ No guest appearances recorded.
 | Musical Coordinator | John Miller |
 | Press Associate | Amy Jacobs, Jim Byk, Juliana Hannett, Matt Ross |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
-| Production Assistant | Eric Muratalla |
+| Production Assistant | Eric Muratalla, G Eric Muratalla, Paul Michael |
 | Production Coordinator | Elisa Padula |
 | Production Stage Manager | James Harker, John Brigleb |
 | Production Supervisor | Jeremiah J Harris |

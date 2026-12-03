@@ -409,6 +409,10 @@ people:
       name: "Neil Simon"
       person_id: "84165"
     - department: "writing"
+      role: "Additional Material by"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "writing"
       role: "Sketches directed by"
       name: "Danny Simon"
       person_id: "21206"
@@ -436,6 +440,10 @@ people:
       role: "Costume Design"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Settings Devised and Designed by"
+      name: "Ralph Alswang"
+      person_id: "90994"
     - department: "design"
       role: "Costume Designer"
       name: "Thomas Becher"
@@ -667,6 +675,7 @@ No guest appearances recorded.
 | Costume Design | Thomas Becher |
 | Costume Designer | Thomas Becher |
 | Scenic Design | Ralph Alswang |
+| Settings Devised and Designed by | Ralph Alswang |
 | costume designer | Thomas Becher |
 | scenic designer | Ralph Alswang |
 

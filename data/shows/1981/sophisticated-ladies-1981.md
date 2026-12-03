@@ -406,10 +406,6 @@ people:
       name: "Duke Ellington"
       person_id: "pbp-dukeellington"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Al Cohn"
-      person_id: "1552"
-    - department: "music"
       role: "Vocal arrangements by"
       name: "Lloyd Mayers"
       person_id: "68248"
@@ -473,6 +469,14 @@ people:
       role: "Co-Choreography and Tap Choreography by"
       name: "Henry LeTang"
       person_id: "46233"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Bruce Heath"
+      person_id: "13183"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Mercedes Ellington"
+      person_id: "78205"
     - department: "design"
       role: "hair designer"
       name: "Danny Wintrode"
@@ -627,7 +631,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Stage Manager"
       name: "Martin Gold"
       person_id: "75259"
@@ -682,6 +686,21 @@ people:
     - role: "General Manager"
       name: "Joseph P Harris"
       person_id: "59899"
+    - role: "Assistant to Mr. Walton"
+      name: "Vaughan Edwards"
+      person_id: "ibdbp-vaughanedwards"
+    - role: "Assistant to Mr. Walton"
+      name: "Peter Gould"
+      person_id: "89182"
+    - role: "Assistant to Ms. Kim"
+      name: "Bud Santora"
+      person_id: "13386"
+    - role: "Assistant to Ms. Kim"
+      name: "Paula Iasella"
+      person_id: "ibdbp-paulaiasella"
+    - role: "Assistant to Ms. Tipton"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
   orchestra:
     - instrument: "trumpet"
       performer: "John Longo"
@@ -1147,7 +1166,6 @@ No guest appearances recorded.
 | Assistant Conductor | Lloyd Mayers |
 | Composer | Duke Ellington |
 | Music Arrangements | Lloyd Mayers |
-| Music orchestrated by | Al Cohn |
 | Musical Director | Mercer Ellington |
 | Orchestrator | Al Cohn |
 | Vocal Arrangements | Lloyd Mayers, Malcolm Dodds |
@@ -1162,7 +1180,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Mercedes Ellington |
 | Assistant Choreographer | Mercedes Ellington |
+| Associate Choreographed by | Bruce Heath |
 | Associate Choreographer | Bruce Heath |
 | Choreographer | Donald McKayle, Michael Smuin |
 | Co-Choreography and Tap Choreography | Henry LeTang |
@@ -1208,6 +1228,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Fred Golden, Jon Wilner |
 | Assistant Stage Manager | Kenneth Hanson |
+| Assistant to Mr. Walton | Peter Gould, Vaughan Edwards |
+| Assistant to Ms. Kim | Bud Santora, Paula Iasella |
+| Assistant to Ms. Tipton | Allen Lee Hughes |
 | Associate General Manager | Steven E Goldstein |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Dance Captain | Claudia Asbury, Valarie Pettiford |

@@ -722,6 +722,9 @@ people:
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Tom Lee"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -962,6 +965,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ned Coupland |
+| Assistant to Tom Lee | Anna Hill Johnstone |
 | Company Manager | Charles Harris |
 | General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Paul Porter |

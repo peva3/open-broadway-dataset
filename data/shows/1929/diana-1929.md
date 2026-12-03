@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mme. Dubois"
+      performer: "Josie Intropidi"
+      person_id: "ibdbp-josieintropidi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -319,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Misha | Nicholas Gelikhovsky |
 | Mme. Beuvais | Jean Newcombe |
 | Mme. Dubois | Josie Intropodi |
+| Mme. Dubois | Josie Intropidi |
 | Mulikovski | Nicholas Grey |
 | North Carolina Pendleton | Louise MacKintosh |
 | Paul Dilworth | John Craig |
@@ -411,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192910000unse): cast, production credit or director from the season's play list.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/diana-11004): opening-night credits, orchestra and understudies.

@@ -316,6 +316,9 @@ people:
     - role: "Producer"
       name: "William Harris, Jr."
       person_id: "pbp-williamharrisjr"
+    - role: "Producer"
+      name: "William H. Harris Jr."
+      person_id: "110752"
   crew: []
   orchestra: []
   replacements: []
@@ -483,7 +486,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | William Harris, Jr. |
+| Producer | William H. Harris Jr., William Harris, Jr. |
 | producer | William H. Harris Jr. |
 
 ## Stage Crew
@@ -532,3 +535,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abraham Lincoln](https://en.wikipedia.org/wiki/Abraham_Lincoln) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/abraham-lincoln-10964): opening-night credits, orchestra and understudies.

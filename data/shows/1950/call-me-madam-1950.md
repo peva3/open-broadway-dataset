@@ -625,6 +625,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Kenneth LeRoy"
+      person_id: "63387"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mrs. Sally Adams"
       performer: "Elaine Stritch"
@@ -710,6 +717,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Sally Adams"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosmo Constantine"
+      performer: "Tom Reider"
+      person_id: "105575"
+      covers: null
+      start: null
+      end: null
+    - character: "Pemberton Maxwell"
+      performer: "Ray Stephens"
+      person_id: "91628"
+      covers: null
+      start: null
+      end: null
+    - character: "The Secretary of State, Supreme Court Justice"
+      performer: "Robert Patterson"
+      person_id: "94647"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian Sebastian, Hugo Tantinnin"
+      performer: "Will Scholz"
+      person_id: "110045"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -749,10 +786,38 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Donald Saddler"
@@ -777,12 +842,28 @@ people:
       role: "Asst. to the Choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "June Graham"
+      person_id: "61429"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Donald Saddler"
+      person_id: "24365"
     - department: "design"
       role: "Scenic Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
     - department: "design"
       role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
@@ -871,8 +952,24 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Stage Manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "Master Carpenter"
+      name: "Pete Feller"
+      person_id: "88970"
   orchestra:
     - instrument: "Piano Arrangements"
+      performer: "Helmy Kresa"
+      person_id: "45865"
+      chair: null
+    - instrument: "Piano Arrangements by"
       performer: "Helmy Kresa"
       person_id: "45865"
       chair: null
@@ -1380,6 +1477,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Fred Hearn |
 | Dancer | Allan Knolls |
 | Dancer | Ken Leroy |
+| Dancer | Kenneth LeRoy |
 | Dancer | Kirsten Valbor |
 | Dancer | Barbara Heath |
 | Dancer | Nina Frenkin |
@@ -1458,17 +1556,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | A Maid; Grand Duchess Sophie | Rae Abruzzo | Understudy/Swing |
 | Congressman Wilkins; Hugo Tantinnin | Nathaniel Frey | Understudy/Swing |
 | Cosmo Constantine | Thomas Reider | Understudy/Swing |
+| Cosmo Constantine | Tom Reider | Understudy/Swing |
 | Court Chamberlain; Henry Gibson | Robert Penn | Understudy/Swing |
 | Grand Duke Otto; The Secretary of State | Albert Linville | Understudy/Swing |
 | Kenneth Gibson | Stowe Phelps | Understudy/Swing |
 | Mrs. Sally Adams | Elaine Stritch | Understudy/Swing |
 | Mrs. Sally Adams | Lydia Fredericks | Understudy/Swing |
+| Mrs. Sally Adams | Nancy Andrews | Understudy/Swing |
+| Pemberton Maxwell | Ray Stephens | Understudy/Swing |
 | Pemberton Maxwell | Raymond Stephens | Understudy/Swing |
 | Princess Maria | Jeanne Bal | Understudy/Swing |
 | Sebastian Sebastian | Stanley Simmonds | Understudy/Swing |
+| Sebastian Sebastian, Hugo Tantinnin | Will Scholz | Understudy/Swing |
 | Secretary to Mrs. Adams | Ruth McVayne | Understudy/Swing |
 | Senator Brockbank | Fred Hearn | Understudy/Swing |
 | Senator Gallagher | William Hail | Understudy/Swing |
+| The Secretary of State, Supreme Court Justice | Robert Patterson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1496,9 +1599,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Joe Glover |
+| Additional orchestrations by | Joe Glover |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Music Orchestrator | Don Walker |
 | Musical Director | Jay Blackton |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | dance music arranger | Genevieve Pitot |
 | lyricist | Irving Berlin |
 | musical director | Jay Blackton |
@@ -1509,6 +1617,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Donald Saddler, June Graham |
 | Asst. to the Choreographer | Donald Saddler, June Graham |
 | Director | George Abbott |
 | assistant to the choreographer | Donald Saddler |
@@ -1520,7 +1629,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -1533,14 +1644,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Fred Hearn, Harold Prince, Stowe Phelps |
 | Assistant to Mr. Du Bois | Mason Arvold, Waldo Angelo, Willa Kim |
 | Company Manager | Carl Fisher |
 | General Manager | Herman Bernstein |
+| Master Carpenter | Pete Feller |
 | Music Contractor | Sol Gusikoff |
-| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman |
-| Production Stage Manager | Robert E Griffith |
+| Press Representative | Abner D Klipstein, Bob Ullman, Leo Freedman, Robert Ullman |
+| Production Stage Manager | Robert E Griffith, Robert Griffith |
 | Stage Manager | Don Hershey |
 | advertising | Fred Golden |
 | assistant stage manager | Harold Prince |
@@ -1558,6 +1670,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Piano Arrangements | Helmy Kresa |
+| Piano Arrangements by | Helmy Kresa |
 
 ## Other Credits
 
@@ -1620,6 +1733,7 @@ Cosmo learns of Sally's plans for him and resigns his position, opening the way 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Call Me Madam](https://en.wikipedia.org/wiki/Call_Me_Madam) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/call-me-madam-1871): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

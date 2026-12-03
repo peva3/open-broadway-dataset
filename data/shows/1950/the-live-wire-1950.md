@@ -185,6 +185,18 @@ people:
       role: "Costume Design"
       name: "Forrest Thayer"
       person_id: "34450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Forrest Thayer"
+      person_id: "34450"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Michael Todd"
@@ -211,6 +223,15 @@ people:
     - role: "Stage Manager"
       name: "Richard Martin"
       person_id: "92961"
+    - role: "Assistant Stage Manager"
+      name: "Douglas Chandler"
+      person_id: "25647"
+    - role: "General Production Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,7 +380,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Forrest Thayer |
+| Costume Designer | Forrest Thayer |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Forrest Thayer |
 | scenic designer | Donald Oenslager |
 
@@ -374,6 +398,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Douglas Chandler |
+| General Production Manager | Frank Hall |
+| Press Representative | Max Gendel |
 | Production Stage Manager | David Perdoll |
 | Production Supervisor | Kip Good |
 | Stage Manager | Richard Martin |
@@ -433,4 +460,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-live-wire-2155): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

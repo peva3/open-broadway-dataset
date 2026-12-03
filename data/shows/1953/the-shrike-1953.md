@@ -254,6 +254,10 @@ people:
       role: "Director"
       name: "Joseph Kramm"
       person_id: "59738"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -448,7 +452,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Joseph Kramm |
+| Director | Joseph Kramm, José Ferrer |
 | Staging | Joseph Kramm, José Ferrer |
 | director (staging) | Joseph Kramm |
 

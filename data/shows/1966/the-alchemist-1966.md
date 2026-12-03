@@ -142,7 +142,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Frank Bayer"
+      person_id: "35210"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Beatrice Manley"
+      person_id: "8837"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Glenn Mazen"
+      person_id: "pbp-glennmazen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Peter Nyberg"
+      person_id: "89362"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Priscilla Pointer"
+      person_id: "90438"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Sullivan"
+      person_id: "22328"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +220,10 @@ people:
       role: "Musical Director"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "George Rochberg"
+      person_id: "ibdbp-georgerochberg"
     - department: "writing"
       role: "playwright"
       name: "Ben Jonson"
@@ -190,6 +260,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +279,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
   crew:
     - role: "press representative"
       name: "Bill Doll"
@@ -210,6 +295,12 @@ people:
     - role: "Press Representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "Stage Manager"
+      name: "David Sullivan"
+      person_id: "22328"
+    - role: "Stage Manager"
+      name: "Kenneth Haas"
+      person_id: "ibdbp-kennethhaas"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,10 +337,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -321,7 +410,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | David Sullivan | Understudy/Swing |
+| Understudy/Swing | Earl Montgomery | Understudy/Swing |
+| Understudy/Swing | Frank Bayer | Understudy/Swing |
+| Understudy/Swing | Beatrice Manley | Understudy/Swing |
+| Understudy/Swing | Peter Nyberg | Understudy/Swing |
+| Understudy/Swing | Priscilla Pointer | Understudy/Swing |
+| Understudy/Swing | Ray Fry | Understudy/Swing |
+| Understudy/Swing | Robert Haswell | Understudy/Swing |
+| Understudy/Swing | Ronald Weyand | Understudy/Swing |
+| Understudy/Swing | Shirley Jac Wagner | Understudy/Swing |
+| Understudy/Swing | Glenn Mazen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -335,6 +436,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | George Rochberg |
 | Musical Director | Stanley Silverman |
 | musical director | Stanley Silverman |
 
@@ -350,8 +452,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | James Hart Stearns |
+| Scenic Designer | James Hart Stearns |
 | costume designer | James Hart Stearns |
 | lighting designer | John Gleason |
 
@@ -359,7 +464,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -368,6 +473,7 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Bill Doll |
 | Production Stage Manager | James Kershaw |
+| Stage Manager | David Sullivan, Kenneth Haas |
 | press representative | Bill Doll |
 | production stage manager | James Kershaw |
 
@@ -400,16 +506,16 @@ Surly returns, disguised as a Spanish nobleman. Face and Subtle believe that the
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Alchemist (play)](https://en.wikipedia.org/wiki/The_Alchemist_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-alchemist-3295): opening-night credits, orchestra and understudies.

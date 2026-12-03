@@ -247,6 +247,18 @@ people:
       role: "Costume Design"
       name: "Audré"
       person_id: "pbp-audre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Bruno Di Cosmi"
@@ -282,6 +294,12 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,8 +441,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Feder |
+| Scenic Designer | Feder |
 
 ## Producing and Management
 
@@ -437,8 +458,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman, Ted Goldsmith |
-| Production Stage Manager | Mortimer V Halpern |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman, Ted Goldsmith |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Norman Shelly |
 | press representative | Ted Goldsmith |
 | production stage manager | Mortimer Halpern |
@@ -483,3 +504,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/once-for-the-asking-3046): opening-night credits, orchestra and understudies.

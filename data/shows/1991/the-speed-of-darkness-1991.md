@@ -129,6 +129,10 @@ people:
       role: "Incidental Music"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Rob Milburn"
+      person_id: "93612"
     - department: "writing"
       role: "playwright"
       name: "Steve Tesich"
@@ -171,6 +175,22 @@ people:
       person_id: "79138"
     - department: "design"
       role: "Sound Design"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Merrily Murray Walsh"
+      person_id: "78295"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael S Philippi"
+      person_id: "79138"
+    - department: "design"
+      role: "Sound Designer"
       name: "Rob Milburn"
       person_id: "93612"
   producers:
@@ -498,6 +518,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Rob Milburn |
+| Incidental music by | Rob Milburn |
 | composer (incidental music) | Rob Milburn |
 
 ## Direction and Choreography
@@ -512,9 +533,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Merrily Murray Walsh |
+| Costume Designer | Merrily Murray Walsh |
 | Lighting Design | Michael S Philippi |
+| Lighting Designer | Michael S Philippi |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Rob Milburn |
+| Sound Designer | Rob Milburn |
 | costume designer | Merrily Murray Walsh |
 | lighting designer | Michael S Philippi |
 | scenic designer | Thomas Lynch |
@@ -613,6 +638,7 @@ Joe's fortune was based on a crime. Both Joe and Lou were complicit. They had il
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Speed of Darkness (play)](https://en.wikipedia.org/wiki/The_Speed_of_Darkness_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-speed-of-darkness-4633): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

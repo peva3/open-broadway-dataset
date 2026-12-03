@@ -261,12 +261,6 @@ people:
     - role: "Co-Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
-    - role: "Producer"
-      name: "Hildy Parks"
-      person_id: "47057"
-    - role: "Producer"
-      name: "Roy A Somlyo"
-      person_id: "96474"
   crew:
     - role: "stage manager"
       name: "Alan Coleridge"
@@ -337,6 +331,15 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Technical Supervisor"
+      name: "Joseph Monaco"
+      person_id: "59861"
+    - role: "Assistant to Mr. Edwards"
+      name: "Jim Joy"
+      person_id: "ibdbp-jimjoy"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -547,7 +550,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hildy Parks, Roy A Somlyo |
-| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
+| Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
 | producer (by arrangement with) | Edward L Schuman |
 | producer (co-producer) | Roy A Somlyo |
@@ -557,7 +560,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Jeffrey Ash |
-| Assistant to Mr. Edwards | Shirley Prendergast |
+| Assistant to Mr. Edwards | Jim Joy, Shirley Prendergast |
 | Assistant to Ms. Greenwood | David Charles |
 | Casting | Meg Simon |
 | Company Manager | Charles Willard |
@@ -566,7 +569,7 @@ No music credits recorded.
 | Production Associate | Seymour Herscher |
 | Production Stage Manager | George Martin |
 | Stage Manager | Alan Coleridge |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Joseph Monaco |
 | advertising | Ash  LeDonne |
 | assistant to mr. edwards | Shirley Prendergast |
 | assistant to ms. greenwood | David Charles |

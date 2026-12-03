@@ -290,12 +290,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -476,16 +473,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Jeff Abbott |
 | Associate General Manager | Bruce Birkenhead |
 | Casting | TNI Casting |
 | General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Martin Herzer |
 | Sound Consultant | Thomas Morse |
 | Stage Manager | Cathy B Blaser |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeff Abbott |
 | associate general manager | Bruce Birkenhead |

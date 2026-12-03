@@ -72,6 +72,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "Julie Budd"
+      person_id: "pbp-juliebudd"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Nipsey Russell"
+      person_id: "ibdbp-nipseyrussell"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Henny Youngman"
+      person_id: "45888"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -160,7 +178,7 @@ people:
       name: "Jules Fisher"
       person_id: "60857"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
     - department: "design"
@@ -186,9 +204,6 @@ people:
     - role: "Associate Producer"
       name: "Sandra B. Greenblatt"
       person_id: "pbp-sandrabgreenblatt"
-    - role: "Associate Producer"
-      name: "Sandra Greenblatt"
-      person_id: "98481"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,15 +274,27 @@ people:
     - role: "Company Manager"
       name: "Kathleen Lowe"
       person_id: "62509"
+    - role: "Assistant Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
+    - role: "Technical Supervisor"
+      name: "Roy Sears"
+      person_id: "96627"
+    - role: "Music Contractor"
+      name: "Brian Brake"
+      person_id: "12807"
+    - role: "Creative Consultant"
+      name: "Richard Vos"
+      person_id: "93228"
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
     - role: "General Press Representative"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Assistant to Ms. Harrington"
+      name: "Craig McMeekin"
+      person_id: "19980"
   orchestra:
     - instrument: "Drums"
       performer: "Brian Brake"
@@ -292,10 +319,6 @@ people:
     - instrument: "Keyboard"
       performer: "Joseph Baker"
       person_id: "59403"
-      chair: null
-    - instrument: "Piano provided by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -704,6 +727,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | Henny Youngman | Understudy/Swing |
+| Performer | Nipsey Russell | Understudy/Swing |
+| Performer | Julie Budd | Understudy/Swing |
 | Performer | Lenny Rush | Understudy/Swing |
 
 ## Cast Replacements
@@ -734,7 +760,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Baldassari, Mike Baldassari |
+| Assistant Lighting Design | Mike Baldassari |
+| Assistant Lighting Design by | Michael Baldassari |
 | Lighting Design | Peggy Eisenhauer |
 | Lighting Design Services | Jules Fisher |
 | Lighting Designer | Peggy Eisenhauer |
@@ -757,7 +784,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Sandra B. Greenblatt, Sandra Greenblatt |
+| Associate Producer | Sandra B. Greenblatt |
 | Producer | 44 Productions, Kenneth D. Greenblatt, Stephen D. Fish |
 | associate producer | Sandra Greenblatt |
 | producer | 44 Productions |
@@ -766,13 +793,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant Company Manager | Jolie Gabler |
+| Assistant to Ms. Harrington | Craig McMeekin |
 | Company Manager | Daniel F Kearns, Kathleen Lowe, Kathy Lowe |
+| Creative Consultant | Richard Vos |
 | General Manager | Fremont Associates, Peter T Kulok, Peter T. Kulok Enterprises, Inc. |
 | General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
+| Music Contractor | Brian Brake |
 | Production Stage Manager | Martin Gold, Robert L Borod |
 | Production Supervisor | Larry Arrick |
 | Stage Manager | David O'Brien |
+| Technical Supervisor | Roy Sears |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. harrington | Craig McMeekin |
 | company manager | Kathleen Lowe |
@@ -793,7 +825,6 @@ No direction and choreography credits recorded.
 | Drums | Brian Brake |
 | Electric Guitar | Robert Kirshoff |
 | Keyboard | Joseph Baker |
-| Piano provided by | Steinway & Sons |
 | Saxophone | Billy Kerr |
 | Trumpet | Gary Guzio |
 

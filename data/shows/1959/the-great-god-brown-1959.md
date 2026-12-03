@@ -321,6 +321,9 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. Armstrong"
+      name: "Peter Wingate"
+      person_id: "89483"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,6 +495,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Armstrong | Peter Wingate |
 | Associate Press Representative | Robert Ganshaw |
 | Company Manager | Harold Kusell |
 | General Manager For the Phoenix Theatre | Nathan Parnes |

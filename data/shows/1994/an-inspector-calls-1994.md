@@ -312,9 +312,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eric Birling, Gerald Croft"
+      performer: "Jeffrey Donovan"
+      person_id: "pbp-jeffreydonovan"
+      covers: null
+      start: null
+      end: null
     - character: "Boy"
       performer: "Mark Elliot"
       person_id: "pbp-markelliot"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila Birling"
+      performer: "Kali Rocha"
+      person_id: "61717"
       covers: null
       start: null
       end: null
@@ -334,7 +346,7 @@ people:
       name: "Stephen Warbeck"
       person_id: "101431"
     - department: "music"
-      role: "Incidental music by"
+      role: "Composer"
       name: "Stephen Warbeck"
       person_id: "101431"
     - department: "music"
@@ -454,13 +466,21 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Scenic Design by"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
     - department: "design"
-      role: "Wig Designer"
-      name: "Paul Huntley"
-      person_id: "87708"
+      role: "Special Effects Designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -562,9 +582,15 @@ people:
     - role: "Production Stage Manager"
       name: "Sally Jacobs"
       person_id: "97939"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss, CSA"
+      person_id: "ibdbp-barrymosscsa"
+    - role: "Production Associate"
+      name: "Hillary Blanken"
+      person_id: "47063"
   orchestra:
     - instrument: "trumpet"
       performer: "Chuck Olsen"
@@ -1266,9 +1292,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Boy | David E Cantler | Understudy/Swing |
 | Boy | Mark Elliot | Understudy/Swing |
 | Edna; Sybil Birling | Catherine Wolf | Understudy/Swing |
+| Eric Birling, Gerald Croft | Jeffrey Donovan | Understudy/Swing |
 | Eric Birling; Gerald Croft | Harry Carnahan | Understudy/Swing |
 | Inspector Goole | John Lantz | Understudy/Swing |
 | Sheila Birling | Susannah Hoffmann | Understudy/Swing |
+| Sheila Birling | Kali Rocha | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1285,9 +1313,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Warbeck |
 | Conductor | Terry Farrow |
 | Incidental Music | Stephen Warbeck |
-| Incidental music by | Stephen Warbeck |
 | composer (incidental music) | Stephen Warbeck |
 | conductor | Terry Farrow |
 
@@ -1306,8 +1334,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Mitchell Bloom |
-| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
+| Associate Costume Design by | Mitchell Bloom |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design by | Michael Baldassari |
 | Associate Scenic Design | Mark Nayden |
+| Associate Scenic Design by | Mark Nayden |
 | Costume Design | Ian MacNeil |
 | Costume Designer | Ian MacNeil |
 | Lighting Design | Rick Fisher |
@@ -1316,8 +1347,8 @@ No guest appearances recorded.
 | Scenic Designer | Ian MacNeil |
 | Sound Design | T Richard Fitzgerald |
 | Sound Designer | T Richard Fitzgerald |
+| Special Effects Designer | Gregory Meeh |
 | Wig Design | Paul Huntley |
-| Wig Designer | Paul Huntley |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Mark Nayden |
@@ -1344,13 +1375,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
-| Casting | Hughes / Moss Casting |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting | Barry Moss, CSA, Hughes / Moss Casting, Julie Hughes |
 | Company Manager | Victoria Stevenson |
 | Fight Captain | John Lantz |
 | General Manager | Joseph Harris |
 | General Press Representative | Viator Associates |
 | Musical Coordinator | John Miller |
+| Production Associate | Hillary Blanken |
 | Production Stage Manager | Sally Jacobs |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Judith Binus |

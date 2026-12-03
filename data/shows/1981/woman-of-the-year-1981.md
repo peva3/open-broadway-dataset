@@ -331,6 +331,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "DeWright Baxter"
+      person_id: "ibdbp-dewrightbaxter"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Sam Craig"
       performer: "Jamie Ross"
@@ -386,6 +393,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gene Montoya"
+      person_id: "37995"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deborah Roshe"
+      person_id: "22708"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Craig"
+      performer: "Timothy Jecko"
+      person_id: "pbp-timothyjecko"
+      covers: null
+      start: null
+      end: null
+    - character: "Tess Harding"
+      performer: "Louise Troy"
+      person_id: "69644"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexi Petrikov"
+      performer: "Mark Bove"
+      person_id: "74589"
+      covers: null
+      start: null
+      end: null
+    - character: "Jan Donovan"
+      performer: "Barbara Gilbert"
+      person_id: "8229"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexi Petrikov"
+      performer: "Daniel Quinn"
+      person_id: "21044"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -421,6 +476,22 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Stone"
@@ -429,6 +500,10 @@ people:
       role: "source material (based on film)"
       name: "Ring Lardner Jr."
       person_id: "93424"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Ed Nolfi"
@@ -445,6 +520,10 @@ people:
       role: "Musical Staging"
       name: "Tony Charmoli"
       person_id: "105861"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Ed Nolfi"
+      person_id: "26607"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -493,6 +572,30 @@ people:
       role: "Make-Up Design"
       name: "Margaret Sunshine"
       person_id: "72676"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Masarone"
+      person_id: "76420"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Margaret Sunshine"
+      person_id: "72676"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
@@ -521,6 +624,18 @@ people:
     - role: "Producer"
       name: "Stewart F Lane"
       person_id: "101750"
+    - role: "Producer"
+      name: "David S. Landay"
+      person_id: "ibdbp-davidslanday"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc. / Claire Nichtern"
+      person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
+    - role: "Producer"
+      name: "Carole J Shorenstein"
+      person_id: "14867"
+    - role: "Assistant to the Producer"
+      name: "Donald Martocchio"
+      person_id: "24320"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -591,6 +706,12 @@ people:
     - role: "Production Stage Manager"
       name: "Robert V Straus"
       person_id: "94920"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Russian Dialogue Coach"
+      name: "Bertha Winogradoff"
+      person_id: "pbp-berthawinogradoff"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -905,6 +1026,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard Glendon Larson |
 | Ensemble | Robert Warners |
 | Ensemble | Sergio Cal |
+| Ensemble | DeWright Baxter |
 | Ensemble; Floor Manager | Michael O'Gorman |
 | Gerald | Roderick Cook |
 | Helga | Grace Keagy |
@@ -930,14 +1052,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Abbott Canfield; Maury; Pinky Peters | Michael Davis | Understudy/Swing |
+| Alexi Petrikov | Daniel Quinn | Understudy/Swing |
+| Alexi Petrikov | Mark Bove | Understudy/Swing |
 | Alexi Petrikov | Robert Warners | Understudy/Swing |
 | Chip Salisbury | Richard Glendon Larson | Understudy/Swing |
 | Ellis McMaster; Larry Donovan; Phil Witaker | Ralston+ Hill+ | Understudy/Swing |
 | Helga | Marian Haraldson | Understudy/Swing |
+| Jan Donovan | Barbara Gilbert | Understudy/Swing |
 | Jan Donovan | Paige Massman | Understudy/Swing |
 | Sam Craig | Jamie Ross | Understudy/Swing |
+| Sam Craig | Timothy Jecko | Understudy/Swing |
 | Swing | Ed Nolfi | Understudy/Swing |
 | Swing | Karen Giombetti | Understudy/Swing |
+| Tess Harding | Louise Troy | Understudy/Swing |
+| Understudy/Swing | Deborah Roshe | Understudy/Swing |
+| Understudy/Swing | Gene Montoya | Understudy/Swing |
+| Understudy/Swing | Jerry Mitchell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -974,9 +1104,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Michael Gibson |
 | Musical Director | Donald Pippin |
+| Orchestrator | Michael Gibson |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | composer | John Kander |
 | dance music arranger | Ronald Melrose |
 | lyricist | Fred Ebb |
@@ -987,6 +1121,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Ed Nolfi |
 | Director | Robert Moore |
 | Musical Staging | Tony Charmoli |
 | assistant to the choreographer | Ed Nolfi |
@@ -997,11 +1132,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Jerry Masarone |
+| Hair Designer | Masarone |
 | Lighting Design | Marilyn Rennagel |
+| Lighting Designer | Marilyn Rennagel |
 | Make-Up Design | Margaret Sunshine |
+| Make-up Designer | Margaret Sunshine |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | hair designer | Masarone |
 | lighting designer | Marilyn Rennagel |
@@ -1013,7 +1154,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carole Shorenstein Hays, Claire Nichtern, David Landay, James M Nederlander, Lawrence Kasha, Stewart F Lane, Warner Theatre Productions, Inc. |
+| Assistant to the Producer | Donald Martocchio |
+| Producer | Carole J Shorenstein, Carole Shorenstein Hays, Claire Nichtern, David Landay, David S. Landay, James M Nederlander, Lawrence Kasha, Stewart F Lane, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc. / Claire Nichtern |
 | assistant to the producer | Donald Martocchio |
 | producer | Carole J Shorenstein |
 
@@ -1025,11 +1167,12 @@ No guest appearances recorded.
 | Casting | Hughes / Moss Casting |
 | Company Manager | G Warren McClane |
 | Dialect Coach | Bertha Winogradoff |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Merle Debuskey Associates |
 | Music Contractor | John Monaco |
 | Press Representative | Diane Judge, Leo Stern |
 | Production Stage Manager | David Taylor, Robert V Straus |
+| Russian Dialogue Coach | Bertha Winogradoff |
 | Stage Manager | Robert LoBianco, TL Boston |
 | advertising | Ash  LeDonne |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1108,5 +1251,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Woman of the Year (musical)](https://en.wikipedia.org/wiki/Woman_of_the_Year_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/woman-of-the-year-palace-theatre-vault-0000009149): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/woman-of-the-year-4104): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

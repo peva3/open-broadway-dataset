@@ -537,7 +537,7 @@ people:
       name: "Herbert Grossman"
       person_id: "46616"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -838,8 +838,8 @@ No guest appearances recorded.
 | Composer | Don Gohman |
 | Lyricist | Hal Hackady |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Herbert Grossman |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Herbert Grossman |
 | Vocal arrangements by | Herbert Grossman |
 | composer | Don Gohman |

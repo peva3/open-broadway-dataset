@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major Robert (Bob) Brainard"
+      performer: "William Kemp"
+      person_id: "ibdbp-williamkemp"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,6 +271,7 @@ No pre-Broadway engagement recorded.
 | J. Kerrigan Kane | Robert Middleton |
 | Jensen | William Remick |
 | Major Robert (Bob) Brainard | Will Kemp |
+| Major Robert (Bob) Brainard | William Kemp |
 | Mrs. Russell Meadow | Ruthelma Stevens |
 | Rourke | William Adler |
 | Roxy Gainsborough | Effie Afton |

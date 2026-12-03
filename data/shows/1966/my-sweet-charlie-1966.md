@@ -215,6 +215,9 @@ people:
     - role: "Stage Manager"
       name: "Maxine Taylor"
       person_id: "77515"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,6 +388,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Assistant to Mr. Mielziner | Leor C Warner |
 | General Manager | Marshall Young |
 | Press Representative | Seymour Krawitz |
 | Production Stage Manager | Norman Grogan |

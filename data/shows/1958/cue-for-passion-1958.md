@@ -99,6 +99,10 @@ people:
       role: "Staging"
       name: "Elmer Rice"
       person_id: "30168"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Jeakins"
@@ -115,6 +119,14 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Franchot Productions"
@@ -285,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Rice |
 | Staging | Elmer Rice |
 | director (staging) | Elmer Rice |
 
@@ -293,7 +306,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | costume designer | Dorothy Jeakins |
 | production designer | George Jenkins |
 
@@ -365,3 +380,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cue-for-passion-2718): opening-night credits, orchestra and understudies.

@@ -653,7 +653,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hildy Esterhazy"
+      performer: "Jane Dillon"
+      person_id: "ibdbp-janedillon"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey"
+      performer: "Marten Sameth"
+      person_id: "75037"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -697,10 +709,50 @@ people:
       role: "Music Orchestration"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Elliott Jacoby"
+      person_id: "30075"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -741,6 +793,14 @@ people:
       role: "Lighting Design"
       name: "Sam Amdurs"
       person_id: "98025"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sam Amdurs"
+      person_id: "98025"
   producers:
     - role: "Producer"
       name: "Oliver Smith"
@@ -752,6 +812,24 @@ people:
     - role: "production assistant"
       name: "Peter Foster"
       person_id: "89153"
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Company Manager"
+      name: "Sydney Harris"
+      person_id: "102543"
+    - role: "Stage Manager"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - role: "Production Assistant"
+      name: "Peter Foster"
+      person_id: "89153"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -892,11 +970,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1042,7 +1118,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gabey | Marten Sameth | Understudy/Swing |
+| Hildy Esterhazy | Jane Dillon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1083,8 +1162,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leonard Bernstein |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestration | Don Walker, Elliott Jacoby, Hershy Kay, Leonard Bernstein, Ted Royal |
 | Musical Director | Everett Lee, I Frank Nowicki, Max Goberman |
+| Orchestrator | Don Walker, Elliott Jacoby, Hershy Kay, Leonard Bernstein, Ted Royal |
 | musical director | Frank Nowicki |
 | orchestrator | Don Walker |
 
@@ -1104,7 +1186,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Sam Amdurs |
+| Lighting Designer | Sam Amdurs |
 | costume designer | Alvin Colt |
 | lighting designer | Sam Amdurs |
 
@@ -1118,6 +1202,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Sydney Harris |
+| General Manager | Charles Harris |
+| Press Representative | Karl Bernstein, Martha Dreiblatt |
+| Production Assistant | Peter Foster |
+| Stage Manager | Peggy Clark |
 | production assistant | Peter Foster |
 
 ## Orchestra
@@ -1163,17 +1252,17 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-town-adelphi-theatre-vault-0000003762): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-the-town-1614): opening-night credits, orchestra and understudies.

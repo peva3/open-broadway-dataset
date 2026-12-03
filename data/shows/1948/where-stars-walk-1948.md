@@ -153,12 +153,6 @@ people:
     - role: "Producer"
       name: "The Dublin Gate Theatre"
       person_id: "pbp-thedublingatetheatre"
-    - role: "Producer"
-      name: "Aldrich & Myers"
-      person_id: "ibdbp-aldrichmyers"
-    - role: "Producer"
-      name: "Dublin Gate Theatre"
-      person_id: "25873"
   crew: []
   orchestra: []
   replacements: []
@@ -295,7 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Aldrich & Myers, Dublin Gate Theatre, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
+| Producer | Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
 | producer | Dublin Gate Theatre |
 | producer (in association with) | Brian Doherty |
 

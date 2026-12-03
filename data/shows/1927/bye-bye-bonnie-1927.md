@@ -406,13 +406,9 @@ people:
       name: "Albert Von Tilzer"
       person_id: "2272"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Maurice DePackh"
       person_id: "77127"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hilding Anderson"
-      person_id: "47050"
     - department: "music"
       role: "Orchestrator"
       name: "Hilding Anderson"
@@ -640,10 +636,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Albert Von Tilzer |
 | Lyricist | Neville Fleeson |
-| Music orchestrated by | Hilding Anderson, Maurice DePackh |
 | Musical Director | Milton Schwarzwald |
 | Orchestration | Hilding Anderson, Maurice DePackh |
-| Orchestrator | Hilding Anderson |
+| Orchestrator | Hilding Anderson, Maurice DePackh |
 | musical director | Milton Schwarzwald |
 | orchestrator | Maurice DePackh |
 

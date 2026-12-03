@@ -250,8 +250,20 @@ people:
       role: "Music Arrangements"
       name: "Mike Lake"
       person_id: "79608"
+    - department: "music"
+      role: "Lyricist"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Composer"
+      name: "George M Cohan"
+      person_id: "39064"
     - department: "writing"
       role: "Source Material (from the farce \"Broadway Jones\")"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "writing"
+      role: "Book Writer"
       name: "George M Cohan"
       person_id: "39064"
     - department: "direction"
@@ -284,6 +296,18 @@ people:
       person_id: "pbp-babetteduguary"
     - department: "design"
       role: "Costume Design"
+      name: "Don Frist"
+      person_id: "23966"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Wickes"
+      person_id: "60102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Babette DuGuary"
+      person_id: "pbp-babetteduguary"
+    - department: "design"
+      role: "Costume Designer"
       name: "Don Frist"
       person_id: "23966"
   producers:
@@ -433,6 +457,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George M Cohan |
+| Lyricist | George M Cohan |
 | Music Arrangements | Mike Lake |
 | Musical Director | Charles J Gebest |
 | lyricist | George M Cohan |
@@ -451,7 +477,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Babette DuGuary, Don Frist |
+| Costume Designer | Babette DuGuary, Don Frist |
 | Scenic Design | Joseph Wickes |
+| Scenic Designer | Joseph Wickes |
 | costume designer | Don Frist |
 | scenic designer | Joseph Wickes |
 
@@ -511,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billie (musical)](https://en.wikipedia.org/wiki/Billie_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/billie-10729): opening-night credits, orchestra and understudies.

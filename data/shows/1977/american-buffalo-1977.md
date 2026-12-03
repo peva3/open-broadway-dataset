@@ -150,6 +150,9 @@ people:
     - role: "Associate Producer"
       name: "Nan Pearlman"
       person_id: "83374"
+    - role: "Assistant to the Producers"
+      name: "Darrell Jonas"
+      person_id: "ibdbp-darrelljonas"
   crew:
     - role: "company manager"
       name: "Al J Isaac"
@@ -478,6 +481,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Darrell Jonas |
 | Associate Producer | Nan Pearlman |
 | Producer | Edgar Lansbury, Joseph Beruh |
 | associate producer | Nan Pearlman |

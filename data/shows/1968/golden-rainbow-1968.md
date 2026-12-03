@@ -548,6 +548,10 @@ people:
       name: "Ron Field"
       person_id: "95623"
     - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Martin Allen"
+      person_id: "75207"
+    - department: "direction"
       role: "Assistant to the Director"
       name: "Iris Merlis"
       person_id: "48625"
@@ -595,6 +599,10 @@ people:
       role: "Costume Designer"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Frank Spencer"
+      person_id: "35974"
     - department: "design"
       role: "Assistant to the Scenic Designer"
       name: "John J. Moore"
@@ -927,6 +935,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Director | Iris Merlis |
 | Assistant. to the Choreographer | Nancy Van+Rijn |
+| Associate Choreographed by | Martin Allen |
 | Associate Choreographer | Martin Allen |
 | Choreographer | Ron Field, Tom Panko |
 | Director | Arthur Storch |
@@ -941,6 +950,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Frank Spencer |
+| Assistant Costume Design by | Frank Spencer |
 | Assistant to the Scenic Designer | John J. Moore |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |

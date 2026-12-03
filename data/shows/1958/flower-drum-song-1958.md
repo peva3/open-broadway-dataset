@@ -468,6 +468,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Linda Low"
+      performer: "Francesca Kaye"
+      person_id: "ibdbp-francescakaye"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Chao"
+      performer: "Joy Kim"
+      person_id: "ibdbp-joykim"
+      covers: null
+      start: null
+      end: null
+    - character: "Sammy Fong"
+      performer: "Larry Leung"
+      person_id: "ibdbp-larryleung"
+      covers: null
+      start: null
+      end: null
+    - character: "Mei-Li"
+      performer: "Maureen Tiongco"
+      person_id: "77093"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -508,7 +532,7 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "writing"
@@ -589,9 +613,6 @@ people:
     - role: "Producer"
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
-    - role: "Producer"
-      name: "Rodgers  Hammerstein"
-      person_id: "95297"
   crew:
     - role: "casting"
       name: "Edward Blum"
@@ -677,6 +698,33 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Dell'Isola"
+      name: "Robert Stanley"
+      person_id: "94835"
+    - role: "Assistant to Mr. Fields"
+      name: "Gerry Hall"
+      person_id: "40110"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "Assistant to Mr. Hammerstein"
+      name: "Mary Steele"
+      person_id: "76267"
+    - role: "Assistant to Mr. Hammerstein"
+      name: "Jerri Kenneally"
+      person_id: "54868"
+    - role: "Assistant to Miss Haney"
+      name: "Hugh Lambert"
+      person_id: "47694"
+    - role: "Assistant to Mr. Kelly"
+      name: "Jean Covne"
+      person_id: "53490"
+    - role: "Assistant to Mr. Smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Miss Sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -960,12 +1008,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Li | Chao Li | Understudy/Swing |
 | Dr. Lu Fong | Peter Chan | Understudy/Swing |
 | Frankie Wing | George Young | Understudy/Swing |
+| Helen Chao | Joy Kim | Understudy/Swing |
 | Helen Chao; Linda Low | Anita Ellis | Understudy/Swing |
+| Linda Low | Francesca Kaye | Understudy/Swing |
 | Liu Ma | Marion Jim | Understudy/Swing |
 | Madam Fong | Rose Quong | Understudy/Swing |
 | Madam Liang | Eileen NaKamura | Understudy/Swing |
+| Mei-Li | Maureen Tiongco | Understudy/Swing |
 | Mei-Li; Night Club Singer | Cely Carrillo | Understudy/Swing |
 | Sammy Fong | Jack Soo | Understudy/Swing |
+| Sammy Fong | Larry Leung | Understudy/Swing |
 | Wang Chi Yang | Conrad Yama | Understudy/Swing |
 | Wang San | George Minami | Understudy/Swing |
 | Wang Ta | Jon Lee | Understudy/Swing |
@@ -990,9 +1042,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Richard Rodgers |
 | Lyricist | Oscar Hammerstein II |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Salvatore Dell'Isola |
 | Orchestrations | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | dance music arranger | Luther Henderson Jr. |
 | lyricist | Oscar Hammerstein II |
@@ -1027,7 +1079,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Rodgers  Hammerstein, Rodgers &amp; Hammerstein |
+| Producer | Rodgers &amp; Hammerstein |
 | producer | Rodgers  Hammerstein |
 | producer (in association with) | Joseph Fields |
 
@@ -1036,6 +1088,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant to Miss Haney | Hugh Lambert |
+| Assistant to Miss Sharaff | Florence Klotz |
+| Assistant to Mr. Dell'Isola | Robert Stanley |
+| Assistant to Mr. Fields | Gerry Hall |
+| Assistant to Mr. Hammerstein | Jerri Kenneally, Mary Steele |
+| Assistant to Mr. Kelly | Jean Covne |
+| Assistant to Mr. Rodgers | Margot Hopkins |
+| Assistant to Mr. Smith | William Pitkin |
 | Casting | Edward Blum |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |

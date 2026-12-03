@@ -445,6 +445,18 @@ people:
       role: "Musical Director"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Collins"
@@ -747,6 +759,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Musical Director | Frank Tours |
 | lyricist | Noel Coward |
 | musical director | Frank Tours |

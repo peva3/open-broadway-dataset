@@ -238,6 +238,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Germal"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -247,6 +253,10 @@ people:
       person_id: "9716"
     - department: "music"
       role: "Incidental Music"
+      name: "Bernardo Ségall"
+      person_id: "9717"
+    - department: "music"
+      role: "Incidental music by"
       name: "Bernardo Ségall"
       person_id: "9717"
     - department: "writing"
@@ -297,10 +307,29 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -365,6 +394,18 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "Assistant to Mr. Burbridge"
+      name: "John Dapper"
+      person_id: "57230"
+    - role: "Assistant to Miss Potts"
+      name: "Patricia Schwartz"
+      person_id: "87112"
+    - role: "Assistant to Mr. Billington"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,6 +556,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fedot | Curt Karibalis | Understudy/Swing |
 | Francine | Ellen Tovatt | Understudy/Swing |
 | Germal | Val Mayer | Understudy/Swing |
+| Germal | Valentine Mayer | Understudy/Swing |
 | Hubertin | Merwin Goldsmith | Understudy/Swing |
 | Lapige; Planteloup | Nicholas Hormann | Understudy/Swing |
 
@@ -531,6 +573,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bernardo Ségall |
+| Incidental music by | Bernardo Ségall |
 | composer (incidental music) | Bernardo Segall |
 
 ## Direction and Choreography
@@ -545,9 +588,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley Productions, Inc. |
 | costume designer | Nancy Potts |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Burbridge |
@@ -557,16 +604,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Phoenix Repertory Co. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant General Manager | John Wessel |
 | Assistant Press Representative | Bill Evans |
 | Assistant Stage Manager | Val Mayer |
+| Assistant to Miss Potts | Patricia Schwartz |
+| Assistant to Mr. Billington | Judith Binus |
+| Assistant to Mr. Burbridge | John Dapper |
 | General Manager | Marilyn S Miller |
 | Press Representative | Mary Bryant, Shirley Herz |
 | Production Stage Manager | Murray Gitlin |
@@ -633,4 +684,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chemin-de-fer-3660): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

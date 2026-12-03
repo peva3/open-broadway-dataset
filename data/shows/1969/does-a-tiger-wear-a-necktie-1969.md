@@ -319,6 +319,9 @@ people:
     - role: "Press Representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Production Assistant. to Mr. Skelton"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -601,6 +604,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Production Assistant. to Mr. Skelton | Judith Binus |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Nate Barnett |
 | press representative | Violet Welles |

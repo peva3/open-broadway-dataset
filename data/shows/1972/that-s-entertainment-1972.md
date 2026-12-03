@@ -156,7 +156,7 @@ people:
       name: "Howard Dietz"
       person_id: "47391"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "direction"
@@ -183,6 +183,10 @@ people:
       role: "Choreographer"
       name: "Larry Fuller"
       person_id: "64698"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Merry Lynn Katis"
+      person_id: "78305"
     - department: "design"
       role: "sound designer"
       name: "Anthony Alloy"
@@ -389,8 +393,8 @@ No guest appearances recorded.
 | Lyricist | Howard Dietz |
 | Music Arrangements | Luther Henderson |
 | Music Orchestrations | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Director | Luther Henderson |
+| Orchestrator | Luther Henderson |
 | composer | Arthur Schwartz |
 | lyricist | Howard Dietz |
 | orchestrator | Luther Henderson |
@@ -399,6 +403,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Merry Lynn Katis |
 | Assistant Choreographer | Merry Lynn Katis |
 | Choreographer | Larry Fuller |
 | Director | Paul Aaron |

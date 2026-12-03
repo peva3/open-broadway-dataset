@@ -443,6 +443,10 @@ people:
       role: "Incidental Music"
       name: "Bernardo Ségall"
       person_id: "9717"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bernardo Ségall"
+      person_id: "9717"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -677,6 +681,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bernardo Ségall |
+| Incidental music by | Bernardo Ségall |
 
 ## Direction and Choreography
 

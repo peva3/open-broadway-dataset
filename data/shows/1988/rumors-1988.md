@@ -230,6 +230,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Welch"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -281,6 +287,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -337,6 +359,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -841,6 +866,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Claire Ganz; Cookie Cusack | Cynthia Darlow | Understudy/Swing |
 | Ernie Cusack; Glenn Cooper | Timothy Landfield | Understudy/Swing |
 | Ken Gorman; Lenny Ganz; Welch | Gibby Brand | Understudy/Swing |
+| Welch | Chuck Cooper | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -868,9 +894,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Tharon Musser |
 | scenic designer | Tony Straiges |
@@ -889,7 +919,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jay Binder |
 | Company Manager | Leslie Butler |
 | General Press Representative | Bill Evans &amp; Associates |
@@ -966,6 +996,7 @@ As the guests finish dinner, the Cusacks and the Coopers have finally been infor
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rumors (play)](https://en.wikipedia.org/wiki/Rumors_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rumors-broadhurst-theatre-vault-0000002011): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rumors-4524): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

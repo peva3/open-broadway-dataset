@@ -479,7 +479,7 @@ people:
       name: "Norman Gimbel"
       person_id: "85407"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -551,15 +551,15 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "John Harvey"
       person_id: "57667"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ming Cho Lee"
       person_id: "80250"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Will Steven Armstrong"
       person_id: "110050"
     - department: "design"
@@ -622,9 +622,18 @@ people:
     - role: "Press Assistant"
       name: "Robert E Feinberg"
       person_id: "94021"
+    - role: "Company Manager"
+      name: "Joseph Shea"
+      person_id: "60015"
+    - role: "Head Music Copyist"
+      name: "Thomas P Brown"
+      person_id: "104686"
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Miss White"
+      name: "Eugene Louis"
+      person_id: "32388"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -833,8 +842,8 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Moose Charlap |
 | Lyricist | Norman Gimbel |
-| Music orchestrated by | Philip J Lang |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | composer | Moose Charlap |
 | musical director | Stanley Lebowsky |
 
@@ -850,8 +859,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Ming Cho Lee, Will Steven Armstrong |
-| Associate Scenic Design | John Harvey |
+| Assistant Scenic Design by | Ming Cho Lee, Will Steven Armstrong |
+| Associate Scenic Design by | John Harvey |
 | Costume Design | Anna Hill Johnstone |
 | Costume Designer | Anna Hill Johnstone |
 | Hair Stylist | Grady Bundrick |
@@ -875,8 +884,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael Kasdan, Paul Michael |
+| Assistant to Miss White | Eugene Louis |
+| Company Manager | Joseph Shea |
 | General Manager | Ira Bernstein |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Head Music Copyist | Thomas P Brown |
 | Press Assistant | Robert E Feinberg |
 | Press Representative | Ben Kornzweig |
 | Production Stage Manager | Phil Friedman |

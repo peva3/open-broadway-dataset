@@ -261,6 +261,12 @@ people:
     - role: "Advertising"
       name: "Ronald Pine"
       person_id: "95792"
+    - role: "Production Assistant"
+      name: "Betsy Ross"
+      person_id: "10403"
+    - role: "Production Assistant"
+      name: "Patricia Morinelli"
+      person_id: "87061"
   orchestra:
     - instrument: "musician"
       performer: "Timmy O'Shea"
@@ -444,6 +450,7 @@ No design credits recorded.
 | Advertising | Ash  LeDonne, Ronald Pine |
 | Company Manager | Martin Whelan |
 | Press Representative | Langan Communications |
+| Production Assistant | Betsy Ross, Patricia Morinelli |
 | Stage Manager | Jimmy McDonnell |
 | advertising | Ronald Pine |
 | company manager | Martin Whelan |
@@ -497,3 +504,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/siamsa-3863): opening-night credits, orchestra and understudies.

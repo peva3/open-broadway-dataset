@@ -57,6 +57,10 @@ people:
       role: "Lighting Design"
       name: "Fred Allen"
       person_id: "36285"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Allen"
+      person_id: "36285"
   producers:
     - role: "associate producer"
       name: "Creation Entertainment"
@@ -101,6 +105,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Associate Company Manager"
+      name: "Joanne Heyman"
+      person_id: "56126"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -240,6 +253,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Fred Allen |
+| Lighting Designer | Fred Allen |
 | lighting designer | Fred Allen |
 
 ## Producing and Management
@@ -255,9 +269,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Company Manager | Joanne Heyman |
 | General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Kate Elliott |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Joanne Heyman |
@@ -325,5 +340,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carol-eugene-oneill-theatre-vault-0000004701): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-christmas-carol-4655): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

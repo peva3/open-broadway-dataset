@@ -105,6 +105,14 @@ people:
       role: "Composer"
       name: "Giuseppe Verdi"
       person_id: "40699"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
     - department: "writing"
       role: "librettist"
       name: "Francesco Maria Piave"
@@ -117,6 +125,14 @@ people:
       role: "Libretto by"
       name: "Francesco Maria Piave"
       person_id: "34925"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Director"
+      name: "Mario Valle"
+      person_id: "73940"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -253,11 +269,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Giuseppe Verdi |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
 | composer | Giuseppe Verdi |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | G S Eyssell, Mario Valle |
 
 ## Design
 
@@ -321,4 +340,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rigoletto](https://en.wikipedia.org/wiki/Rigoletto) (CC BY-SA).
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rigoletto-13387): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rigoletto-12707): opening-night credits, orchestra and understudies.

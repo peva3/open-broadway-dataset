@@ -132,6 +132,10 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Hugh Hardy"
+      person_id: "47673"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -309,6 +313,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Hugh Hardy |
+| Assistant Scenic Design by | Hugh Hardy |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jo Mielziner |

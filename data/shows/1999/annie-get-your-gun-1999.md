@@ -1051,7 +1051,7 @@ people:
     - department: "design"
       role: "Assistant Costume Design"
       name: "Kristian Kraai"
-      person_id: "pbp-kristiankraai"
+      person_id: "ibdbp-kristiankraai"
     - department: "design"
       role: "Assistant Lighting Design"
       name: "Kevin Lawson"

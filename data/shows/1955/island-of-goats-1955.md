@@ -65,7 +65,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Angelo"
+      performer: "Martin Brooks"
+      person_id: "75223"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +170,9 @@ people:
     - role: "Press Representative"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -215,12 +224,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -275,7 +282,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angelo | Martin Brooks | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -322,6 +331,7 @@ No music credits recorded.
 | --- | --- |
 | Business Manager | Victor Samrock |
 | Press Representative | Reginald Denenholz, Walter Alford, William Fields |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | Seymour Milbert |
 | Stage Manager | Robert B. Anderson, Jr. |
 | business manager | Victor Samrock |
@@ -366,14 +376,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

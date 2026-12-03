@@ -391,9 +391,6 @@ people:
     - role: "Company Manager"
       name: "Stanley Silver"
       person_id: "100952"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1242,7 +1239,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Business Manager | Ellen Sorrin |
 | Casting | Pat McCorkle |
 | Company Manager | Stanley D Silver, Stanley Silver |

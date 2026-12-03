@@ -277,6 +277,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Miss Roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,6 +443,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Miss Roth | Robert Pusilo |
 | Business Manager | Michael Kasdan |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Max Eisen |

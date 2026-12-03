@@ -165,12 +165,6 @@ people:
     - role: "General Press Representative"
       name: "Louise Ment"
       person_id: "69553"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
-    - role: "Advertising"
-      name: "Interart Marketing & Advertising"
-      person_id: "ibdbp-interartmarketingadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,8 +318,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart, Interart Marketing & Advertising |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Advertising | Interart |
+| Casting | Feuer &amp; Ritzer |
 | General Press Representative | Joshua Ellis, Louise Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |

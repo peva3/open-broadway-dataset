@@ -153,9 +153,15 @@ people:
       covers: null
       start: null
       end: null
-    - character: "David Kahn"
+    - character: "David Kahn, Martin Heyman"
       performer: "Jim Borrelli"
       person_id: "55443"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Kahn, Trudy Heyman"
+      performer: "Emily Zacharias"
+      person_id: "30813"
       covers: null
       start: null
       end: null
@@ -321,12 +327,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "Technical Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -737,8 +743,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Barbara Kahn, Trudy Heyman | Emily Zacharias | Understudy/Swing |
 | Barbara Kahn; Trudy Heyman | Caroline Aaron | Understudy/Swing |
-| David Kahn | Jim Borrelli | Understudy/Swing |
+| David Kahn, Martin Heyman | Jim Borrelli | Understudy/Swing |
 | David Kahn; Martin Heyman | John Rothman | Understudy/Swing |
 | Maurice Koenig | Joseph Leon | Understudy/Swing |
 | Sophie Greengrass | Ruth Vool | Understudy/Swing |
@@ -800,14 +807,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Brian Dunbar |
 | Casting | Ellen Lewis |
 | Company Manager | Leonard Soloway |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Brian Dunbar |
 | casting | Ellen Lewis |

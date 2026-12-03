@@ -373,6 +373,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Show Girl"
+      performer: "Bobbie Hamilton"
+      person_id: "ibdbp-bobbiehamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -620,6 +627,7 @@ No pre-Broadway engagement recorded.
 | Show Girl | Julia Barker |
 | Show Girl | Leone Sousa |
 | Show Girl | Marion Gillon |
+| Show Girl | Bobbie Hamilton |
 | Specialty Dancer | Tommy Wonder |
 | Specialty Dancer | Betty Wonder |
 | The Ghost Priest | Khalil Oglou Mazini |

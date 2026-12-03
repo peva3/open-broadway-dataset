@@ -175,7 +175,7 @@ people:
       name: "George H Gorham"
       person_id: "38840"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robby Merkin"
       person_id: "93654"
     - department: "writing"
@@ -202,6 +202,10 @@ people:
       role: "Choreographer"
       name: "David H Bell"
       person_id: "21806"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Greg Schaffert"
+      person_id: "41907"
     - department: "design"
       role: "logo designer"
       name: "Bill Spewack"
@@ -238,6 +242,22 @@ people:
       role: "Lighting Designer"
       name: "Jeff Davis"
       person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ron Kadri"
+      person_id: "pbp-ronkadri"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tim Saternow"
+      person_id: "104996"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Ellen Ryba"
+      person_id: "30001"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "John Heretz"
+      person_id: "ibdbp-johnheretz"
   producers:
     - role: "producer"
       name: "Stewart F Lane"
@@ -306,9 +326,9 @@ people:
     - role: "General Manager"
       name: "Gindi Theatrical Management"
       person_id: "40609"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Technical Supervisor"
+      name: "Larry Morley"
+      person_id: "64758"
     - role: "Press Representative"
       name: "Sam Rudy"
       person_id: "98184"
@@ -484,8 +504,8 @@ No guest appearances recorded.
 | Conductor | Rob Bowman |
 | Lyricist | George H Gorham |
 | Music Orchestrations | Robby Merkin |
-| Music orchestrated by | Robby Merkin |
 | Musical Director | Rob Bowman |
+| Orchestrator | Robby Merkin |
 | lyricist | George H Gorham |
 | musical director | Rob Bowman |
 | orchestrator | Robby Merkin |
@@ -494,6 +514,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Greg Schaffert |
 | Choreographer | David H Bell |
 | Director | David H Bell |
 | choreographer | David H Bell |
@@ -502,6 +523,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Ellen Ryba |
+| Assistant Lighting Design by | John Heretz |
+| Assistant Scenic Design by | Ron Kadri, Tim Saternow |
 | Costume Design | David Murin |
 | Costume Designer | David Murin |
 | Lighting Design | Jeff Davis |
@@ -523,7 +547,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | David Serko |
 | Casting | Joseph Abaldo |
 | Company Manager | Barbara Seinfeld |
@@ -534,6 +558,7 @@ No guest appearances recorded.
 | Production Stage Manager | Terrence J Witter |
 | Stage Manager | Cheryl Mintz |
 | Synthesizer Programmer | Andrew Barrett |
+| Technical Supervisor | Larry Morley |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | David Serko |
 | casting | Joseph Abaldo |

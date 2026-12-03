@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Corinthian Woman"
+      performer: "Lynda Sue Marks"
+      person_id: "ibdbp-lyndasuemarks"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Commissioner"
       performer: "John Bentley"
@@ -431,6 +438,10 @@ people:
       performer: "Marilou Sirinek"
       person_id: "73807"
       chair: null
+    - instrument: "Percussion"
+      performer: "Lynda Sue Marks"
+      person_id: "ibdbp-lyndasuemarks"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -523,6 +534,7 @@ No pre-Broadway engagement recorded.
 | Commissioner | Philip Bruns |
 | Commissioner | Phil Bruns |
 | Corinthian Woman | Linda Sue Marks |
+| Corinthian Woman | Lynda Sue Marks |
 | Deltazeta | Mary Jo Catlett |
 | Epsilon | Jack Fletcher |
 | Gamma | Jane Connell |
@@ -625,7 +637,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Will Lee |
 | Lead Guitarist | Henry "Bootsie" Normand |
-| Percussion | Armand Halburian, Linda Sue Marks |
+| Percussion | Armand Halburian, Linda Sue Marks, Lynda Sue Marks |
 | Piano and Organ | Margaret Dorn |
 | Rhythm Guitarist | Cynthia Bullens |
 | Trumpet | Marilou Sirinek |

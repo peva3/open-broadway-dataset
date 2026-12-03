@@ -636,10 +636,6 @@ people:
       role: "Lyricist"
       name: "Lionel Bart"
       person_id: "67897"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Eric Rogers"
-      person_id: "31238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
@@ -794,6 +790,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Assistant to Mr. Hartley"
+      name: "Warren Lyons"
+      person_id: "109525"
     - role: "Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
@@ -1293,7 +1295,6 @@ No guest appearances recorded.
 | Assistant Conductor | Robert McNamee, Skip Redwine |
 | Composer | Lionel Bart |
 | Lyricist | Lionel Bart |
-| Music orchestrated by | Eric Rogers |
 | Musical Director | Donald Pippin, Milton Rosenstock, Oscar Kosarin, Robert McNamee |
 | Orchestrator | Eric Rogers |
 | assistant conductor | Skip Redwine |
@@ -1336,6 +1337,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Moose Peting |
+| Assistant to Mr. Hartley | Warren Lyons |
 | Assistant to Mr. Schlissel | David Payne |
 | Casting | Alan Shayne, Michael Shurtleff |
 | Company Manager | Richard Highley |
@@ -1344,7 +1346,7 @@ No guest appearances recorded.
 | Music Contractor | Morris Stonzek |
 | Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Ross Bowman |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Edward Hastings |
 | Technical Supervisor | Ian Albery |
 | advertising | Fred Golden |

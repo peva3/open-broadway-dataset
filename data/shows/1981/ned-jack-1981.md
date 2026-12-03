@@ -183,6 +183,10 @@ people:
       role: "Sound Designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
   producers:
     - role: "producer"
       name: "Ken Marsolais"
@@ -380,6 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Eduardo Sicangco |
+| Assistant Scenic Design by | Eduardo Sicangco |
 | Costume Design | David Murin |
 | Costume Designer | David Murin |
 | Lighting Design | Robby Monk |

@@ -129,6 +129,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Harold Clurman"
@@ -163,6 +167,22 @@ people:
       person_id: "36774"
     - department: "design"
       role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Wig Designer"
       name: "Ira Senz"
       person_id: "48371"
   producers:
@@ -233,6 +253,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Richard Grayson"
       person_id: "92775"
+    - role: "Production Assistant"
+      name: "Marianne MacKay"
+      person_id: "73284"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -369,9 +392,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Wig Design | Ira Senz |
+| Wig Designer | Ira Senz |
 | costume designer | Freddy Wittop |
 | lighting designer | Ben Edwards |
 | wig designer | Ira Senz |
@@ -395,6 +422,7 @@ No music credits recorded.
 | General Manager for Maurice Evans and Robert L. Joseph | Richard Grayson |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | David Powers, Ted Goldsmith |
+| Production Assistant | Marianne MacKay |
 | Production Stage Manager | Harry Young |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Joanne Taylor |
@@ -452,3 +480,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/heartbreak-house-billy-rose-theatre-vault-0000002779): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heartbreak-house-2757): opening-night credits, orchestra and understudies.

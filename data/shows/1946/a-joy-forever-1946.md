@@ -162,6 +162,10 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
@@ -180,7 +184,19 @@ people:
     - role: "Producer"
       name: "Archie Thomson"
       person_id: "6488"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Lee K Holland"
+      person_id: "65637"
+    - role: "Stage Manager"
+      name: "Lucian Self"
+      person_id: "69775"
+    - role: "Assistant Stage Manager"
+      name: "Charles Laffin"
+      person_id: "16612"
+    - role: "Press Representative"
+      name: "Fred Spooner"
+      person_id: "36645"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -224,7 +240,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -305,6 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -324,7 +340,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Charles Laffin |
+| Company Manager | Lee K Holland |
+| Press Representative | Fred Spooner |
+| Stage Manager | Lucian Self |
 
 ## Orchestra
 
@@ -355,7 +376,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -367,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-joy-forever-1761): opening-night credits, orchestra and understudies.

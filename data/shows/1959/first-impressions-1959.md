@@ -479,6 +479,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fitzwilliam Darcy"
+      performer: "George Gaynes"
+      person_id: "38775"
+      covers: null
+      start: null
+      end: null
     - character: "Lieutenant Denny"
       performer: "Jim Corbett"
       person_id: "55463"
@@ -548,6 +554,10 @@ people:
       role: "Vocal arrangements by"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Assistant Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "source material (based on play)"
       name: "Helen Jerome"
@@ -664,6 +674,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Cavanaugh"
       person_id: "55458"
+    - role: "Music Contractor"
+      name: "Phil Palmer"
+      person_id: "89609"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -818,6 +831,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charlotte Lucas | Louise Pearl | Understudy/Swing |
 | Collins | Laurie Main | Understudy/Swing |
 | Elizabeth Bennett | Ellen Hanley | Understudy/Swing |
+| Fitzwilliam Darcy | George Gaynes | Understudy/Swing |
 | Jane Bennett | Adrienne Angel | Understudy/Swing |
 | Kitty Bennett | Dorothy Jeanne Mattis | Understudy/Swing |
 | Lady Catherine de Bourgh | Suzie Baker | Understudy/Swing |
@@ -840,6 +854,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Music orchestrated by | Robert Ginzler |
 | Assistant Orchestrator | Robert Ginzler |
 | Composer | George Weiss, Glenn Paxton, Robert Goldman |
 | Lyricist | George Weiss, Glenn Paxton, Robert Goldman |
@@ -890,6 +905,7 @@ No guest appearances recorded.
 | Business Manager | Michael Goldreyer |
 | Creative Consultant | Ruth Dubonnet |
 | General Manager | Sylvia Herscher |
+| Music Contractor | Phil Palmer |
 | Press Representative | John L Toohey |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Fred Smith |

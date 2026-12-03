@@ -355,6 +355,26 @@ people:
       role: "Additional Orchestrations"
       name: "Allen Cohen"
       person_id: "3749"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Lynn Crigler"
+      person_id: "70421"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Allen Cohen"
+      person_id: "3749"
     - department: "writing"
       role: "source material (based on play)"
       name: "Eugene O'Neill"
@@ -363,6 +383,14 @@ people:
       role: "bookwriter"
       name: "Joseph Stein"
       person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Russell"
+      person_id: "94762"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -377,6 +405,10 @@ people:
       person_id: "104498"
     - department: "direction"
       role: "Choreography and Musical Staging"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Choreography and Musical Staging by"
       name: "Dan Siretta"
       person_id: "20749"
     - department: "design"
@@ -417,6 +449,26 @@ people:
       person_id: "52422"
     - department: "design"
       role: "Hair Design"
+      name: "Stephen LoVullo"
+      person_id: "101326"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair Designer"
       name: "Stephen LoVullo"
       person_id: "101326"
   producers:
@@ -490,6 +542,12 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
+    - role: "General Manager"
+      name: "Alan C Wasser"
+      person_id: "1777"
+    - role: "Production Stage Manager"
+      name: "John Bonanni"
+      person_id: "56926"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -658,9 +716,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Allen Cohen, Lynn Crigler |
+| Additional orchestrations by | Allen Cohen, Lynn Crigler |
 | Associate Conductor | Patrick Vaccariello |
+| Composer | Bob Merrill |
+| Lyricist | Bob Merrill |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | Lynn Crigler |
+| Orchestrator | Philip J Lang |
 | associate conductor | Patrick Vaccariello |
 | lyricist | Bob Merrill |
 | musical director | Lynn Crigler |
@@ -671,6 +733,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography and Musical Staging | Dan Siretta |
+| Choreography and Musical Staging by | Dan Siretta |
 | Director | Thomas Gruenewald |
 | choreographer | Dan Siretta |
 | director | Thomas Gruenewald |
@@ -680,10 +743,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Hair Design | Stephen LoVullo |
+| Hair Designer | Stephen LoVullo |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | James Leonard Joy |
+| Scenic Designer | James Leonard Joy |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | costume designer | David Toser |
 | hair designer | Stephen LoVullo |
 | lighting designer | Craig Miller |
@@ -708,10 +776,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andy Hostettler |
 | Casting | Warren Pincus |
 | Dance Captain | Ed Brazo |
-| General Manager | Alan Wasser |
+| General Manager | Alan C Wasser, Alan Wasser |
 | General Press Representative | David Powers |
 | Music Contractor | John Monaco |
-| Production Stage Manager | John J Bonanni |
+| Production Stage Manager | John Bonanni, John J Bonanni |
 | Stage Manager | Bryan Harris |
 | advertising | Inc. Attisano Levine |
 | assistant stage manager | Andy Hostettler |
@@ -775,4 +843,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/take-me-along-martin-beck-theatre-vault-0000008220): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/take-me-along-4368): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

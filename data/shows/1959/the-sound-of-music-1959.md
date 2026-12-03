@@ -471,6 +471,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Maria Rainer"
+      performer: "Marlys Watters"
+      person_id: "74902"
+      covers: null
+      start: null
+      end: null
     - character: "Liesl von Trapp"
       performer: "Maureen Bailey"
       person_id: "77058"
@@ -619,17 +625,9 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Robert Russell Bennett"
-      person_id: "94763"
-    - department: "music"
       role: "Choral arrangements by"
       name: "Trude Rittman"
       person_id: "106238"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Peter Howard"
-      person_id: "89231"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Lindsay"
@@ -819,6 +817,9 @@ people:
     - role: "General Manager"
       name: "Marshall Young"
       person_id: "75011"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra:
     - instrument: "Musician"
       performer: "Martha Wright"
@@ -1328,6 +1329,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Liesl von Trapp, Louisa von Trapp | Imelda De Martin | Understudy/Swing |
 | Liesl von Trapp; Louisa von Trapp | Joey Heatherton | Understudy/Swing |
 | Louisa von Trapp | Patty Michaels | Understudy/Swing |
+| Maria Rainer | Marlys Watters | Understudy/Swing |
 | Maria Rainer | Renee Guerin | Understudy/Swing |
 | Maria Rainer | Barbara Meister | Understudy/Swing |
 | Marta von Trapp, Brigitta von Trapp | Evanna Lien | Understudy/Swing |
@@ -1388,12 +1390,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | John Lesko, Peter Howard, Peter Zeisler |
+| Assistant Conductor | John Lesko, Peter Zeisler |
 | Choral Arrangements | Trude Rittman |
 | Choral arrangements by | Trude Rittman |
 | Composer | Richard Rodgers |
 | Lyricist | Oscar Hammerstein II |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Frederick Dvonch |
 | Orchestrator | Robert Russell Bennett |
 | assistant conductor | John Lesko |
@@ -1450,6 +1451,7 @@ No guest appearances recorded.
 | General Manager | Herman Bernstein, Marshall Young |
 | Music Contractor | Sol Gusikoff |
 | Press Representative | Ben Washer, Frank Goodman |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Randall Brooks |
 | advertising | Lawrence Weiner |

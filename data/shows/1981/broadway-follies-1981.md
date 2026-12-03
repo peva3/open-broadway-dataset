@@ -275,7 +275,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tessie O'Shea"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,7 +334,7 @@ people:
       name: "Marvin Laird"
       person_id: "75475"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
     - department: "music"
@@ -423,6 +429,10 @@ people:
       role: "Hair Designer"
       name: "Joe Tubens"
       person_id: "56528"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Larry Spurgeon"
+      person_id: "64805"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -436,6 +446,9 @@ people:
     - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Assistant to the Producers"
+      name: "Darrell Jonas"
+      person_id: "ibdbp-darrelljonas"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -494,12 +507,21 @@ people:
     - role: "Company Manager"
       name: "Sally Campbell"
       person_id: "97899"
+    - role: "Production Supervisor"
+      name: "Robert Straus"
+      person_id: "ibdbp-robertstraus"
     - role: "Production Stage Manager"
       name: "Robert Straus"
       person_id: "ibdbp-robertstraus"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - role: "Music Preparation"
+      name: "Bert Kosow"
+      person_id: "ibdbp-bertkosow"
     - role: "Advertising"
-      name: "Interart Marketing & Advertising"
-      person_id: "ibdbp-interartmarketingadvertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -566,11 +588,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -655,7 +675,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Tessie O'Shea | Travis Hudson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -673,8 +695,8 @@ No guest appearances recorded.
 | Composer | Walter Marks |
 | Lyricist | Walter Marks |
 | Music Orchestrations | Bill Byers |
-| Music orchestrated by | Bill Byers |
 | Musical Director | Joseph Stecko, Marvin Laird |
+| Orchestrator | Bill Byers |
 | Vocal Arrangements | Marvin Laird |
 | Vocal arrangements by | Marvin Laird |
 | assistant conductor | Yolanda Segovia |
@@ -697,6 +719,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Design by | Larry Spurgeon |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Hair Design | Joe Tubens |
@@ -717,6 +740,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Darrell Jonas |
 | Producer | Edgar Lansbury, James M Nederlander, Joseph Beruh |
 | producer | James M Nederlander |
 
@@ -724,14 +748,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart, Interart Marketing & Advertising |
+| Advertising | Ash  LeDonne, Interart |
 | Assistant Stage Manager | Joel Tropper |
 | Company Manager | Sally Campbell, Sally Campbell Morse |
 | Dance Captain | Debbie Bier Prouty, Joel Czarlinsky |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Music Preparation | Bert Kosow |
+| Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Robert Straus, Robert V Straus |
-| Production Supervisor | Robert V Straus |
+| Production Supervisor | Robert Straus, Robert V Straus |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joel Tropper |
@@ -783,14 +809,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

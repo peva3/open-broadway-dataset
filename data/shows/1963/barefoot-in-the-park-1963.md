@@ -209,6 +209,12 @@ people:
       start: null
       end: null
     - character: "Corie Bratter"
+      performer: "Penny Fuller"
+      person_id: "88778"
+      covers: null
+      start: null
+      end: null
+    - character: "Corie Bratter"
       performer: "Beverlee McKinsey"
       person_id: "10912"
       covers: null
@@ -345,6 +351,12 @@ people:
     - role: "Company Manager"
       name: "William Craver"
       person_id: "110440"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Mr. Brooks"
+      name: "Bill Hargate"
+      person_id: "11143"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -549,6 +561,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Corie Bratter | Beverlee McKinsey | Understudy/Swing |
 | Corie Bratter | EJ Peaker | Understudy/Swing |
+| Corie Bratter | Penny Fuller | Understudy/Swing |
 | Mrs. Banks | Ruth Gregory | Understudy/Swing |
 | Mrs. Banks | Ruth Matteson | Understudy/Swing |
 | Paul Bratter | Gene Rupert | Understudy/Swing |
@@ -607,6 +620,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Brooks | Bill Hargate |
+| Assistant to Oliver Smith | Jack Brown |
 | Company Manager | William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |

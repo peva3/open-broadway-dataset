@@ -590,8 +590,8 @@ people:
       start: null
       end: null
     - character: "Linda English"
-      performer: "Betty Gillette"
-      person_id: "10609"
+      performer: "Betty Gillett"
+      person_id: "pbp-bettygillett"
       covers: null
       start: null
       end: null
@@ -798,6 +798,12 @@ people:
     - role: "Production Stage Manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Associate"
+      name: "Emil Katzka"
+      person_id: "30592"
+    - role: "Assistant to Mr. Alton"
+      name: "Marilyn Christine"
+      person_id: "ibdbp-marilynchristine"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1367,7 +1373,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Joey Evans | Bob Fosse | Understudy/Swing |
 | Joey Evans | Leonard Claret | Understudy/Swing |
 | Kid | Patty Ann Jackson | Understudy/Swing |
-| Linda English | Betty Gillette | Understudy/Swing |
+| Linda English | Betty Gillett | Understudy/Swing |
 | Ludlow Lowell | Dick Bernie | Understudy/Swing |
 | Melba Snyder | Aleen Buchanan | Understudy/Swing |
 | Mike Spears; The Tenor | T J Halligan | Understudy/Swing |
@@ -1449,12 +1455,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Reed Allyn |
-| Assistant to Mr. Alton | George Martin |
+| Assistant to Mr. Alton | George Martin, Marilyn Christine |
 | Assistant to Mr. White | Florence Klotz, Frank Spencer |
 | Casting | Howard Hoyt |
 | Company Manager | Michael Goldreyer |
 | Music Contractor | Sol Gusikoff |
 | Press Representative | John L Toohey |
+| Production Associate | Emil Katzka |
 | Production Manager | Rose Goldstein |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Production Supervisor | Robert Alton |

@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sutreeshay (a young girl)"
+      performer: "Geanine-Michele Capozzoli"
+      person_id: "ibdbp-geaninemichelecapozzoli"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Leeboh; Mayteemo; Meatball; Monkey Man (Mututahsh)"
       performer: "Ron Capozzoli"
@@ -427,9 +434,6 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
-    - role: "Advertising"
-      name: "Case  McGrath"
-      person_id: "15228"
   orchestra:
     - instrument: "musician"
       performer: "Efstratios Vavagiakis"
@@ -557,6 +561,7 @@ No pre-Broadway engagement recorded.
 | Shaughnessy (Shaw) | Tom Aldredge |
 | Steven | Ted LePlat |
 | Sutreeshay | Geanine Michelle Capozzoli |
+| Sutreeshay (a young girl) | Geanine-Michele Capozzoli |
 | The Sound (Keet) | Leon Morenzie |
 | Treekah | Josevaldo Machado |
 | Yawahlapeetee (Rubber Ball) | Joanna Featherstone |
@@ -631,7 +636,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case  McGrath, Case &amp; McGrath |
+| Advertising | Case &amp; McGrath |
 | Assistant Stage Manager | Ron Capozzoli |
 | Company Manager | Maurice Schaded |
 | NYSF General Manager | Robert Kamlot |

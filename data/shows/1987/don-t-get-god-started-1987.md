@@ -550,9 +550,9 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
-    - role: "Casting"
-      name: "Reuben Cannon & Associates"
-      person_id: "ibdbp-reubencannonassociates"
+    - role: "Production Associate"
+      name: "Alan N Lichtenstein"
+      person_id: "1895"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -761,11 +761,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Louis Mellini |
-| Casting | Reuben Cannon, Reuben Cannon & Associates |
+| Casting | Reuben Cannon |
 | Company Manager | Kathryn Frawley |
 | General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Music Contractor | John Monaco |
+| Production Associate | Alan N Lichtenstein |
 | Production Stage Manager | Keeth Wallace |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Louis Mellini |

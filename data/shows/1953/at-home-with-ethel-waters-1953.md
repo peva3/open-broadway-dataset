@@ -37,7 +37,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Pianist"
+      performer: "Norene Tate"
+      person_id: "ibdbp-norenetate"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -86,6 +92,18 @@ people:
     - role: "Production Stage Manager"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Assistant to Mr. Barr"
+      name: "Peter Cott"
+      person_id: "ibdbp-petercott"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
   orchestra:
     - instrument: "At the piano"
       performer: "Reginald Beane"
@@ -126,12 +144,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -179,7 +195,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Pianist | Norene Tate | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -221,6 +239,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Barr | Peter Cott |
+| General Manager | Phil Adler |
+| Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Elliot Martin |
 | production stage manager | Elliot Martin |
 
@@ -287,14 +308,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

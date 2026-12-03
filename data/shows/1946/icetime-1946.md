@@ -565,6 +565,10 @@ people:
       role: "Director"
       name: "William H Burke"
       person_id: "110730"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -619,7 +623,7 @@ people:
   crew:
     - role: "Company Manager"
       name: "John Berger"
-      person_id: "pbp-johnberger"
+      person_id: "ibdbp-johnberger"
     - role: "Press Representative"
       name: "J. L. Roberts"
       person_id: "pbp-jlroberts"
@@ -808,6 +812,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dorothie Littlefield |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
 | Director | Arthur M Wirtz, Catherine Littlefield, William H Burke |

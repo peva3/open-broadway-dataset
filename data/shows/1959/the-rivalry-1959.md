@@ -96,6 +96,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Norman Corwin"
@@ -136,6 +140,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
@@ -146,6 +162,9 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "general manager"
       name: "Arthur Waxman"
@@ -317,6 +336,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
@@ -331,8 +351,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | David Hays |
@@ -341,7 +364,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cheryl Crawford, Joel Schenker |
+| Producer | Cheryl Crawford, Joel Schenker, Joel W Schenker |
 | producer | Joel W Schenker |
 
 ## Stage Crew
@@ -403,3 +426,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rivalry-2072): opening-night credits, orchestra and understudies.

@@ -127,9 +127,6 @@ people:
     - role: "General Press Representative"
       name: "Cromarty and Company"
       person_id: "20059"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,7 +265,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Richard Grayson |
 | General Manager | Joann Swanson, Richard Martini |
 | General Press Representative | Cromarty and Company, Peter Cromarty |

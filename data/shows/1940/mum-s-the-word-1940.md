@@ -72,6 +72,18 @@ people:
       role: "Incidental music by"
       name: "Ludwig van+Beethoven"
       person_id: "70097"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Frédéric Chopin"
+      person_id: "37233"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Modest Mussorgsky"
+      person_id: "pbp-modestmussorgsky"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Christoph Willibald Gluck"
+      person_id: "pbp-christophwillibaldgluck"
     - department: "direction"
       role: "Director"
       name: "Al Webster"
@@ -188,7 +200,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Christoph Willibald Gluck, Frédéric Chopin, Ludwig van+Beethoven, Modest Mussorgsky |
-| Incidental music by | Ludwig van+Beethoven |
+| Incidental music by | Christoph Willibald Gluck, Frédéric Chopin, Ludwig van+Beethoven, Modest Mussorgsky |
 | lyricist | Hiram Sherman |
 
 ## Direction and Choreography

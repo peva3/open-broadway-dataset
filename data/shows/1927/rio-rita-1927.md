@@ -1045,6 +1045,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Herminia"
+      performer: "Collette"
+      person_id: "ibdbp-collette"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1065,8 +1072,24 @@ people:
       role: "Orchestrator"
       name: "Frank Parry"
       person_id: "35840"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Tierney"
+      person_id: "44457"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph McCarthy"
+      person_id: "59831"
     - department: "writing"
       role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "Fred Thompson"
       person_id: "36666"
     - department: "direction"
@@ -1089,6 +1112,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
     - department: "design"
       role: "costume designer"
       name: "John W Harkrider"
@@ -1105,6 +1132,14 @@ people:
       role: "Costume Design"
       name: "John Harkrider"
       person_id: "57660"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John W Harkrider"
+      person_id: "58758"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
@@ -1340,6 +1375,7 @@ No pre-Broadway engagement recorded.
 | Escamillo | Pedro Rubin |
 | General Enrique Joselito Esteban | Vincent Serrano |
 | Grim Gomez | Fred Dalton |
+| Herminia | Collette |
 | Jim | J Harold Murray |
 | Juanita; Ensemble | Dorothy Wegman |
 | Katie Bean | Noel Francis |
@@ -1383,6 +1419,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Tierney |
+| Lyricist | Joseph McCarthy |
 | Musical Director | Oscar Bradley |
 | Orchestrator | Frank Parry |
 | musical director | Oscar Bradley |
@@ -1393,6 +1431,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch, Sammy Lee |
+| Director | John Harwood |
 | Staging | John Harwood |
 | choreographer | Albertina Rasch |
 | director (staging) | John Harwood |
@@ -1402,7 +1441,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John W Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1468,3 +1509,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rio Rita (musical)](https://en.wikipedia.org/wiki/Rio_Rita_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rio-rita-10228): opening-night credits, orchestra and understudies.

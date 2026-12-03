@@ -544,6 +544,14 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "Producer"
       name: "Harry Rigby"
@@ -606,6 +614,9 @@ people:
     - role: "Stage Manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Production Assistant"
+      name: "Rose Goldstein"
+      person_id: "96117"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -843,7 +854,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -860,6 +873,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Barry Ryan, Larry Baker |
 | Company Manager | Paul Groll |
 | Press Representative | David Tebet, Willard Keefe |
+| Production Assistant | Rose Goldstein |
 | Production Stage Manager | Archie Thompson, Archie Thomson |
 | Stage Manager | Neil C Hartley, Neil Hartley |
 | advertising | Ingram Ash |

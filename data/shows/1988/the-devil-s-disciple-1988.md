@@ -260,6 +260,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sergeant, Christie"
+      performer: "J Grant Albrecht"
+      person_id: "49455"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -291,6 +297,10 @@ people:
       role: "Producing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing"
+      name: "William Schaeffer"
+      person_id: "111456"
     - department: "design"
       role: "lighting designer"
       name: "Curt Ostermann"
@@ -321,6 +331,22 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -379,6 +405,12 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,6 +626,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Dudgeon | Carol Goodheart | Understudy/Swing |
 | Mrs. Titus Dudgeon; Mrs. William Dudgeon | Connie Roderick | Understudy/Swing |
 | Richard Dudgeon | Robert Emmet | Understudy/Swing |
+| Sergeant, Christie | J Grant Albrecht | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -612,6 +645,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Director of Marketing | William Schaeffer |
 | Director | Stephen Porter |
 | Director of Marketing | Bill Schaeffer |
 | Producing Director | Paul Libin |
@@ -623,9 +657,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Curt Ostermann |
+| Lighting Designer | Curt Ostermann |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | Wig Design | Paul Huntley |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
@@ -644,6 +682,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Golden Group |
 | Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | Leo Stern |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Wm. Hare |
@@ -709,4 +749,5 @@ The setting is in the Fall of 1777, during the Saratoga Campaign.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Devil's Disciple (play)](https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-devils-disciple-4523): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

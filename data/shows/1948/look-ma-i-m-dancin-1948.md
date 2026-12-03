@@ -636,6 +636,12 @@ people:
     - role: "Stage Manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "Assistant to Hugh Martin"
+      name: "Bus Davis"
+      person_id: "13590"
+    - role: "Assistant to Oliver Smith"
+      name: "Peggy Clark"
+      person_id: "88510"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -898,6 +904,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Company Manager | Joseph Harris |
+| Assistant to Hugh Martin | Bus Davis |
+| Assistant to Oliver Smith | Peggy Clark |
 | General Manager | Charles Harris |
 | Music Contractor | Sol Gusikoff |
 | Press Representative | Frank Goodman, Richard Maney |

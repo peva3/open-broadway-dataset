@@ -357,6 +357,9 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Assistant to Miss Crawford"
+      name: "Richard Chandler"
+      person_id: "ibdbp-richardchandler"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -597,6 +600,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Crawford | Richard Chandler |
 | Press Representative | David Powers, Harvey B Sabinson |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | George Thorn |

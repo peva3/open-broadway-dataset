@@ -450,14 +450,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Percy Surnamed Hotspur, son to Northumberland"
+    - character: "Henry Percy (Surnamed Hotspur, son to Northumberland)"
       performer: "Randolph Echols"
       person_id: "91323"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Thomas Mowbray Duke of Norfolk"
+    - character: "Thomas Mowbray (Duke of Norfolk)"
       performer: "William Post Jr."
       person_id: "111329"
       billing: null
@@ -701,7 +701,7 @@ No pre-Broadway engagement recorded.
 | Henry Bolingbroke | Ian Keith |
 | Henry Percy | Emmett Rogers |
 | Henry Percy | Randolph Edhols |
-| Henry Percy Surnamed Hotspur, son to Northumberland | Randolph Echols |
+| Henry Percy (Surnamed Hotspur, son to Northumberland) | Randolph Echols |
 | Herald to Mowbray | Neal Berry |
 | John of Gaunt | Lee Baker |
 | John of Gaunt | Augustin Duncan |
@@ -722,7 +722,7 @@ No pre-Broadway engagement recorded.
 | Sir Pierce of Exton; Sir Stephen Scroop | Donald Randolph |
 | Thomas Mowbray | William Post |
 | Thomas Mowbray | Donald Randolph |
-| Thomas Mowbray Duke of Norfolk | William Post Jr. |
+| Thomas Mowbray (Duke of Norfolk) | William Post Jr. |
 | Unnamed role | Sydney Smith |
 | Unnamed role | Wesley Addy |
 | Unnamed role | Winston O'Keefe |

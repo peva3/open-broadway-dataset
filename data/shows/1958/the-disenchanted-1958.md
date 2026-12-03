@@ -375,6 +375,18 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Assistant"
+      name: "Shirley Farmer"
+      person_id: "99908"
+    - role: "Assistant to Ben Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Ben Edwards"
+      name: "Richard Mason"
+      person_id: "92963"
+    - role: "Assistant to Ann Roth"
+      name: "Oliver Olsen"
+      person_id: "85984"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -613,9 +625,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ann Roth | Oliver Olsen |
+| Assistant to Ben Edwards | Richard Burns, Richard Mason |
 | Associate Press Representative | Gertrude Kirschner |
 | General Manager | Irving Cooper |
 | Press Representative | Arthur Cantor, Howard Newman |
+| Production Assistant | Shirley Farmer |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Julian Barry |
 | assistant to ann roth | Oliver Olsen |

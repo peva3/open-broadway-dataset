@@ -190,7 +190,7 @@ people:
       name: "Jonathan Deans"
       person_id: "59116"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Lawrence Metzler"
       person_id: "65355"
   producers:
@@ -276,6 +276,15 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Technical Supervisor"
+      name: "David MacMurtry"
+      person_id: "ibdbp-davidmacmurtry"
+    - role: "Production Associate"
+      name: "Joe Mac"
+      person_id: "ibdbp-joemac"
+    - role: "Production Associate"
+      name: "Shyrl Ponder"
+      person_id: "100006"
     - role: "Additional casting by"
       name: "Deborah Brown Casting"
       person_id: "22666"
@@ -447,7 +456,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Lawrence Metzler |
+| Assistant Lighting Design by | Lawrence Metzler |
 | Costume Design | Jeanne Button |
 | Costume Designer | Jeanne Button |
 | Lighting Design | Martin Aronstein |
@@ -479,9 +488,11 @@ No music credits recorded.
 | Company Manager | Nina Skriloff |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Representative | The Pete Sanders Group |
+| Production Associate | Joe Mac, Shyrl Ponder |
 | Production Stage Manager | Arthur Gaffin |
 | Production Supervisor | Thomas Ware |
 | Stage Manager | Daniel Munson |
+| Technical Supervisor | David MacMurtry |
 | advertising | Inc. Serino Coyne |
 | casting | Tracy Lilienfield |
 | casting (additional casting) | Deborah Brown Casting |

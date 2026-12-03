@@ -428,7 +428,7 @@ people:
       person_id: "17487"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
-      person_id: "pbp-dorothyolimassociatesinc"
+      person_id: "ibdbp-dorothyolimassociatesinc"
     - role: "General Manager"
       name: "George Elmer"
       person_id: "38675"
@@ -450,6 +450,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Music Contractor"
+      name: "Billy Ward"
+      person_id: "11632"
     - role: "General Press Representative"
       name: "Susan Lee"
       person_id: "ibdbp-susanlee"
@@ -660,6 +663,7 @@ No guest appearances recorded.
 | Dance Captain | Cheryl Alexander |
 | General Manager | Dorothy Olim Associates, Inc., George Elmer |
 | General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee, Susan Lee |
+| Music Contractor | Billy Ward |
 | Production Stage Manager | Robert I Cohen |
 | Stage Manager | K R Williams |
 | advertising | The Golden Group |

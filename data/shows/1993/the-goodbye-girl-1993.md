@@ -463,21 +463,17 @@ people:
       name: "David Zippel"
       person_id: "22452"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Billy Byers"
       person_id: "11476"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
     - department: "music"
       role: "Conductor"
       name: "Jack Everly"
       person_id: "50231"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Fran L Forchetti"
-      person_id: "34493"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -514,6 +510,10 @@ people:
       role: "Musical Staging"
       name: "Graciela Daniele"
       person_id: "41747"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Willie Rosario"
+      person_id: "111775"
     - department: "design"
       role: "assistant costume designer"
       name: "Claudia Stephens"
@@ -599,17 +599,49 @@ people:
       name: "Santo Loquasto"
       person_id: "98591"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Robert Perdziola"
+      person_id: "ibdbp-robertperdziola"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Peter Rogness"
+      person_id: "pbp-peterrogness"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "James Schuette"
+      person_id: "52137"
+    - department: "design"
       role: "Costume Designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
     - department: "design"
       role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
       role: "Sound Designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Stephen Erb"
+      person_id: "101257"
   producers:
     - role: "producer"
       name: "Gladys Nederlander"
@@ -702,9 +734,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Associate Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Technical Supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1352,13 +1390,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Fran L Forchetti |
 | Composer | Marvin Hamlisch |
 | Conductor | Jack Everly |
 | Lyricist | David Zippel |
 | Music Orchestrations | Bill Byers, Torrie Zito |
-| Music orchestrated by | Billy Byers, Torrie Zito |
 | Musical Director | Jack Everly |
+| Orchestrator | Billy Byers, Torrie Zito |
 | assistant conductor | Fran L Forchetti |
 | composer | Marvin Hamlisch |
 | dance music arranger | Mark Hummel |
@@ -1371,6 +1408,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Willie Rosario |
 | Assistant Choreographer | Willie Rosario |
 | Choreographer | Graciela Daniele |
 | Director | Michael Kidd |
@@ -1384,10 +1422,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Claudia Stephens, Mitchell Bloom |
+| Assistant Costume Design by | Claudia Stephens, Mitchell Bloom |
 | Assistant Scenic Design | James Schuette, Peter Rogness, Robert Perdziola |
+| Assistant Scenic Design by | James Schuette, Peter Rogness, Robert Perdziola |
 | Assistant Sound Design | Stephen Erb |
+| Assistant Sound Design by | Stephen Erb |
 | Associate Lighting Design | Marilyn Rennagel |
+| Associate Lighting Design by | Marilyn Rennagel |
 | Associate Scenic Design | Peter Eastman |
+| Associate Scenic Design by | Peter Eastman |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Lighting Design | Tharon Musser |
@@ -1420,14 +1463,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Greta Minsky |
+| Associate Company Manager | Sammy Ledbetter |
 | Casting | Jay Binder |
 | Company Manager | Dana Sherman |
 | Dance Captain | Cynthia Onrubia |
 | General Manager | Leonard Soloway |
 | Musical Coordinator | Michael Keller |
-| Press Representative | Bill Evans, Bill Evans +Associates |
+| Press Representative | Bill Evans |
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Thomas A Bartlett |
+| Technical Supervisor | Arthur Siccardi, Peter Feller Sr. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Greta Minsky |
 | associate company manager | Sammy Ledbetter |

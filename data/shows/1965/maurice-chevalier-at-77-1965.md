@@ -85,18 +85,24 @@ people:
     - role: "Production Manager"
       name: "Ruth Mitchell"
       person_id: "97326"
-    - role: "General Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Assistant to Mr. Cohen"
+      name: "Milton Chwasky"
+      person_id: "ibdbp-miltonchwasky"
+    - role: "Assistant to Mr. Somlyo"
+      name: "Robin Rudd"
+      person_id: "95174"
     - role: "Press Representative"
       name: "Midori Tsuji"
       person_id: "79523"
     - role: "Press Representative"
       name: "Richard Spittel"
       person_id: "pbp-richardspittel"
-    - role: "Advertising"
+    - role: "Advertising Representative"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Jean Rosenthal"
+      name: "Gilbert Hemsley"
+      person_id: "ibdbp-gilberthemsley"
   orchestra:
     - instrument: "Piano"
       performer: "Fred Stamer"
@@ -227,10 +233,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash |
+| Advertising Representative | Ingram Ash |
+| Assistant to Jean Rosenthal | Gilbert Hemsley |
+| Assistant to Mr. Cohen | Milton Chwasky |
+| Assistant to Mr. Somlyo | Robin Rudd |
 | Company Manager | G Warren McClane |
 | General Manager | Roy A Somlyo |
-| General Press Representative | Bill Doll & Company, Inc. |
 | Press Representative | Bill Doll, Midori Tsuji, Richard Spittel, Robert Ganshaw |
 | Production Manager | Ruth Mitchell |
 | general manager | Roy A Somlyo |

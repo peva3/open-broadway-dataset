@@ -352,7 +352,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Elsa"
+      performer: "Lisa Bellaran"
+      person_id: "ibdbp-lisabellaran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Kreel"
+      person_id: "ibdbp-kennethkreel"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mario"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother, Castra"
+      performer: "Peggy Cooper"
+      person_id: "88516"
+      covers: null
+      start: null
+      end: null
+    - character: "Gelsomina"
+      performer: "Lyn Lipton"
+      person_id: "ibdbp-lynlipton"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -472,6 +504,18 @@ people:
       role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Leigh Rand"
+      person_id: "65811"
   producers:
     - role: "producer"
       name: "Canyon Productions"
@@ -482,6 +526,9 @@ people:
     - role: "Producer"
       name: "Canyon Prods."
       person_id: "pbp-canyonprods"
+    - role: "Producer"
+      name: "Canyon Productions, Inc."
+      person_id: "ibdbp-canyonproductionsinc"
   crew:
     - role: "Production Stage Manager"
       name: "Terence J. Little"
@@ -495,9 +542,39 @@ people:
     - role: "General Press Representative"
       name: "Les Schecter"
       person_id: "66609"
+    - role: "General Manager"
+      name: "Joseph Harris"
+      person_id: "59656"
+    - role: "General Manager"
+      name: "Ira Bernstein"
+      person_id: "48351"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Stage Manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Assistant Stage Manager"
+      name: "Stan Page"
+      person_id: "100800"
+    - role: "Assistant Stage Manager"
+      name: "Lola Shumlin"
+      person_id: "68439"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
+    - role: "Press Assistant"
+      name: "Les Schecter"
+      person_id: "66609"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,11 +611,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -593,6 +668,7 @@ No pre-Broadway engagement recorded.
 | Acrobat; Ensemble | Paul Charles |
 | Alberti; The Old Man | Joe Coe |
 | Castra | Lucille Patton |
+| Elsa | Lisa Bellaran |
 | Elsa | Lisa Belleran |
 | Ensemble | Stan Page |
 | Ensemble | Steven Ross |
@@ -611,6 +687,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nino Galanti |
 | Ensemble | Robert Carle |
 | Ensemble | Rodney Griffin |
+| Ensemble | Kenneth Kreel |
 | Ensemble | Don Lopez |
 | Ensemble | Kenneth Krel |
 | Ensemble | Odette Panaccione |
@@ -640,7 +717,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gelsomina | Lyn Lipton | Understudy/Swing |
+| Mario | Hank Brunjes | Understudy/Swing |
+| Mother, Castra | Peggy Cooper | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -680,8 +761,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Leigh Rand, Marjorie Kellogg |
 | Costume Design | Nancy Potts |
 | Costume Designer | Nancy Potts |
+| Hair Stylist | Steve Atha |
 | Lighting Design | Martin Aronstein |
 | Lighting Designer | Martin Aronstein |
 | Scenic Design | Ming Cho Lee |
@@ -694,14 +777,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Canyon Prods., Charles K. Peck Jr. |
+| Producer | Canyon Prods., Canyon Productions, Inc., Charles K. Peck Jr. |
 | producer | Canyon Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson, Ingram Ash |
+| Assistant Stage Manager | Lola Shumlin, Stan Page |
+| Company Manager | Sam Pagliaro |
+| General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Frank Goodman, Les Schecter |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Press Assistant | Les Schecter |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | William Callan |
 
@@ -740,14 +829,13 @@ The play follows the story of the film of the same name. Gelsomina, a young girl
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

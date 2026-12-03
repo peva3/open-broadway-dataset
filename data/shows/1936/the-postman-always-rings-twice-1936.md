@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Policeman"
+      performer: "Joseph Cotten"
+      person_id: "59506"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,6 +271,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Policeman | Joseph Cotten |
 | A Policeman | Joseph Cotton |
 | A Priest | Philip Ryder |
 | A Secretary | May Holsman |

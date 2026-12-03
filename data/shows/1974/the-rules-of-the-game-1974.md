@@ -311,6 +311,12 @@ people:
     - role: "Press Representative"
       name: "Mary Bryant"
       person_id: "75633"
+    - role: "Assistant to Miss Potts"
+      name: "Patricia Schwartz"
+      person_id: "87112"
+    - role: "Assistant to Mr. Billington"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,6 +501,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Bill Evans |
+| Assistant to Miss Potts | Patricia Schwartz |
+| Assistant to Mr. Billington | Judith Binus |
 | Casting | Donna Sontheimer |
 | General Manager | Marilyn S Miller |
 | Press | Mary Bryant |

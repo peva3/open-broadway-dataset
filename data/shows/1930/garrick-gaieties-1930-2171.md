@@ -425,7 +425,7 @@ people:
       name: "Olin Howard"
       person_id: "85814"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Stella Bloch"
       person_id: "101038"
     - department: "design"
@@ -598,7 +598,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Stella Bloch |
+| Assistant Choreographed by | Stella Bloch |
 | Choreographer | Olin Howard |
 | Director | Philip Loeb |
 | Staging | Philip Loeb |

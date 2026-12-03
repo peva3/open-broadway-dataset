@@ -548,6 +548,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Tommy"
       performer: "Gordon Cook"
@@ -634,8 +641,8 @@ people:
       start: null
       end: null
     - character: "Martin"
-      performer: "Stokeley Gray"
-      person_id: "101779"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
       covers: null
       start: null
       end: null
@@ -690,10 +697,6 @@ people:
       role: "Musical Director"
       name: "Hal Hastings"
       person_id: "42898"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Irwin Kostal"
-      person_id: "48834"
     - department: "writing"
       role: "bookwriter"
       name: "Jerome Weidman"
@@ -855,6 +858,18 @@ people:
     - role: "46th Street Theatre General Manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "Assistant to Hal Hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "Assistant to Mr. Layton"
+      name: "John Smolko"
+      person_id: "58572"
+    - role: "Assistant to Mr. Beaton"
+      name: "Bob Randolph"
+      person_id: "12121"
+    - role: "Assistant to Mr. Beaton"
+      name: "Patton Campbell"
+      person_id: "87378"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1113,6 +1128,7 @@ No pre-Broadway engagement recorded.
 | Singer | Michael Roberts |
 | Singer | Patsy Peterson |
 | Singer | John Ford |
+| Singer | Stokely Gray |
 | Singer; Young Man | Dargan Montgomery |
 | Tommy | Ron Husmann |
 
@@ -1131,8 +1147,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Laura | Gail Johnston | Understudy/Swing |
 | Liz | Marguerite Shaw | Understudy/Swing |
 | Lt. Schmidt | Michael Roberts | Understudy/Swing |
-| Martin | Stokeley Gray | Understudy/Swing |
 | Martin | Stokey Gray | Understudy/Swing |
+| Martin | Stokely Gray | Understudy/Swing |
 | Nellie | Claire Richard | Understudy/Swing |
 | Nita | Nancy Emes | Understudy/Swing |
 | Purdy; Reverend Brock | Joe Hill | Understudy/Swing |
@@ -1162,7 +1178,6 @@ No guest appearances recorded.
 | Assistant Conductor | David Ornstein |
 | Composer | Jerry Bock |
 | Lyricist | Sheldon Harnick |
-| Music orchestrated by | Irwin Kostal |
 | Musical Director | Hal Hastings, Harold Hastings |
 | Orchestrator | Irwin Kostal |
 | assistant conductor | David Ornstein |
@@ -1211,8 +1226,11 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Jack Leigh, Jack Warren Konzal |
+| Assistant to Hal Hastings | Arthur Wagner |
+| Assistant to Mr. Beaton | Bob Randolph, Patton Campbell |
 | Assistant to Mr. Beaton [Costumes] | Patton Campbell |
 | Assistant to Mr. Beaton [Scenery] | Robert Randolph |
+| Assistant to Mr. Layton | John Smolko |
 | Casting | Judith Abbott |
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Sol Jacobson |

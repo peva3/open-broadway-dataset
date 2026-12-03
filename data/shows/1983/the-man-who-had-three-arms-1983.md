@@ -112,7 +112,7 @@ people:
     - department: "design"
       role: "Scenic Design"
       name: "John T. Jensen, Jr."
-      person_id: "pbp-johntjensenjr"
+      person_id: "ibdbp-johntjensenjr"
     - department: "design"
       role: "Costume Design"
       name: "John Falabella"
@@ -201,9 +201,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,7 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robin Klein |
 | General Manager | Leonard Soloway, Richard Horner Associates, Ltd. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |

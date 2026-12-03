@@ -158,10 +158,6 @@ people:
       name: "Bolton Wilder"
       person_id: "12370"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
-    - department: "design"
       role: "Lighting Designer"
       name: "Bolton Wilder"
       person_id: "12370"
@@ -304,7 +300,6 @@ No music credits recorded.
 | Lighting Design | Bolton Wilder |
 | Lighting Designer | Bolton Wilder |
 | Scenic Design | Cirker &amp; Robbins |
-| Scenic Designer | Cirker  Robbins |
 | lighting designer | Bolton Wilder |
 | scenic designer | Cirker  Robbins |
 

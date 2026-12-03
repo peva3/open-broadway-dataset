@@ -444,10 +444,6 @@ people:
       role: "Conductor"
       name: "Ted Sperling"
       person_id: "103286"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Jan Rosenberg"
-      person_id: "52429"
     - department: "writing"
       role: "lct dramaturg"
       name: "Anne Cattaneo"
@@ -528,6 +524,10 @@ people:
       role: "Musical Staging"
       name: "Thommie Walsh"
       person_id: "104833"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Robin Black"
+      person_id: "95119"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -617,17 +617,41 @@ people:
       name: "Thomas Lynch"
       person_id: "104615"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jim Feng"
+      person_id: "pbp-jimfeng"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
       role: "Costume Designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Lauren Press"
+      person_id: "65090"
     - department: "design"
       role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
       role: "Sound Designer"
       name: "Scott Lehrer"
       person_id: "99012"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Thom Mohrman"
+      person_id: "104312"
     - department: "design"
       role: "Hair Designer"
       name: "Angela Gari"
@@ -706,6 +730,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Assistant General Manager"
+      name: "Patrick Herold"
+      person_id: "ibdbp-patrickherold"
+    - role: "Dance Captain"
+      name: "Robert Ashford"
+      person_id: "93704"
   orchestra:
     - instrument: "violin"
       performer: "Belinda Whitney Barratt"
@@ -1179,7 +1209,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Jan Rosenberg |
 | Bow Music Orchestration | Michael Gibson |
 | Bow Music Orchestration by | Michael Gibson |
 | Composer | Stephen Flaherty |
@@ -1200,6 +1229,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Robin Black |
 | Associate Choreographer | Robin Black |
 | Director | Ron Lagomarsino |
 | LCT Artistic Director | Andre Bishop |
@@ -1222,9 +1252,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Lauren Press |
+| Assistant Costume Design by | Lauren Press |
 | Assistant Scenic Design | Jim Feng, Larry Gruber, Matthew Bliss |
+| Assistant Scenic Design by | Jim Feng, Larry Gruber, Matthew Bliss |
 | Assistant Sound Design | Thom Mohrman |
+| Assistant Sound Design by | Thom Mohrman |
 | Associate Lighting Design | Peggy Eisenhauer |
+| Associate Lighting Design by | Peggy Eisenhauer |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Angela Gari |
@@ -1259,9 +1293,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant General Manager | Patrick Herold |
 | Assistant Stage Manager | Jane Seiler |
 | Company Manager | Edward J Nelson |
-| Dance Captain | Rob Ashford |
+| Dance Captain | Rob Ashford, Robert Ashford |
 | Fight Captain | Michael McGrath |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |

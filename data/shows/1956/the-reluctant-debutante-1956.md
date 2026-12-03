@@ -195,6 +195,12 @@ people:
     - role: "Press Assistant"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Production Assistant"
+      name: "Betsy Holland"
+      person_id: "10393"
+    - role: "Production Assistant"
+      name: "Sallie Wilensky"
+      person_id: "97874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,6 +390,7 @@ No music credits recorded.
 | General Manager | George Banyai |
 | Press Assistant | Lila Glaser, Lila Glaser King |
 | Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Richard Maney |
+| Production Assistant | Betsy Holland, Sallie Wilensky |
 | Stage Manager | Richard Bender |
 | assistant stage manager | Rhoderick Walker |
 | company manager | Robert Hector |

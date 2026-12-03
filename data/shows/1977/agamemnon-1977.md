@@ -466,9 +466,12 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
-    - role: "Advertising"
-      name: "Case  McGrath"
-      person_id: "15228"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Tom McKinley"
+      person_id: "ibdbp-tommckinley"
+    - role: "Assistant to Miss Tipton"
+      name: "Tom Rowe"
+      person_id: "105593"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Richard Centalonza"
@@ -688,8 +691,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case  McGrath, Case &amp; McGrath |
-| Assistant to Mr. Loquasto | Hilary Rosenfeld |
+| Advertising | Case &amp; McGrath |
+| Assistant to Miss Tipton | Tom Rowe |
+| Assistant to Mr. Loquasto | Hilary Rosenfeld, Tom McKinley |
 | Assistant to Mr. Schmidt | Woods Mackintosh |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |

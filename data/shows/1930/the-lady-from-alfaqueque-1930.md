@@ -29,11 +29,92 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Realito"
+      performer: "J Edward Bromberg"
+      person_id: "49387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Pascual"
+      performer: "Donald Cameron"
+      person_id: "24197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosita"
+      performer: "Beatrice De Neergaard"
+      person_id: "8772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanca"
+      performer: "Jocelyn Gordon"
+      person_id: "56167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicelas"
+      performer: "Robert H Gordon"
+      person_id: "94187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fernandita"
+      performer: "Alma Kruger"
+      person_id: "3942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felipe Rivas"
+      performer: "Lewis Leverett"
+      person_id: "67038"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neblejas"
+      performer: "Paul Leyssac"
+      person_id: "87781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paloma"
+      performer: "Ria Mooney"
+      person_id: "92401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adoracien"
+      performer: "Leona Roberts"
+      person_id: "66327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta"
+      performer: "Frances Williams"
+      person_id: "34878"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -78,13 +159,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -127,7 +206,21 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Adoracien | Leona Roberts |
+| Alberta | Frances Williams |
+| Blanca | Jocelyn Gordon |
+| Don Pascual | Donald Cameron |
+| Felipe Rivas | Lewis Leverett |
+| Fernandita | Alma Kruger |
+| Neblejas | Paul Leyssac |
+| Nicelas | Robert H Gordon |
+| Paloma | Ria Mooney |
+| Realito | J Edward Bromberg |
+| Rosita | Beatrice De Neergaard |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -147,7 +240,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Eva LeGallienne |
 
 ## Design
 
@@ -191,7 +286,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -201,8 +295,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lady-from-alfaqueque-10830): opening-night credits, orchestra and understudies.

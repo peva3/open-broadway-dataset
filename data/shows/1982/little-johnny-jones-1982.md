@@ -275,6 +275,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dance Alternate"
+      performer: "Jonathan Aronson"
+      person_id: "59092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dance Alternate"
+      performer: "Tammy Silva"
+      person_id: "ibdbp-tammysilva"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Johnny Jones; Swing"
       performer: "Jamie Torcellini"
@@ -464,18 +478,27 @@ people:
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Assistant Company Manager"
+      name: "Sue Frost"
+      person_id: "101922"
     - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
     - role: "Assistant Stage Manager"
       name: "Earl Aaron Levine"
       person_id: "ibdbp-earlaaronlevine"
+    - role: "Production Associate"
+      name: "Warren Pincus"
+      person_id: "109544"
     - role: "Press Representative"
       name: "Fred Nathan"
       person_id: "36567"
     - role: "Press Representative"
       name: "Eileen McMahon"
       person_id: "28776"
+    - role: "Dance Captain"
+      name: "Jonathan Aronson"
+      person_id: "59092"
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
@@ -594,6 +617,8 @@ No pre-Broadway engagement recorded.
 | Announcer at English Derby; Captain Squirvy; Starter at the Hotel Cecil | Jack Bittner |
 | Anthony Anstey | Peter Van Norden |
 | Bellboy | Al Micacchion |
+| Dance Alternate | Jonathan Aronson |
+| Dance Alternate | Tammy Silva |
 | Florabelle Fly | Jane Galloway |
 | Goldie Gates | Maureen Brennan |
 | Johnny Jones | Donny Osmond |
@@ -679,9 +704,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Interart, Michael DeLuise |
+| Assistant Company Manager | Sue Frost |
 | Assistant Stage Manager | Earl Aaron Levine |
+| Dance Captain | Jonathan Aronson |
 | General Manager | Marvin A Krauss |
 | Press Representative | Eileen McMahon, Fred Nathan |
+| Production Associate | Warren Pincus |
 | Production Supervisor | Robert V Straus |
 | Stage Manager | John Actman |
 | general manager | Marvin A Krauss |

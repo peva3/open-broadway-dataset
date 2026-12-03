@@ -373,6 +373,12 @@ people:
     - role: "Press Representative"
       name: "Philo Higley"
       person_id: "89949"
+    - role: "Assistant to Mr. Miner"
+      name: "Armina Marshall"
+      person_id: "6666"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,6 +547,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles F O'Connor |
+| Assistant to Mr. Mielziner | Walter Jagemann |
+| Assistant to Mr. Miner | Armina Marshall |
 | General Manager | Ben Ketcham |
 | Press Representative | Philo Higley, Ruth Benedict |
 | Stage Manager | Paul Porter |

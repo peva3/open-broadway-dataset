@@ -225,6 +225,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Production Associate"
+      name: "Scott Green"
+      person_id: "98982"
+    - role: "Assistant to Mr. Smith"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,10 +417,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson |
+| Assistant to Mr. Smith | Rosaria Sinisi |
 | Company Manager | Claire Abel |
 | General Manager | Brent Peek Productions |
 | General Press Representative | David Powers |
 | Press Representative | Leo Stern |
+| Production Associate | Scott Green |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Jody Boese |
 | advertising | Ash  LeDonne |

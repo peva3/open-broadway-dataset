@@ -197,7 +197,7 @@ people:
       person_id: "90091"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
   orchestra: []
   replacements: []
   guest_appearances: []

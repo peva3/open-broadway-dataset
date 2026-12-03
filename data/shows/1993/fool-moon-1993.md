@@ -110,6 +110,30 @@ people:
       role: "Sound Designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Terry Roberson"
+      person_id: "ibdbp-terryroberson"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Steven Shelley"
+      person_id: "101709"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "John Senter"
+      person_id: "ibdbp-johnsenter"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "Kristian Kraai"
+      person_id: "ibdbp-kristiankraai"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Deb Jensen"
+      person_id: "ibdbp-debjensen"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Steve Carter"
+      person_id: "101494"
   producers:
     - role: "producer"
       name: "James B Freydberg"
@@ -169,13 +193,39 @@ people:
     - role: "Company Manager"
       name: "Daniel Kearns"
       person_id: "20964"
+    - role: "Associate Company Manager"
+      name: "Frier McCollister"
+      person_id: "ibdbp-friermccollister"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Production Associate"
+      name: "Nancy Harrington"
+      person_id: "83494"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
-  orchestra: []
+  orchestra:
+    - instrument: "Fiddle, Harmonica"
+      performer: "Clay Buckner"
+      person_id: "ibdbp-claybuckner"
+      chair: null
+    - instrument: "Piano, Tuba, Accordion, Ukelele"
+      performer: "Chris Frank"
+      person_id: "ibdbp-chrisfrank"
+      chair: null
+    - instrument: "Trumpet, Bass, Banolin, Tin Whistle, Concertina"
+      performer: "Jack Herrick"
+      person_id: "ibdbp-jackherrick"
+      chair: null
+    - instrument: "Banjos"
+      performer: "Tommy Thompson"
+      person_id: "105768"
+      chair: null
+    - instrument: "Drums"
+      performer: "Rob Ladd"
+      person_id: "ibdbp-robladd"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -279,7 +329,6 @@ flags:
   - "no-understudies"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -372,10 +421,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Terry Roberson |
+| Assistant Lighting Design by | Steven Shelley |
+| Assistant Sound Design by | John Senter |
+| Assistant to the Set Designer | Deb Jensen, Steve Carter |
 | Costume Design | Bill Kellard |
 | Costume Designer | Bill Kellard |
 | Lighting Design | Nancy Schertler |
 | Lighting Designer | Nancy Schertler |
+| Make-up Consultant | Kristian Kraai |
 | Scenic Design | Douglas Stein |
 | Scenic Designer | Douglas Stein |
 | Sound Design | Thomas Morse |
@@ -396,11 +450,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Frier McCollister |
 | Company Manager | Daniel F Kearns, Daniel Kearns |
 | General Manager | Fremont Associates, Fremont Associates, Inc. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Production Associate | Nancy Harrington |
 | Production Stage Manager | James Harker |
+| Technical Supervisor | Arthur Siccardi |
 | advertising | Grey Entertainment & Media |
 | company manager | Daniel Kearns |
 | general manager | Inc. Fremont Associates |
@@ -411,7 +468,13 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Banjos | Tommy Thompson |
+| Drums | Rob Ladd |
+| Fiddle, Harmonica | Clay Buckner |
+| Piano, Tuba, Accordion, Ukelele | Chris Frank |
+| Trumpet, Bass, Banolin, Tin Whistle, Concertina | Jack Herrick |
 
 ## Other Credits
 
@@ -464,7 +527,6 @@ Renowned physical comedians Bill Irwin and David Shiner present an evening of mi
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

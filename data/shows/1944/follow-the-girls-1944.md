@@ -788,10 +788,86 @@ people:
       role: "Vocal Arrangements"
       name: "Bobby Tucker"
       person_id: "12346"
+    - department: "music"
+      role: "Composer"
+      name: "Dan Shapiro"
+      person_id: "20747"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Pascal"
+      person_id: "pbp-miltonpascal"
+    - department: "music"
+      role: "Composer"
+      name: "Phil Charig"
+      person_id: "ibdbp-philcharig"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dan Shapiro"
+      person_id: "20747"
+    - department: "music"
+      role: "Lyricist"
+      name: "Milton Pascal"
+      person_id: "pbp-miltonpascal"
+    - department: "music"
+      role: "Lyricist"
+      name: "Phil Charig"
+      person_id: "ibdbp-philcharig"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles Cook"
+      person_id: "16114"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Van Cleve"
+      person_id: "pbp-vancleve"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Walter Paul"
+      person_id: "pbp-walterpaul"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bob Haggart"
+      person_id: "pbp-bobhaggart"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Julian Work"
+      person_id: "61117"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Geo. Leeman"
+      person_id: "pbp-geoleeman"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ernie Watson"
+      person_id: "pbp-erniewatson"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Cornell Tannassy"
+      person_id: "pbp-cornelltannassy"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Henry Cowen"
+      person_id: "pbp-henrycowen"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bobby Tucker"
+      person_id: "12346"
     - department: "writing"
       role: "additional material"
       name: "Fred Thompson"
       person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Davis"
+      person_id: "26719"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -810,6 +886,10 @@ people:
       person_id: "43903"
     - department: "direction"
       role: "Assistant to the Choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Dorothie Littlefield"
       person_id: "24829"
     - department: "design"
@@ -832,6 +912,18 @@ people:
       role: "Costume Design"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Dave Wolper"
@@ -845,6 +937,9 @@ people:
     - role: "Producer"
       name: "Albert Borde"
       person_id: "pbp-albertborde"
+    - role: "Producer"
+      name: "Dave Wolper"
+      person_id: "21459"
   crew:
     - role: "orchestra personnel manager"
       name: "Albert Pearl"
@@ -1361,9 +1456,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dan Shapiro, Milton Pascal, Phil Charig |
 | Conductor | Clifford Pascarella, Will Irwin |
+| Lyricist | Dan Shapiro, Milton Pascal, Phil Charig |
 | Orchestration | Bob Haggart, Charles Cook, Cornell Tannassy, Ernie Watson, Geo. Leeman, Henry Cowen, Joe Glover, Julian Work, Van Cleve, Walter Paul |
+| Orchestrator | Bob Haggart, Charles Cook, Cornell Tannassy, Ernie Watson, Geo. Leeman, Henry Cowen, Joe Glover, Julian Work, Van Cleve, Walter Paul |
 | Vocal Arrangements | Bobby Tucker |
+| Vocal arrangements by | Bobby Tucker |
 | conductor | Clifford Pascarella |
 | lyricist | Dan Shapiro |
 | orchestrator | Julian Work |
@@ -1374,6 +1473,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Dorothie Littlefield |
+| Assistant. to the Choreographer | Dorothie Littlefield |
 | Staging | Harry Delmar |
 | assistant to the choreographer | Dorothie Littlefield |
 | choreographer | Catherine Littlefield |
@@ -1384,8 +1484,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Lou Eisele |
 | lighting designer | Howard Bay |
 
@@ -1394,7 +1497,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Albert Borde |
-| Producer | Albert Borde, David J Wolper |
+| Producer | Albert Borde, Dave Wolper, David J Wolper |
 | producer | Dave Wolper |
 
 ## Stage Crew
@@ -1465,3 +1568,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follow the Girls](https://en.wikipedia.org/wiki/Follow_the_Girls) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/follow-the-girls-1410): opening-night credits, orchestra and understudies.

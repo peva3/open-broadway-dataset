@@ -123,9 +123,6 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -258,7 +255,7 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | General Manager | Stephen H Arnold |
-| General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Music Contractor | Mel Rodnon |
 | Press Representative | Rima Corben |
 | Production Supervisor | Peter Mavoides |

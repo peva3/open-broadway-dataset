@@ -155,7 +155,7 @@ people:
       name: "Lance Mulcahy"
       person_id: "64561"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Jones"
       person_id: "23999"
     - department: "music"
@@ -412,8 +412,8 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Lance Mulcahy |
 | Music Orchestrations | Don Jones |
-| Music orchestrated by | Don Jones |
 | Musical Director | Don Jones |
+| Orchestrator | Don Jones |
 | Vocal Arrangements | Don Jones |
 | Vocal arrangements by | Don Jones |
 | orchestrations/vocal arrangements | "i" Don Jones |

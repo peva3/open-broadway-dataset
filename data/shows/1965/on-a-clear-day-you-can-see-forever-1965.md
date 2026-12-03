@@ -481,7 +481,7 @@ people:
       note: null
     - character: "Singing Ensemble"
       performer: "Stokely Gray"
-      person_id: "pbp-stokelygray"
+      person_id: "ibdbp-stokelygray"
       billing: null
       start: null
       end: null
@@ -603,7 +603,7 @@ people:
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
@@ -787,6 +787,18 @@ people:
     - role: "Business Manager"
       name: "Ronald Lee"
       person_id: "95779"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Mr. Wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - role: "Assistant to Mr. Feder"
+      name: "Rae Meltzer"
+      person_id: "90924"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1094,8 +1106,8 @@ No guest appearances recorded.
 | Dance music by | Betty Walberg |
 | Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Robert Russell Bennett |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Theodore Saidenberg |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | dance music | Betty Walberg |
 | lyricist | Alan Jay Lerner |
@@ -1144,6 +1156,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Bill Siegler, Louis Kosman |
+| Assistant to Mr. Feder | Rae Meltzer |
+| Assistant to Mr. Smith | David Guthrie, Jack Brown |
+| Assistant to Mr. Wittop | Mary McKinley |
 | Business Manager | Ronald Lee, Ronald S Lee |
 | Dance Captain | Gerald M. Teijelo Jr. |
 | General Manager | Barry Kobrin, Irving Squires |

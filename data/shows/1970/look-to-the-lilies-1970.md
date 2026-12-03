@@ -331,6 +331,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Child"
+      performer: "Lisa Bellaran"
+      person_id: "ibdbp-lisabellaran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Lori Bellaran"
+      person_id: "ibdbp-loribellaran"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Juan Archuleta"
       performer: "Ted Beniades"
@@ -374,6 +388,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Judge, First Policeman"
+      performer: "Paul Eichel"
+      person_id: "87581"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -410,7 +430,7 @@ people:
       name: "Buster Davis"
       person_id: "13598"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
     - department: "writing"
@@ -473,6 +493,14 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Associate Designer"
+      name: "John H Doepp"
+      person_id: "57618"
   producers:
     - role: "Producer"
       name: "Edgar Lansbury"
@@ -505,6 +533,36 @@ people:
     - role: "General Press Representative"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "General Manager"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Company Manager"
+      name: "Jewel Howard"
+      person_id: "ibdbp-jewelhoward"
+    - role: "Assistant Stage Manager"
+      name: "Gail Bell"
+      person_id: "ibdbp-gailbell"
+    - role: "Music Preparation Supervisor"
+      name: "Harry Wuest"
+      person_id: "ibdbp-harrywuest"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Casting"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Press Representative"
+      name: "Warren Pincus"
+      person_id: "109544"
+    - role: "Press Assistant"
+      name: "Bob Satuloff"
+      person_id: "ibdbp-bobsatuloff"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Production Associate"
+      name: "Joseph Beruh"
+      person_id: "59423"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -598,6 +656,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 2nd Policeman; Judge | Joe Benjamin |
 | Bus Girl | Sherri Huff |
+| Child | Lisa Bellaran |
+| Child | Lori Bellaran |
 | Child | Lisa Belleran |
 | Child | Ray Bellaran |
 | College Student | Harry Endicott |
@@ -649,6 +709,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Homer Smith | Clifton Davis | Understudy/Swing |
 | Juan Archuleta | Ted Beniades | Understudy/Swing |
 | Juanita | Tina Faye | Understudy/Swing |
+| Judge, First Policeman | Paul Eichel | Understudy/Swing |
 | Mother Maria | Maggie Task | Understudy/Swing |
 | Rosita | Carol Conte | Understudy/Swing |
 | Sister Agnes; Sister Elizabeth; Sister Gertrude | Marian Haraldson | Understudy/Swing |
@@ -669,8 +730,8 @@ No guest appearances recorded.
 | Composer | Jule Styne |
 | Lyricist | Sammy Cahn |
 | Music Orchestrations | Larry Wilcox |
-| Music orchestrated by | Larry Wilcox |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Larry Wilcox |
 | Vocal Arrangements and Direction | Buster Davis |
 | Vocal Arrangements and Direction by | Buster Davis |
 | composer | Jule Styne |
@@ -689,8 +750,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | John H Doepp |
 | Costume Design | Carrie F Robbins |
 | Costume Designer | Carrie F Robbins |
+| Hair Styles by | Ronald Demann |
 | Lighting Design | Jo Mielziner |
 | Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
@@ -708,8 +771,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Stage Manager | Gail Bell |
+| Casting | Michael Shurtleff |
+| Company Manager | Jewel Howard |
 | Dance Captain | Maria Di Dia |
+| General Manager | Joseph Beruh |
 | General Press Representative | Max Eisen, Warren Pincus |
+| Music Contractor | Morris Stonzek |
+| Music Preparation Supervisor | Harry Wuest |
+| Press Assistant | Bob Satuloff |
+| Press Representative | Warren Pincus |
+| Production Associate | Joseph Beruh |
 | Production Stage Manager | Wade Miller |
 | Stage Manager | Gigi Cascio |
 | dance captain | Maria Di Dia |

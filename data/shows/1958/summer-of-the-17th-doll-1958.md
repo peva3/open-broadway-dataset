@@ -163,6 +163,12 @@ people:
     - role: "Press Associate"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Supervisor"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - role: "Production Associate"
+      name: "Warren Caro"
+      person_id: "ibdbp-warrencaro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -303,7 +309,9 @@ No music credits recorded.
 | General Manager | Peter Davis |
 | Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
+| Production Associate | Warren Caro |
 | Production Stage Manager | John Cornell |
+| Production Supervisor | Marvin Reiss |
 | Stage Manager | Alan North |
 | company manager | Robert Alex Baron |
 | general manager | Peter Davis |

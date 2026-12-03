@@ -1038,7 +1038,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Juggler Player of the Street Fair"
+    - character: "Juggler (Player of the Street Fair)"
       performer: "James Evans & Co."
       person_id: "ibdbp-jamesevansco"
       billing: null
@@ -1226,6 +1226,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Whale"
       person_id: "93257"
+    - role: "Assistant to Mr. Leonidoff"
+      name: "Nicholas Daks"
+      person_id: "84552"
+    - role: "Assistant to Mr. Leonidoff"
+      name: "Alfred Stern"
+      person_id: "3059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1414,7 +1420,7 @@ No pre-Broadway engagement recorded.
 | Hannibal | Ford Lee "Buck" Washington |
 | His Excellency, Governor of the Colony | Nigel Bruce |
 | Juggler | James Evans &amp; Co. |
-| Juggler Player of the Street Fair | James Evans & Co. |
+| Juggler (Player of the Street Fair) | James Evans & Co. |
 | Lady Agatha | Mona Barrie |
 | Major-Domo | Tom Tempest |
 | Major-Domo; Stage Doorman | Tom Tempest |
@@ -1520,6 +1526,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Burton McEvilly, Richard Whale, Richard Whales, William Torpey |
+| Assistant to Mr. Leonidoff | Alfred Stern, Nicholas Daks |
 | General Manager | Louis A Lotito |
 | Press Associate | Lorella Val Mery |
 | Press Representative | Willard Keefe |

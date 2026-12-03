@@ -261,7 +261,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pigeon"
+      performer: "Toni Stuart"
+      person_id: "105814"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lois"
+      performer: "Toni Stuart"
+      person_id: "105814"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Rowena"
+      performer: "Ruth Webb"
+      person_id: "97475"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +304,26 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Thomas \"Fats\" Waller"
+      person_id: "pbp-thomasfatswaller"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Marion Jr."
+      person_id: "39092"
+    - department: "music"
+      role: "Entire musical score orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buck Warnick"
+      person_id: "13361"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Marion Jr."
+      person_id: "39092"
     - department: "direction"
       role: "director (staging)"
       name: "Richard Kollmar"
@@ -317,6 +356,10 @@ people:
       role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "Producer"
       name: "Richard Kollmar"
@@ -328,6 +371,30 @@ people:
     - role: "Production Supervisor"
       name: "Alfred Bloomingdale"
       person_id: "2876"
+    - role: "Production Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Stage Manager"
+      name: "Herbert Hirschman"
+      person_id: "ibdbp-herberthirschman"
+    - role: "Assistant Stage Manager"
+      name: "Sidney Gordon"
+      person_id: "100101"
+    - role: "Assistant to Mr. Alton"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
+    - role: "Assistant to Mr. Bloomingdale"
+      name: "Jack Small"
+      person_id: "50659"
+    - role: "General Press Representative"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Assistant to Miss Dalrymple"
+      name: "Marian Graham"
+      person_id: "73202"
+    - role: "Assistant to Mr. White"
+      name: "Sylvia Saal"
+      person_id: "102714"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,11 +431,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -449,6 +514,7 @@ No pre-Broadway engagement recorded.
 | Opal | Ruth Webb |
 | Pablo | George Zoritch |
 | Pauline | Choo Choo Johnson |
+| Pigeon | Toni Stuart |
 | Pooch | Bob Howard |
 | Pooch | Robert Howard |
 | President Roosevelt (Radio Voice) | Dean Murphy |
@@ -459,7 +525,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lois | Toni Stuart | Understudy/Swing |
+| Madame Rowena | Ruth Webb | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -473,7 +542,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Thomas "Fats" Waller |
+| Entire musical score orchestrated by | Don Walker |
+| Lyricist | George Marion Jr. |
 | Music Orchestrations | Don Walker |
+| Vocal arrangements by | Buck Warnick |
 | composer | "Fats" Thomas Waller |
 | lyricist | George Marion Jr. |
 | orchestrator | Don Walker |
@@ -493,6 +566,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Scenic Design | George Jenkins |
 | costume designer | Miles White |
 | scenic designer | George Jenkins |
@@ -507,7 +581,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sidney Gordon |
+| Assistant to Miss Dalrymple | Marian Graham |
+| Assistant to Mr. Alton | Lauretta Jefferson |
+| Assistant to Mr. Bloomingdale | Jack Small |
+| Assistant to Mr. White | Sylvia Saal |
+| General Press Representative | Jean Dalrymple |
+| Production Manager | Archie Thomson |
 | Production Supervisor | Alfred Bloomingdale |
+| Stage Manager | Herbert Hirschman |
 | production supervisor | Alfred Bloomingdale |
 
 ## Orchestra
@@ -542,16 +624,16 @@ At the Angry Pigeon is a newly hired prostitute named Eileen – of all the newc
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Early to Bed (musical)](https://en.wikipedia.org/wiki/Early_to_Bed_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/early-to-bed-1296): opening-night credits, orchestra and understudies.

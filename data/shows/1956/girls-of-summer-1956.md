@@ -200,6 +200,12 @@ people:
     - role: "Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Production Assistant"
+      name: "Sylvia Drulie"
+      person_id: "102641"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
   orchestra:
     - instrument: "Trumpeter"
       performer: "Bob Manso"
@@ -359,10 +365,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lou Antonio |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Company Manager | Arthur Waxman |
 | General Manager | Samuel H Schwartz |
 | General Press Representative | Ben Washer |
 | Press Representative | Howard Newman |
+| Production Assistant | Sylvia Drulie |
 | Stage Manager | Irving Buchman |
 | assistant stage manager | Lou Antonio |
 | assistant to mr. aronson | Lisa Jalowetz |

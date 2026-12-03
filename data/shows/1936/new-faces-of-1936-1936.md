@@ -443,6 +443,9 @@ people:
     - role: "Press Representative"
       name: "Milton Lazarus"
       person_id: "80099"
+    - role: "Assistant to Mr. Sillman"
+      name: "June Sillman"
+      person_id: "61504"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -622,6 +625,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Sillman | June Sillman |
 | Company Manager | A C Mester |
 | General Manager | Arthur Hanna |
 | Press Representative | Milton Lazarus |

@@ -194,11 +194,11 @@ people:
       name: "Cynthia Demand"
       person_id: "20196"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Maggie Morgan"
       person_id: "71649"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Amy Appleyard"
       person_id: "4332"
   producers:
@@ -260,6 +260,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Assistant General Manager"
+      name: "Dana Hummel"
+      person_id: "ibdbp-danahummel"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -462,8 +465,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Maggie Morgan |
-| Assistant Lighting Design | Amy Appleyard |
+| Assistant Costume Design by | Maggie Morgan |
+| Assistant Lighting Design by | Amy Appleyard |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Hair Designer | Cynthia Demand, Paul Huntley |
@@ -490,6 +493,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
+| Assistant General Manager | Dana Hummel |
 | Assistant Stage Manager | Kathy J Faul |
 | Casting | McCorkleCole Casting |
 | Dialect Coach | Tim Monich |

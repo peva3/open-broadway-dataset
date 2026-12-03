@@ -145,8 +145,8 @@ people:
       person_id: "80185"
     - department: "design"
       role: "Lighting Designer"
-      name: "Richard Winkler"
-      person_id: "93268"
+      name: "R S Winkler"
+      person_id: "90746"
   producers:
     - role: "producer"
       name: "Robert J Gibson"
@@ -173,6 +173,9 @@ people:
     - role: "Press Representative"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "Costume Supervisor"
+      name: "Holmes Easley"
+      person_id: "47167"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,7 +321,7 @@ No music credits recorded.
 | Costume Design | Mimi Maxmen |
 | Costume Designer | Mimi Maxmen |
 | Lighting Design | Richard Winkler |
-| Lighting Designer | Richard Winkler |
+| Lighting Designer | R S Winkler |
 | Scenic Design | Holmes Easley |
 | Scenic Designer | Holmes Easley |
 | costume designer | Mimi Maxmen |
@@ -336,6 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Holmes Easley |
 | Press Representative | Cheryl Sue Dolby, Sandra Manley, The Merlin Group, Ltd. |
 | Production Stage Manager | John Hagan |
 

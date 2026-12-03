@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -161,6 +165,18 @@ people:
       role: "Costume Design"
       name: "Sal Anthony"
       person_id: "97829"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sal Anthony"
+      person_id: "97829"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -208,6 +224,9 @@ people:
     - role: "Press Assistant"
       name: "Betty Burkhalter"
       person_id: "10518"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,6 +371,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -360,8 +380,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sal Anthony |
+| Costume Designer | Sal Anthony |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Sal Anthony |
 | lighting designer | George Jenkins |
 
@@ -381,6 +404,7 @@ No music credits recorded.
 | Company Manager | Ben Rosenberg |
 | Press Assistant | Betty Burkhalter |
 | Press Representative | William Fields |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | Porter Van Zandt |
 | associate press representative | Reginald Denenholz |
 | business manager | Victor Samrock |
@@ -440,4 +464,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bad Seed (play)](https://en.wikipedia.org/wiki/The_Bad_Seed_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bad-seed-2483): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

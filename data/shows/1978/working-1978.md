@@ -475,6 +475,10 @@ people:
       role: "Hair Designer"
       name: "Hector Garcia"
       person_id: "44905"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -533,7 +537,7 @@ people:
       person_id: "26438"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Music Preparation Supervisor"
       name: "Mathilde Pincus"
       person_id: "76532"
@@ -582,9 +586,6 @@ people:
     - role: "Production Photographer"
       name: "Roger Greenawalt"
       person_id: "95388"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -952,6 +953,7 @@ No guest appearances recorded.
 | Assistant to the Costume Designer | Whitney Blausen |
 | Assistant to the Scenic Designer | Lawrence Miller, Patricia Woodbridge, Victor Capecce |
 | Associate Lighting Design | Shirley Prendergast |
+| Associate Lighting Design by | Shirley Prendergast |
 | Costume Design | Marjorie Slaiman |
 | Costume Designer | Marjorie Slaiman |
 | Hair Design | Hector Garcia |
@@ -989,7 +991,7 @@ No guest appearances recorded.
 | Casting | Scott Rudin |
 | Company Manager | Douglas C Baker |
 | Dance Captain | Steven Boockvor |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
 | General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, Maria Cristina Pucci |
 | Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Musical Coordinator | Earl Shendell |

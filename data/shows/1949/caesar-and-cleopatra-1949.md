@@ -373,6 +373,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major Domo"
+      performer: "Anthony Randall"
+      person_id: "ibdbp-anthonyrandall"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -385,6 +392,10 @@ people:
       role: "Incidental Music"
       name: "Irma Jurist"
       person_id: "48671"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Irma Jurist"
+      person_id: "48671"
     - department: "writing"
       role: "playwright"
       name: "George Bernard Shaw"
@@ -393,6 +404,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Cedric Hardwicke"
@@ -421,6 +436,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer (in association with)"
       name: "Julius Fleischmann"
@@ -434,6 +461,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "company manager"
       name: "Harold L Wise"
@@ -477,6 +507,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Production Assistant"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   orchestra:
     - instrument: "woodwinds"
       performer: "Edgar Sarason"
@@ -704,6 +737,7 @@ No pre-Broadway engagement recorded.
 | Lucius Septimus | Si Oakland |
 | Lucius Septimus | Simon Oakland |
 | Major Domo | Tony Randall |
+| Major Domo | Anthony Randall |
 | Nubian Slave; Porter | Robert Earl Jones |
 | Persian | Jules Getlin |
 | Persian; Second Auxiliary Sentinel | Jules Getlin |
@@ -749,6 +783,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Irma Jurist |
+| Incidental music by | Irma Jurist |
 | composer (incidental music) | Irma Jurist |
 
 ## Direction and Choreography
@@ -763,8 +798,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rolf Gerard |
+| Costume Designer | Rolf Gerard |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Rolf Gerard |
+| Scenic Designer | Rolf Gerard |
 | costume designer | Rolf Gerard |
 | lighting designer | Jean Rosenthal |
 
@@ -772,7 +810,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers |
+| Producer | Richard Aldrich, Richard Meyers, Richard Myers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -783,6 +821,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Clem Egolf, Morgan James |
 | Company Manager | Harold L Wise |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |
+| Production Assistant | Roy A Somlyo |
 | Production Supervisor | Theatre Production Service |
 | Stage Manager | John Effrat |
 | assistant stage manager | "ii" Morgan James |
@@ -867,4 +906,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caesar and Cleopatra (play)](https://en.wikipedia.org/wiki/Caesar_and_Cleopatra_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/caesar-and-cleopatra-national-theatre-vault-0000002804): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caesar-and-cleopatra-1846): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

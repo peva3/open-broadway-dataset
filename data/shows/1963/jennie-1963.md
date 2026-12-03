@@ -526,10 +526,6 @@ people:
       role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "John Passaretti"
-      person_id: "58307"
     - department: "writing"
       role: "bookwriter"
       name: "Arnold Schulman"
@@ -634,9 +630,36 @@ people:
     - role: "Company Manager"
       name: "Thomas Kilpatrick"
       person_id: "104588"
+    - role: "Assistant to Vincent Donehue"
+      name: "Janet O'Morrison"
+      person_id: "52922"
+    - role: "Assistant to Cheryl Crawford"
+      name: "Richard Chandler"
+      person_id: "ibdbp-richardchandler"
+    - role: "Assistant to Richard Halliday"
+      name: "Bonnie Watt"
+      person_id: "ibdbp-bonniewatt"
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Dance Captain"
+      name: "Gerald Teijelo"
+      person_id: "39949"
+    - role: "Assistant to George Jenkins"
+      name: "Beeb Salzer"
+      person_id: "9009"
+    - role: "Assistant to George Jenkins"
+      name: "William Wallace Bellin"
+      person_id: "111671"
+    - role: "Assistant to Irene Sharaff"
+      name: "Connie Ross"
+      person_id: "19469"
+    - role: "Assistant to Irene Sharaff"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - role: "Production Assistant to Jean Rosenthal"
+      name: "Anne Sullivan"
+      person_id: "ibdbp-annesullivan"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,7 +832,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | John Passaretti |
 | Composer | Arthur Schwartz, Howard Dietz |
 | Lyricist | Arthur Schwartz, Howard Dietz |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
@@ -857,9 +879,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Assistant to Cheryl Crawford | Richard Chandler |
+| Assistant to George Jenkins | Beeb Salzer, William Wallace Bellin |
+| Assistant to Irene Sharaff | Albert Wolsky, Connie Ross |
+| Assistant to Richard Halliday | Bonnie Watt |
+| Assistant to Vincent Donehue | Janet O'Morrison |
 | Company Manager | Thomas Kilpatrick |
+| Dance Captain | Gerald Teijelo |
 | General Manager | Herman Bernstein |
 | Press Representative | Ben Washer |
+| Production Assistant to Jean Rosenthal | Anne Sullivan |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen, Richard Via, Steven Meyer |
 | press representative | Ben Washer |

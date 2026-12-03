@@ -211,10 +211,6 @@ people:
       role: "conceiver"
       name: "Kenny Solms"
       person_id: "63512"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Kenny Solms"
-      person_id: "63512"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Barbara Hanks"
@@ -304,12 +300,6 @@ people:
     - role: "Producer"
       name: "Fred Levinson"
       person_id: "pbp-fredlevinson"
-    - role: "Producer"
-      name: "Gladys Rackmil"
-      person_id: "40857"
-    - role: "Associate Producer"
-      name: "Vivian Serota"
-      person_id: "ibdbp-vivianserota"
   crew:
     - role: "casting"
       name: "Amos Abrams"
@@ -568,8 +558,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Vivian Serota |
-| Producer | Fred Levinson, Gladys Nederlander, Gladys Rackmil |
+| Producer | Fred Levinson, Gladys Nederlander |
 | producer | Gladys Rackmil |
 | producer (in association with) | Inc. Emhan |
 

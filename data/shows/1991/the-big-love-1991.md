@@ -146,10 +146,6 @@ people:
       name: "David Mitchell"
       person_id: "22071"
     - department: "design"
-      role: "Projection Designer"
-      name: "David Mitchell"
-      person_id: "22071"
-    - department: "design"
       role: "Costume Designer"
       name: "Jane Greenwood"
       person_id: "52592"
@@ -162,6 +158,10 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
     - department: "design"
+      role: "Projection Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
       role: "Make-up Designer"
       name: "Kevin Haney"
       person_id: "63644"
@@ -169,6 +169,14 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Evelyn Sakash"
+      person_id: "33000"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -240,6 +248,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Merope Vachilotis"
+      person_id: "ibdbp-meropevachilotis"
+    - role: "Assistant to Mr. Billington"
+      name: "Laura Manteuffel"
+      person_id: "64964"
+    - role: "Assistant to Mr. Munderloh"
+      name: "Matthew Wiener"
+      person_id: "ibdbp-matthewwiener"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,7 +411,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Howard Werner |
+| Associate Lighting Design by | Howard Werner |
 | Associate Scenic Design | Evelyn Sakash |
+| Associate Scenic Design by | Evelyn Sakash |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Ken Billington |
@@ -427,7 +449,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
+| Assistant to Mr. Billington | Laura Manteuffel |
+| Assistant to Mr. Mitchell | Merope Vachilotis |
+| Assistant to Mr. Munderloh | Matthew Wiener |
 | Company Manager | Tom Santopietro |
 | General Manager | Stuart Thompson |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |

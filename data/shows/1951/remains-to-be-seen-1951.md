@@ -256,6 +256,9 @@ people:
     - role: "Press Assistant"
       name: "Betty Lee Hunt"
       person_id: "10692"
+    - role: "Production Assistant"
+      name: "Alexander Fedoroff"
+      person_id: "2614"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,6 +507,7 @@ No music credits recorded.
 | General Manager | Herman Bernstein |
 | Press Assistant | Betty Lee Hunt |
 | Press Representative | Abner D Klipstein, Leo Freedman |
+| Production Assistant | Alexander Fedoroff |
 | Production Stage Manager | Walter Wagner |
 | Stage Manager | Hugh Rennie |
 | company manager | Abe Cohen |

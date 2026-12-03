@@ -224,9 +224,6 @@ people:
     - role: "General Press Representative"
       name: "Joe Wolhandler Associates"
       person_id: "56554"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,7 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
 | General Manager | Albert Poland |
 | General Press Representative | Joe Wolhandler, Joe Wolhandler Associates |
 | Press Representative | C George Willard, Marilyn White, Richard Dahl |

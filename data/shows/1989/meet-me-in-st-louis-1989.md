@@ -624,7 +624,7 @@ people:
       name: "Ralph Blane"
       person_id: "91008"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -691,6 +691,10 @@ people:
       role: "Film Sequences Director"
       name: "Ashley Lazarus"
       person_id: "7482"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Herman Jay Muller"
+      person_id: "46859"
     - department: "design"
       role: "sound designer"
       name: "Alan Stieb"
@@ -776,14 +780,6 @@ people:
       name: "Howard Werner"
       person_id: "47564"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Keith Anderson"
-      person_id: "62958"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Keith Anderson"
-      person_id: "62958"
-    - department: "design"
       role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
@@ -800,9 +796,25 @@ people:
       name: "Jean Block"
       person_id: "53445"
     - department: "design"
-      role: "Make-up Designer"
+      role: "Associate Lighting Design by"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Norbert U Kolb"
+      person_id: "85247"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Make-up Consultant"
       name: "Jean Block"
       person_id: "53445"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Irene Bunis"
+      person_id: "pbp-irenebunis"
   producers:
     - role: "producer"
       name: "Christopher Seabrooke"
@@ -895,12 +907,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Advertising"
-      name: "Serino Coyne, Inc."
-      person_id: "ibdbp-serinocoyneinc"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "Press Representative"
       name: "Adrian Bryan Brown"
       person_id: "1156"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Assistant to Mr. Billington"
+      name: "Howard Werner"
+      person_id: "47564"
   orchestra:
     - instrument: "guitar/banjo"
       performer: "Andrew Schwartz"
@@ -1025,6 +1046,30 @@ people:
     - instrument: "Woodwinds"
       performer: "Dennis Anderson"
       person_id: "22995"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Stephen Bates"
+      person_id: "101196"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi"
+      person_id: "62320"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Raymond Beckenstein"
+      person_id: "ibdbp-raymondbeckenstein"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hollis Burridge"
+      person_id: "47132"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kaman Adilifu"
+      person_id: "61725"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ronald Raffio"
+      person_id: "95798"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1532,9 +1577,9 @@ No guest appearances recorded.
 | Composer | Hugh Martin, Ralph Blane |
 | Lyricist | Hugh Martin, Ralph Blane |
 | Music Orchestrations | Michael Gibson |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Bruce Pomahac |
 | Musical Supervisor | Milton Rosenstock |
+| Orchestrator | Michael Gibson |
 | Vocal Arrangements | Bruce Pomahac, Hugh Martin |
 | Vocal arrangements by | Bruce Pomahac, Hugh Martin |
 | assistant conductor | Stephen Bates |
@@ -1551,6 +1596,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Lonnie Chase |
+| Associate Choreographed by | Herman Jay Muller |
 | Associate Choreographer | Herman Jay Muller |
 | Choreographer | Joan Brickhill |
 | Director | Louis Burke |
@@ -1567,19 +1613,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Robert Charles Vallance |
+| Assistant Costume Design by | Robert Charles Vallance |
 | Assistant Lighting Design | Howard Werner |
 | Assistant Scenic Design | Irene Bunis, Norbert U Kolb |
+| Assistant Scenic Design by | Norbert U Kolb |
+| Assistant to Scenic Designer | Irene Bunis |
 | Associate Lighting Design | Jason Kantrowitz |
+| Associate Lighting Design by | Jason Kantrowitz |
 | Costume Design | Keith Anderson |
-| Costume Designer | Keith Anderson |
 | Hair Design | Jean Block |
 | Hair Designer | Jean Block |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Make-Up Design | Jean Block |
-| Make-up Designer | Jean Block |
+| Make-up Consultant | Jean Block |
 | Scenic Design | Keith Anderson |
-| Scenic Designer | Keith Anderson |
 | Sound Design | Alan Stieb, James Brousseau |
 | Sound Designer | Alan Stieb, James Brousseau |
 | assistant costume designer | Robert Charles Vallance |
@@ -1605,12 +1653,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jim Semmelman, Robin Rumpf |
+| Assistant to Mr. Billington | Howard Werner |
 | Casting | Jay Binder |
 | Dance Captain | Carol Schuberg, K Craig Innes |
 | General Manager | Weiler / Miller / Carrellas |
 | General Press Representative | The Joshua Ellis Office |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Robert Bennett |
@@ -1631,16 +1681,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Ronald Raffin |
+| Bass | Ronald Raffin, Ronald Raffio |
 | Cello | Garfield Moore, Jeffrey Szabo |
 | French Horn | Albert Richmond, Russell Rizner |
 | Guitar/Banjo | Andrew Schwartz |
 | Harp | Susan Jolles |
+| Keyboards | Stephen Bates |
 | Percussion | Eric Kivnick |
 | Trombone | Earl McIntyre, Santo Russo |
-| Trumpet | Bud Burridge, Kamau Adilifu, Laurie Frink |
-| Violin | Andrew Stein, Katherine Livolsi-Landau, Marilyn Reynolds, Melanie Baker, Sandra Billingslea |
-| Woodwinds | Dennis Anderson, Raymond Beckstein, Seymour Red Press, Steven Boschi |
+| Trumpet | Bud Burridge, Hollis Burridge, Kaman Adilifu, Kamau Adilifu, Laurie Frink |
+| Violin | Andrew Stein, Katherine Livolsi, Katherine Livolsi-Landau, Marilyn Reynolds, Melanie Baker, Sandra Billingslea |
+| Woodwinds | Dennis Anderson, Raymond Beckenstein, Raymond Beckstein, Seymour Red Press, Steven Boschi |
 | bass | Ronald Raffin |
 | cello | Jeffrey Szabo |
 | french horn | Russell Rizner |

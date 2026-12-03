@@ -621,7 +621,7 @@ people:
       name: "Peter Matz"
       person_id: "89326"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -774,9 +774,33 @@ people:
     - role: "Production Stage Manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Assistant to Mr. Merrick"
+      name: "David M Pelham"
+      person_id: "22018"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Lewis"
+      name: "Judd Mathison"
+      person_id: "60646"
+    - role: "Assistant to Jack Cole"
+      name: "Walter Nicks"
+      person_id: "109229"
+    - role: "Assistant to Oliver Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Assistant to Miles White"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - role: "Assistant to Miles White"
+      name: "Michael Travis"
+      person_id: "79240"
+    - role: "Assistant to Ernest Adler"
+      name: "Paul Penzo"
+      person_id: "87903"
+    - role: "Sound Consultant"
+      name: "Saki Oura"
+      person_id: "97827"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1123,9 +1147,9 @@ No guest appearances recorded.
 | Dance Music and Additional Vocals | Peter Matz |
 | Dance Music and Additional Vocals by | Peter Matz |
 | Lyricist | EY Harburg |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Sherman Frank |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | composer | Harold Arlen |
 | musical director | Lehmen Engel |
 | orchestrator | Philip J Lang |
@@ -1166,12 +1190,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Alan Shayne, James E Wall |
+| Assistant to Ernest Adler | Paul Penzo |
+| Assistant to Jack Cole | Walter Nicks |
+| Assistant to Miles White | Florence Klotz, Michael Travis |
+| Assistant to Mr. Lewis | Judd Mathison |
+| Assistant to Mr. Merrick | David M Pelham |
+| Assistant to Oliver Smith | Robert O'Hearn |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | David Powers |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
+| Sound Consultant | Saki Oura |
 | Stage Manager | Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | James E Wall |

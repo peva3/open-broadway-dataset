@@ -296,7 +296,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Thomas Becket"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -437,9 +443,18 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -476,10 +491,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -573,7 +586,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Thomas Becket | Lee Richardson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -627,11 +642,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Julian Miller, Tom Leith, Val Wrenne |
+| Assistant to Oliver Smith | Jack Brown |
 | General Manager | Jack Schlissel |
 | Press Assistant | Judith S Davidson |
 | Press Representative | James D Proctor |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Lucia Victor |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Alan Shayne |
 | advertising | Fred Golden |
 | assistant stage manager | Val Wrenne |
@@ -671,14 +688,13 @@ Ultimately, Becket is slaughtered by several of the king's nobles; and lastly we
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

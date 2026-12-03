@@ -61,6 +61,10 @@ people:
       role: "Lighting Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -207,6 +211,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Raoul Pène+Du+Bois |
+| Lighting Designer | Raoul Pène+Du+Bois |
 | lighting designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -273,3 +278,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-maurice-chevalier-2980): opening-night credits, orchestra and understudies.

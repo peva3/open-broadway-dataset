@@ -170,7 +170,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jacob"
+      performer: "Murray Levy"
+      person_id: "83046"
+      covers: null
+      start: null
+      end: null
+    - character: "Joleen Davis"
+      performer: "Jo Anna March"
+      person_id: "55747"
+      covers: null
+      start: null
+      end: null
+    - character: "Toat, Captain Dodd"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -244,6 +262,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Production Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -283,10 +304,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -362,7 +381,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jacob | Murray Levy | Understudy/Swing |
+| Joleen Davis | Jo Anna March | Understudy/Swing |
+| Toat, Captain Dodd | Alan Mixon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -408,6 +431,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Nat Dorfman, Nat N Dorfman |
+| Production Manager | Jean Barrere |
 | Stage Manager | Harry Young |
 | press representative | Nat Dorfman |
 | stage manager | Harry Young |
@@ -441,14 +465,13 @@ The play is based on a 1957 novel by Mark Harris and deals with the experiences 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

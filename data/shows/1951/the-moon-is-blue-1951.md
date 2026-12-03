@@ -85,6 +85,10 @@ people:
       role: "Staging"
       name: "Otto Preminger"
       person_id: "86374"
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "lighting designer"
       name: "Stewart Chaney"
@@ -95,6 +99,14 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -138,6 +150,12 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Preminger"
+      name: "Maximilian Schulz"
+      person_id: "77460"
+    - role: "Assistant to Mr. Chaney"
+      name: "Robert Davidson"
+      person_id: "93963"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,6 +667,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Otto Preminger |
 | Staging | Otto Preminger |
 | director (staging) | Otto Preminger |
 
@@ -657,7 +676,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
@@ -672,6 +693,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Chaney | Robert Davidson |
+| Assistant to Mr. Preminger | Maximilian Schulz |
 | General Manager | Chandos Sweet |
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | John Effrat |
@@ -737,4 +760,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Moon Is Blue](https://en.wikipedia.org/wiki/The_Moon_Is_Blue) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-moon-is-blue-1929): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

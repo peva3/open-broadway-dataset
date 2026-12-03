@@ -557,6 +557,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eileen Sherwood"
+      performer: "Betty Gillett"
+      person_id: "pbp-bettygillett"
+      covers: null
+      start: null
+      end: null
     - character: "Wreck"
       performer: "Mike Mason"
       person_id: "79613"
@@ -681,6 +687,14 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
@@ -745,7 +759,7 @@ people:
       person_id: "90091"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Associate Press Representative"
       name: "David Powers"
       person_id: "22154"
@@ -761,6 +775,27 @@ people:
     - role: "Stage Manager"
       name: "Hal Prince"
       person_id: "42927"
+    - role: "Assistant to Don Walker"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - role: "Assistant to Don Walker"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - role: "Assistant to Lehman Engel"
+      name: "Bill Jonson"
+      person_id: "11171"
+    - role: "Assistant to Donald Saddler"
+      name: "Albia Kavan"
+      person_id: "2341"
+    - role: "Assistant to Raoul Pene du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "Assistant to Raoul Pene du Bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Assistant to Raoul Pene du Bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1199,6 +1234,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eileen Sherwood | Betty Gillette | Understudy/Swing |
 | Eileen Sherwood | Pat Johnson | Understudy/Swing |
 | Eileen Sherwood | Ruth Anne Fleming | Understudy/Swing |
+| Eileen Sherwood | Betty Gillett | Understudy/Swing |
 | Frank Lippencott | Hal Prince | Understudy/Swing |
 | Frank Lippencott | Harold Prince | Understudy/Swing |
 | Helen | Geraldine Delaney | Understudy/Swing |
@@ -1268,10 +1304,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Miss Russell's Costume Designer | Mainbocher |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
@@ -1286,6 +1324,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edmund Balin, Walter Rinner |
+| Assistant to Don Walker | Seymour Ginzler, Sid Ramin |
+| Assistant to Donald Saddler | Albia Kavan |
+| Assistant to Lehman Engel | Bill Jonson |
+| Assistant to Raoul Pene du Bois | Mason Arvold, Waldo Angelo, Willa Kim |
 | Associate Press Representative | David Powers |
 | General Manager | Charles Harris |
 | Music Contractor | Morris Stonzek |

@@ -233,6 +233,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Quentin"
+      performer: "Joe Saulter"
+      person_id: "ibdbp-joesaulter"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Quentin"
       performer: "Warren Benbow"
@@ -255,6 +262,42 @@ people:
     - character: "Stanley"
       performer: "Michael Sergio"
       person_id: "79161"
+      covers: null
+      start: null
+      end: null
+    - character: "Wally, Alvin"
+      performer: "James Brennan"
+      person_id: "51252"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo, Monica"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      covers: null
+      start: null
+      end: null
+    - character: "Alvin, Wally"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo, Monica"
+      performer: "Lisby Larson"
+      person_id: "68072"
+      covers: null
+      start: null
+      end: null
+    - character: "Monica, Cleo"
+      performer: "Mary Murray"
+      person_id: "76137"
       covers: null
       start: null
       end: null
@@ -281,10 +324,22 @@ people:
       role: "Music Arrangements"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
     - department: "writing"
       role: "source material (based on play)"
       name: "Luis Rego"
       person_id: "70139"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "director"
       name: "Gene Saks"
@@ -327,6 +382,22 @@ people:
       person_id: "40510"
     - department: "design"
       role: "Sound Design"
+      name: "Lou Gonzales"
+      person_id: "68889"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ron Talsky"
+      person_id: "95696"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Designer"
       name: "Lou Gonzales"
       person_id: "68889"
   producers:
@@ -415,6 +486,12 @@ people:
     - role: "Advertising"
       name: "Regis Albrecht"
       person_id: "pbp-regisalbrecht"
+    - role: "Production Stage Manager"
+      name: "Bob Vandergriff"
+      person_id: "12172"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
   orchestra:
     - instrument: "bass player"
       performer: "John Miller"
@@ -447,6 +524,14 @@ people:
     - instrument: "Piano"
       performer: "Mark Franklin"
       person_id: "pbp-markfranklin"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Michael Mark"
+      person_id: "78936"
+      chair: null
+    - instrument: "Piano"
+      performer: "Ken Bichel"
+      person_id: "63138"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -815,6 +900,7 @@ No pre-Broadway engagement recorded.
 | Norman | Kenneth Bichel |
 | Quentin | Warren Benbow |
 | Quentin | Joseph Saulter |
+| Quentin | Joe Saulter |
 | Stanley | Michael Mark |
 | Stanley | Michael Sergio |
 | Unnamed role | Tom Wopat |
@@ -841,10 +927,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alvin, Wally | Walter Bobbie | Understudy/Swing |
+| Cleo | Christine Ebersole | Understudy/Swing |
+| Cleo, Monica | Jana Robbins | Understudy/Swing |
+| Cleo, Monica | Lisby Larson | Understudy/Swing |
 | Harvey | Michael Mark | Understudy/Swing |
+| Monica, Cleo | Mary Murray | Understudy/Swing |
 | Norman | Joel Mofsenson | Understudy/Swing |
 | Quentin | Warren Benbow | Understudy/Swing |
 | Stanley | Michael Sergio | Understudy/Swing |
+| Wally, Alvin | James Brennan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -861,6 +953,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cy Coleman |
+| Lyricist | Michael Stewart |
 | Music Arrangements | Cy Coleman |
 | Musical Director | John Miller |
 | bookwriter/lyricist | Michael Stewart |
@@ -881,9 +975,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ron Talsky |
+| Costume Designer | Ron Talsky |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Lou Gonzales |
+| Sound Designer | Lou Gonzales |
 | costume designer | Ron Talsky |
 | scenic designer | David Mitchell |
 | sound designer | Lou Gonzales |
@@ -906,8 +1004,9 @@ No guest appearances recorded.
 | Assistant to Mssrs. Schlissel & Kingwill | Larry Goossen |
 | Casting | Feuer &amp; Ritzer |
 | General Manager | Jack Schlissel, Jay Kingwill |
+| General Press Representative | Henry Luhrman Associates |
 | Press | Anne Obert Weinberg, Henry Luhrman Associates |
-| Production Stage Manager | Robert Vandergriff |
+| Production Stage Manager | Bob Vandergriff, Robert Vandergriff |
 | Stage Manager | Tony Manzi |
 | Technical Supervisor | Mitch Miller |
 | advertising | Ash  LeDonne |
@@ -927,8 +1026,9 @@ No guest appearances recorded.
 | --- | --- |
 | Bass Player | John Miller |
 | Guitar | Michael Mark |
+| Guitar/Banjo | Michael Mark |
 | Musician | Christine Anderson |
-| Piano | Kenneth Bichel, Mark Franklin |
+| Piano | Ken Bichel, Kenneth Bichel, Mark Franklin |
 | bass player | John Miller |
 | guitar | Michael Mark |
 | piano | Ken Bichel |
@@ -1000,5 +1100,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Love My Wife](https://en.wikipedia.org/wiki/I_Love_My_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-love-my-wife-3994): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

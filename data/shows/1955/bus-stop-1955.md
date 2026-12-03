@@ -154,6 +154,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -222,6 +234,15 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Company Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Press Assistant"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,8 +483,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Paul Morrison |
 | scenic designer | Boris Aronson |
 
@@ -482,10 +506,10 @@ No music credits recorded.
 | Assistant Stage Manager | Howard Fischer |
 | Assistant to Mr. Aronson | Lisa Jalowetz |
 | Casting | Terry Fay |
-| Company Manager | Oscar E Olesen |
-| General Manager | Oscar E Olesen |
+| Company Manager | Oscar E Olesen, Oscar Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
-| Press Assistant | Lila Glaser King |
+| Press Assistant | Lila Glaser, Lila Glaser King |
 | Press Representative | Barry Hyams, Robert Hector |
 | Production Stage Manager | Frederic de Wilde |
 | advertising | Fred Golden |
@@ -550,5 +574,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bus-stop-music-box-theatre-vault-0000002641): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bus-stop-2507): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

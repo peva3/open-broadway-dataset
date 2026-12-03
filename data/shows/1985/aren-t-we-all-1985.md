@@ -195,12 +195,12 @@ people:
       person_id: "21730"
     - department: "music"
       role: "Incidental music by"
-      name: "David Filman"
-      person_id: "21730"
+      name: "David Firman"
+      person_id: "ibdbp-davidfirman"
     - department: "music"
       role: "Incidental music arranged by"
-      name: "David Filman"
-      person_id: "21730"
+      name: "David Firman"
+      person_id: "ibdbp-davidfirman"
     - department: "writing"
       role: "playwright"
       name: "Frederick Lonsdale"
@@ -392,12 +392,12 @@ people:
     - role: "London Production Photographer"
       name: "Zoë Dominic"
       person_id: "112643"
-    - role: "General Manager"
-      name: "Kingwill & Goossen, Inc."
-      person_id: "ibdbp-kingwillgoosseninc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "Production Photographer"
+      name: "Zoë Dominic"
+      person_id: "112643"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,8 +599,8 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | David Filman |
 | Incidental Music Arrangements | David Filman |
-| Incidental music arranged by | David Filman |
-| Incidental music by | David Filman |
+| Incidental music arranged by | David Firman |
+| Incidental music by | David Firman |
 | composer (incidental music) | David Filman |
 
 ## Direction and Choreography
@@ -649,14 +649,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | David Silber |
 | Casting | Hughes / Moss Casting |
-| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill &amp; Goossen, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | London Production Photographer | Zoë Dominic |
 | New York Production Photographer | Martha Swope |
+| Production Photographer | Martha Swope, Zoë Dominic |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | William Weaver |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

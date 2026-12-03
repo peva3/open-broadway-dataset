@@ -362,6 +362,15 @@ people:
     - role: "Press Representative"
       name: "Lila King"
       person_id: "67201"
+    - role: "Production Assistant"
+      name: "Ted Chapin"
+      person_id: "ibdbp-tedchapin"
+    - role: "Production Assistant"
+      name: "Jan Monkhouse"
+      person_id: "52418"
+    - role: "Production Assistant"
+      name: "Gloria Banta"
+      person_id: "41021"
     - role: "Casting"
       name: "Linda Otto"
       person_id: "67805"
@@ -566,6 +575,7 @@ No guest appearances recorded.
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | Press Representative | David Roggensack, James D Proctor, Lila King |
+| Production Assistant | Gloria Banta, Jan Monkhouse, Ted Chapin |
 | Production Stage Manager | Ben Janney |
 | Production Supervisor | Jerry Adler |
 | Stage Manager | BJ DeSimone, Robert L Borod |

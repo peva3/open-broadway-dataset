@@ -189,6 +189,14 @@ people:
       role: "composer"
       name: "\"Fats\" Thomas Waller"
       person_id: "104318"
+    - department: "music"
+      role: "Composer"
+      name: "Thomas \"Fats\" Waller"
+      person_id: "pbp-thomasfatswaller"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Brooks"
+      person_id: "43794"
     - department: "writing"
       role: "Book Writer"
       name: "Andy Razaf"
@@ -337,6 +345,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Brooks, Thomas "Fats" Waller |
 | bookwriter/lyricist | Andy Razaf |
 | composer | "Fats" Thomas Waller |
 

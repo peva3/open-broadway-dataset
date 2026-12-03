@@ -414,6 +414,10 @@ people:
       role: "Composer"
       name: "Sir Arthur Sullivan"
       person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Chuck Homewood"
+      person_id: "18218"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -466,6 +470,10 @@ people:
       role: "Technical Director"
       name: "Jeremy Lach"
       person_id: "54740"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Kelly Robinson"
+      person_id: "63106"
     - department: "direction"
       role: "Assistant to the Director"
       name: "Anne Wooten"
@@ -538,6 +546,22 @@ people:
       role: "Lighting Designer"
       name: "Michael J Whitfield"
       person_id: "78803"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Douglas McLean"
+      person_id: "25713"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lisa Hughes"
+      person_id: "67998"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Lisa Hughes"
+      person_id: "67998"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Robert Bosworth"
+      person_id: "93789"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -810,6 +834,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Chuck Homewood |
 | Composer | Sir Arthur Sullivan |
 | Conductor | Fen Watkin |
 | Musical Director | Berthold Carrière |
@@ -821,6 +846,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Kelly Robinson |
 | Assistant Choreographer | Kelly Robinson |
 | Assistant Director | Kelly Robinson |
 | Assistant to the Director | Anne Wooten |
@@ -837,9 +863,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Lisa Hughes |
+| Assistant Costume Design by | Lisa Hughes |
 | Assistant Lighting Design | Robert Bosworth |
+| Assistant Lighting Design by | Robert Bosworth |
 | Assistant Scenic Design | Lisa Hughes |
+| Assistant Scenic Design by | Lisa Hughes |
 | Associate Scenic Design | Douglas McLean |
+| Associate Scenic Design by | Douglas McLean |
 | Costume Design | Susan Benson |
 | Costume Designer | Susan Benson |
 | Lighting Design | Michael J Whitfield |

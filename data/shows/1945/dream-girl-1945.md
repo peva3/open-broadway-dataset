@@ -342,6 +342,12 @@ people:
     - role: "Press Representative"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,6 +519,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Pressman, Jack Woods, Jean Dale, Scott Jackson |
+| Assistant to Mr. Mielziner | John Harvey, Walter Jagemann |
 | Business Manager | Victor Samrock |
 | Company Manager | Edgar Runkle |
 | Press Representative | Reginald Denenholz, William Fields |

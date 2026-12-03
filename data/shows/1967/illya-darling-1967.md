@@ -585,7 +585,7 @@ people:
       name: "Joe Darion"
       person_id: "56286"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
@@ -621,7 +621,7 @@ people:
       name: "Tom Panko"
       person_id: "105550"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Tommy Panko"
       person_id: "ibdbp-tommypanko"
     - department: "design"
@@ -689,9 +689,9 @@ people:
       name: "Nino Raffaello"
       person_id: "85010"
     - department: "design"
-      role: "Sound Designer"
-      name: "Robert Liftin"
-      person_id: "94422"
+      role: "Associate Designer"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -781,6 +781,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Alfasa"
       person_id: "56215"
+    - role: "Assistant to Mr. Bloomgarden"
+      name: "Chris Conrad"
+      person_id: "ibdbp-chrisconrad"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Production Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Jean Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Assistant to Jean Rosenthal"
+      name: "Maxine Glorsky"
+      person_id: "77482"
+    - role: "Assistant to Theoni Aldredge"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - role: "Assistant to Theoni Aldredge"
+      name: "Donald Gensen"
+      person_id: "ibdbp-donaldgensen"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1093,8 +1114,8 @@ No guest appearances recorded.
 | Composer | Manos Hadjidakis |
 | Lyricist | Joe Darion |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Karen Gustafson |
+| Orchestrator | Ralph Burns |
 | composer | Manos Hadjidakis |
 | dance music arranger | Roger Adams |
 | lyricist | Joe Darion |
@@ -1105,7 +1126,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Tom Panko, Tommy Panko |
+| Assistant Choreographed by | Tommy Panko |
+| Assistant Choreographer | Tom Panko |
 | Choreographer | Onna White |
 | Director | Jules Dassin |
 | assistant choreographer | Tom Panko |
@@ -1116,6 +1138,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Jack Brown |
 | Associate Scenic Design | Jack Brown |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
@@ -1126,7 +1149,6 @@ No guest appearances recorded.
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
 | Sound Design | Robert Liftin |
-| Sound Designer | Robert Liftin |
 | associate scenic designer | Jack Brown |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
@@ -1147,13 +1169,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | Joe Alfasa, Jon De Hart, Joseph Alfasa |
+| Assistant to Jean Rosenthal | Maxine Glorsky, William H Batchelder |
+| Assistant to Mr. Bloomgarden | Chris Conrad |
+| Assistant to Theoni Aldredge | Albert Wolsky, Donald Gensen |
 | Associate Press Representative | Lawrence Belling, Max Gendel |
 | Company Manager | Peter Neufeld |
 | Dance Captain | Martin Allen |
 | General Manager | Max Allentuck |
 | General Press Representative | James D Proctor |
 | Orchestra Personnel Manager | Morris Stonzek |
+| Production Assistant to Mr. Smith | David Guthrie |
 | Production Stage Manager | Don Doherty |
 | Stage Manager | Bert Wood |
 | advertising | Ingram Ash |

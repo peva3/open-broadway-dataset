@@ -362,11 +362,11 @@ people:
       name: "Don Black"
       person_id: "23912"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "writing"
@@ -558,21 +558,42 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mitchell Lemsky"
       person_id: "81201"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Roger Gindi"
       person_id: "95384"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
+    - role: "Assistant to Mr. Mauceri"
+      name: "Adam Guettel"
+      person_id: "784"
+    - role: "Assistant to Mr. Maltby"
+      name: "Stephen Helper"
+      person_id: "101292"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Mr. Martins"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
     - role: "Press Assistant"
       name: "Dennis Crowley"
       person_id: "23021"
+    - role: "Assistant to Mr. Wagner"
+      name: "Jean McGavin"
+      person_id: "53663"
+    - role: "Assistant to Mr. Wagner"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - role: "Assistant to Mr. Fisher"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - role: "Assistant to Ms. Kim"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - role: "Assistant to Mr. Levan"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1103,9 +1124,9 @@ No guest appearances recorded.
 | Composer | Andrew Lloyd+Webber |
 | Lyricist | Don Black |
 | Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | John Mauceri |
 | Musical Supervisor | John Mauceri |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Don Black |
 | musical director | John Mauceri |
@@ -1152,13 +1173,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Mitchell Lemsky |
+| Assistant to Mr. Fisher | Peggy Eisenhauer |
+| Assistant to Mr. Levan | Cynthia J Hawkins |
+| Assistant to Mr. Maltby | Stephen Helper |
+| Assistant to Mr. Martins | Cynthia Onrubia |
+| Assistant to Mr. Mauceri | Adam Guettel |
+| Assistant to Mr. Wagner | Jean McGavin, Thomas Peter Sarr |
+| Assistant to Ms. Kim | Richard Schurkamp |
 | Casting | Johnson Liff Associates |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
 | Dance Captain | Cynthia Onrubia |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Contractor | Mel Rodnon |
 | Press Assistant | Dennis Crowley |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Richard Jay Alexander |

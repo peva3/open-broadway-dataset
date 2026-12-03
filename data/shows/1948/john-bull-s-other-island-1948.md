@@ -126,6 +126,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Hilton Edwards"
@@ -140,6 +144,10 @@ people:
       person_id: "81543"
     - department: "design"
       role: "Scenic Design"
+      name: "Molly MacEwen"
+      person_id: "81543"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Molly MacEwen"
       person_id: "81543"
   producers:
@@ -294,6 +302,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Molly MacEwen |
+| Scenic Designer | Molly MacEwen |
 | scenic designer | Molly MacEwen |
 
 ## Producing and Management
@@ -354,3 +363,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Bull's Other Island](https://en.wikipedia.org/wiki/John_Bull%27s_Other_Island) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/john-bulls-other-island-1654): opening-night credits, orchestra and understudies.

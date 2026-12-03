@@ -364,10 +364,6 @@ people:
       role: "bookwriter"
       name: "Olsen  Johnson"
       person_id: "86048"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Olsen  Johnson"
-      person_id: "86048"
     - department: "direction"
       role: "director (stage director)"
       name: "Dennis Murray"
@@ -418,9 +414,6 @@ people:
     - role: "(Uncredited) Producer"
       name: "Messrs Shubert"
       person_id: "78339"
-    - role: "Producer"
-      name: "Olsen  Johnson"
-      person_id: "86048"
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
@@ -910,7 +903,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | (Uncredited) Producer | Messrs Shubert |
-| Producer | Messrs. Shubert (Lee and J. J.), Olsen  Johnson, Olsen &amp; Johnson |
+| Producer | Messrs. Shubert (Lee and J. J.), Olsen &amp; Johnson |
 | producer | Messrs Shubert |
 
 ## Stage Crew

@@ -474,6 +474,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Georgy"
+      performer: "Carole Prandis"
+      person_id: "ibdbp-caroleprandis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -517,6 +523,22 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carole Bayer"
+      person_id: "14856"
+    - department: "music"
+      role: "Composer"
+      name: "George Fischoff"
+      person_id: "38720"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Eddie Sauter"
+      person_id: "26814"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Forster"
@@ -527,6 +549,10 @@ people:
       person_id: "89357"
     - department: "writing"
       role: "bookwriter"
+      name: "Tom Mankiewicz"
+      person_id: "105497"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tom Mankiewicz"
       person_id: "105497"
     - department: "direction"
@@ -589,6 +615,38 @@ people:
       role: "Assistant Hair Design"
       name: "Bobby Abbott"
       person_id: "12235"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "John Quaglia"
+      person_id: "58371"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "Bobby Abbott"
+      person_id: "12235"
+    - department: "design"
+      role: "Associate Designer"
+      name: "John H Doepp"
+      person_id: "57618"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -599,6 +657,12 @@ people:
     - role: "Producer"
       name: "Fred Coe"
       person_id: "36352"
+    - role: "Assistant to the Producer"
+      name: "Ann Levack"
+      person_id: "5333"
+    - role: "Assistant to the Producer"
+      name: "Nancy Simmons"
+      person_id: "83590"
   crew:
     - role: "music preparation"
       name: "Arthur De Cenzo"
@@ -681,6 +745,27 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "General Manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Assistant"
+      name: "Dan Langan"
+      person_id: "20680"
+    - role: "Production Assistant"
+      name: "Regina Lynn"
+      person_id: "91997"
+    - role: "Assistant to Peter Hunt"
+      name: "Marjorie Suisman"
+      person_id: "74504"
+    - role: "Assistant to Howard Jeffrey"
+      name: "Michael Shawn"
+      person_id: "79168"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Sarah Gifft"
+      person_id: "98723"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -869,6 +954,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Georgy | Carol Prandis | Understudy/Swing |
+| Georgy | Carole Prandis | Understudy/Swing |
 | Health Officer; Peg | Myra Carter | Understudy/Swing |
 | James Leamington; Ted | John O'Leary | Understudy/Swing |
 | Meredith | Barbara Monte Britton | Understudy/Swing |
@@ -887,9 +973,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Gordon Lowry Harrell |
+| Composer | George Fischoff |
+| Lyricist | Carole Bayer |
 | Music Orchestrations | Eddie Sauter |
 | Musical Director | Elliot Lawrence |
+| Orchestrator | Eddie Sauter |
 | Vocal Arrangements | Elliot Lawrence |
+| Vocal arrangements by | Elliot Lawrence |
 | associate conductor | Gordon Lowry Harrell |
 | composer | George Fischoff |
 | dance music arranger | Marvin Laird |
@@ -911,10 +1001,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair Design | Bobby Abbott, John D Quaglia, Werner Sherer |
+| Assistant Hair Design by | Bobby Abbott, John Quaglia, Werner Sherer |
+| Associate Designer | John H Doepp |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | John H Doepp |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
@@ -924,6 +1020,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Ann Levack, Nancy Simmons |
 | Producer | Fred Coe |
 | assistant to the producer | Nancy Simmons |
 | producer | Fred Coe |
@@ -934,12 +1031,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | James Haire, Lynn Montgomery |
+| Assistant to Howard Jeffrey | Michael Shawn |
+| Assistant to Miss Zipprodt | Sarah Gifft |
+| Assistant to Peter Hunt | Marjorie Suisman |
 | Casting | Marion Dougherty Associates |
 | Company Manager | Sam Pagliaro |
 | Dance Captain | Tony Stevens |
-| General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Karl N Bernstein |
+| General Manager | Ira Bernstein, Joseph Harris, Joseph P Harris |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Music Preparation | Arthur De Cenzo |
+| Press Assistant | Dan Langan |
+| Production Assistant | Regina Lynn |
 | Production Manager | Porter Van Zandt |
 | Stage Manager | Philip Mandelker |
 | advertising | Ingram Ash |
@@ -1014,4 +1116,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Georgy (musical)](https://en.wikipedia.org/wiki/Georgy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/georgy-winter-garden-theatre-vault-0000011549): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/georgy-3510): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

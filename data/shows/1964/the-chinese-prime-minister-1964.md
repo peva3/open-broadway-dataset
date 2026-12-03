@@ -189,9 +189,9 @@ people:
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "direction"
-      role: "Assistant to the Director"
-      name: "Ann McIntosh"
-      person_id: "5355"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -243,9 +243,6 @@ people:
     - role: "Associate Producer"
       name: "Victor Samrock"
       person_id: "107230"
-    - role: "Assistant to the Producer"
-      name: "Martha Wadsworth"
-      person_id: "75177"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -273,7 +270,7 @@ people:
       person_id: "103537"
     - role: "Production Assistant to Miss Rosenthal"
       name: "Anne Sullivan"
-      person_id: "pbp-annesullivan"
+      person_id: "ibdbp-annesullivan"
     - role: "Production Stage Manager"
       name: "Bill Ross"
       person_id: "11259"
@@ -298,9 +295,21 @@ people:
     - role: "Press Assistant"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "Assistant to Mr. Anthony"
+      name: "Ann McIntosh"
+      person_id: "5355"
+    - role: "Assistant to Mr. Stevens"
+      name: "Martha Wadsworth"
+      person_id: "75177"
+    - role: "Assistant to Miss Austin"
+      name: "Roxanne Foster"
+      person_id: "ibdbp-roxannefoster"
     - role: "Press Assistant"
       name: "Stanley F. Kaminsky"
       person_id: "pbp-stanleyfkaminsky"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,7 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | Ann McIntosh |
+| Casting Director | Terry Fay |
 | Director | Joseph Anthony |
 | assistant to the director | Ann McIntosh |
 | director | Joseph Anthony |
@@ -457,7 +466,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Producer | Martha Wadsworth |
 | Associate Producer | Lyn Austin, Victor Samrock |
 | Producer | Roger L Stevens |
 | assistant to the producer | Martha Wadsworth |
@@ -468,6 +476,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Austin | Roxanne Foster |
+| Assistant to Mr. Anthony | Ann McIntosh |
+| Assistant to Mr. Smith | Jack Brown |
+| Assistant to Mr. Stevens | Martha Wadsworth |
 | Casting | Terry Fay |
 | Company Manager | James Awe |
 | General Press Representative | Samuel Lurie |

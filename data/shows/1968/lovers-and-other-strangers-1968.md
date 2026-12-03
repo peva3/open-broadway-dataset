@@ -244,6 +244,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Barbara Young"
+      person_id: "8430"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +295,18 @@ people:
       person_id: "23864"
     - department: "design"
       role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -353,6 +371,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Associate"
+      name: "Lee Beltzer"
+      person_id: "65563"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -544,6 +565,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Johnny Armen | Understudy/Swing |
 | Understudy | Barbara L Young | Understudy/Swing |
 | Understudy | Sharon Longo | Understudy/Swing |
+| Understudy/Swing | Barbara Young | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -569,8 +591,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Domingo A Rodriguez |
+| Costume Designer | Domingo Rodriguez |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | Domingo Rodriguez |
 | lighting designer | John Gleason |
 | scenic designer | Robin Wagner |
@@ -593,6 +618,7 @@ No music credits recorded.
 | Assistant Stage Manager | William Lazarus |
 | Company Manager | G Warren McClane |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Production Associate | Lee Beltzer |
 | Production Stage Manager | Joe Calvan |
 | Stage Manager | Hal Halvorsen |
 | advertising | Ingram Ash |
@@ -653,4 +679,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lovers and Other Strangers](https://en.wikipedia.org/wiki/Lovers_and_Other_Strangers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lovers-and-other-strangers-3427): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

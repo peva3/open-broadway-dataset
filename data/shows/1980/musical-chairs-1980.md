@@ -187,11 +187,11 @@ people:
       name: "Tom Savage"
       person_id: "105599"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ada Janik"
       person_id: "690"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dick Lieb"
       person_id: "23497"
     - department: "writing"
@@ -240,6 +240,10 @@ people:
       person_id: "102201"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Susan Stroman"
       person_id: "102201"
     - department: "design"
@@ -490,8 +494,8 @@ No guest appearances recorded.
 | Lyricist | Tom Savage |
 | Music Arrangements | Ada Janik, Dick Lieb |
 | Music Orchestrations | Ada Janik, Dick Lieb |
-| Music orchestrated by | Ada Janik, Dick Lieb |
 | Musical Director | Barry H Gordon |
+| Orchestrator | Ada Janik, Dick Lieb |
 | lyricist | Tom Savage |
 | musical director | Barry H Gordon |
 | orchestrations/arrangements | Dick Lieb |
@@ -500,6 +504,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Susan Stroman |
 | Assistant Choreographer | Susan Stroman |
 | Assistant Director | Susan Stroman |
 | Choreographer | Rudy Tronto |

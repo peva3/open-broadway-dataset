@@ -301,12 +301,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -521,11 +515,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Marshall B Purdy |
 | Dance Captain | Anthony Barrile |
 | General Manager | Brent Peek Productions |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Coordinator | Robert Routolo |
 | Production Stage Manager | Franklin Keysar |
 | Production Supervisor | Frank Bayer |

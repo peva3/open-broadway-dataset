@@ -726,6 +726,9 @@ people:
     - role: "Assistant to Mr. Mamoulian on casting"
       name: "Edward Brinkmann"
       person_id: "27724"
+    - role: "Assistant to Mr. Jenkins"
+      name: "Leo Kerz"
+      person_id: "66098"
   orchestra:
     - instrument: "viola"
       performer: "Alexander Solomon"
@@ -1149,6 +1152,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Arthur Cantor, Walter Alford |
 | Assistant Stage Manager | Roy Allen |
+| Assistant to Mr. Jenkins | Leo Kerz |
 | Assistant to Mr. Mamoulian on casting | Edward Brinkmann |
 | Business Manager | Victor Samrock |
 | General Stage Manager | Andy Anderson |

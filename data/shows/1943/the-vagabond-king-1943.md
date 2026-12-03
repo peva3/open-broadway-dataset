@@ -606,10 +606,18 @@ people:
       role: "Composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "music"
+      role: "Lyricist"
+      name: "Russell Janney"
+      person_id: "96966"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Justin Huntly McCarthy"
       person_id: "61573"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russell Janney"
+      person_id: "96966"
     - department: "direction"
       role: "Director"
       name: "George Ermoloff"
@@ -618,8 +626,16 @@ people:
       role: "Choreography"
       name: "Igor Schwezoff"
       person_id: "48107"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -820,6 +836,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Rudolf Friml |
+| Lyricist | Russell Janney |
 | bookwriter/lyricist | William H Post |
 | lyricist | Russell Janney |
 
@@ -827,6 +844,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Igor Schwezoff |
 | Choreography | Igor Schwezoff |
 | Director | George Ermoloff |
 
@@ -835,6 +853,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 
 ## Producing and Management
 
@@ -892,3 +911,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Vagabond King](https://en.wikipedia.org/wiki/The_Vagabond_King) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vagabond-king-1298): opening-night credits, orchestra and understudies.

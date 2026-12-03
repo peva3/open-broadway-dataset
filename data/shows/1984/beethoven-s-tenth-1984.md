@@ -299,15 +299,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Buckley  Urbanski"
-      person_id: "13363"
     - role: "Stage Manager"
       name: "Joe Cappelli"
       person_id: "56265"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Karen Leahy"
+      person_id: "61804"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -467,10 +464,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | G Warren McClane |
-| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
+| General Manager | Buckley &amp; Urbanski |
 | General Press Representative | Marilynn LeVine Public Relations |
+| Production Associate | Karen Leahy |
 | Production Stage Manager | Jake Hamilton |
 | Stage Manager | Joe Cappelli, Joseph Cappelli |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -165,6 +165,10 @@ people:
       role: "Sound Designer"
       name: "Sound Associates, Inc."
       person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -254,12 +258,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Organist"
       performer: "Gerard Caron"
@@ -530,6 +528,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Lighting Design | F Mitchell Dana |
@@ -562,10 +561,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Veronica Claypool |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Coordinator | Brent Peek |
 | Production Stage Manager | William Dodds |

@@ -307,7 +307,7 @@ people:
       end: null
     - character: "Belize"
       performer: "Lance Reddick"
-      person_id: "pbp-lancereddick"
+      person_id: "ibdbp-lancereddick"
       covers: null
       start: null
       end: null
@@ -424,6 +424,22 @@ people:
       role: "Make-up Designer"
       name: "Jeffrey Frank"
       person_id: "54294"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Donna Riley"
+      person_id: "24475"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -561,11 +577,14 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Dialect Coach"
+      name: "Deborah Hecht"
+      person_id: "22686"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
       name: "Lance Reddick"
-      person_id: "pbp-lancereddick"
+      person_id: "ibdbp-lancereddick"
       character: "Belize"
     - role: "Replacement Performer"
       name: "Tracy Sallows"
@@ -958,6 +977,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Thomas Peter Sarr |
+| Assistant Scenic Design by | Thomas Peter Sarr |
+| Assistant Sound Design by | Donna Riley |
+| Associate Costume Design by | Veronica Worts |
+| Associate Lighting Design by | Peggy Eisenhauer |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
 | Hair Design | Jeffrey Frank |
@@ -997,6 +1020,7 @@ No music credits recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Meg Simon, Stanley Soble |
 | Company Manager | Lisa M Poyer |
+| Dialect Coach | Deborah Hecht |
 | General Manager | Mordecai / Cole Productions |
 | Marketing Manager | Phillip K. Matthews |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |

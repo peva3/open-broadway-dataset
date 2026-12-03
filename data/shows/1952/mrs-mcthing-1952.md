@@ -179,7 +179,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Robert Mariotti"
-      person_id: "pbp-robertmariotti"
+      person_id: "ibdbp-robertmariotti"
       billing: null
       start: null
       end: null
@@ -321,21 +321,21 @@ people:
     - role: "Stage Manager"
       name: "Al Saxe"
       person_id: "1671"
+    - role: "General Manager for the Martin Beck Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - role: "Company Manager"
       name: "Harold Kusell"
       person_id: "43339"
     - role: "Company Manager"
       name: "Walter Fried"
       person_id: "109066"
-    - role: "General Manager of ANTA Playhouse Play Series"
-      name: "Walter Fried"
-      person_id: "109066"
-    - role: "General Manager for the Martin Beck Theatre"
-      name: "Louis A Lotito"
-      person_id: "68977"
     - role: "Stage Manager"
       name: "Frederick de Wilde"
       person_id: "37104"
+    - role: "General Manager of ANTA Playhouse Play Series"
+      name: "Walter Fried"
+      person_id: "109066"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -468,8 +468,8 @@ No pre-Broadway engagement recorded.
 | Second Policeman | Robert Sagalyn |
 | Stinker | Fred Gwynne |
 | Sybil | Paula Trueman |
-| Unnamed role | Raymond Niemi |
 | Unnamed role | Robert Mariotti |
+| Unnamed role | Raymond Niemi |
 | Waiter | William Lanteau |
 
 Roles are alphabetical; the source does not preserve billing order.

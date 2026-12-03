@@ -555,6 +555,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady of the Ballet"
+      performer: "Joan Keena"
+      person_id: "ibdbp-joankeena"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -825,6 +832,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ballet | Joan Keenan |
 | Lady of the Ballet | Marie Monnig |
 | Lady of the Ballet | May Block |
+| Lady of the Ballet | Joan Keena |
 | Lady of the Ensemble | Betty Lee |
 | Lady of the Ensemble | Carole Renwick |
 | Lady of the Ensemble | Davenie Watson |

@@ -259,6 +259,9 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "Production Assistant"
+      name: "Drew Kalter"
+      person_id: "25822"
     - role: "Press Representative"
       name: "Maria Pucci"
       person_id: "73141"
@@ -459,6 +462,7 @@ No music credits recorded.
 | Company Manager | Oscar Abraham |
 | General Manager | Michael Kasdan |
 | Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci, Maria Pucci |
+| Production Assistant | Drew Kalter |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Charles Kindl |
 | company manager | Oscar Abraham |

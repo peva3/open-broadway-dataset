@@ -380,12 +380,18 @@ people:
     - role: "Production Stage Manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "Dialogue Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Sound Consultant"
+      name: "Tom Angelotti"
+      person_id: "105278"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -669,15 +675,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Arthur Gaffin |
 | Casting | Howard Feuer |
 | Company Manager | Thomas P Santopietro, Tom Santopietro |
+| Dialogue Coach | Elizabeth Smith |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Bob Borod, Robert L Borod |
+| Sound Consultant | Tom Angelotti |
 | Stage Manager | Joseph Cappelli |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Arthur Gaffin |
 | casting | Howard Feuer |

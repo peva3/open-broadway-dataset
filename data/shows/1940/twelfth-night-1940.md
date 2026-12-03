@@ -324,7 +324,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Toby Belch Olivia's kinsman"
+    - character: "Sir Toby Belch (Olivia's kinsman)"
       performer: "Mark Smith"
       person_id: "82779"
       billing: null
@@ -568,7 +568,7 @@ No pre-Broadway engagement recorded.
 | Sir Andrew Aguecheek | Hurd Hatfield |
 | Sir Toby Belch | Ford Rainey |
 | Sir Toby Belch | Mark Smith |
-| Sir Toby Belch Olivia's kinsman | Mark Smith |
+| Sir Toby Belch (Olivia's kinsman) | Mark Smith |
 | Soldier | Anthony Ross |
 | Valentine | Lester Bacharach |
 | Valentine | Philip Huston |

@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mobelia"
+      performer: "Frances Grant"
+      person_id: "34648"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -218,6 +225,7 @@ No pre-Broadway engagement recorded.
 | John Hammond | Taylor Holmes |
 | Julia | Dorothy Lord |
 | Lilly La Mar | Dorothy MacKaye |
+| Mobelia | Frances Grant |
 | Mobelia | Francis Grant |
 | Victoria Hammond | Olive Reeves Smith |
 

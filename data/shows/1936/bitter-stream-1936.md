@@ -345,12 +345,24 @@ people:
       role: "Staging"
       name: "Charles Freidman"
       person_id: "16309"
+    - department: "direction"
+      role: "Director"
+      name: "Jacob Ben Ami"
+      person_id: "50863"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Freidman"
+      person_id: "16309"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
     - department: "design"
       role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
@@ -510,6 +522,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Freidman, Jacob Ben Ami |
 | Staging | Charles Freidman, Jacob Ben Ami |
 | director (staging) | Charles Freidman |
 
@@ -518,6 +531,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
@@ -572,3 +586,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bitter-stream-12108): opening-night credits, orchestra and understudies.

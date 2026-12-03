@@ -408,6 +408,10 @@ people:
       role: "Sound Designer"
       name: "Jon Weston"
       person_id: "59075"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "David F Shapiro"
+      person_id: "21719"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -482,9 +486,6 @@ people:
     - role: "Casting"
       name: "Richard Shulman"
       person_id: "93146"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "guitarist"
       performer: "David Serva"
@@ -509,6 +510,90 @@ people:
     - instrument: "Guitarist"
       performer: "David Serva"
       person_id: "22265"
+      chair: null
+    - instrument: "Flute"
+      performer: "Bill Meade"
+      person_id: "11209"
+      chair: null
+    - instrument: "Flute"
+      performer: "Lucy Goeres"
+      person_id: "ibdbp-lucygoeres"
+      chair: null
+    - instrument: "Flute"
+      performer: "Helen Campo"
+      person_id: "45049"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Larry Guy"
+      person_id: "ibdbp-larryguy"
+      chair: null
+    - instrument: "Oboe"
+      performer: "David Diggs"
+      person_id: "ibdbp-daviddiggs"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Ethan Silverman"
+      person_id: "ibdbp-ethansilverman"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Rich Raffio"
+      person_id: "pbp-richraffio"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Etkin"
+      person_id: "ibdbp-larryetkin"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dennis Elliot"
+      person_id: "ibdbp-denniselliot"
+      chair: null
+    - instrument: "Trombone"
+      performer: "George Moran"
+      person_id: "39146"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Jeffers"
+      person_id: "50357"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Anne Yarbourgh"
+      person_id: "ibdbp-anneyarbourgh"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Will Parker"
+      person_id: "110025"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Sue Panny"
+      person_id: "ibdbp-suepanny"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kathy Morse"
+      person_id: "ibdbp-kathymorse"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Trigg"
+      person_id: "ibdbp-williamtrigg"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Steve Bartosik"
+      person_id: "101478"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Maya Gunji"
+      person_id: "ibdbp-mayagunji"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Cherie Rosen"
+      person_id: "17477"
       chair: null
   replacements: []
   guest_appearances: []
@@ -782,6 +867,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Sound Design | David F Shapiro |
+| Associate Sound Design by | David F Shapiro |
 | Costume Design | Howard Bay, Patton Campbell |
 | Costume Designer | Howard Bay, Patton Campbell |
 | Lighting Design | Gregory Allen Hirsch |
@@ -809,7 +895,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Larry Bussard |
 | Casting | Richard Shulman, Rick Shulman |
 | Company Manager | Lynn Landis |
@@ -832,9 +918,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
-| Guitar | David Serva, Robin Polseno |
+| Bass | Ray Kilday, Raymond Kilday |
+| Bassoon | Ethan Silverman |
+| Clarinet | Larry Guy |
+| Flute | Bill Meade, Helen Campo, Lucy Goeres |
+| French Horn | Anne Yarbourgh, Kathy Morse, Sue Panny, Will Parker |
+| Guitar | Cherie Rosen, David Serva, Robin Polseno |
 | Guitarist | David Serva, Robin Polseno |
+| Oboe | David Diggs |
+| Percussion | David Yee, Maya Gunji, Steve Bartosik, William Trigg |
+| Trombone | Dennis Elliot, George Moran, Jack Jeffers |
+| Trumpet | Larry Etkin, Rich Raffio |
 | guitarist | David Serva |
 
 ## Other Credits

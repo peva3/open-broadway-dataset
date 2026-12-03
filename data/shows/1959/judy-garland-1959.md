@@ -409,6 +409,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Assistant to Mr. Barstow"
+      name: "John Ira Moore"
+      person_id: "57781"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,6 +605,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Barstow | John Ira Moore |
 | Business Manager | Emmett R Callahan |
 | Press Representative | Richard Maney |
 | Stage Manager | Herman Shapiro |

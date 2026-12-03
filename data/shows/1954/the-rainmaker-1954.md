@@ -181,6 +181,12 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "Assistant to Mr. Hammond"
+      name: "Ruth Popiel"
+      person_id: "97362"
+    - role: "Production Assistant"
+      name: "Richard Heimann"
+      person_id: "92808"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,9 +329,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank J Perry |
+| Assistant to Mr. Hammond | Ruth Popiel |
 | Company Manager | Joseph Moss |
 | General Manager | Thomas Hammond |
 | Press Representative | Ben Washer |
+| Production Assistant | Richard Heimann |
 | Stage Manager | William Watts |
 | assistant stage manager | Frank J Perry |
 | assistant to mr. hammond | Ruth Popiel |

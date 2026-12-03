@@ -293,7 +293,7 @@ people:
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -449,6 +449,9 @@ people:
     - role: "General Press Representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "Assistant to Mr. Willman"
+      name: "William Strom"
+      person_id: "111550"
   orchestra:
     - instrument: "Organ and pianos courtesy of"
       performer: "The Wurlitzer Company"
@@ -631,8 +634,8 @@ No guest appearances recorded.
 | Incidental Music | Don Walker |
 | Incidental Music Orchestrations | Don Walker |
 | Incidental music by | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Abba Bogin |
+| Orchestrator | Don Walker |
 | composer | Don Walker |
 | musical director | Abba Bogin |
 | orchestrator | Don Walker |
@@ -678,6 +681,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Maurice Brenner |
+| Assistant to Mr. Willman | William Strom |
 | Casting | Jerri Kenneally |
 | Company Manager | Leonard A Mulhern |
 | General Manager | Elias Goldin |

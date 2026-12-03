@@ -451,6 +451,18 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Press Assistant"
+      name: "Judith S Davidson"
+      person_id: "60734"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -734,11 +746,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Val Wrenne |
+| Assistant to Oliver Smith | Jack Brown |
 | Company Manager | Oliver W Nicoll |
 | General Manager | Jack Schlissel |
+| Press Assistant | Judith S Davidson |
 | Press Representative | James D Proctor |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Lucia Victor |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Frank Dudley |
 | assistant stage manager | Val Wrenne |
 | company manager | Oliver W Nicoll |

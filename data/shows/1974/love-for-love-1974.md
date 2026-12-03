@@ -240,6 +240,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Angelica"
+      performer: "Glenn Close"
+      person_id: "40958"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -407,6 +413,15 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Miss Lee"
+      name: "Karen Roston"
+      person_id: "61830"
+    - role: "Personal Assistant to Miss Lee"
+      name: "Lee Austin, III"
+      person_id: "ibdbp-leeaustiniii"
+    - role: "Assistant to Mr. Billington"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -542,6 +557,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Angelica | Glenn Close | Understudy/Swing |
 | Angelica; Miss Prue | Patricia Conwell | Understudy/Swing |
 | Ben; Valentine | Nicholas Hormann | Understudy/Swing |
 | Buckram; Sir Sampson Legend | Clarence Felder | Understudy/Swing |
@@ -611,7 +627,10 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant General Manager for The Phoenix Theatre | Greg Taylor |
 | Assistant Press Representative | Bill Evans |
+| Assistant to Miss Lee | Karen Roston |
+| Assistant to Mr. Billington | Judith Binus |
 | General Manager for The Phoenix Theatre | Marilyn S Miller |
+| Personal Assistant to Miss Lee | Lee Austin, III |
 | Press Representative | Mary Bryant |
 | Press Representative for The Phoenix Theatre | Mary Bryant |
 | Production Stage Manager | Robert Beard |

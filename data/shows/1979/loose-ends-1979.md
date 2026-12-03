@@ -240,6 +240,10 @@ people:
       role: "Hair Designer"
       name: "Michael Wasula"
       person_id: "79280"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -439,6 +443,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Kristina Watson |
 | Costume Designer | Kristina Watson |
 | Hair Design | Michael Wasula |

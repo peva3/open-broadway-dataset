@@ -234,6 +234,10 @@ people:
       role: "Lighting Designer"
       name: "Zvi Geyra"
       person_id: "112654"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Leah Rhodes"
+      person_id: "65511"
   producers:
     - role: "Producer"
       name: "José Ferrer"
@@ -281,6 +285,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dale Duffy"
       person_id: "20513"
+    - role: "Assistant to Mr. Ferrer"
+      name: "Vincent Donahue"
+      person_id: "107412"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,6 +432,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Leah Rhodes |
+| Associate Costume Design by | Leah Rhodes |
 | Costume Design | Edith Head |
 | Costume Designer | Edith Head |
 | Lighting Design | Zvi Geyra |
@@ -446,6 +454,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dale Duffy |
+| Assistant to Mr. Ferrer | Vincent Donahue |
 | General Manager for Mr. Ferrer | Milton Baron |
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |

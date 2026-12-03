@@ -233,14 +233,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trofimov, Petr Sergeyevich a student"
+    - character: "Trofimov, Petr Sergeyevich (a student)"
       performer: "Michael Cristofer"
       person_id: "78558"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Sharlotta Ivanovna a governess"
+    - character: "Sharlotta Ivanovna (a governess)"
       performer: "Cathryn Damon"
       person_id: "15506"
       billing: null
@@ -261,7 +261,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Varya adopted daughter of Ranevskaya"
+    - character: "Varya (adopted daughter of Ranevskaya)"
       performer: "Priscilla Smith"
       person_id: "90441"
       billing: null
@@ -492,9 +492,9 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
-    - role: "Advertising"
-      name: "Case  McGrath"
-      person_id: "15228"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -732,14 +732,14 @@ No pre-Broadway engagement recorded.
 | Ranevskaya, Lyubov Andreevna | Irene Worth |
 | Sharlotta Ivanovna | Elizabeth Franz |
 | Sharlotta Ivanovna | Ruby Holbrook |
-| Sharlotta Ivanovna a governess | Cathryn Damon |
+| Sharlotta Ivanovna (a governess) | Cathryn Damon |
 | Simeonov-Pishchik, Boris Borisovich | C K Alexander |
 | Stationmaster | William Duff Griffin |
 | Trofimov, Petr Sergeyevich | David Clennon |
-| Trofimov, Petr Sergeyevich a student | Michael Cristofer |
+| Trofimov, Petr Sergeyevich (a student) | Michael Cristofer |
 | Varya | Suzanne Collins |
 | Varya | Gloria Maddox |
-| Varya adopted daughter of Ranevskaya | Priscilla Smith |
+| Varya (adopted daughter of Ranevskaya) | Priscilla Smith |
 | Yasha | Ben Masters |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -818,11 +818,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case  McGrath, Case &amp; McGrath |
+| Advertising | Case &amp; McGrath |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | NYSF at Lincoln Center Press Representative | Faith Geer |
 | Production Stage Manager | Julia Gillett |
 | Stage Manager | Stephen McCorkle |

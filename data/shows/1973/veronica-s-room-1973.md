@@ -234,6 +234,21 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Production Assistant"
+      name: "Quentin Vidor"
+      person_id: "90595"
+    - role: "Assistant to Mr. Schmidt"
+      name: "John Beatty"
+      person_id: "56872"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "Assistant to Miss Potts"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - role: "Assistant to Mr. Gleason"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,10 +438,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash, Matthew Serino |
+| Assistant to Miss Potts | Patricia Adshead |
+| Assistant to Mr. Gleason | Shirley Prendergast |
+| Assistant to Mr. Schmidt | John Beatty, Paul Zalon |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
 | General Press Representative | Ruth Cage |
 | Press Assistant | Joshua Ellis |
+| Production Assistant | Quentin Vidor |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Everett McGill |
 | advertising | Matthew Serino |

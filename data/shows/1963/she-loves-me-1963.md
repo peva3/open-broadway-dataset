@@ -265,6 +265,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arpad Laszlo"
+      performer: "Al De Sio"
+      person_id: "1559"
+      covers: null
+      start: null
+      end: null
+    - character: "Ladislav Sipos, Headwaiter"
+      performer: "Joe Ross"
+      person_id: "56496"
+      covers: null
+      start: null
+      end: null
+    - character: "Amalia Balash"
+      performer: "Trude Adams"
+      person_id: "106235"
+      covers: null
+      start: null
+      end: null
+    - character: "Ilona Ritter"
+      performer: "Marion Brash"
+      person_id: "pbp-marionbrash"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,7 +333,7 @@ people:
       name: "Sheldon Harnick"
       person_id: "99680"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -639,10 +663,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Amalia Balash | Trude Adams | Understudy/Swing |
 | Amalia Balash | Jo Wilder | Understudy/Swing |
+| Arpad Laszlo | Al De Sio | Understudy/Swing |
 | Arpad Laszlo | Jack Leigh | Understudy/Swing |
 | Georg Nowack; Steven Kodaly | Les Martin | Understudy/Swing |
 | Ilona Ritter | Marion Delano | Understudy/Swing |
+| Ilona Ritter | Marion Brash | Understudy/Swing |
+| Ladislav Sipos, Headwaiter | Joe Ross | Understudy/Swing |
 | Mr. Maraczek | Wood Romoff | Understudy/Swing |
 
 ## Cast Replacements
@@ -662,8 +690,8 @@ No guest appearances recorded.
 | Incidental music arranged by | Jack Elliott |
 | Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
+| Orchestrator | Don Walker |
 | composer | Jerry Bock |
 | composer (incidental music) | Jack Elliott |
 | lyricist | Sheldon Harnick |

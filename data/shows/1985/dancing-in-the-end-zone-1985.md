@@ -223,9 +223,9 @@ people:
     - role: "Press Assistant"
       name: "Marc Routh"
       person_id: "72048"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Dennis Aspland"
+      person_id: "22996"
     - role: "Casting Consultant"
       name: "David Tochterman"
       person_id: "22348"
@@ -375,12 +375,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting Consultant | David Tochterman |
 | General Manager | Sylrich Management |
 | General Press Representative | Milly Schoenbaum |
 | Press Assistant | Marc Routh |
 | Press Representative | Leo Stern |
+| Production Associate | Dennis Aspland |
 | Production Stage Manager | Duane F Mazey, Duane Mazey |
 | Stage Manager | Warren Crane |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

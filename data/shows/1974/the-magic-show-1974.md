@@ -296,12 +296,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Cal, Donna"
-      performer: "Baillie Gerstein"
-      person_id: "pbp-bailliegerstein"
-      covers: null
-      start: null
-      end: null
     - character: "Charmin, Dina"
       performer: "Sharron Miller"
       person_id: "99567"
@@ -311,6 +305,18 @@ people:
     - character: "Doug"
       performer: "Jeff Mylett"
       person_id: "pbp-jeffmylett"
+      covers: null
+      start: null
+      end: null
+    - character: "Feldman, Goldfarb"
+      performer: "Garnett Smith"
+      person_id: "37620"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal, Donna"
+      performer: "Baillie Gerstein"
+      person_id: "pbp-bailliegerstein"
       covers: null
       start: null
       end: null
@@ -332,6 +338,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Steve, Mike, Manny"
+      performer: "Christopher Lucas"
+      person_id: "ibdbp-christopherlucas"
+      covers: null
+      start: null
+      end: null
     - character: "Mike, Steve"
       performer: "T Michael Reed"
       person_id: "102819"
@@ -347,12 +359,6 @@ people:
     - character: "Cal, Donna"
       performer: "Nancy Sheehy"
       person_id: "pbp-nancysheehy"
-      covers: null
-      start: null
-      end: null
-    - character: "Feldman, Goldfarb"
-      performer: "Garnett Smith"
-      person_id: "37620"
       covers: null
       start: null
       end: null
@@ -555,7 +561,7 @@ people:
       person_id: "pbp-samchristensen"
     - role: "Production Assistant"
       name: "Darrell Jonas"
-      person_id: "pbp-darrelljonas"
+      person_id: "ibdbp-darrelljonas"
     - role: "Production Assistant"
       name: "Walter Wood"
       person_id: "109375"
@@ -586,12 +592,27 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
-    - role: "Casting"
-      name: "Otto  Windsor"
-      person_id: "86337"
+    - role: "Assistant to Mr. Dale"
+      name: "Jay Fox"
+      person_id: "53273"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Chapman"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - role: "Assistant to Mr. Nelson"
+      name: "Jim Harrison"
+      person_id: "55486"
+    - role: "Assistant to Mr. Ramone"
+      name: "Hank Cattaneo"
+      person_id: "43046"
+    - role: "Assistant to Mr. Henning"
+      name: "Brian Lumley"
+      person_id: "ibdbp-brianlumley"
+    - role: "Assistant to Mr. Henning"
+      name: "Glen Priest"
+      person_id: "40933"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Birch"
@@ -871,6 +892,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mike, Steve | T Michael Reed | Understudy/Swing |
 | Mike, Steve | Richard Balestrino | Understudy/Swing |
 | Mike; Steve | Justin Ross | Understudy/Swing |
+| Steve, Mike, Manny | Christopher Lucas | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -949,7 +971,12 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Advertising Representative | Mike Mones |
 | Assistant Stage Manager | Jay Fox |
-| Casting | Otto  Windsor, Otto &amp; Windsor |
+| Assistant to Mr. Chapman | Frank J Boros |
+| Assistant to Mr. Dale | Jay Fox |
+| Assistant to Mr. Henning | Brian Lumley, Glen Priest |
+| Assistant to Mr. Nelson | Jim Harrison |
+| Assistant to Mr. Ramone | Hank Cattaneo |
+| Casting | Otto &amp; Windsor |
 | Company Manager | Gary Gunas |
 | Dance Captain | Jay Fox |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |

@@ -294,6 +294,12 @@ people:
     - role: "Press Associate"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
+    - role: "Assistant to Mr. Edwards"
+      name: "Christina Weppner"
+      person_id: "17882"
+    - role: "Assistant to Miss Greenwood"
+      name: "James Corry"
+      person_id: "51362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -474,6 +480,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
+| Assistant to Miss Greenwood | James Corry |
+| Assistant to Mr. Edwards | Christina Weppner |
 | Assistant to Mr. Skelton | Shirley Prendergast |
 | Casting | Terry Fay |
 | Company Manager | David Hedges |

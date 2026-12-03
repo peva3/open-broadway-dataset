@@ -537,11 +537,11 @@ people:
       name: "Donald Pippin"
       person_id: "24351"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William D Brohn"
       person_id: "110457"
     - department: "writing"
@@ -573,7 +573,7 @@ people:
       name: "Lar Lubovitch"
       person_id: "64610"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant to the Choreographer"
       name: "Ginger Thatcher"
       person_id: "40623"
     - department: "direction"
@@ -697,9 +697,41 @@ people:
       name: "Heidi Landesman"
       person_id: "44929"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Judy Gailen"
+      person_id: "pbp-judygailen"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Marion Kolsby"
+      person_id: "pbp-marionkolsby"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
       role: "Costume Designer"
       name: "Catherine Zuber"
       person_id: "15490"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
     - department: "design"
       role: "Lighting Designer"
       name: "Ken Billington"
@@ -709,9 +741,17 @@ people:
       name: "Jason Kantrowitz"
       person_id: "53142"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
       role: "Sound Designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jeremy Grody"
+      person_id: "54728"
     - department: "design"
       role: "Hair Designer"
       name: "Patrik D Moreton"
@@ -809,9 +849,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Frimark & Thibodeau Associates"
-      person_id: "ibdbp-frimarkthibodeauassociates"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1228,8 +1265,8 @@ No guest appearances recorded.
 | Composer | Jule Styne |
 | Lyricist | Marsha Norman, Paul Stryker |
 | Music Orchestrations | Sid Ramin, William David Brohn |
-| Music orchestrated by | Sid Ramin, William D Brohn |
 | Musical Director | Donald Pippin |
+| Orchestrator | Sid Ramin, William D Brohn |
 | Vocal Arrangements | Donald Pippin |
 | Vocal arrangements by | Donald Pippin |
 | assistant conductor | Bryan Louiselle |
@@ -1242,7 +1279,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Ginger Thatcher |
+| Assistant to the Choreographer | Ginger Thatcher |
 | Assistant to the Director | Susana Tubert |
 | Choreographer | Lar Lubovitch |
 | Director | Stanley Donen |
@@ -1256,11 +1293,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Laura Drawbaugh |
+| Assistant Costume Design by | Laura Drawbaugh |
 | Assistant Lighting Design | Benjamin Pearcy |
 | Assistant Scenic Design | Anna Louizos, Bryan Johnson, Judy Gailen, Marion Kolsby, Matthew Bliss, Richard Jaris |
+| Assistant Scenic Design by | Anna Louizos, Bryan Johnson, Judy Gailen, Marion Kolsby, Matthew Bliss, Richard Jaris |
 | Assistant Sound Design | Jeremy Grody |
+| Assistant Sound Design by | Jeremy Grody |
 | Associate Lighting Design | John McKernon |
+| Associate Lighting Design by | John McKernon |
 | Associate Scenic Design | Joel Reynolds |
+| Associate Scenic Design by | Joel Reynolds |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
 | Hair Design | Patrik D Moreton |
@@ -1308,7 +1350,7 @@ No guest appearances recorded.
 | Dialect Coach | Deborah Hecht |
 | General Manager | Robert Kamlot |
 | Musical Coordinator | Seymour Red Press |
-| Press Representative | Frimark & Thibodeau Associates, Frimark &amp; Thibodeau Associates |
+| Press Representative | Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Frank Lombardi |
 | Technical Supervisor | Kenneth G Keneally |

@@ -465,6 +465,9 @@ people:
     - role: "Press Representative"
       name: "David Tebet"
       person_id: "22337"
+    - role: "Assistant to Mr. Messel"
+      name: "Charles Lisanby"
+      person_id: "16650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -704,6 +707,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Messel | Charles Lisanby |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | David Tebet, Willard Keefe |
 | Production Stage Manager | John E Sola |

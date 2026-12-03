@@ -389,9 +389,6 @@ people:
     - role: "Producer"
       name: "Sydney S Baron"
       person_id: "102572"
-    - role: "Producer"
-      name: "S & H Venture"
-      person_id: "ibdbp-shventure"
   crew:
     - role: "stage manager"
       name: "Otis Young"
@@ -605,7 +602,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | S & H Venture, S &amp; H Venture, Sydney S Baron |
+| Producer | S &amp; H Venture, Sydney S Baron |
 | producer | Sydney S Baron |
 
 ## Stage Crew

@@ -405,6 +405,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alvin Davis"
+      person_id: "4092"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Freda T Vanterpool"
+      person_id: "36740"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bardell Conner"
+      person_id: "8443"
+      covers: null
+      start: null
+      end: null
+    - character: "Drunk, M.C."
+      performer: "Reggie Jackson"
+      person_id: "91971"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -665,10 +695,25 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to Mr. Wilson"
+      name: "Charles Augins"
+      person_id: "15914"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
-  orchestra: []
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Lea Richardson"
+      person_id: "65477"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joe Marshall Jr."
+      person_id: "56409"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Cartwright"
+      person_id: "ibdbp-johncartwright"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -796,7 +841,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -910,12 +954,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Benny Southstreet | Andy Torres | Understudy/Swing |
 | Big Jule | Toney Brealond | Understudy/Swing |
 | Drunk | Derrick Bell | Understudy/Swing |
+| Drunk, M.C. | Reggie Jackson | Understudy/Swing |
 | General Matilda B. Cartwright; Miss Adelaide | Helen Gelzer | Understudy/Swing |
 | Harry the Horse; Rusty Charlie | Bill Mackey | Understudy/Swing |
 | Nathan Detroit; Nicely-Nicely Johnson | Jymie Charles | Understudy/Swing |
 | Rusty Charlie | Eddie Wright Jr. | Understudy/Swing |
 | Sarah Brown | Irene Datcher | Understudy/Swing |
 | Sky Masterson | Nathan Jennings Jr. | Understudy/Swing |
+| Understudy/Swing | Brenda Braxton | Understudy/Swing |
+| Understudy/Swing | Freda T Vanterpool | Understudy/Swing |
+| Understudy/Swing | Alvin Davis | Understudy/Swing |
+| Understudy/Swing | Bardell Conner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -987,6 +1036,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Bonnie Sue Schloss |
+| Assistant to Mr. Wilson | Charles Augins |
 | Casting | Mikki Powell |
 | Company Manager | Donald Tirabassi |
 | Dance Captain | Andy Torres |
@@ -1012,7 +1062,11 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | John Cartwright |
+| Keyboards | Lea Richardson |
+| Percussion | Joe Marshall Jr. |
 
 ## Other Credits
 
@@ -1063,7 +1117,6 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

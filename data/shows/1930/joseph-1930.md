@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Slave Dealer"
+      performer: "HH McCollum"
+      person_id: "42799"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -309,6 +316,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Prison Slave | Lackaye Grant |
+| A Slave Dealer | HH McCollum |
 | A Slave Dealer | HH McCullum |
 | An Old Slave | Harold Hartsell |
 | Ashtahoolum | Curtis Jenkins |

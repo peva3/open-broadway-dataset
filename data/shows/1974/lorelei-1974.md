@@ -578,11 +578,11 @@ people:
       name: "Leo Robin"
       person_id: "66134"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -798,12 +798,21 @@ people:
     - role: "Company Manager"
       name: "Milton M Pollack"
       person_id: "80107"
-    - role: "Assistant to General Managers"
-      name: "Nancy Simmons"
-      person_id: "83590"
     - role: "Production Stage Manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Assistant to General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "Dance Captain"
+      name: "Bob Fitch"
+      person_id: "11987"
+    - role: "Assistant to Mr. Colt"
+      name: "Ben Benson"
+      person_id: "9138"
+    - role: "Assistant to Mr. Gleason"
+      name: "Judy Binus"
+      person_id: "60762"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1087,8 +1096,8 @@ No guest appearances recorded.
 | Composer | Jule Styne |
 | Lyricist | Leo Robin |
 | Music Orchestrations | Don Walker, Philip J Lang |
-| Music orchestrated by | Don Walker, Philip J Lang |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Don Walker, Philip J Lang |
 | Vocal Arrangements | Buster Davis, Hugh Martin |
 | Vocal arrangements by | Buster Davis, Hugh Martin |
 | assistant conductor | Robert Stanley |
@@ -1145,9 +1154,10 @@ No guest appearances recorded.
 | Advertising | Jim McCormick, Tract Advertising |
 | Assistant Stage Manager | David Neuman, Jamie Haskins |
 | Assistant to General Managers | Nancy Simmons |
-| Assistant to Mr. Gleason | Arden Fingerhut |
+| Assistant to Mr. Colt | Ben Benson |
+| Assistant to Mr. Gleason | Arden Fingerhut, Judy Binus |
 | Company Manager | David Lawlor, Milton M Pollack, Milton Pollack |
-| Dance Captain | Linda Lee MacArthur, Robert Fitch |
+| Dance Captain | Bob Fitch, Linda Lee MacArthur, Robert Fitch |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
 | Orchestra Personnel Manager | Earl Shendell |

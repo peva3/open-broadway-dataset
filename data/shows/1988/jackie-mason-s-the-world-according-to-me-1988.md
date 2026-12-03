@@ -134,17 +134,13 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Company Manager"
-      name: "Thomas P Santopietro"
-      person_id: "104692"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
-  orchestra:
-    - instrument: "Piano by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
-      chair: null
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates, Inc."
+      person_id: "ibdbp-jeremiahjharrisassociatesinc"
+    - role: "General Press Representative"
+      name: "Patt Dale Associates"
+      person_id: "87327"
+  orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
@@ -186,6 +182,7 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -277,12 +274,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
-| Company Manager | Thomas P Santopietro, Tom Santopietro |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Tom Santopietro |
 | General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Zarem Inc. |
+| General Press Representative | Patt Dale Associates, Zarem Inc. |
 | Production Stage Manager | Don Myers |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
 | general manager | Joseph Harris |
@@ -292,9 +289,7 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-| Role | Person |
-| --- | --- |
-| Piano by | Steinway & Sons |
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -324,6 +319,7 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
+- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -335,4 +331,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jackie-masons-the-world-according-to-me-4506): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jackie-masons-the-world-according-to-me-4436): opening-night credits, orchestra and understudies.

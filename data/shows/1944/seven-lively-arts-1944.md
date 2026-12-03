@@ -973,12 +973,21 @@ people:
     - role: "Company Manager"
       name: "John Tuerk"
       person_id: "58702"
+    - role: "Assistant to Mr. Rose"
+      name: "Helen Schrank"
+      person_id: "45583"
+    - role: "Assistant to Jack Donohue"
+      name: "Betty Jenkins"
+      person_id: "10664"
     - role: "Press Representative"
       name: "Wolfe Kaufman"
       person_id: "112078"
     - role: "Press Representative"
       name: "Tom Van Dycke"
       person_id: "105658"
+    - role: "Assistant to Hassard Short"
+      name: "William Strahlman"
+      person_id: "111546"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1285,6 +1294,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Hunter |
+| Assistant to Hassard Short | William Strahlman |
+| Assistant to Jack Donohue | Betty Jenkins |
+| Assistant to Mr. Rose | Helen Schrank |
 | Company Manager | John Tuerk |
 | General Manager | Robert Milford |
 | General Stage Manager | Frank Hall |

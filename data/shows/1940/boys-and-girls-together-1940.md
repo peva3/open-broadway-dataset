@@ -803,6 +803,10 @@ people:
       name: "Irene Sharaff"
       person_id: "48549"
     - department: "design"
+      role: "Settings Designed and Painted by"
+      name: "Oden Waller"
+      person_id: "85665"
+    - department: "design"
       role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
@@ -847,6 +851,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Assistant to Miss Sharaff"
+      name: "Grace Kaye"
+      person_id: "41580"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1076,6 +1083,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Irene Sharaff |
 | Costume Designer | Irene Sharaff |
+| Settings Designed and Painted by | Oden Waller |
 | costume designer | Irene Sharaff |
 | scenic designer | Oden Waller |
 
@@ -1089,6 +1097,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Sharaff | Grace Kaye |
 | Casting | George Wood |
 | General Manager | Fred R Zweifel |
 | General Stage Manager | Al Baron |

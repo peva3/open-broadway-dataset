@@ -293,6 +293,9 @@ people:
     - role: "General Press Representative"
       name: "Alfred H Tamarin"
       person_id: "2953"
+    - role: "Assistant to Mr. Chaney"
+      name: "O L Raineri"
+      person_id: "85613"
   orchestra:
     - instrument: "Costume Design for Miss Barrymore, Mr. Basserman, Miss Cerf and Papal Retinue"
       performer: "Robert Davison"
@@ -457,6 +460,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Business Manager | Sara Greenspan |
+| Assistant to Mr. Chaney | O L Raineri |
 | Casting Assistant | Bettina Cerf |
 | Company Manager | Tom Powers |
 | General Press Representative | Alfred H Tamarin |

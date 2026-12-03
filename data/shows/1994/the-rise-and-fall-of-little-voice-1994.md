@@ -212,6 +212,22 @@ people:
       role: "Sound Design"
       name: "Rob Milburn"
       person_id: "93612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Allison Reeds"
+      person_id: "3879"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -270,6 +286,9 @@ people:
     - role: "Associate Producer"
       name: "Nick Scandalios"
       person_id: "84711"
+    - role: "Producer"
+      name: "Peggy Hill Rosenkranz"
+      person_id: "88585"
   crew:
     - role: "stage manager"
       name: "Alden Vasquez"
@@ -316,6 +335,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,9 +523,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Allison Reeds |
+| Costume Designer | Allison Reeds |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Rob Milburn |
+| Sound Designer | Rob Milburn |
 | costume designer | Allison Reeds |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Thomas Lynch |
@@ -510,7 +542,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Fox Theatricals, Libby Adler Mages, Michael Leavitt, Nick Scandalios |
 | Original Producer in London | Michael Codron |
-| Producer | Charlene Nederlander, Dennis Grimaldi, James L Nederlander, James M Nederlander, Jon B Platt, Kevin McCollum, Leonard Soloway, Michael Codron, PACE Theatrical Group, Inc., Peggy Hill |
+| Producer | Charlene Nederlander, Dennis Grimaldi, James L Nederlander, James M Nederlander, Jon B Platt, Kevin McCollum, Leonard Soloway, Michael Codron, PACE Theatrical Group, Inc., Peggy Hill, Peggy Hill Rosenkranz |
 | associate producer | Fox Theatricals |
 | producer | Leonard Soloway |
 | producer (in association with) | Matt Garfield |
@@ -520,14 +552,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Dana Sherman |
 | Dialect Coach | Gillian Lane Plescia |
 | General Manager | Leonard Soloway |
-| Press Representative | Shirley+Herz+Associates |
+| Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Alden Vasquez |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | company manager | Dana Sherman |
 | dialect coach | Gillian Lane Plescia |
@@ -598,5 +630,6 @@ Alone in the sanctuary of her small bedroom, Little Voice fills the air with pit
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rise and Fall of Little Voice](https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Little_Voice) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rise-and-fall-of-little-voice-neil-simon-theatre-vault-0000000856): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rise-and-fall-of-little-voice-4607): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

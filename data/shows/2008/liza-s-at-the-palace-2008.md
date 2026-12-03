@@ -302,7 +302,7 @@ people:
   crew:
     - role: "Music Contractor"
       name: "Ross Konikoff"
-      person_id: "pbp-rosskonikoff"
+      person_id: "ibdbp-rosskonikoff"
     - role: "Music Preparation"
       name: "Chelsea Music Services, Inc."
       person_id: "pbp-chelseamusicservicesinc"
@@ -395,7 +395,7 @@ people:
       chair: null
     - instrument: "Trumpet"
       performer: "Ross Konikoff"
-      person_id: "pbp-rosskonikoff"
+      person_id: "ibdbp-rosskonikoff"
       chair: null
   replacements: []
   guest_appearances: []

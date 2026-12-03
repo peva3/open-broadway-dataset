@@ -177,6 +177,14 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Associate Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer (in association with)"
       name: "Diana Greene"
@@ -242,6 +250,9 @@ people:
     - role: "General Press Representative"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Associate"
+      name: "George Hamlin"
+      person_id: "38860"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,6 +407,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design by | Ming Cho Lee |
+| Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Lighting Design | Jo Mielziner |
@@ -422,6 +435,7 @@ No guest appearances recorded.
 | General Manager | Victor Samrock |
 | General Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
 | Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
+| Production Associate | George Hamlin |
 | Production Stage Manager | John Drew Devereaux |
 | Stage Manager | Wallace Exman, William Dodds |
 | press representative | William Fields |

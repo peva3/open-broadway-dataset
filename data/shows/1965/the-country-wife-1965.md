@@ -559,10 +559,6 @@ people:
       role: "Assistant Director"
       name: "Tim Ward"
       person_id: "105009"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Timothy Ward"
-      person_id: "105112"
     - department: "design"
       role: "associate designer"
       name: "James F Göhl"
@@ -599,6 +595,10 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Associate Designer"
+      name: "James F Göhl"
+      person_id: "51491"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -846,7 +846,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Tim Ward, Timothy Ward |
+| Assistant Director | Tim Ward |
 | Choreographer | David Sullivan |
 | Director | Robert Symonds |
 | assistant director | Timothy Ward |
@@ -857,6 +857,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | James F Göhl |
 | Costume Design | James Hart Stearns |
 | Costume Designer | James Hart Stearns |
 | Lighting Design | Jean Rosenthal |

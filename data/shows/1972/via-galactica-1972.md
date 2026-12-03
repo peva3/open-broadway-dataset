@@ -508,7 +508,7 @@ people:
       name: "Jack Shearing"
       person_id: "50650"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Jay Moore"
       person_id: "53326"
   producers:
@@ -743,7 +743,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Jay Moore |
+| Assistant Scenic Design by | Jay Moore |
 | Costume Design | John Bury |
 | Costume Designer | John Bury |
 | Lighting Design | Lloyd Burlingame |

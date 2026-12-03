@@ -396,6 +396,10 @@ people:
       role: "Adaptation"
       name: "Barbara Burnham"
       person_id: "pbp-barbaraburnham"
+    - department: "writing"
+      role: "English adaptation by"
+      name: "Barbara Burnham"
+      person_id: "pbp-barbaraburnham"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Gregory"
@@ -415,7 +419,22 @@ people:
     - role: "Producer"
       name: "Sidney Phillips"
       person_id: "100145"
-  crew: []
+  crew:
+    - role: "General Manager for Mr. Phillips"
+      name: "Mack Hilliard"
+      person_id: "71190"
+    - role: "Stage Manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Assistant Stage Manager"
+      name: "Phyllis Loughton"
+      person_id: "90073"
+    - role: "Second Assistant Stage Manager"
+      name: "Charles Williams"
+      person_id: "17161"
+    - role: "Press Representative"
+      name: "Mary March"
+      person_id: "76056"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,7 +477,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -605,7 +623,13 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Phyllis Loughton |
+| General Manager for Mr. Phillips | Mack Hilliard |
+| Press Representative | Mary March |
+| Second Assistant Stage Manager | Charles Williams |
+| Stage Manager | George Greenberg |
 
 ## Orchestra
 
@@ -636,7 +660,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

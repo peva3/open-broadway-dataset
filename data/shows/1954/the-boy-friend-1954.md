@@ -528,9 +528,6 @@ people:
     - role: "Associate Producer"
       name: "Arthur Lewis"
       person_id: "7145"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "production stage manager"
       name: "David Kanter"
@@ -839,7 +836,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Arthur Lewis, Monty Shaff |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | associate producer | Monty Shaff |
 | producer | Feuer  Martin |
 

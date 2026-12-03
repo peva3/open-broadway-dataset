@@ -737,6 +737,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Show Girl"
+      performer: "Bobbie Hamilton"
+      person_id: "ibdbp-bobbiehamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fourth Flunkey"
+      performer: "Charles Townsend"
+      person_id: "17059"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -755,10 +769,6 @@ people:
       person_id: "ibdbp-johannstrauss"
     - department: "writing"
       role: "bookwriter"
-      name: "Fanny Todd Mitchell"
-      person_id: "33465"
-    - department: "writing"
-      role: "Book Writer"
       name: "Fanny Todd Mitchell"
       person_id: "33465"
     - department: "direction"
@@ -798,9 +808,13 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Settings by"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Settings by"
+      name: "Herbert Moore"
+      person_id: "46677"
     - department: "design"
       role: "Costume Designer"
       name: "Orry Kelly"
@@ -988,6 +1002,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Flunkey | Ray Wright |
 | Ensemble; Third Flunkey | Truman Gaige |
 | Footman at Grunewald's | Robert Irving |
+| Fourth Flunkey | Charles Townsend |
 | Frau Hickenlooper | Sallie Stembler |
 | Frieda | Dorothy Kane |
 | Kathie | Mary McCoy |
@@ -1005,6 +1020,7 @@ No pre-Broadway engagement recorded.
 | Prince Koslofsky | Allan Rogers |
 | Princess Fleur De Lys | Virginia Bethel |
 | Second Flunkey | Ray Wright |
+| Show Girl | Bobbie Hamilton |
 | Third Flunkey | Trueman Gaige |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1045,7 +1061,7 @@ No guest appearances recorded.
 | Costume Design | Ernest Schrapps, Orry Kelly |
 | Costume Designer | Ernest Schrapps, Orry Kelly |
 | Scenic Design | Watson Barratt |
-| Scenic Designer | Watson Barratt |
+| Settings by | Herbert Moore, Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 

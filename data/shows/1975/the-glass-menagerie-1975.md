@@ -109,6 +109,10 @@ people:
       role: "Incidental Music"
       name: "Craig Wasson"
       person_id: "20006"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Craig Wasson"
+      person_id: "20006"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -157,6 +161,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sydney Brooks"
+      person_id: "102523"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,6 +220,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Circle in the Square Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,6 +346,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Craig Wasson |
+| Incidental music by | Craig Wasson |
 | composer (incidental music) | Craig Wasson |
 
 ## Direction and Choreography
@@ -340,8 +363,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sydney Brooks |
+| Costume Designer | Sydney Brooks |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Sydney Brooks |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ming Cho Lee |
@@ -357,8 +383,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
 | Company Manager | William Conn |
 | Press | Susan L Schulman |
 | Production Stage Manager | Randall Brooks |
@@ -416,3 +443,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-circle-in-the-square-theatre-vault-0000003294): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-glass-menagerie-3777): opening-night credits, orchestra and understudies.

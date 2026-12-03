@@ -325,6 +325,10 @@ people:
       role: "Incidental Music Arrangements"
       name: "Walter Leigh"
       person_id: "pbp-walterleigh"
+    - department: "music"
+      role: "Incidental Music Arranged by"
+      name: "Walter Leigh"
+      person_id: "pbp-walterleigh"
     - department: "writing"
       role: "playwright"
       name: "Laurence Housman"
@@ -349,6 +353,10 @@ people:
       role: "General Stage Director"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Miller"
+      person_id: "40491"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -539,12 +547,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music Arranged by | Walter Leigh |
 | Incidental Music Arrangements | Walter Leigh |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Miller |
 | General Stage Director | Lewis Allen |
 | Stage Director | Peter Mather |
 | Staging | Gilbert Miller |
@@ -620,3 +630,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Victoria Regina (play)](https://en.wikipedia.org/wiki/Victoria_Regina_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/victoria-regina-12383): opening-night credits, orchestra and understudies.

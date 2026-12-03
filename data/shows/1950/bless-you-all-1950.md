@@ -1032,6 +1032,9 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "Assistant to Mr. Wilson"
+      name: "RT Ingham"
+      person_id: "90809"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1351,6 +1354,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Richard Haas |
 | Assistant to Miss Tamaris | Daniel Nagrin |
 | Assistant to Mr. White | Frank Spencer, Peggy Clark |
+| Assistant to Mr. Wilson | RT Ingham |
 | General Manager | Philip Adler |
 | General Stage Manager | Frank Coletti |
 | Music Contractor | Morris Stonzek |

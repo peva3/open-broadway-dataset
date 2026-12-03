@@ -240,6 +240,10 @@ people:
       role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Guild"
@@ -287,6 +291,9 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Assistant to William Pitkin"
+      name: "Jack Brown"
+      person_id: "50103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,6 +466,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Florence Klotz |
+| Assistant Costume Design by | Florence Klotz |
 | Costume Design | Lucinda Ballard |
 | Costume Designer | Lucinda Ballard |
 | Lighting Design | Paul Morrison |
@@ -481,6 +489,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to William Pitkin | Jack Brown |
 | Company Manager | Milton Baron |
 | General Manager | Herman Bernstein |
 | Press Representative | Reginald Denenholz, Walter Alford |

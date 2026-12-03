@@ -199,10 +199,6 @@ people:
       role: "composer"
       name: "Katina Paxinou"
       person_id: "62779"
-    - department: "music"
-      role: "Composer"
-      name: "Katina Paxinou"
-      person_id: "62779"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -410,7 +406,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Katina Paxinou |
 | composer | Katina Paxinou |
 
 ## Direction and Choreography

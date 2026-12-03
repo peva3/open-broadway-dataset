@@ -129,6 +129,10 @@ people:
       role: "Writer"
       name: "Parker Fennelly"
       person_id: "86735"
+    - department: "writing"
+      role: "Writer"
+      name: "Parker W. Fennelly"
+      person_id: "ibdbp-parkerwfennelly"
     - department: "direction"
       role: "Director"
       name: "Antoinette Perry"
@@ -139,6 +143,10 @@ people:
       person_id: "58457"
     - department: "design"
       role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
       name: "John Root"
       person_id: "58457"
   producers:
@@ -170,6 +178,9 @@ people:
     - role: "Press Agent"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "Company Manager"
+      name: "Tom Kilpatrick"
+      person_id: "105469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,6 +308,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -311,7 +323,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arthur Hughes |
-| Company Manager | Thomas Kilpatrick |
+| Company Manager | Thomas Kilpatrick, Tom Kilpatrick |
 | Press Agent | Bill Doll |
 | Stage Manager | Henry Levin |
 | assistant stage manager | Arthur Hughes |
@@ -358,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cuckoos-on-the-hearth-1108): opening-night credits, orchestra and understudies.

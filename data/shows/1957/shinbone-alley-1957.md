@@ -517,17 +517,13 @@ people:
       name: "Maurice Levine"
       person_id: "77183"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "George Kleinsinger"
       person_id: "pbp-georgekleinsinger"
     - department: "music"
       role: "Additional orchestrations by"
       name: "Irwin Kostal"
       person_id: "48834"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Frederick Vogelgesang"
-      person_id: "37079"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Don Marquis"
@@ -667,9 +663,18 @@ people:
     - role: "Production Stage Manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Production Associate"
+      name: "Jerry Leider"
+      person_id: "54964"
     - role: "Press Associate"
       name: "Madi Blitzstein"
       person_id: "71472"
+    - role: "Production Assistant"
+      name: "Frances Lewis"
+      person_id: "34722"
+    - role: "Assistant to Motley"
+      name: "Michael Travis"
+      person_id: "79240"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -871,13 +876,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Irwin Kostal |
 | Additional orchestrations by | Irwin Kostal |
-| Assistant Conductor | Frederick Vogelgesang |
 | Composer | George Kleinsinger |
 | Lyricist | Joe Darion |
 | Music Orchestrations | George Kleinsinger |
 | Music and Choral Direction | Maurice Levine |
 | Music and Choral Direction by | Maurice Levine |
-| Music orchestrated by | George Kleinsinger |
+| Orchestrator | George Kleinsinger |
 | assistant conductor | Frederick Vogelgesang |
 | music arrangements (additional) | John Morris |
 | musical director | Maurice Levine |
@@ -918,9 +922,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant to Eldon Elder | Betty Coe Armstrong, Jesse F. Beers, Jr. |
+| Assistant to Motley | Michael Travis |
 | General Manager | Elias Goldin |
 | Press Associate | Madelin Blitzstein, Madi Blitzstein |
 | Press Representative | George Ross |
+| Production Assistant | Frances Lewis |
+| Production Associate | Jerry Leider |
 | Production Stage Manager | Mortimer V Halpern, Morty Halpern |
 | Production Supervisor | Sawyer Falk |
 | Stage Manager | Gilbert Cates, Julian Barry |

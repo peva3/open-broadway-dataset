@@ -433,6 +433,15 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Assistant to Ms. Kim"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - role: "Assistant to Ms. Kim"
+      name: "Allison Todd"
+      person_id: "3888"
+    - role: "Assistant to Mr. Walton"
+      name: "Dana Kenn"
+      person_id: "20795"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -724,6 +733,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant to Mr. Walton | Dana Kenn |
+| Assistant to Ms. Kim | Allison Todd, Richard Schurkamp |
 | Casting | Billy Hopkins, Risa Bramon |
 | Company Manager | Lynn Landis |
 | Deck Stage Manager | Chet Leaming |

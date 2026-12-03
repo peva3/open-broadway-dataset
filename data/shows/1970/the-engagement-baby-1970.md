@@ -261,12 +261,18 @@ people:
     - role: "Production Stage Manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Associate"
+      name: "Joseph Beruh"
+      person_id: "59423"
     - role: "General Press Representative"
       name: "Max Eisen"
       person_id: "77319"
     - role: "Press Representative"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Assistant to Jules Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,8 +433,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jules Fisher | Marc B Weiss |
 | General Press Representative | Max Eisen |
 | Press Representative | Warren Pincus |
+| Production Associate | Joseph Beruh |
 | Production Stage Manager | William Dodds |
 | production associate | Joseph Beruh |
 

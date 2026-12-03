@@ -319,9 +319,6 @@ people:
     - role: "Producer"
       name: "Leslie Ogden"
       person_id: "66741"
-    - role: "Producer"
-      name: "Ivor David Balding & Associates, Ltd."
-      person_id: "ibdbp-ivordavidbaldingassociatesltd"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
@@ -584,7 +581,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Edward M. Meyers, Ivor David Balding & Associates, Ltd., Ivor David Balding &amp; Associates, Ltd., Leslie Ogden |
+| Producer | Edward M. Meyers, Ivor David Balding &amp; Associates, Ltd., Leslie Ogden |
 | producer | Leslie Ogden |
 | producer (in association with) | Glasshouse Productions |
 

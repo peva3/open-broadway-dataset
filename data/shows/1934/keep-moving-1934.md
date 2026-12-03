@@ -645,6 +645,10 @@ people:
       role: "Costume Designer"
       name: "Robert Stevenson"
       person_id: "94848"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -855,7 +859,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois, Robert Stevenson |
-| Costume Designer | Robert Stevenson |
+| Costume Designer | Raoul Pène+Du+Bois, Robert Stevenson |
 | Scenic Design | Clark Robinson |
 | Scenic Designer | Clark Robinson |
 | costume designer | Robert Stevenson |

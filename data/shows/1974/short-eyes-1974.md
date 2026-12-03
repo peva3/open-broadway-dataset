@@ -149,7 +149,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Capt. Allard"
+    - character: "Captain Allard"
       performer: "H. Richard Young"
       person_id: "ibdbp-hrichardyoung"
       billing: null
@@ -251,10 +251,6 @@ people:
       name: "Dorman Allison"
       person_id: "24782"
     - department: "design"
-      role: "Scenic Designer"
-      name: "David Mitchell"
-      person_id: "22071"
-    - department: "design"
       role: "Costume Designer"
       name: "Paul Martino"
       person_id: "87817"
@@ -271,7 +267,7 @@ people:
       name: "Theoni V Aldredge"
       person_id: "104224"
     - department: "design"
-      role: "Hair Designer"
+      role: "Hair Styles by"
       name: "Dorman Allison"
       person_id: "24782"
   producers:
@@ -357,6 +353,18 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Camillo"
+      name: "Ife Shippe"
+      person_id: "48093"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Bil Mikulewizc"
+      person_id: "11021"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Paul Eads"
+      person_id: "ibdbp-pauleads"
+    - role: "Assistant to Mr. Mosse"
+      name: "Arden Fingerhut"
+      person_id: "6499"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,7 +535,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Blanca | Chu Chu Malave |
 | Capt. Allard | Richard H Young |
-| Capt. Allard | H. Richard Young |
+| Captain Allard | H. Richard Young |
 | Charlie "Longshoe" Murphy | Joseph Carberry |
 | Clark Davis | William Carden |
 | Clark Davis | David Hausman |
@@ -584,13 +592,12 @@ No music credits recorded.
 | Costume Design | Paul Martino |
 | Costume Designer | Paul Martino |
 | Hair Design | Dorman Allison |
-| Hair Designer | Dorman Allison |
+| Hair Styles by | Dorman Allison |
 | Lighting Design | Spencer Mosse |
 | Lighting Designer | Spencer Mosse |
 | Principal Costume Designer for NYSF | Theoni V Aldredge |
 | Principal Designer for NYSF | Santo Loquasto |
 | Scenic Design | David Mitchell |
-| Scenic Designer | David Mitchell |
 | costume designer | Paul Martino |
 | hair designer | Dorman Allison |
 | lighting designer | Spencer Mosse |
@@ -611,6 +618,9 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Alan Chilly, Jeff Hamlin |
+| Assistant to Mr. Camillo | Ife Shippe |
+| Assistant to Mr. Mitchell | Bil Mikulewizc, Paul Eads |
+| Assistant to Mr. Mosse | Arden Fingerhut |
 | Company Manager | Patricia Carney |
 | General Manager | Robert Kamlot |
 | General Press Representative | Merle Debuskey |

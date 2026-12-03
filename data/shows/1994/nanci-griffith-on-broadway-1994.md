@@ -61,6 +61,9 @@ people:
     - role: "Producer"
       name: "Metropolitan Entertainment Group"
       person_id: "pbp-metropolitanentertainmentgroup"
+    - role: "Producer"
+      name: "Metropolitan Entertainment"
+      person_id: "ibdbp-metropolitanentertainment"
   crew:
     - role: "general manager"
       name: "Elizabeth I McCann"
@@ -263,7 +266,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Jim Koplik, John Scher, Metropolitan Entertainment Group |
+| Producer | Jim Koplik, John Scher, Metropolitan Entertainment, Metropolitan Entertainment Group |
 | producer | "i" John Scher |
 
 ## Stage Crew

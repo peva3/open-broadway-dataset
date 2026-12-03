@@ -91,6 +91,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Paulina Salas"
+      performer: "Patricia Mauceri"
+      person_id: "87045"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerardo Escobar"
+      performer: "John Gould Rubin"
+      person_id: "ibdbp-johngouldrubin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -174,6 +186,14 @@ people:
       role: "Sound Designer"
       name: "Tom Sorce"
       person_id: "105622"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Larry Gruber"
+      person_id: "64710"
   producers:
     - role: "producer (in association with)"
       name: "Bonnie Timmermann"
@@ -245,9 +265,6 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,7 +539,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gerardo Escobar | David Goewey | Understudy/Swing |
+| Gerardo Escobar | John Gould Rubin | Understudy/Swing |
 | Paulina Salas | Lizbeth MacKay | Understudy/Swing |
+| Paulina Salas | Patricia Mauceri | Understudy/Swing |
 | Roberto Miranda | Jimmie Ray Weeks | Understudy/Swing |
 
 ## Cast Replacements
@@ -549,7 +568,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Larry Gruber |
+| Assistant Scenic Design by | Larry Gruber |
 | Associate Lighting Design | Peggy Eisenhauer |
+| Associate Lighting Design by | Peggy Eisenhauer |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Lighting Design | Jules Fisher |
@@ -579,7 +600,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Ron Gubin |
 | General Manager | Leonard Soloway |
 | Press Representative | Bill Evans, Susan L Schulman |

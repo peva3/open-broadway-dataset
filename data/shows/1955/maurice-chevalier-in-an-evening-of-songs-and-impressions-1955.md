@@ -64,35 +64,7 @@ people:
     - role: "General Press Representative"
       name: "Peggy Phillips"
       person_id: "88661"
-  orchestra:
-    - instrument: "Hornez"
-      performer: "Will M. Hough"
-      person_id: "ibdbp-willmhough"
-      chair: null
-    - instrument: "Hornez"
-      performer: "Frank Adams"
-      person_id: "35163"
-      chair: null
-    - instrument: "Hornez"
-      performer: "Robert Lamoureux"
-      person_id: "pbp-robertlamoureux"
-      chair: null
-    - instrument: "Hornez"
-      performer: "Ben Smith"
-      person_id: "9302"
-      chair: null
-    - instrument: "Hornez"
-      performer: "Vittonet"
-      person_id: "pbp-vittonet"
-      chair: null
-    - instrument: "Hornez"
-      performer: "Leo Robin"
-      person_id: "66134"
-      chair: null
-    - instrument: "Hornez"
-      performer: "Carmen Lombardo"
-      person_id: "pbp-carmenlombardo"
-      chair: null
+  orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
@@ -134,6 +106,7 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -221,9 +194,7 @@ No design credits recorded.
 
 ## Orchestra
 
-| Role | Person |
-| --- | --- |
-| Hornez | Ben Smith, Carmen Lombardo, Frank Adams, Leo Robin, Robert Lamoureux, Vittonet, Will M. Hough |
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -254,6 +225,7 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
+- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -265,4 +237,3 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/maurice-chevalier-in-an-evening-of-songs-and-impressions-2526): opening-night credits, orchestra and understudies.

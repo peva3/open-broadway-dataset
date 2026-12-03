@@ -297,9 +297,6 @@ people:
     - role: "Company Manager"
       name: "Abby Evans"
       person_id: "534"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -542,7 +539,7 @@ No guest appearances recorded.
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Abby Evans |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Becky Flora, Jim Randolph |
 | Production Manager | Peter Lawrence |
 | Production Stage Manager | Peter Lawrence |

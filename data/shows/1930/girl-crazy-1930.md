@@ -542,6 +542,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "James Notarro"
+      person_id: "51980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marvyne Raye"
+      person_id: "ibdbp-marvyneraye"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -588,8 +602,8 @@ people:
       person_id: "48353"
     - department: "music"
       role: "Orchestrator"
-      name: "Robert Russell Bennett"
-      person_id: "94763"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "bookwriter"
       name: "\"i\" John Mcgowan"
@@ -622,6 +636,10 @@ people:
       role: "Director"
       name: "Alexander Leftwich"
       person_id: "2653"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Harry Howell"
+      person_id: "44065"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -639,13 +657,13 @@ people:
       name: "Kiviette"
       person_id: "pbp-kiviette"
     - department: "design"
+      role: "Settings by"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
       role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Donald Oenslager"
-      person_id: "24343"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -656,7 +674,19 @@ people:
     - role: "Producer"
       name: "Vinton Freedley"
       person_id: "107518"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Harry Bryant"
+      person_id: "43798"
+    - role: "Stage Manager"
+      name: "Lew Parker"
+      person_id: "66967"
+    - role: "Assistant Stage Manager"
+      name: "George Rand"
+      person_id: "39290"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
   orchestra:
     - instrument: "At the Piano"
       performer: "Roger Edens"
@@ -706,7 +736,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -786,6 +815,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jack Closson |
 | Ensemble | Jack Fago |
 | Ensemble | Jacqueline Feeley |
+| Ensemble | James Notarro |
 | Ensemble | James Notono |
 | Ensemble | Jane Lane |
 | Ensemble | John Sciortino |
@@ -811,6 +841,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Norman Curtis |
 | Ensemble | Rena Landeau |
 | Ensemble | Ruth Timmons |
+| Ensemble | Marvyne Raye |
 | Flora James | Eunice Healey |
 | Flora James | Eunice Healy |
 | Gieber Goldfarb | Willie Howard |
@@ -858,7 +889,7 @@ No guest appearances recorded.
 | Lyricist | Ira Gershwin |
 | Musical Director | Earl Busby |
 | Orchestration | Robert Russell Bennett |
-| Orchestrator | Robert Russell Bennett |
+| Orchestrator | Russell Bennett |
 | composer | George Gershwin |
 | conductor | George Gershwin |
 | lyricist | Ira Gershwin |
@@ -871,6 +902,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | George Hale |
 | Director | Alexander Leftwich |
+| Stage Director | Harry Howell |
 | Staging | Alexander Leftwich |
 | choreographer | George Hale |
 | director (staging) | Alexander Leftwich |
@@ -882,7 +914,7 @@ No guest appearances recorded.
 | Costume Design | Kiviette |
 | Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
-| Scenic Designer | Donald Oenslager |
+| Settings by | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -895,7 +927,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | George Rand |
+| General Manager | Harry Bryant |
+| General Press Representative | Karl N Bernstein |
+| Stage Manager | Lew Parker |
 
 ## Orchestra
 
@@ -931,7 +968,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

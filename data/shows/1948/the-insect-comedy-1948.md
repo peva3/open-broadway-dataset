@@ -360,6 +360,10 @@ people:
       role: "Choreographer"
       name: "Hanya Holm"
       person_id: "43141"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -384,6 +388,10 @@ people:
       role: "Costume Designer"
       name: "Emeline Roche"
       person_id: "30546"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -543,6 +551,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Hanya Holm |
+| Director | José Ferrer |
 | Staging | José Ferrer |
 | choreographer | Hanya Holm |
 | director (staging) | José Ferrer |
@@ -553,6 +562,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Emeline C Roche |
 | Costume Designer | Emeline Roche |
+| Lighting Designer | Herbert Brodkin |
 | Scenic Design | Herbert Brodkin |
 | Scenic Designer | Herbert Brodkin |
 | costume designer | Emeline Roche |

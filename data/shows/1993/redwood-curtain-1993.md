@@ -72,6 +72,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lyman"
+      performer: "Steve Bassett"
+      person_id: "101479"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -247,9 +253,6 @@ people:
     - role: "Press Representative"
       name: "Bill Evans"
       person_id: "11120"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,6 +485,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Geneva | Pamela Dunlap | Understudy/Swing |
+| Lyman | Steve Bassett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -542,7 +546,7 @@ No guest appearances recorded.
 | Casting | Meg Simon |
 | Company Manager | Susan Sampliner |
 | General Manager | Mordecai / Cole Productions |
-| Press Representative | Bill Evans, Bill Evans +Associates |
+| Press Representative | Bill Evans |
 | Production Stage Manager | Fred Reinglas |
 | Production Supervisor | Aurora Productions |
 | Stage Manager | Denise Yaney |

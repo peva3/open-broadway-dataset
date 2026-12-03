@@ -83,6 +83,36 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-03 — The Times was readable; the tables were not there
+
+Two mistakes and one source fact closed the 1927–1930 *New York Times* window.
+
+The first mistake was a coordinate assumption carried across from Variety. Both
+archives store DjVu boxes with the baseline above the cap-height
+(`coords="543,880,777,710"`), and Variety's scans genuinely have a bottom-up page
+origin, so the Times was read the same way — which put every crop on the opposite
+half of the page. The fix was not clever: crop the box reported for one known
+word and look at it. With the top-left origin the box at `Moana` reads
+`h Moana |`; flipped, it reads `or a Tre`. Verify a coordinate convention against
+a known word before building anything on it.
+
+The second mistake was assuming the reader was the problem. With the origin
+right, a plain word-level reader — every title occurrence, a credit marker in
+that column, the `At the … Theatre.` terminator, then the 560 px below split on
+leaders — reproduces the *White Eagle* table, and the same band cropped to an
+image reads 15 rows under tesseract with 10 correct actors. Row reading was
+never the defect; block location was, and that is now solved too.
+
+The source fact is what actually ends the avenue: *Show Boat*'s own review page
+(1927-12-28, page 25) names Norma Terris and Jules Bledsoe inline in the prose
+and prints no cast block at all, and the same holds for *Strange Interlude* and
+*The Front Page*. The Times printed a dotted “Cast of Characters” table for a
+minority of musicals and almost no straight plays, which is exactly what the
+text-layer measurement found earlier (5 blocks across 42 gap shows). A working
+parser cannot recover a table the paper never set. That is the difference between
+this window and the IBDB archive: there the data was printed and the transport
+failed; here the transport works and the data is absent.
+
 ### 2026-12-03 — IBDB was never blocked, only blocked to curl
 
 The campaign had recorded IBDB as a hard block: HTTP 403 from Cloudflare with

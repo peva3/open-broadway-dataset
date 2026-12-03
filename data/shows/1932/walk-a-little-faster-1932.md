@@ -513,6 +513,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Speciality Dancer"
+      performer: "Marguerite Slattery"
+      person_id: "73009"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -541,6 +548,22 @@ people:
       role: "Orchestration"
       name: "Conrad Salinger"
       person_id: "19510"
+    - department: "music"
+      role: "Composer"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Conrad Salinger"
+      person_id: "19510"
     - department: "writing"
       role: "bookwriter"
       name: "S J Perelman"
@@ -549,6 +572,14 @@ people:
       role: "sketches"
       name: "SJ Perelman"
       person_id: "97701"
+    - department: "writing"
+      role: "Book Writer"
+      name: "SJ Perelman"
+      person_id: "97701"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert MacGunigle"
+      person_id: "94475"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -579,6 +610,10 @@ people:
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -766,6 +801,7 @@ No pre-Broadway engagement recorded.
 | Speciality Dancer | Kathleen VanNoy |
 | Speciality Dancer | Kay Lazelle |
 | Speciality Dancer | Margarete Slattery |
+| Speciality Dancer | Marguerite Slattery |
 | Speciality Dancer | Melva Cornell |
 | Speciality Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Speciality Dancer | Molly Peck |
@@ -796,8 +832,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Vernon Duke |
+| Lyricist | EY Harburg |
 | Musical Director | Nicholas Kempner |
 | Orchestration | Conrad Salinger, Robert Russell Bennett |
+| Orchestrator | Conrad Salinger, Russell Bennett |
 | lyricist | E Y Harburg |
 | musical director | Nicholas Kempner |
 | orchestrator | Conrad Salinger |
@@ -818,6 +857,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -887,3 +927,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Walk a Little Faster](https://en.wikipedia.org/wiki/Walk_a_Little_Faster) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/walk-a-little-faster-11691): opening-night credits, orchestra and understudies.

@@ -429,6 +429,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Helen"
+      performer: "Helena Bliss"
+      person_id: "45719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billie"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -666,6 +680,7 @@ No pre-Broadway engagement recorded.
 | Beulah | Beulah Blake |
 | Bill | William Collins |
 | Billie | Billie Wirth |
+| Billie | Billie Worth |
 | Carroll | Hollace Shaw |
 | Charles | Ralph Stuart |
 | Claire | Claire Harvey |
@@ -675,6 +690,7 @@ No pre-Broadway engagement recorded.
 | Ethel | Ethel Lynn |
 | Ethel | Ethel Lynne |
 | Helen | Helen Bliss |
+| Helen | Helena Bliss |
 | Helen II | Helen Donovan |
 | Homer | Charles Marlowe |
 | Honey | Maxine Barrat |

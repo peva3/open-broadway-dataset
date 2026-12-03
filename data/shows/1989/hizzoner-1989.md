@@ -194,9 +194,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant to Mr. Roseman"
+      name: "Tammy Roberts"
+      person_id: "ibdbp-tammyroberts"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Production Assistant"
+      name: "Doug Lange"
+      person_id: "25594"
+    - role: "Assistant to Mr. Elder"
+      name: "Brian Stonestreet"
+      person_id: "ibdbp-brianstonestreet"
+    - role: "Assistant to Mr. Jacob"
+      name: "Matt Elie"
+      person_id: "ibdbp-mattelie"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,12 +380,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Betsy Nicholson |
+| Assistant to Mr. Elder | Brian Stonestreet |
+| Assistant to Mr. Jacob | Matt Elie |
+| Assistant to Mr. Roseman | Tammy Roberts |
 | Company Manager | Alan R Markinson |
 | General Manager | Ralph Roseman |
 | General Press Representative | The Joshua Ellis Office |
 | Press Representative | Chris Boneau |
+| Production Assistant | Doug Lange |
 | Production Stage Manager | Michael A Bartuccio |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Betsy Nicholson |

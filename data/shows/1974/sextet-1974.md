@@ -143,7 +143,7 @@ people:
       name: "Lee Goldsmith"
       person_id: "65615"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Frank"
       person_id: "21739"
     - department: "writing"
@@ -178,6 +178,10 @@ people:
       role: "Assistant Choreographer"
       name: "Mary Jane Houdina"
       person_id: "75904"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -193,7 +197,7 @@ people:
     - department: "design"
       role: "Costume Design"
       name: "Zoe Brown"
-      person_id: "pbp-zoebrown"
+      person_id: "ibdbp-zoebrown"
     - department: "design"
       role: "Lighting Design"
       name: "Marc B Weiss"
@@ -205,7 +209,7 @@ people:
     - department: "design"
       role: "Costume Designer"
       name: "Zoe Brown"
-      person_id: "pbp-zoebrown"
+      person_id: "ibdbp-zoebrown"
     - department: "design"
       role: "Lighting Designer"
       name: "Marc B Weiss"
@@ -376,8 +380,8 @@ No guest appearances recorded.
 | Composer | Lawrence Hurwit |
 | Lyricist | Lee Goldsmith |
 | Music Orchestrations | David Frank |
-| Music orchestrated by | David Frank |
 | Musical Director | David Frank |
+| Orchestrator | David Frank |
 | composer | Lawrence Hurwit |
 | lyricist | Lee Goldsmith |
 
@@ -385,6 +389,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Mary Jane Houdina |
 | Assistant Choreographer | Mary Jane Houdina |
 | Choreographer | Jered Barclay |
 | Director | Jered Barclay |

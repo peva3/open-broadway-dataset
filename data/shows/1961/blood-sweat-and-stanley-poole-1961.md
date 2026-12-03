@@ -149,14 +149,32 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pfc. Rooney"
+    - character: "Private First Class Rooney"
       performer: "Gene Roche"
       person_id: "ibdbp-generoche"
       billing: null
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Private First Class Rooney, Private Robert Oglethorpe, Captain Mal Malcolm, Master Sergeant Jerry Wheeler"
+      performer: "James Caan"
+      person_id: "ibdbp-jamescaan"
+      covers: null
+      start: null
+      end: null
+    - character: "Master Sergeant Florence Denzil, Mrs. Bucci"
+      performer: "Carol Gustafson"
+      person_id: "14730"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Lieutenant Stanley Poole, Master Sergeant David Bell, Master Sergeant Angelo Bucci, Master Sergeant J.J. LaRue, Colonel Egan, Master Sergeant Lucious Snow"
+      performer: "Frank Hamilton"
+      person_id: "35530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -176,6 +194,10 @@ people:
       role: "Director"
       name: "Jerome Chodorov"
       person_id: "54786"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -228,6 +250,24 @@ people:
     - role: "General Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Company Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Assistant to Mr. Chodorov"
+      name: "Robert L Livingston"
+      person_id: "94369"
+    - role: "Press Representative"
+      name: "Gertrude Kirschner"
+      person_id: "40275"
+    - role: "Press Representative"
+      name: "Tony Geiss"
+      person_id: "105893"
+    - role: "Press Assistant"
+      name: "Violet Welles"
+      person_id: "107733"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,10 +319,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -352,15 +390,19 @@ No pre-Broadway engagement recorded.
 | Performer | John McMartin |
 | Performer | Peg Murray |
 | Performer | Peter Fonda |
-| Pfc. Rooney | Gene Roche |
 | Pfc. Rooney | Gene Roch |
+| Private First Class Rooney | Gene Roche |
 | Pvt. Robert Oglethorpe | Peter Fonda |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Lieutenant Stanley Poole, Master Sergeant David Bell, Master Sergeant Angelo Bucci, Master Sergeant J.J. LaRue, Colonel Egan, Master Sergeant Lucious Snow | Frank Hamilton | Understudy/Swing |
+| Master Sergeant Florence Denzil, Mrs. Bucci | Carol Gustafson | Understudy/Swing |
+| Private First Class Rooney, Private Robert Oglethorpe, Captain Mal Malcolm, Master Sergeant Jerry Wheeler | James Caan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -378,6 +420,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Terry Fay |
 | Director | Jerome Chodorov |
 
 ## Design
@@ -404,7 +447,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Chodorov | Robert L Livingston |
+| Assistant to Mr. Oenslager | Klaus Holm |
+| Company Manager | Robert Kamlot |
 | General Press Representative | Arthur Cantor |
+| Press Assistant | Violet Welles |
+| Press Representative | Gertrude Kirschner, Tony Geiss |
 | Production Stage Manager | Charles Atkin |
 | Stage Manager | Frank Hamilton |
 
@@ -442,14 +490,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

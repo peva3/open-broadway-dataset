@@ -529,15 +529,15 @@ people:
       name: "Theodore Saidenberg"
       person_id: "104191"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Glenn Osser"
       person_id: "40986"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Norman Leyden"
       person_id: "pbp-normanleyden"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -809,8 +809,8 @@ No guest appearances recorded.
 | Composer | Robert Waldman |
 | Lyricist | Alfred Uhry |
 | Music Orchestrations | Glenn Osser, Jonathan Tunick, Norman Leyden |
-| Music orchestrated by | Glenn Osser, Jonathan Tunick, Norman Leyden |
 | Musical Director | Theodore Saidenberg |
+| Orchestrator | Glenn Osser, Jonathan Tunick, Norman Leyden |
 | Vocal Arrangements | Theodore Saidenberg |
 | Vocal arrangements by | Theodore Saidenberg |
 | composer | Robert Waldman |

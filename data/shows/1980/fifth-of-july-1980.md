@@ -194,6 +194,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Kenneth Talley, Jr., Jed Jenkins, John Landis"
+      performer: "Phillip Clark"
+      person_id: "89904"
+      covers: null
+      start: null
+      end: null
+    - character: "Jed Jenkins, Weston Hurley"
+      performer: "Tom McBride"
+      person_id: "ibdbp-tommcbride"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,9 +353,27 @@ people:
     - role: "Advertising"
       name: "Great Scott Advertising"
       person_id: "41864"
+    - role: "Assistant to Mr. Mason"
+      name: "Bruce McCarty"
+      person_id: "13215"
+    - role: "Production Assistant"
+      name: "Liz Rothberg"
+      person_id: "68143"
     - role: "Press Representative"
       name: "Francine L Trevens"
       person_id: "34945"
+    - role: "Assistant to Mr. Beatty"
+      name: "Ron Placzek"
+      person_id: "95674"
+    - role: "Assistant to Mr. Parichy"
+      name: "Stephen Ross"
+      person_id: "101390"
+    - role: "Assistant to Ms. Crow"
+      name: "JuliAnne De Chaine"
+      person_id: "60899"
+    - role: "Assistant to Mr. London"
+      name: "Rick Santiago"
+      person_id: "93354"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -673,8 +703,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Gwen Landis; June Talley | Tanya Berezin | Understudy/Swing |
+| Jed Jenkins, Weston Hurley | Tom McBride | Understudy/Swing |
 | Jed Jenkins; Kenneth Talley, Jr. | Timothy Shelton | Understudy/Swing |
 | John Landis; Weston Hurley | Lindsey Ginter | Understudy/Swing |
+| Kenneth Talley, Jr., Jed Jenkins, John Landis | Phillip Clark | Understudy/Swing |
 | Sally Friedman | Edith Larkin | Understudy/Swing |
 | Shirley Talley | Jane Fleiss | Understudy/Swing |
 
@@ -735,11 +767,17 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Jody Boese |
+| Assistant to Mr. Beatty | Ron Placzek |
+| Assistant to Mr. London | Rick Santiago |
+| Assistant to Mr. Mason | Bruce McCarty |
+| Assistant to Mr. Parichy | Stephen Ross |
+| Assistant to Ms. Crow | JuliAnne De Chaine |
 | Company Manager | Thomas Shovestull |
 | General Manager | Belbrook Management |
 | General Press Representative | Barbara Glenn, Max Eisen |
 | Press Associate | Lenny Traube |
 | Press Representative | Francine L Trevens |
+| Production Assistant | Liz Rothberg |
 | Production Stage Manager | Fred Reinglas |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Jody Boese |

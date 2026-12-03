@@ -270,6 +270,10 @@ people:
       name: "Theoni V Aldredge"
       person_id: "104224"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
       role: "Associate designer to Mr. Mielziner"
       name: "John Harvey"
       person_id: "57667"
@@ -338,6 +342,12 @@ people:
     - role: "Press Representative"
       name: "Anne Woll"
       person_id: "5946"
+    - role: "Assistant to Miss Aldredge"
+      name: "Gordon Micunis"
+      person_id: "41321"
+    - role: "Assistant to Miss Aldredge"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,6 +580,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Richard Casler |
+| Assistant Scenic Design by | Richard Casler |
 | Associate Scenic Design | John Harvey |
 | Associate designer to Mr. Mielziner | John Harvey |
 | Costume Design | Theoni V Aldredge |
@@ -594,6 +605,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Steve Karmen |
+| Assistant to Miss Aldredge | Domingo Rodriguez, Gordon Micunis |
 | Casting | Susan Slade |
 | Company Manager | Jesse Long |
 | General Manager | Peter Davis |

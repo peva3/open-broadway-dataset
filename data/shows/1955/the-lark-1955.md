@@ -408,6 +408,14 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -725,7 +733,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Frank Spencer |
+| Assistant Costume Design by | Frank Spencer |
 | Assistant Scenic Design | John Harvey |
+| Assistant Scenic Design by | John Harvey |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Lighting Design | Jo Mielziner |

@@ -348,6 +348,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Leroy"
+      performer: "Obba Babatundé"
+      person_id: "85641"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -404,7 +410,7 @@ people:
       name: "Ellen Fitzhugh"
       person_id: "29926"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
     - department: "music"
@@ -453,6 +459,10 @@ people:
       person_id: "66879"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Larry Vickers"
+      person_id: "64817"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Larry Vickers"
       person_id: "64817"
     - department: "design"
@@ -1003,6 +1013,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gus; Harry; Solly | Oscar Stokes | Understudy/Swing |
 | Leroy | Jackie Jay Patterson | Understudy/Swing |
 | Leroy | Jackie Patterson | Understudy/Swing |
+| Leroy | Obba Babatundé | Understudy/Swing |
 | Maybelle | Ruth Brisbane | Understudy/Swing |
 | Mechanical Man | Dwight Baxter | Understudy/Swing |
 | Mrs. Faye | Carol Woods | Understudy/Swing |
@@ -1030,8 +1041,8 @@ No guest appearances recorded.
 | Dance music for "New Man" arranged by | Gordon Harrell |
 | Lyricist | Ellen Fitzhugh |
 | Music Orchestrations | Bill Byers |
-| Music orchestrated by | Bill Byers |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Bill Byers |
 | assistant conductor | Tom Fay |
 | composer | Larry Grossman |
 | lyricist | Ellen Fitzhugh |
@@ -1042,6 +1053,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Larry Vickers |
 | Assistant Choreographer | Larry Vickers |
 | Choreographer | Lester Wilson |
 | Director | Harold Prince |

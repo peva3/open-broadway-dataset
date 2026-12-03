@@ -599,7 +599,7 @@ people:
       person_id: "pbp-veronicalee"
     - role: "Vocal Coach"
       name: "Barbara Maier Gustern"
-      person_id: "pbp-barbaramaiergustern"
+      person_id: "ibdbp-barbaramaiergustern"
     - role: "General Manager"
       name: "RCI Theatricals"
       person_id: "90812"

@@ -835,6 +835,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marchesa Vera Di Livio"
+      performer: "Fannie Brice"
+      person_id: "ibdbp-fanniebrice"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1138,6 +1145,7 @@ No pre-Broadway engagement recorded.
 | Lucetta; Ensemble | Louise Brooks |
 | Luigi | Giovanni Guerreri |
 | Marchesa Vera Di Livio | Fanny Brice |
+| Marchesa Vera Di Livio | Fannie Brice |
 | Marco | Sidney Schlesser |
 | Marco; Ensemble | Sidney Schlesser |
 | Marquis Filippo Di Livio | Charles Howard |

@@ -446,6 +446,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerry Crews"
       person_id: "54909"
+    - role: "Assistant to Mr. Donehue"
+      name: "Robert Livingston"
+      person_id: "94432"
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -821,6 +824,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jerry Crews |
+| Assistant to Mr. Donehue | Robert Livingston |
 | Company Manager | Jesse Long |
 | General Manager | Peter Davis |
 | General Press Representative | Nat Dorfman |

@@ -199,7 +199,7 @@ people:
       person_id: "74580"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Wig Designer"
@@ -973,7 +973,7 @@ No music credits recorded.
 | Golda Meir Makeup | John Caglione Jr. |
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Scenic Designer | Anna Louizos |
 | Sound Design | Mark Bennett |
 | Sound Designer | Mark Bennett |

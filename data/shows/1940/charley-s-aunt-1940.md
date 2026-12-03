@@ -212,6 +212,12 @@ people:
     - role: "Associate Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Logan"
+      name: "Anna Erskine"
+      person_id: "5542"
+    - role: "Assistant to Mr. Koenig"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,7 +373,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Richard Cowdery |
-| Assistant to Mr. Logan | Anna Crouse |
+| Assistant to Mr. Koenig | Mary Percy Schenck |
+| Assistant to Mr. Logan | Anna Crouse, Anna Erskine |
 | Associate Press Representative | Frank Goodman |
 | Business Manager | Milton Baron |
 | Press Representative | Charles Washburn |

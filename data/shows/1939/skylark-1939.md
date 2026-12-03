@@ -112,6 +112,10 @@ people:
       role: "Writer"
       name: "Samson Raphelson"
       person_id: "98292"
+    - department: "writing"
+      role: "Writer"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "direction"
       role: "director (staging)"
       name: "Samson Raphelson"
@@ -120,12 +124,20 @@ people:
       role: "Staging"
       name: "Samson Raphelson"
       person_id: "98292"
+    - department: "direction"
+      role: "Director"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -163,6 +175,9 @@ people:
     - role: "Press Representative"
       name: "Emmanuel Eisenberg"
       person_id: "30933"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Samson Raphaelson |
 | Staging | Samson Raphelson |
 | director (staging) | Samson Raphelson |
 
@@ -288,6 +304,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -301,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Isaac Benesch |
 | Company Manager | Edward G Cooke |
 | General Manager | Richard E French |
 | Press Representative | Emmanuel Eisenberg |
@@ -353,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/skylark-13105): opening-night credits, orchestra and understudies.

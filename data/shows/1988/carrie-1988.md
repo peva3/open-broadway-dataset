@@ -486,10 +486,6 @@ people:
       role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Gregory Dlugos"
-      person_id: "41960"
     - department: "writing"
       role: "bookwriter"
       name: "Lawrence D Cohen"
@@ -681,9 +677,6 @@ people:
     - role: "General Press Representative"
       name: "PMK Public Relations"
       person_id: "86526"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Keyboards"
       performer: "Gregory J Dlugos"
@@ -985,7 +978,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Gregory Dlugos, Gregory J Dlugos |
+| Associate Conductor | Gregory J Dlugos |
 | Composer | Michael Gore |
 | Lyricist | Dean Pitchford |
 | Musical Director | Paul Schwartz |
@@ -1037,7 +1030,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
 | Assistant to Miss Allen | Bronwyn Thomas |
 | Assistant to Mr. Koltai | Mark Bailey |

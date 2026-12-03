@@ -539,9 +539,24 @@ people:
     - role: "Brooks Atkinson General Manager"
       name: "Elizabeth I McCann"
       person_id: "29619"
+    - role: "Production Assistant"
+      name: "Robyn Watson"
+      person_id: "95221"
+    - role: "Production Assistant"
+      name: "Richard Pinter"
+      person_id: "ibdbp-richardpinter"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Wagner"
+      name: "Robert Yodice"
+      person_id: "95025"
+    - role: "Assistant to Mr. Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - role: "Assistant to Mr. Barcelo"
+      name: "Frank Marino"
+      person_id: "35723"
   orchestra:
     - instrument: "assistant to mr. o'horgan"
       performer: "Harvey Milk"
@@ -917,10 +932,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Victor Lipari |
+| Assistant to Mr. Barcelo | Frank Marino |
+| Assistant to Mr. Fisher | Marc B Weiss |
+| Assistant to Mr. Wagner | Robert Yodice |
 | Brooks Atkinson General Manager | Elizabeth I McCann |
 | First Assistant Stage Manager | Frank Marino |
 | General Manager | James Walsh |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Production Assistant | Richard Pinter, Robyn Watson |
 | Production Manager | Richard Scanga |
 | Production Stage Manager | Galen McKinley, James Bernardi, Nicholas Russiyan |
 | Stage Manager | Marker Bloomst |

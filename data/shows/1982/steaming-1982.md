@@ -79,7 +79,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nancy, Jane, Dawn"
+      performer: "Mary Copple"
+      person_id: "ibdbp-marycopple"
+      covers: null
+      start: null
+      end: null
+    - character: "Violet, Mrs. Meadow"
+      performer: "Mary Diveny"
+      person_id: "75704"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill"
+      performer: "Scott Glenn"
+      person_id: "98979"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie"
+      performer: "Linda Thorson"
+      person_id: "67831"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -89,6 +113,10 @@ people:
       person_id: "92801"
     - department: "music"
       role: "Incidental Music"
+      name: "Richard Hartley"
+      person_id: "92801"
+    - department: "music"
+      role: "Incidental music by"
       name: "Richard Hartley"
       person_id: "92801"
     - department: "writing"
@@ -107,6 +135,10 @@ people:
       role: "Director"
       name: "Roger Smith"
       person_id: "95463"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Mary Colquhoun"
+      person_id: "75677"
     - department: "design"
       role: "sound designer"
       name: "David Rapkin"
@@ -139,6 +171,22 @@ people:
       role: "Sound Design"
       name: "David Rapkin"
       person_id: "22182"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Rapkin"
+      person_id: "22182"
   producers:
     - role: "producer"
       name: "Gene Wolsk"
@@ -161,6 +209,9 @@ people:
     - role: "Producer"
       name: "Carol Cogan"
       person_id: "pbp-carolcogan"
+    - role: "Producer"
+      name: "Gene Wolsk"
+      person_id: "38058"
   crew:
     - role: "dialect coach"
       name: "Elizabeth Smith"
@@ -225,6 +276,12 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+    - role: "Production Associate"
+      name: "Vivian Dreifuss"
+      person_id: "108141"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -321,10 +378,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -395,7 +450,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bill | Scott Glenn | Understudy/Swing |
+| Josie | Linda Thorson | Understudy/Swing |
+| Nancy, Jane, Dawn | Mary Copple | Understudy/Swing |
+| Violet, Mrs. Meadow | Mary Diveny | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -410,12 +470,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Hartley |
+| Incidental music by | Richard Hartley |
 | composer (incidental music) | Richard Hartley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Mary Colquhoun |
 | Director | Roger Smith |
 | director | Roger Smith |
 
@@ -424,9 +486,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | David Rapkin |
+| Sound Designer | David Rapkin |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Pat Collins |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -436,7 +502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carol Cogan, Eugene V Wolsk, Robert S Fishko, Ronald S Lee, Sheila Tronn Cooper |
+| Producer | Carol Cogan, Eugene V Wolsk, Gene Wolsk, Robert S Fishko, Ronald S Lee, Sheila Tronn Cooper |
 | producer | Gene Wolsk |
 | producer (by arrangement with) | John Wallbank |
 
@@ -451,7 +517,8 @@ No guest appearances recorded.
 | General Manager | Robert S Fishko |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz |
-| Production Stage Manager | Steven Zweigbaum |
+| Production Associate | Vivian Dreifuss |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Scott Glenn |
 | advertising | Jon Wilner |
 | casting | Mary Colquhoun |
@@ -511,18 +578,18 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Steaming (play)](https://en.wikipedia.org/wiki/Steaming_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/steaming-4196): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

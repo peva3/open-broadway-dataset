@@ -773,6 +773,18 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Todd"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "Assistant to Mr. Cole"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
+    - role: "Assistant to Mr. Bay"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+    - role: "Assistant to Mr. Livingston"
+      name: "Grace Houston"
+      person_id: "41564"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1149,6 +1161,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | William Torpey |
+| Assistant to Mr. Bay | Albert A Ostrander |
+| Assistant to Mr. Cole | Lauretta Jefferson |
+| Assistant to Mr. Livingston | Grace Houston |
+| Assistant to Mr. Todd | Harry Bloomfield |
 | Company Manager | Louis Epstein |
 | General Press Representative | Bill Doll |
 | General Stage Manager | Sammy Lambert |

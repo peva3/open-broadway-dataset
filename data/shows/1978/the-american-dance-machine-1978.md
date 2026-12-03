@@ -472,8 +472,8 @@ people:
       person_id: "ibdbp-jamiejamieson"
     - department: "direction"
       role: "Choreographic reconstruction by"
-      name: "Ken Urmstrom"
-      person_id: "pbp-kenurmstrom"
+      name: "Ken Urmston"
+      person_id: "63242"
     - department: "direction"
       role: "Choreographic reconstruction by"
       name: "Helen Gallagher"
@@ -576,6 +576,9 @@ people:
     - role: "Production Stage Manager"
       name: "Bob Tucker"
       person_id: "12169"
+    - role: "Dance Captain"
+      name: "Nancy Chismar"
+      person_id: "83443"
   orchestra:
     - instrument: "drums"
       performer: "Bernard Karl"
@@ -612,6 +615,14 @@ people:
     - instrument: "Piano"
       performer: "James Stenborg"
       person_id: "52177"
+      chair: null
+    - instrument: "Piano"
+      performer: "Patrick Holland"
+      person_id: "87199"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bernie Karl"
+      person_id: "ibdbp-berniekarl"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -812,7 +823,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Director | David Baker |
 | Choreographic reconstruction | Buzz Miller, Eleonore Treiber, Eric Paynter, Evelyn Taylor, Gemze de Lappe, Gene Gavin, Helen Gallagher, James Jamieson, Karin Baker, Ken Urmstrom, Marianne Selbert, Patti Mariano, Richard Korthaze, Ron Bostick, Swen Swenson, Tom Panko, Vito Durante |
-| Choreographic reconstruction by | Buzz Miller, Dick Korthaze, Eleonore Treiber, Eric Paynter, Evelyn Taylor, Gemze de Lappe, Gene Gavin, Helen Gallagher, Jamie Jamieson, Karin Baker, Ken Urmstrom, Marianne Selbert, Patti Mariano, Ron Bostick, Swen Swenson, Tom Panko, Vito Durante |
+| Choreographic reconstruction by | Buzz Miller, Dick Korthaze, Eleonore Treiber, Eric Paynter, Evelyn Taylor, Gemze de Lappe, Gene Gavin, Helen Gallagher, Jamie Jamieson, Karin Baker, Ken Urmston, Marianne Selbert, Patti Mariano, Ron Bostick, Swen Swenson, Tom Panko, Vito Durante |
 | Featured Choreography from "Cabaret" | Ron Field |
 | Featured Choreography from "George M!" | Joe Layton |
 | Featured Choreography from "Little Me" | Bob Fosse |
@@ -865,7 +876,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Dance Captain | Nancy Louise Chismar |
+| Dance Captain | Nancy Chismar, Nancy Louise Chismar |
 | General Manager | James Walsh |
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Bob Tucker, Murray Gitlin, Robert Tucker |
@@ -881,9 +892,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Jack Messing |
-| Drums | Bernard Karl |
+| Drums | Bernard Karl, Bernie Karl |
 | Guitar and banjo | Lou Volpe |
-| Piano | David Krane, James Stenborg |
+| Piano | David Krane, James Stenborg, Patrick Holland |
 | bass | Jack Messing |
 | drums | Bernard Karl |
 | guitar and banjo | Lou Volpe |

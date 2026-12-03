@@ -204,7 +204,7 @@ people:
       name: "AE Hotchner"
       person_id: "393"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Doug Katsaros"
       person_id: "25589"
     - department: "music"
@@ -405,9 +405,6 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra:
     - instrument: "Keyboards"
       performer: "David Pogue"
@@ -652,8 +649,8 @@ No guest appearances recorded.
 | Conductor | David Pogue |
 | Lyricist | AE Hotchner, Cy Coleman |
 | Music Orchestrations | Doug Katsaros |
-| Music orchestrated by | Doug Katsaros |
 | Musical Director | David Pogue |
+| Orchestrator | Doug Katsaros |
 | Vocal Arrangements | Cy Coleman, David Pogue |
 | Vocal arrangements by | Cy Coleman, David Pogue |
 | assistant conductor | Donald Sosin |
@@ -708,7 +705,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Victor Lukas |
 | Casting | Deborah Aquila, Don Pemrick |
 | Company Manager | Paul B Berkowsky |

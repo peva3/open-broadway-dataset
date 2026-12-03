@@ -239,9 +239,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Assistant"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Production Assistant to Mr. Miller"
+      name: "Eda Zahl"
+      person_id: "26675"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -469,6 +475,8 @@ No music credits recorded.
 | General Manager | Oscar E Olesen |
 | General Press Representative | James D Proctor |
 | Press Representative | David Roggensack |
+| Production Assistant | Doris Blum |
+| Production Assistant to Mr. Miller | Eda Zahl |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Howard Fischer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

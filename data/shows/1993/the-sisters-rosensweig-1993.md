@@ -234,6 +234,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gorgeous Teitelbaum"
+      performer: "Priscilla Lopez"
+      person_id: "90430"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Valiunus"
+      performer: "John Michael Gilbert"
+      person_id: "58156"
+      covers: null
+      start: null
+      end: null
+    - character: "Pfeni Rosensweig, Sara Goode"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Sara Goode, Pfeni Rosensweig"
+      performer: "Patricia Hodges"
+      person_id: "87010"
+      covers: null
+      start: null
+      end: null
+    - character: "Tess Goode"
+      performer: "Sarah Paulson"
+      person_id: "98783"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey Duncan"
+      performer: "Barton Tinapp"
+      person_id: "8646"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1162,11 +1198,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Geoffrey Duncan | Stephen Stout | Understudy/Swing |
+| Geoffrey Duncan | Barton Tinapp | Understudy/Swing |
+| Gorgeous Teitelbaum | Priscilla Lopez | Understudy/Swing |
 | Gorgeous Teitelbaum; Sara Goode | Lucy Martin | Understudy/Swing |
 | Mervyn Kant; Nicholas Pym | Stan Lachow | Understudy/Swing |
+| Pfeni Rosensweig, Sara Goode | Jennifer Harmon | Understudy/Swing |
 | Pfeni Rosensweig; Sara Goode | Robin Moseley | Understudy/Swing |
+| Sara Goode, Pfeni Rosensweig | Patricia Hodges | Understudy/Swing |
 | Tess Goode | Chiara Peacock | Understudy/Swing |
+| Tess Goode | Sarah Paulson | Understudy/Swing |
 | Tess Goode | Nile Lanning | Understudy/Swing |
+| Tom Valiunus | John Michael Gilbert | Understudy/Swing |
 | Tom Valiunus | Jonathan Friedman | Understudy/Swing |
 
 ## Cast Replacements

@@ -307,12 +307,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Sound Consultant"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production Photographer"
+      name: "Martha Swope and Associates"
+      person_id: "pbp-marthaswopeandassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,13 +605,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Sammy Ledbetter |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Richard Berg |
 | General Manager | Richard Berg, Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Jim Baldassare, Sandra Manley |
+| Production Photographer | Martha Swope and Associates |
 | Production Stage Manager | Martin Gold |
+| Sound Consultant | Brian Lynch |
 | Stage Manager | John Vivian |
 | Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -278,7 +278,7 @@ people:
       name: "Peter Udell"
       person_id: "89451"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -457,9 +457,6 @@ people:
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
-    - role: "Advertising"
-      name: "Matthew Serino & Associates"
-      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -642,8 +639,8 @@ No guest appearances recorded.
 | Composer | Gary Geld |
 | Lyricist | Peter Udell |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | William Cox |
+| Orchestrator | Don Walker |
 | composer | Gary Geld |
 | orchestrator | Don Walker |
 
@@ -686,7 +683,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
+| Advertising | Matthew Serino &amp; Associates |
 | Assistant Stage Manager | Paul Myrvold |
 | Casting | Lynda Watson |
 | Company Manager | Charles Willard |

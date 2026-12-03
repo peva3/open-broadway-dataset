@@ -186,7 +186,7 @@ people:
       name: "John Driver"
       person_id: "57315"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Brandzel"
       person_id: "93792"
     - department: "music"
@@ -327,6 +327,9 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Dance Captain"
+      name: "Richard Loreto"
+      person_id: "92930"
   orchestra:
     - instrument: "Woodwinds, Percussion"
       performer: "Robert Brandzel"
@@ -465,8 +468,8 @@ No guest appearances recorded.
 | Conductor | Robert Brandzel |
 | Lyricist | John Driver |
 | Music Orchestrations | Robert Brandzel |
-| Music orchestrated by | Robert Brandzel |
 | Musical Director | Robert Brandzel |
+| Orchestrator | Robert Brandzel |
 | Vocal Arrangements | Robert Brandzel |
 | Vocal arrangements by | Robert Brandzel |
 | bookwriter/composer/lyricist | John Driver |
@@ -512,6 +515,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Mike Mones |
 | Assistant Stage Manager | Nate Barnett |
+| Dance Captain | Richard Loreto |
 | General Manager | David Wyler |
 | General Press Representative | Shirley Herz |
 | Press Representative | Shirley Herz |

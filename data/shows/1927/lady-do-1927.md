@@ -548,10 +548,34 @@ people:
       role: "Orchestration"
       name: "Frank E Barry"
       person_id: "35409"
+    - department: "music"
+      role: "Composer"
+      name: "Abel Baer"
+      person_id: "579"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sam M. Lewis"
+      person_id: "ibdbp-sammlewis"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph Young"
+      person_id: "60120"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank E Barry"
+      person_id: "35409"
     - department: "writing"
       role: "bookwriter"
       name: "Jack McClellan"
       person_id: "50478"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack McClellan"
+      person_id: "50478"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Albert Cowles"
+      person_id: "2054"
     - department: "direction"
       role: "director (stage director)"
       name: "P A Leonard"
@@ -601,13 +625,21 @@ people:
       name: "Ellis Porter"
       person_id: "30109"
     - department: "design"
+      role: "Costume Designer"
+      name: "Karyl Norman"
+      person_id: "61961"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ellis Porter"
+      person_id: "30109"
+    - department: "design"
       role: "Scenic Designer"
       name: "Louis Kennel"
       person_id: "69152"
     - department: "design"
-      role: "Costume Designer"
-      name: "Karyl Norman"
-      person_id: "61961"
+      role: "Scenic Designer"
+      name: "Gus Wimazal"
+      person_id: "42233"
   producers:
     - role: "producer"
       name: "Frank L Teller"
@@ -801,8 +833,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Abel Baer |
+| Lyricist | Joseph Young, Sam M. Lewis |
 | Musical Director | Louis Gress |
 | Orchestration | Frank E Barry |
+| Orchestrator | Frank E Barry |
 | composer | Abel Baer |
 | lyricist | Joseph Young |
 | musical director | Louis Gress |
@@ -824,9 +859,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ellis Porter, Karyl Norman |
-| Costume Designer | Karyl Norman |
+| Costume Designer | Ellis Porter, Karyl Norman |
 | Scenic Design | Gus Wimazal, Louis Kennel |
-| Scenic Designer | Louis Kennel |
+| Scenic Designer | Gus Wimazal, Louis Kennel |
 | costume designer | Ellis Porter |
 | scenic designer | Gus Wimazal |
 
@@ -891,3 +926,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lady-do-10282): opening-night credits, orchestra and understudies.

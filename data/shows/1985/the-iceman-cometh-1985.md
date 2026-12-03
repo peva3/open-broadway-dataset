@@ -301,6 +301,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -319,7 +331,7 @@ people:
       person_id: "51839"
     - role: "Producer"
       name: "Stephen Graham"
-      person_id: "pbp-stephengraham"
+      person_id: "ibdbp-stephengraham"
     - role: "Original Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -384,6 +396,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates, Inc."
+      person_id: "ibdbp-jeremiahjharrisassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -676,8 +694,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas R Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas R Skelton |
 
@@ -696,12 +717,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Fran Kumin, Meg Simon |
-| General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
 | General Press Representative | David Powers |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Peter T Kulok |
@@ -777,6 +798,7 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-iceman-cometh-4379): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

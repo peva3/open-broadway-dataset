@@ -142,9 +142,6 @@ people:
     - role: "Producer"
       name: "Bob Sokoler"
       person_id: "12153"
-    - role: "Associate Producer"
-      name: "Richard Randall"
-      person_id: "93070"
   crew:
     - role: "company manager"
       name: "George Ross"
@@ -332,7 +329,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Richard Randall |
 | Producer | Bob Sokoler, Jay Garon |
 | associate producer | Richard Randall |
 | producer | Bob Sokoler |

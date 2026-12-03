@@ -397,6 +397,15 @@ people:
     - role: "Press Representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "Assistant to Mr. Bay"
+      name: "Robert Guerra"
+      person_id: "94180"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - role: "Assistant to Mr. Adler"
+      name: "Steve Atha"
+      person_id: "101472"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -580,6 +589,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Zipprodt | Patricia Quinn Stuart |
+| Assistant to Mr. Adler | Steve Atha |
+| Assistant to Mr. Bay | Robert Guerra |
 | Company Manager | Morry Efron |
 | Dialect Coach | Marguerite Lamkin |
 | General Manager | C Edwin Knill |

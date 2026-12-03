@@ -158,12 +158,20 @@ people:
       role: "Choreography"
       name: "Katherine Dunham"
       person_id: "62242"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Katherine Dunham"
+      person_id: "62242"
     - department: "design"
       role: "costume designer"
       name: "John Pratt"
       person_id: "58360"
     - department: "design"
       role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Pratt"
       person_id: "58360"
   producers:
@@ -325,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Katherine Dunham |
 | Choreography | Katherine Dunham |
 | Director | Katherine Dunham |
 | choreographer | Katherine Dunham |
@@ -334,6 +343,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Pratt |
+| Costume Designer | John Pratt |
 | costume designer | John Pratt |
 
 ## Producing and Management
@@ -394,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tropical-revue-1335): opening-night credits, orchestra and understudies.

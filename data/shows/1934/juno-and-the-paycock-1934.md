@@ -135,6 +135,9 @@ people:
     - role: "Producer"
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
+    - role: "Producer"
+      name: "The Abbey Theatre Irish Players"
+      person_id: "ibdbp-theabbeytheatreirishplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -273,7 +276,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| Producer | The Abbey Theatre of Dublin |
+| Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
 | presenter | Elbert A Wickes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -326,3 +329,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Juno and the Paycock](https://en.wikipedia.org/wiki/Juno_and_the_Paycock) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/juno-and-the-paycock-9379): opening-night credits, orchestra and understudies.

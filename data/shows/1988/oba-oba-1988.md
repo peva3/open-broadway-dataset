@@ -447,6 +447,14 @@ people:
       role: "Assistant Choreographer"
       name: "Luis Bocanha"
       person_id: "70120"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Soraya Bastos"
+      person_id: "100640"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Luis Bocanha"
+      person_id: "70120"
     - department: "design"
       role: "sound designer"
       name: "Peter Fitzgerald"
@@ -470,9 +478,6 @@ people:
       name: "Franco Fontana"
       person_id: "35132"
     - role: "Co-Producer"
-      name: "Dino Cuzzoni"
-      person_id: "23608"
-    - role: "Producer"
       name: "Dino Cuzzoni"
       person_id: "23608"
   crew:
@@ -712,6 +717,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Luis Bocanha, Soraya Bastos |
 | Assistant Choreographer | Luis Bocanha, Soraya Bastos |
 | Choreographer | Roberto Abrahão |
 | assistant choreographer | Luis Bocanha |
@@ -730,7 +736,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Dino Cuzzoni |
-| Producer | Dino Cuzzoni, Franco Fontana |
+| Producer | Franco Fontana |
 | producer | Franco Fontana |
 | producer (co-producer) | Dino Cuzzoni |
 

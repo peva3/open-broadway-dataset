@@ -818,6 +818,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Annie"
+      performer: "Sarah Jessica Parker"
+      person_id: "98746"
+      covers: null
+      start: null
+      end: null
     - character: "Miss Hannigan"
       performer: "Lola Powers"
       person_id: "pbp-lolapowers"
@@ -960,7 +966,7 @@ people:
       name: "Martin Charnin"
       person_id: "75230"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -1187,9 +1193,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Steven H David"
       person_id: "101655"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Music Preparation"
+      name: "Thomas P Brown"
+      person_id: "104686"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1897,6 +1903,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Annie | Alyson Kirk | Understudy/Swing |
 | Annie | Kristen Vigard | Understudy/Swing |
+| Annie | Sarah Jessica Parker | Understudy/Swing |
 | Annie | Becky Snyder | Understudy/Swing |
 | Annie | Tiffany Blake | Understudy/Swing |
 | Bert Healy | Richard Walker | Understudy/Swing |
@@ -1980,8 +1987,8 @@ No guest appearances recorded.
 | Composer | Charles Strouse |
 | Lyricist | Martin Charnin |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Arnold Gross, Peter Howard |
+| Orchestrator | Philip J Lang |
 | assistant conductor | Arthur Wagner |
 | composer | Charles Strouse |
 | dance music arranger | Peter Howard |
@@ -2039,9 +2046,9 @@ No guest appearances recorded.
 | Casting | Peter Cereghetti |
 | Company Manager | Douglas C Baker, Drew Murphy |
 | Dance Captain | Don Bonnell, Mary Jane Houdina |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | David Powers |
-| Music Preparation | Thomas Brown |
+| Music Preparation | Thomas Brown, Thomas P Brown |
 | Production Photographer | Martha Swope |
 | Production Stage Manager | Janet Beroza |
 | Production Supervisor | Jerry Adler |

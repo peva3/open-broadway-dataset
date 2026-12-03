@@ -305,6 +305,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Production Associate"
+      name: "Alan Heyman"
+      person_id: "1840"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -493,6 +496,7 @@ No music credits recorded.
 | General Manager | Norman Maibaum |
 | General Press Representative | Merle Debuskey, Seymour Krawitz |
 | Press Representative | Ted Goldsmith |
+| Production Associate | Alan Heyman |
 | Production Stage Manager | Stephen Gardner |
 | Stage Manager | David Geist, Kenneth Geist |
 | casting | Shirley Rich |

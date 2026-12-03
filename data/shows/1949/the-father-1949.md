@@ -143,8 +143,8 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Designer"
-      name: "Eleanore Goldsmith"
-      person_id: "29222"
+      name: "Eleanor Goldsmith"
+      person_id: "29056"
     - department: "design"
       role: "Lighting Designer"
       name: "Donald Oenslager"
@@ -202,6 +202,9 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Frederick Stover"
+      person_id: "37059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,7 +386,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
-| Costume Designer | Eleanore Goldsmith |
+| Costume Designer | Eleanor Goldsmith |
 | Lighting Design | Donald Oenslager |
 | Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
@@ -404,6 +407,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Snyder |
+| Assistant to Mr. Oenslager | Frederick Stover |
 | General Manager | Paul Vroom |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Harvey B Sabinson |

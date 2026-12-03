@@ -114,9 +114,6 @@ people:
     - role: "Producer"
       name: "Jeff Britton"
       person_id: "54147"
-    - role: "Associate Producer"
-      name: "Sidney Annis"
-      person_id: "100057"
   crew:
     - role: "Production Stage Manager"
       name: "Gail Hubbard"
@@ -263,7 +260,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Sidney Annis |
 | Producer | Jeff Britton |
 | producer | Jeff Britton |
 

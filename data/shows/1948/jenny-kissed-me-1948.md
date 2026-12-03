@@ -195,8 +195,8 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Costume Designer"
-      name: "Eleanore Goldsmith"
-      person_id: "29222"
+      name: "Eleanor Goldsmith"
+      person_id: "29056"
   producers:
     - role: "producer (in association with)"
       name: "Clarence M Shapiro"
@@ -365,7 +365,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eleanore Goldsmith |
-| Costume Designer | Eleanore Goldsmith |
+| Costume Designer | Eleanor Goldsmith |
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
 | costume designer | Eleanore Goldsmith |

@@ -564,7 +564,7 @@ people:
       person_id: "101633"
     - role: "LCT Associate General Manager"
       name: "Patrick Herold"
-      person_id: "pbp-patrickherold"
+      person_id: "ibdbp-patrickherold"
     - role: "Company Manager"
       name: "Florie Seery"
       person_id: "34349"

@@ -499,6 +499,9 @@ people:
     - role: "Press Representative"
       name: "Phil Stevenson"
       person_id: "89632"
+    - role: "Assistant Stage Manager"
+      name: "Amy London"
+      person_id: "ibdbp-amylondon"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -705,7 +708,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Amy Jane London |
+| Assistant Stage Manager | Amy Jane London, Amy London |
 | Business Manager | Victor Samrock |
 | Company Manager | William Schneider |
 | Press Representative | Phil Stevenson, William Fields |

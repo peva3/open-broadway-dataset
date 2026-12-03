@@ -413,6 +413,10 @@ people:
       role: "Incidental Music"
       name: "Lan Adomian"
       person_id: "64542"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lan Adomian"
+      person_id: "64542"
     - department: "writing"
       role: "playwright"
       name: "Henrik Ibsen"
@@ -441,6 +445,10 @@ people:
       role: "Choreographer"
       name: "Valerie Bettis"
       person_id: "106579"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -455,6 +463,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -635,6 +651,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lan Adomian |
+| Incidental music by | Lan Adomian |
 | composer (incidental music) | Lan Adomian |
 
 ## Direction and Choreography
@@ -642,6 +659,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Valerie Bettis |
+| Director | Lee Strasberg |
 | Staging | Lee Strasberg |
 | choreographer | Valerie Bettis |
 | director (staging) | Lee Strasberg |
@@ -651,7 +669,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Donald Oenslager |
 
@@ -722,3 +742,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peer Gynt](https://en.wikipedia.org/wiki/Peer_Gynt) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/peer-gynt-1908): opening-night credits, orchestra and understudies.

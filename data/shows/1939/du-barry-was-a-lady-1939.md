@@ -879,6 +879,14 @@ people:
       name: "Albert A Ostrander"
       person_id: "1992"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Albert A Ostrander"
       person_id: "1992"
@@ -935,6 +943,12 @@ people:
     - role: "General Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Assistant to Hugh Martin"
+      name: "Ralph Blanc"
+      person_id: "91007"
+    - role: "Assistant to Robert Alton"
+      name: "Charles Millang"
+      person_id: "16751"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1204,9 +1218,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Albert A Ostrander |
 | Lighting Designer | Albert A Ostrander |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | lighting designer | Albert A Ostrander |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -1222,6 +1238,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Torpey |
+| Assistant to Hugh Martin | Ralph Blanc |
+| Assistant to Robert Alton | Charles Millang |
 | Company Manager | John Leffler |
 | General Press Representative | Nat N Dorfman |
 | General Stage Manager | Sam Ledner |

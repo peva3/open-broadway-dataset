@@ -191,10 +191,6 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
-    - department: "design"
-      role: "Wheelchair courtesy of"
-      name: "Everest & Jennings, Inc."
-      person_id: "ibdbp-everestjenningsinc"
   producers:
     - role: "producer"
       name: "Edwin S Lowe"
@@ -251,6 +247,9 @@ people:
     - role: "Casting"
       name: "Fran Kumin"
       person_id: "pbp-frankumin"
+    - role: "Assistant to Mr. Smith"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,7 +380,6 @@ No music credits recorded.
 | Costume Designer | David Murin |
 | Lighting Designer | Ken Billington |
 | Scenic Designer | Oliver Smith |
-| Wheelchair courtesy of | Everest & Jennings, Inc. |
 | Wig Designer | Paul Huntley |
 | costume designer | David Murin |
 | lighting designer | Ken Billington |
@@ -401,6 +399,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
+| Assistant to Mr. Smith | Rosaria Sinisi |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | David Hedges |
 | General Manager | Victor Samrock |

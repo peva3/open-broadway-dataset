@@ -179,12 +179,20 @@ people:
       role: "bookwriter"
       name: "Lew Leslie"
       person_id: "66955"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lew Leslie"
+      person_id: "66955"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Leslie"
       person_id: "66955"
     - department: "direction"
       role: "Staging"
+      name: "Lew Leslie"
+      person_id: "66955"
+    - department: "direction"
+      role: "Director"
       name: "Lew Leslie"
       person_id: "66955"
   producers:
@@ -194,6 +202,9 @@ people:
     - role: "Producer"
       name: "Blackbird Productions, Inc."
       person_id: "pbp-blackbirdproductionsinc"
+    - role: "Producer"
+      name: "Blackbirds Productions, Inc."
+      person_id: "ibdbp-blackbirdsproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -325,6 +336,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lew Leslie |
 | Staging | Lew Leslie |
 | director (staging) | Lew Leslie |
 
@@ -336,7 +348,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Blackbird Productions, Inc. |
+| Producer | Blackbird Productions, Inc., Blackbirds Productions, Inc. |
 | producer | Inc. Blackbirds Productions |
 
 ## Stage Crew
@@ -386,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rhapsody-in-black-11364): opening-night credits, orchestra and understudies.

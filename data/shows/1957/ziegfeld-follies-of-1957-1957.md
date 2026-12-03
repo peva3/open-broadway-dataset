@@ -1062,6 +1062,14 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
@@ -1130,6 +1138,12 @@ people:
     - role: "Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Robert Randolph"
+      person_id: "94704"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1423,9 +1437,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Paul Morrison |
 | Lighting Designer | Paul Morrison |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -1439,6 +1455,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Hellinger |
+| Assistant to Mr. Du Bois | Robert Randolph, Waldo Angelo |
 | Assistant to Mr. Du Bois (costumes) | Waldo Angelo |
 | Assistant to Mr. Du Bois (scenery) | Robert Randolph |
 | Company Manager | Morry Efron |

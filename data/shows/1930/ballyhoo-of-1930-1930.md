@@ -681,10 +681,6 @@ people:
       name: "Charles LeMaire"
       person_id: "16631"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
-    - department: "design"
       role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
@@ -906,7 +902,6 @@ No guest appearances recorded.
 | Costume Design | Charles LeMaire |
 | Costume Designer | Charles LeMaire |
 | Scenic Design | Cirker &amp; Robbins |
-| Scenic Designer | Cirker  Robbins |
 | costume designer | Charles LeMaire |
 | scenic designer | Cirker  Robbins |
 

@@ -262,6 +262,13 @@ people:
       end: null
       note: null
     - character: "Ensemble"
+      performer: "Bjørn Johnson"
+      person_id: "ibdbp-bjørnjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
       performer: "Charles West"
       person_id: "pbp-charleswest"
       billing: null
@@ -373,11 +380,11 @@ people:
       name: "Koen Van+Dijk"
       person_id: "64091"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Tony Cox"
       person_id: "pbp-tonycox"
     - department: "writing"
@@ -483,7 +490,7 @@ people:
     - department: "design"
       role: "Associate Scenic Design"
       name: "Duke Durfee"
-      person_id: "pbp-dukedurfee"
+      person_id: "ibdbp-dukedurfee"
     - department: "design"
       role: "Associate Costume Design"
       name: "Marcia K McDonald"
@@ -513,7 +520,23 @@ people:
       name: "Rogier Van Rossum"
       person_id: "95473"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Associate Scenic Design by"
+      name: "Duke Durfee"
+      person_id: "ibdbp-dukedurfee"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Marcia K McDonald"
+      person_id: "72162"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Winnie Gallis"
       person_id: "112003"
     - department: "design"
@@ -606,6 +629,9 @@ people:
     - role: "General Manager"
       name: "Peter T. Kulok Enterprises, Inc."
       person_id: "ibdbp-petertkulokenterprisesinc"
+    - role: "Assistant Company Manager"
+      name: "Jolie Gabler"
+      person_id: "59002"
     - role: "Production Stage Manager"
       name: "Bob Borod"
       person_id: "11940"
@@ -615,12 +641,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ira Mont"
       person_id: "48368"
-    - role: "Press Representative"
-      name: "Frimark & Thibodeau Associates"
-      person_id: "ibdbp-frimarkthibodeauassociates"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss, CSA"
+      person_id: "ibdbp-barrymosscsa"
+    - role: "Fight Captain"
+      name: "Bjørn Johnson"
+      person_id: "ibdbp-bjørnjohnson"
   orchestra:
     - instrument: "cello"
       performer: "Alvin McCall"
@@ -765,6 +797,14 @@ people:
     - instrument: "Trombone"
       performer: "Richard Clark"
       person_id: "92599"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Donald McGeen"
+      person_id: "ibdbp-donaldmcgeen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rob Shaw"
+      person_id: "ibdbp-robshaw"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1062,6 +1102,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Lockyer |
 | Ensemble | Robin Skye |
 | Ensemble | Sam Scalamoni |
+| Ensemble | Bjørn Johnson |
 | Ensemble | Charles West |
 | Le Bret | Paul Schoeffler |
 | Montfleury | Mark Agnes |
@@ -1106,8 +1147,8 @@ No guest appearances recorded.
 | Conductor | Constantine Kitsopoulos |
 | Lyricist | Koen Van+Dijk |
 | Music Orchestrations | Don Sebesky, Tony Cox |
-| Music orchestrated by | Don Sebesky, Tony Cox |
 | Musical Director | Constantine Kitsopoulos |
+| Orchestrator | Don Sebesky, Tony Cox |
 | bookwriter/lyricist | Koen Van+Dijk |
 | composer | Ad Van+Dijk |
 | conductor | Constantine Kitsopoulos |
@@ -1131,13 +1172,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Marcia K McDonald |
+| Associate Costume Design by | Marcia K McDonald |
 | Associate Lighting Design | Brian Nason |
+| Associate Lighting Design by | Brian Nason |
 | Associate Scenic Design | Duke Durfee |
+| Associate Scenic Design by | Duke Durfee |
 | Associate Sound Design | Steve Canyon Kennedy |
+| Associate Sound Design by | Steve Canyon Kennedy |
 | Costume Design | Yan Tax |
 | Costume Designer | Yan Tax |
 | Hair and Wig Design | Winnie Gallis |
-| Hair and Wig Design by | Winnie Gallis |
+| Hair and Wig Designer | Winnie Gallis |
 | Lighting Design | Reinier Tweebeeke |
 | Lighting Designer | Reinier Tweebeeke |
 | Make-Up Design | Sjoerd Didden |
@@ -1172,15 +1217,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant Company Manager | Jolie Gabler |
 | Assistant Stage Manager | Ira Mont, Jon Krause |
 | Captain De Castel Jaloux | Geoffrey Blaisdell |
-| Casting | Hughes / Moss Casting |
+| Casting | Barry Moss, CSA, Hughes / Moss Casting, Julie Hughes |
 | Dance Captain | Tom Polum |
-| Fight Captain | Bjorn Johnson |
+| Fight Captain | Bjorn Johnson, Bjørn Johnson |
 | General Manager | Peter T Kulok, Peter T. Kulok Enterprises, Inc. |
+| Music Preparation Supervisor | Chelsea Music Services, Inc. |
 | Musical Coordinator | John Miller |
-| Press Representative | Frimark & Thibodeau Associates, Frimark &amp; Thibodeau Associates |
+| Press Representative | Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | David John O'Brien, David O'Brien |
 | Technical Supervisor | Roy Sears |
@@ -1210,8 +1257,8 @@ No guest appearances recorded.
 | Trombone | Dick Clark, Nathan Durham, Richard Clark |
 | Trumpet | Neil Balm |
 | Viola | Rachel Evans |
-| Violin | Robert Shaw |
-| Woodwinds | Brian Miller, Don McGeen, Lynne Cohen, Richard Shapiro |
+| Violin | Rob Shaw, Robert Shaw |
+| Woodwinds | Brian Miller, Don McGeen, Donald McGeen, Lynne Cohen, Richard Shapiro |
 | bass | Jeffrey Carney |
 | cello | Alvin McCall |
 | french horn | Peter Gordon |

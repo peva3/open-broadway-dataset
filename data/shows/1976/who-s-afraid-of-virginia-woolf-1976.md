@@ -233,6 +233,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Ritman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
+    - role: "Assistant to Mr. Ritman"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
+    - role: "Assistant to Ms. Greenwood"
+      name: "David Charles"
+      person_id: "21614"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,6 +493,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Mr. Ritman | Carole Lee Carroll, Jeffrey Schissler |
+| Assistant to Ms. Greenwood | David Charles |
 | Company Manager | Albert Poland, Terry Grossman |
 | General Manager | Leonard Soloway |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |

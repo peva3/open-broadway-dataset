@@ -220,6 +220,22 @@ people:
       role: "Hair Designer"
       name: "Antonio Soddu"
       person_id: "6380"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Karen Eliot"
+      person_id: "ibdbp-kareneliot"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Melissa Binder"
+      person_id: "ibdbp-melissabinder"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Nancy Collings"
+      person_id: "ibdbp-nancycollings"
+    - department: "design"
+      role: "Assistant Designer to Mr. Jackness"
+      name: "Joel Reynolds"
+      person_id: "56605"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -306,12 +322,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -511,6 +527,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Melissa Binder |
+| Assistant Designer to Mr. Jackness | Joel Reynolds |
+| Assistant Lighting Design by | Nancy Collings |
+| Assistant Scenic Design by | Karen Eliot |
 | Costume Design | Ruth Morley |
 | Costume Designer | Ruth Morley |
 | Hair Design | Antonio Soddu |
@@ -540,11 +560,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Wendy Orshan |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | J Anthony Magner |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | The Joshua Ellis Office |
 | Press Consultant | Richard Kornberg |
 | Press Representative | Adrian Bryan Brown, Susanne Tighe |

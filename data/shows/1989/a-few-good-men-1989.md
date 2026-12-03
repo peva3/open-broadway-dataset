@@ -282,6 +282,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lt. Cmdr. Joanne Galloway"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Cmdr. Joanne Galloway"
+      performer: "Beth McDonald"
+      person_id: "10316"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Isaac Whitaker, Capt. Matthew A. Markinson, Capt. Julius Alexander Randolph"
+      performer: "Ross Bickell"
+      person_id: "96384"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. j.g. Sam Weinberg, Pfc. Louden Downey, Cpl. Jeffrey Owen Howard"
+      performer: "Jon Ehrlich"
+      person_id: "pbp-jonehrlich"
+      covers: null
+      start: null
+      end: null
+    - character: "Lance Cpl. Harold W. Dawson, Pfc. William T. Santiago"
+      performer: "Bryan Hicks"
+      person_id: "ibdbp-bryanhicks"
+      covers: null
+      start: null
+      end: null
+    - character: "Capt. Matthew A. Markinson, Capt. Isaac Whitaker, Capt. Julius Alexander Randolph"
+      performer: "Mart Hulswit"
+      person_id: "75017"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Jonathan James Kendrick, Lt. Jack Ross"
+      performer: "Conan McCarty"
+      person_id: "19417"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Col. Nathan Jessep, Lt. Jack Ross"
+      performer: "Michael O'Hare"
+      person_id: "79023"
+      covers: null
+      start: null
+      end: null
+    - character: "Cmdr. Walter Stone, Lt. Col. Nathan Jessep"
+      performer: "J K Simmons"
+      person_id: "49568"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. j.g. Daniel A. Kaffee"
+      performer: "Bradley Whitford"
+      person_id: "12623"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -291,6 +351,10 @@ people:
       person_id: "57599"
     - department: "music"
       role: "Incidental Music"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "music"
+      role: "Incidental music by"
       name: "John Gromada"
       person_id: "57599"
     - department: "writing"
@@ -343,6 +407,26 @@ people:
       person_id: "57599"
     - department: "design"
       role: "Hair Design"
+      name: "Robert Cybula"
+      person_id: "93948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Designer"
       name: "Robert Cybula"
       person_id: "93948"
   producers:
@@ -443,6 +527,30 @@ people:
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
+    - role: "Assistant to Mr. Allen"
+      name: "Jane Roth"
+      person_id: "52741"
+    - role: "Assistant to Mr. Brown"
+      name: "Grace O'Reilly"
+      person_id: "41651"
+    - role: "Assistant to Mr. Whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to Mr. Edwards"
+      name: "B Patricia Woodbridge"
+      person_id: "7961"
+    - role: "Assistant to Mr. Woolard"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - role: "Assistant to Mr. Skelton"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - role: "Assistant to Mr. Gromada"
+      name: "Donna Riley"
+      person_id: "24475"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -983,14 +1091,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Capt. Isaac Whitaker, Capt. Matthew A. Markinson, Capt. Julius Alexander Randolph | Ross Bickell | Understudy/Swing |
 | Capt. Isaac Whitaker; Capt. Julius Alexander Randolph; Capt. Matthew A. Markinson | Stephen Bradbury | Understudy/Swing |
+| Capt. Matthew A. Markinson, Capt. Isaac Whitaker, Capt. Julius Alexander Randolph | Mart Hulswit | Understudy/Swing |
+| Cmdr. Walter Stone, Lt. Col. Nathan Jessep | J K Simmons | Understudy/Swing |
 | Cmdr. Walter Stone; Lt. Jonathan James Kendrick | Jeffrey Dreisbach | Understudy/Swing |
 | Cpl. Jeffrey Owen Howard; Lt. j.g. Sam Weinberg; Pfc. Louden Downey | Joshua Malina | Understudy/Swing |
 | Ensemble | Ron Ostrow | Understudy/Swing |
+| Lance Cpl. Harold W. Dawson, Pfc. William T. Santiago | Bryan Hicks | Understudy/Swing |
 | Lance Cpl. Harold W. Dawson; Pfc. William T. Santiago | Michael Genet | Understudy/Swing |
+| Lt. Cmdr. Joanne Galloway | Beth McDonald | Understudy/Swing |
+| Lt. Cmdr. Joanne Galloway | Betsy Joslyn | Understudy/Swing |
 | Lt. Cmdr. Joanne Galloway | Annette Helde | Understudy/Swing |
+| Lt. Col. Nathan Jessep, Lt. Jack Ross | Michael O'Hare | Understudy/Swing |
 | Lt. Col. Nathan Jessep; Lt. Jack Ross | George Gerdes | Understudy/Swing |
+| Lt. Jonathan James Kendrick, Lt. Jack Ross | Conan McCarty | Understudy/Swing |
+| Lt. j.g. Daniel A. Kaffee | Bradley Whitford | Understudy/Swing |
 | Lt. j.g. Daniel A. Kaffee | Clark Gregg | Understudy/Swing |
+| Lt. j.g. Sam Weinberg, Pfc. Louden Downey, Cpl. Jeffrey Owen Howard | Jon Ehrlich | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1008,6 +1126,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Gromada |
+| Incidental music by | John Gromada |
 | composer (incidental music) | John Gromada |
 
 ## Direction and Choreography
@@ -1022,10 +1141,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | Robert Cybula |
+| Hair Designer | Robert Cybula |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas R Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | David C Woolard |
 | hair designer | Robert Cybula |
 | lighting designer | Thomas R Skelton |
@@ -1043,13 +1167,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Allen | Jane Roth |
+| Assistant to Mr. Brown | Grace O'Reilly |
+| Assistant to Mr. Edwards | B Patricia Woodbridge |
+| Assistant to Mr. Gromada | Donna Riley |
+| Assistant to Mr. Skelton | Jeffrey Whitsett |
+| Assistant to Mr. Whitehead | Doris Blum |
+| Assistant to Mr. Woolard | Daniele Hollywood |
 | Casting | Pat McCorkle |
 | Company Manager | Bruce Klinger |
 | General Manager | Stuart Thompson |
 | General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | David Hyslop, John Handy |
-| Technical Supervisor | Gene O'Donovan, Neil A Mazzella |
+| Technical Supervisor | Gene O'Donovan, Neil A Mazzella, Neil Mazzella |
 | assistant to mr. allen | Jane Roth |
 | assistant to mr. brown | Grace O'Reilly |
 | assistant to mr. edwards | B Patricia Woodbridge |
@@ -1132,6 +1263,7 @@ The murder and conspiracy charges against Dawson and Downey are dropped, but the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Few Good Men (play)](https://en.wikipedia.org/wiki/A_Few_Good_Men_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-few-good-men-4255): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

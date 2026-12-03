@@ -578,21 +578,17 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Leonard Bernstein"
       person_id: "66345"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Alfonso Cavaliere"
-      person_id: "2838"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -650,7 +646,7 @@ people:
       name: "Gerald Freedman"
       person_id: "39870"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Peter Gennaro"
       person_id: "89167"
     - department: "direction"
@@ -1012,12 +1008,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Alfonso Cavaliere |
 | Composer | Leonard Bernstein |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrator | Irwin Kostal, Leonard Bernstein, Sid Ramin |
-| Music orchestrated by | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | Musical Director | Joseph Lewis |
+| Orchestrator | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
 | musical director | Joseph Lewis |
@@ -1031,7 +1026,8 @@ No guest appearances recorded.
 | Assistant to the Choreographer | Wallace Seibert |
 | Assistant to the Director | Gerald Freedman |
 | Assistant. to the Choreographer | Wallace Seibert |
-| Choreographer | Jerome Robbins, Peter Gennaro |
+| Choreographer | Jerome Robbins |
+| Co-Choreographed by | Peter Gennaro |
 | Co-Choreographer | Peter Gennaro |
 | Director | Jerome Robbins |
 | assistant dance director | Howard Jeffrey |

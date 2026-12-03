@@ -228,7 +228,10 @@ people:
     - role: "Producer"
       name: "Harrison Woodhull"
       person_id: "43695"
-  crew: []
+  crew:
+    - role: "Assistant Stage Manager"
+      name: "William Gibberson"
+      person_id: "110674"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,7 +338,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -454,7 +456,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | William Gibberson |
 
 ## Orchestra
 
@@ -499,7 +503,6 @@ Thurston discovers the office and sets out to aid the workers. Through an elabor
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.

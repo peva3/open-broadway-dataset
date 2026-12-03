@@ -335,6 +335,9 @@ people:
     - role: "Press Representative"
       name: "Carlton Miles"
       person_id: "14568"
+    - role: "Assistant to Mr. Chaney"
+      name: "Tricia Broham"
+      person_id: "106163"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -577,6 +580,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Chaney | Tricia Broham |
 | Associate Stage Manager | Charles Bowden, Roy Johnson |
 | Casting | Sherlee Weingarten |
 | Company Manager | Lawrence Farrell |

@@ -134,6 +134,9 @@ people:
     - role: "Press Assistant"
       name: "Anne Obert Weinberg"
       person_id: "5892"
+    - role: "Assistant to Mr. Mulhern"
+      name: "David Relyea"
+      person_id: "22195"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,6 +271,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mulhern | David Relyea |
 | General Manager | Leonard A Mulhern |
 | Press Assistant | Anne Obert Weinberg, Warren Knowlton |
 | Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |

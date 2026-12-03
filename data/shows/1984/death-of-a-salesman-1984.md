@@ -174,6 +174,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Linda"
+      performer: "Debra Mooney"
+      person_id: "22742"
+      covers: null
+      start: null
+      end: null
     - character: "Uncle Ben, Charley, Stanley"
       performer: "Clifford A. Pellow"
       person_id: "ibdbp-cliffordapellow"
@@ -343,9 +349,15 @@ people:
     - role: "Stage Manager"
       name: "Patricia Fay"
       person_id: "86976"
+    - role: "Production Associate"
+      name: "Doris Blum"
+      person_id: "24626"
     - role: "Advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "Sound Consultant"
+      name: "Tom Morse"
+      person_id: "105525"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -573,6 +585,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charley; Stanley; Uncle Ben; Willy Loman | Bruce Kirby | Understudy/Swing |
 | Happy, Biff | John Turturro | Understudy/Swing |
 | Letta; Miss Forsythe; Secretary | Anne McIntosh | Understudy/Swing |
+| Linda | Debra Mooney | Understudy/Swing |
 | Uncle Ben, Charley, Stanley | Clifford A. Pellow | Understudy/Swing |
 
 ## Cast Replacements
@@ -633,8 +646,9 @@ No guest appearances recorded.
 | Casting | Terry Fay |
 | General Manager | David Hedges |
 | General Press Representative | Patricia Krawitz |
+| Production Associate | Doris Blum |
 | Production Stage Manager | Thomas A Kelly |
-| Sound Consultant | Thomas Morse |
+| Sound Consultant | Thomas Morse, Tom Morse |
 | Stage Manager | Charles Kindl, Patricia Fay |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Bruce Klinger |

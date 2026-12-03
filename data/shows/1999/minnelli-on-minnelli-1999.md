@@ -340,7 +340,7 @@ people:
       person_id: "89241"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Assistant Scenic Design by"
@@ -649,7 +649,7 @@ people:
       chair: null
     - instrument: "Trumpet"
       performer: "Ross Konikoff"
-      person_id: "pbp-rosskonikoff"
+      person_id: "ibdbp-rosskonikoff"
       chair: null
     - instrument: "Viola"
       performer: "John Dexter"
@@ -851,7 +851,7 @@ No guest appearances recorded.
 | Lighting Design | Howell Binkley |
 | Lighting Designer | Howell Binkley |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Projection Programmer | Paul Vershbow |
 | Scenic Design | John Arnone |
 | Scenic Designer | John Arnone |

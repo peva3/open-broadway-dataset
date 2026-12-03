@@ -215,6 +215,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Duke of Norfolk, Thomas Cromwell, King Henry VIII, Attendant to Signor Chapuys"
+      performer: "John McKay"
+      person_id: "ibdbp-johnmckay"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Thomas More, Signor Chapuys"
+      performer: "Lester Rawlins"
+      person_id: "66864"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret More, The Woman"
+      performer: "Hilary Beckett"
+      person_id: "46950"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Cromwell, Signor Chapuys"
+      performer: "William Callan"
+      person_id: "110349"
+      covers: null
+      start: null
+      end: null
+    - character: "The Duke of Norfolk, King Henry VIII, Attendant to Signor Chapuys"
+      performer: "David Ford"
+      person_id: "21736"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Thomas More, Thomas Cranmer"
+      performer: "Alex Reed"
+      person_id: "2535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -230,6 +266,10 @@ people:
       role: "Director"
       name: "Noel Willman"
       person_id: "85116"
+    - department: "direction"
+      role: "ANTA Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -248,6 +288,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -315,6 +367,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hilary Beckett"
       person_id: "46950"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Master Electrician"
+      name: "Michael Burns"
+      person_id: "ibdbp-michaelburns"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -581,8 +639,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Attendant to Signor Chapuys; King Henry VIII; The Duke of Norfolk | Philip Bosco | Understudy/Swing |
 | Cardinal Wolsey; The Common Man | Howard Fischer | Understudy/Swing |
 | Catherine Anger; Margaret More | Lesley Hunt | Understudy/Swing |
+| Margaret More, The Woman | Hilary Beckett | Understudy/Swing |
 | Richard Rich; William Roper | John Colenback | Understudy/Swing |
+| Sir Thomas More, Signor Chapuys | Lester Rawlins | Understudy/Swing |
+| Sir Thomas More, Thomas Cranmer | Alex Reed | Understudy/Swing |
 | Sir Thomas More; Thomas Cranmer | Len Wayland | Understudy/Swing |
+| The Duke of Norfolk, King Henry VIII, Attendant to Signor Chapuys | David Ford | Understudy/Swing |
+| The Duke of Norfolk, Thomas Cromwell, King Henry VIII, Attendant to Signor Chapuys | John McKay | Understudy/Swing |
+| Thomas Cromwell, Signor Chapuys | William Callan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -613,6 +677,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre Managing Director | Louis A Lotito |
 | Director | Noel Willman |
 | director | Noel Willman |
 
@@ -621,8 +686,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | lighting designer | Paul Morrison |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -643,7 +711,8 @@ No music credits recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Hilary Beckett, Lesley Hunt |
 | Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
+| Master Electrician | Michael Burns |
 | Press Representative | Barry Hyams |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
@@ -709,5 +778,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-man-for-all-seasons-anta-playhouse-vault-0000005306): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-man-for-all-seasons-2901): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

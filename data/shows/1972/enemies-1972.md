@@ -300,6 +300,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sintsov, Ryabtsov, Yakimov, Lieutentant Strepetov"
+      performer: "James Ray Weeks"
+      person_id: "52072"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,6 +315,10 @@ people:
       person_id: "15523"
     - department: "music"
       role: "Incidental Music"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "music"
+      role: "Incidental music by"
       name: "Cathy MacDonald"
       person_id: "15523"
     - department: "writing"
@@ -335,6 +345,14 @@ people:
       role: "Lincoln Center Public Relations Director"
       name: "Susan Bloch"
       person_id: "102039"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joan Houseman"
+      person_id: "55932"
+    - department: "direction"
+      role: "Lincoln Center Casting Director"
+      name: "Frederick Brahms"
+      person_id: "36877"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -371,6 +389,26 @@ people:
       role: "Make-Up Design"
       name: "Jim Sullivan"
       person_id: "55570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -378,6 +416,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "general manager"
       name: "Alan Mandell"
@@ -427,6 +468,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "Assistant to Miss Roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,6 +611,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lieutentant Strepetov; Ryabtsov; Sintsov; Yakimov | Jimmie Ray Weeks | Understudy/Swing |
 | Nadya | Carole Ocwieja | Understudy/Swing |
 | Nikolai Skrobotov | Robert Phalen | Understudy/Swing |
+| Sintsov, Ryabtsov, Yakimov, Lieutentant Strepetov | James Ray Weeks | Understudy/Swing |
 | Yakov Bardin | Fred Morsell | Understudy/Swing |
 
 ## Cast Replacements
@@ -576,13 +627,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Cathy MacDonald |
+| Incidental music by | Cathy MacDonald |
 | composer (incidental music) | Cathy MacDonald |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joan Houseman |
 | Director | Ellis Rabb |
+| Lincoln Center Casting Director | Frederick Brahms |
 | Lincoln Center Public Relations Director | Susan Bloch |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
@@ -592,10 +646,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Jim Sullivan |
+| Hair Designer | Jim Sullivan |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Make-Up Design | Jim Sullivan |
+| Make-up Designer | Jim Sullivan |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | make-up designer | Jim Sullivan |
@@ -605,7 +664,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -613,8 +672,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Assistant to Miss Roth | Robert Pusilo |
+| Assistant to Mr. Schmidt | Paul Zalon |
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
+| Production Manager | Bruce Hoover |
 | Production Stage Manager | Craig Anderson |
 | Production Supervisor | Frank Bayer |
 | Stage Manager | Robert Lowe |
@@ -676,3 +738,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enemies (play)](https://en.wikipedia.org/wiki/Enemies_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/enemies-3099): opening-night credits, orchestra and understudies.

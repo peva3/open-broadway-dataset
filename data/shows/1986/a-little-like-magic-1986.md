@@ -275,9 +275,9 @@ people:
     - role: "General Press Representative"
       name: "Mark Goldstaub Public Relations"
       person_id: "pbp-markgoldstaubpublicrelations"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Mr. Billington"
+      name: "John McKernon"
+      person_id: "58124"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -474,7 +474,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to Mr. Billington | John McKernon |
 | General Manager | Maria Productions, Inc. |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | Production Supervisor | Sam Ellis |

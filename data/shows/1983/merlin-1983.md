@@ -475,10 +475,6 @@ people:
       name: "Don Black"
       person_id: "23912"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Larry Wilcox"
-      person_id: "64826"
-    - department: "music"
       role: "Vocal arrangements by"
       name: "David Spear"
       person_id: "22302"
@@ -672,12 +668,6 @@ people:
     - role: "General Manager"
       name: "Eric Angelson"
       person_id: "31101"
-    - role: "Casting"
-      name: "Pulvino & Howard, Ltd."
-      person_id: "ibdbp-pulvinohowardltd"
-    - role: "Advertising"
-      name: "Diener / Hauser / Bates & Co., Inc."
-      person_id: "ibdbp-dienerhauserbatescoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1032,7 +1022,6 @@ No guest appearances recorded.
 | Incidental Music | Elmer Bernstein |
 | Incidental music by | Elmer Bernstein |
 | Lyricist | Don Black |
-| Music orchestrated by | Larry Wilcox |
 | Musical Director | David Spear |
 | Orchestrator | Larry Wilcox |
 | Vocal Arrangements | David Spear |
@@ -1086,9 +1075,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Diener / Hauser / Bates & Co., Inc., Diener / Hauser / Bates &amp; Co., Inc. |
+| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
 | Assistant Stage Manager | B J Allen |
-| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
+| Casting | Pulvino &amp; Howard, Ltd. |
 | General Manager | Eric Angelson, Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | The Merlin Group, Ltd. |
 | Marketing | The Merlin Group, Ltd. |

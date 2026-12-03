@@ -163,6 +163,26 @@ people:
       role: "Sound Design"
       name: "George Hansen"
       person_id: "pbp-georgehansen"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Charles London"
+      person_id: "16657"
+    - department: "design"
+      role: "Sound Designer"
+      name: "George Hansen"
+      person_id: "pbp-georgehansen"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -231,6 +251,15 @@ people:
     - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
+    - role: "Company Manager"
+      name: "John Corkill"
+      person_id: "57167"
+    - role: "Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -479,9 +508,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Charles London, George Hansen |
+| Sound Designer | Charles London, George Hansen |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -500,11 +533,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Casting | Rob Thirkield |
 | Casting Consultant | Feuer &amp; Ritzer |
+| Company Manager | John Corkill |
 | General Manager | Leonard Soloway |
 | Press | Henry Luhrman Associates |
+| Press Representative | Henry Luhrman Associates |
 | Stage Manager | Dan Hild, Greg Taylor, Robert Vandergriff |
 | advertising | Mike Mones |
 | casting | Rob Thirkield |
@@ -572,5 +607,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Knock Knock (play)](https://en.wikipedia.org/wiki/Knock_Knock_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/knock-knock-3976): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

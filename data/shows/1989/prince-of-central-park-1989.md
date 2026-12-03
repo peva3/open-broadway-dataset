@@ -423,6 +423,10 @@ people:
       role: "Choreography Coach"
       name: "Eric Barsness"
       person_id: "pbp-ericbarsness"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Stephen Bourneuf"
+      person_id: "101208"
     - department: "design"
       role: "sound designer"
       name: "Daryl Bornstein"
@@ -618,9 +622,6 @@ people:
     - role: "Press Representative"
       name: "Glenna Freedman"
       person_id: "41009"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -810,6 +811,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Stephen Bourneuf |
 | Associate Choreographer | Stephen Bourneuf |
 | Choreographer | Tony Tanner |
 | Choreography Coach | Eric Barsness |
@@ -854,7 +856,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Michael A Clarke |
 | Casting | Elissa Meyers |
 | Company Manager | Richard Berg |

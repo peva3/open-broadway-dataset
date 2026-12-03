@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Lee Woods"
+      performer: "Bonnie Carrie Guidry"
+      person_id: "ibdbp-bonniecarrieguidry"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Standby"
       performer: "Terry Mace"
@@ -209,14 +216,6 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Lighting Design"
-      name: "Neil Peter Jampolis"
-      person_id: "84161"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Neil Peter Jampolis"
-      person_id: "84161"
-    - department: "design"
-      role: "Lighting Designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
@@ -281,12 +280,24 @@ people:
     - role: "Advertising"
       name: "Mike Monas"
       person_id: "pbp-mikemonas"
-    - role: "Press Representative"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Associate"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Press Assistant"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Assistant"
       name: "Maria Pucci"
       person_id: "73141"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Production Assistant"
+      name: "Lilli Afan"
+      person_id: "67259"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,6 +388,7 @@ No pre-Broadway engagement recorded.
 | Leda Pear Crump | Jean Waldo Beck |
 | Leda Pearl Crump | Jean Waldo Beck |
 | Mary Lee Woods | Bonnie Guidry |
+| Mary Lee Woods | Bonnie Carrie Guidry |
 | Mr. Turner/Lead Guitar | Bootsie Normand |
 | Mr. Turner/Lead Guitar | "Bootsie" Henry Normand |
 | Mr. Turner/Lead Guitar | Henry "Bootsie" Normand |
@@ -424,9 +436,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
-| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Neil Peter Jampolis |
-| Scenic Designer | Neil Peter Jampolis |
 | lighting designer | Neil Peter Jampolis |
 
 ## Producing and Management
@@ -444,7 +454,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Errol Courtney |
 | Company Manager | R. Tyler Gatchell, Jr. |
 | General Manager | Jose Véga |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci, Maria Pucci |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Press Assistant | Harriett Trachtenberg, Maria Pucci |
+| Press Associate | Henry Luhrman |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Production Assistant | Lilli Afan |
 | Production Manager | Martin Herzer |
 | Production Stage Manager | Alvarez Kelly |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

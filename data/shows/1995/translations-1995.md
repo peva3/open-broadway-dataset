@@ -258,6 +258,10 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mark Nayden"
+      person_id: "74747"
+    - department: "design"
       role: "Hair Designer"
       name: "Robert Fama"
       person_id: "94086"
@@ -338,9 +342,6 @@ people:
     - role: "Press Representative"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,6 +525,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Scenic Design | Mark Nayden |
+| Associate Scenic Design by | Mark Nayden |
 | Costume Design | Joan Bergin |
 | Costume Designer | Joan Bergin |
 | Hair Design | Robert Fama |
@@ -555,7 +557,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Kathleen Lowe, Kathy Lowe |
 | Dialect Coach | Brendan Gunn |

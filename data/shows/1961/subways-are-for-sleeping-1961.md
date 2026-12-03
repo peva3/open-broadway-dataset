@@ -429,6 +429,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Angela McKay"
       performer: "Dawn Nickerson"
@@ -478,6 +485,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sleeper, Gus Holt"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -522,7 +535,7 @@ people:
       name: "Adolph Green"
       person_id: "1121"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -561,6 +574,10 @@ people:
       role: "Assistant Casting Director"
       name: "Alan Shayne"
       person_id: "1930"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Marc Breaux"
+      person_id: "71984"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -694,6 +711,9 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Production Associate"
+      name: "Robert Schear"
+      person_id: "94783"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -899,6 +919,7 @@ No pre-Broadway engagement recorded.
 | Singer | Joan Sheller |
 | Singer | Joe Hill |
 | Singer | Ruth Shepard |
+| Singer | Stokely Gray |
 | Sleeper | Gene Varrone |
 | Teenager | John Sharpe |
 | Tom Bailey | Sydney Chaplin |
@@ -918,6 +939,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Martha Vail | Dean Taliaferro | Understudy/Swing |
 | Mr. Pitman | Joe Hill | Understudy/Swing |
 | Myra Blake | Ruth Shepard | Understudy/Swing |
+| Sleeper, Gus Holt | Stokely Gray | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -938,8 +960,8 @@ No guest appearances recorded.
 | Composer | Jule Styne |
 | Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Philip J Lang |
 | composer | Jule Styne |
 | dance music arranger | Peter Howard |
 | lyricist | Adolph Green |
@@ -951,6 +973,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Casting Director | Alan Shayne |
+| Associate Choreographed by | Marc Breaux |
 | Associate Choreographer | Marc Breaux |
 | Choreographer | Michael Kidd |
 | Director | Michael Kidd |
@@ -992,6 +1015,7 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson |
 | Music Contractor | Morris Stonzek |
 | Press Representative | Lila Glaser, Lila Glaser King |
+| Production Associate | Robert Schear |
 | Production Stage Manager | Howard Whitfield, Joe Calvan |
 | Stage Manager | Joe Calvan, Warren Brown |
 | advertising | Fred Golden |

@@ -218,9 +218,13 @@ people:
       name: "Robert Sadin"
       person_id: "94772"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Onaje Allan Gumbs"
+      person_id: "86074"
     - department: "direction"
       role: "director (staging)"
       name: "Geoffrey Holder"
@@ -304,12 +308,6 @@ people:
     - role: "Co-Producer"
       name: "Richard Levin"
       person_id: "92917"
-    - role: "Producer"
-      name: "Gail Hamilton"
-      person_id: "pbp-gailhamilton"
-    - role: "Producer"
-      name: "Richard Levin"
-      person_id: "92917"
     - role: "Assistant to the Producer"
       name: "Cassandra Reeves"
       person_id: "15266"
@@ -350,9 +348,6 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,11 +487,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Onaje Allan Gumbs |
 | Conductor | Jack Jeffers |
 | Music Arrangements | M. Roger Holland, II, Robert Sadin |
 | Music Orchestrations | Don Sebesky |
-| Music orchestrated by | Don Sebesky |
 | Musical Director | Jack Jeffers |
+| Orchestrator | Don Sebesky |
 | associate musical director | Onaje Allan Gumbs |
 | conductor | Jack Jeffers |
 | music arranger | Robert Sadin |
@@ -533,7 +529,6 @@ No guest appearances recorded.
 | Assistant to the Producer | Cassandra Reeves |
 | Co-Producer | Gail Hamilton, Richard Levin |
 | Executive Producer | Walter J Turnbull |
-| Producer | Gail Hamilton, Richard Levin |
 | assistant to the producer | Cassandra Reeves |
 | executive producer | Walter J Turnbull |
 | producer (co-producer) | Richard Levin |
@@ -542,7 +537,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Leo K Cohen |
 | Press Representative | Danielides Communications |
 | Production Stage Manager | Kenneth Hanson |

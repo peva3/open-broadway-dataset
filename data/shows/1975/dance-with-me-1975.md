@@ -180,7 +180,7 @@ people:
       name: "Theatre Technology"
       person_id: "ibdbp-theatretechnology"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Susan Zwerman"
       person_id: "ibdbp-susanzwerman"
   producers:
@@ -426,7 +426,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Susan Zwerman |
+| Assistant Lighting Design by | Susan Zwerman |
 | Costume Design | Susan Hum Buck |
 | Costume Designer | Susan Hum Buck |
 | Lighting Design | Scott Johnson |

@@ -218,12 +218,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,12 +365,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | General Manager | Max Allentuck |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Howard Atlee, Sandra Manley |
+| General Press Representative | Bill Evans &amp; Associates, Howard Atlee, Sandra Manley |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Wayne Carson |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans +Associates |

@@ -224,6 +224,12 @@ people:
       start: null
       end: null
     - character: "Donna"
+      performer: "Anne Marie Bobby"
+      person_id: "5863"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna"
       performer: "Katherine Hiler"
       person_id: "62284"
       covers: null
@@ -398,18 +404,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Roger Gindi"
       person_id: "95384"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Georgianne Walken"
+      person_id: "39777"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -614,6 +614,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Artie; Phil | Harris Laskawy | Understudy/Swing |
 | Bonnie | Natalia Nogulich | Understudy/Swing |
 | Donna | Alison Bartlett | Understudy/Swing |
+| Donna | Anne Marie Bobby | Understudy/Swing |
 | Donna | Katherine Hiler | Understudy/Swing |
 | Eddie; Mickey | John Christopher Jones | Understudy/Swing |
 
@@ -673,11 +674,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates |
+| Production Associate | Georgianne Walken |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

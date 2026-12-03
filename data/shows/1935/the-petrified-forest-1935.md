@@ -189,8 +189,16 @@ people:
       role: "Writer"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Emmet Sherwood"
+      person_id: "ibdbp-robertemmetsherwood"
     - department: "direction"
       role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Hopkins"
       person_id: "7072"
     - department: "design"
@@ -199,6 +207,10 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -370,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 
 ## Design
@@ -377,6 +390,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -447,3 +461,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Petrified Forest (play)](https://en.wikipedia.org/wiki/The_Petrified_Forest_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-petrified-forest-7922): opening-night credits, orchestra and understudies.

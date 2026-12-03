@@ -106,6 +106,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arthur Gordon"
+      performer: "Donald Buka"
+      person_id: "24186"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -226,9 +232,9 @@ people:
     - role: "Associate Press Representative"
       name: "Marcia Katz"
       person_id: "72164"
-    - role: "Advertising"
-      name: "Streisand, Zuch & Freedman, Inc."
-      person_id: "ibdbp-streisandzuchfreedmaninc"
+    - role: "Production Assistant"
+      name: "Jonathan Galente"
+      person_id: "59135"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,6 +333,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Arthur Gordon | Donald Buka | Understudy/Swing |
 | Joe Ellis | William C Poore | Understudy/Swing |
 | Maggie Gordon; Sally Ellis | Merle Albertson | Understudy/Swing |
 
@@ -376,10 +383,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Streisand Zuch &amp; Freedman, Inc., Streisand, Zuch & Freedman, Inc. |
+| Advertising | Streisand Zuch &amp; Freedman, Inc. |
 | Associate Press Representative | Marcia Katz |
 | General Manager | Elias Goldin |
 | General Press Representative | Nat Dorfman, Nat N Dorfman |
+| Production Assistant | Jonathan Galente |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | William C Poore |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

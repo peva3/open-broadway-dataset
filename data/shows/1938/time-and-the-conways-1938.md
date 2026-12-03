@@ -143,6 +143,10 @@ people:
       role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer (crosby gaige, inc.)"
       name: "Crosby Gaige"
@@ -315,6 +319,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
@@ -384,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time and the Conways](https://en.wikipedia.org/wiki/Time_and_the_Conways) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/time-and-the-conways-ritz-theatre-vault-0000010080): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/time-and-the-conways-12340): opening-night credits, orchestra and understudies.

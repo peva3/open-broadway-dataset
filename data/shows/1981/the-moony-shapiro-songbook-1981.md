@@ -265,30 +265,6 @@ people:
       name: "Julian More"
       person_id: "61094"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Dave Lindup"
-      person_id: "pbp-davelindup"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Roy Moore"
-      person_id: "96589"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Ray Cook"
-      person_id: "91491"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Alec Gould"
-      person_id: "pbp-alecgould"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "John Owen Edwards"
-      person_id: "pbp-johnowenedwards"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Grant Hossack"
-      person_id: "41812"
-    - department: "music"
       role: "Additional orchestrations by"
       name: "Arthur Harris"
       person_id: "7053"
@@ -396,6 +372,10 @@ people:
       role: "Sound Designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "John Kasarda"
+      person_id: "57861"
     - department: "design"
       role: "Projection Designer"
       name: "Wendall K Harrington"
@@ -629,7 +609,6 @@ No guest appearances recorded.
 | Associate Conductor | Irving Joseph |
 | Composer | Monty Norman |
 | Lyricist | Julian More |
-| Music orchestrated by | Alec Gould, Dave Lindup, Grant Hossack, John Owen Edwards, Ray Cook, Roy Moore |
 | Musical Director | Elman Anderson |
 | Musical Supervisor | Stanley Lebowsky |
 | Orchestrator | Alec Gould, Dave Lindup, Grant Hossack, John Owen Edwards, Ray Cook, Roy Moore |
@@ -657,6 +636,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Scenic Design | John Kasarda |
+| Associate Scenic Design by | John Kasarda |
 | Costume Design | Franne Lee |
 | Costume Designer | Franne Lee |
 | Hair Design | Lyn Quiyou |

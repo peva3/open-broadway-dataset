@@ -154,13 +154,13 @@ people:
       name: "David Berry"
       person_id: "21545"
     - department: "writing"
-      role: "Originally given as a staged reading for the 1976 National Playwrights Conference at"
-      name: "The Eugene O'Neill Memorial Theatre Center"
-      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
-    - department: "writing"
       role: "Writer"
       name: "David Berry"
       person_id: "21545"
+    - department: "writing"
+      role: "Originally given as a staged reading for the 1976 National Playwrights Conference at"
+      name: "The Eugene O'Neill Memorial Theatre Center"
+      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
     - department: "direction"
       role: "director"
       name: "William Devane"
@@ -233,15 +233,18 @@ people:
     - role: "Production Stage Manager"
       name: "Michael J Frank"
       person_id: "78791"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "General Press Representative"
-      name: "Milly Schoenbaum"
-      person_id: "80027"
+    - role: "Assistant Stage Manager"
+      name: "Johnny \"Sugar Bear\" Willis"
+      person_id: "ibdbp-johnnysugarbearwillis"
+    - role: "Technical Supervisor"
+      name: "Joe Golden"
+      person_id: "56332"
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Sound Consultant"
+      name: "Jude Quintiere"
+      person_id: "60650"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,10 +402,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
+| Assistant Stage Manager | Johnny "Sugar Bear" Willis |
 | Company Manager | Harris Goldman |
 | General Manager | Robert S Fishko |
-| General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc. |
 | Production Stage Manager | Michael J Frank |
+| Sound Consultant | Jude Quintiere |
+| Technical Supervisor | Joe Golden |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Harris Goldman |

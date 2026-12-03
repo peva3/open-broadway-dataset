@@ -375,6 +375,9 @@ people:
     - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "Assistant to Falabella"
+      name: "Anna Louizos"
+      person_id: "5609"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -677,6 +680,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
+| Assistant to Falabella | Anna Louizos |
 | Casting | Lynn Kressel |
 | Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |

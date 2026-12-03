@@ -127,6 +127,18 @@ people:
       role: "Music Orchestrations"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Straus"
+      person_id: "ibdbp-oscarstraus"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
@@ -139,6 +151,14 @@ people:
       role: "Source Material (from \"Arms and the Man\")"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rudolph Bernauer"
+      person_id: "pbp-rudolphbernauer"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leopold Jacobson"
+      person_id: "66563"
     - department: "direction"
       role: "director (staging)"
       name: "Felix Brentano"
@@ -155,6 +175,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -175,6 +199,18 @@ people:
       role: "Lighting Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Hans Bartsch"
@@ -352,8 +388,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jay Blackton, Oscar Straus |
 | Music Orchestrations | Jay Blackton |
 | Musical Director | Jay Blackton |
+| Orchestrator | Jay Blackton |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
 
@@ -362,6 +400,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Felix Brentano |
 | Staging | Felix Brentano |
 | choreographer | George Balanchine |
 | director (staging) | Felix Brentano |
@@ -371,8 +410,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -448,5 +490,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chocolate Soldier](https://en.wikipedia.org/wiki/The_Chocolate_Soldier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-chocolate-soldier-1533): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

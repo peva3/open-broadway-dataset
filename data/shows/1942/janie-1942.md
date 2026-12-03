@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carl Loomis"
+      performer: "Nicky Raymond"
+      person_id: "ibdbp-nickyraymond"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -456,6 +463,7 @@ No pre-Broadway engagement recorded.
 | Bernadine Dodd | Betty Breckenridge |
 | Carl Loomis | D Nick Raymond |
 | Carl Loomis | J Franklin Jones |
+| Carl Loomis | Nicky Raymond |
 | Carl Loomis; Joe Jerome | D Nick Raymond |
 | Charles Colburn | Maurice Manson |
 | Dick Lawrence | Herbert Evers |

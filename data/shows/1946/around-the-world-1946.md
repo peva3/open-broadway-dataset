@@ -707,6 +707,18 @@ people:
       role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Jules Verne"
@@ -735,6 +747,10 @@ people:
       role: "Choreographer"
       name: "Nelson Barclift"
       person_id: "84386"
+    - department: "direction"
+      role: "Director"
+      name: "Orson Welles"
+      person_id: "86176"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -749,6 +765,14 @@ people:
       person_id: "93965"
     - department: "design"
       role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Davison"
+      person_id: "93965"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alvin Colt"
       person_id: "4089"
   producers:
@@ -813,6 +837,21 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "General Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Assistant to Mr. Barclift"
+      name: "Dorothy Bird"
+      person_id: "24881"
+    - role: "Assistant to Mr. Davison"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant to Mr. Colt"
+      name: "Frank Leath"
+      person_id: "35672"
+    - role: "Assistant to Mr. Colt"
+      name: "John Darrow"
+      person_id: "ibdbp-johndarrow"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1016,8 +1055,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Musical Director | Harry S Levant |
-| Orchestrator | Robert Russell Bennett, Ted Royal |
+| Orchestrator | Robert Russell Bennett, Russell Bennett, Ted Royal |
 | composer | Cole Porter |
 | composer (incidental music) | Cole Porter |
 | musical director | Harry S Levant |
@@ -1028,6 +1069,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Nelson Barclift |
+| Director | Orson Welles |
 | Staging | Orson Welles |
 | choreographer | Nelson Barclift |
 | director (staging) | Orson Welles |
@@ -1037,7 +1079,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Scenic Design | Robert Davison |
+| Scenic Designer | Robert Davison |
 | costume designer | Alvin Colt |
 | scenic designer | Robert Davison |
 
@@ -1055,7 +1099,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | James Wicker, Philip King, Spencer James |
+| Assistant to Mr. Barclift | Dorothy Bird |
+| Assistant to Mr. Colt | Frank Leath, John Darrow |
+| Assistant to Mr. Davison | Peter Wolf |
 | General Manager | Hugo Schaaf |
+| General Stage Manager | Henri Caubisens |
 | Press Representative | Frank Goodman |
 | Stage Manager | Henri Caubisens |
 | Vocal Coach | Lew Kesler |
@@ -1116,3 +1164,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Around the World (musical)](https://en.wikipedia.org/wiki/Around_the_World_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/around-the-world-1444): opening-night credits, orchestra and understudies.

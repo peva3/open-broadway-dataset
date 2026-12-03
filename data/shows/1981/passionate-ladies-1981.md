@@ -120,9 +120,6 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
-    - role: "Advertising"
-      name: "Interart Marketing & Advertising"
-      person_id: "ibdbp-interartmarketingadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -257,7 +254,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Betty Valdes, Interart, Interart Marketing & Advertising, Michael DeLuise |
+| Advertising | Betty Valdes, Interart, Michael DeLuise |
 | Assistant Stage Manager | John Handy |
 | General Manager | Sherman Gross |
 | General Press Representative | Jeffrey Richards Associates |

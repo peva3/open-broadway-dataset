@@ -216,6 +216,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Costume Supervisor"
+      name: "Patton Campbell"
+      person_id: "87378"
   orchestra:
     - instrument: "Guitar, drums, others"
       performer: "Andrew Tracey"
@@ -410,6 +413,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Costume Supervisor | Patton Campbell |
 | General Manager | Ira Bernstein |
 | Press Representative | Reuben Rabinovitch |
 | Production Supervisor | Lanier Davis |

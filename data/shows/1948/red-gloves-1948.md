@@ -234,6 +234,12 @@ people:
     - role: "Assistant Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Production Assistant to Mr. Harris"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+    - role: "Assistant to Mr. Harris"
+      name: "Shirley Berick"
+      person_id: "99888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -451,8 +457,10 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | David Powers |
 | Assistant Stage Manager | Richard Martin |
+| Assistant to Mr. Harris | Shirley Berick |
 | General Manager | Harry Essex |
 | Press Representative | Marian Graham |
+| Production Assistant to Mr. Harris | Fred F Finklehoffe |
 | Stage Manager | Herman Shapiro |
 | assistant press representative | David Powers |
 | assistant stage manager | Richard Martin |

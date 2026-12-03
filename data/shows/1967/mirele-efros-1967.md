@@ -37,6 +37,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Josele (Mirele's eldest son)"
+      performer: "Juliusz Berger"
+      person_id: "ibdbp-juliuszberger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oksana"
+      performer: "Dina Fijalkowska"
+      person_id: "ibdbp-dinafijalkowska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Machle (the maid)"
+      performer: "Maria Fridman"
+      person_id: "ibdbp-mariafridman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Szlojmele (Nuchemtse and Chane's son)"
+      performer: "Harry Gold"
+      person_id: "43993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jurke"
+      performer: "Henryk Grynberg"
+      person_id: "ibdbp-henrykgrynberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Szejndele (Nuchemtse and Chane's daughter)"
+      performer: "Ruth Kaminska"
+      person_id: "ibdbp-ruthkaminska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chane Dwojre (Nuchemtse's wife)"
+      performer: "Ruth Kowalska"
+      person_id: "ibdbp-ruthkowalska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donie (Mirele's younger son)"
+      performer: "Karol Latowicz"
+      person_id: "ibdbp-karollatowicz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reb-Szalmen (Mirele's administrator)"
+      performer: "Marian Melman"
+      person_id: "ibdbp-marianmelman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cantor"
+      performer: "Marian Rudenski"
+      person_id: "ibdbp-marianrudenski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nuchemtse"
+      performer: "Michael Szwejlich"
+      person_id: "ibdbp-michaelszwejlich"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -57,6 +134,10 @@ people:
       role: "Director"
       name: "Ida Kaminska"
       person_id: "48036"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Joe Pasmanik"
+      person_id: "ibdbp-joepasmanik"
     - department: "design"
       role: "lighting designer"
       name: "Charles Elson"
@@ -77,10 +158,6 @@ people:
       role: "Scenic Designer"
       name: "Marian Stanczak"
       person_id: "73245"
-    - department: "design"
-      role: "Lighting Designer"
-      name: "Charles Elson"
-      person_id: "16252"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -97,7 +174,19 @@ people:
     - role: "Original Producer"
       name: "Jewish State Theater of Poland"
       person_id: "pbp-jewishstatetheaterofpoland"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Company Manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "Production Manager"
+      name: "Eugenia Blumenfeld-Lauterpacht"
+      person_id: "ibdbp-eugeniablumenfeldlauterpacht"
+    - role: "Stage Manager"
+      name: "Mieczyslaw Bram"
+      person_id: "ibdbp-mieczyslawbram"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -140,7 +229,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -193,7 +281,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Cantor | Marian Rudenski |
+| Chane Dwojre (Nuchemtse's wife) | Ruth Kowalska |
+| Donie (Mirele's younger son) | Karol Latowicz |
+| Josele (Mirele's eldest son) | Juliusz Berger |
+| Jurke | Henryk Grynberg |
+| Machle (the maid) | Maria Fridman |
+| Nuchemtse | Michael Szwejlich |
+| Oksana | Dina Fijalkowska |
 | Performer | Ida Kaminska |
+| Reb-Szalmen (Mirele's administrator) | Marian Melman |
+| Szejndele (Nuchemtse and Chane's daughter) | Ruth Kaminska |
+| Szlojmele (Nuchemtse and Chane's son) | Harry Gold |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -218,6 +317,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Ida Kaminska |
+| Technical Director | Joe Pasmanik |
 | director | Ida Kaminska |
 
 ## Design
@@ -225,7 +325,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Elson |
-| Lighting Designer | Charles Elson |
 | Scenic Design | Marian Stanczak |
 | Scenic Designer | Marian Stanczak |
 | lighting designer | Charles Elson |
@@ -242,7 +341,12 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Lawrence Rothman |
+| General Manager | Richard Seader |
+| Production Manager | Eugenia Blumenfeld-Lauterpacht |
+| Stage Manager | Mieczyslaw Bram |
 
 ## Orchestra
 
@@ -276,7 +380,6 @@ Ten years later Shaindl, her marriage and the business both going poorly, attemp
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

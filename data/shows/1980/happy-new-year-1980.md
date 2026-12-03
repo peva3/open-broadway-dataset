@@ -301,7 +301,7 @@ people:
       name: "Buster Davis"
       person_id: "13598"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
@@ -346,6 +346,10 @@ people:
       person_id: "24365"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Mercedes Ellington"
       person_id: "78205"
     - department: "design"
@@ -703,9 +707,9 @@ No guest appearances recorded.
 | Composer | Cole Porter |
 | Lyricist | Cole Porter |
 | Music Orchestrations | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Director | Buster Davis |
 | Musical Supervisor | Luther Henderson |
+| Orchestrator | Luther Henderson |
 | Vocal Arrangements | Buster Davis |
 | Vocal arrangements by | Buster Davis |
 | associate conductor | Charles H Coleman |
@@ -719,6 +723,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Mercedes Ellington |
 | Assistant Choreographer | Mercedes Ellington |
 | Choreographer | Donald Saddler |
 | Director | Burt Shevelove |

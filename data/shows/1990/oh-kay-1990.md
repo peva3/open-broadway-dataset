@@ -367,6 +367,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ensemble"
+      performer: "Sara Beth Lane"
+      person_id: "ibdbp-sarabethlane"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -448,6 +454,10 @@ people:
       person_id: "20749"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Ken Leigh Rogers"
+      person_id: "63184"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Ken Leigh Rogers"
       person_id: "63184"
     - department: "design"
@@ -584,9 +594,6 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra:
     - instrument: "violin iii"
       performer: "Andy Stein"
@@ -1007,6 +1014,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | "Shorty" McGee; Janson; Reverend Alphonse DuGrasse | Fracaswell Hyman | Understudy/Swing |
 | Constance DuGrasse | Karen E Fraction | Understudy/Swing |
 | Dolly Greene | Sharon Moore | Understudy/Swing |
+| Ensemble | Sara Beth Lane | Understudy/Swing |
 | Kay Jones | Tamara Tunie | Understudy/Swing |
 | Kay Jones | Tamara Tunie Bouquett | Understudy/Swing |
 | Swing | Ken Leigh Rogers | Understudy/Swing |
@@ -1040,6 +1048,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ken Leigh Rogers |
 | Assistant Choreographer | Ken Leigh Rogers |
 | Choreographer | Dan Siretta |
 | Director | Dan Siretta |
@@ -1080,7 +1089,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Jim Semmelman |
 | Casting | Warren Pincus |
 | Dance Captain | Ken Leigh Rogers |

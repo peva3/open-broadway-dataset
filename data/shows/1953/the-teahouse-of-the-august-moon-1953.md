@@ -247,7 +247,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sakini"
+      performer: "Terrance Kilburn"
+      person_id: "103482"
+      covers: null
+      start: null
+      end: null
+    - character: "Lotus Blossom, Old Woman's Daughter"
+      performer: "Barbara Luna"
+      person_id: "8300"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -379,9 +391,15 @@ people:
     - role: "General Manager for the Martin Beck Theatre"
       name: "Louis A Lotito"
       person_id: "68977"
+    - role: "Assistant to Mr. Evans"
+      name: "Emmett Rogers"
+      person_id: "30968"
     - role: "Advertising Representative"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -562,11 +580,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -659,7 +675,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lotus Blossom, Old Woman's Daughter | Barbara Luna | Understudy/Swing |
+| Sakini | Terrance Kilburn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -726,6 +745,8 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Advertising Representative | Fred Golden |
 | Assistant Stage Manager | Jerry Fujikawa, Yuki Shimoda |
+| Assistant to Mr. Evans | Emmett Rogers |
+| Assistant to Mr. Taylor | George Sullivan |
 | General Manager | Robert Rapport |
 | General Manager for the Martin Beck Theatre | Louis A Lotito |
 | Music Contractor | Max Marlin |
@@ -789,13 +810,12 @@ Set in the time-frame of the aftermath of World War II and U.S. occupation of th
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

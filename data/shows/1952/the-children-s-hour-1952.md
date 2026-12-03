@@ -198,6 +198,10 @@ people:
       role: "Costume Designer"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ralph Holmes"
+      person_id: "91084"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -385,6 +389,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ralph Holmes |
+| Assistant Scenic Design by | Ralph Holmes |
 | Costume Design | Anna Hill Johnstone |
 | Costume Designer | Anna Hill Johnstone |
 | Scenic Design | Howard Bay |

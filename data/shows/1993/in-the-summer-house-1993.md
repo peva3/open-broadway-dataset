@@ -343,27 +343,27 @@ people:
       name: "Angela Gari"
       person_id: "4952"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Marcia K McDonald"
       person_id: "72162"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Regine Ott"
       person_id: "ibdbp-regineott"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Miguel Lopez-Castillo"
       person_id: "ibdbp-miguellopezcastillo"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Scott Zielinski"
       person_id: "99093"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "JR Conklin"
       person_id: "49976"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Tom Reiter"
       person_id: "ibdbp-tomreiter"
   producers:
@@ -422,6 +422,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Vocal Coach"
+      name: "Catherine Fitzmaurice"
+      person_id: "ibdbp-catherinefitzmaurice"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -654,10 +657,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Marcia K McDonald, Regine Ott |
-| Assistant Lighting Design | Scott Zielinski |
-| Assistant Scenic Design | Miguel Lopez-Castillo |
-| Assistant Sound Design | JR Conklin, Tom Reiter |
+| Assistant Costume Design by | Marcia K McDonald, Regine Ott |
+| Assistant Lighting Design by | Scott Zielinski |
+| Assistant Scenic Design by | Miguel Lopez-Castillo |
+| Assistant Sound Design by | JR Conklin, Tom Reiter |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair Design | Angela Gari |
@@ -694,6 +697,7 @@ No guest appearances recorded.
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Mireya Hepner |
 | Stage Manager | Mark Dobrow |
+| Vocal Coach | Catherine Fitzmaurice |
 | advertising | Russek Advertising |
 | assistant stage manager | Robert Castro |
 | company manager | Edward J Nelson |

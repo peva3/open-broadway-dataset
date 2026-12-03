@@ -383,6 +383,10 @@ people:
       role: "Director"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Livingston Platt"
+      person_id: "68124"
   producers:
     - role: "producer"
       name: "L Lawrence Weber"
@@ -393,7 +397,22 @@ people:
     - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Charles Alan"
+      person_id: "15887"
+    - role: "Assistant Stage Manager"
+      name: "Whitfield Cook"
+      person_id: "109794"
+    - role: "Assistant Stage Manager"
+      name: "Ray Harper"
+      person_id: "91529"
+    - role: "Assistant Stage Manager"
+      name: "Sam Byrd"
+      person_id: "98048"
+    - role: "Manager and Press Representative"
+      name: "Morris Green"
+      person_id: "81858"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,7 +455,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -562,7 +580,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | Livingston Platt |
 
 ## Producing and Management
 
@@ -573,7 +593,11 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Ray Harper, Sam Byrd, Whitfield Cook |
+| Manager and Press Representative | Morris Green |
+| Stage Manager | Charles Alan |
 
 ## Orchestra
 
@@ -608,7 +632,6 @@ Adele arrives with the police. De Mornay will be able to get an acquittal for Pa
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

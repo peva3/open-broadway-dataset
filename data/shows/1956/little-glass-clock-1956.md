@@ -201,7 +201,7 @@ people:
       person_id: "36298"
     - role: "General Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "General Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"

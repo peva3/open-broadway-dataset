@@ -373,6 +373,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Secretary of State for War"
+      performer: "Arthur Metcalfe"
+      person_id: "7187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -391,6 +398,10 @@ people:
       person_id: "66648"
     - department: "direction"
       role: "Staging"
+      name: "Leslie Banks"
+      person_id: "66648"
+    - department: "direction"
+      role: "Director"
       name: "Leslie Banks"
       person_id: "66648"
   producers:
@@ -539,6 +550,7 @@ No pre-Broadway engagement recorded.
 | Surgeon | Philip Tonge |
 | Tankerton; Surgeon | Philip Tonge |
 | The Secretary of State for War | Arthur Metcalf |
+| The Secretary of State for War | Arthur Metcalfe |
 | Veteran | Wilbur Young |
 | Veteran | Frank Munnell |
 | Veteran | Franklyn Munnell |
@@ -568,6 +580,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leslie Banks |
 | Staging | Leslie Banks |
 | director (staging) | Leslie Banks |
 
@@ -627,3 +640,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady with a Lamp](https://en.wikipedia.org/wiki/The_Lady_with_a_Lamp) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lady-with-a-lamp-11446): opening-night credits, orchestra and understudies.

@@ -129,12 +129,6 @@ people:
     - role: "Co - Producer"
       name: "Robert W Dowling"
       person_id: "94942"
-    - role: "Producer"
-      name: "Robert Whitehead"
-      person_id: "94992"
-    - role: "Producer"
-      name: "Robert W Dowling"
-      person_id: "94942"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -160,6 +154,9 @@ people:
     - role: "General Manager"
       name: "Oscar E Olesen"
       person_id: "86216"
+    - role: "Assistant Company Manager"
+      name: "Robert P. Cohen"
+      person_id: "ibdbp-robertpcohen"
     - role: "Press Associate"
       name: "Patricia Krawitz"
       person_id: "87030"
@@ -451,7 +448,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Robert W Dowling, Robert Whitehead |
-| Producer | Robert W Dowling, Robert Whitehead, Roger L Stevens |
+| Producer | Roger L Stevens |
 | producer | Roger L Stevens |
 | producer (co-producer) | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -461,6 +458,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency |
+| Assistant Company Manager | Robert P. Cohen |
 | Casting | Wayne Carson |
 | General Manager | Oscar E Olesen |
 | Press Associate | Patricia Krawitz |

@@ -145,9 +145,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Charlie"
+      performer: "Fred Burrell"
+      person_id: "36332"
+      covers: null
+      start: null
+      end: null
     - character: "Mr. Foley"
       performer: "James Mishler"
       person_id: "ibdbp-jamesmishler"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Kathryn Shawn"
+      person_id: "ibdbp-kathrynshawn"
       covers: null
       start: null
       end: null
@@ -276,6 +288,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Abbott"
+      name: "Judith Abbott"
+      person_id: "60666"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -434,9 +449,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Charlie | Ed Griffith | Understudy/Swing |
+| Charlie | Fred Burrell | Understudy/Swing |
 | Dr. James Kimbrough | Wallace Engelhardt | Understudy/Swing |
 | Edith Lambert; Grace Kimbrough | Lorraine MacMartin | Understudy/Swing |
 | Kate | Nancy Donohue | Understudy/Swing |
+| Kate | Kathryn Shawn | Understudy/Swing |
 | Mayor Crane | House Jameson | Understudy/Swing |
 | Mr. Foley | James Mishler | Understudy/Swing |
 
@@ -496,6 +513,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Abbott | Judith Abbott |
 | Company Manager | Helen Richards |
 | General Manager | C Edwin Knill |
 | Press Representative | Mary Bryant |

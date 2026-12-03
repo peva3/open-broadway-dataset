@@ -507,6 +507,10 @@ people:
       name: "William Challis"
       person_id: "110376"
     - department: "music"
+      role: "Composer"
+      name: "Franz Lehár"
+      person_id: "36252"
+    - department: "music"
       role: "Lyricist"
       name: "Edward Eliscu"
       person_id: "27841"
@@ -784,6 +788,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Lehár |
 | Lyricist | Edward Eliscu |
 | Musical Director | Hilding Anderson |
 | Orchestration | Hilding Anderson, William Challis |

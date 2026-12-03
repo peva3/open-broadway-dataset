@@ -680,6 +680,22 @@ people:
       role: "Musical Director"
       name: "Max Steiner"
       person_id: "77421"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edward Locke"
+      person_id: "28085"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Earl Lindsay"
@@ -696,6 +712,18 @@ people:
       role: "Staging"
       name: "Lew Morton"
       person_id: "66964"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Earl Lindsay"
+      person_id: "26405"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -716,6 +744,18 @@ people:
       role: "Costume Design"
       name: "Charles LeMaire"
       person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -726,6 +766,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -922,6 +965,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Harry B Smith |
 | Musical Director | Max Steiner |
 | musical director | Max Steiner |
 
@@ -929,6 +974,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JC Huffman, Lew Morton |
+| Musical Staging | Earl Lindsay |
 | Staging | JC Huffman, Lew Morton |
 | choreographer (musical staging) | Earl Lindsay |
 | director (staging) | Lew Morton |
@@ -938,7 +985,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Ernest Schrapps |
+| Costume Designer | Charles LeMaire, Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -946,7 +995,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | L Lawrence Weber |
 
@@ -1001,3 +1050,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-love-call-7890): opening-night credits, orchestra and understudies.

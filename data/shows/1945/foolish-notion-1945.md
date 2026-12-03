@@ -130,6 +130,10 @@ people:
       role: "Music Arrangements"
       name: "Arthur Norris"
       person_id: "7206"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Norris"
+      person_id: "7206"
     - department: "writing"
       role: "playwright"
       name: "Philip Barry"
@@ -156,6 +160,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -214,6 +226,15 @@ people:
     - role: "Press Representative"
       name: "Anne Woll"
       person_id: "5946"
+    - role: "Assistant to Mr. Wilson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Wilson"
+      name: "Richard Haas"
+      person_id: "92786"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,6 +350,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Norris |
 | Music Arrangements | Arthur Norris |
 | composer | Arthur Norris |
 | music arranger | Arthur Norris |
@@ -345,7 +367,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -361,6 +385,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Business Manager | Sara Greenspan |
 | Assistant Stage Manager | Frances Harison |
+| Assistant to Mr. Mielziner | John Harvey |
+| Assistant to Mr. Wilson | Lisa Jalowetz, Richard Haas |
 | Casting Assistant | Bettina Cerf |
 | Company Manager | Peter Davis |
 | General Press Representative | Alfred H Tamarin |
@@ -419,3 +445,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/foolish-notion-1680): opening-night credits, orchestra and understudies.

@@ -230,12 +230,12 @@ people:
     - role: "Production Photographer"
       name: "Martha Swope and Associates"
       person_id: "pbp-marthaswopeandassociates"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Martin Teitel"
+      person_id: "75377"
+    - role: "Production Assistant"
+      name: "Ann Harada"
+      person_id: "5286"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,11 +412,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Marshall B Purdy |
 | General Manager | Brent Peek Productions |
 | General Press Representative | Zarem Inc. |
+| Production Assistant | Ann Harada |
+| Production Associate | Martin Teitel |
 | Production Photographer | Martha Swope and Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | R Nelson Barbee |

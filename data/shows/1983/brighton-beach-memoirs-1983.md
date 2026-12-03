@@ -151,7 +151,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Nicholas Strouse"
-      person_id: "pbp-nicholasstrouse"
+      person_id: "ibdbp-nicholasstrouse"
       billing: null
       start: null
       end: null
@@ -360,6 +360,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Kate Jerome, Blanche Morton"
+      performer: "Maggie Burke"
+      person_id: "71618"
+      covers: null
+      start: null
+      end: null
     - character: "Nora Morton"
       performer: "Marissa Chibas"
       person_id: "74275"
@@ -405,6 +411,18 @@ people:
     - character: "Eugene Jerome"
       performer: "Roger Raines"
       person_id: "pbp-rogerraines"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Jonathan Silverman"
+      person_id: "59200"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Nicholas Strouse"
+      person_id: "ibdbp-nicholasstrouse"
       covers: null
       start: null
       end: null
@@ -592,7 +610,7 @@ people:
       person_id: "59334"
     - role: "Company Manager"
       name: "Maria Anderson"
-      person_id: "pbp-mariaanderson"
+      person_id: "ibdbp-mariaanderson"
     - role: "Assistant Company Manager"
       name: "Jane Robinson"
       person_id: "52733"
@@ -629,9 +647,15 @@ people:
     - role: "Press Associate"
       name: "Jim Baldassare"
       person_id: "55435"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Steve Saklad"
+      person_id: "101585"
+    - role: "Assistant to Ms. Zipprodt"
+      name: "Richard Hornung"
+      person_id: "92829"
+    - role: "Assistant to Ms. Musser"
+      name: "Kirk Bookman"
+      person_id: "63921"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1002,11 +1026,11 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Peter Birkenhead |
 | Unnamed role | Robert Sean Leonard |
 | Unnamed role | Robin Morse |
+| Unnamed role | Nicholas Strouse |
 | Unnamed role | Elizabeth Perkins |
 | Unnamed role | Elizabeth Ward |
 | Unnamed role | Jennifer Blanc |
 | Unnamed role | Jon Cryer |
-| Unnamed role | Nicholas Strouse |
 | Unnamed role | Olivia Laurel Mates |
 | Unnamed role | Roger Raines |
 | Unnamed role | Wendy Gazelle |
@@ -1019,7 +1043,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Blanche Morton, Kate Jerome | Dorothy Holland | Understudy/Swing |
 | Eugene Jerome | Evan Handler | Understudy/Swing |
+| Eugene Jerome | Jonathan Silverman | Understudy/Swing |
 | Eugene Jerome | Josh Hamilton | Understudy/Swing |
+| Eugene Jerome | Nicholas Strouse | Understudy/Swing |
 | Eugene Jerome | Jon Cryer | Understudy/Swing |
 | Eugene Jerome | Marc Riffon | Understudy/Swing |
 | Eugene Jerome | Roger Raines | Understudy/Swing |
@@ -1027,6 +1053,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jack Jerome | Stefan Gierasch | Understudy/Swing |
 | Jack Jerome | Robert Levine | Understudy/Swing |
 | Kate Jerome, Blanche Morton | Donna Haley | Understudy/Swing |
+| Kate Jerome, Blanche Morton | Maggie Burke | Understudy/Swing |
 | Laurie Morton | Pamela Segall | Understudy/Swing |
 | Laurie Morton | Sarah Rose | Understudy/Swing |
 | Laurie Morton | Theresa Diane | Understudy/Swing |
@@ -1101,8 +1128,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mark Schoenfeld, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Mark Schoenfeld, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jane Robinson |
+| Assistant to Mr. Mitchell | Steve Saklad |
+| Assistant to Ms. Musser | Kirk Bookman |
+| Assistant to Ms. Zipprodt | Richard Hornung |
 | California Casting | Hank McCann |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Bruce Birkenhead, Maria Anderson |

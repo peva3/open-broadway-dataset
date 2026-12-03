@@ -149,6 +149,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hall Johnson Choir"
+      performer: "Laura Adamson"
+      person_id: "ibdbp-lauraadamson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "James Armstrong"
+      person_id: "51163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Olive Ball"
+      person_id: "85819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Mable Bergen"
+      person_id: "ibdbp-mablebergen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Wilbur Bradley"
+      person_id: "ibdbp-wilburbradley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Maudiva Brown"
+      person_id: "ibdbp-maudivabrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "William Davis"
+      person_id: "110478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Teppy Fletcher"
+      person_id: "ibdbp-teppyfletcher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Roxie Foster"
+      person_id: "96469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Bessie Guy"
+      person_id: "10210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Jesse Hawkins"
+      person_id: "55106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Lola Hayes"
+      person_id: "68421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Victoria Henderson"
+      person_id: "ibdbp-victoriahenderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Alvaleta Hudson"
+      person_id: "ibdbp-alvaletahudson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Richard James"
+      person_id: "92851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Katherine Dunham Dancer"
+      performer: "Eartha Kitt"
+      person_id: "26495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Ruthena Matson"
+      person_id: "97509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Willie Mays"
+      person_id: "111769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Violet McDowell"
+      person_id: "107697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Florence Moriles"
+      person_id: "ibdbp-florencemoriles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Massie Patterson"
+      person_id: "76433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Bertha Powell"
+      person_id: "10025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "George Rayston"
+      person_id: "ibdbp-georgerayston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Eugene Robinson"
+      person_id: "ibdbp-eugenerobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Joe Smith"
+      person_id: "56513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "J. De Witt Spencer"
+      person_id: "pbp-jdewittspencer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "John Weaver"
+      person_id: "58800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherine Dunham Dancer"
+      performer: "Enid Williams"
+      person_id: "31048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Jessie Williams"
+      person_id: "55313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hall Johnson Choir"
+      performer: "Robert Woodland"
+      person_id: "95012"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -165,6 +382,46 @@ people:
       role: "Musical Director"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Composer"
+      name: "Al Moritz"
+      person_id: "1644"
+    - department: "music"
+      role: "Composer"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Composer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Composer"
+      name: "Morey Amsterdam"
+      person_id: "81784"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Moritz"
+      person_id: "1644"
+    - department: "music"
+      role: "Lyricist"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Lyricist"
+      name: "Morey Amsterdam"
+      person_id: "81784"
+    - department: "music"
+      role: "Choral Director"
+      name: "Hall Johnson"
+      person_id: "42977"
+    - department: "music"
+      role: "Musical Director"
+      name: "Billy Butler"
+      person_id: "11475"
     - department: "direction"
       role: "director"
       name: "Jed Harris"
@@ -185,6 +442,10 @@ people:
       role: "Choreographer"
       name: "Katherine Dunham"
       person_id: "62242"
+    - department: "direction"
+      role: "Director"
+      name: "Monroe B Hack"
+      person_id: "81688"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
@@ -197,6 +458,14 @@ people:
       role: "Costume Design"
       name: "Kasia"
       person_id: "pbp-kasia"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kasia"
+      person_id: "pbp-kasia"
   producers:
     - role: "producer"
       name: "Irvin Shapiro"
@@ -207,7 +476,28 @@ people:
     - role: "Producer"
       name: "Doris Cole Abrahams"
       person_id: "pbp-doriscoleabrahams"
-  crew: []
+    - role: "Producer"
+      name: "Doris Cole"
+      person_id: "ibdbp-doriscole"
+  crew:
+    - role: "General Manager"
+      name: "Gerald Goode"
+      person_id: "39879"
+    - role: "Company Manager"
+      name: "Joseph Moss"
+      person_id: "59869"
+    - role: "General Stage Manager"
+      name: "Harry Altner"
+      person_id: "43717"
+    - role: "Assistant Stage Manager"
+      name: "J. De Witt Spencer"
+      person_id: "pbp-jdewittspencer"
+    - role: "Casting"
+      name: "Max Richard"
+      person_id: "ibdbp-maxrichard"
+    - role: "Press Representative"
+      name: "Bernard Simon"
+      person_id: "9686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,7 +541,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -293,6 +582,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Katherine Dunham Dancer | Eartha Kitt |
+| Hall Johnson Choir | Bertha Powell |
+| Hall Johnson Choir | Bessie Guy |
+| Hall Johnson Choir | Violet McDowell |
+| Hall Johnson Choir | William Davis |
+| Hall Johnson Choir | Willie Mays |
+| Hall Johnson Choir | James Armstrong |
+| Hall Johnson Choir | Jessie Williams |
+| Hall Johnson Choir | Lola Hayes |
+| Hall Johnson Choir | Massie Patterson |
+| Hall Johnson Choir | Olive Ball |
+| Hall Johnson Choir | Robert Woodland |
+| Hall Johnson Choir | Ruthena Matson |
+| Hall Johnson Choir | George Rayston |
+| Hall Johnson Choir | Laura Adamson |
+| Hall Johnson Choir | Mable Bergen |
+| Hall Johnson Choir | Maudiva Brown |
+| Katherine Dunham Dancer | Albert Popwell |
+| Katherine Dunham Dancer | Enid Williams |
+| Katherine Dunham Dancer | Jesse Hawkins |
+| Katherine Dunham Dancer | Joe Smith |
+| Katherine Dunham Dancer | John Weaver |
+| Katherine Dunham Dancer | Richard James |
+| Katherine Dunham Dancer | Roxie Foster |
+| Katherine Dunham Dancer | Alvaleta Hudson |
+| Katherine Dunham Dancer | Eugene Robinson |
+| Katherine Dunham Dancer | Florence Moriles |
+| Katherine Dunham Dancer | Teppy Fletcher |
+| Katherine Dunham Dancer | Victoria Henderson |
+| Katherine Dunham Dancer | Wilbur Bradley |
+| Katherine Dunham Dancer | J. De Witt Spencer |
 | Performer | Talley Beatty |
 | Performer | The Chocolateers |
 | Performer | The+Katherine+Dunham+Dancers |
@@ -329,7 +649,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Hall Johnson |
+| Choral Director | Hall Johnson |
+| Composer | Al Moritz, Duke Ellington, EY Harburg, Morey Amsterdam |
+| Lyricist | Al Moritz, Duke Ellington, EY Harburg, Morey Amsterdam |
+| Musical Director | Billy Butler, Hall Johnson |
 | composer/lyricist | Al Moritz |
 | musical director | Hall Johnson |
 
@@ -338,7 +661,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Katherine Dunham |
-| Director | Moe Hack |
+| Director | Moe Hack, Monroe B Hack |
 | choreographer | Katherine Dunham |
 | director | Jed Harris |
 | director (staging) | Moe Hack |
@@ -348,19 +671,28 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kasia |
+| Costume Designer | Kasia |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Doris Cole Abrahams, Irvin Shapiro |
+| Producer | Doris Cole, Doris Cole Abrahams, Irvin Shapiro |
 | producer | Irvin Shapiro |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | J. De Witt Spencer |
+| Casting | Max Richard |
+| Company Manager | Joseph Moss |
+| General Manager | Gerald Goode |
+| General Stage Manager | Harry Altner |
+| Press Representative | Bernard Simon |
 
 ## Orchestra
 
@@ -394,7 +726,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -406,3 +737,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blue-holiday-1701): opening-night credits, orchestra and understudies.

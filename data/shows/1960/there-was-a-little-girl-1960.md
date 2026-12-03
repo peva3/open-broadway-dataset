@@ -258,11 +258,11 @@ people:
       name: "Ronald Demann"
       person_id: "95743"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ming Cho Lee"
       person_id: "80250"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Hugh Hardy"
       person_id: "47673"
   producers:
@@ -278,9 +278,6 @@ people:
     - role: "Producer"
       name: "Lawrence Carr"
       person_id: "65265"
-    - role: "Associate Producer"
-      name: "Theatrical Interests Plan, Inc."
-      person_id: "pbp-theatricalinterestsplaninc"
   crew:
     - role: "general manager"
       name: "Ben F Stein"
@@ -333,6 +330,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Val Ruffino"
       person_id: "106537"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -505,7 +505,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Hugh Hardy, Ming Cho Lee |
+| Assistant Scenic Design by | Hugh Hardy, Ming Cho Lee |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Patton Campbell |
 | Costume Designer | Patton Campbell |
@@ -524,7 +524,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Theatrical Interests Plan, Inc. |
 | Producer | Lawrence Carr, Robert Fryer |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fryer |
@@ -535,6 +534,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Don Josephson, Fred Golden |
 | Assistant Stage Manager | Phillip Pruneau, Val Ruffino |
+| Assistant to Mr. Logan | Joseph Curtis |
 | Company Manager | David Lawlor |
 | General Manager | Ben F Stein |
 | Press Representative | Betty Lee Hunt |

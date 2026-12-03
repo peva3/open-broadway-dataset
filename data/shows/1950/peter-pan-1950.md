@@ -394,6 +394,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter Pan"
+      performer: "Anne Jackson"
+      person_id: "5840"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -545,6 +551,9 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Orchestra Personnel Manager"
+      name: "Gerald Rudy"
+      person_id: "39934"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -817,6 +826,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mermaid; Tiger Lilly | Lucy Hillary | Understudy/Swing |
 | Mr. Darling | Vincent Beck | Understudy/Swing |
 | Mrs. Darling | Eleanor Winter | Understudy/Swing |
+| Peter Pan | Anne Jackson | Understudy/Swing |
 | Peter Pan | Barbara Baxley | Understudy/Swing |
 | Pirate | Kenneth Utt | Understudy/Swing |
 | Wendy Moira Angela Darling | Stephanie Augustine | Understudy/Swing |
@@ -883,6 +893,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth Utt |
 | General Manager | Al Goldin |
 | Musical Coordinator | Trude Rittman |
+| Orchestra Personnel Manager | Gerald Rudy |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Phil Stein |

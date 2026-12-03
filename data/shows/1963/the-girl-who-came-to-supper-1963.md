@@ -490,11 +490,19 @@ people:
       name: "Jay Blackton"
       person_id: "53245"
     - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
       role: "Vocal arrangements by"
       name: "Jay Blackton"
       person_id: "53245"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "writing"
@@ -581,6 +589,9 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Assistant to Mr. Layton"
+      name: "Wakefield Poole"
+      person_id: "108766"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -799,9 +810,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Music Orchestrations | Robert Russell Bennett |
-| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Jay Blackton |
+| Orchestrator | Robert Russell Bennett |
 | Vocal Arrangements | Jay Blackton |
 | Vocal arrangements by | Jay Blackton |
 | composer | Noel Coward |
@@ -840,6 +853,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Layton | Wakefield Poole |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Samuel Liff |
 | Stage Manager | Jerry Adler |

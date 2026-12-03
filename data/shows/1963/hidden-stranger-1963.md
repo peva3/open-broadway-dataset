@@ -81,7 +81,7 @@ people:
       note: null
     - character: "Nurse"
       performer: "Ruth Brian"
-      person_id: "pbp-ruthbrian"
+      person_id: "ibdbp-ruthbrian"
       billing: null
       start: null
       end: null
@@ -200,6 +200,10 @@ people:
       role: "Scenic Designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
     - department: "design"
       role: "Lighting Designer"
       name: "Leo Kerz"
@@ -363,6 +367,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | Leo Kerz |
 | Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |

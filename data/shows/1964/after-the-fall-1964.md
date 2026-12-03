@@ -219,7 +219,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Others"
+      performer: "Clinton Kimbrough"
+      person_id: "19166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others"
+      performer: "John Phillip Law"
+      person_id: "58341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Others"
+      performer: "Barry Primus"
+      person_id: "8585"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Stanley Beck"
+      person_id: "100842"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Cunningham"
+      person_id: "98951"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Faye Dunaway"
+      person_id: "33548"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Crystal Field"
+      person_id: "20075"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lou Frizzell"
+      person_id: "68886"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Greene"
+      person_id: "51580"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patricia Roe"
+      person_id: "87104"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Harold Scott"
+      person_id: "43423"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Diane Shalet"
+      person_id: "23408"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Morgan Sterne"
+      person_id: "81812"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jack Waltzer"
+      person_id: "50728"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -406,11 +493,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -485,6 +570,9 @@ No pre-Broadway engagement recorded.
 | Mickey | Ralph Meeker |
 | Nurse | Faye Dunaway |
 | Nurse; Secretary | Diane Shalet |
+| Others | Clinton Kimbrough |
+| Others | John Phillip Law |
+| Others | Barry Primus |
 | Porter | Jack Waltzer |
 | Quentin | Jason Robards Jr. |
 | Quentin | Jason Robards Jr. |
@@ -499,7 +587,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | Stanley Beck | Understudy/Swing |
+| Understudy/Swing | Crystal Field | Understudy/Swing |
+| Understudy/Swing | Diane Shalet | Understudy/Swing |
+| Understudy/Swing | Faye Dunaway | Understudy/Swing |
+| Understudy/Swing | Harold Scott | Understudy/Swing |
+| Understudy/Swing | Jack Waltzer | Understudy/Swing |
+| Understudy/Swing | James Greene | Understudy/Swing |
+| Understudy/Swing | Lou Frizzell | Understudy/Swing |
+| Understudy/Swing | Morgan Sterne | Understudy/Swing |
+| Understudy/Swing | Patricia Roe | Understudy/Swing |
+| Understudy/Swing | Scott Cunningham | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -596,14 +696,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

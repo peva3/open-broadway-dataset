@@ -367,6 +367,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kanakis"
+      performer: "Ali Hafid"
+      person_id: "ibdbp-alihafid"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Anna Maria Fanizzi"
@@ -504,7 +511,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -547,6 +554,10 @@ people:
       role: "Choreographer"
       name: "Ronald Field"
       person_id: "95752"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Tom Rolla"
+      person_id: "105588"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -615,6 +626,10 @@ people:
       role: "Make-up Designer"
       name: "Dick Smith"
       person_id: "23525"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "David Jenkins"
+      person_id: "21887"
   producers:
     - role: "Producer"
       name: "Harold Prince"
@@ -683,6 +698,15 @@ people:
     - role: "Press Representative"
       name: "David Rothenberg"
       person_id: "22220"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "Assistant to Mr. Hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "Assistant to Mr. Aronson"
+      name: "Jay Moore"
+      person_id: "53326"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -994,6 +1018,7 @@ No pre-Broadway engagement recorded.
 | Grigoris | Wayne Boyd |
 | Irini | Connie Burnett |
 | Kanakis | Al Hafid |
+| Kanakis | Ali Hafid |
 | Katapolis | Richard Nieves |
 | Konstandi | Joseph Alfasa |
 | Konstantinos | Angelo Saridis |
@@ -1071,8 +1096,8 @@ No guest appearances recorded.
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
+| Orchestrator | Don Walker |
 | composer | John Kander |
 | dance music arranger | Dorothea Freitag |
 | lyricist | Fred Ebb |
@@ -1083,6 +1108,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Tom Rolla |
 | Associate Choreographer | Tom Rolla |
 | Choreographer | Ron Field, Ronald Field |
 | Director | Harold Prince |
@@ -1095,6 +1121,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | David Jenkins |
+| Associate Lighting Design by | David Jenkins |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | D Rusty Bonaccorso |
@@ -1123,6 +1150,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bob Burland |
+| Assistant to Miss Zipprodt | Domingo Rodriguez |
+| Assistant to Mr. Aronson | Jay Moore |
+| Assistant to Mr. Hastings | Arthur Wagner |
 | Casting | Shirley Rich |
 | Company Manager | Warren O'Hara |
 | Dance Captain | George Martin |

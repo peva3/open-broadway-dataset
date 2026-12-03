@@ -195,7 +195,7 @@ people:
       name: "Langston Hughes"
       person_id: "64592"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Martin"
       person_id: "22042"
     - department: "writing"
@@ -393,9 +393,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | David Martin |
 | Lyricist | Langston Hughes |
-| Music orchestrated by | David Martin |
 | Musical Director | Sticks Evans |
 | Orchestrations | David Martin |
+| Orchestrator | David Martin |
 | bookwriter/lyricist | Langston Hughes |
 
 ## Direction and Choreography

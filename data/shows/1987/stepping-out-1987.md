@@ -298,6 +298,10 @@ people:
       role: "Make-up Designer"
       name: "Kelvin R Trahan"
       person_id: "63126"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -363,9 +367,6 @@ people:
     - role: "General Press Representative"
       name: "The Jacksina Company"
       person_id: "103802"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,6 +611,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Craig Miller |
+| Associate Lighting Design by | Craig Miller |
 | Costume Design | Neil Spisak |
 | Costume Designer | Neil Spisak |
 | Hair Design | Kelvin R Trahan |
@@ -643,7 +645,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Lyons/ Isaacson |
 | General Manager | Next Wave Management |
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |

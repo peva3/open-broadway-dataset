@@ -618,6 +618,10 @@ people:
       role: "Lyricist"
       name: "Irving Berlin"
       person_id: "48723"
+    - department: "music"
+      role: "Music arrangements for dances by"
+      name: "Pvt. Melvin Pahl"
+      person_id: "pbp-pvtmelvinpahl"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Mendelsohn"
@@ -874,6 +878,7 @@ No guest appearances recorded.
 | Composer | Irving Berlin |
 | Lyricist | Irving Berlin |
 | Music Arrangements for Dances | Pvt. Melvin Pahl |
+| Music arrangements for dances by | Pvt. Melvin Pahl |
 | Musical Director | Milton Rosenstock |
 | composer | Irving Berlin |
 | musical director | Milton Rosenstock |

@@ -166,9 +166,6 @@ people:
     - role: "Producer"
       name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
       person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
-    - role: "Associate Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "Dean Compton"
@@ -236,6 +233,15 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Miss Aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "Assistant to Mr. Conklin"
+      name: "James Singelis"
+      person_id: "52156"
+    - role: "Assistant to Martin Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,7 +442,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bernard Gersten |
 | Consultant to the Producer | Novella Nelson |
 | Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
@@ -447,6 +452,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
+| Assistant to Martin Aronstein | Lawrence Metzler |
+| Assistant to Miss Aldredge | Hilary Rosenfeld |
+| Assistant to Mr. Conklin | James Singelis |
 | Company Manager for NY Shakespeare Festival at Lincoln Center | Charles Willard |
 | General Manager for NY Shakespeare Festival | David Black |
 | General Manager for NY Shakespeare Festival at Lincoln Center | Robert Kamlot |

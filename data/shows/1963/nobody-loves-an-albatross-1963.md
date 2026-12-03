@@ -161,6 +161,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Phil Matthews, Bert Howell"
+      performer: "Joseph Bernard"
+      person_id: "59422"
+      covers: null
+      start: null
+      end: null
+    - character: "L. T. Whitman"
+      performer: "Jack Bittner"
+      person_id: "50085"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Washington"
+      performer: "Jeannette DuBois"
+      person_id: "54075"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane Bentley"
+      performer: "Joy Stark"
+      person_id: "60470"
+      covers: null
+      start: null
+      end: null
+    - character: "Nat Bentley"
+      performer: "Alan Manson"
+      person_id: "1875"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +230,18 @@ people:
       role: "Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -232,6 +274,12 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Assistant to Mr. Armstrong"
+      name: "Robert Darling"
+      person_id: "93959"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -361,9 +409,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Diane Bentley | Joy Stark | Understudy/Swing |
 | Hildy Jones; Marge Weber | Evelyn Russell | Understudy/Swing |
 | Jean Hart; Linda | Beverly Penberthy | Understudy/Swing |
+| L. T. Whitman | Jack Bittner | Understudy/Swing |
 | Mike Harper; Victor Talsey | Barnard Hughes | Understudy/Swing |
+| Nat Bentley | Alan Manson | Understudy/Swing |
+| Phil Matthews, Bert Howell | Joseph Bernard | Understudy/Swing |
+| Sarah Washington | Jeannette DuBois | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -394,8 +447,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Florence Klotz |
 | scenic designer | Will Steven Armstrong |
 
@@ -410,6 +466,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Armstrong | Robert Darling |
+| General Manager | Walter Fried |
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Joseph Bernard |
@@ -456,3 +514,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nobody Loves an Albatross](https://en.wikipedia.org/wiki/Nobody_Loves_an_Albatross) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/nobody-loves-an-albatross-3050): opening-night credits, orchestra and understudies.

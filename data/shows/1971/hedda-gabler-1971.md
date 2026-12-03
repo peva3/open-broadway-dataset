@@ -159,7 +159,10 @@ people:
       person_id: "11191"
     - role: "General Manager"
       name: "Edmonstone F. Thompson, Jr."
-      person_id: "pbp-edmonstonefthompsonjr"
+      person_id: "ibdbp-edmonstonefthompsonjr"
+    - role: "Production Supervisor"
+      name: "Michael Thoma"
+      person_id: "79226"
     - role: "Stage Manager"
       name: "F Mitchell Dana"
       person_id: "33240"
@@ -364,6 +367,7 @@ No music credits recorded.
 | Assistant Stage Manager | Haig Shepherd, Susan Walker |
 | General Manager | Bill Liberman, Edmonstone F. Thompson, Jr. |
 | Press Representative | Samuel J Friedman, Shirley Herz |
+| Production Supervisor | Michael Thoma |
 | Stage Manager | F Mitchell Dana |
 | press representative | Shirley Herz |
 

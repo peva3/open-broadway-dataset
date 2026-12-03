@@ -145,6 +145,18 @@ people:
       role: "Vocal Arrangements"
       name: "John McKinney"
       person_id: "58125"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John McKinney"
+      person_id: "58125"
     - department: "direction"
       role: "director"
       name: "Gary Pearle"
@@ -195,6 +207,26 @@ people:
       person_id: "50460"
     - department: "design"
       role: "Hair Design"
+      name: "Peg Schierholz"
+      person_id: "88456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Lynch"
+      person_id: "105493"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
       name: "Peg Schierholz"
       person_id: "88456"
   producers:
@@ -304,6 +336,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "ibdbp-jamessapp"
+    - role: "Assistant to Mr. Lynch"
+      name: "Adrianne Lobel"
+      person_id: "1193"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Bruce Doctor"
@@ -609,7 +650,9 @@ No guest appearances recorded.
 | Conductor | Mel Marvin |
 | Music Arrangements | Mel Marvin |
 | Music Orchestrations | John McKinney |
+| Orchestrator | John McKinney |
 | Vocal Arrangements | John McKinney, Mel Marvin |
+| Vocal arrangements by | John McKinney, Mel Marvin |
 | assistant conductor | Clay Fullum |
 | conductor | Mel Marvin |
 | orchestrator | John McKinney |
@@ -628,10 +671,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Peg Schierholz |
+| Hair Designer | Peg Schierholz |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Tom Lynch |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Jess Goldstein |
 | hair designer | Peg Schierholz |
 | logo designer | Frederic Marvin |
@@ -654,14 +702,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Marie King |
+| Assistant to Mr. Lynch | Adrianne Lobel |
 | Casting | Deborah Brown |
 | Company Manager | James A Gerald |
 | Dance Captain | Wayne Bryan |
 | General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | Music Contractor | Dean Plank |
+| Press Representative | James Sapp |
 | Production Coordinator | Brent Peek |
-| Production Stage Manager | Steven Beckler |
+| Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marie King |
@@ -746,5 +796,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tintypes](https://en.wikipedia.org/wiki/Tintypes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tintypes-3973): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

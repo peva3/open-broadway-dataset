@@ -567,7 +567,7 @@ people:
       name: "Steven Margoshes"
       person_id: "101686"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Brohn"
       person_id: "11056"
     - department: "music"
@@ -620,6 +620,18 @@ people:
       person_id: "41911"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Veda Jackson"
+      person_id: "106772"
+    - department: "direction"
+      role: "Director"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Baayork Lee"
+      person_id: "8018"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Veda Jackson"
       person_id: "106772"
     - department: "design"
@@ -762,15 +774,6 @@ people:
     - role: "Consulting Producer"
       name: "Janet Robinson"
       person_id: "52937"
-    - role: "Producer"
-      name: "Harper Sibley"
-      person_id: "43500"
-    - role: "Producer"
-      name: "June Curtis"
-      person_id: "61403"
-    - role: "Producer"
-      name: "Renee Blau"
-      person_id: "pbp-reneeblau"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -868,6 +871,9 @@ people:
     - role: "Promotions"
       name: "Peter W. Duke Associates, Inc."
       person_id: "pbp-peterwdukeassociatesinc"
+    - role: "Assistant Company Manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
     - role: "Production Stage Manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
@@ -1061,9 +1067,9 @@ No guest appearances recorded.
 | Lyricist | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
 | Music Arrangements | Steve Margoshes |
 | Music Orchestrations | William David Brohn |
-| Music orchestrated by | Bill Brohn |
 | Musical Director | Steve Margoshes, Steven Margoshes |
 | Musical Supervisor | Steve Margoshes, Steven Margoshes |
+| Orchestrator | Bill Brohn |
 | assistant conductor | Donald Rebic |
 | composer/lyricist | Norman Thalheimer |
 | music arrangements | Steven Margoshes |
@@ -1074,10 +1080,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Veda Jackson |
 | Assistant Choreographer | Veda Jackson |
 | Assistant Director | Greg Smith |
-| Choreographer | Kenny Ortega |
-| Director | Kenny Ortega |
+| Choreographer | Baayork Lee, Kenny Ortega |
+| Director | Kenny Ortega, Thommie Walsh |
 | assistant choreographer | Veda Jackson |
 | assistant director | Greg Smith |
 | director/choreographer | Kenny Ortega |
@@ -1113,7 +1120,7 @@ No guest appearances recorded.
 | Associate Producer | France Weiner, Paul Faske, Peter Duke |
 | Co-Producer | Harper Sibley, June Curtis, Renee Blau |
 | Consulting Producer | Janet Robinson |
-| Producer | Arnold Bruck, Dolores Quinton, Harper Sibley, James Kabler, John Ricciardelli, Joseph DioGuardi, June Curtis, Leo Rosenthal, Malcolm Cooke, Renee Blau, Tom Kaye, William May |
+| Producer | Arnold Bruck, Dolores Quinton, James Kabler, John Ricciardelli, Joseph DioGuardi, Leo Rosenthal, Malcolm Cooke, Tom Kaye, William May |
 | associate producer | France Weiner |
 | consulting producer | Janet Robinson |
 | producer | Leo Rosenthal |
@@ -1125,7 +1132,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Assistant Company Manager | Tom Santopietro |
+| Assistant Company Manager | Thomas P Santopietro, Tom Santopietro |
 | Assistant Stage Manager | Sherry Cohen |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Jean Rocco |

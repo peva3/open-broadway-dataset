@@ -442,6 +442,9 @@ people:
     - role: "Associate Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,6 +653,7 @@ No design credits recorded.
 | General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
 | Press Secretary | Edith L. Kean |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | Keene Curtis |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Howard Fischer |

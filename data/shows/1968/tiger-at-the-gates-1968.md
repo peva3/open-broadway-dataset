@@ -346,6 +346,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -386,6 +390,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -393,6 +409,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -404,6 +423,12 @@ people:
       name: "James Kershaw"
       person_id: "51750"
     - role: "Stage Manager [Paris]"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Production Stage Manager"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
   orchestra: []
@@ -552,6 +577,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
@@ -566,8 +592,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Fred Voelpel |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -576,14 +605,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Kershaw |
 | Production Stage Manager [Paris] | James Kershaw |
+| Stage Manager | Barbara Mae Phillips |
 | Stage Manager [Paris] | Barbara Mae Phillips |
 | production stage manager | James Kershaw |
 | stage manager | Barbara Mae Phillips |
@@ -626,3 +657,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tiger-at-the-gates-3146): opening-night credits, orchestra and understudies.

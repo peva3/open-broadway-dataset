@@ -223,6 +223,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Michael Brick"
+      performer: "Thomas Leopold"
+      person_id: "104606"
+      covers: null
+      start: null
+      end: null
     - character: "Patron from Sheridan Square, Patron in Chaps"
       performer: "Valentine Mayer"
       person_id: "106562"
@@ -232,6 +238,12 @@ people:
     - character: "Chris, Claude Perkins"
       performer: "John Mintun"
       person_id: "ibdbp-johnmintun"
+      covers: null
+      start: null
+      end: null
+    - character: "Googie Gomez"
+      performer: "Chi Chi Navarro"
+      person_id: "ibdbp-chichinavarro"
       covers: null
       start: null
       end: null
@@ -360,6 +372,9 @@ people:
     - role: "Company Manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "Production Supervisor"
+      name: "Mitch Miller"
+      person_id: "81172"
     - role: "Stage Manager"
       name: "Steve Beckler"
       person_id: "101480"
@@ -568,6 +583,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gaetano Proclo, Carmine Vespucci | Michael Egan | Understudy/Swing |
 | Googie Gomez | Hortensia Colorado | Understudy/Swing |
 | Googie Gomez | Arlene Fontana | Understudy/Swing |
+| Googie Gomez | Chi Chi Navarro | Understudy/Swing |
+| Michael Brick | Thomas Leopold | Understudy/Swing |
 | Michael Brick | Bruce Bauer | Understudy/Swing |
 | Michael Brick | Michael Beirne | Understudy/Swing |
 | Patron from Sheridan Square, Patron in Chaps | Valentine Mayer | Understudy/Swing |
@@ -632,6 +649,7 @@ No music credits recorded.
 | General Press Representative | Michael Alpert Public Relations |
 | Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
 | Production Stage Manager | Larry Forde |
+| Production Supervisor | Mitch Miller |
 | Stage Manager | Steve Beckler, Steven Beckler |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |

@@ -220,6 +220,12 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Jujamcyn Theaters / Robert G. Wolff"
+      person_id: "ibdbp-jujamcyntheatersrobertgwolff"
+    - role: "Assistant to the Producer"
+      name: "Leslie Butler"
+      person_id: "66662"
   crew:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -275,15 +281,12 @@ people:
     - role: "Production Stage Manager"
       name: "William Buxton"
       person_id: "110322"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Mr. Aulisi"
+      name: "Marsha Eck"
+      person_id: "ibdbp-marshaeck"
+    - role: "Assistant to Ms. Musser"
+      name: "Vivien Leone"
+      person_id: "108228"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,18 +449,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Emanuel Azenberg, Jerome Minskoff, Jujamcyn Theaters |
+| Assistant to the Producer | Leslie Butler |
+| Producer | Emanuel Azenberg, Jerome Minskoff, Jujamcyn Theaters, Jujamcyn Theaters / Robert G. Wolff |
 | producer | Jerome Minskoff |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to Mr. Aulisi | Marsha Eck |
+| Assistant to Ms. Musser | Vivien Leone |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Brian Dunbar |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | William Buxton, William D. Buxton, Jr. |
 | Stage Manager | Steven Shaw |
 | Technical Supervisor | Theatrical Services, Inc. |

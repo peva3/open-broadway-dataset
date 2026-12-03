@@ -186,6 +186,18 @@ people:
       role: "Make-Up Artist"
       name: "Michael Thomas"
       person_id: "pbp-michaelthomas"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carol Luiken"
+      person_id: "14772"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Mathias and Myers"
@@ -369,9 +381,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carol Luiken |
+| Costume Designer | Carol Luiken |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Artist | Michael Thomas |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Carol Luiken |
 | lighting designer | Ken Billington |
 | scenic designer | David Jenkins |
@@ -441,3 +456,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Checking Out (play)](https://en.wikipedia.org/wiki/Checking_Out_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/checking-out-3852): opening-night credits, orchestra and understudies.

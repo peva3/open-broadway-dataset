@@ -260,6 +260,12 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Assistant to Mr. Lloyd"
+      name: "Kenneth Lloyd Mapes"
+      person_id: "63390"
+    - role: "Assistant to Mr. Lloyd"
+      name: "Trew Hocker"
+      person_id: "pbp-trewhocker"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -500,6 +506,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Lloyd | Kenneth Lloyd Mapes, Trew Hocker |
 | Company Manager | Joseph Harris |
 | Press Representative | Arthur Cantor, John L Toohey |
 | Production Stage Manager | Windsor Lewis |

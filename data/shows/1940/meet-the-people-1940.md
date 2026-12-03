@@ -310,8 +310,8 @@ people:
       person_id: "27841"
     - department: "music"
       role: "Orchestrator"
-      name: "Archey Bleyer"
-      person_id: "6448"
+      name: "Archie Bleyer"
+      person_id: "ibdbp-archiebleyer"
     - department: "music"
       role: "Orchestrator"
       name: "Charles F Miller"
@@ -324,6 +324,10 @@ people:
       role: "Orchestrator"
       name: "David Raksin"
       person_id: "22177"
+    - department: "music"
+      role: "Conductor"
+      name: "Archie Bleyer"
+      person_id: "ibdbp-archiebleyer"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Ross"
@@ -340,10 +344,6 @@ people:
       role: "Book Writer"
       name: "Mortimer Offner"
       person_id: "81919"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Edward Eliscu"
-      person_id: "27841"
     - department: "writing"
       role: "Book Writer"
       name: "Danny Dare"
@@ -376,6 +376,10 @@ people:
       role: "Book Writer"
       name: "Arthur Ross"
       person_id: "89514"
+    - department: "writing"
+      role: "Sketches directed by"
+      name: "Mortimer Offner"
+      person_id: "81919"
     - department: "direction"
       role: "director (staging)"
       name: "Danny Dare"
@@ -386,10 +390,6 @@ people:
       person_id: "81919"
     - department: "direction"
       role: "Staging"
-      name: "Danny Dare"
-      person_id: "21156"
-    - department: "direction"
-      role: "Director"
       name: "Danny Dare"
       person_id: "21156"
     - department: "design"
@@ -578,17 +578,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Jay Gorney |
-| Conductor | Archey Bleyer |
+| Conductor | Archey Bleyer, Archie Bleyer |
 | Lyricist | Edward Eliscu, Henry Myers |
 | Music Orchestration | Archey Bleyer, Charles F Miller, David Raksin, George Bassman |
-| Orchestrator | Archey Bleyer, Charles F Miller, David Raksin, George Bassman |
+| Orchestrator | Archie Bleyer, Charles F Miller, David Raksin, George Bassman |
 | orchestrator | David Raksin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Danny Dare, Mortimer Offner |
+| Director | Mortimer Offner |
 | Staging | Danny Dare |
 | director (staging) | Danny Dare |
 

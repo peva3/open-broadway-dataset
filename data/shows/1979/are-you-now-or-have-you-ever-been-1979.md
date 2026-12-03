@@ -250,6 +250,10 @@ people:
       role: "Lighting Designer"
       name: "Kathryn M Pinner"
       person_id: "62653"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Barbara Young"
+      person_id: "8430"
   producers:
     - role: "producer"
       name: "Frank Gero"
@@ -282,6 +286,24 @@ people:
     - role: "Press Representative"
       name: "Fred Hoot"
       person_id: "36455"
+    - role: "General Manager"
+      name: "Soloway  Francis"
+      person_id: "100504"
+    - role: "Company Manager"
+      name: "Albert Poland"
+      person_id: "2197"
+    - role: "Assistant Stage Manager"
+      name: "Mel Winkler"
+      person_id: "78030"
+    - role: "Casting"
+      name: "Mary Jo Slater"
+      person_id: "75926"
+    - role: "Associate Press Representative"
+      name: "Fred Hoot"
+      person_id: "36455"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -419,6 +441,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design by | Barbara Young |
 | Costume Design | Vicki Rita McLaughlin |
 | Costume Designer | Vicki Rita McLaughlin |
 | Lighting Design | Kathryn M Pinner |
@@ -442,6 +465,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Assistant Stage Manager | Mel Winkler |
+| Associate Press Representative | Fred Hoot |
+| Casting | Mary Jo Slater |
+| Company Manager | Albert Poland |
+| General Manager | Soloway  Francis |
 | General Press Representative | Hunt / Pucci Associates |
 | Press Representative | Fred Hoot |
 | Stage Manager | Don Peterson |

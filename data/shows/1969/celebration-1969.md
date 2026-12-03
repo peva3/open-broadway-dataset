@@ -271,8 +271,8 @@ people:
       start: null
       end: null
     - character: "Orphan"
-      performer: "Stephen deGhelder"
-      person_id: "pbp-stephendeghelder"
+      performer: "Stephan de Ghelder"
+      person_id: "101112"
       covers: null
       start: null
       end: null
@@ -297,6 +297,14 @@ people:
       role: "Lyricist"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rod Derefinko"
+      person_id: "95255"
     - department: "writing"
       role: "bookwriter"
       name: "Tom Jones"
@@ -315,6 +323,10 @@ people:
       person_id: "105459"
     - department: "direction"
       role: "Choreographer"
+      name: "Vernon Lusby"
+      person_id: "107011"
+    - department: "direction"
+      role: "Musical Numbers Staged and Choreographed by"
       name: "Vernon Lusby"
       person_id: "107011"
     - department: "design"
@@ -354,7 +366,7 @@ people:
       person_id: "17495"
     - role: "Producer"
       name: "Richard Chandler"
-      person_id: "pbp-richardchandler"
+      person_id: "ibdbp-richardchandler"
   crew:
     - role: "general manager"
       name: "Arthur Waxman"
@@ -398,6 +410,36 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Apprentice Company Manager"
+      name: "Alan B. Schnurmacher"
+      person_id: "ibdbp-alanbschnurmacher"
+    - role: "Supervisor Music Copyist"
+      name: "Wedo Marasco"
+      person_id: "ibdbp-wedomarasco"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Ben Pickering"
+      person_id: "ibdbp-benpickering"
+    - role: "Assistant to Mr. Jones"
+      name: "Tom Woodard"
+      person_id: "ibdbp-tomwoodard"
+    - role: "Assistant to Mr. Chandler"
+      name: "Todd Lehman"
+      person_id: "ibdbp-toddlehman"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Dance Captain"
+      name: "Stephan de Ghelder"
+      person_id: "101112"
+    - role: "Production Coordinator"
+      name: "Robert Alan Gold"
+      person_id: "ibdbp-robertalangold"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "percussion"
       performer: "Cholli Simons"
@@ -590,8 +632,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | A Reveler | Tip Kelley | Understudy/Swing |
 | A Reveler | Nina Trasoff | Understudy/Swing |
 | Angel | Pamela Peadon | Understudy/Swing |
+| Orphan | Stephan de Ghelder | Understudy/Swing |
 | Orphan | Hal Watters | Understudy/Swing |
-| Orphan | Stephen deGhelder | Understudy/Swing |
 | Potemkin | John Boni | Understudy/Swing |
 | Revelers | Clyde Laurents | Understudy/Swing |
 | Rich | David Sabin | Understudy/Swing |
@@ -613,6 +655,8 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Harvey Schmidt |
 | Lyricist | Tom Jones |
+| Musical Director | Rod Derefinko |
+| Orchestrator | Jim Tyler |
 | composer | Harvey Schmidt |
 
 ## Direction and Choreography
@@ -621,6 +665,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Vernon Lusby |
 | Director | Tom Jones |
+| Musical Numbers Staged and Choreographed by | Vernon Lusby |
 | choreographer | Vernon Lusby |
 
 ## Design
@@ -646,12 +691,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Apprentice Company Manager | Alan B. Schnurmacher |
 | Assistant Stage Manager | John Boni |
-| Dance Captain | Stephen deGhelder |
+| Assistant to Mr. Chandler | Todd Lehman |
+| Assistant to Mr. Jones | Tom Woodard |
+| Assistant to Mr. Schmidt | Ben Pickering |
+| Dance Captain | Stephan de Ghelder, Stephen deGhelder |
 | General Manager | Arthur Waxman |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
+| Production Coordinator | Robert Alan Gold |
 | Production Stage Manager | May Muth |
 | Stage Manager | Robert Schear |
+| Supervisor Music Copyist | Wedo Marasco |
 | assistant stage manager | John Boni |
 | dance captain | Stephan de Ghelder |
 | general manager | Arthur Waxman |

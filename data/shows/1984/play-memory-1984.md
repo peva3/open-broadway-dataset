@@ -265,9 +265,6 @@ people:
     - role: "Co-Producer"
       name: "Bernard Gersten"
       person_id: "9601"
-    - role: "Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -329,6 +326,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Supervisor"
+      name: "Bob Borod"
+      person_id: "11940"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -533,7 +533,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Bernard Gersten |
-| Producer | Alexander H Cohen, Bernard Gersten, Hildy Parks |
+| Producer | Alexander H Cohen, Hildy Parks |
 | producer | Hildy Parks |
 | producer (co-producer) | Bernard Gersten |
 | producer (in association with) | Samuel Klutznick |
@@ -550,7 +550,7 @@ No guest appearances recorded.
 | General Manager | Howard Haines |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Francis X Kuhn |
-| Production Supervisor | Robert L Borod |
+| Production Supervisor | Bob Borod, Robert L Borod |
 | Sound Consultant | Rob Gorton |
 | Stage Manager | Marc Schlackman |
 | advertising | Ash  LeDonne |

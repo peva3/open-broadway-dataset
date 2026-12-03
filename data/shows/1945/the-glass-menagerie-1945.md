@@ -100,6 +100,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Mother"
+      performer: "Laura Walker"
+      person_id: "65030"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,6 +347,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | The Daughter (Laura Wingfield) | Betsy Blair | Understudy/Swing |
+| The Mother | Laura Walker | Understudy/Swing |
 
 ## Cast Replacements
 

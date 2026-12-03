@@ -267,6 +267,12 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Miss Musser"
+      name: "Ken Billington"
+      person_id: "63139"
+    - role: "Assistant to Mr. Rodriguez"
+      name: "Robert Pusilo"
+      person_id: "94686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,6 +438,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
+| Assistant to Miss Musser | Ken Billington |
+| Assistant to Mr. Rodriguez | Robert Pusilo |
 | General Manager | Edward H Davis |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ben Janney |

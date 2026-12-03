@@ -1310,6 +1310,10 @@ people:
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Hassard Short"
       person_id: "44615"
@@ -1360,6 +1364,12 @@ people:
     - role: "Production Stage Manager"
       name: "BD Kranz"
       person_id: "7987"
+    - role: "Singing of Principals coached by"
+      name: "Elizabeth Westmoreland"
+      person_id: "29800"
+    - role: "Assistant to Howard Bay"
+      name: "Carl Kent"
+      person_id: "14318"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1667,6 +1677,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Hassard Short |
 | Lighting Designer | Hassard Short |
 | Scenic Design | Howard Bay |
@@ -1684,11 +1695,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Morton, Wilson Williams |
+| Assistant to Howard Bay | Carl Kent |
 | Casting | John Hammond Jr. |
 | Costume Supervisor | Mary Grant |
 | General Manager | Robert Milford |
 | Principals' Vocal Coach | Elizabeth Westmoreland |
 | Production Stage Manager | BD Kranz, Ben Kranz |
+| Singing of Principals coached by | Elizabeth Westmoreland |
 | assistant stage manager | Wilson Williams |
 | assistant to howard bay | Carl Kent |
 | casting | John Hammond Jr. |

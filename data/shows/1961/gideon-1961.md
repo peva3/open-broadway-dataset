@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Malchiel"
+      performer: "Mark Lenard"
+      person_id: "74705"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Malchiel"
       performer: "Alan Bergmann"
@@ -628,6 +635,7 @@ No pre-Broadway engagement recorded.
 | Jether | Robert Weiss |
 | Joash | Mitchell Jason |
 | Malchiel | Marc Lenard |
+| Malchiel | Mark Lenard |
 | Orpah | Lorraine Egypt |
 | Ozni | David Hooks |
 | Purah | George Segal |

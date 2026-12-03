@@ -107,7 +107,7 @@ people:
       name: "Harvey Schmidt"
       person_id: "44594"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -146,6 +146,10 @@ people:
       role: "46th Street Theatre Managing Director"
       name: "Lester Osterman"
       person_id: "66856"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Linda Otto"
+      person_id: "67805"
     - department: "direction"
       role: "Assistant to the Director"
       name: "Lucia Victor"
@@ -277,12 +281,33 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Company Manager"
+      name: "Fred Cuneo"
+      person_id: "36365"
     - role: "Assistant Stage Manager"
       name: "Robert Avian"
       person_id: "93709"
+    - role: "Music Copyist"
+      name: "Tom Brown"
+      person_id: "105311"
+    - role: "Assistant to Mr. Schlissel"
+      name: "Robert Greenwald"
+      person_id: "94174"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Mr. Wittop"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - role: "Assistant to Miss Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Candace King"
+      person_id: "ibdbp-candaceking"
   orchestra:
     - instrument: "piano"
       performer: "Albert Mello"
@@ -534,8 +559,8 @@ No guest appearances recorded.
 | Composer | Harvey Schmidt |
 | Lyricist | Tom Jones |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | John Lesko |
+| Orchestrator | Philip J Lang |
 | composer | Harvey Schmidt |
 | lyricist | Tom Jones |
 | musical director | John Lesko |
@@ -549,6 +574,7 @@ No guest appearances recorded.
 | 46th street theatre managing director | Lester Osterman |
 | Assistant to the Director | Lucia Victor |
 | Associate Casting Director | Geoffrey Johnson |
+| Casting Director | Linda Otto |
 | Director | Gower Champion |
 | assistant to the director | Lucia Victor |
 | director | Gower Champion |
@@ -581,12 +607,17 @@ No guest appearances recorded.
 | 46th street theatre general manager | Richard Horner |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bob Avian, Patricia Drylie, Robert Avian |
+| Assistant to Miss Rosenthal | William H Batchelder |
+| Assistant to Mr. Schlissel | Robert Greenwald |
+| Assistant to Mr. Smith | David Guthrie |
+| Assistant to Mr. Wittop | Albert Wolsky |
 | Casting | Linda Otto |
-| Company Manager | Richard Highley |
+| Company Manager | Fred Cuneo, Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
-| Music Copyist | Thomas Brown |
+| Music Copyist | Thomas Brown, Tom Brown |
 | Press Representative | Ben Washer, Jay Russell |
+| Production Assistant to Miss Rosenthal | Candace King |
 | Production Supervisor | Lucia Victor |
 | Stage Manager | Wade Miller |
 | advertising | Fred Golden |

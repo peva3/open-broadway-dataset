@@ -307,6 +307,10 @@ people:
       role: "Writer"
       name: "Arthur Marx"
       person_id: "7173"
+    - department: "writing"
+      role: "Writer"
+      name: "Bob Fisher"
+      person_id: "ibdbp-bobfisher"
     - department: "direction"
       role: "director"
       name: "Arthur Storch"
@@ -446,6 +450,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Miss Roth"
+      name: "Ramse Mostoller"
+      person_id: "91267"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -664,6 +671,7 @@ No music credits recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | R. Tyler Gatchell, Jr. |
 | Assistant Stage Manager | Robert Jundelin |
+| Assistant to Miss Roth | Ramse Mostoller |
 | Casting | Alan Shayne Associates |
 | Company Manager | Emanuel Azenberg |
 | General Manager | Eugene V Wolsk |

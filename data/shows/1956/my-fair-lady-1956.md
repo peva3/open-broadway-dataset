@@ -940,10 +940,6 @@ people:
       role: "Choral arrangements by"
       name: "Gino Smart"
       person_id: "pbp-ginosmart"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Harris Danziger"
-      person_id: "43644"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
@@ -1984,7 +1980,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Harris Danziger |
 | Choral Arrangements | Gino Smart |
 | Choral arrangements by | Gino Smart |
 | Composer | Frederick Loewe |

@@ -673,7 +673,7 @@ people:
     - department: "music"
       role: "Music Orchestrations"
       name: "Walter Eiger"
-      person_id: "pbp-waltereiger"
+      person_id: "ibdbp-waltereiger"
     - department: "music"
       role: "Music Orchestrations"
       name: "Sy Oliver"
@@ -711,41 +711,37 @@ people:
       name: "Jay Blackton"
       person_id: "53245"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Joe Glover"
       person_id: "56331"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ray Jaimes"
       person_id: "pbp-rayjaimes"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip Lang"
       person_id: "89765"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Walter Eiger"
-      person_id: "pbp-waltereiger"
+      person_id: "ibdbp-waltereiger"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sy Oliver"
       person_id: "102449"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Cornel Tanassy"
       person_id: "pbp-corneltanassy"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Oscar Kosarin"
       person_id: "86235"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Jacques Rabiroff"
-      person_id: "51036"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Alec Coppel"
@@ -758,6 +754,10 @@ people:
       role: "Book Writer"
       name: "Al Morgan"
       person_id: "1643"
+    - department: "writing"
+      role: "Book Writer"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "direction"
       role: "choreographer"
       name: "James Starbuck"
@@ -815,7 +815,7 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Will Steven Armstrong"
       person_id: "110050"
   producers:
@@ -892,9 +892,30 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Based on the screenplay \"The Captain's Paradise\" by"
+      name: "Alec Coppel"
+      person_id: "2383"
     - role: "Assistant Stage Manager"
       name: "Rafael Ferrer"
       person_id: "90940"
+    - role: "Music Contractor"
+      name: "Constantine Merjos"
+      person_id: "19633"
+    - role: "Assistant to Mr. Blackton"
+      name: "Peter Howard"
+      person_id: "89231"
+    - role: "Assistant to Mr. Ferrer"
+      name: "Vincent Donahue"
+      person_id: "107412"
+    - role: "Production Associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
+    - role: "Assistant to Mr. Starbuck"
+      name: "Victor Griffin"
+      person_id: "107166"
+    - role: "Assistant to Mr. White"
+      name: "Elinor Robbins"
+      person_id: "29358"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1237,12 +1258,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Jacques Rabiroff |
 | Composer | Jay Livingston, Ray Evans |
 | Lyricist | Jay Livingston, Ray Evans |
 | Music Orchestrations | Cornel Tanassy, Joe Glover, Oscar Kosarin, Philip J Lang, Ray Jaimes, Robert Ginzler, Sy Oliver, Walter Eiger |
-| Music orchestrated by | Cornel Tanassy, Joe Glover, Oscar Kosarin, Philip Lang, Ray Jaimes, Robert Ginzler, Sy Oliver, Walter Eiger |
 | Musical Director | Jay Blackton |
+| Orchestrator | Cornel Tanassy, Joe Glover, Oscar Kosarin, Philip Lang, Ray Jaimes, Robert Ginzler, Sy Oliver, Walter Eiger |
 | Vocal Arrangements | Jay Blackton |
 | Vocal arrangements by | Jay Blackton |
 | assistant conductor | Jacques Rabiroff |
@@ -1261,7 +1281,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Will Steven Armstrong |
+| Assistant Scenic Design by | Will Steven Armstrong |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Miles White |
 | Costume Designer | Miles White |
@@ -1288,10 +1308,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Rafael Ferrer |
+| Assistant to Mr. Blackton | Peter Howard |
+| Assistant to Mr. Ferrer | Vincent Donahue |
+| Assistant to Mr. Starbuck | Victor Griffin |
+| Assistant to Mr. White | Elinor Robbins |
+| Based on the screenplay "The Captain's Paradise" by | Alec Coppel |
 | Based on the screenplay "The Captain\'s Paradise" | Alec Coppel |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |
+| Music Contractor | Constantine Merjos |
 | Press Representative | Bernard Simon, David Powers, Jay Russell |
+| Production Associate | Sylvia Drulie |
 | Production Stage Manager | George Quick |
 | Stage Manager | Doris S Einstein |
 | assistant stage manager | Rafael Ferrer |

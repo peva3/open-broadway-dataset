@@ -215,6 +215,21 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Axelrod"
+      name: "James Struthers"
+      person_id: "52187"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Lindsay"
+      person_id: "50425"
+    - role: "Production Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Candace Kling"
+      person_id: "14119"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -405,10 +420,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Advertising Representative | Ingram Ash |
+| Assistant to Mr. Axelrod | James Struthers |
+| Assistant to Oliver Smith | Jack Lindsay |
 | Company Manager | William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harry Nigro |
+| Production Assistant to Miss Rosenthal | Candace Kling |
+| Production Assistant to Mr. Smith | David Guthrie |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Wisner Washam |
 | advertising | Ingram Ash |

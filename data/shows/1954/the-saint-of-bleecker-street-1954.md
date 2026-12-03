@@ -443,6 +443,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maria Corona's Dumb Son"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Carmela"
       performer: "Theodora Brandon"
@@ -515,6 +522,10 @@ people:
       role: "Lyricist"
       name: "Gian Carlo Menotti"
       person_id: "40410"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
     - department: "writing"
       role: "Libretto"
       name: "Gian Carlo Menotti"
@@ -535,10 +546,6 @@ people:
       role: "Director"
       name: "Gian Carlo Menotti"
       person_id: "40410"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Bill Butler"
-      person_id: "11062"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -776,6 +783,7 @@ No pre-Broadway engagement recorded.
 | First Guest; Neighbors, Friends, Policemen, Etc... | Keith Kaldenberg |
 | Maria Corona | Maria Marlo |
 | Maria Corona's Dumb Son | Ernesto Gonzales |
+| Maria Corona's Dumb Son | Ernesto Gonzalez |
 | Michele | David Poleri |
 | Michele | Davis Cunningham |
 | Neighbors, Friends, Policemen, Etc... | Bessie Mijanovich |
@@ -840,7 +848,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Musical Director | Paul Vermel |
+| Associate Musical Director | Paul Vermel, Samuel Krachmalnick |
 | Composer | Gian Carlo Menotti |
 | Conductor | Samuel Krachmalnick, Thomas Schippers |
 | Lyricist | Gian Carlo Menotti |
@@ -851,7 +859,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Bill Butler |
 | Director | Gian Carlo Menotti |
 | assistant director | Bill Butler |
 | director | Gian Carlo Menotti |

@@ -159,6 +159,10 @@ people:
       role: "Scenic Designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
   producers:
     - role: "producer (original producer)"
       name: "Robert Whitehead"
@@ -421,6 +425,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Betty Coe Armstrong |
+| Assistant Costume Design by | Betty Coe Armstrong |
 | Assistant Designer | Richard Burns |
 | Scenic Design | Ben Edwards |
 | Scenic Designer | Ben Edwards |

@@ -413,7 +413,7 @@ people:
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sy Johnson"
       person_id: "102446"
     - department: "music"
@@ -466,6 +466,10 @@ people:
       person_id: "33544"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Dianne Walker"
+      person_id: "23431"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Dianne Walker"
       person_id: "23431"
     - department: "design"
@@ -532,6 +536,10 @@ people:
       role: "Make-up Designer"
       name: "Jean Luc Don Vito"
       person_id: "53833"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Douglas Cox"
+      person_id: "25653"
   producers:
     - role: "associate producer"
       name: "Marilynn LeVine"
@@ -633,9 +641,24 @@ people:
     - role: "General Manager"
       name: "Norman Rothstein"
       person_id: "ibdbp-normanrothstein"
+    - role: "Musical Coordinator"
+      name: "Red Press"
+      person_id: "91932"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss, CSA"
+      person_id: "ibdbp-barrymosscsa"
     - role: "Advertising"
       name: "DCA Advertising"
       person_id: "ibdbp-dcaadvertising"
+    - role: "Advertising"
+      name: "Nick Nappi"
+      person_id: "ibdbp-nicknappi"
+    - role: "Advertising"
+      name: "Barbara Eliran"
+      person_id: "8205"
     - role: "Casting Associate"
       name: "Jessica Gilburne"
       person_id: "ibdbp-jessicagilburne"
@@ -1407,8 +1430,8 @@ No guest appearances recorded.
 | Additional orchestrations by | Luther Henderson |
 | Conductor | Leonard Oxley |
 | Music Orchestrations | Sy Johnson |
-| Music orchestrated by | Sy Johnson |
 | Musical Supervisor | Sy Johnson |
+| Orchestrator | Sy Johnson |
 | conductor | Leonard Oxley |
 | music arranger | Sy Johnson |
 | music arranger (additional arrangements) | Luther Henderson |
@@ -1417,6 +1440,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dianne Walker |
 | Assistant Choreographer | Dianne Walker |
 | Choreographer | Cholly Atkins, Fayard Nicholas, Frankie Manning, Henry LeTang |
 | Director | Claudio Segovia, Hector Orezzoli |
@@ -1429,6 +1453,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Douglas Cox |
+| Assistant Lighting Design by | Douglas Cox |
 | Hair Design | Jean Luc Don Vito |
 | Hair Designer | Jean Luc Don Vito |
 | Lighting Design | Jane Reisman, Neil Peter Jampolis |
@@ -1456,13 +1481,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | DCA Advertising, Nappi / Eliran Advertising, Ltd. |
+| Advertising | Barbara Eliran, DCA Advertising, Nappi / Eliran Advertising, Ltd., Nick Nappi |
 | Assistant Stage Manager | Jack Gianino, Jim Badrak, Tamara K Heeschen |
 | Associate General Manager | Julie Crosby |
-| Casting | Hughes / Moss Casting |
+| Casting | Barry Moss, CSA, Hughes / Moss Casting, Julie Hughes |
 | Casting Associate | Jessica Gilburne |
 | General Manager | Norman E Rothstein, Norman Rothstein, Robert A Buckley |
-| Musical Coordinator | Seymour Red Press |
+| Musical Coordinator | Red Press, Seymour Red Press |
 | Press Representative | PR Partners |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |

@@ -239,6 +239,12 @@ people:
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
+    - role: "Assistant to Mr. Fletcher"
+      name: "David Sackeroff"
+      person_id: "22243"
+    - role: "Assistant to Mr. Weiss"
+      name: "Susan A White"
+      person_id: "102020"
   orchestra:
     - instrument: "musician"
       performer: "Alec Willows"
@@ -418,6 +424,8 @@ No direction and choreography credits recorded.
 | Advertising | Ash  LeDonne, Fred Golden, Scott H. Mauro, Scott Mauro |
 | Assistant Company Manager | Kerrin K Clark |
 | Assistant Stage Manager | Glenn Neufeld |
+| Assistant to Mr. Fletcher | David Sackeroff |
+| Assistant to Mr. Weiss | Susan A White |
 | Company Manager | Leonard Soloway |
 | General Manager | Richard Horner Associates, Ltd. |
 | General Press Representative | Henry Luhrman Associates |

@@ -202,12 +202,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,10 +369,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
-| General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Press Representative | David LeShay, Rima Corben |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | John Handy |

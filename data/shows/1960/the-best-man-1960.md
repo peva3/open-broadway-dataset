@@ -323,9 +323,21 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Hugh Hardy"
+      person_id: "47673"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ming Cho Lee"
+      person_id: "80250"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -673,8 +685,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Hugh Hardy, Ming Cho Lee |
+| Assistant Scenic Design by | Hugh Hardy, Ming Cho Lee |
 | Associate Lighting Design | John Harvey |
-| Associate Scenic Design | John Harvey |
+| Associate Lighting Design by | John Harvey |
+| Associate Scenic Design by | John Harvey |
 | Associate Scenic Designer | John Harvey |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |

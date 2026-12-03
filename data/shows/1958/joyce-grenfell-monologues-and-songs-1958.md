@@ -53,6 +53,10 @@ people:
       role: "Composer"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joyce Grenfell"
+      person_id: "60514"
     - department: "writing"
       role: "Writer"
       name: "Joyce Grenfell"
@@ -100,6 +104,12 @@ people:
     - role: "Press Representative"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Stage Manager"
+      name: "Constance Alderson"
+      person_id: "19521"
+    - role: "Press Representative"
+      name: "Harry Forwood"
+      person_id: "43970"
   orchestra:
     - instrument: "Piano"
       performer: "George Bauer"
@@ -208,6 +218,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Richard Addinsell |
+| Lyricist | Joyce Grenfell |
 | composer | Richard Addinsell |
 | lyricist | Joyce Grenfell |
 
@@ -234,7 +245,8 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Victor Samrock |
-| Press Representative | Henry Forwood, Mae Lyons, Walter Alford, William Fields |
+| Press Representative | Harry Forwood, Henry Forwood, Mae Lyons, Walter Alford, William Fields |
+| Production Stage Manager | Constance Alderson |
 | Stage Manager | Constance Alderson |
 | press representative | William Fields |
 | production stage manager | Constance Alderson |
@@ -283,3 +295,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joyce-grenfell-monologues-and-songs-2685): opening-night credits, orchestra and understudies.

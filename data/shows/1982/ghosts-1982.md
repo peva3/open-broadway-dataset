@@ -239,9 +239,6 @@ people:
     - role: "General Press Representative"
       name: "John Springer Associates"
       person_id: "58589"
-    - role: "Advertising"
-      name: "DeLuise, Hirschman & Holley"
-      person_id: "ibdbp-deluisehirschmanholley"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,7 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | DeLuise, Hirschman & Holley, DeLuise, Hirschman &amp; Holley |
+| Advertising | DeLuise, Hirschman &amp; Holley |
 | Coordinator for CBS Broadcasting Group | Richard Horner |
 | General Manager | Alan Wasser |
 | General Press Representative | John Springer, John Springer Associates |

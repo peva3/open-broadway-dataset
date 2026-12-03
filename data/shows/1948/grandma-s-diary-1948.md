@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harrison"
+      performer: "Augustus Smith"
+      person_id: "7743"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +150,7 @@ people:
       person_id: "110193"
     - role: "Company Manager"
       name: "Irving Becker"
-      person_id: "pbp-irvingbecker"
+      person_id: "ibdbp-irvingbecker"
     - role: "Press Representative"
       name: "Anne Woll"
       person_id: "5946"
@@ -235,6 +242,7 @@ No pre-Broadway engagement recorded.
 | Boris | Leonard Elliott |
 | Cary | George Neise |
 | Gaines | Robert Griffin |
+| Harrison | Augustus Smith |
 | Harrison | Augustus Smith Jr. |
 | Harrison | Augustus Smith Jr. |
 | Linda | Gertrude Rozan |

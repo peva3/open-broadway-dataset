@@ -505,6 +505,18 @@ people:
       role: "Musical Director"
       name: "Tony Cabot"
       person_id: "pbp-tonycabot"
+    - department: "music"
+      role: "Composer"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "Sketches"
       name: "James Kirkwood"
@@ -535,6 +547,38 @@ people:
       person_id: "52147"
     - department: "writing"
       role: "Sketches"
+      name: "Wally Cox"
+      person_id: "108869"
+    - department: "writing"
+      role: "Sketches by"
+      name: "James Kirkwood"
+      person_id: "51756"
+    - department: "writing"
+      role: "Sketches by"
+      name: "George Oppenheimer"
+      person_id: "39206"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lee Goodman"
+      person_id: "65616"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Vincente Minnelli"
+      person_id: "107491"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Marya Mannes"
+      person_id: "76370"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Robert Anderson"
+      person_id: "93693"
+    - department: "writing"
+      role: "Sketches by"
+      name: "James Shelton"
+      person_id: "52147"
+    - department: "writing"
+      role: "Sketches by"
       name: "Wally Cox"
       person_id: "108869"
     - department: "direction"
@@ -589,6 +633,22 @@ people:
       role: "Assistant Designer to Jo Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Assistant to Dwight Deere Wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
   producers:
     - role: "producer"
       name: "Dwight Deere Wiman"
@@ -639,6 +699,9 @@ people:
     - role: "Press Representative"
       name: "Tom Weatherly"
       person_id: "105669"
+    - role: "Business Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -824,7 +887,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Shelton |
+| Lyricist | James Shelton |
 | Musical Director | Tony Cabot |
+| Orchestrator | Robert Russell Bennett |
 | composer | James Shelton |
 
 ## Direction and Choreography
@@ -843,9 +909,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Designer to Jo Mielziner | John Harvey |
+| Assistant to Dwight Deere Wiman | Lina Abarbanell |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant to dwight deere wiman | Lina Abarbanell |
 | costume designer | Irene Sharaff |
 | lighting designer | Jo Mielziner |
@@ -863,7 +933,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert B Sola |
-| Business Manager | Forrest C Haring, John H. Del Bondio |
+| Business Manager | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | General Stage Manager | John E Sola |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Tom Weatherly |
@@ -931,4 +1001,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-me-a-song-1855): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

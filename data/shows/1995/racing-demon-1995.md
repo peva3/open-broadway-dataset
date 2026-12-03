@@ -460,7 +460,7 @@ people:
       person_id: "101633"
     - role: "Associate General Manager"
       name: "Patrick Herold"
-      person_id: "pbp-patrickherold"
+      person_id: "ibdbp-patrickherold"
     - role: "Company Manager"
       name: "Edward J Nelson"
       person_id: "28009"

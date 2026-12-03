@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Blanche Damon"
+      performer: "Ruth McDevitt"
+      person_id: "97314"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Michael Barnes; Newspaper Reporter; Tommy Turner; Wally Myers"
       performer: "Gene Blakely"
@@ -163,6 +170,10 @@ people:
       role: "Director"
       name: "Michael Gordon"
       person_id: "78712"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "scenic designer"
       name: "Melville Bourne"
@@ -216,6 +227,12 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Press Representative"
+      name: "Anne Sloper"
+      person_id: "5916"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -487,6 +504,7 @@ No pre-Broadway engagement recorded.
 | Joe Ferguson | Robert Preston |
 | Michael Barnes | John Gerstad |
 | Mrs. Blanche Damon | Leora Thatcher |
+| Mrs. Blanche Damon | Ruth McDevitt |
 | Myrtle Keller | Dorothy Blackburn |
 | Newspaper Reporter | Peter Harris |
 | Patricia Stanley | Nancy Nugent |
@@ -523,6 +541,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | George Schaefer |
 | Director | Michael Gordon |
 | director (staging) | Michael Gordon |
 
@@ -549,8 +568,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Peter Harris |
-| Company Manager | Richard E French |
-| Press Representative | Sol Jacobson |
+| Company Manager | Gilman Haskell, Richard E French |
+| Press Representative | Anne Sloper, Sol Jacobson |
 | Production Stage Manager | Billy Matthews |
 | Stage Manager | Tom Hughes Sand |
 | production stage manager | Billy Matthews |
@@ -607,5 +626,5 @@ The school's conservative trustees, led by Ed Keller, threaten to fire Tommy if 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Male Animal](https://en.wikipedia.org/wiki/The_Male_Animal) (CC BY-SA).
-- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-male-animal-477533): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-male-animal-2324): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

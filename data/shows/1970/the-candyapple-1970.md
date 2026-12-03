@@ -134,9 +134,17 @@ people:
       name: "Sara Brook"
       person_id: "98610"
     - department: "design"
+      role: "Scenic Designer"
+      name: "David R. \"Tex\" Ballou"
+      person_id: "pbp-davidrtexballou"
+    - department: "design"
       role: "Costume Designer"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David R. \"Tex\" Ballou"
+      person_id: "pbp-davidrtexballou"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -151,9 +159,6 @@ people:
     - role: "General Press Representative"
       name: "Bill Doll"
       person_id: "11105"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Assistant Stage Manager"
       name: "Maribeth Gilbert"
       person_id: "73300"
@@ -286,7 +291,9 @@ No music credits recorded.
 | Costume Design | Sara Brook |
 | Costume Designer | Sara Brook |
 | Lighting Design | David R. "Tex" Ballou |
+| Lighting Designer | David R. "Tex" Ballou |
 | Scenic Design | David R. "Tex" Ballou |
+| Scenic Designer | David R. "Tex" Ballou |
 | costume designer | Sara Brook |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -303,7 +310,6 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Willson / Frissora, Inc. |
 | Assistant Stage Manager | Maribeth Gilbert |
-| General Manager | Gatchell & Neufeld, Ltd. |
 | General Press Representative | Bill Doll |
 | Production Stage Manager | Robert Burgos |
 

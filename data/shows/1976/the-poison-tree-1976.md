@@ -306,6 +306,9 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Assistant General Manager"
+      name: "Douglas C Baker"
+      person_id: "25641"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +483,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Douglas C Baker |
 | Associate General Manager | Douglas C Baker |
 | General Manager | Jose Véga |
 | General Press Representative | Merle Debuskey |

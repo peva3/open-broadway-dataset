@@ -264,6 +264,9 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "Production Assistant"
+      name: "Sylvia Drulie"
+      person_id: "102641"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,6 +449,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Samuel H Schwartz |
 | Press Representative | Ben Washer |
+| Production Assistant | Sylvia Drulie |
 | Production Manager | Billy Matthews |
 | Stage Manager | Clarence Stemler, Paul Davis |
 | press representative | Ben Washer |

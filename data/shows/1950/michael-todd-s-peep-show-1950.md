@@ -254,6 +254,265 @@ people:
       start: null
       end: null
       note: null
+    - character: "'You've Never Been Loved'"
+      performer: "Peiro Brothers"
+      person_id: "88737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'Violins From Nowhere'"
+      performer: "Corinne Valdez"
+      person_id: "ibdbp-corinnevaldez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'Violins From Nowhere'"
+      performer: "Tito Valdez"
+      person_id: "ibdbp-titovaldez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jan Arnold"
+      person_id: "ibdbp-janarnold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Ayres"
+      person_id: "67955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wendy Bartlett"
+      person_id: "ibdbp-wendybartlett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Charlotte Bergmeier"
+      person_id: "ibdbp-charlottebergmeier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hubert Bland"
+      person_id: "47594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Penny Davidson"
+      person_id: "ibdbp-pennydavidson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Davis"
+      person_id: "93964"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Audrey Dearden"
+      person_id: "7610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Garry Fleming"
+      person_id: "ibdbp-garryfleming"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Gambos"
+      person_id: "ibdbp-edwardgambos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Glen Grayson"
+      person_id: "ibdbp-glengrayson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Bucy Hegyi"
+      person_id: "ibdbp-bucyhegyi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carol Hendricks"
+      person_id: "14738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vincent Henry"
+      person_id: "107433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Juliano"
+      person_id: "57850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "June Kirby"
+      person_id: "61448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frances Krell"
+      person_id: "34708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Barbara Leslie"
+      person_id: "ibdbp-barbaraleslie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Rosemarie Lynn"
+      person_id: "ibdbp-rosemarielynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Ensemble"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill Melford"
+      person_id: "55394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Mickey Miller"
+      person_id: "79494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronny Oatley"
+      person_id: "ibdbp-ronnyoatley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elsie Rhodes"
+      person_id: "ibdbp-elsierhodes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Gwenna Lee Smith"
+      person_id: "42458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Mira Stefan"
+      person_id: "80357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kaja Sundsten"
+      person_id: "ibdbp-kajasundsten"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jackie Tapp"
+      person_id: "ibdbp-jackietapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Thomas"
+      person_id: "76298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Jeanne Tyler"
+      person_id: "54048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Vernon"
+      person_id: "97461"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fern Whitney"
+      person_id: "33693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peeper"
+      performer: "Rosemary Williamson"
+      person_id: "96314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronan York"
+      person_id: "ibdbp-ronanyork"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -263,21 +522,33 @@ people:
       name: "Chakrband Bhumibol"
       person_id: "90405"
     - department: "music"
-      role: "Composer"
-      name: "Prince Chakrband Bhumibol"
-      person_id: "pbp-princechakrbandbhumibol"
+      role: "Orchestrator"
+      name: "Ken Hopkins"
+      person_id: "ibdbp-kenhopkins"
     - department: "music"
-      role: "Lyricist"
-      name: "Prince Chakrband Bhumibol"
-      person_id: "pbp-princechakrbandbhumibol"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "writing"
       role: "bookwriter"
       name: "Bobby Clark"
       person_id: "12259"
     - department: "writing"
-      role: "Book Writer"
+      role: "Sketches by"
       name: "Bobby Clark"
       person_id: "12259"
+    - department: "writing"
+      role: "Sketches by"
+      name: "H I Phillips"
+      person_id: "42624"
+    - department: "writing"
+      role: "Sketches by"
+      name: "William Roos"
+      person_id: "111413"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Billy K Wells"
+      person_id: "11552"
     - department: "direction"
       role: "director"
       name: "Hassard Short"
@@ -322,6 +593,10 @@ people:
       role: "Costume Designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "producer"
       name: "Michael Todd"
@@ -333,6 +608,33 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Stage Manager"
+      name: "Ted Hammerstein"
+      person_id: "103214"
+    - role: "Assistant Stage Manager"
+      name: "Dick Towers"
+      person_id: "ibdbp-dicktowers"
+    - role: "Assistant Stage Manager"
+      name: "Charles Wood"
+      person_id: "17176"
+    - role: "Orchestra Personnel Manager"
+      name: "Jack Saunders"
+      person_id: "50629"
+    - role: "Assistant to Mr. Short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Assistant to Mr. Starbuck"
+      name: "James Nygren"
+      person_id: "51984"
+    - role: "General Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+    - role: "Advertising Representative"
+      name: "Milton Blackstone"
+      person_id: "ibdbp-miltonblackstone"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,23 +729,48 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Violins From Nowhere' | Corinne Valdez |
+| 'Violins From Nowhere' | Tito Valdez |
+| 'You've Never Been Loved' | Peiro Brothers |
 | 1st Rube | Red Marshall |
 | 2nd Rube; Second Paperhanger | Bozo Snyder |
 | 3rd Rube | "Hi Wilberforce" Conley |
 | Beechum | "Peanuts" Mann |
 | Beechum; First Husband; Slicker | "Peanuts" Mann |
+| Broadway debut Ensemble | Leila Martin |
 | Dr. C. C. Chedder; 1st Rube; Banker; Second Husband | Red Marshall |
 | Ensemble | Bettina Edwards |
 | Ensemble | Valarie Wallace |
+| Ensemble | Vincent Henry |
+| Ensemble | Carol Hendricks |
 | Ensemble | Christina Frerichs |
+| Ensemble | Fern Whitney |
 | Ensemble | Fran Whitney |
+| Ensemble | Frances Krell |
 | Ensemble | Frank Reynolds |
 | Ensemble | Gary Fleming |
 | Ensemble | Gloria Danyl |
+| Ensemble | Hubert Bland |
 | Ensemble | James Brock |
+| Ensemble | Jill Melford |
+| Ensemble | John Juliano |
 | Ensemble | June Allen |
+| Ensemble | Lisa Ayres |
 | Ensemble | Lynn Bernay |
+| Ensemble | Audrey Dearden |
+| Ensemble | Mary Thomas |
 | Ensemble | Ralph Linn |
+| Ensemble | Robert Davis |
+| Ensemble | Ruth Vernon |
+| Ensemble | Edward Gambos |
+| Ensemble | Elsie Rhodes |
+| Ensemble | Garry Fleming |
+| Ensemble | Jackie Tapp |
+| Ensemble | Jan Arnold |
+| Ensemble | Kaja Sundsten |
+| Ensemble | Ronan York |
+| Ensemble | Ronny Oatley |
+| Ensemble | Wendy Bartlett |
 | First Wife | Lina Romay |
 | Guest | Clifford Guest |
 | Joseph Paige | "Spike" Hamilton |
@@ -453,6 +780,18 @@ No pre-Broadway engagement recorded.
 | Mr. Irvington Irving; Barker; Policeman; Proprietor; Second Husband ("Minnie") | Dick Dana |
 | Mrs. Irvington Irving; Passerby; Second Wife | Shannon Dean |
 | Passerby | Shannon Dean |
+| Peeper | Gwenna Lee Smith |
+| Peeper | Jeanne Tyler |
+| Peeper | June Kirby |
+| Peeper | Mickey Miller |
+| Peeper | Mira Stefan |
+| Peeper | Rosemary Williamson |
+| Peeper | Barbara Leslie |
+| Peeper | Bucy Hegyi |
+| Peeper | Charlotte Bergmeier |
+| Peeper | Glen Grayson |
+| Peeper | Penny Davidson |
+| Peeper | Rosemarie Lynn |
 | Second Husband ("Minnie") | Dick Dana |
 | Second Paperhanger | Bozo Snyder |
 | The Cat Girl; The Shimmy | Lilly Christine |
@@ -478,8 +817,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Prince Chakrband Bhumibol |
-| Lyricist | Prince Chakrband Bhumibol |
+| Orchestrator | Irwin Kostal, Ken Hopkins |
 | composer | Chakrband Bhumibol |
 
 ## Direction and Choreography
@@ -497,6 +835,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Irene Sharaff |
 | Costume Designer | Irene Sharaff |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Howard Bay |
 | Scenic Designer | Howard Bay |
 | costume designer | Irene Sharaff |
@@ -513,7 +852,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Milton Blackstone |
+| Assistant Stage Manager | Charles Wood, Dick Towers |
+| Assistant to Mr. Short | William Strahlman |
+| Assistant to Mr. Starbuck | James Nygren |
+| General Press Representative | Max Gendel |
+| Orchestra Personnel Manager | Jack Saunders |
 | Press Representative | Merle Debuskey |
+| Production Manager | Frank Hall |
+| Stage Manager | Ted Hammerstein |
 
 ## Orchestra
 

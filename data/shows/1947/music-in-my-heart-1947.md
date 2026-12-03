@@ -450,6 +450,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vocal Ensemble"
+      performer: "Marydee Buscher"
+      person_id: "ibdbp-marydeebuscher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Ensemble"
+      performer: "Frank Whitmore"
+      person_id: "99422"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Desiree Artot"
       performer: "Anne Marie Biggs"
@@ -499,6 +513,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gypsy"
+      performer: "Dorothea Berthelsen"
+      person_id: "24793"
+      covers: null
+      start: null
+      end: null
+    - character: "Mischa"
+      performer: "George Lambrose"
+      person_id: "39003"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -534,6 +560,18 @@ people:
       role: "Orchestrations"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "writing"
       role: "bookwriter"
       name: "Patsy Ruth Miller"
@@ -542,6 +580,10 @@ people:
       role: "Music Adaptation"
       name: "Franz Steininger"
       person_id: "36256"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Patsy Ruth Miller"
+      person_id: "87321"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Charles L Grasse"
@@ -566,6 +608,18 @@ people:
       role: "Choreographer"
       name: "Ruth Page"
       person_id: "97350"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "William Strahlman"
+      person_id: "111546"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Charles L Grasse"
+      person_id: "16593"
     - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
@@ -590,6 +644,22 @@ people:
       role: "Wig Design"
       name: "Alfred Barris"
       person_id: "2867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Barris"
+      person_id: "ibdbp-barris"
   producers:
     - role: "producer"
       name: "Henry Duffy"
@@ -637,6 +707,12 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Stage Manager"
+      name: "Eddie Dimond"
+      person_id: "26721"
+    - role: "Technical Assistant to Mr. Colt"
+      name: "Leo Kerz"
+      person_id: "66098"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -798,6 +874,8 @@ No pre-Broadway engagement recorded.
 | Vocal Ensemble | Maryde Buscher |
 | Vocal Ensemble | Barbara Weaver |
 | Vocal Ensemble | Bernie Koveler |
+| Vocal Ensemble | Frank Whitmore |
+| Vocal Ensemble | Marydee Buscher |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -807,8 +885,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Capt. Nicholas Gregorovitch | Robert Hayden | Understudy/Swing |
 | Desiree Artot | Anne Marie Biggs | Understudy/Swing |
+| Gypsy | Dorothea Berthelsen | Understudy/Swing |
 | Ivan Petrofski | Charles L Grasse | Understudy/Swing |
 | Maurice Cabanne | Ralph Glover | Understudy/Swing |
+| Mischa | George Lambrose | Understudy/Swing |
 | Natuscha | Barbara Cole | Understudy/Swing |
 | Premier Danseur | Nicolai Polajenko | Understudy/Swing |
 | Princess Katherine Dolgoruki | Martha Flynn | Understudy/Swing |
@@ -826,9 +906,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral arrangements by | Clay Warnick |
+| Composer | Peter Ilyich Tchaikovsky |
 | Lyricist | Forman Brown |
 | Musical Director | Franz Steininger |
 | Orchestrations | Hans Spialek |
+| Orchestrator | Hans Spialek |
 | composer | Peter Ilyich Tchaikovsky |
 | composer (additional music) | Gioacchino Rossini |
 | lyricist | Forman Brown |
@@ -839,7 +922,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | William Strahlman |
+| Assistant. to the Choreographer | Charles L Grasse |
 | Choreographer | Ruth Page |
+| Director | Hassard Short |
 | Staging | Hassard Short |
 | assistant to the choreographer | Charles L Grasse |
 | assistant to the director | William Strahlman |
@@ -851,9 +937,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Alvin Colt |
+| Scenic Designer | Alvin Colt |
 | Wig Design | Alfred Barris |
+| Wig Designer | Barris |
 | costume designer | Alvin Colt |
 | wig designer | Alfred Barris |
 
@@ -872,7 +962,8 @@ No guest appearances recorded.
 | Casting | Maurice Lapue, Maynard Morris |
 | Company Manager | Harry Benson |
 | Press Representative | Frank Goodman, Richard Maney |
-| Stage Manager | Edward P Dimond |
+| Stage Manager | Eddie Dimond, Edward P Dimond |
+| Technical Assistant to Mr. Colt | Leo Kerz |
 | assistant stage manager | John Scott |
 | casting | Maynard Morris |
 | company manager | Harry Benson |
@@ -958,4 +1049,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music in My Heart](https://en.wikipedia.org/wiki/Music_in_My_Heart) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/music-in-my-heart-1569): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

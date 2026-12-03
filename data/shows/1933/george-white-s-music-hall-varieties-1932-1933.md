@@ -401,7 +401,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Smyler All's Wet That Ends Wet"
+    - character: "Mrs. Smyler (All's Wet That Ends Wet)"
       performer: "Betty Kean"
       person_id: "10672"
       billing: null
@@ -694,17 +694,17 @@ people:
       name: "Kiviette"
       person_id: "pbp-kiviette"
     - department: "design"
-      role: "Costume Designer"
-      name: "Charles LeMaire"
-      person_id: "16631"
+      role: "Scenic Designer"
+      name: "Dazian"
+      person_id: "ibdbp-dazian"
     - department: "design"
       role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Dazian"
-      person_id: "ibdbp-dazian"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "George White"
@@ -934,7 +934,7 @@ No pre-Broadway engagement recorded.
 | George White's Dancing Beauty | Peggy Van Oden |
 | George White's Dancing Beauty | Renee Landeau |
 | George White's Dancing Beauty | Ruth Doran |
-| Mrs. Smyler All's Wet That Ends Wet | Betty Kean |
+| Mrs. Smyler (All's Wet That Ends Wet) | Betty Kean |
 | Performer | Betty Allen |
 | Performer | Thomas Phillips |
 | Performer | Tom Patricola |

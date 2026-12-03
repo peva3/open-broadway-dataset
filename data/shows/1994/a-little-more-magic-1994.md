@@ -270,6 +270,10 @@ people:
       role: "Sound Designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,9 +324,6 @@ people:
     - role: "General Press Representative"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +481,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | John McKernon |
+| Associate Lighting Design by | John McKernon |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Sound Design | Tony Meola |
@@ -499,7 +501,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management |
 | General Press Representative | Miller Wright, Shirley+Herz+Associates |

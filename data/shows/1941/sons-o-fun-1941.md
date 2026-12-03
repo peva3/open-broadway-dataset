@@ -986,6 +986,14 @@ people:
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Edward Duryea Dowling"
       person_id: "27831"
@@ -1051,9 +1059,24 @@ people:
     - role: "Stage Manager"
       name: "Betty Arnold"
       person_id: "pbp-bettyarnold"
+    - role: "Assistant to Mr. Kaufman"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Assistant to Mr. Dowling"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Assistant to Mr. Alton"
+      name: "Roy Dodge"
+      person_id: "96516"
     - role: "General Press Representative"
       name: "CP Greneker"
       person_id: "13932"
+    - role: "Assistant to Mr. du Bois"
+      name: "Mary Grant"
+      person_id: "75818"
+    - role: "Assistant to Mr. du Bois"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1334,9 +1357,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Eddie Dowling |
 | Lighting Designer | Edward Duryea Dowling |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -1352,6 +1377,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Joe Flynn |
 | Assistant Stage Manager | Donald Irving Green |
+| Assistant to Mr. Alton | Roy Dodge |
+| Assistant to Mr. Dowling | Milton Stern |
+| Assistant to Mr. Kaufman | Archie Thomson |
+| Assistant to Mr. du Bois | Joseph Fretwell III, Mary Grant |
 | Company Manager | Lawrence Shubert Lawrence, Jr. |
 | General Press Representative | CP Greneker |
 | Press Representative | Claude Greneker |

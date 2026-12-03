@@ -784,6 +784,10 @@ people:
       role: "Scenic Designer"
       name: "Albert R Johnson"
       person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "producer"
       name: "Vinton Freedley"
@@ -1062,6 +1066,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Albert R Johnson |
 | Scenic Designer | Albert R Johnson |
 | costume designer | Raoul Pène+Du+Bois |

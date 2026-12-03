@@ -179,6 +179,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Molly (at 21"
+      performer: "Wendee Pratt"
+      person_id: "ibdbp-wendeepratt"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -258,6 +264,22 @@ people:
       role: "Sound Designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Serge Ossorguine"
+      person_id: "99288"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -320,9 +342,6 @@ people:
     - role: "Advertising"
       name: "Neil Turton"
       person_id: "84172"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -673,6 +692,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Julie; Sheila | Ilana Levine | Understudy/Swing |
 | Maggie | Marsha Waterbury | Understudy/Swing |
 | Molly (at 12) | Beau Dakota Berdahl | Understudy/Swing |
+| Molly (at 21 | Wendee Pratt | Understudy/Swing |
 | Molly (at 21) | Maura Russo | Understudy/Swing |
 
 ## Cast Replacements
@@ -699,9 +719,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Douglas Cox |
+| Assistant Lighting Design by | Douglas Cox |
 | Assistant Scenic Design | Peter Eastman |
+| Assistant Scenic Design by | Peter Eastman |
 | Assistant Sound Design | Serge Ossorguine |
+| Assistant Sound Design by | Serge Ossorguine |
 | Associate Costume Design | Claudia Stephens |
+| Associate Costume Design by | Claudia Stephens |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Lighting Design | Tharon Musser |
@@ -730,7 +754,7 @@ No music credits recorded.
 | Casting | Jay Binder |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Leonard Soloway |
-| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | John Brigleb |
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Greta Minsky |

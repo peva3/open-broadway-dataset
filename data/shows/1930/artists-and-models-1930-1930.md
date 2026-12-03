@@ -170,6 +170,412 @@ people:
       start: null
       end: null
       note: null
+    - character: "Show Girl"
+      performer: "Marian Alden"
+      person_id: "73178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ruth Bannon"
+      person_id: "97050"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Dolores Bara"
+      person_id: "ibdbp-doloresbara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Al Bloom"
+      person_id: "1544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "William Burdee"
+      person_id: "ibdbp-williamburdee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jimmie Carr"
+      person_id: "55605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alvina Carson"
+      person_id: "4115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lillian Carson"
+      person_id: "67311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swimming Instructor"
+      performer: "Violet Carson"
+      person_id: "107633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Emmita Casanova"
+      person_id: "30973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Gloria Christy"
+      person_id: "41036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Mary Clark"
+      person_id: "ibdbp-maryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Maxine Darrell"
+      person_id: "77474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bournet"
+      performer: "George Del Drigo"
+      person_id: "38591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl"
+      performer: "Dorothy Drum"
+      person_id: "25044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ethel Dunton"
+      person_id: "32012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jack Fargo"
+      person_id: "ibdbp-jackfargo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Peggy Fish"
+      person_id: "88552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Sylks Fontaine"
+      person_id: "ibdbp-sylksfontaine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Evelyn Ford"
+      person_id: "32874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Inez Goetz"
+      person_id: "48251"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Dorothy Goodman"
+      person_id: "ibdbp-dorothygoodman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Girl"
+      performer: "Vivian Hall"
+      person_id: "108156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Bobbie Hamilton"
+      person_id: "ibdbp-bobbiehamilton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Kaji Hanson"
+      person_id: "ibdbp-kajihanson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette"
+      performer: "Hazel Harris"
+      person_id: "44764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Billy Hill"
+      person_id: "ibdbp-billyhill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Verta Kunkel"
+      person_id: "107051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Jose Larkin"
+      person_id: "ibdbp-joselarkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jane Love"
+      person_id: "52661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Georgia MacKinnon"
+      person_id: "39738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Georgia MacTaggart"
+      person_id: "39739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blonde"
+      performer: "Jane Manners"
+      person_id: "52674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jackie Marquise"
+      person_id: "ibdbp-jackiemarquise"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Patricia Marquise"
+      person_id: "ibdbp-patriciamarquise"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Frazer McMahon"
+      person_id: "36275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Theresa Meredith"
+      person_id: "104253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Rosalie Milan"
+      person_id: "95956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Jeanette Mundell"
+      person_id: "53895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Ed Murray"
+      person_id: "26605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Margot Nelson"
+      person_id: "72889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peggy O'Day"
+      person_id: "88643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brunette"
+      performer: "Elaine Orlove"
+      person_id: "ibdbp-elaineorlove"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Fred Packard"
+      person_id: "36586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Alicia Parnahay"
+      person_id: "3537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "John Perkins"
+      person_id: "58328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Vasilka Petrova"
+      person_id: "ibdbp-vasilkapetrova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Wesley Pierce"
+      person_id: "109755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Gus Quinlan"
+      person_id: "42205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policewoman"
+      performer: "Dimple Reide"
+      person_id: "ibdbp-dimplereide"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Ritz"
+      person_id: "97974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Jack Ross"
+      person_id: "50618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peggy Thomas"
+      person_id: "88705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jeanne Walton"
+      person_id: "54051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Esther Whetton"
+      person_id: "31903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eleanor Whitney"
+      person_id: "29195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Alice Wood"
+      person_id: "3512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Show Girl"
+      performer: "Helen Worth"
+      person_id: "ibdbp-helenworth"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -198,6 +604,14 @@ people:
       role: "Director"
       name: "Frank Smithson"
       person_id: "35969"
+    - department: "design"
+      role: "Settings by"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -304,6 +718,44 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blonde | Jane Manners |
+| Bournet | George Del Drigo |
+| Brunette | Elaine Orlove |
+| Dancer | Verta Kunkel |
+| Dancer | Eleanor Whitney |
+| Dancer | Esther Whetton |
+| Dancer | Ethel Dunton |
+| Dancer | Evelyn Ford |
+| Dancer | Georgia MacTaggart |
+| Dancer | Alvina Carson |
+| Dancer | Inez Goetz |
+| Dancer | Jane Love |
+| Dancer | Jeanne Walton |
+| Dancer | Lillian Carson |
+| Dancer | Margot Nelson |
+| Dancer | Maxine Darrell |
+| Dancer | Peggy O'Day |
+| Dancer | Peggy Thomas |
+| Dancer | Rosalie Milan |
+| Dancer | Ruth Bannon |
+| Dancer | Sally Ritz |
+| Dancer | Dorothy Goodman |
+| Dancer | Jackie Marquise |
+| First Girl | Vivian Hall |
+| Gentleman of the Ensemble | Al Bloom |
+| Gentleman of the Ensemble | Ed Murray |
+| Gentleman of the Ensemble | Frazer McMahon |
+| Gentleman of the Ensemble | Fred Packard |
+| Gentleman of the Ensemble | Gus Quinlan |
+| Gentleman of the Ensemble | Jack Ross |
+| Gentleman of the Ensemble | Jimmie Carr |
+| Gentleman of the Ensemble | John Perkins |
+| Gentleman of the Ensemble | Jack Fargo |
+| Gentleman of the Ensemble | Kaji Hanson |
+| Gentleman of the Ensemble | William Burdee |
+| Girl | Dorothy Drum |
+| Nanette | Hazel Harris |
+| Paul | Wesley Pierce |
 | Performer | Stanley Harrison |
 | Performer | Terry Horne |
 | Performer | Vera Pearce |
@@ -324,6 +776,26 @@ No pre-Broadway engagement recorded.
 | Performer | Schrode  Harris |
 | Performer | Miss Florence |
 | Performer | Schrode &amp; Harris |
+| Policewoman | Dimple Reide |
+| Show Girl | Theresa Meredith |
+| Show Girl | Emmita Casanova |
+| Show Girl | Alice Wood |
+| Show Girl | Alicia Parnahay |
+| Show Girl | Georgia MacKinnon |
+| Show Girl | Gloria Christy |
+| Show Girl | Jeanette Mundell |
+| Show Girl | Marian Alden |
+| Show Girl | Peggy Fish |
+| Show Girl | Billy Hill |
+| Show Girl | Bobbie Hamilton |
+| Show Girl | Dolores Bara |
+| Show Girl | Helen Worth |
+| Show Girl | Jose Larkin |
+| Show Girl | Mary Clark |
+| Show Girl | Patricia Marquise |
+| Show Girl | Sylks Fontaine |
+| Show Girl | Vasilka Petrova |
+| Swimming Instructor | Violet Carson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -355,7 +827,10 @@ No guest appearances recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Ernest Schrapps |
+| Settings by | Watson Barratt |
 
 ## Producing and Management
 

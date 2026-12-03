@@ -446,21 +446,21 @@ people:
       name: "Peter Udell"
       person_id: "89451"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Garry Sherman"
       person_id: "37658"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Luther Henderson"
-      person_id: "70250"
-    - department: "music"
-      role: "Choral arrangements by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
       role: "Choral arrangements by"
       name: "Garry Sherman"
       person_id: "37658"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "music"
       role: "Conductor"
       name: "Joyce Brown"
@@ -471,16 +471,8 @@ people:
       person_id: "86291"
     - department: "writing"
       role: "Book Writer"
-      name: "Ossie Davis"
-      person_id: "86291"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Peter Udell"
-      person_id: "89451"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Philip Rose"
-      person_id: "89832"
+      name: "Davis-Rose-Udell"
+      person_id: "ibdbp-davisroseudell"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -538,21 +530,17 @@ people:
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
-      role: "Lighting Designer"
-      name: "Thomas Skelton"
-      person_id: "104756"
-    - department: "design"
       role: "Costume Designer"
       name: "Ann Roth"
       person_id: "5403"
     - department: "design"
-      role: "Hair Designer"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Styles by"
       name: "Ernest Adler"
       person_id: "31438"
-    - department: "design"
-      role: "Sound Designer"
-      name: "Robert Liftin"
-      person_id: "94422"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -627,18 +615,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerry Laws"
       person_id: "54963"
+    - role: "ANTA Theatre General Manager"
+      name: "Ronald Bruguiere"
+      person_id: "95730"
     - role: "General Manager"
       name: "Helen Stern Richards"
       person_id: "45618"
     - role: "Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Music Contractor"
+      name: "Gary Chester"
+      person_id: "37681"
     - role: "Casting"
       name: "Lynda Watson"
       person_id: "70383"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Ann Roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
+    - role: "Assistant to Thomas Skelton"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -947,8 +947,8 @@ No guest appearances recorded.
 | Conductor | Joyce Brown |
 | Lyricist | Peter Udell |
 | Music Orchestrations | Garry Sherman, Luther Henderson |
-| Music orchestrated by | Garry Sherman, Luther Henderson |
 | Musical Supervisor | Garry Sherman |
+| Orchestrator | Garry Sherman, Luther Henderson |
 | Vocal Arrangements | Garry Sherman, Luther Henderson |
 | composer | Gary Geld |
 | lyricist | Peter Udell |
@@ -973,13 +973,12 @@ No guest appearances recorded.
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Hair Design | Ernest Adler |
-| Hair Designer | Ernest Adler |
+| Hair Styles by | Ernest Adler |
 | Lighting Design | Thomas R Skelton |
 | Lighting Designer | Thomas Skelton |
 | Scenic Design | Ben Edwards |
 | Scenic Designer | Ben Edwards |
 | Sound Design | Robert Liftin |
-| Sound Designer | Robert Liftin |
 | hair designer | Ernest Adler |
 | lighting designer | Thomas Skelton |
 | sound designer | Robert Liftin |
@@ -995,12 +994,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| ANTA Theatre General Manager | Ronald Bruguiere |
 | Advertising | Blaine Thompson, Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Charles Briggs, Jerry Laws |
+| Assistant to Ann Roth | Robert Pusilo |
+| Assistant to Thomas Skelton | Shirley Prendergast |
 | Casting | Lynda Watson |
 | Casting [also credited as Linda Watson] | Lynda Watson |
 | Dance Captain | Harold Pierson |
 | General Manager | Helen Richards, Helen Stern Richards |
+| Music Contractor | Gary Chester |
 | Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Mortimer Halpern, Mortimer V Halpern |

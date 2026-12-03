@@ -695,7 +695,7 @@ people:
       person_id: "50635"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
@@ -705,6 +705,15 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Blackton"
+      name: "Morton Kahn"
+      person_id: "81937"
+    - role: "Assistant to Miss Tamaris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
+    - role: "Assistant to Mr. Melziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1029,6 +1038,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Charles Millang |
+| Assistant to Miss Tamaris | Daniel Nagrin |
+| Assistant to Mr. Blackton | Morton Kahn |
+| Assistant to Mr. Melziner | John Harvey |
 | Associate Press Representative | David Powers |
 | General Manager | Jack Schlissel |
 | Music Contractor | Sol Gusikoff |

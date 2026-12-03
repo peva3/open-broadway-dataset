@@ -385,6 +385,26 @@ people:
       role: "Orchestration"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Adamson"
+      person_id: "43200"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "Jack McGowan"
@@ -409,6 +429,14 @@ people:
       role: "Choreography"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -423,6 +451,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
@@ -589,14 +625,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Burton Lane, Jimmy McHugh |
+| Lyricist | Dorothy Fields, Harold Adamson |
 | Orchestration | Robert Russell Bennett |
+| Orchestrator | Robert Russell Bennett |
 | orchestrator | Robert Russell Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
 | Choreography | Sammy Lee |
+| Director | Bertram Harrison |
 | Staging | Bertram Harrison |
 | choreographer | Sammy Lee |
 | director (staging) | Bertram Harrison |
@@ -606,7 +647,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiviette |
+| Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -665,3 +708,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/singin-the-blues-11165): opening-night credits, orchestra and understudies.

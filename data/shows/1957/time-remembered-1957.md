@@ -388,6 +388,18 @@ people:
     - role: "Company Manager"
       name: "Morton Gottlieb"
       person_id: "81933"
+    - role: "Production Assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Production Associate"
+      name: "George Hamlin"
+      person_id: "38860"
+    - role: "Assistant to Mr. Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Assistant to Mr. White"
+      name: "Florence Klotz"
+      person_id: "34110"
     - role: "Master Electrician"
       name: "Harry Romar"
       person_id: "ibdbp-harryromar"
@@ -704,6 +716,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | E W Swackhamer |
+| Assistant to Mr. Smith | Robert O'Hearn |
+| Assistant to Mr. White | Florence Klotz |
 | Company Manager | Ben Rosenberg, Morton Gottlieb |
 | General Manager | Victor Samrock |
 | Master Electrician | Harry Romar |
@@ -711,6 +725,8 @@ No guest appearances recorded.
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
+| Production Assistant | Edward H Davis |
+| Production Associate | George Hamlin |
 | Production Stage Manager | George Hamlin, James S Gelb |
 | Stage Manager | Robert Fitzsimmons |
 | assistant stage manager | E W Swackhamer |

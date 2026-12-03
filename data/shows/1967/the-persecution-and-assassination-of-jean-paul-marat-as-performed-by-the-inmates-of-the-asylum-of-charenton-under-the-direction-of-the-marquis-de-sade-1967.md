@@ -241,8 +241,8 @@ people:
       end: null
       note: null
     - character: "Guard"
-      performer: "Samuel N Kirkham"
-      person_id: "98394"
+      performer: "Sam Kirkham"
+      person_id: "98123"
       billing: null
       start: null
       end: null
@@ -532,7 +532,7 @@ No pre-Broadway engagement recorded.
 | Deuperret | Jered Barclay |
 | Father | Peter Blaxill |
 | Guard | Robert Keegan |
-| Guard | Samuel N Kirkham |
+| Guard | Sam Kirkham |
 | Herald | Douglas Watson |
 | Herald | Douglass Watson |
 | Jean-Paul Marat | Dennis Patrick |

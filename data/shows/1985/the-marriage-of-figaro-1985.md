@@ -253,6 +253,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "Pierre Augustin Beaumarchais"
@@ -285,6 +289,10 @@ people:
       role: "Artistic Director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Skate Choreography by"
+      name: "Debbie Merrill"
+      person_id: "22636"
     - department: "design"
       role: "scenic designer"
       name: "Beni Montresor"
@@ -307,6 +315,22 @@ people:
       person_id: "9367"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -353,7 +377,22 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+  orchestra:
+    - instrument: "Violin"
+      performer: "Jill Jaffe"
+      person_id: "55387"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Richard Cohen"
+      person_id: "92606"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Uttley"
+      person_id: "ibdbp-williamuttley"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -475,7 +514,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -582,6 +620,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | Musical Director | Donald York |
 | composer (incidental music) | Richard Peaslee |
 | musical director | Donald York |
@@ -594,6 +633,7 @@ No guest appearances recorded.
 | Assistant Director | Charles Otte |
 | Director | Andrei Serban |
 | Skate Choreography | Debbie Merrill |
+| Skate Choreography by | Debbie Merrill |
 | assistant director | Charles Otte |
 | director | Andrei Serban |
 
@@ -602,9 +642,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beni Montresor |
+| Costume Designer | Beni Montresor |
 | Lighting Design | Beni Montresor |
+| Lighting Designer | Beni Montresor |
 | Scenic Design | Beni Montresor |
+| Scenic Designer | Beni Montresor |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | scenic designer | Beni Montresor |
 | wig designer | Paul Huntley |
 
@@ -624,7 +668,7 @@ No guest appearances recorded.
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
@@ -634,7 +678,11 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Percussion | William Uttley |
+| Reeds | Richard Cohen |
+| Violin | Jill Jaffe |
 
 ## Other Credits
 
@@ -682,7 +730,6 @@ The play is set at the castle of Aguas Frescas, three leagues from Seville.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -690,5 +737,6 @@ The play is set at the castle of Aguas Frescas, three leagues from Seville.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Marriage of Figaro (play)](https://en.wikipedia.org/wiki/The_Marriage_of_Figaro_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-marriage-of-figaro-4381): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

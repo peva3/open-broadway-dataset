@@ -125,7 +125,7 @@ people:
       name: "Paul Shaffer"
       person_id: "87979"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Paul Shaffer"
       person_id: "87979"
     - department: "writing"
@@ -303,9 +303,6 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
   orchestra:
     - instrument: "musician"
       performer: "Maria Vidal"
@@ -455,8 +452,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Bob Christianson |
 | Music Orchestrations | Paul Shaffer |
-| Music orchestrated by | Paul Shaffer |
 | Musical Director | Howard Shore |
+| Orchestrator | Paul Shaffer |
 | musical director | Howard Shore |
 | orchestrator | Paul Shaffer |
 
@@ -500,7 +497,7 @@ No guest appearances recorded.
 | Advertising | Concerts on the Green Advertising |
 | Associate General Manager | Gary Gunas |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
-| General Press Representative | Elizabeth Rodman, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Elizabeth Rodman, Solters &amp; Roskin, Inc. |
 | Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Alisa Adler |
 | advertising | Concerts on the Green Advertising |

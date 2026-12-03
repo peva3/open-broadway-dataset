@@ -376,9 +376,6 @@ people:
     - role: "Original Producer"
       name: "The American Shakespeare Theatre"
       person_id: "pbp-theamericanshakespearetheatre"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "production coordinator"
       name: "Alecia A Parker"
@@ -479,9 +476,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Randy Kovitz"
       person_id: "91377"
+    - role: "Production Coordinator"
+      name: "Alecia A Parker"
+      person_id: "2405"
     - role: "Press Representative"
       name: "Robert W Larkin"
       person_id: "94944"
+    - role: "Assistant to Mr. Weiss"
+      name: "Carol Rubinstein"
+      person_id: "14817"
+    - role: "Assistant to Mr. Fletcher"
+      name: "John Boyt"
+      person_id: "56949"
+    - role: "Assistant to Mr. Fletcher"
+      name: "Bill Alvarez"
+      person_id: "ibdbp-billalvarez"
+    - role: "Assistant to Mr. Chapman"
+      name: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+    - role: "Assistant to Mr. Chapman"
+      name: "Mark Haack"
+      person_id: "ibdbp-markhaack"
+    - role: "Assistant to Mr. Chapman"
+      name: "John Rabolvsky"
+      person_id: "58387"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -768,7 +786,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The American Shakespeare Theatre |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
+| Producer | Barry &amp; Fran Weissler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Don Gregory |
 | producer (in association with) | CBS Video Enterprises |
@@ -780,13 +798,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Neil Einleger, Randy Kovitz |
+| Assistant to Mr. Chapman | John Rabolvsky, Mark Haack, Michael Miller |
+| Assistant to Mr. Fletcher | Bill Alvarez, John Boyt |
+| Assistant to Mr. Weiss | Carol Rubinstein |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | James A Gerald |
 | Fight Captain | Randy Kovitz |
 | General Manager | NAMCO, National Artists Management Company |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz, Robert Larkin, Robert W Larkin |
-| Production Coordinator | Alecia Parker |
+| Production Coordinator | Alecia A Parker, Alecia Parker |
 | Production Stage Manager | Thomas A Kelly, Thomas Kelly |
 | Stage Manager | Dianne Trulock, Frank Hartenstein |
 | Vocal and Interpretive Coach | Brendan Barry |

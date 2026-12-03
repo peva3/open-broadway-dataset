@@ -254,8 +254,20 @@ people:
       role: "Music Orchestrations"
       name: "Bert De Cocteau"
       person_id: "9840"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Blatt"
+      person_id: "54889"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bert De Cocteau"
+      person_id: "9840"
     - department: "writing"
       role: "bookwriter"
+      name: "Jon Jory"
+      person_id: "59036"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jon Jory"
       person_id: "59036"
     - department: "direction"
@@ -304,6 +316,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Shearing"
       person_id: "50650"
   producers:
@@ -402,6 +430,14 @@ people:
     - instrument: "Violinist"
       performer: "Myron Roman"
       person_id: "83163"
+      chair: null
+    - instrument: "Guitarist"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Violinist"
+      performer: "Andrew Gottesman"
+      person_id: "pbp-andrewgottesman"
       chair: null
   replacements: []
   guest_appearances: []
@@ -549,9 +585,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Blatt |
 | Conductor | David Frank |
 | Lyricist | Lonnie Burstein |
 | Music Orchestrations | Bert De Cocteau |
+| Orchestrator | Bert De Cocteau |
 | composer | Jerry Blatt |
 | lyricist | Lonnie Burstein |
 | orchestrator | Bert De Cocteau |
@@ -570,9 +608,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Miles White |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -601,12 +643,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Art Koenig |
-| Guitarist | Tom Owen |
+| Guitarist | Jack Cavari, Tom Owen |
 | Keyboard | David Frank |
 | Musician | Andrew Gottesman, Jack Cavari |
 | Percussionist | Chuck Spies |
 | Trumpet | James Bossy |
-| Violinist | Avram Weiss, Myron Roman, Stanley Karpienia |
+| Violinist | Andrew Gottesman, Avram Weiss, Myron Roman, Stanley Karpienia |
 | bass | Art Koenig |
 | guitarist | Tom Owen |
 | keyboard | David Frank |
@@ -660,4 +702,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tricks-3164): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -609,6 +609,10 @@ people:
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
+      role: "Composer"
+      name: "Frédéric Chopin"
+      person_id: "37233"
+    - department: "music"
       role: "Lyricist"
       name: "John Latouche"
       person_id: "57953"
@@ -616,6 +620,10 @@ people:
       role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
     - department: "writing"
       role: "source material (based on music)"
       name: "Frédéric Chopin"
@@ -900,9 +908,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Irving Landau |
+| Composer | Frédéric Chopin |
 | Lyricist | John Latouche |
 | Music Orchestrator | Don Walker |
-| Musical Director | Ignace Strasfogel |
+| Musical Director | Ignace Strasfogel, Max Goberman |
 | Orchestrator | Don Walker |
 | choral director | Irving Landau |
 | lyricist | John La Touche |

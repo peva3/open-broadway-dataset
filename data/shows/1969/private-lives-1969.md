@@ -151,6 +151,18 @@ people:
       role: "Costume Design"
       name: "Joe Eula"
       person_id: "56312"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joe Eula"
+      person_id: "56312"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,6 +237,9 @@ people:
     - role: "Production Stage Manager"
       name: "Alan Hall"
       person_id: "1834"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -424,8 +439,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joe Eula |
+| Costume Designer | Joe Eula |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Joe Eula |
 | scenic designer | James Tilton |
 
@@ -444,7 +462,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bob Beard |
 | Company Manager | David Lawlor |
 | General Manager | Jack Schlissel |
@@ -519,5 +537,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-billy-rose-theatre-vault-0000002744): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/private-lives-3306): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

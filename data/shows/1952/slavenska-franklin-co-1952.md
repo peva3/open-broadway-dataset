@@ -254,7 +254,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Figure of Desire \"A Streetcar Named Desire\""
+    - character: "Figure of Desire (\"A Streetcar Named Desire\")"
       performer: "Lee Becker"
       person_id: "ibdbp-leebecker"
       billing: null
@@ -492,7 +492,7 @@ No pre-Broadway engagement recorded.
 | Figure of Desire | Gene Gavin |
 | Figure of Desire | Lee Theodore |
 | Figure of Desire | Lolita San Miguel |
-| Figure of Desire "A Streetcar Named Desire" | Lee Becker |
+| Figure of Desire ("A Streetcar Named Desire") | Lee Becker |
 | Figure of Desire; Mask; The Man From Upstairs; Trepak | Ronald Colton |
 | Figure of Desire; Waltz of the Flowers | Sally Streets |
 | Maestro | Frederic Franklin |

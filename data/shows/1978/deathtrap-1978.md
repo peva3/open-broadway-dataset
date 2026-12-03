@@ -323,6 +323,15 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Assistant to Mr. de Liagre"
+      name: "Dorothy Spellman"
+      person_id: "25406"
+    - role: "Assistant to Mr. Stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
+    - role: "Assistant to Robert Moore"
+      name: "George Rondo"
+      person_id: "39327"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -462,7 +471,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Deathtrap"
     production_ids:
@@ -614,6 +623,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
+| Assistant to Mr. Stevens | Jean Bankier |
+| Assistant to Mr. de Liagre | Dorothy Spellman |
+| Assistant to Robert Moore | George Rondo |
 | Company Manager | David Hedges |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Jeffrey Richards Associates |

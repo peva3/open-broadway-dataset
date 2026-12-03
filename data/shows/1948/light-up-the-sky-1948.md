@@ -235,6 +235,9 @@ people:
     - role: "Company Press Representative"
       name: "Dick Williams"
       person_id: "23544"
+    - role: "Production Assistant"
+      name: "Ann Brooks Oakman"
+      person_id: "5202"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,6 +485,7 @@ No music credits recorded.
 | General Manager | Al Goldin |
 | General Press Representative | Bill Doll |
 | General Stage Manager | Don Hershey |
+| Production Assistant | Ann Brooks Oakman |
 | Stage Manager | Terence J. Little, Terence Little |
 | advertising | Lawrence Weiner |
 | company press representative | Dick Williams |

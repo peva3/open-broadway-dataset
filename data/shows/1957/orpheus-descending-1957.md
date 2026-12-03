@@ -296,6 +296,9 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,6 +523,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | Assistant to Ms. Ballard | Florence Klotz |
 | Company Manager | Leonard Field |
 | Press Representative | Ben Kornzweig, Robert Ganshaw |

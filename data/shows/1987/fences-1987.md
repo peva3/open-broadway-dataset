@@ -186,6 +186,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Raynell"
+      performer: "Tamara Baker"
+      person_id: "ibdbp-tamarabaker"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Frances Foster"
+      person_id: "34630"
+      covers: null
+      start: null
+      end: null
+    - character: "Lyons"
+      performer: "Robert Gossett"
+      person_id: "ibdbp-robertgossett"
+      covers: null
+      start: null
+      end: null
+    - character: "Corey"
+      performer: "Kevin Jackson"
+      person_id: "63649"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,9 +344,6 @@ people:
     - role: "Production Photographer"
       name: "Ron Scherl"
       person_id: "95684"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1062,10 +1083,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Corey | Byron Keith Minns | Understudy/Swing |
+| Corey | Kevin Jackson | Understudy/Swing |
 | Gabriel; Jim Bono | Mike Hodge | Understudy/Swing |
 | Lyons | Vince Williams | Understudy/Swing |
+| Lyons | Robert Gossett | Understudy/Swing |
 | Raynell | Tatyana Ali | Understudy/Swing |
+| Raynell | Tamara Baker | Understudy/Swing |
 | Rose | Ethel Ayler | Understudy/Swing |
+| Rose | Frances Foster | Understudy/Swing |
 | Troy Maxson | Gilbert Lewis | Understudy/Swing |
 
 ## Cast Replacements
@@ -1116,7 +1141,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Spier  BBDO |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Kamlot |
 | General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |

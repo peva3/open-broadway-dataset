@@ -525,7 +525,7 @@ people:
       name: "Howard Roberts"
       person_id: "47522"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Garry Sherman"
       person_id: "37658"
     - department: "music"
@@ -573,7 +573,7 @@ people:
       name: "Frances Morgan"
       person_id: "34762"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Frances Lee Morgan"
       person_id: "34717"
     - department: "design"
@@ -745,6 +745,9 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Assistant to Mr. Wagner"
+      name: "John Kasarda"
+      person_id: "57861"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -932,8 +935,8 @@ No guest appearances recorded.
 | Composer | Garry Sherman |
 | Lyricist | Peter Udell |
 | Music Orchestrations | Garry Sherman |
-| Music orchestrated by | Garry Sherman |
 | Musical Director | Howard A Roberts, Howard Roberts |
+| Orchestrator | Garry Sherman |
 | Vocal Arrangements | Garry Sherman |
 | Vocal arrangements by | Garry Sherman |
 | assistant conductor | Lloyd Mayers |
@@ -947,7 +950,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Frances Lee Morgan, Frances Morgan |
+| Associate Choreographed by | Frances Lee Morgan |
+| Associate Choreographer | Frances Morgan |
 | Choreographer | Michael Peters |
 | Director | Philip Rose |
 | associate choreographer | Frances Lee Morgan |
@@ -991,6 +995,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Lisa Blackwell |
+| Assistant to Mr. Wagner | John Kasarda |
 | Casting | Lynda Watson |
 | Company Manager | Louise M Bayer |
 | General Manager | Jay Kingwill |

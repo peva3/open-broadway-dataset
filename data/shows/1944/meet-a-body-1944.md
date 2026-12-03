@@ -156,6 +156,10 @@ people:
       role: "Scenic Design"
       name: "Willis Knighton"
       person_id: "111801"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Willis Knighton"
+      person_id: "111801"
   producers:
     - role: "producer"
       name: "H Clay Blaney"
@@ -163,7 +167,16 @@ people:
     - role: "Producer"
       name: "H Clay Blaney"
       person_id: "42546"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Ray Payton"
+      person_id: "ibdbp-raypayton"
+    - role: "Stage Manager"
+      name: "Dann Malloy"
+      person_id: "21139"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -207,7 +220,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,6 +306,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Willis Knighton |
+| Scenic Designer | Willis Knighton |
 | scenic designer | Willis Knighton |
 
 ## Producing and Management
@@ -305,7 +318,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Ray Payton |
+| Press Representative | Leo Freedman |
+| Stage Manager | Dann Malloy |
 
 ## Orchestra
 
@@ -336,7 +353,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -348,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/meet-a-body-1584): opening-night credits, orchestra and understudies.

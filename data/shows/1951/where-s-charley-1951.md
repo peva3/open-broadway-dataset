@@ -517,9 +517,6 @@ people:
     - role: "Producer"
       name: "Feuer Martin &amp; Rickard"
       person_id: "pbp-feuermartinamprickard"
-    - role: "Producer"
-      name: "Feuer, Martin & Rickard"
-      person_id: "ibdbp-feuermartinrickard"
     - role: "Assistant to the Producer"
       name: "Ira Bernstein"
       person_id: "48351"
@@ -569,6 +566,9 @@ people:
     - role: "Press Representative"
       name: "Harvey Sabinson"
       person_id: "ibdbp-harveysabinson"
+    - role: "Assistant to David Ffolkes"
+      name: "Frank Thompson"
+      person_id: "36014"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -786,7 +786,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Ira Bernstein |
-| Producer | Feuer Martin &amp; Rickard, Feuer, Martin & Rickard |
+| Producer | Feuer Martin &amp; Rickard |
 | assistant to the producer | Ira Bernstein |
 | producer | Ernest H Martin |
 | producer (in association with) | Gwen Rickard |
@@ -796,6 +796,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Martin |
+| Assistant to David Ffolkes | Frank Thompson |
 | General Manager | Otto Hartman |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Dan Sattler, Dan W Sattler |

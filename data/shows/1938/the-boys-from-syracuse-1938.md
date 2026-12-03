@@ -758,6 +758,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Griffith"
       person_id: "94178"
+    - role: "Assistant to Mr. Balanchine"
+      name: "David Jones"
+      person_id: "21893"
+    - role: "Assistant to Mr. Balanchine"
+      name: "Duke McHale"
+      person_id: "pbp-dukemchale"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -996,6 +1002,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edison Rice, Robert E Griffith, Robert Griffith |
+| Assistant to Mr. Balanchine | David Jones, Duke McHale |
 | Assistant to Mr. Mielziner | George Jenkins |
 | Business Manager | Carl Fisher, Charles Harris |
 | Press Representative | Barclay McCarty, Ted Goldsmith |

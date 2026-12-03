@@ -248,7 +248,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miles Gloriosus a warrior"
+    - character: "Miles Gloriosus (a warrior)"
       performer: "Ronald Holgate"
       person_id: "95768"
       billing: null
@@ -334,6 +334,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miles Gloriosus"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      covers: null
+      start: null
+      end: null
     - character: "Hysterium"
       performer: "Eddie Phillips"
       person_id: "26799"
@@ -404,11 +410,11 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
@@ -591,6 +597,15 @@ people:
     - role: "Alvin Theatre General Manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "Assistant to Harold Hastings"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - role: "Assistant to Mr. Prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - role: "Production Assistant to Jean Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -873,7 +888,7 @@ No pre-Broadway engagement recorded.
 | Hysterium | Jack Gilford |
 | Lycus | John Carradine |
 | Miles Gloriosus | Ron Holgate |
-| Miles Gloriosus a warrior | Ronald Holgate |
+| Miles Gloriosus (a warrior) | Ronald Holgate |
 | Panacea | Lucienne Bridou |
 | Philia | Marie Santell |
 | Philia | Preshy Marker |
@@ -909,6 +924,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gymnasia | Lucienne Bridou | Understudy/Swing |
 | Hero | David Evans | Understudy/Swing |
 | Hysterium | Eddie Phillips | Understudy/Swing |
+| Miles Gloriosus | Ted Forlow | Understudy/Swing |
 | Miles Gloriosus | George Reeder | Understudy/Swing |
 | Philia | Marie Santell | Understudy/Swing |
 | Prologus, Pseudolus | Danny Dayton | Understudy/Swing |
@@ -946,8 +962,8 @@ No guest appearances recorded.
 | Conductor | Arthur Wagner |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Irwin Kostal, Sid Ramin |
-| Music orchestrated by | Irwin Kostal, Sid Ramin |
 | Musical Director | Harold Hastings |
+| Orchestrator | Irwin Kostal, Sid Ramin |
 | assistant conductor | Herb Schutz |
 | composer | Stephen Sondheim |
 | conductor | Arthur Wagner |
@@ -1002,11 +1018,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Alvin Theatre General Manager | Richard Horner |
+| Assistant to Harold Hastings | Arthur Wagner |
+| Assistant to Mr. Prince | Annette Brafman Meyers |
 | Casting | Judith Abbott |
 | Company Manager | Clarence Jacobson |
 | General Manager | Carl Fisher |
 | Music Preparation Supervisor | Mathilde Pincus |
 | Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
+| Production Assistant to Jean Rosenthal | Marian Kinsella |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | James Bronson |
 | advertising | Ingram Ash |

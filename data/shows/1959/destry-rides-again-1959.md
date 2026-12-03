@@ -566,7 +566,7 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -637,10 +637,6 @@ people:
       role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
-    - department: "design"
-      role: "Assistant Costume Design"
-      name: "Frank Spencer"
-      person_id: "35974"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -730,9 +726,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neil Laurence"
       person_id: "84139"
+    - role: "Assistant to Mr. Rome"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - role: "Assistant to Mr. Kidd"
+      name: "Deedee Wood"
+      person_id: "22781"
+    - role: "Assistant to Mr. Kidd"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - role: "Assistant to Mr. Kidd"
+      name: "Shelah Hackett"
+      person_id: "99668"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Smith"
+      name: "William Pitkin"
+      person_id: "111320"
+    - role: "Assistant to Mr. Colt"
+      name: "Frank Spencer"
+      person_id: "35974"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra:
     - instrument: "Drums"
       performer: "Hank Jaramillo"
@@ -1021,8 +1038,8 @@ No guest appearances recorded.
 | Composer | Harold Rome |
 | Lyricist | Harold Rome |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | John Passaretti, Lehman Engel |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Lehman Engel |
 | Vocal arrangements by | Lehman Engel |
 | composer | Karen Gustafson |
@@ -1043,7 +1060,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Frank Spencer |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
@@ -1071,12 +1087,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Neil Laurence |
+| Assistant to Mr. Colt | Frank Spencer |
+| Assistant to Mr. Kidd | Deedee Wood, Marc Breaux, Shelah Hackett |
+| Assistant to Mr. Rome | Karen Gustafson |
+| Assistant to Mr. Smith | William Pitkin |
 | Company Manager | Joe Roth |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
 | General Stage Manager | Leonard Patrick |
 | Music Contractor | Morris Stonzek |
 | Press Representative | Bud Westman, David Powers |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney |
 | advertising | Fred Golden |

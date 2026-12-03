@@ -649,7 +649,7 @@ people:
       name: "William Guske"
       person_id: "110720"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Bill Guske"
       person_id: "ibdbp-billguske"
     - department: "design"
@@ -697,14 +697,6 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
     - department: "design"
-      role: "Assistant to the Designer"
-      name: "Jack Brown"
-      person_id: "50103"
-    - department: "design"
-      role: "Assistant to the Designer"
-      name: "David Guthrie"
-      person_id: "21804"
-    - department: "design"
       role: "Projection Designer"
       name: "Charles E Hoefler"
       person_id: "16225"
@@ -712,6 +704,14 @@ people:
       role: "Projection Designer"
       name: "James Hamilton"
       person_id: "51615"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "David Guthrie"
+      person_id: "21804"
   producers:
     - role: "producer (in association with)"
       name: "Don Saxon"
@@ -991,7 +991,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Bill Guske, William Guske |
+| Assistant Choreographed by | Bill Guske |
+| Assistant Choreographer | William Guske |
 | Choreographer | Peter Gennaro |
 | Director | Joseph Anthony |
 | choreographer | Peter Gennaro |

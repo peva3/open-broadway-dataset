@@ -407,6 +407,12 @@ people:
     - role: "Business Manager"
       name: "Edward Choate"
       person_id: "27764"
+    - role: "Production Assistant"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Production Assistant"
+      name: "Virginia Pemberton"
+      person_id: "107992"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -650,6 +656,7 @@ No guest appearances recorded.
 | Music Contractor | Morris Stonzek |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
+| Production Assistant | Elliot Martin, Virginia Pemberton |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Thelma Chandler |
 | assistant stage manager | Tom Hughes Sand |

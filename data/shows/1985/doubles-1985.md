@@ -147,6 +147,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arnie, George"
+      performer: "Robert Ott Boyle"
+      person_id: "94625"
+      covers: null
+      start: null
+      end: null
+    - character: "Lennie"
+      performer: "John LaGioia"
+      person_id: "57938"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck"
+      performer: "Ben Lemon"
+      person_id: "pbp-benlemon"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +188,10 @@ people:
       role: "Director"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Peter Flint"
+      person_id: "89146"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -196,6 +218,22 @@ people:
       person_id: "19981"
     - department: "design"
       role: "Sound Design"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Designer"
       name: "Robert Kerzman"
       person_id: "94346"
   producers:
@@ -386,9 +424,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Arnie, George | Robert Ott Boyle | Understudy/Swing |
 | Arnie; George; Lennie | David Rogers | Understudy/Swing |
+| Chuck | Ben Lemon | Understudy/Swing |
 | Chuck; Guy | Peter Flint | Understudy/Swing |
 | Heather | Sarah Daly | Understudy/Swing |
+| Lennie | John LaGioia | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -410,6 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Peter Flint |
 | Director | Morton DaCosta |
 | assistant to the director | Peter Flint |
 | director | Morton Da Costa |
@@ -419,9 +461,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | Robert Fletcher |
+| Scenic Designer | Robert Fletcher |
 | Sound Design | Robert Kerzman |
+| Sound Designer | Robert Kerzman |
 | lighting designer | Craig Miller |
 | scenic designer | Robert Fletcher |
 | sound designer | Robert Kerzman |
@@ -489,3 +535,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doubles](https://en.wikipedia.org/wiki/Doubles) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/doubles-4373): opening-night credits, orchestra and understudies.

@@ -150,6 +150,9 @@ people:
     - role: "General Manager"
       name: "Allentuck, Azenberg, and Wolsk"
       person_id: "ibdbp-allentuckazenbergandwolsk"
+    - role: "Production Supervisor"
+      name: "Joe Calvan"
+      person_id: "56263"
     - role: "General Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
@@ -299,6 +302,7 @@ No music credits recorded.
 | General Manager | Allentuck, Azenberg, and Wolsk |
 | General Press Representative | Frank Goodman |
 | Press Representative | Alan Eichler, Frank Goodman |
+| Production Supervisor | Joe Calvan |
 | Stage Manager | Hal Halvorsen |
 | press representative | Frank Goodman |
 | stage manager | Hal Halvorsen |

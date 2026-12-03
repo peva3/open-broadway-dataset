@@ -254,9 +254,6 @@ people:
     - role: "Producer"
       name: "Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director)"
       person_id: "ibdbp-centertheatregroupmarktaperforumgordondavidsonartisticdirect"
-    - role: "Associate Producer"
-      name: "Kenneth Brecher"
-      person_id: "ibdbp-kennethbrecher"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -315,12 +312,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "Bruce Cohen"
       person_id: "pbp-brucecohen"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -467,7 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Kenneth Brecher, Kenneth S Brecher, William P Wingate |
+| Associate Producer | Kenneth S Brecher, William P Wingate |
 | Original Producer | Center Theatre Group |
 | Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director), Emanuel Azenberg, Gordon Davidson, The Shubert Organization |
 | associate producer | William P Wingate |
@@ -478,7 +475,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Associate General Manager | Linda Cohen |
 | Casting | Johnson Liff Associates |
 | General Manager | Jose Véga |
@@ -486,7 +483,7 @@ No music credits recorded.
 | Production Stage Manager | Franklin Keysar |
 | Sound Consultant | Thomas Morse |
 | Stage Manager | Mary Michele Miner |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Linda Cohen |
 | casting | Johnson Liff Associates |

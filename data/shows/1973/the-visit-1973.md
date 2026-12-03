@@ -409,6 +409,15 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Burbridge"
+      name: "John Dapper"
+      person_id: "57230"
+    - role: "Assistant to Miss Parker"
+      name: "Elisabeth Seley"
+      person_id: "29400"
+    - role: "Assistant to Mr. Billington"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,6 +638,9 @@ No guest appearances recorded.
 | Assistant General Manager | John Wessel |
 | Assistant Press Representative | Bill Evans |
 | Assistant Stage Manager | Val Mayer |
+| Assistant to Miss Parker | Elisabeth Seley |
+| Assistant to Mr. Billington | Judith Binus |
+| Assistant to Mr. Burbridge | John Dapper |
 | General Manager | Marilyn S Miller |
 | Press Representative | Mary Bryant, Shirley Herz |
 | Production Stage Manager | Murray Gitlin |

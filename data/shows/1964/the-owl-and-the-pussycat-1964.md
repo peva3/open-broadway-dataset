@@ -167,7 +167,7 @@ people:
       name: "Florence Klotz"
       person_id: "34110"
     - department: "design"
-      role: "Projection Designer"
+      role: "Projections created by"
       name: "Anatole Kovarsky"
       person_id: "pbp-anatolekovarsky"
   producers:
@@ -373,7 +373,7 @@ No guest appearances recorded.
 | Lighting Design | Jo Mielziner |
 | Lighting Designer | Jo Mielziner |
 | Projection Design | Anatole Kovarsky |
-| Projection Designer | Anatole Kovarsky |
+| Projections created by | Anatole Kovarsky |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | associate designer | Paul Trautvetter |

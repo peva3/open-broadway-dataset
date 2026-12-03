@@ -230,6 +230,9 @@ people:
     - role: "Company Manager"
       name: "Sally Campbell"
       person_id: "97899"
+    - role: "Production Associate"
+      name: "Tom Folino"
+      person_id: "105393"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,6 +387,7 @@ No guest appearances recorded.
 | General Manager | Paul Libin |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
+| Production Associate | Tom Folino |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Carlos Gorbea |
 | advertising | Jon Wilner |

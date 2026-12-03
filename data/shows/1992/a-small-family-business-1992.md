@@ -423,9 +423,9 @@ people:
     - role: "MTC General Manager"
       name: "Victoria Bailey"
       person_id: "107273"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Technical Supervisor"
+      name: "Fred J. Gallo, Jr."
+      person_id: "ibdbp-fredjgallojr"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -716,7 +716,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Casting | Donna Isaacson, Randy Carrig |
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management, Victoria Bailey |
@@ -725,7 +725,7 @@ No guest appearances recorded.
 | Production Manager | Michael R Moody |
 | Production Stage Manager | James Harker |
 | Stage Manager | John M Atherlay |
-| Technical Supervisor | Fred Gallo Jr. |
+| Technical Supervisor | Fred Gallo Jr., Fred J. Gallo, Jr. |
 | advertising | Grey Entertainment & Media |
 | casting | Donna Isaacson |
 | company manager | Peter Bogyo |

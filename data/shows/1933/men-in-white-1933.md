@@ -233,7 +233,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Otis Shorty"
+    - character: "Dr. Otis (Shorty)"
       performer: "Bob Lewis"
       person_id: "ibdbp-boblewis"
       billing: null
@@ -477,7 +477,7 @@ No pre-Broadway engagement recorded.
 | Dr. McCabe | Grover Burgess |
 | Dr. Michaelson | William Challee |
 | Dr. Otis | Robert Lewis |
-| Dr. Otis Shorty | Bob Lewis |
+| Dr. Otis (Shorty) | Bob Lewis |
 | Dr. Vitale | Herbert Ratner |
 | Dr. Wren | Sanford Meisner |
 | Dr. Wren; Mr. Smith | Sanford Meisner |

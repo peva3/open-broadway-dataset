@@ -245,6 +245,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Production Associate"
+      name: "Sue Davidson"
+      person_id: "101915"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,6 +432,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Harvey B Sabinson |
+| Production Associate | Sue Davidson |
 | Stage Manager | Alfred Boylen |
 | press representative | Harvey B Sabinson |
 | production associate | Sue Davidson |

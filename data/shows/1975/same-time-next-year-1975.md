@@ -163,12 +163,6 @@ people:
     - role: "Producer"
       name: "Palladium Productions"
       person_id: "pbp-palladiumproductions"
-    - role: "Associate Producer"
-      name: "Ben Rosenberg"
-      person_id: "9282"
-    - role: "Associate Producer"
-      name: "Warren Crane"
-      person_id: "109491"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -227,9 +221,6 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
@@ -253,7 +244,7 @@ people:
       character: "Doris"
     - role: "Replacement Performer"
       name: "Loretta Swit"
-      person_id: "pbp-lorettaswit"
+      person_id: "ibdbp-lorettaswit"
       character: "Doris"
     - role: "Replacement Performer"
       name: "Conrad Janis"
@@ -562,7 +553,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Ben Rosenberg, Warren Crane |
 | Producer | Dasha Epstein, Edward L Schuman, Morton Gottlieb, Palladium Productions |
 | associate producer | Ben Rosenberg |
 | producer | Edward L Schuman |
@@ -576,7 +566,7 @@ No music credits recorded.
 | Assistant to Tharon Musser | Richard Winkler |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
-| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |

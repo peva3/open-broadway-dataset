@@ -617,18 +617,6 @@ people:
       role: "Vocal arrangements by"
       name: "Robert DeCormier"
       person_id: "93973"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Robert Russell Bennett"
-      person_id: "94763"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Ted Saidenberg"
-      person_id: "103272"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -794,6 +782,9 @@ people:
     - role: "Martin Beck Theatre General Manager"
       name: "Louis A Lotito"
       person_id: "68977"
+    - role: "Assistant to Mr. Ritchard"
+      name: "Bill Penn"
+      person_id: "11238"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1020,10 +1011,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Ted Saidenberg, Theodore Saidenberg |
+| Assistant Conductor | Theodore Saidenberg |
 | Composer | Jacques Offenbach |
 | Lyricist | EY Harburg |
-| Music orchestrated by | Hershy Kay, Robert Russell Bennett |
 | Musical Director | Robert DeCormier |
 | Orchestrator | Hershy Kay, Robert Russell Bennett |
 | Vocal Arrangements | Robert DeCormier |
@@ -1078,6 +1068,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Renato Cibelli |
+| Assistant to Mr. Ritchard | Bill Penn |
 | Business Manager | Albert H Rosen |
 | General Manager | Marvin A Krauss |
 | Martin Beck Theatre General Manager | Louis A Lotito |

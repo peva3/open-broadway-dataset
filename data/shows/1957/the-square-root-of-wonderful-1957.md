@@ -184,6 +184,10 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ming Cho Lee"
+      person_id: "80250"
   producers:
     - role: "producer"
       name: "Subber"
@@ -396,6 +400,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ming Cho Lee |
+| Assistant Scenic Design by | Ming Cho Lee |
 | Costume Design | Noel Taylor |
 | Costume Designer | Noel Taylor |
 | Lighting Design | Jo Mielziner |

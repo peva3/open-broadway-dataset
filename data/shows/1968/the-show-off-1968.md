@@ -100,6 +100,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Fisher"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clara"
+      performer: "Gwyda DonHowe"
+      person_id: "42465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Pamela Payton Wright"
+      person_id: "86668"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,6 +141,10 @@ people:
       role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
     - department: "design"
       role: "scenic designer"
       name: "James Tilton"
@@ -145,13 +170,13 @@ people:
       name: "James Tilton"
       person_id: "52223"
     - department: "design"
-      role: "Lighting Designer"
-      name: "James Tilton"
-      person_id: "52223"
-    - department: "design"
       role: "Costume Designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
@@ -282,11 +307,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amy | Jennifer Harmon |
+| Amy | Pamela Payton Wright |
 | Aubrey Piper | Clayton Corzatte |
 | Clara | Suzanne Grossman |
+| Clara | Gwyda DonHowe |
 | Frank Hyland | Alan Fudge |
 | Joe | George Pentecost |
 | Mr. Fisher | Alexander Clark Jr. |
+| Mr. Fisher | Joseph Bird |
 | Mr. Gill | James Greene |
 | Mr. Rogers | Gordon Gould |
 | Mrs. Fisher | "i" Helen Hayes |
@@ -314,6 +342,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Ellis Rabb |
 | Director | Stephen Porter |
 | director | Stephen Porter |
 
@@ -390,5 +419,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-show-off-3408): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-show-off-3382): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

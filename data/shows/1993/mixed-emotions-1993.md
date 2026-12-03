@@ -157,19 +157,19 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Carole Lee Carroll"
       person_id: "14870"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Stephen Quandt"
       person_id: "ibdbp-stephenquandt"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Gregory Cohen"
       person_id: "41955"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "Raymond D Schilke"
       person_id: "91695"
   producers:
@@ -222,6 +222,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Assistant Company Manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
     - role: "Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
@@ -394,10 +397,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Sound Design | Raymond D Schilke |
-| Associate Lighting Design | Stephen Quandt |
-| Associate Scenic Design | Carole Lee Carroll |
-| Associate Sound Design | Gregory Cohen |
+| Assistant Sound Design by | Raymond D Schilke |
+| Associate Lighting Design by | Stephen Quandt |
+| Associate Scenic Design by | Carole Lee Carroll |
+| Associate Sound Design by | Gregory Cohen |
 | Costume Design | David Murin |
 | Costume Designer | David Murin |
 | Lighting Design | Neil Peter Jampolis |
@@ -424,6 +427,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Matthew Aibel |
 | Casting | Diane Silverstadt, Pat McCorkle |
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management |

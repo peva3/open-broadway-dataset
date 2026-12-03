@@ -166,6 +166,10 @@ people:
       role: "Director"
       name: "James Light"
       person_id: "51810"
+    - department: "design"
+      role: "Settings by"
+      name: "Morgens Petri"
+      person_id: "ibdbp-morgenspetri"
   producers:
     - role: "producer"
       name: "William Stahl"
@@ -311,7 +315,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Settings by | Morgens Petri |
 
 ## Producing and Management
 

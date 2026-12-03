@@ -229,7 +229,7 @@ people:
       name: "Ken Billington"
       person_id: "63139"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley Productions, Inc."
       person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
@@ -306,6 +306,15 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Burbridge"
+      name: "John Dapper"
+      person_id: "57230"
+    - role: "Assistant to Mr. Brooks"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - role: "Assistant to Mr. Billington"
+      name: "Judith Binus"
+      person_id: "60673"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,7 +458,7 @@ No music credits recorded.
 | Costume Design | Donald Brooks |
 | Costume Designer | Donald Brooks |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley Productions, Inc. |
+| Hair and Wig Designer | Paul Huntley Productions, Inc. |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Scenic Design | Edward Burbridge |
@@ -474,6 +483,9 @@ No music credits recorded.
 | Assistant General Manager | John Wessel |
 | Assistant Press Representative | Bill Evans |
 | Assistant Stage Manager | Val Mayer |
+| Assistant to Mr. Billington | Judith Binus |
+| Assistant to Mr. Brooks | Clifford Capone |
+| Assistant to Mr. Burbridge | John Dapper |
 | General Manager | Marilyn S Miller |
 | Press Representative | Mary Bryant, Shirley Herz |
 | Production Stage Manager | Murray Gitlin |

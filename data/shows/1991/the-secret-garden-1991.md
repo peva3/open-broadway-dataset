@@ -526,6 +526,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Colin"
+      performer: "Diedrich Stelljes"
+      person_id: "pbp-diedrichstelljes"
+      covers: null
+      start: null
+      end: null
     - character: "Lily"
       performer: "Laurie Gayle Stephenson"
       person_id: "65187"
@@ -597,10 +603,6 @@ people:
       role: "Vocal arrangements by"
       name: "Michael Kosarin"
       person_id: "78859"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Jeanine Levenson"
-      person_id: "53917"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Frances Hodgson Burnett"
@@ -668,7 +670,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Mark Fitzgibbons"
-      person_id: "pbp-markfitzgibbons"
+      person_id: "ibdbp-markfitzgibbons"
     - department: "design"
       role: "Senior Assistant Scenic Designer"
       name: "Joel Reynolds"
@@ -713,10 +715,6 @@ people:
       role: "Make-up Designer"
       name: "Robert DiNiro"
       person_id: "93984"
-    - department: "design"
-      role: "Assistant Scenic Design"
-      name: "Joel Reynolds"
-      person_id: "56605"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -775,9 +773,6 @@ people:
     - role: "Producer"
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
-    - role: "Associate Producer"
-      name: "Dorothy and Wendell Cherry"
-      person_id: "ibdbp-dorothyandwendellcherry"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -854,9 +849,9 @@ people:
     - role: "Stage Manager"
       name: "Francis Lombardi"
       person_id: "ibdbp-francislombardi"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Assistant to Mr. Lichtefeld"
+      name: "Betsy Friday"
+      person_id: "10387"
     - role: "Advertising Art and Graphics by"
       name: "Doug Johnson"
       person_id: "25588"
@@ -2099,6 +2094,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Captain Albert Lennox | Michael Brien Watson | Understudy/Swing |
 | Captain Albert Lennox; Dr. Neville Craven | Paul Jackel | Understudy/Swing |
 | Colin | Joel E Chaiken | Understudy/Swing |
+| Colin | Diedrich Stelljes | Understudy/Swing |
 | Colin | Parker Conrad | Understudy/Swing |
 | Dickon; Fakir; Lieutenant Ian Shaw | Alec Timerman | Understudy/Swing |
 | Lieutenant Peter Wright; Major Holmes | Frank Di Pasquale | Understudy/Swing |
@@ -2136,7 +2132,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Jeanine Levenson, Jeanine Tesori |
+| Associate Conductor | Jeanine Tesori |
 | Composer | Lucy Simon |
 | Conductor | Michael Kosarin |
 | Lyricist | Marsha Norman |
@@ -2165,7 +2161,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Douglas Cox |
-| Assistant Scenic Design | Dennis Moyes, Joel Reynolds, Judy Galin, Mark Fitzgibbons |
+| Assistant Scenic Design | Dennis Moyes, Judy Galin, Mark Fitzgibbons |
 | Assistant Sound Design | Scott Sanders |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
@@ -2189,7 +2185,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | 126 Second Avenue Corporation, Dorothy Cherry, Dorothy and Wendell Cherry, Margo Lion, Playhouse Square Center, Rhoda Mayerson, Wendell Cherry |
+| Associate Producer | 126 Second Avenue Corporation, Dorothy Cherry, Margo Lion, Playhouse Square Center, Rhoda Mayerson, Wendell Cherry |
 | Original Producer | Virginia Stage Company |
 | Producer | Dodger Productions, Elizabeth Williams, Frederic H Mayerson, Heidi Ettinger, Heidi Landesman, Jujamcyn Theaters, Rick Steiner, TV Asahi, The+Dodgers |
 | Senior Associate Producer | Greg C. Mosher |
@@ -2200,9 +2196,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Advertising Art and Graphics | Doug Johnson |
 | Advertising Art and Graphics by | Doug Johnson |
+| Assistant to Mr. Lichtefeld | Betsy Friday |
 | Casting | Wendy Ettinger |
 | Company Manager | Sandra Carlson, Sandy Carlson |
 | General Manager | David, Strong, Warner, Inc. |

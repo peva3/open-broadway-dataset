@@ -88,7 +88,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Dalton Dearborn"
-      person_id: "pbp-daltondearborn"
+      person_id: "ibdbp-daltondearborn"
       billing: null
       start: null
       end: null
@@ -157,7 +157,7 @@ people:
       end: null
     - character: "Ronald"
       performer: "Dalton Dearborn"
-      person_id: "pbp-daltondearborn"
+      person_id: "ibdbp-daltondearborn"
       covers: null
       start: null
       end: null
@@ -301,6 +301,15 @@ people:
     - role: "Press Representative"
       name: "Joe Wolhandler Associates"
       person_id: "56554"
+    - role: "Production Assistant"
+      name: "Eve Langner"
+      person_id: "ibdbp-evelangner"
+    - role: "Production Assistant"
+      name: "Lola Langner"
+      person_id: "pbp-lolalangner"
+    - role: "Production Assistant to Mr. Skelton"
+      name: "Robert Cohn"
+      person_id: "93894"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -313,7 +322,7 @@ people:
       character: "Marion"
     - role: "Replacement Performer"
       name: "Dalton Dearborn"
-      person_id: "pbp-daltondearborn"
+      person_id: "ibdbp-daltondearborn"
       character: "Ronald"
   guest_appearances: []
 box_office:
@@ -596,6 +605,8 @@ No music credits recorded.
 | Casting | Terry Fay |
 | General Manager | Victor Samrock |
 | Press Representative | Joe Wolhandler, Joe Wolhandler Associates |
+| Production Assistant | Eve Langner, Lola Langner |
+| Production Assistant to Mr. Skelton | Robert Cohn |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
 | advertising | Hy Jacobs |

@@ -190,6 +190,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Assistant"
+      name: "Gertrude Applebaum"
+      person_id: "40159"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,6 +338,7 @@ No music credits recorded.
 | Company Manager | Chandos Sweet |
 | Costume Supervisor | Audré |
 | Press Representative | Lewis Harmon, Sol Jacobson |
+| Production Assistant | Gertrude Applebaum |
 | Stage Manager | Charles Forsythe |
 | The Playhouse General Manager | Ben A Boyar |
 | advertising | Fred Golden |

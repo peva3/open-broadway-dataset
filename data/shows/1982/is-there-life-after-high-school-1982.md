@@ -147,6 +147,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "Alexandra Korey"
+      person_id: "2755"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,9 +177,13 @@ people:
       name: "Craig Carnelia"
       person_id: "19958"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Edward Strauss"
+      person_id: "28320"
     - department: "writing"
       role: "bookwriter"
       name: "Jeffrey Kindley"
@@ -208,6 +218,14 @@ people:
       person_id: "pbp-geraldrteijelojr"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Gerald R. Teijelo, Jr."
+      person_id: "pbp-geraldrteijelojr"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Larry Fuller"
+      person_id: "64698"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Gerald R. Teijelo, Jr."
       person_id: "pbp-geraldrteijelojr"
     - department: "direction"
@@ -514,6 +532,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | Alexandra Korey | Understudy/Swing |
 | Understudy | Lauren White | Understudy/Swing |
 | Understudy | Marcus Olson | Understudy/Swing |
 | Understudy | Scott Bakula | Understudy/Swing |
@@ -530,18 +549,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Edward Strauss |
 | Composer | Craig Carnelia |
 | Lyricist | Craig Carnelia |
 | Music Orchestrations | Bruce Coughlin |
-| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Bruce Coughlin |
+| Orchestrator | Bruce Coughlin |
 | composer | Craig Carnelia |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Gerald R. Teijelo, Jr. |
 | Assistant Choreographer | Gerald R. Teijelo, Jr. |
+| Choreographer | Larry Fuller |
 | Drum Major Choreography | Gerald R. Teijelo, Jr., Harry Groener |
 | Drum Major Choreography by | Gerald R. Teijelo, Jr., Harry Groener |
 | Staging for Entire Production | Robert Nigro |

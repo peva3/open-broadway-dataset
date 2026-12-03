@@ -317,6 +317,10 @@ people:
       role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer (in association with)"
       name: "Henry Guettel"
@@ -382,6 +386,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Assistant"
+      name: "Michael Mabry"
+      person_id: "78922"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -534,6 +541,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Florence Klotz |
+| Assistant Costume Design by | Florence Klotz |
 | Costume Design | Lucinda Ballard |
 | Costume Designer | Lucinda Ballard |
 | Lighting Design | Peggy Clark |
@@ -564,6 +572,7 @@ No music credits recorded.
 | Company Manager | Morton Gottlieb |
 | General Press Representative | Samuel Lurie |
 | Press Representative | Shirley Herz |
+| Production Assistant | Michael Mabry |
 | Production Stage Manager | Leonard Patrick |
 | Stage Manager | Michael Sinclair |
 | assistant stage manager | Harvey Vincent |

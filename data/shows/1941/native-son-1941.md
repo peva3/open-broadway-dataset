@@ -265,6 +265,10 @@ people:
       role: "Scenic Design"
       name: "James Morcom"
       person_id: "51935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morcom"
+      person_id: "51935"
   producers:
     - role: "associate producer"
       name: "Bern Bernard"
@@ -464,6 +468,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | James Morcom |
+| Scenic Designer | James Morcom |
 | scenic designer | James Morcom |
 
 ## Producing and Management
@@ -527,4 +532,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Native Son (play)](https://en.wikipedia.org/wiki/Native_Son_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/native-son-1089): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

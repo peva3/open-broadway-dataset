@@ -75,22 +75,50 @@ people:
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Musical Coordinator"
+      name: "Tom Catalano"
+      person_id: "ibdbp-tomcatalano"
     - role: "Press Representative"
       name: "Paul Wasserman"
       person_id: "ibdbp-paulwasserman"
     - role: "Press Representative"
       name: "Lawrence Eisenberg"
       person_id: "ibdbp-lawrenceeisenberg"
-    - role: "Press Representative"
-      name: "Jim Mahoney & Associates"
-      person_id: "ibdbp-jimmahoneyassociates"
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Richard Bennett"
+      person_id: "92518"
+      chair: null
+    - instrument: "Musician"
+      performer: "Emory Gordy, Jr."
+      person_id: "ibdbp-emorygordyjr"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jefferson Kewley"
+      person_id: "ibdbp-jeffersonkewley"
+      chair: null
+    - instrument: "Musician"
+      performer: "Alan Lindgren"
+      person_id: "ibdbp-alanlindgren"
+      chair: null
+    - instrument: "Musician"
+      performer: "Danny Nicholson"
+      person_id: "ibdbp-dannynicholson"
+      chair: null
+    - instrument: "Musician"
+      performer: "Rein Press"
+      person_id: "ibdbp-reinpress"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dennis St. John"
+      person_id: "ibdbp-dennisstjohn"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -132,7 +160,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -223,11 +250,14 @@ No guest appearances recorded.
 | Advertising | Matthew Serino, The Blaine Thompson Company |
 | General Manager | Marvin A Krauss |
 | Mr. Diamond's Wardrobe by | Bill Whitten |
-| Press Representative | Jim Mahoney & Associates, Lawrence Eisenberg, Paul Wasserman |
+| Musical Coordinator | Tom Catalano |
+| Press Representative | Lawrence Eisenberg, Paul Wasserman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Alan Lindgren, Danny Nicholson, Dennis St. John, Emory Gordy, Jr., Jefferson Kewley, Rein Press, Richard Bennett |
 
 ## Other Credits
 
@@ -253,7 +283,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

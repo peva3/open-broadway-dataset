@@ -121,10 +121,6 @@ people:
       role: "Lyricist"
       name: "Sammy Cahn"
       person_id: "98270"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Jerry Fielding"
-      person_id: "pbp-jerryfielding"
     - department: "direction"
       role: "director"
       name: "John Fearnley"
@@ -193,7 +189,7 @@ people:
       person_id: "81743"
     - role: "Producer"
       name: "Milton Blackstone"
-      person_id: "pbp-miltonblackstone"
+      person_id: "ibdbp-miltonblackstone"
     - role: "Producer"
       name: "Ramrod"
       person_id: "pbp-ramrod"
@@ -342,7 +338,6 @@ No guest appearances recorded.
 | Composer | Jimmy Van+Heusen |
 | Conductor | Pembroke Davenport |
 | Lyricist | Sammy Cahn |
-| Music orchestrated by | Jerry Fielding |
 | Orchestrator | Jerry Fielding |
 | conductor | Pembroke Davenport |
 | lyricist | Sammy Cahn |

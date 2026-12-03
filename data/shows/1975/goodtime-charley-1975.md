@@ -577,7 +577,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Stage Manager"
       name: "Peter Stern"
       person_id: "89438"
@@ -605,6 +605,12 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Assistant to Mr. Ter-Artunian"
+      name: "Joel Cook"
+      person_id: "56569"
+    - role: "Assistant to Willa Kim"
+      name: "David Toser"
+      person_id: "22355"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1034,6 +1040,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Mike Mones |
+| Assistant to Mr. Ter-Artunian | Joel Cook |
+| Assistant to Willa Kim | David Toser |
 | Company Manager | Ken Myers |
 | General Manager | Ralph Roseman |
 | General Press Representative | Max Eisen |

@@ -243,7 +243,7 @@ people:
       person_id: "ibdbp-kroneolimadvertisinginc"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
-      person_id: "pbp-dorothyolimassociatesinc"
+      person_id: "ibdbp-dorothyolimassociatesinc"
     - role: "General Press Representative"
       name: "Howard Atlee"
       person_id: "47351"

@@ -234,9 +234,15 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Assistant to Ms. Nugent"
+      name: "Susan Gustafson"
+      person_id: "102100"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Ritman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -447,6 +453,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Allen Williams |
+| Assistant to Mr. Ritman | Carole Lee Carroll |
+| Assistant to Ms. Nugent | Susan Gustafson |
 | General Manager | Nelle Nugent |
 | General Press Representative | Michael Alpert Public Relations |
 | Press Representative | Ellen Levene, Marilynn LeVine |

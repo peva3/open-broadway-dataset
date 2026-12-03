@@ -193,7 +193,7 @@ people:
     - department: "direction"
       role: "Casting Director"
       name: "Andrew M. Zerman"
-      person_id: "pbp-andrewmzerman"
+      person_id: "ibdbp-andrewmzerman"
     - department: "design"
       role: "costume designer"
       name: "Bob Mackie"

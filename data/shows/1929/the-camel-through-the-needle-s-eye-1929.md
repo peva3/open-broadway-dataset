@@ -114,6 +114,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servant Girl"
+      performer: "Rose Burdick"
+      person_id: "96067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Medical Student"
+      performer: "George Freedley"
+      person_id: "38751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Percy Waram"
+      person_id: "88897"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -231,6 +252,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Medical Student | George Freedley |
 | Alik | Eliot Cabot |
 | Alik | Elliot Cabot |
 | Andrejs | Morris Carnovsky |
@@ -242,6 +264,8 @@ No pre-Broadway engagement recorded.
 | Lady's Daughter | Mary Kennedy |
 | Mr. Pesta | Henry Travers |
 | Mrs. Pesta | Helen Westley |
+| Servant | Percy Waram |
+| Servant Girl | Rose Burdick |
 | Susi Pesta | Miriam Hopkins |
 
 Roles are alphabetical; the source does not preserve billing order.

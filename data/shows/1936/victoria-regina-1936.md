@@ -478,7 +478,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Richards Albert's Valet"
+    - character: "Mr. Richards (Albert's Valet)"
       performer: "Albert Froom"
       person_id: "2081"
       billing: null
@@ -738,7 +738,7 @@ No pre-Broadway engagement recorded.
 | Mr. Anson | Oswald Marshall |
 | Mr. Oakley | James Bedford |
 | Mr. Richards | Albert Froome |
-| Mr. Richards Albert's Valet | Albert Froom |
+| Mr. Richards (Albert's Valet) | Albert Froom |
 | Prince Albert | Vincent Price |
 | Prince Ernest | George Macready |
 | Queen's Attendant | Hitous Gray |

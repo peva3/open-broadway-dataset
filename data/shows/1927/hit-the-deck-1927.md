@@ -492,6 +492,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Toddy Gaie"
+      performer: "Beatrice Perkins"
+      person_id: "ibdbp-beatriceperkins"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -768,6 +775,7 @@ No pre-Broadway engagement recorded.
 | Performer | Roger Gray |
 | Rita | Peggy Conway |
 | Toddy Gaie | Bobbie Perkins |
+| Toddy Gaie | Beatrice Perkins |
 
 Roles are alphabetical; the source does not preserve billing order.
 

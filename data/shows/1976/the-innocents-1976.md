@@ -131,6 +131,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miss Bolton"
+      performer: "Catherine Wolf"
+      person_id: "15486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,6 +212,10 @@ people:
       role: "Lighting Designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
       name: "Rose Teed"
@@ -422,6 +432,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Flora | Shelley Bruce | Understudy/Swing |
 | Miles | Timothy Britten Parker | Understudy/Swing |
 | Miles | Toby Parker | Understudy/Swing |
+| Miss Bolton | Catherine Wolf | Understudy/Swing |
 | Miss Jessel; Mrs. Grose | Jane Groves | Understudy/Swing |
 | Peter Quint | Paul Forste | Understudy/Swing |
 
@@ -453,6 +464,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Jane Reisman |
+| Associate Lighting Design by | Jane Reisman |
 | Costume Design | Deirdre Clancy |
 | Costume Designer | Deirdre Clancy |
 | Lighting Design | Neil Peter Jampolis |

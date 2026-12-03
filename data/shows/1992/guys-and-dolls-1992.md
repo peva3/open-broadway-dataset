@@ -754,6 +754,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mimi"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
     - character: "Miss Adelaide, General Matilda B. Cartwright, Agatha"
       performer: "Heather Lee"
       person_id: "44871"
@@ -940,7 +946,7 @@ people:
       name: "Lori Steinberg"
       person_id: "68654"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Linda Haberman"
       person_id: "67755"
     - department: "design"
@@ -1051,6 +1057,26 @@ people:
       role: "Hair Designer"
       name: "David H Lawrence"
       person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Sue Gandy"
+      person_id: "101923"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Todd Kauchick"
+      person_id: "ibdbp-toddkauchick"
     - department: "design"
       role: "Assistant to Lighting Designer"
       name: "Robert Jared"
@@ -1215,12 +1241,36 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Assistant Company Manager"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - role: "Music Preparation Supervisor"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Music Preparation Supervisor"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation Supervisor"
+      name: "Evan Morris"
+      person_id: "pbp-evanmorris"
+    - role: "Synthesizer Programmer"
+      name: "Michael Starobin"
+      person_id: "79203"
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Advertising Art and Graphics"
+      name: "Doug Johnson"
+      person_id: "25588"
+    - role: "Assistant to Mr. Long"
+      name: "Carl Curnutte"
+      person_id: "ibdbp-carlcurnutte"
   orchestra:
     - instrument: "Violin"
       performer: "Melanie Baker"
@@ -1229,6 +1279,90 @@ people:
     - instrument: "Woodwinds"
       performer: "Edward Salkin"
       person_id: "28268"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Steven Tyler"
+      person_id: "101724"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katsuko Esaki"
+      person_id: "pbp-katsukoesaki"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Lawrence"
+      person_id: "94397"
+      chair: null
+    - instrument: "Violin"
+      performer: "Andrew Stein"
+      person_id: "4802"
+      chair: null
+    - instrument: "Viola"
+      performer: "Juliet Haffner"
+      person_id: "ibdbp-juliethaffner"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeffrey Szabo"
+      person_id: "54360"
+      chair: null
+    - instrument: "Bass"
+      performer: "Joseph Bongiorno"
+      person_id: "59435"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Glenn Rhian"
+      person_id: "40990"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Earl McIntyre"
+      person_id: "26416"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Raymond Beckenstein"
+      person_id: "ibdbp-raymondbeckenstein"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Robert Steen"
+      person_id: "94841"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Wally Kane"
+      person_id: "ibdbp-wallykane"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2644,6 +2778,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Martha | Nancy Lemenager | Understudy/Swing |
 | Mimi | Tina Marie DeLeone | Understudy/Swing |
 | Mimi | Greta Martin | Understudy/Swing |
+| Mimi | JoAnn M Hunter | Understudy/Swing |
 | Miss Adelaide, General Matilda B. Cartwright | Susann Fletcher | Understudy/Swing |
 | Miss Adelaide, General Matilda B. Cartwright, Agatha | Heather Lee | Understudy/Swing |
 | Miss Adelaide, Sarah Brown, General Matilda B. Cartwright, Agatha | Leah Hocking | Understudy/Swing |
@@ -2738,7 +2873,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Linda Haberman |
+| Assistant Choreographed by | Linda Haberman |
 | Assistant Director | Lori Steinberg |
 | Choreographer | Christopher Chadman |
 | Director | Jerry Zaks |
@@ -2752,12 +2887,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ann Waugh |
+| Assistant Scenic Design by | Ann Waugh |
+| Assistant to Costume Designer | Todd Kauchick |
 | Assistant to Hair Designer | Linda C Rice, Linda Rice |
 | Assistant to Lighting Designer | Bob Jared, Robert Jared |
 | Assistant to Sound Designer | Richard P Strong |
 | Associate Costume Design | Sue Gandy |
+| Associate Costume Design by | Sue Gandy |
 | Associate Lighting Design | Michael Lincoln |
+| Associate Lighting Design by | Michael Lincoln |
 | Associate Scenic Design | Stephan Olson |
+| Associate Scenic Design by | Stephan Olson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | David H Lawrence |
@@ -2796,21 +2936,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
+| Advertising Art and Graphics | Doug Johnson |
+| Assistant Company Manager | Joshua Rosenblum |
 | Assistant Stage Manager | David O'Brien, Joe Deer, Terrence J Witter |
 | Assistant to Mr. Gallo | David Weiner |
-| Assistant to Mr. Long | Erin Folsey |
+| Assistant to Mr. Long | Carl Curnutte, Erin Folsey |
 | Casting | Johnson Liff Associates |
 | Company Manager | Marcia Goldberg |
 | Dance Captain | Mark Esposito |
 | First Assistant Stage Manager | Frank Marino |
 | Marketing Consultant | Margery Singer |
 | Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Music Preparation Supervisor | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Clifford Schwartz, Steven Beckler |
 | Stage Manager | Clifford Schwartz, Debora F Porazzi |
+| Synthesizer Programmer | Michael Starobin |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Joe Deer |
 | assistant to mr. gallo | David Weiner |
@@ -2831,8 +2975,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Violin | Melanie Baker |
-| Woodwinds | Edward Salkin |
+| Bass | Joseph Bongiorno |
+| Cello | Jeffrey Szabo |
+| French Horn | Roger Wendt |
+| Keyboards | Lawrence Yurman, Steven Tyler |
+| Percussion | Eric Kivnick, Glenn Rhian |
+| Trombone | Bruce Bonvissuto, Earl McIntyre |
+| Trumpet | Brian O'Flaherty, Glenn Drewes, Kamau Adilifu |
+| Viola | Juliet Haffner |
+| Violin | Andrew Stein, Katsuko Esaki, Melanie Baker, Robert Lawrence |
+| Woodwinds | Dennis Anderson, Edward Salkin, Raymond Beckenstein, Robert Steen, Seymour Red Press, Wally Kane |
 
 ## Other Credits
 

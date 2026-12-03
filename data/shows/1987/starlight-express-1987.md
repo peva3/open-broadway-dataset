@@ -667,7 +667,7 @@ people:
       end: null
     - character: "Understudy/Swing"
       performer: "Dawn Marie Church"
-      person_id: "pbp-dawnmariechurch"
+      person_id: "ibdbp-dawnmariechurch"
       covers: null
       start: null
       end: null
@@ -791,17 +791,13 @@ people:
       name: "Richard Stilgoe"
       person_id: "93172"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "David Caddick"
-      person_id: "21587"
     - department: "direction"
       role: "choreographer"
       name: "Arlene Phillips"
@@ -947,9 +943,6 @@ people:
     - role: "Producer"
       name: "Lord Lew Grade"
       person_id: "ibdbp-lordlewgrade"
-    - role: "Executive Producer"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1020,18 +1013,18 @@ people:
     - role: "Dance Captain"
       name: "James Walski"
       person_id: "52273"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Roger Gindi"
       person_id: "95384"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Tom Domenici"
+      person_id: "105359"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Skating Coach"
+      name: "Michal Fraley"
+      person_id: "ibdbp-michalfraley"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Edward Salkin"
@@ -1072,7 +1065,7 @@ people:
       character: "Swing; Ashley; Belle; Joule; Pearl; Volta; Wrench"
     - role: "Replacement Performer"
       name: "Dawn Marie Church"
-      person_id: "pbp-dawnmariechurch"
+      person_id: "ibdbp-dawnmariechurch"
       character: "Swing; Ashley; Buffy; Dinah; Joule; Volta; Wrench"
     - role: "Replacement Performer"
       name: "Janice Lorraine Holt"
@@ -1953,8 +1946,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rocky III | AC Ciulla | Understudy/Swing |
 | Rusty | Sean Grant | Understudy/Swing |
 | Understudy/Swing | Jennifer Prescott | Understudy/Swing |
-| Understudy/Swing | Janice Lorraine | Understudy/Swing |
 | Understudy/Swing | Dawn Marie Church | Understudy/Swing |
+| Understudy/Swing | Janice Lorraine | Understudy/Swing |
 | Understudy/Swing | Marty Simpson | Understudy/Swing |
 | Understudy/Swing | Roger Kachel | Understudy/Swing |
 
@@ -1982,14 +1975,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | David Caddick |
 | Composer | Andrew Lloyd+Webber |
 | Conductor | Paul Bogaev |
 | Lyricist | Richard Stilgoe |
 | Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | David Caddick, Paul Bogaev |
 | Musical Supervisor | David Caddick |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | associate conductor | David Caddick |
 | composer | Andrew Lloyd+Webber |
 | conductor | Paul Bogaev |
@@ -2040,7 +2032,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Executive Producer | Gatchell &amp; Neufeld, Ltd. |
 | Producer | Lew Grade, Lord Lew Grade, Martin Starger |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Martin Starger |
@@ -2050,14 +2042,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Tom Domenici |
 | Assistant Stage Manager | Janet Friedman, Michael J Passaro, Randall Whitescarver |
 | Casting | Johnson Liff Associates |
 | Company Manager | Roger Alan Gindi, Roger Gindi |
 | Dance Captain | Denny Shearer, James Walski |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans, Bill Evans +Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans |
+| Music Preparation | Chelsea Music Services, Inc. |
 | Production Stage Manager | Frank Hartenstein |
+| Skating Coach | Michal Fraley |
 | Stage Manager | Perry Cline |
 | Technical Supervisor | Peter Fulbright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

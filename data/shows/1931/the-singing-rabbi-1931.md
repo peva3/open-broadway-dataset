@@ -278,10 +278,6 @@ people:
       name: "M Teitelbaum"
       person_id: "70834"
     - department: "design"
-      role: "Costume Designer"
-      name: "Meth & Gropper"
-      person_id: "ibdbp-methgropper"
-    - department: "design"
       role: "Lighting Designer"
       name: "Louis Marmorstein"
       person_id: "69187"
@@ -438,7 +434,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Spero, M Teitelbaum, Meth &amp; Gropper |
-| Costume Designer | David Spero, M Teitelbaum, Meth & Gropper |
+| Costume Designer | David Spero, M Teitelbaum |
 | Lighting Design | Louis Marmorstein |
 | Lighting Designer | Louis Marmorstein |
 | Scenic Design | Orestes Rainieri |

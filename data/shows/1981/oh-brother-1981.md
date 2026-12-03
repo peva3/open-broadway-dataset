@@ -439,6 +439,10 @@ people:
       name: "Ahmed Hussien"
       person_id: "1410"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Ahmed Hussien"
+      person_id: "1410"
+    - department: "direction"
       role: "Assistant to the Director"
       name: "David Michael Lang"
       person_id: "22064"
@@ -487,13 +491,13 @@ people:
       name: "Paul dePass"
       person_id: "pbp-pauldepass"
     - department: "design"
-      role: "Lighting Designer"
-      name: "Richard Nelson"
-      person_id: "93005"
-    - department: "design"
       role: "Costume Designer"
       name: "Ann Emonts"
       person_id: "5261"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
     - department: "design"
       role: "Sound Designer"
       name: "Richard Fitzgerald"
@@ -502,6 +506,10 @@ people:
       role: "Wig Designer"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer (in association with)"
       name: "Fisher Theatre Foundation"
@@ -603,10 +611,24 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-  orchestra: []
+    - role: "Musical Assistant to Mr. Tyler"
+      name: "Dion Driver"
+      person_id: "ibdbp-diondriver"
+    - role: "Music Preparation Supervisor"
+      name: "Wedo Marasco"
+      person_id: "ibdbp-wedomarasco"
+    - role: "Dance Captain"
+      name: "Steve Bourneuf"
+      person_id: "101487"
+  orchestra:
+    - instrument: "Percussionist"
+      performer: "Brad Alexander"
+      person_id: "ibdbp-bradalexander"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brad Alexander"
+      person_id: "ibdbp-bradalexander"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -645,7 +667,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -772,6 +793,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ahmed Hussien |
 | Assistant Choreographer | Ahmed Hussien |
 | Assistant to the Director | David Michael Lang |
 | Director | Donald Driver |
@@ -784,6 +806,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design by | Jeff Davis |
 | Costume Design | Ann Emonts |
 | Costume Designer | Ann Emonts |
 | Lighting Design | Richard Nelson |
@@ -815,9 +838,11 @@ No guest appearances recorded.
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Robb Lady |
-| Dance Captain | Stephen Bourneuf |
+| Dance Captain | Stephen Bourneuf, Steve Bourneuf |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Music Preparation Supervisor | Wedo Marasco |
+| Musical Assistant to Mr. Tyler | Dion Driver |
 | Orchestra Personnel Manager | Earl Shendell |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Robert O'Rourke |
@@ -838,7 +863,10 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Brad Alexander |
+| Percussionist | Brad Alexander |
 
 ## Other Credits
 
@@ -872,7 +900,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

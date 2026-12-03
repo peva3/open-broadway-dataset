@@ -459,6 +459,10 @@ people:
       role: "Make-up Designer"
       name: "Brad Scott"
       person_id: "12584"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -478,12 +482,6 @@ people:
     - role: "Associate Producer"
       name: "Melinda Howard"
       person_id: "78077"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
-    - role: "Producer"
-      name: "Garth H Drabinsky"
-      person_id: "37663"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -548,9 +546,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
+    - role: "Assistant to the Fight Captain"
+      name: "Bruce Gooch"
+      person_id: "13172"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -802,6 +803,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
@@ -827,7 +829,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Melinda Howard |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Garth Drabinsky, Garth H Drabinsky |
+| Producer | Barry &amp; Fran Weissler, Garth Drabinsky |
 | associate producer | Melinda Howard |
 | producer | Garth H Drabinsky |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -836,7 +838,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to the Fight Captain | Bruce Gooch |
 | Casting | Pat McCorkle |
 | Company Manager | Michael Gill |
 | Fight Captain | Thomas Schall |
@@ -844,7 +847,7 @@ No direction and choreography credits recorded.
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | James Harker |
 | Stage Manager | Amy Pell |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the fight captain | Bruce Gooch |
 | casting | Pat McCorkle |

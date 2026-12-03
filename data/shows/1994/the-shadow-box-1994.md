@@ -375,9 +375,6 @@ people:
     - role: "Stage Manager"
       name: "William Hare"
       person_id: "110807"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -625,7 +622,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting | Barbara Hipkiss |
 | Company Manager | Gordon G Forbes |
 | General Press Representative | Jeffrey Richards Associates |

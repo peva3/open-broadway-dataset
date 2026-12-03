@@ -425,7 +425,7 @@ people:
       name: "Tony Stevens"
       person_id: "105971"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Tony Stevens"
       person_id: "105971"
     - department: "direction"
@@ -608,15 +608,30 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Music Contractor"
+      name: "Marty Grupp"
+      person_id: "75413"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
     - role: "General Press Representative"
       name: "Betty Lee Hunt Associates, Inc."
       person_id: "pbp-bettyleehuntassociatesinc"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
+    - role: "Assistant to Mr. Stevens"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
+    - role: "Assistant to Mr. Lundell"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - role: "Personal Assistant to Mr. Lundell"
+      name: "Lee Mayman"
+      person_id: "ibdbp-leemayman"
+    - role: "Assistant to Mr. Jacob"
+      name: "David Congdon"
+      person_id: "21632"
+    - role: "Assistant to Mr. Aulisi"
+      name: "Gloria Gresham"
+      person_id: "41073"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -789,7 +804,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Larry Carpenter |
-| Choreographer | Gower Champion, Tony Stevens |
+| Choreographer | Gower Champion |
+| Co-Choreographed by | Tony Stevens |
 | Co-Choreographer | Tony Stevens |
 | Director | Gower Champion |
 | assistant to the director | Larry Carpenter |
@@ -837,12 +853,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Tony Manzi |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Assistant to Mr. Aulisi | Gloria Gresham |
+| Assistant to Mr. Jacob | David Congdon |
+| Assistant to Mr. Lundell | Patricia Woodbridge |
+| Assistant to Mr. Stevens | Mary Jane Houdina |
+| Casting | Feuer &amp; Ritzer |
 | Dance Captain | Mary Jane Houdina |
 | General Manager | Leonard Soloway |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
-| Music Contractor | Martin Grupp |
+| Music Contractor | Martin Grupp, Marty Grupp |
 | Musical Coordinator | Eron Tabor |
+| Personal Assistant to Mr. Lundell | Lee Mayman |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Bethe Ward |
 | advertising | Matthew Serino |

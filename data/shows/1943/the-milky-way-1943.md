@@ -121,10 +121,6 @@ people:
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
   producers:
     - role: "producer"
       name: "Lucia Victor"
@@ -257,7 +253,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
@@ -312,4 +307,3 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-milky-way-1294): opening-night credits, orchestra and understudies.

@@ -292,12 +292,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Chairman of the Shubert Organization"
       performer: "Gerald Schoenfeld"
@@ -615,11 +609,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | David Tochterman |
 | Company Manager | Lilli Afan |
 | General Manager | Bruce Birkenhead, Richard Berg |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Jim Baldassare, Leslie Anderson, Sandra Manley |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Kathy J Faul |

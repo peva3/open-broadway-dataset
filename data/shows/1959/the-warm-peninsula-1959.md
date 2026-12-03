@@ -234,6 +234,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Assistant"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -386,6 +389,7 @@ No music credits recorded.
 | Advertising | Fred Golden |
 | Company Manager | Richard Skinner |
 | Press Representative | Lewis Harmon, Mary Ward, Sol Jacobson |
+| Production Assistant | Gertrude Appelbaum |
 | Production Stage Manager | Perry Bruskin |
 | Stage Manager | George Petrarca |
 | advertising | Fred Golden |

@@ -227,7 +227,7 @@ people:
       name: "Elizabeth Swados"
       person_id: "29770"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Elizabeth Swados"
       person_id: "29770"
     - department: "music"
@@ -596,8 +596,8 @@ No guest appearances recorded.
 | Lyricist | Garry Trudeau |
 | Music Arrangements | Jeffrey Waxman |
 | Music Orchestrations | Elizabeth Swados |
-| Music orchestrated by | Elizabeth Swados |
 | Musical Director | Jeff Waxman, Jeffrey Waxman |
+| Orchestrator | Elizabeth Swados |
 | assistant conductor | Steve Skinner |
 | composer | Elizabeth Swados |
 | musical director | Jeff Waxman |

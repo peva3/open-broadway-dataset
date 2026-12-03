@@ -191,15 +191,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Buckley  Urbanski"
-      person_id: "13363"
+    - role: "Production Associate"
+      name: "Karen Leahy"
+      person_id: "61804"
     - role: "General Press Representative"
       name: "Louise Ment"
       person_id: "69553"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -354,10 +351,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | Susan Bell |
-| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
+| General Manager | Buckley &amp; Urbanski |
 | General Press Representative | Cindy Valk, Joshua Ellis, Louise Ment, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Production Associate | Karen Leahy |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Joanne Dalsass |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

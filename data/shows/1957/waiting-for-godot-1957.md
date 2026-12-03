@@ -115,6 +115,14 @@ people:
       role: "Costume Design"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer (by arrangement with)"
       name: "Independent Plays Limited"
@@ -156,6 +164,21 @@ people:
     - role: "Production Assistant"
       name: "Frank Baldwin"
       person_id: "35203"
+    - role: "Production Supervisor"
+      name: "John Paul"
+      person_id: "58315"
+    - role: "Assistant Stage Manager"
+      name: "Philip Dean"
+      person_id: "89699"
+    - role: "National Press Representative"
+      name: "Bill Doll"
+      person_id: "11105"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Press Assistant"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -286,7 +309,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Scenic Design | Louis Kennel |
+| Scenic Designer | Louis Kennel |
 | costume designer | Stanley Simmons |
 | scenic designer | Louis Kennel |
 
@@ -302,9 +327,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Dean |
 | Company Manager | Milton Pollack |
-| Press Representative | Bill Doll, Bob Ullman, Robert Ganshaw, Seymour Krawitz |
+| National Press Representative | Bill Doll |
+| Press Assistant | Seymour Krawitz |
+| Press Representative | Bill Doll, Bob Ullman, Robert Ganshaw, Robert Ullman, Seymour Krawitz |
 | Production Assistant | Frank Baldwin |
+| Production Supervisor | John Paul |
 | Stage Manager | Philip Hayes Dean |
 | assistant stage manager | Philip Dean |
 | press representative | Robert Ullman |
@@ -359,3 +388,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/waiting-for-godot-ethel-barrymore-theatre-vault-0000004381): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waiting-for-godot-2604): opening-night credits, orchestra and understudies.

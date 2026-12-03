@@ -188,6 +188,14 @@ people:
       role: "Choreographer"
       name: "Glen Tetley"
       person_id: "40937"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Maurice Béjart"
+      person_id: "77111"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Flemming Flindt"
+      person_id: "33805"
     - department: "design"
       role: "costume designer (act iii - \"the lesson\")"
       name: "Bernard Dayde"
@@ -244,6 +252,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Music Contractor"
+      name: "Mitchell Jellen"
+      person_id: "81199"
     - role: "Press Representative"
       name: "Sheila Porter"
       person_id: "99650"
@@ -428,7 +439,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Glen Tetley |
+| Choreographer | Flemming Flindt, Glen Tetley, Maurice Béjart |
 | Choreographer (Act I - "Pierrot Lunaire") | Glen Tetley |
 | Choreographer (Act II - "Songs of a Wayfarer") | Maurice Béjart |
 | Choreographer (Act III - "The Lesson") | Flemming Flindt |
@@ -458,6 +469,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Norman Weiner |
 | Company Manager | Jerry Livengood |
+| Music Contractor | Mitchell Jellen |
 | Press | Sheila Porter |
 | Press Representative | Sheila Porter |
 | Production Manager | TAG Foundation, Ltd. |

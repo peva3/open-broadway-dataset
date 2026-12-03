@@ -299,6 +299,14 @@ people:
       role: "Sound Designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Richard Dunning"
+      person_id: "92677"
   producers:
     - role: "producer"
       name: "Allen M Shore"
@@ -330,9 +338,6 @@ people:
     - role: "Associate Producer"
       name: "Irving Welzer"
       person_id: "48814"
-    - role: "Associate Producer"
-      name: "Mary Ellen Ashley"
-      person_id: "75733"
   crew:
     - role: "casting"
       name: "Alan Filderman"
@@ -397,10 +402,34 @@ people:
     - role: "Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
-  orchestra: []
+    - role: "Assistant to Ms. Emmonds"
+      name: "Eric Cornwell"
+      person_id: "31135"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Frank Canino"
+      person_id: "35279"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Gary Keller"
+      person_id: "ibdbp-garykeller"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joel Helleny"
+      person_id: "ibdbp-joelhelleny"
+      chair: null
+    - instrument: "Drums"
+      performer: "Steve Johns"
+      person_id: "ibdbp-stevejohns"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Darryl Shaw"
+      person_id: "21350"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -473,7 +502,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -588,7 +616,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Wallace G. Lane, Jr. |
+| Associate Costume Design by | Wallace G. Lane, Jr. |
 | Associate Sound Design | Richard Dunning |
+| Associate Sound Design by | Richard Dunning |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Lighting Design | Beverly Emmons |
@@ -608,7 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Donald Tick, Irving Welzer, Mary Ellen Ashley, Mary Ellen Glass, Nicholas Evans |
+| Associate Producer | Donald Tick, Irving Welzer, Mary Ellen Glass, Nicholas Evans |
 | Producer | Allen M Shore, Dennis Grimaldi, Judy Gordon, Martin Markinson |
 | associate producer | Irving Welzer |
 | producer | Allen M Shore |
@@ -617,7 +647,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
+| Assistant to Ms. Emmonds | Eric Cornwell |
 | Casting | Alan Filderman |
 | Company Manager | Kip Makkonen |
 | Dance Captain | Bruce Anthony Davis |
@@ -639,7 +670,14 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Frank Canino |
+| Drums | Steve Johns |
+| Guitar | Bob Rose |
+| Saxophone | Gary Keller |
+| Trombone | Joel Helleny |
+| Trumpet | Darryl Shaw |
 
 ## Other Credits
 
@@ -693,7 +731,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

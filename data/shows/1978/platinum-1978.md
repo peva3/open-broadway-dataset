@@ -211,11 +211,11 @@ people:
       name: "Will Holt"
       person_id: "109980"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Fred Thaler"
       person_id: "36664"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jimmie Haskell"
       person_id: "55615"
     - department: "writing"
@@ -248,6 +248,10 @@ people:
       person_id: "56380"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Damita Jo Freeman"
+      person_id: "20585"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Damita Jo Freeman"
       person_id: "20585"
     - department: "design"
@@ -398,9 +402,6 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -601,8 +602,8 @@ No guest appearances recorded.
 | Lyricist | Will Holt |
 | Music Arrangements | Fred Thaler, Gary William Friedman, Jimmie Haskell |
 | Music Orchestrations | Fred Thaler, Jimmie Haskell |
-| Music orchestrated by | Fred Thaler, Jimmie Haskell |
 | Musical Director | Fred Thaler |
+| Orchestrator | Fred Thaler, Jimmie Haskell |
 | composer | Gary William Friedman |
 | music arranger | Fred Thaler |
 
@@ -610,6 +611,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Damita Jo Freeman |
 | Assistant Choreographer | Damita Jo Freeman |
 | Choreographer | Joe Layton |
 | Director | Joe Layton |
@@ -648,7 +650,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Bonnie Walker |
 | Casting | Amos Abrams |
 | Company Manager | Sam Pagliaro |

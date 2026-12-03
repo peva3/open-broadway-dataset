@@ -478,6 +478,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Smith"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Petlak"
+      person_id: "56006"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "Mat"
       performer: "George Wallace"
       person_id: "39584"
@@ -499,8 +513,8 @@ people:
       start: null
       end: null
     - character: "Alderman, Seaman, Politician"
-      performer: "Stokey Gray"
-      person_id: "101782"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
       covers: null
       start: null
       end: null
@@ -606,11 +620,11 @@ people:
       name: "Hal Hastings"
       person_id: "42898"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -883,6 +897,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Harvey Hohnecker |
 | Dancer | Harvey Jung |
 | Dancer | Joan Petlack |
+| Dancer | Joan Petlak |
 | Dancer | John Nola |
 | Dancer | Marie Kolin |
 | Dancer | Pat Ferrier |
@@ -931,6 +946,7 @@ No pre-Broadway engagement recorded.
 | Singer; Svenson | Ray Mason |
 | Singer; Violet | Deedy Irwin |
 | Singer; Waiter | Louis Polacek |
+| Smith | Stokely Gray |
 | Svenson | Ray Mason |
 | Unnamed role | Evelyn Ward |
 
@@ -940,7 +956,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Alderman, Seaman, Politician | Stokey Gray | Understudy/Swing |
+| Alderman, Seaman, Politician | Stokely Gray | Understudy/Swing |
 | Anna | Joan Holloway | Understudy/Swing |
 | Bartender, Oscar | John Ford | Understudy/Swing |
 | Chris | HF Green | Understudy/Swing |
@@ -976,8 +992,8 @@ No guest appearances recorded.
 | Composer | Bob Merrill |
 | Lyricist | Bob Merrill |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
-| Music orchestrated by | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Hal Hastings, Harold Hastings |
+| Orchestrator | Philip J Lang, Robert Russell Bennett |
 | composer | Bob Merrill |
 | lyricist | Bob Merrill |
 

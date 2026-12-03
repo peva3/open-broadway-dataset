@@ -142,7 +142,7 @@ people:
       name: "Bruce D Cameron"
       person_id: "13148"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Gottlieb"
       person_id: "78717"
   producers:
@@ -201,12 +201,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Associate Company Manager"
+      name: "Jessica R Jenen"
+      person_id: "55198"
     - role: "Production Stage Manager"
       name: "Bob Borod"
       person_id: "11940"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra:
     - instrument: "bass"
       performer: "Bruce Samuels"
@@ -376,7 +376,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Gottlieb |
+| Assistant Lighting Design by | Michael Gottlieb |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Lighting Design | Richard Nelson |
@@ -403,7 +403,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Company Manager | Jessica R Jenen |
 | Company Manager | Ken Silverman |
 | General Manager | Marvin A Krauss |
 | General Press Agent | Merle Debuskey |

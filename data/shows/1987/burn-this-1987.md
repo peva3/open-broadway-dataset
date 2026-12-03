@@ -229,7 +229,7 @@ people:
       person_id: "51173"
     - role: "Producer"
       name: "Stephen Graham"
-      person_id: "pbp-stephengraham"
+      person_id: "ibdbp-stephengraham"
     - role: "Producer"
       name: "Susan Quint Gallin"
       person_id: "pbp-susanquintgallin"
@@ -297,9 +297,9 @@ people:
     - role: "Company Manager"
       name: "Dana Sherman"
       person_id: "20810"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Sara Hedgepeth Braun"
+      person_id: "ibdbp-sarahedgepethbraun"
     - role: "Press Associate"
       name: "Peter Cromarty"
       person_id: "89086"
@@ -841,7 +841,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Sara Hedgepeth Braun |
 | Assistant Stage Manager | Jody Boese |
 | Company Manager | Dana Sherman |
 | General Manager | Fremont Associates, Fremont Associates, Inc. |

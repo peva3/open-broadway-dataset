@@ -198,6 +198,10 @@ people:
       role: "Technical Director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Assistant Managing Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -280,6 +284,9 @@ people:
     - role: "Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Assistant"
+      name: "Elwyn Dearborn"
+      person_id: "30509"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,6 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Managing Director | Lewis Allen |
 | Director | Harold Clurman |
 | Technical Director | Paul Morrison |
 | director | Harold Clurman |
@@ -448,6 +456,7 @@ No music credits recorded.
 | Company Manager | Harold Kusell |
 | General Manager | Walter Fried |
 | Press Representative | Barry Hyams |
+| Production Assistant | Elwyn Dearborn |
 | Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Howard H Fischer |
 | associate press representative | Herbert Barrett |

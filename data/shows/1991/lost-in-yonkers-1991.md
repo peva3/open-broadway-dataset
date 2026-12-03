@@ -424,6 +424,22 @@ people:
       role: "Sound Designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Robert J Rick"
+      person_id: "94293"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -474,9 +490,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1350,9 +1366,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Claudia Stephens, Mitchell Bloom |
+| Assistant Costume Design by | Claudia Stephens |
 | Assistant Lighting Design | Douglas Cox |
+| Assistant Lighting Design by | Douglas Cox |
 | Assistant Scenic Design | Peter Eastman |
+| Assistant Scenic Design by | Peter Eastman |
 | Assistant Sound Design | Robert J Rick |
+| Assistant Sound Design by | Robert J Rick |
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Lighting Design | Tharon Musser |
@@ -1384,9 +1404,10 @@ No music credits recorded.
 | Casting | Jay Binder |
 | Company Manager | Brian Dunbar |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Jim Woolley |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Brian Dunbar |

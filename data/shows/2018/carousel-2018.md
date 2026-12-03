@@ -1321,7 +1321,7 @@ awards:
     result: "nominated"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61591"
+    person_id: "61592"
     productions:
       - "Carousel"
     production_ids:
@@ -1546,7 +1546,7 @@ awards:
     result: "won"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61591"
+    person_id: "61592"
     productions:
       - "Carousel"
     production_ids:
@@ -1681,7 +1681,7 @@ awards:
     result: "won"
     recipient: "Justin Peck"
     recipient_type: "person"
-    person_id: "61591"
+    person_id: "61592"
     productions:
       - "Carousel"
     production_ids:

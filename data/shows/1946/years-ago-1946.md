@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Punk (Our Cat)"
+      performer: "A Cat"
+      person_id: "ibdbp-acat"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -130,6 +137,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Boyt"
       person_id: "56949"
   producers:
@@ -176,6 +191,12 @@ people:
     - role: "Press Representative"
       name: "Joe Phillips"
       person_id: "56467"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Assistant to Mr. Kanin"
+      name: "Kip Good"
+      person_id: "63896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,6 +321,7 @@ No pre-Broadway engagement recorded.
 | Mr. Bagley | Frederick Persson |
 | Mr. Sparrow | Seth Arnold |
 | Punk | "i" A Cat |
+| Punk (Our Cat) | A Cat |
 | Ruth Gordon Jones | Patricia Kirkland |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -332,7 +354,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | John Boyt |
 | scenic designer | Donald Oenslager |
 
@@ -347,10 +371,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Kanin | Kip Good |
 | Assistant to Mr. Oenslager | Charles Elson |
 | Company Manager | Charles Williams |
 | General Manager | Ben A Boyar |
-| Press Representative | Joe Phillips, Nat N Dorfman |
+| Press Representative | Joe Phillips, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | George Greenberg |
 | assistant to mr. kanin | Kip Good |
 | assistant to mr. oenslager | Charles Elson |
@@ -405,4 +430,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Years Ago](https://en.wikipedia.org/wiki/Years_Ago) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/years-ago-1489): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

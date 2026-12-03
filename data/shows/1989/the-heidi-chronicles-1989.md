@@ -469,12 +469,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Ms. Von Mayrhauser"
+      name: "Connie Singer"
+      person_id: "19476"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -908,6 +914,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant to Mr. Lynch | Matthew Bliss, Thomas Peter Sarr |
+| Assistant to Ms. Von Mayrhauser | Connie Singer |
 | Casting | Daniel Swee |
 | Company Manager | Florie Seery |
 | General Manager | James Walsh |
@@ -916,7 +923,7 @@ No music credits recorded.
 | Production Coordinator | Carl Mulert |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Mary Fran Loftus, Peter B Mumford |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant to mr. lynch | Thomas Peter Sarr |
 | assistant to ms. von mayrhauser | Connie Singer |

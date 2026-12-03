@@ -357,6 +357,14 @@ people:
       role: "Incidental Music"
       name: "Anthony Hopkins"
       person_id: "6182"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Norman Feasey"
+      person_id: "pbp-normanfeasey"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Anthony Hopkins"
+      person_id: "6182"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -397,6 +405,18 @@ people:
       role: "Lighting Design"
       name: "John Sullivan"
       person_id: "58623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marie Hélène Dasté"
+      person_id: "73774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
@@ -407,6 +427,9 @@ people:
     - role: "Producer"
       name: "The Old Vic Theatre"
       person_id: "pbp-theoldvictheatre"
+    - role: "Producer"
+      name: "The Old Vic Company"
+      person_id: "ibdbp-theoldviccompany"
   crew: []
   orchestra: []
   replacements: []
@@ -568,6 +591,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Anthony Hopkins |
 | Incidental music | Norman Feasey |
+| Incidental music by | Anthony Hopkins, Norman Feasey |
 
 ## Direction and Choreography
 
@@ -581,8 +605,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marie-Hélène Dasté Dasté |
+| Costume Designer | Marie Hélène Dasté |
 | Lighting Design | John Sullivan |
+| Lighting Designer | John Sullivan |
 | Scenic Design | John Piper |
+| Scenic Designer | John Piper |
 | costume designer | Marie Hélène Dasté |
 | lighting designer | John Sullivan |
 | scenic designer | John Piper |
@@ -591,7 +618,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Old Vic Theatre, Theatre Incorporated |
+| Producer | The Old Vic Company, The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -649,3 +676,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oedipus-rex-1443): opening-night credits, orchestra and understudies.

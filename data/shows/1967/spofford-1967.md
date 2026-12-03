@@ -369,9 +369,6 @@ people:
     - role: "Production Stage Manager"
       name: "Daniel Broun"
       person_id: "20871"
-    - role: "General Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -575,7 +572,7 @@ No music credits recorded.
 | Assistant Stage Manager | Jan DeVries |
 | Company Manager | Irving Cone |
 | General Manager | Diana Shumlin |
-| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Lederer, Ted Goldsmith, Virginia Holden |
 | Production Stage Manager | Daniel Broun, Edward Julien |
 | Stage Manager | Lola Shumlin |

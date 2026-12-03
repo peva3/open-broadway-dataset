@@ -180,6 +180,10 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
@@ -194,6 +198,14 @@ people:
       person_id: "66098"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
@@ -240,6 +252,9 @@ people:
     - role: "Advertising"
       name: "Kenneth Gray"
       person_id: "63347"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,6 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -406,7 +422,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Bogdanoff |
+| Costume Designer | Rose Bogdanoff |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Leo Kerz |
 
@@ -424,7 +442,7 @@ No music credits recorded.
 | Advertising | Kenneth Gray |
 | Assistant Stage Manager | Lee Parry |
 | General Manager | Ben A Boyar |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Representative | Mary Ward |
 | Stage Manager | Barbara Adams |
 | advertising | Kenneth Gray |
@@ -491,5 +509,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bravo-2036): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

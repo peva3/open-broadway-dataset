@@ -412,7 +412,7 @@ people:
       name: "Fred Tobias"
       person_id: "36670"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jim Tyler"
       person_id: "55579"
     - department: "music"
@@ -423,10 +423,6 @@ people:
       role: "Musical Director"
       name: "Arthur Rubinstein"
       person_id: "ibdbp-arthurrubinstein"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Seymour Rubinstein"
-      person_id: "ibdbp-seymourrubinstein"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Bellwood"
@@ -465,6 +461,10 @@ people:
       person_id: "75207"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Patrick Cummings"
+      person_id: "87165"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Patrick Cummings"
       person_id: "87165"
     - department: "direction"
@@ -557,9 +557,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Dance Captain"
+      name: "Patrick Cummings"
+      person_id: "87165"
+    - role: "Assistant to Ms. Roth"
+      name: "Robert Pusilo"
+      person_id: "94686"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -721,12 +730,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Seymour Rubinstein |
 | Composer | Stanley Lebowsky |
 | Lyricist | Fred Tobias |
 | Music Orchestrations | Jim Tyler |
-| Music orchestrated by | Jim Tyler |
 | Musical Director | Arthur Rubinstein |
+| Orchestrator | Jim Tyler |
 | Vocal Arrangements | Stanley Lebowsky |
 | Vocal arrangements by | Stanley Lebowsky |
 | composer | Stanley Lebowsky |
@@ -739,6 +747,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Patrick Cummings |
 | Assistant Choreographer | Patrick Cummings |
 | Associate Director | Martin Allen |
 | Associate to the Director | Martin Allen |
@@ -777,7 +786,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson |
 | Assistant Stage Manager | Mary Porter Hall |
+| Assistant to Ms. Roth | Robert Pusilo |
+| Dance Captain | Patrick Cummings |
 | General Manager | Nelle Nugent, Robert Weiner |
+| Music Contractor | Morris Stonzek |
 | Press Representative | David Powers |
 | Production Stage Manager | Ben Janney |
 | Production Supervisor | Robert Weiner |

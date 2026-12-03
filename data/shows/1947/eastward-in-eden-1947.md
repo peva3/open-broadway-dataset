@@ -136,6 +136,10 @@ people:
       role: "composer"
       name: "André Singer"
       person_id: "4850"
+    - department: "music"
+      role: "Composer"
+      name: "André Singer"
+      person_id: "4850"
     - department: "writing"
       role: "playwright"
       name: "Dorothy Gardner"
@@ -298,6 +302,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | André Singer |
 | composer | André Singer |
 
 ## Direction and Choreography

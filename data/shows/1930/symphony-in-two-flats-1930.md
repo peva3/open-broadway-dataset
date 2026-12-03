@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mabel"
+      performer: "Minnie Rayner"
+      person_id: "ibdbp-minnierayner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -259,6 +266,7 @@ No pre-Broadway engagement recorded.
 | Leo Chavasse | Ivan Samson |
 | Lesley Fullerton | Benita Hume |
 | Mabel | Minnie Raynor |
+| Mabel | Minnie Rayner |
 | Mason | Frederick Oxley |
 | Miss Trebelli | Maidie Andrews |
 | Mrs. Plaintiff | Lilian Braithwaite |

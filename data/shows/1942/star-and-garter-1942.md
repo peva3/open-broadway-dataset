@@ -674,7 +674,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jennie Windsor, The Lady that's known as \"Lou\", Gloria Pinkee, Nurse"
+      performer: "Elnora Hayes"
+      person_id: "30187"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Star and Garter Girls\" Singer"
+      performer: "Helene Hudson"
+      person_id: "45801"
+      covers: null
+      start: null
+      end: null
+    - character: "The Girl on the Police Gazette"
+      performer: "Adele Jurgens"
+      person_id: "1007"
+      covers: null
+      start: null
+      end: null
+    - character: "\"I Can't Strip to Brahms\" Performer"
+      performer: "Georgia Sothern"
+      person_id: "39756"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -810,6 +834,12 @@ people:
     - role: "Company Press Representative"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - role: "Assistant to Mr. Todd"
+      name: "Sammy Lambert"
+      person_id: "98280"
+    - role: "Assistant to Miss Sharaff"
+      name: "Brion Gysin"
+      person_id: "13011"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Karl Kent"
@@ -862,11 +892,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -1022,7 +1050,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "I Can't Strip to Brahms" Performer | Georgia Sothern | Understudy/Swing |
+| "Star and Garter Girls" Singer | Helene Hudson | Understudy/Swing |
+| Jennie Windsor, The Lady that's known as "Lou", Gloria Pinkee, Nurse | Elnora Hayes | Understudy/Swing |
+| The Girl on the Police Gazette | Adele Jurgens | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1082,6 +1115,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Jones |
+| Assistant to Miss Sharaff | Brion Gysin |
+| Assistant to Mr. Todd | Sammy Lambert |
 | Company Press Representative | Samuel J Friedman |
 | General Manager | Joseph B Glick |
 | General Press Representative | Bill Doll |
@@ -1137,14 +1172,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

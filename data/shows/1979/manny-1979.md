@@ -207,12 +207,6 @@ people:
     - role: "Associate Producer"
       name: "Howard P. Effron"
       person_id: "pbp-howardpeffron"
-    - role: "Associate Producer"
-      name: "Michael E. Bash"
-      person_id: "ibdbp-michaelebash"
-    - role: "Associate Producer"
-      name: "Howard Effron"
-      person_id: "47397"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -392,7 +386,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Howard Effron, Howard P. Effron, Michael Bash, Michael E. Bash |
+| Associate Producer | Howard P. Effron, Michael Bash |
 | Producer | Manny Taustine, Robert R Blume, Tony Conforti |
 | associate producer | Howard Effron |
 | producer | Manny Taustine |

@@ -521,15 +521,18 @@ people:
     - role: "General Manager"
       name: "Joseph Harris Associates, Inc."
       person_id: "ibdbp-josephharrisassociatesinc"
-    - role: "Casting Consultant"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
     - role: "Advertising"
       name: "Weiner Associates"
       person_id: "ibdbp-weinerassociates"
     - role: "Press Representative"
       name: "Adrian Bryan Brown"
       person_id: "1156"
+    - role: "Costume Supervisor"
+      name: "Barbara Forbes"
+      person_id: "8220"
   orchestra:
     - instrument: "Violin"
       performer: "Christina Sunnerstam"
@@ -918,14 +921,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Weiner Associates |
-| Casting Consultant | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting Consultant | Johnson Liff Associates |
+| Costume Supervisor | Barbara Forbes |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | The Joshua Ellis Office |
 | Music Contractor | John Miller |
 | Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Lawrence Weiner And Associates |
 | casting consultant | Johnson Liff  Zerman |
 | costume supervisor | Barbara Forbes |

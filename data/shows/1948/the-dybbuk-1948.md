@@ -79,6 +79,10 @@ people:
       role: "Scenic Design"
       name: "N Altman"
       person_id: "83240"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "N Altman"
+      person_id: "83240"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -220,6 +224,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | N Altman |
+| Scenic Designer | N Altman |
 | scenic designer | N Altman |
 
 ## Producing and Management
@@ -287,3 +292,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dybbuk](https://en.wikipedia.org/wiki/The_Dybbuk) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dybbuk-2000): opening-night credits, orchestra and understudies.

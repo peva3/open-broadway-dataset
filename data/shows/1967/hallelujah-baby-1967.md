@@ -397,7 +397,7 @@ people:
       name: "Buster Davis"
       person_id: "13598"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Peter Matz"
       person_id: "89326"
     - department: "writing"
@@ -546,6 +546,15 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Assistant to Mr. Shevelove"
+      name: "Bill Schelble"
+      person_id: "11267"
+    - role: "Assistant to the Eckarts"
+      name: "Richard Casler"
+      person_id: "92584"
+    - role: "Assistant to Miss Sharaff"
+      name: "Joseph E Miller"
+      person_id: "59563"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -977,8 +986,8 @@ No guest appearances recorded.
 | Composer | Jule Styne |
 | Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Peter Matz |
-| Music orchestrated by | Peter Matz |
 | Musical Director | Buster Davis |
+| Orchestrator | Peter Matz |
 | Vocal Arrangements | Buster Davis |
 | Vocal arrangements by | Buster Davis |
 | composer | Jule Styne |
@@ -1023,6 +1032,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Sharaff | Joseph E Miller |
+| Assistant to Mr. Shevelove | Bill Schelble |
+| Assistant to the Eckarts | Richard Casler |
 | Company Manager | James Awe |
 | Dance Captain | Alan Weeks |
 | General Manager | Walter Fried |

@@ -253,7 +253,7 @@ people:
       person_id: "98100"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
@@ -269,6 +269,12 @@ people:
     - role: "General Manager"
       name: "SM Handelsman"
       person_id: "97709"
+    - role: "Assistant to Mr. Bay"
+      name: "Carl Kent"
+      person_id: "14318"
+    - role: "Assistant to Mr. Bay"
+      name: "Ralph Holmes"
+      person_id: "91084"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -483,6 +489,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising Representative | Fred Golden |
 | Assistant Stage Manager | Joe Bishop |
+| Assistant to Mr. Bay | Carl Kent, Ralph Holmes |
 | Company Manager | Joseph Cohne |
 | General Manager | SM Handelsman, Sam Handelsman |
 | Press Associate | David Powers |

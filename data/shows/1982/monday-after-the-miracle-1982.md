@@ -278,6 +278,9 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,7 +457,7 @@ No guest appearances recorded.
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Paul Haggard |
 | associate general manager | Peter T Kulok |

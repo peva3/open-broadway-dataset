@@ -513,7 +513,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sita Roy"
+      performer: "Christine Matthews"
+      person_id: "ibdbp-christinematthews"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle"
+      performer: "John Anania"
+      person_id: "56773"
+      covers: null
+      start: null
+      end: null
+    - character: "Auntie"
+      performer: "Bea Barrett"
+      person_id: "8713"
+      covers: null
+      start: null
+      end: null
+    - character: "Mohan Roy"
+      performer: "Nicholas Bianchi"
+      person_id: "84537"
+      covers: null
+      start: null
+      end: null
+    - character: "Sita Roy"
+      performer: "Diana Corto"
+      person_id: "23259"
+      covers: null
+      start: null
+      end: null
+    - character: "Rajendra, Krishna"
+      performer: "Luis Robert Hernandez"
+      person_id: "70141"
+      covers: null
+      start: null
+      end: null
+    - character: "Jaya"
+      performer: "Donna Lyn"
+      person_id: "pbp-donnalyn"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Christine FitzSimons"
+      performer: "Jen Nelson"
+      person_id: "54395"
+      covers: null
+      start: null
+      end: null
+    - character: "Rainath"
+      performer: "Joe Rocco"
+      person_id: "56492"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Rashil Singh"
+      performer: "Arthur Tookoyan"
+      person_id: "7351"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -545,6 +605,22 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "Sammy Fain"
+      person_id: "98276"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Francis Webster"
+      person_id: "87612"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
     - department: "writing"
       role: "bookwriter"
       name: "Charles K. Peck Jr."
@@ -553,6 +629,14 @@ people:
       role: "source material (based on novel)"
       name: "Hilda Wernher"
       person_id: "47036"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Pearl S Buck"
+      person_id: "88405"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles K. Peck Jr."
+      person_id: "16547"
     - department: "direction"
       role: "choreographer"
       name: "Hanya Holm"
@@ -595,6 +679,22 @@ people:
       person_id: "4089"
     - department: "design"
       role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
   producers:
@@ -641,6 +741,21 @@ people:
     - role: "Press"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "General Manager"
+      name: "Charles Harrow"
+      person_id: "ibdbp-charlesharrow"
+    - role: "Company Manager"
+      name: "Irving Squires"
+      person_id: "48807"
+    - role: "Assistant Stage Manager"
+      name: "Stuart Fleming"
+      person_id: "101826"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -677,11 +792,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -806,7 +919,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Auntie | Bea Barrett | Understudy/Swing |
+| Dr. Rashil Singh | Arthur Tookoyan | Understudy/Swing |
+| Jaya | Donna Lyn | Understudy/Swing |
+| Lady Christine FitzSimons | Jen Nelson | Understudy/Swing |
+| Mohan Roy | Nicholas Bianchi | Understudy/Swing |
+| Rainath | Joe Rocco | Understudy/Swing |
+| Rajendra, Krishna | Luis Robert Hernandez | Understudy/Swing |
+| Sita Roy | Diana Corto | Understudy/Swing |
+| Sita Roy | Christine Matthews | Understudy/Swing |
+| Uncle | John Anania | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -820,9 +944,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sammy Fain |
+| Lyricist | Paul Francis Webster |
 | Musical Director | Jay Blackton |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Phil Lang |
 | Vocal Arrangements | Trude Rittman |
+| Vocal arrangements by | Trude Rittman |
 | associate conductor | Sam Farber |
 | dance music arranger | Trude Rittman |
 | musical director | Jay Blackton |
@@ -842,9 +970,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
@@ -863,8 +995,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stuart Fleming |
+| Company Manager | Irving Squires |
+| General Manager | Charles Harrow |
 | Press | Ben Washer, Leo Stern |
-| Press Representative | Frank Goodman |
+| Press Representative | Ben Washer, Frank Goodman, Leo Stern |
 | Production Stage Manager | Charles Atkin |
 | Stage Manager | Fred Smith |
 | press representative | Ben Washer |
@@ -905,16 +1040,16 @@ The musical is based on the book My Indian Family, which tells the story of an A
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Christine (musical)](https://en.wikipedia.org/wiki/Christine_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/christine-2245): opening-night credits, orchestra and understudies.

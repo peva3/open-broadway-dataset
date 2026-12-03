@@ -175,9 +175,6 @@ people:
     - role: "Producer"
       name: "Michael Ellis"
       person_id: "78632"
-    - role: "Associate Producer"
-      name: "Samuel Bronstein"
-      person_id: "98308"
   crew:
     - role: "general manager"
       name: "Al Goldin"
@@ -230,6 +227,12 @@ people:
     - role: "Press Associate"
       name: "Meg Gordean"
       person_id: "77942"
+    - role: "Assistant to Miss Greenwood"
+      name: "Hugh Sherrer"
+      person_id: "47731"
+    - role: "Assistant to Mr. Randolph"
+      name: "Tom Scott"
+      person_id: "105604"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,7 +371,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Samuel Bronstein |
 | Producer | Elliot Martin Productions, Michael Ellis |
 | associate producer | Samuel Bronstein |
 | producer | Elliot Martin Productions |
@@ -378,6 +380,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Miss Greenwood | Hugh Sherrer |
+| Assistant to Mr. Randolph | Tom Scott |
 | Company Manager | Helen Richards |
 | General Manager | Al Goldin |
 | Press Associate | David Rothenberg, Meg Gordean |

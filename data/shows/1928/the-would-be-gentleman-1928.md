@@ -380,6 +380,9 @@ people:
     - role: "Business Manager"
       name: "Caroline King Drum"
       person_id: "14925"
+    - role: "Assistant to Aline Bernstein"
+      name: "Irene Sharaff"
+      person_id: "48549"
   orchestra:
     - instrument: "Musician"
       performer: "Abraham Batken"
@@ -579,6 +582,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Assistant to Aline Bernstein | Irene Sharaff |
 | Business Manager | Caroline King Drum |
 | Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |

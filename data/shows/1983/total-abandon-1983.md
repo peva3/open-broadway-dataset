@@ -212,9 +212,6 @@ people:
     - role: "Associate Producer"
       name: "Tommy DeMaio"
       person_id: "105720"
-    - role: "Associate Producer"
-      name: "Marc E Platt"
-      person_id: "71998"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,12 +270,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Marketing"
+      name: "James C. Ezzes"
+      person_id: "pbp-jamescezzes"
+    - role: "Production Coordinator"
+      name: "Mary Nealon"
+      person_id: "76141"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,7 +420,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Marc E Platt, Marc Platt, Sander Jacobs, Tommy DeMaio |
+| Associate Producer | Marc Platt, Sander Jacobs, Tommy DeMaio |
 | Producer | Elizabeth I McCann, John Roach, Nelle Nugent, Patrick S. Brigham, Ray Larsen, William J. Meloche |
 | associate producer | Marc E Platt |
 | producer | John Roach |
@@ -432,12 +429,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
-| Production Coordinator | Mary T Nealon |
+| Marketing | James C. Ezzes |
+| Production Coordinator | Mary Nealon, Mary T Nealon |
 | Production Stage Manager | Ruth E Rinklin |
 | Stage Manager | Mark Schorr |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

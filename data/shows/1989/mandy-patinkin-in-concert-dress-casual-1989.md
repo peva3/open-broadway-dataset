@@ -41,12 +41,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Ford"
+      person_id: "87607"
     - department: "design"
       role: "lighting designer"
       name: "Richard Nelson"
       person_id: "93005"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
@@ -84,6 +92,12 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "General Press Representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
   orchestra:
     - instrument: "piano"
       performer: "Paul Ford"
@@ -251,7 +265,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Paul Ford |
 
 ## Direction and Choreography
 
@@ -262,6 +278,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | lighting designer | Richard Nelson |
 
 ## Producing and Management
@@ -277,7 +294,8 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | LeDonne &amp; Wilner |
 | General Manager | David, Strong, Warner, Inc. |
-| General Press Representative | PMK-BNC |
+| General Press Representative | PMK Public Relations, PMK-BNC |
+| Press Representative | Jim Baldassare |
 | Production Stage Manager | Brian A Kaufman |
 | advertising | LeDonne  Wilner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -351,5 +369,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mandy-patinkin-in-concert-dress-casual-4546): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

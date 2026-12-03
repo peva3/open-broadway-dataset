@@ -280,9 +280,18 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Assistant to Mr. Schlissel"
+      name: "Larry Goossen"
+      person_id: "64707"
+    - role: "Assistant to Mr. Kingwill"
+      name: "Sandra Mandel"
+      person_id: "98496"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Billington"
+      name: "Marcia Madeira"
+      person_id: "72173"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,6 +445,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
+| Assistant to Mr. Billington | Marcia Madeira |
+| Assistant to Mr. Kingwill | Sandra Mandel |
+| Assistant to Mr. Schlissel | Larry Goossen |
 | Casting | Elizabeth R Woodman |
 | General Manager | Jay Kingwill |
 | General Press Representative | Max Eisen |

@@ -1112,6 +1112,15 @@ people:
     - role: "Press Representative"
       name: "Joseph Heidt"
       person_id: "90523"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Margot Hopkins"
+      person_id: "72880"
+    - role: "Assistant to Miss de Mille"
+      name: "Dania Krupska"
+      person_id: "20848"
+    - role: "Research Assistant to Mrs. Ballard"
+      name: "Adrienne Durand"
+      person_id: "ibdbp-adriennedurand"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1496,12 +1505,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Casting | Sherlee Weingarten |
 | Assistant Stage Manager | Glenn Scandur |
+| Assistant to Miss de Mille | Dania Krupska |
+| Assistant to Mr. Rodgers | Margot Hopkins |
 | Casting | John Fearnley |
 | Company Manager | Peter Davis |
 | Music Contractor | Sol Gusikoff |
 | Press Representative | Joseph Heidt |
 | Production Manager | Jerome Whyte |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Research Assistant to Mrs. Ballard | Adrienne Durand |
 | Stage Manager | Herman Kantor, Robert Calley |
 | assistant stage manager | Glenn Scandur |
 | assistant to miss de mille | Dania Krupska |

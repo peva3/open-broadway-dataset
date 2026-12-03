@@ -160,6 +160,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "Assistant General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
@@ -300,7 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant General Manager | Charlotte W Wilcox |
+| Assistant General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | Assistant Stage Manager | Janyce Ann Wagner |
 | Company Manager | Norman E Rothstein |
 | General Manager | Theatre Now, Inc. |

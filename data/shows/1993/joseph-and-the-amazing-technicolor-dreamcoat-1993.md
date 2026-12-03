@@ -528,7 +528,7 @@ people:
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "John Cameron"
       person_id: "57064"
     - department: "writing"
@@ -655,6 +655,38 @@ people:
       role: "Sound Designer"
       name: "Martin Levan"
       person_id: "75302"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Janet Grant"
+      person_id: "52870"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Graham Carmichael"
+      person_id: "41768"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Ron Sinko"
+      person_id: "95692"
   producers:
     - role: "presenter"
       name: "James M Nederlander"
@@ -686,9 +718,6 @@ people:
     - role: "Producer"
       name: "The Really Useful Theatre Company Ltd."
       person_id: "ibdbp-thereallyusefultheatrecompanyltd"
-    - role: "Producer"
-      name: "Rodger Hess"
-      person_id: "95295"
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -768,6 +797,12 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Theresa Bailey"
       person_id: "104230"
+    - role: "Automated Lighting Programmer"
+      name: "Richard Knight"
+      person_id: "pbp-richardknight"
+    - role: "Automated Lighting Programmer"
+      name: "Art Rich"
+      person_id: "6794"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1189,9 +1224,9 @@ No guest appearances recorded.
 | Conductor | Patrick Vaccariello |
 | Lyricist | Tim Rice |
 | Music Orchestrator | John Cameron |
-| Music orchestrated by | John Cameron |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Michael Reed |
+| Orchestrator | John Cameron |
 | composer | Andrew Lloyd+Webber |
 | conductor | Patrick Vaccariello |
 | musical supervisor | Michael Reed |
@@ -1213,10 +1248,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Nancy Palmatier |
+| Assistant Costume Design by | Nancy Palmatier |
 | Assistant Sound Design | Graham Carmichael, Ron Sinko |
+| Assistant Sound Design by | Graham Carmichael, Ron Sinko |
 | Associate Costume Design | Janet Grant |
+| Associate Costume Design by | Janet Grant |
 | Associate Lighting Design | Alexandra Pontone, Hugh Vanstone, Ted Mather |
+| Associate Lighting Design by | Alexandra Pontone, Hugh Vanstone, Ted Mather |
 | Associate Scenic Design | Nancy Thun |
+| Associate Scenic Design by | Nancy Thun |
 | Costume Design | Mark Thompson |
 | Costume Designer | Mark Thompson |
 | Lighting Design | Andrew Bridge |
@@ -1240,7 +1280,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Rodger Hess, The Shubert Organization |
 | Presenter | James M Nederlander, Terry Allen Kramer |
-| Producer | Andrew Lloyd+Webber, LW Entertainment, Rodger Hess, The Really Useful Theatre Company Ltd., The Shubert Organization |
+| Producer | Andrew Lloyd+Webber, LW Entertainment, The Really Useful Theatre Company Ltd., The Shubert Organization |
 | presenter | James M Nederlander |
 | producer | The Shubert Organization |
 | producer (co-producer) | Rodger Hess |
@@ -1252,6 +1292,7 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Theresa Bailey |
 | Assistant Company Manager | Jeff Wild |
 | Assistant Stage Manager | Louise Currie, Patricia F. Feldstein, Steve "Doc" Zorthian |
+| Automated Lighting Programmer | Art Rich, Richard Knight |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mark Johnson |
 | Dance Captain | Sarah Miles |

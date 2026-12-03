@@ -211,6 +211,12 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Ritman"
+      name: "Charles Bailey"
+      person_id: "15938"
+    - role: "Prod. Assistant to Miss Musser"
+      name: "David F Segal"
+      person_id: "21718"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -473,10 +479,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
+| Assistant to Mr. Ritman | Charles Bailey |
 | Business Manager | Michael Kasdan |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Howard Atlee |
 | Press Assistant | David Roggensack |
+| Prod. Assistant to Miss Musser | David F Segal |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Joseph Cali |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -228,6 +228,18 @@ people:
     - role: "Tour General Manager"
       name: "Shyrl Ponder"
       person_id: "100006"
+    - role: "Production Associate"
+      name: "Joe Mac"
+      person_id: "ibdbp-joemac"
+    - role: "Production Associate"
+      name: "Shyrl Ponder"
+      person_id: "100006"
+    - role: "Production Associate"
+      name: "Carla McQueen"
+      person_id: "14432"
+    - role: "Production Associate"
+      name: "Sean Ashley"
+      person_id: "ibdbp-seanashley"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -432,6 +444,7 @@ No music credits recorded.
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc., Shyrl Ponder |
 | Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
+| Production Associate | Carla McQueen, Joe Mac, Sean Ashley, Shyrl Ponder |
 | Production Manager | J A Reedquist |
 | Production Stage Manager | Peter A Still |
 | Tour General Manager | Shyrl Ponder |

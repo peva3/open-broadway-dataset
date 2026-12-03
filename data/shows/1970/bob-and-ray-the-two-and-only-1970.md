@@ -111,9 +111,6 @@ people:
     - role: "Producer in association with"
       name: "Hy Saporta"
       person_id: "47832"
-    - role: "Associate Producer"
-      name: "Ben Gerard"
-      person_id: "9189"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -172,15 +169,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Manager"
-      name: "Grayson & Olim Management"
-      person_id: "ibdbp-graysonolimmanagement"
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Skelton"
+      name: "Richard Nelson"
+      person_id: "93005"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,7 +304,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Ben Gerard |
 | Producer | Johnna Levine, Joseph I Levine |
 | Producer in association with | Hy Saporta |
 | associate producer | Ben Gerard |
@@ -319,8 +315,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Assistant to Mr. Skelton | Richard Nelson |
 | Company Manager | Dorothy Olim |
-| General Manager | Grayson & Olim Management, Grayson &amp; Olim Management |
+| General Manager | Grayson &amp; Olim Management |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press | Leo Stern |
 | Press Representative | Leo Stern |

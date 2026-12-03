@@ -603,6 +603,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Susan"
+      performer: "Lori Rogers"
+      person_id: "68652"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -734,6 +740,14 @@ people:
       role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Bianchi"
+      person_id: "92524"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -832,6 +846,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob Bakanic"
       person_id: "11921"
+    - role: "Music Contractor"
+      name: "Sheldon Russell"
+      person_id: "99691"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "Production Associate"
+      name: "Dorian Granowski"
+      person_id: "24597"
+    - role: "Production Assistant"
+      name: "Joseph Wishy"
+      person_id: "60115"
+    - role: "Assistant to Mr. Daniels"
+      name: "Anne Wallace"
+      person_id: "5939"
+    - role: "Assistant to Mr. Campbell"
+      name: "Constance Ross"
+      person_id: "19602"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1043,6 +1075,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Elizabeth Hawkes-Bullock | Betty Oakes | Understudy/Swing |
 | Henderson; Professor Fodorski | Will B. Able | Understudy/Swing |
+| Susan | Lori Rogers | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1082,7 +1115,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Richard Bianchi |
+| Assistant Scenic Design by | Richard Bianchi |
 | Associate Scenic Design | Richard Casler |
+| Associate Scenic Design by | Richard Casler |
 | Costume Design | Patton Campbell |
 | Costume Designer | Patton Campbell |
 | Hair Design | Ronald Demann |
@@ -1112,12 +1147,18 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Assistant Company Manager | Frank Hopkins |
 | Assistant Stage Manager | Bob Bakanic, Fred Kimbrough, Robert Bakanic |
+| Assistant to Mr. Campbell | Constance Ross |
+| Assistant to Mr. Daniels | Anne Wallace |
+| Assistant to Mr. Logan | Joseph Curtis |
 | Company Manager | David Lawlor |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Bill Doll |
+| Music Contractor | Sheldon Russell |
 | Music Copyist | Bert Clayton Williams |
 | Press Assistant | Midori Tsuji |
 | Press Representative | Dick Williams, Robert Ganshaw |
+| Production Assistant | Joseph Wishy |
+| Production Associate | Dorian Granowski |
 | Production Manager | Duane Camp |
 | Stage Manager | George Wagner |
 | advertising | Ingram Ash |

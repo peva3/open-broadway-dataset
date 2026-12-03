@@ -131,6 +131,10 @@ people:
       role: "Additional material"
       name: "Bruce Vilanch"
       person_id: "13256"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Bruce Vilanch"
+      person_id: "13256"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -210,9 +214,6 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -373,7 +374,7 @@ No guest appearances recorded.
 | Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | David Wyler |
 | General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
-| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Personal Press Representative for Miss Ross | Lee Solters, Sheldon Roskin |
 | Sound Consultant | Trevor Jordan |
 | Stage Manager | Michael Coyte |

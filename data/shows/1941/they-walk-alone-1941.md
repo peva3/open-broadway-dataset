@@ -87,10 +87,6 @@ people:
       role: "composer"
       name: "Benjamin Britten"
       person_id: "9378"
-    - department: "music"
-      role: "Composer"
-      name: "Benjamin Britten"
-      person_id: "9378"
     - department: "writing"
       role: "playwright"
       name: "Max Catto"
@@ -126,8 +122,27 @@ people:
     - role: "Producer"
       name: "Ben A Boyar"
       person_id: "9125"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "Stage Manager"
+      name: "Henry Levin"
+      person_id: "46242"
+    - role: "Assistant Stage Manager"
+      name: "Rodney Stewart"
+      person_id: "95320"
+    - role: "Assistant Stage Manager"
+      name: "Juliette Langdon"
+      person_id: "ibdbp-juliettelangdon"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
+  orchestra:
+    - instrument: "Organ music composed by"
+      performer: "Benjamin Britten"
+      person_id: "9378"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -168,8 +183,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -246,7 +259,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Benjamin Britten |
 | composer | Benjamin Britten |
 
 ## Direction and Choreography
@@ -273,11 +285,17 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Juliette Langdon, Rodney Stewart |
+| Press Representative | CP Greneker, Max Gendel |
+| Stage Manager | Henry Levin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organ music composed by | Benjamin Britten |
 
 ## Other Credits
 
@@ -305,8 +323,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

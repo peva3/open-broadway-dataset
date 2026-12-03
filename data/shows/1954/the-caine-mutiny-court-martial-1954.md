@@ -228,6 +228,15 @@ people:
     - role: "Company Manager"
       name: "Helen Hoerle"
       person_id: "45288"
+    - role: "Assistant Stage Manager"
+      name: "John Crawford"
+      person_id: "57183"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -445,9 +454,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Crawford |
 | Company Manager | Helen Hoerle, Les Thomas |
-| General Press Representative | Karl N Bernstein |
-| Press Representative | Harvey B Sabinson |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson |
 | Stage Manager | Len Smith Jr. |
 | assistant stage manager | John Crawford |
 | company manager | Les Thomas |
@@ -505,4 +515,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-caine-mutiny-court-martial-2435): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

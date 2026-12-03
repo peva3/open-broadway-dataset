@@ -331,6 +331,50 @@ people:
       role: "Lyricist"
       name: "Mayor James J. Walker"
       person_id: "pbp-mayorjamesjwalker"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Perkins"
+      person_id: "91595"
+    - department: "music"
+      role: "Composer"
+      name: "Kay Swift"
+      person_id: "62889"
+    - department: "music"
+      role: "Composer"
+      name: "W. Franke Harling"
+      person_id: "ibdbp-wfrankeharling"
+    - department: "music"
+      role: "Composer"
+      name: "Jesse Greer"
+      person_id: "pbp-jessegreer"
+    - department: "music"
+      role: "Composer"
+      name: "Daisy deSegonzak"
+      person_id: "pbp-daisydesegonzak"
+    - department: "music"
+      role: "Composer"
+      name: "Irma Hopper"
+      person_id: "pbp-irmahopper"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul James"
+      person_id: "87720"
+    - department: "music"
+      role: "Lyricist"
+      name: "W. Franke Harling"
+      person_id: "ibdbp-wfrankeharling"
+    - department: "music"
+      role: "Lyricist"
+      name: "Raymond Klages"
+      person_id: "91744"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irma Hopper"
+      person_id: "pbp-irmahopper"
+    - department: "music"
+      role: "Conductor"
+      name: "Ernest Cutting"
+      person_id: "31476"
     - department: "writing"
       role: "Source Material (from the play)"
       name: "Gilbert Emery"
@@ -339,6 +383,10 @@ people:
       role: "Source Material (from the play)"
       name: "Amelie Rives"
       person_id: "4283"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Calvin Brown"
+      person_id: "pbp-calvinbrown"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
@@ -355,6 +403,10 @@ people:
       role: "Musical Staging"
       name: "Max Scheck"
       person_id: "77403"
+    - department: "direction"
+      role: "Director"
+      name: "Bertram Harrison"
+      person_id: "10083"
     - department: "design"
       role: "scenic designer"
       name: "Livingston Platt"
@@ -369,6 +421,14 @@ people:
       person_id: "68124"
     - department: "design"
       role: "Costume Design"
+      name: "Lord and Taylor"
+      person_id: "pbp-lordandtaylor"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lord and Taylor"
       person_id: "pbp-lordandtaylor"
   producers:
@@ -533,7 +593,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Lyricist | Max Lief, Mayor James J. Walker, Nathaniel Lief |
+| Composer | Daisy deSegonzak, Irma Hopper, Jesse Greer, Kay Swift, Ray Perkins, W. Franke Harling |
+| Conductor | Ernest Cutting |
+| Lyricist | Irma Hopper, Max Lief, Mayor James J. Walker, Nathaniel Lief, Paul James, Raymond Klages, W. Franke Harling |
 | composer | Kay Swift |
 | conductor | Ernest Cutting |
 | lyricist | Max Lief |
@@ -542,6 +604,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bertram Harrison |
 | Musical Staging | Max Scheck |
 | Staging | Bertram Harrison |
 | choreographer (musical staging) | Max Scheck |
@@ -552,7 +615,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lord and Taylor |
+| Costume Designer | Lord and Taylor |
 | Scenic Design | Livingston Platt |
+| Scenic Designer | Livingston Platt |
 | costume designer | Unknown |
 | scenic designer | Livingston Platt |
 
@@ -616,3 +681,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Say When (musical)](https://en.wikipedia.org/wiki/Say_When_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/say-when-10396): opening-night credits, orchestra and understudies.

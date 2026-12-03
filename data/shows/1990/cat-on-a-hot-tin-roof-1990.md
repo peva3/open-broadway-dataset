@@ -299,6 +299,10 @@ people:
       role: "Hair Designer"
       name: "Robert DiNiro"
       person_id: "93984"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -315,9 +319,6 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -385,15 +386,24 @@ people:
     - role: "Company Manager"
       name: "Robert H Wallner"
       person_id: "94194"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant to Mr. Davies"
+      name: "Eleanor Reissa"
+      person_id: "29144"
     - role: "Press Representative"
       name: "Pete Sanders"
       person_id: "88982"
     - role: "Press Associate"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Assistant to Mr. Dudley"
+      name: "Norbert Kolb"
+      person_id: "ibdbp-norbertkolb"
+    - role: "Assistant to Ms. Zipprodt"
+      name: "Marcia McDonald"
+      person_id: "ibdbp-marciamcdonald"
   orchestra:
     - instrument: "Harmonica Solo"
       performer: "Marcial Howard"
@@ -779,6 +789,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Beverly Emmons |
+| Associate Lighting Design by | Beverly Emmons |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Robert DiNiro |
@@ -801,7 +812,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
+| Producer | Barry &amp; Fran Weissler |
 | associate producer | Alecia Parker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | James Cushing |
@@ -810,8 +821,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Ron Brice |
+| Assistant to Mr. Davies | Eleanor Reissa |
+| Assistant to Mr. Dudley | Norbert Kolb |
+| Assistant to Ms. Zipprodt | Marcia McDonald |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Rob Wallner, Robert H Wallner |
 | General Manager | Charlotte W Wilcox, Charlotte Wilcox |
@@ -820,7 +834,7 @@ No guest appearances recorded.
 | Production Stage Manager | Patrick Horrigan |
 | Speech and Dialect Coach | Sam Chwat |
 | Stage Manager | Betsy Nicholson |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Ron Brice |
 | casting | Amy Schecter |

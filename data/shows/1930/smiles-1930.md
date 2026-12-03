@@ -723,6 +723,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clara"
+      performer: "Claire Dodd"
+      person_id: "ibdbp-clairedodd"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -903,6 +910,7 @@ No pre-Broadway engagement recorded.
 | Chang Lang Foo; Sankee | Charles Sager |
 | Charline | Charline Aber |
 | Clara | Clare Dodd |
+| Clara | Claire Dodd |
 | Dick | Paul Gregory |
 | Dot Hastings | Adele Astaire |
 | Doughface | Bernard Jukes |

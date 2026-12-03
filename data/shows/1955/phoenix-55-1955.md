@@ -429,6 +429,10 @@ people:
       name: "Klaus Holm"
       person_id: "64071"
     - department: "design"
+      role: "Hairstyles and make-up by"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
       role: "Assistant to the Designer"
       name: "Jesse F. Beers, Jr."
       person_id: "ibdbp-jessefbeersjr"
@@ -440,10 +444,6 @@ people:
       role: "Assistant to the Designer"
       name: "Stanley Simmons"
       person_id: "100957"
-    - department: "design"
-      role: "Hairstyles and make-up by"
-      name: "Ernest Adler"
-      person_id: "31438"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -485,6 +485,12 @@ people:
     - role: "Company Manager"
       name: "Nathan Parnes"
       person_id: "83939"
+    - role: "Assistant to Mr. Davis"
+      name: "John Morris"
+      person_id: "58197"
+    - role: "Assistant to Mr. Daniels"
+      name: "William Wheeling"
+      person_id: "111702"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -731,6 +737,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Hooks |
+| Assistant to Mr. Daniels | William Wheeling |
+| Assistant to Mr. Davis | John Morris |
 | Company Manager | Nathan Parnes |
 | General Manager | Carl Fisher |
 | Production Stage Manager | Robert Woods |

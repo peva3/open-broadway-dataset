@@ -242,11 +242,11 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Richard Jaris"
       person_id: "92854"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michael Chybowski"
       person_id: "78536"
   producers:
@@ -344,6 +344,15 @@ people:
     - role: "Press Associate"
       name: "Joel Dein"
       person_id: "56572"
+    - role: "Dialect Coach"
+      name: "Lilene Mansell"
+      person_id: "67214"
+    - role: "Dialect Coach"
+      name: "Gillian Lane Plescia"
+      person_id: "40559"
+    - role: "Dialect Coach"
+      name: "Elizabeth Himelstein"
+      person_id: "29605"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,8 +504,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Chybowski |
-| Associate Scenic Design | Richard Jaris |
+| Assistant Lighting Design by | Michael Chybowski |
+| Associate Scenic Design by | Richard Jaris |
 | Costume Design | Judy Dearing |
 | Costume Designer | Judy Dearing |
 | Lighting Design | Richard Nelson |
@@ -526,6 +535,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Pamela Stewart |
 | Casting | Elissa Myers, Paul Fouquet |
 | Company Manager | Robb Lady |
+| Dialect Coach | Elizabeth Himelstein, Gillian Lane Plescia, Lilene Mansell |
 | General Manager | Kepam Corporation, Sylrich Management |
 | Press Associate | Chris Day, Jim Byk, Joel Dein |
 | Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |

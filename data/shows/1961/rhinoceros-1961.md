@@ -402,7 +402,7 @@ people:
       person_id: "111219"
     - role: "General Manager"
       name: "Al Golden"
-      person_id: "pbp-algolden"
+      person_id: "ibdbp-algolden"
     - role: "Press Representative"
       name: "Barry Hyams"
       person_id: "8543"

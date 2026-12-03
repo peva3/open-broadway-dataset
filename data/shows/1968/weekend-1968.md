@@ -343,6 +343,15 @@ people:
     - role: "Press Secretary"
       name: "Edie Kean"
       person_id: "ibdbp-ediekean"
+    - role: "Special Assistant to Miss Aldredge"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - role: "Assistant to Miss Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,11 +541,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Miss Rosenthal | William H Batchelder |
 | Company Manager | Helen Richards |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Secretary | Edie Kean |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Bill Ross, William Ross |
+| Special Assistant to Miss Aldredge | Joseph G Aulisi |
 | Stage Manager | Bernard Pollock |
 | advertising | Ingram Ash |
 | assistant to miss rosenthal | William H Batchelder |

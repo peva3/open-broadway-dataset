@@ -392,7 +392,7 @@ people:
       person_id: "pbp-jangreenberg"
     - role: "Press Representative"
       name: "Gail Bell"
-      person_id: "pbp-gailbell"
+      person_id: "ibdbp-gailbell"
     - role: "Press Assistant"
       name: "Sam Rudy"
       person_id: "98184"

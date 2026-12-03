@@ -324,9 +324,6 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
-    - role: "General Stage Manager"
-      name: "Burry Frederick"
-      person_id: "13534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -517,7 +514,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Peter Davis |
-| General Stage Manager | Burry Frederick, Burry Fredrik |
+| General Stage Manager | Burry Fredrik |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Miles Morgan |

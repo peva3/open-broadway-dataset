@@ -417,7 +417,7 @@ people:
       note: null
     - character: "Dancer"
       performer: "Joan Dubois"
-      person_id: "pbp-joandubois"
+      person_id: "ibdbp-joandubois"
       billing: null
       start: null
       end: null
@@ -882,8 +882,8 @@ No pre-Broadway engagement recorded.
 | Dancer | Payne Converse |
 | Dancer | Rebecca Lee |
 | Dancer | Ruth Lowe |
-| Dancer | Gregor Taksa |
 | Dancer | Joan Dubois |
+| Dancer | Gregor Taksa |
 | Dancer | Miriam Kornfield |
 | Dancer | Peggy Ann Nilsson |
 | Dancer | Saul Bolasni |

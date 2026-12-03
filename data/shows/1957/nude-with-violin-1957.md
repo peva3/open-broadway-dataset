@@ -249,6 +249,15 @@ people:
     - role: "Press Assistant"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Associate"
+      name: "George Hamlin"
+      person_id: "38860"
+    - role: "Production Assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Assistant to Oliver Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,11 +441,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Dutra |
+| Assistant to Oliver Smith | Robert O'Hearn |
 | Company Manager for Lance Hamilton and Charles Russell | Richard Skinner |
 | General Manager for Lance Hamilton and Charles Russell | C Edwin Knill |
 | Press Assistant | Mae Lyons |
 | Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
+| Production Assistant | Edward H Davis |
+| Production Associate | George Hamlin |
 | Production Stage Manager | Keene Curtis |
 | assistant stage manager | John Dutra |
 | assistant to oliver smith | Robert O'Hearn |

@@ -141,12 +141,20 @@ people:
       role: "Staging"
       name: "Bela Blau"
       person_id: "9015"
+    - department: "direction"
+      role: "Director"
+      name: "Bela Blau"
+      person_id: "9015"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
     - department: "design"
       role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Albert R Johnson"
       person_id: "2202"
   producers:
@@ -278,6 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bela Blau |
 | Staging | Bela Blau |
 | director (staging) | Bela Blau |
 
@@ -286,6 +295,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
@@ -340,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mad-hopes-11689): opening-night credits, orchestra and understudies.

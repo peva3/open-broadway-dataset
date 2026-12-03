@@ -220,6 +220,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcel"
+      performer: "Marcelo Gamboa"
+      person_id: "72137"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Madame Dubonnet"
       performer: "Barbara Andres"
@@ -274,8 +281,20 @@ people:
       role: "Musical Director"
       name: "Jerry Goldberg"
       person_id: "54933"
+    - department: "music"
+      role: "Composer"
+      name: "Sandy Wilson"
+      person_id: "98564"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sandy Wilson"
+      person_id: "98564"
     - department: "writing"
       role: "bookwriter"
+      name: "Sandy Wilson"
+      person_id: "98564"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sandy Wilson"
       person_id: "98564"
     - department: "direction"
@@ -326,6 +345,26 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Brownfoot"
+      person_id: "pbp-andrewbrownfoot"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Margaret Brownfoot"
+      person_id: "72320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andrew Brownfoot"
+      person_id: "pbp-andrewbrownfoot"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Margaret Brownfoot"
+      person_id: "72320"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
       name: "Robert Saxon"
@@ -370,6 +409,12 @@ people:
     - role: "Production Stage Manager"
       name: "Paul Phillips"
       person_id: "87907"
+    - role: "Production Assistant"
+      name: "Ronald Snyder"
+      person_id: "95812"
+    - role: "Costume Supervisor"
+      name: "Stanley Simmons"
+      person_id: "100957"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -530,6 +575,7 @@ No pre-Broadway engagement recorded.
 | Maisie | Mimi B Wallace |
 | Maisie | Sandy Duncan |
 | Marcel | Marcel Gamboa |
+| Marcel | Marcelo Gamboa |
 | Marcel; Pepe | Marcel Gamboa |
 | Monica | Carol Culver |
 | Nancy | Lesley Secombe |
@@ -566,6 +612,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sandy Wilson |
+| Lyricist | Sandy Wilson |
 | Musical Director | Jerry Goldberg |
 | musical director | Jerry Goldberg |
 
@@ -583,8 +631,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Andrew Brownfoot, Margaret Brownfoot |
+| Costume Designer | Andrew Brownfoot, Margaret Brownfoot |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Andrew Brownfoot, Margaret Brownfoot |
+| Scenic Designer | Andrew Brownfoot, Margaret Brownfoot |
 | costume designer | Margaret Brownfoot |
 | lighting designer | Tharon Musser |
 | settings/costumes | Margaret Brownfoot |
@@ -601,7 +652,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Stanley Simmons |
 | Press Representative | Saul Richman, Sy Sandler |
+| Production Assistant | Ronald Snyder |
 | Production Stage Manager | Paul Phillips, Phil Friedman |
 | Stage Manager | Larry Ziegler |
 | press representative | Sy Sandler |
@@ -666,5 +719,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boy Friend (musical)](https://en.wikipedia.org/wiki/The_Boy_Friend_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-boy-friend-ambassador-theatre-vault-0000001008): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-boy-friend-3523): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

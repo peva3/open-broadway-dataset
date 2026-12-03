@@ -628,6 +628,174 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Pat Denning"
+      performer: "Brandt Edwards"
+      person_id: "12680"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Linda Sabatelli"
+      person_id: "67819"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Debra Pigliavento"
+      person_id: "22744"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Lawlor"
+      performer: "Rob Draper"
+      person_id: "93593"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Jon Engstrom"
+      person_id: "59029"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Ida Gilliams"
+      person_id: "48016"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Jeri Kansas"
+      person_id: "54768"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Christopher Lucas"
+      person_id: "ibdbp-christopherlucas"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Lizzie Moran"
+      person_id: "ibdbp-lizziemoran"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Nikki Sahagen"
+      person_id: "84851"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Lee"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Gail Benedict"
+      person_id: "37504"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie Jones, Dorothy Brock"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Marsh"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Billye Kersey"
+      person_id: "ibdbp-billyekersey"
+      covers: null
+      start: null
+      end: null
+    - character: "Oscar"
+      performer: "Bernie Leighton"
+      person_id: "ibdbp-bernieleighton"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Brock, Maggie Jones"
+      performer: "Connie Day"
+      person_id: "19441"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Lawlor, Ensemble"
+      performer: "Dennis Angulo"
+      person_id: "ibdbp-dennisangulo"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Rick Conant"
+      person_id: "ibdbp-rickconant"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Marsh"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer, Ensemble, Phyllis, Lorraine"
+      performer: "Debra Ann Draper"
+      person_id: "ibdbp-debraanndraper"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie Jones"
+      performer: "Beth Leavel"
+      person_id: "10312"
+      covers: null
+      start: null
+      end: null
+    - character: "Phyllis, Lorraine, Ensemble"
+      performer: "Margeux Moran"
+      person_id: "ibdbp-margeuxmoran"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Brenda Pipik"
+      person_id: "ibdbp-brendapipik"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Brock"
+      performer: "Karen Sorensen"
+      person_id: "ibdbp-karensorensen"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Susanne Leslie Sullivan"
+      person_id: "ibdbp-susannelesliesullivan"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Vickie Taylor"
+      person_id: "ibdbp-vickietaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Dillon, Pat Denning"
+      performer: "Michael Vita"
+      person_id: "79264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -671,6 +839,22 @@ people:
       role: "Vocal Arrangements"
       name: "John Lesko"
       person_id: "57977"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Warren"
+      person_id: "44499"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Bradford Ropes"
@@ -735,6 +919,30 @@ people:
       role: "Hair Design"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -751,6 +959,9 @@ people:
     - role: "Original Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Assistant to the Producer"
+      name: "Jon Maas"
+      person_id: "59045"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -812,6 +1023,24 @@ people:
     - role: "Dance Captain"
       name: "Debra Pigliavento"
       person_id: "22744"
+    - role: "General Manager"
+      name: "Helen L Nickerson"
+      person_id: "45340"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+    - role: "General Press Representative"
+      name: "Josh Ellis"
+      person_id: "60298"
+    - role: "Assistant to Gower Champion"
+      name: "Larry Carpenter"
+      person_id: "64662"
+    - role: "Press Assistant"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Production Carpenter"
+      name: "Theodore Van Bemmel"
+      person_id: "ibdbp-theodorevanbemmel"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -2154,18 +2383,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Abner Dillon, Pat Denning | Michael Vita | Understudy/Swing |
 | Abner Dillon; Pat Denning | Stan Page | Understudy/Swing |
 | Andy Lee | Don Percassi | Understudy/Swing |
+| Andy Lee | Ron Schwinn | Understudy/Swing |
+| Annie | Jeri Kansas | Understudy/Swing |
 | Annie | Karen Tamburrelli | Understudy/Swing |
+| Annie | Linda Sabatelli | Understudy/Swing |
+| Annie | Billye Kersey | Understudy/Swing |
 | Bert Barry; Mac | Bill Nabel | Understudy/Swing |
 | Billy Lawlor | Joel Blum | Understudy/Swing |
+| Billy Lawlor | Rob Draper | Understudy/Swing |
+| Billy Lawlor, Ensemble | Dennis Angulo | Understudy/Swing |
+| Dorothy Brock | Karen Sorensen | Understudy/Swing |
+| Dorothy Brock, Maggie Jones | Connie Day | Understudy/Swing |
 | Dorothy Brock; Maggie Jones | Leila Martin | Understudy/Swing |
+| Ensemble | Ida Gilliams | Understudy/Swing |
+| Ensemble | Jon Engstrom | Understudy/Swing |
 | Ensemble | Lorraine Person | Understudy/Swing |
 | Ensemble | Rick Pessagno | Understudy/Swing |
+| Ensemble | Brenda Pipik | Understudy/Swing |
+| Ensemble | Christopher Lucas | Understudy/Swing |
+| Ensemble | Lizzie Moran | Understudy/Swing |
+| Ensemble | Rick Conant | Understudy/Swing |
+| Ensemble | Susanne Leslie Sullivan | Understudy/Swing |
+| Julian Marsh | Steve Elmore | Understudy/Swing |
 | Julian Marsh | James Congdon | Understudy/Swing |
+| Julian Marsh | Michael Dantuono | Understudy/Swing |
+| Maggie Jones | Beth Leavel | Understudy/Swing |
+| Maggie Jones, Dorothy Brock | Sheila Smith | Understudy/Swing |
 | Oscar | Donald Johnston | Understudy/Swing |
+| Oscar | Bernie Leighton | Understudy/Swing |
+| Pat Denning | Brandt Edwards | Understudy/Swing |
+| Peggy Sawyer | Gail Benedict | Understudy/Swing |
 | Peggy Sawyer | Mary Cadorette | Understudy/Swing |
 | Peggy Sawyer | Nancy Sinclair | Understudy/Swing |
+| Peggy Sawyer | Nikki Sahagen | Understudy/Swing |
+| Peggy Sawyer | Vickie Taylor | Understudy/Swing |
+| Peggy Sawyer, Ensemble, Phyllis, Lorraine | Debra Ann Draper | Understudy/Swing |
+| Phyllis, Lorraine, Ensemble | Margeux Moran | Understudy/Swing |
+| Understudy/Swing | Debra Pigliavento | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2191,9 +2448,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Donald Johnston |
+| Composer | Harry Warren |
+| Lyricist | Al Dubin |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | John Lesko |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | John Lesko |
+| Vocal arrangements by | John Lesko |
 | assistant conductor | Donald Johnston |
 | composer | Harry Warren |
 | lyricist | Al Dubin |
@@ -2213,11 +2474,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Martin Pakledinaz |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -2228,6 +2495,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Jon Maas |
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
 | Producer | David Merrick |
 | assistant to the producer | Jon Maas |
@@ -2240,11 +2508,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Interart |
 | Assistant Stage Manager | Barry Kearsley, Jane E Neufeld |
+| Assistant to Gower Champion | Larry Carpenter |
 | Casting | Feuer &amp; Ritzer |
 | Company Manager | Louise M Bayer |
 | Dance Captain | Debra Pigliavento |
-| General Press Representative | Fred Nathan, Joshua Ellis, Louise Weiner Ment, Milly Schoenbaum |
-| Production Stage Manager | Steven Zweigbaum |
+| General Manager | Helen L Nickerson |
+| General Press Representative | Fred Nathan, Josh Ellis, Joshua Ellis, Louise Weiner Ment, Milly Schoenbaum |
+| Press Assistant | Cindy Valk |
+| Production Carpenter | Theodore Van Bemmel |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Neufeld |
@@ -2340,6 +2612,7 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [42nd Street (musical)](https://en.wikipedia.org/wiki/42nd_Street_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/42nd-street-3963): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

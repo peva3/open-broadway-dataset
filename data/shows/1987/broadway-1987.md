@@ -337,9 +337,6 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
-    - role: "Press Representative"
-      name: "Susan Bloch & Company"
-      person_id: "ibdbp-susanblochcompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,7 +576,7 @@ No music credits recorded.
 | Advertising | The Golden Group |
 | Casting | Pat McCorkle |
 | General Manager | GRQ Productions, Ltd. |
-| Press Representative | Frank Goodman, Susan Bloch & Company |
+| Press Representative | Frank Goodman |
 | Stage Manager | Michael R Prevulsky, Richard Costabile |
 | advertising | The Golden Group |
 | casting | Pat McCorkle |

@@ -385,6 +385,9 @@ people:
     - role: "Production Stage Manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Assistant to Mr. Allen"
+      name: "Stephanie Sills"
+      person_id: "101173"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,6 +567,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs |
+| Assistant to Mr. Allen | Stephanie Sills |
 | Casting | Terry Fay |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Martin Beck Theatre General Manager | Louis A Lotito |

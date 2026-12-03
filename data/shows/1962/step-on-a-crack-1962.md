@@ -164,10 +164,6 @@ people:
       role: "Incidental Music"
       name: "Bobby Scott"
       person_id: "12333"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Bobby Scott"
-      person_id: "12333"
     - department: "writing"
       role: "playwright"
       name: "Bernard Evslin"
@@ -245,6 +241,15 @@ people:
       name: "Frank Gero"
       person_id: "35480"
     - role: "General Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Company Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "Assistant Stage Manager"
+      name: "Dan Ferrone"
+      person_id: "pbp-danferrone"
+    - role: "Publicity Representative"
       name: "Phillip Bloom"
       person_id: "89896"
   orchestra: []
@@ -367,7 +372,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bobby Scott |
-| Incidental music by | Bobby Scott |
 | composer (incidental music) | Bobby Scott |
 
 ## Direction and Choreography
@@ -403,8 +407,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dan Ferrone |
+| Company Manager | Robert Kamlot |
 | General Press Representative | Phillip Bloom |
 | Production Stage Manager | Frank Hamilton |
+| Publicity Representative | Phillip Bloom |
 | Stage Manager | Frank Gero |
 | stage manager | Frank Gero |
 

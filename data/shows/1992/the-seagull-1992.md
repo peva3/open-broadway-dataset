@@ -277,10 +277,6 @@ people:
       role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Peter Kater"
-      person_id: "89264"
     - department: "writing"
       role: "Writer"
       name: "Anton Chekhov"
@@ -361,6 +357,18 @@ people:
       role: "Hair Designer"
       name: "Robert Fama"
       person_id: "94086"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan Chute"
+      person_id: "102059"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -613,7 +621,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Kater |
-| Incidental music by | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
@@ -627,6 +634,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Veronica Worts |
+| Assistant Lighting Design by | Susan Chute |
+| Assistant Scenic Design by | Vicki Davis |
 | Costume Design | Laura Crow |
 | Costume Designer | Laura Crow |
 | Hair Design | Robert Fama |

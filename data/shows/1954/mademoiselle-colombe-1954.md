@@ -243,12 +243,18 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Associate"
+      name: "Shirley Bernstein"
+      person_id: "99889"
     - role: "Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
     - role: "Press Representative"
       name: "Harvey Sabinson"
       person_id: "ibdbp-harveysabinson"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,8 +404,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Edward Julien, Joanne Taylor, John Crawford |
+| Assistant to Mr. Aronson | Lisa Jalowetz |
 | General Manager | Max Allentuck |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Robert Ganshaw |
+| Production Associate | Shirley Bernstein |
 | Production Stage Manager | James Gelb, James S Gelb |
 | assistant stage manager | Joanne Taylor |
 | assistant to mr. aronson | Lisa Jalowetz |

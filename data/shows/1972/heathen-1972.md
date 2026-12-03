@@ -373,6 +373,10 @@ people:
       role: "Associate Choreographer"
       name: "Dan Siretta"
       person_id: "20749"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Dan Siretta"
+      person_id: "20749"
     - department: "design"
       role: "costume designer"
       name: "Bruce Harrow"
@@ -437,6 +441,10 @@ people:
       role: "Hair Designer"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Hugh Sherrer"
+      person_id: "47731"
   producers:
     - role: "producer"
       name: "Leonard J Goldberg"
@@ -661,6 +669,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Dan Siretta |
 | Associate Choreographer | Dan Siretta |
 | Choreographer | Sammy Bayes |
 | Director | Lucia Victor |
@@ -673,6 +682,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Hugh Sherrer |
+| Associate Costume Design by | Hugh Sherrer |
 | Costume Design | Bruce Harrow |
 | Costume Designer | Bruce Harrow |
 | Hair Design | Ted Azar |

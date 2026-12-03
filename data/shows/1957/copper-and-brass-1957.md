@@ -605,7 +605,7 @@ people:
       name: "Maurice Levine"
       person_id: "77183"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
@@ -883,9 +883,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | David Baker |
 | Lyricist | David Craig |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Maurice Levine |
 | Orchestrations | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements | Maurice Levine |
 | Vocal arrangements by | Maurice Levine |
 | lyricist | David Craig |

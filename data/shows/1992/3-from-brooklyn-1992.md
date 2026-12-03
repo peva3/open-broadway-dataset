@@ -222,9 +222,6 @@ people:
     - role: "General Manager"
       name: "Michael Frazier Productions, Inc."
       person_id: "ibdbp-michaelfrazierproductionsinc"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -410,7 +407,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Company Manager | Peter Bogyo |
 | General Manager | Michael Frazier, Michael Frazier Productions, Inc. |
 | General Press Representative | Judy Jacksina |

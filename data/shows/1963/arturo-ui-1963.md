@@ -520,10 +520,6 @@ people:
       role: "Incidental music by"
       name: "Jule Styne"
       person_id: "60836"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Ray Ellis"
-      person_id: "91509"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -573,9 +569,6 @@ people:
     - role: "Associate Producer"
       name: "Neil C Hartley"
       person_id: "84107"
-    - role: "Associate Producer"
-      name: "Neil Hartley"
-      person_id: "84128"
   crew:
     - role: "company manager"
       name: "A Gino Giglio"
@@ -634,6 +627,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jim Stark"
       person_id: "55563"
+    - role: "Assistant to Mr. Schlissel"
+      name: "David Payne"
+      person_id: "22129"
     - role: "General Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -894,7 +890,6 @@ No guest appearances recorded.
 | Conductor | James Leon |
 | Incidental Music | Jule Styne |
 | Incidental music by | Jule Styne |
-| Music orchestrated by | Ray Ellis |
 | Orchestrator | Ray Ellis |
 | composer (incidental music) | Jule Styne |
 | conductor | James Leon |
@@ -920,7 +915,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Neil C Hartley, Neil Hartley |
+| Associate Producer | Neil C Hartley |
 | Producer | David Merrick |
 | associate producer | Neil Hartley |
 | producer | David Merrick |
@@ -930,6 +925,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Antony Ponzini, James Stark, Jim Stark |
+| Assistant to Mr. Schlissel | David Payne |
 | Company Manager | A Gino Giglio, Gino Giglio |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

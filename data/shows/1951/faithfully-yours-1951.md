@@ -224,6 +224,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Harry Anderson"
       person_id: "43719"
+    - role: "Assistant to Mr. Whorf"
+      name: "Sally Ann Bianchi"
+      person_id: "97879"
     - role: "Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
@@ -379,6 +382,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Harry Anderson |
 | Assistant to Mr. Morrison | Richard Burns |
+| Assistant to Mr. Whorf | Sally Ann Bianchi |
 | Company Manager | Clarence Taylor |
 | General Manager | Paul Vroom |
 | Press Representative | Anne Sloper, Harvey Sabinson, Karl Bernstein |

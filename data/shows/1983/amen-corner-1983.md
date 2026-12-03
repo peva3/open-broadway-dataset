@@ -337,11 +337,11 @@ people:
       name: "Peter Udell"
       person_id: "89451"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Garry Sherman"
       person_id: "37658"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dunn Pearson"
       person_id: "pbp-dunnpearson"
     - department: "music"
@@ -448,6 +448,10 @@ people:
       role: "Sound Designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "associate producer"
       name: "Philip Rose"
@@ -531,12 +535,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Music Contractor"
+      name: "Sharp Music, Inc."
+      person_id: "pbp-sharpmusicinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -703,8 +704,8 @@ No guest appearances recorded.
 | Composer | Garry Sherman |
 | Lyricist | Peter Udell |
 | Music Orchestrations | Dunn Pearson, Garry Sherman |
-| Music orchestrated by | Dunn Pearson, Garry Sherman |
 | Musical Director | Margaret Harris |
+| Orchestrator | Dunn Pearson, Garry Sherman |
 | Vocal Arrangements | Garry Sherman |
 | Vocal arrangements by | Garry Sherman |
 | assistant musical director | Joseph Joubert |
@@ -728,6 +729,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Felix E Cochren |
 | Costume Designer | Felix E Cochren |
 | Hair Design | Breelun Daniels |
@@ -758,12 +760,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Lynda Watson |
 | Company Manager | Helen V Meier |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Music Contractor | Sharp Music, Inc. |
 | Production Manager | Mortimer V Halpern |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Dwight R. B. Cook, Sherry Lambert |

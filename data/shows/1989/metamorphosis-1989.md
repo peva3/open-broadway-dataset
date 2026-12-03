@@ -254,6 +254,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Voice Coach"
+      name: "Robert Neff Williams"
+      person_id: "pbp-robertneffwilliams"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,6 +562,7 @@ No guest appearances recorded.
 | Sound Consultant | Peter Fitzgerald |
 | Stage Manager | Brian Meister |
 | Vocal Coach | Robert Neff Williams |
+| Voice Coach | Robert Neff Williams |
 | advertising | Inc. Serino Coyne |
 | associate press representative | David Roggensack |
 | casting | Pat McCorkle |

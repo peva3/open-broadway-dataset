@@ -207,6 +207,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robert Fletcher"
       person_id: "94108"
+    - role: "Assistant to Mr. Marre"
+      name: "Michael Wager"
+      person_id: "79270"
     - role: "Press Representative"
       name: "Philip Bloom"
       person_id: "ibdbp-philipbloom"
@@ -390,6 +393,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Fletcher |
+| Assistant to Mr. Marre | Michael Wager |
 | Company Manager | Gilman Haskell |
 | General Manager | Max Allentuck |
 | Press Representative | Philip Bloom, Phillip Bloom |

@@ -152,6 +152,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Susy Hendrix"
+      performer: "Claudette Nevins"
+      person_id: "18820"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -211,6 +217,30 @@ people:
       role: "Make-Up Design"
       name: "Dick Smith"
       person_id: "23525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Liftin"
+      person_id: "94422"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -279,6 +309,18 @@ people:
     - role: "Press Representative"
       name: "Michael Bruno"
       person_id: "78497"
+    - role: "Assistant to General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Assistant"
+      name: "Michael Bruno"
+      person_id: "78497"
+    - role: "Assistant to Mr. Jenkins"
+      name: "Beeb Salzer"
+      person_id: "9009"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -416,6 +458,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Harry Roat, Jr. | James Tolkan | Understudy/Swing |
 | Harry Roat, Jr.; Sgt. Carlino | Richard Kuss | Understudy/Swing |
 | Mike Talman; Sam Hendrix | William Jordan | Understudy/Swing |
+| Susy Hendrix | Claudette Nevins | Understudy/Swing |
 | Susy Hendrix | Dixie Marquis | Understudy/Swing |
 
 ## Cast Replacements
@@ -445,11 +488,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Make-Up Design | Dick Smith |
+| Make-up Designer | Dick Smith |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | Sound Design | Robert Liftin |
+| Sound Designer | Robert Liftin |
 | Wig Design | Dick Smith |
+| Wig Designer | Dick Smith |
 | costume designer | Ruth Morley |
 | lighting designer | George Jenkins |
 | sound designer | Robert Liftin |
@@ -468,10 +517,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to General Managers | Nancy Simmons |
+| Assistant to Mr. Jenkins | Beeb Salzer |
 | Business Manager | Harold Kusell |
 | Casting | Alixe Gordon |
 | General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Press Assistant | Michael Bruno |
 | Press Representative | Michael Bruno |
 | Production Supervisor | Porter Van Zandt |
 | Stage Manager | Ellen Wittman |
@@ -540,4 +592,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wait Until Dark](https://en.wikipedia.org/wiki/Wait_Until_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wait-until-dark-ethel-barrymore-theatre-vault-0000004361): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wait-until-dark-3128): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

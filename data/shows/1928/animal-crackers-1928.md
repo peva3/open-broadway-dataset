@@ -520,6 +520,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Grace Carpenter"
+      performer: "Beatrice Perkins"
+      person_id: "ibdbp-beatriceperkins"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -552,10 +559,6 @@ people:
       role: "Lyricist"
       name: "Harry Ruby"
       person_id: "44357"
-    - department: "music"
-      role: "Musical Director"
-      name: "Gus Salzer"
-      person_id: "42211"
     - department: "writing"
       role: "bookwriter"
       name: "Morrie Ryskind"
@@ -584,10 +587,6 @@ people:
       role: "Musical Staging"
       name: "Russell Markert"
       person_id: "96977"
-    - department: "direction"
-      role: "Director"
-      name: "Oscar Eagle"
-      person_id: "86217"
     - department: "design"
       role: "costume designer"
       name: "Mabel E Johnston"
@@ -609,17 +608,13 @@ people:
       name: "Mabel E Johnston"
       person_id: "70978"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Settings Designed by"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Costume Designer"
       name: "Mabel E Johnston"
       person_id: "70978"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Eaves Costume Company"
-      person_id: "26502"
   producers:
     - role: "producer"
       name: "Sam H Harris"
@@ -627,7 +622,16 @@ people:
     - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "David M. Cauffman"
+      person_id: "ibdbp-davidmcauffman"
+    - role: "Stage Manager"
+      name: "Frank L. Hall"
+      person_id: "ibdbp-franklhall"
+    - role: "Assistant Stage Manager"
+      name: "Harry DeWitt"
+      person_id: "43900"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -670,7 +674,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -782,6 +785,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | John Elliott |
 | Ensemble | Serrita Lorraine |
 | Grace Carpenter | Bobbie Perkins |
+| Grace Carpenter | Beatrice Perkins |
 | Hives | Robert Greig |
 | Jamison | Zeppo Marx |
 | John Parker | Milton Watson |
@@ -813,7 +817,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Bert Kalmar, Harry Ruby |
 | Lyricist | Bert Kalmar, Harry Ruby |
-| Musical Director | Gus Salzer, Gustave Salzer |
+| Musical Director | Gustave Salzer |
 | lyricist | Harry Ruby |
 | musical director | Gus Salzer |
 
@@ -821,7 +825,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Oscar Eagle |
 | Musical Staging | Russell Markert |
 | Staging | Oscar Eagle |
 | choreographer (musical staging) | Russell Markert |
@@ -832,9 +835,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company, Mabel E Johnston |
-| Costume Designer | Eaves Costume Company, Mabel E Johnston |
+| Costume Designer | Mabel E Johnston |
 | Scenic Design | Raymond Sovey |
-| Scenic Designer | Raymond Sovey |
+| Settings Designed by | Raymond Sovey |
 | costume designer | Mabel E Johnston |
 | scenic designer | Raymond Sovey |
 
@@ -847,7 +850,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Harry DeWitt |
+| Company Manager | David M. Cauffman |
+| Stage Manager | Frank L. Hall |
 
 ## Orchestra
 
@@ -882,7 +889,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

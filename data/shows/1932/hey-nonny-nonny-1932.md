@@ -422,7 +422,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Ludwig \"Permanent Passion\""
+    - character: "Dr. Ludwig (\"Permanent Passion\")"
       performer: "Ernest Sharpe"
       person_id: "31580"
       billing: null
@@ -578,19 +578,19 @@ people:
       name: "Mme. Berthe"
       person_id: "pbp-mmeberthe"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Co-Scenic Design by"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
-      role: "Scenic Designer"
+      role: "Co-Scenic Design by"
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Costume Designer"
+      role: "Co-Costume Design by"
       name: "Helene Pons"
       person_id: "45824"
     - department: "design"
-      role: "Costume Designer"
+      role: "Co-Costume Design by"
       name: "Mme. Berthe"
       person_id: "pbp-mmeberthe"
   producers:
@@ -736,7 +736,7 @@ No pre-Broadway engagement recorded.
 | "This Is Different, Dear" Performer | Mitzi Garner |
 | "Three Little Columnists" Performer | Erik Rhodes |
 | Candy Butcher | Ralph Sanford |
-| Dr. Ludwig "Permanent Passion" | Ernest Sharpe |
+| Dr. Ludwig ("Permanent Passion") | Ernest Sharpe |
 | First Director | Jerry Norris |
 | Louisa | Ann Seymour |
 | Minsky's Maiden | Deniston Wilson |
@@ -786,10 +786,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Costume Design by | Helene Pons, Mme. Berthe |
+| Co-Scenic Design by | Jo Mielziner, Raymond Sovey |
 | Costume Design | Helene Pons, Mme. Berthe |
-| Costume Designer | Helene Pons, Mme. Berthe |
 | Scenic Design | Jo Mielziner, Raymond Sovey |
-| Scenic Designer | Jo Mielziner, Raymond Sovey |
 | costume designer (co-costume designer) | Helene Pons |
 | scenic designer (co-scenic designer) | Raymond Sovey |
 

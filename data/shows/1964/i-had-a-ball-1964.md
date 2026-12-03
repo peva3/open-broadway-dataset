@@ -492,6 +492,10 @@ people:
       role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Rene Wiegert"
+      person_id: "92169"
     - department: "writing"
       role: "bookwriter"
       name: "Jerome Chodorov"
@@ -522,6 +526,10 @@ people:
       person_id: "86080"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Tom Panko"
       person_id: "105550"
     - department: "design"
@@ -899,6 +907,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Rene Wiegert |
 | Composer | Jack Lawrence, Stan Freeman |
 | Lyricist | Jack Lawrence, Stan Freeman |
 | Music Orchestrations | Philip J Lang |
@@ -915,6 +924,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Tom Panko |
 | Assistant Choreographer | Tom Panko |
 | Choreographer | Onna White |
 | Director | Lloyd Richards |

@@ -238,6 +238,21 @@ people:
     - role: "Press Representative"
       name: "Howard Haines"
       person_id: "47424"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Agent"
+      name: "Howard Haines"
+      person_id: "47424"
+    - role: "Advertising Representative"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "Advertising Representative"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,8 +441,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Jeff Ash, The Blaine Thompson Company |
 | General Manager | Robert Kamlot |
-| Press Representative | Howard Haines, John Springer |
+| Press Agent | Howard Haines |
+| Press Representative | Howard Haines, John Springer, John Springer Associates |
+| Production Stage Manager | Martin Gold |
 | Stage Manager | Martin Gold |
 | general manager | Robert Kamlot |
 | press representative | John Springer |

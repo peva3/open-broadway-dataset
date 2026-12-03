@@ -479,17 +479,13 @@ people:
       name: "Charles Hart"
       person_id: "16450"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Nick Archer"
-      person_id: "84638"
     - department: "writing"
       role: "bookwriter (adaptation)"
       name: "Andrew Lloyd+Webber"
@@ -532,6 +528,10 @@ people:
       person_id: "4754"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Richard Stafford"
+      person_id: "93167"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Richard Stafford"
       person_id: "93167"
     - department: "design"
@@ -615,6 +615,14 @@ people:
       name: "Kim Davis"
       person_id: "63790"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Maria Björnson"
+      person_id: "pbp-mariabjornson"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maria Björnson"
+      person_id: "pbp-mariabjornson"
+    - department: "design"
       role: "Lighting Designer"
       name: "Andrew Bridge"
       person_id: "4655"
@@ -623,9 +631,33 @@ people:
       name: "Martin Levan"
       person_id: "75302"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Miller"
       person_id: "pbp-michaelmiller"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "James M. Bay"
+      person_id: "pbp-jamesmbay"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Graham Carmichael"
+      person_id: "41768"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Teresa Snider Stein"
+      person_id: "103454"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kim Davis"
+      person_id: "63790"
   producers:
     - role: "producer"
       name: "Ltd. Really Useful Theatre Company"
@@ -706,12 +738,6 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
@@ -1469,12 +1495,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Nicholas Archer, Nick Archer |
+| Associate Conductor | Nicholas Archer |
 | Composer | Andrew Lloyd+Webber |
 | Lyricist | Charles Hart, Don Black |
 | Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | Paul Bogaev |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | lyricist | Charles Hart |
 | musical director | Paul Bogaev |
 | orchestrator | Andrew Lloyd+Webber |
@@ -1483,6 +1509,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Richard Stafford |
 | Assistant Choreographer | Richard Stafford |
 | Assistant Director | Andrew MacBean |
 | Choreographer | Gillian Lynne |
@@ -1497,15 +1524,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Teresa Snider Stein |
+| Assistant Costume Design by | Teresa Snider Stein |
 | Assistant Lighting Design | Kim Davis |
+| Assistant Lighting Design by | Kim Davis |
 | Associate Costume Design | Richard Schurkamp |
+| Associate Costume Design by | Richard Schurkamp |
 | Associate Lighting Design | Ted Mather |
-| Associate Scenic Design | Michael Miller, R Michael Miller |
+| Associate Lighting Design by | Ted Mather |
+| Associate Scenic Design | R Michael Miller |
+| Associate Scenic Design by | Michael Miller |
 | Associate Sound Design | Graham Carmichael, James M. Bay |
+| Associate Sound Design by | Graham Carmichael, James M. Bay |
 | Costume Design | Maria Björnson |
+| Costume Designer | Maria Björnson |
 | Lighting Design | Andrew Bridge |
 | Lighting Designer | Andrew Bridge |
 | Scenic Design | Maria Björnson |
+| Scenic Designer | Maria Björnson |
 | Sound Design | Martin Levan |
 | Sound Designer | Martin Levan |
 | assistant costume designer | Teresa Snider Stein |
@@ -1531,10 +1566,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Maximo Torres, Peter Wolf |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Mary Miller |
 | Dance Captain | Gregory Mitchell |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Music Contractor | Mel Rodnon Music Management, Inc. |
 | Press Representative | Merle Frimark |

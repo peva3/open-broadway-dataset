@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patrolman Sweeney"
+      performer: "Austin I. Rose"
+      person_id: "ibdbp-austinirose"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -144,6 +151,10 @@ people:
       role: "Writer"
       name: "Alford Von Ronkel"
       person_id: "2851"
+    - department: "writing"
+      role: "Writer"
+      name: "Alford Van Ronkel"
+      person_id: "ibdbp-alfordvanronkel"
     - department: "direction"
       role: "director (staging)"
       name: "Alford Von Ronkel"
@@ -156,6 +167,18 @@ people:
       role: "Staging"
       name: "Alford Von Ronkel"
       person_id: "2851"
+    - department: "direction"
+      role: "Director"
+      name: "Alford Van Ronkel"
+      person_id: "ibdbp-alfordvanronkel"
+    - department: "direction"
+      role: "Director"
+      name: "Anne Nichols"
+      person_id: "5889"
+    - department: "direction"
+      role: "Technical Director"
+      name: "A. Joseph Londin"
+      person_id: "ibdbp-ajosephlondin"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -168,7 +191,16 @@ people:
     - role: "Producer"
       name: "Anne Nichols"
       person_id: "5889"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Arthur B. Benson"
+      person_id: "ibdbp-arthurbbenson"
+    - role: "Stage Manager"
+      name: "Allen H Fagan"
+      person_id: "3768"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -212,7 +244,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -264,6 +295,7 @@ No pre-Broadway engagement recorded.
 | Mr. Jones | Pass Le Noir |
 | Murphy | Thomas Patrick Dillon |
 | Nurse | Millicent Manners |
+| Patrolman Sweeney | Austin I. Rose |
 | Pearl | Georgette Harvey |
 | Senator Dexter | Clyde Fillmore |
 | Sweeney | Allen H Fagan |
@@ -291,7 +323,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alford Van Ronkel, Anne Nichols |
 | Staging | Alford Von Ronkel, Anne Nichols |
+| Technical Director | A. Joseph Londin |
 | director (staging) | Alford Von Ronkel |
 
 ## Design
@@ -309,7 +343,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Arthur B. Benson |
+| Press Representative | Karl Bernstein |
+| Stage Manager | Allen H Fagan |
 
 ## Orchestra
 
@@ -340,7 +378,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -352,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pre-honeymoon-12122): opening-night credits, orchestra and understudies.

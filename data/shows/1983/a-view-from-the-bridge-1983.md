@@ -355,9 +355,6 @@ people:
     - role: "Company Manager"
       name: "Helen Meier"
       person_id: "45444"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,7 +599,7 @@ No music credits recorded.
 | Casting Consultant | McCorkle/Sturtevant |
 | Company Manager | Helen Meier, Helen V Meier |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
 | Production Stage Manager | James Harker |
 | Technical Supervisor | Jeremiah J Harris |

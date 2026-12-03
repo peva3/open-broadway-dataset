@@ -67,6 +67,18 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "General Manager"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Stage Manager"
+      name: "Ron Link"
+      person_id: "95644"
+    - role: "Assistant to Mr. Kean"
+      name: "Edmonstone F. Thompson, Jr."
+      person_id: "ibdbp-edmonstonefthompsonjr"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -194,7 +206,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Kornzweig |
+| Assistant to Mr. Kean | Edmonstone F. Thompson, Jr. |
+| General Manager | Norman Kean |
+| Press Representative | Ben Kornzweig, Reginald Denenholz |
+| Stage Manager | Ron Link |
 | press representative | Ben Kornzweig |
 
 ## Orchestra

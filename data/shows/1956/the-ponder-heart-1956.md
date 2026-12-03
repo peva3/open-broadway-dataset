@@ -417,6 +417,9 @@ people:
     - role: "Associate Press Representative"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "Master Carpenter"
       name: "Lawrence Bland"
       person_id: "65252"
@@ -693,6 +696,7 @@ No music credits recorded.
 | Company Manager | Leonard Field |
 | Master Carpenter | Lawrence Bland |
 | Press Representative | William Fields |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | Philip Mathias |
 | Stage Manager | Tony Kraber |
 | assistant stage manager | James Karr |

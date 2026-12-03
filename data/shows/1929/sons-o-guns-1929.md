@@ -901,9 +901,6 @@ people:
     - role: "Producer"
       name: "Connolly &amp; Swanstrom"
       person_id: "pbp-connollyampswanstrom"
-    - role: "Producer"
-      name: "Connolly  Swanstrom"
-      person_id: "19482"
   crew: []
   orchestra: []
   replacements: []
@@ -1158,7 +1155,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Connolly  Swanstrom, Connolly &amp; Swanstrom |
+| Producer | Connolly &amp; Swanstrom |
 | producer | Connolly  Swanstrom |
 
 ## Stage Crew

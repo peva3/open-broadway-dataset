@@ -212,7 +212,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Rosa Delle Rose"
+      performer: "Jane Gregory"
+      person_id: "pbp-janegregory"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Hunter"
+      performer: "Christopher Pennock"
+      person_id: "18133"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,6 +268,10 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David R. \"Tex\" Ballou"
+      person_id: "pbp-davidrtexballou"
     - department: "design"
       role: "Costume Designer"
       name: "Frank Thompson"
@@ -341,10 +357,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -429,7 +443,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jack Hunter | Christopher Pennock | Understudy/Swing |
+| Rosa Delle Rose | Jane Gregory | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -459,6 +476,7 @@ No music credits recorded.
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | David R. "Tex" Ballou |
+| Scenic Designer | David R. "Tex" Ballou |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -513,13 +531,12 @@ A Sicilian seamstress mourning her husband's death finds love again with a passi
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -500,10 +500,6 @@ people:
       role: "Orchestrator"
       name: "Raymond Jaimes"
       person_id: "91733"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Don Plumby"
-      person_id: "24070"
     - department: "writing"
       role: "bookwriter"
       name: "Abram S Ginnes"
@@ -524,6 +520,10 @@ people:
       role: "Book Writer"
       name: "Abram S Ginnes"
       person_id: "631"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Ronny Graham"
+      person_id: "95883"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -545,7 +545,7 @@ people:
       name: "Onna White"
       person_id: "86080"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Eugene Louis"
       person_id: "32388"
     - department: "design"
@@ -625,6 +625,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Ford"
       person_id: "90518"
+    - role: "Music Copyist Supervisor"
+      name: "Wedo Marasco"
+      person_id: "ibdbp-wedomarasco"
+    - role: "Production Associate"
+      name: "Buff Cobb"
+      person_id: "ibdbp-buffcobb"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -788,7 +794,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Don Plumby |
 | Composer | Jay Livingston, Ray Evans |
 | Lyricist | Jay Livingston, Ray Evans |
 | Musical Director | Jay Blackton |
@@ -803,7 +808,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Eugene Louis |
+| Assistant Choreographed by | Eugene Louis |
 | Choreographer | Onna White |
 | Director | Stanley Prager |
 | Vocal Director | Jerry Packer |
@@ -838,7 +843,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | John Ford |
 | Company Manager | Herb Cherin |
 | General Manager | Paul Vroom |
+| Music Copyist Supervisor | Wedo Marasco |
 | Press Representative | Chester Fox, David Lipsky |
+| Production Associate | Buff Cobb |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Ralph Linn |
 | press | Chester Pox |

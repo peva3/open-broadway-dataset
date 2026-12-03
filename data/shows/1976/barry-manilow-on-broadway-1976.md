@@ -95,7 +95,7 @@ people:
       name: "Norman Harris"
       person_id: "pbp-normanharris"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gerald Alters"
       person_id: "39846"
     - department: "music"
@@ -186,9 +186,6 @@ people:
     - role: "Advertising"
       name: "Tract Advertising"
       person_id: "106059"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,7 +296,7 @@ No guest appearances recorded.
 | Additional Orchestrations | Arif Mardin, Barry Manilow, Dick Berkhe, Joe Renzetti, Norman Harris |
 | Additional Orchestrations by | Arif Mardin, Barry Manilow, Dick Berkhe, Joe Renzetti, Norman Harris |
 | Music Orchestrations | Gerald Alters |
-| Music orchestrated by | Gerald Alters |
+| Orchestrator | Gerald Alters |
 | orchestrator | Gerald Alters |
 | orchestrator (additional orchestrations) | Joe Renzetti |
 
@@ -331,7 +328,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Tract Advertising |
 | Company Manager | David Lawlor |
-| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Press Representative | Joshua Ellis |
 | Production Coordinator | Rick Gross |
 | advertising | Tract Advertising |

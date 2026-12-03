@@ -871,6 +871,10 @@ people:
       role: "Lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Mario Agnolucci"
+      person_id: "73912"
     - department: "writing"
       role: "bookwriter"
       name: "Otto Harbach"
@@ -1150,6 +1154,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Mario Agnolucci |
 | Composer | Emmerich Kalman, Herbert P Stothart |
 | Lyricist | Oscar Hammerstein II, Otto Harbach |
 | Musical Director | Herbert P Stothart |

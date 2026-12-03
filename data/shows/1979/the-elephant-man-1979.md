@@ -310,6 +310,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Merrick"
+      performer: "Mitchell Litrofsky"
+      person_id: "ibdbp-mitchelllitrofsky"
+      covers: null
+      start: null
+      end: null
     - character: "Mrs. Kendal"
       performer: "Judith Barcroft"
       person_id: "60669"
@@ -409,6 +415,18 @@ people:
       role: "Incidental music by"
       name: "Camille Saint Saëns"
       person_id: "14095"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Gabriel Fauré"
+      person_id: "pbp-gabrielfaure"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sir Edward Elgar"
+      person_id: "pbp-siredwardelgar"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Heiss"
+      person_id: "21834"
     - department: "writing"
       role: "playwright"
       name: "Bernard Pomerance"
@@ -571,9 +589,6 @@ people:
     - role: "Press Representative"
       name: "Becky Flora"
       person_id: "8977"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1055,6 +1070,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | John Merrick | Tom Fitzsimmons | Understudy/Swing |
 | John Merrick | Jack Wetherall | Understudy/Swing |
 | John Merrick | Benjamin Hendrickson | Understudy/Swing |
+| John Merrick | Mitchell Litrofsky | Understudy/Swing |
 | John Merrick | Peter Webster | Understudy/Swing |
 | John Merrick, Pinhead Manager, London Policeman, Will, Lord John | Munson Hicks | Understudy/Swing |
 | Mrs. Kendal | Concetta Tomei | Understudy/Swing |
@@ -1084,7 +1100,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Camille Saint Saëns, Gabriel Fauré, Heiss, Johann Sebastian Bach, Sammartini, Sir Edward Elgar |
-| Incidental music by | Camille Saint Saëns, J S Bach, Sammartini |
+| Incidental music by | Camille Saint Saëns, David Heiss, Gabriel Fauré, J S Bach, Sammartini, Sir Edward Elgar |
 | Music Arrangements | David Heiss |
 | composer (incidental music) | Camille Saint Saëns |
 | music arranger | David Heiss |
@@ -1128,7 +1144,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting Consultant | Johnson Liff Associates |
 | Company Manager | Sam Pagliaro, Susan Gustafson |
 | General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |

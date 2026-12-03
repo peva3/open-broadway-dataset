@@ -138,7 +138,7 @@ people:
       name: "Eve Merriam"
       person_id: "32776"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gordon Harrell"
       person_id: "ibdbp-gordonharrell"
     - department: "music"
@@ -206,7 +206,7 @@ people:
       name: "John Dodd"
       person_id: "57283"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Jane Reisman"
       person_id: "52726"
     - department: "design"
@@ -263,9 +263,6 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
-    - role: "Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -415,9 +412,9 @@ No guest appearances recorded.
 | Composer | Helen Miller |
 | Lyricist | Eve Merriam |
 | Music arrangements | Gordon Lowry Harrell |
-| Music orchestrated by | Gordon Harrell |
 | Music orchestrations | Gordon Lowry Harrell |
 | Musical Director | Clay Fullum |
+| Orchestrator | Gordon Harrell |
 | Vocal Arrangements | Helen Miller |
 | Vocal arrangements by | Helen Miller |
 | lyricist | Eve Merriam |
@@ -436,7 +433,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Jane Reisman |
+| Associate Lighting Design by | Jane Reisman |
 | Costume Design | Joseph G Aulisi |
 | Costume Designer | Joseph G Aulisi |
 | Lighting Design | John Dodd |
@@ -464,7 +461,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Bill Doll & Company, Inc., Cindy Reagan, Susan L Schulman, Virginia Holden |
+| Press Representative | Bill Doll, Cindy Reagan, Susan L Schulman, Virginia Holden |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Daniel Landau |
 | press representative | Susan L Schulman |

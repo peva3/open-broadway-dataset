@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reuben"
+      performer: "Clifford Odets"
+      person_id: "19101"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -306,6 +313,14 @@ people:
       role: "Staging"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -316,6 +331,9 @@ people:
     - role: "Associated Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -434,6 +452,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Connelly | Mary Morris |
 | Patsy Tate | Margaret Barker |
 | Ransom; Serenader | Philip Robinson |
+| Reuben | Clifford Odets |
 | Reuben | Clifford Odetts |
 | Reuben; Serenader | Clifford Odetts |
 | Robert Connelly | Morris Carnovsky |
@@ -473,6 +492,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cheryl Crawford, Lee Strasberg |
 | Staging | Cheryl Crawford, Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
@@ -485,7 +505,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | The Theatre Guild |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
@@ -534,3 +554,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The House of Connelly](https://en.wikipedia.org/wiki/The_House_of_Connelly) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-house-of-connelly-11173): opening-night credits, orchestra and understudies.

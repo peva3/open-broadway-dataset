@@ -464,6 +464,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pop"
+      performer: "Erv Harmon"
+      person_id: "ibdbp-ervharmon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edna Mae"
+      performer: "Joan Petlak"
+      person_id: "56006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Louise"
       performer: "Leila Martin"
@@ -526,8 +540,8 @@ people:
       start: null
       end: null
     - character: "Herbie"
-      performer: "George Gaynes"
-      person_id: "38775"
+      performer: "Michael Strong"
+      person_id: "79214"
       covers: null
       start: null
       end: null
@@ -543,9 +557,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tulsa"
+      performer: "David Winters"
+      person_id: "22428"
+      covers: null
+      start: null
+      end: null
     - character: "Herbie"
       performer: "Vincent Beck"
       person_id: "107392"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbie"
+      performer: "George Gaynes"
+      person_id: "38775"
       covers: null
       start: null
       end: null
@@ -564,6 +590,54 @@ people:
     - character: "Tulsa"
       performer: "Harvey Hohnecker"
       person_id: "44572"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Merle Letowt"
+      person_id: "78267"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra"
+      performer: "Ruth Brian"
+      person_id: "ibdbp-ruthbrian"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Louise"
+      performer: "Patty Brownell"
+      person_id: "pbp-pattybrownell"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes"
+      performer: "Barbara Creed"
+      person_id: "8188"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Linda Donovan"
+      person_id: "67736"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June"
+      performer: "Nita Novy"
+      person_id: "85036"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "George Zima"
+      person_id: "39638"
       covers: null
       start: null
       end: null
@@ -615,11 +689,11 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
@@ -706,6 +780,10 @@ people:
       role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "design"
       role: "Lighting Designer"
       name: "Jo Mielziner"
@@ -807,6 +885,15 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Production Associate"
+      name: "Michael Mindlin Jr."
+      person_id: "78993"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Willa Kim"
+      person_id: "110069"
+    - role: "Production Carpenter"
+      name: "Teddy Van Bemmel"
+      person_id: "ibdbp-teddyvanbemmel"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1113,6 +1200,7 @@ No pre-Broadway engagement recorded.
 | Cow; George | William Sumner |
 | Dolores | Marilyn D'Honau |
 | Edna Mae | Joan Petlack |
+| Edna Mae | Joan Petlak |
 | Electra | Charlotte Foley |
 | Electra | Chotzi Foley |
 | Farm Boy | Don Emmons |
@@ -1142,6 +1230,7 @@ No pre-Broadway engagement recorded.
 | Phil | Joe Silver |
 | Phil; Weber | Joe Silver |
 | Pop | Erving Harmon |
+| Pop | Erv Harmon |
 | Rose | Ethel Merman |
 | Rose | Jane Romano |
 | Showgirl | Theda Nelson |
@@ -1165,22 +1254,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Agnes | Barbara Creed | Understudy/Swing |
 | Baby June | Ivy Ellen | Understudy/Swing |
 | Baby June | Jan Tanzy | Understudy/Swing |
+| Baby June | Nita Novy | Understudy/Swing |
 | Baby Louise | Jody Lane | Understudy/Swing |
+| Baby Louise | Patty Brownell | Understudy/Swing |
 | Cigar; Kringelein | Joe Silver | Understudy/Swing |
 | Electra | Marsha Rivers | Understudy/Swing |
+| Electra | Ruth Brian | Understudy/Swing |
 | Herbie | Vincent Beck | Understudy/Swing |
 | Herbie | George Gaynes | Understudy/Swing |
+| Herbie | Michael Strong | Understudy/Swing |
 | June | Imelda De Martin | Understudy/Swing |
 | June | Anita Gillette | Understudy/Swing |
+| June | Linda Donovan | Understudy/Swing |
+| June | Merle Letowt | Understudy/Swing |
 | Kringelein | William Sumner | Understudy/Swing |
 | Kringelein | Willy Sumner | Understudy/Swing |
 | Louise | Julienne Marie | Understudy/Swing |
 | Louise | Leila Martin | Understudy/Swing |
+| Louise | Marilyn Cooper | Understudy/Swing |
 | Pop; Weber | Sterling Beath | Understudy/Swing |
 | Rose | Jane Romano | Understudy/Swing |
 | Tessie Tura | Peg Murray | Understudy/Swing |
+| Tulsa | David Winters | Understudy/Swing |
+| Tulsa | George Zima | Understudy/Swing |
 | Tulsa | Harvey Hohnecker | Understudy/Swing |
 
 ## Cast Replacements
@@ -1220,8 +1319,8 @@ No guest appearances recorded.
 | Composer | Jule Styne |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
-| Music orchestrated by | Robert Ginzler, Sid Ramin |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | composer | Jule Styne |
 | dance music arranger | Betty Walberg |
 | lyricist | Stephen Sondheim |
@@ -1245,6 +1344,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Hair Design | Ernest Adler |
 | Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
@@ -1273,10 +1373,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | James Bronson |
+| Assistant to Mr. Du Bois | Willa Kim |
 | Company Manager | Roy A Somlyo, Vince McKnight |
 | General Manager | Jack Schlissel |
 | Music Contractor | Morris Stonzek |
 | Press Representative | Frank Goodman, Seymour Krawitz |
+| Production Associate | Michael Mindlin Jr. |
+| Production Carpenter | Teddy Van Bemmel |
 | Production Stage Manager | Lo Hardin, Ruth Mitchell |
 | Stage Manager | Edward P Dimond, Lo Hardin |
 | advertising | Fred Golden |

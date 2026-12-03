@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scoops Millikan"
+      performer: "Dennis Elliot"
+      person_id: "ibdbp-denniselliot"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Johnny Cantone; Neal Tilden"
       performer: "Bob Freschi"
@@ -375,7 +382,7 @@ people:
       name: "Paul Schierhorn"
       person_id: "87971"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gary S Fagin"
       person_id: "37759"
     - department: "music"
@@ -467,7 +474,7 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
@@ -563,6 +570,9 @@ people:
     - role: "Production Stage Manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "Advertising"
       name: "J Walter Thompson"
       person_id: "49828"
@@ -795,6 +805,7 @@ No pre-Broadway engagement recorded.
 | Pieface Minelli | Lloyd Michels |
 | Pops Bailey | Arny Freeman |
 | Scoops Millikan | Dennis Elliott |
+| Scoops Millikan | Dennis Elliot |
 | Stanley | John Sloman |
 | Totts Schoenfeld | Mel Rodnon |
 | Wally Fergusson | Jack Hallett |
@@ -828,9 +839,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Paul Schierhorn |
 | Music Orchestrations | Gary S Fagin |
-| Music orchestrated by | Gary S Fagin |
 | Musical Director | Stanley Lebowsky |
 | Musical Supervisor | Stanley Lebowsky |
+| Orchestrator | Gary S Fagin |
 | Vocal Arrangements | Paul Schierhorn |
 | Vocal arrangements by | Paul Schierhorn |
 | musical director | Thommie Walsh |
@@ -852,7 +863,7 @@ No guest appearances recorded.
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Tharon Musser |
 | Lighting Designer | Tharon Musser |
 | Make-Up Design | Angela Gari |
@@ -888,7 +899,7 @@ No guest appearances recorded.
 | Music Contractor | Mel Rodnon |
 | Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | J Walter Thompson |
 | assistant stage manager | James Lockhart |
 | casting | Johnson Liff Associates |

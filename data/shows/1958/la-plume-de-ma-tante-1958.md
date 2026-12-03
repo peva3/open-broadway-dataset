@@ -585,19 +585,23 @@ people:
       name: "Gerard Calvi"
       person_id: "40027"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gerard Calvi"
       person_id: "40027"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Billy Ternent"
       person_id: "pbp-billyternent"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ronnie Monro"
       person_id: "pbp-ronniemonro"
     - department: "writing"
       role: "sketches"
+      name: "Robert Dhéry"
+      person_id: "93983"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Dhéry"
       person_id: "93983"
     - department: "direction"
@@ -1067,9 +1071,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Gerard Calvi |
-| Music orchestrated by | Billy Ternent, Gerard Calvi, Ronnie Monro |
 | Musical Director | Gershon Kingsley |
 | Orchestrations | Billy Ternent, Gerard Calvi, Ronnie Monro |
+| Orchestrator | Billy Ternent, Gerard Calvi, Ronnie Monro |
 | composer | Gerard Calvi |
 | lyricist | Ross Parker |
 

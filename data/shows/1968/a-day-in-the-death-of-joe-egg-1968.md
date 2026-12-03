@@ -286,6 +286,9 @@ people:
     - role: "Press Assistant"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "Assistant to Mr. Burlingame"
+      name: "Fred Allison"
+      person_id: "36286"
   orchestra:
     - instrument: "Piano"
       performer: "Billy Dennison"
@@ -461,6 +464,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Mr. Burlingame | Fred Allison |
 | Company Manager | Leonard A Mulhern, Leonard Mulhern |
 | General Manager | Bill Levine, George Thorn, Robert Weiner |
 | General Press Representative | Carl Samrock, Max Eisen |

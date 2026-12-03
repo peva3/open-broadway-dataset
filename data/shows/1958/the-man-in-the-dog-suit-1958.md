@@ -124,6 +124,10 @@ people:
       role: "Staging"
       name: "Ralph Nelson"
       person_id: "91139"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Nelson"
+      person_id: "91139"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -144,6 +148,18 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "associate producer"
       name: "Lewis Allen"
@@ -188,6 +204,9 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,6 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph Nelson |
 | Staging | Ralph Nelson |
 | director (staging) | Ralph Nelson |
 
@@ -313,8 +333,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Donald Oenslager |
 
@@ -334,7 +357,7 @@ No music credits recorded.
 | Business Manager | Victor Samrock |
 | Company Manager | Robert Alex Baron |
 | Press Representative | David Powers, Harvey B Sabinson |
-| Stage Manager | Marjorie Winfield, Paul Foley |
+| Stage Manager | Marjorie Winfield, Paul A Foley, Paul Foley |
 | business manager | Victor Samrock |
 | company manager | Robert Alex Baron |
 | press representative | Harvey B Sabinson |
@@ -382,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-in-the-dog-suit-2710): opening-night credits, orchestra and understudies.

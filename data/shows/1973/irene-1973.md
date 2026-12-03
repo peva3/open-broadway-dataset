@@ -517,7 +517,7 @@ people:
       name: "Joseph McCarthy"
       person_id: "59831"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
@@ -665,6 +665,14 @@ people:
       name: "Pinky Babajian"
       person_id: "pbp-pinkybabajian"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "David F Segal"
       person_id: "21718"
@@ -773,7 +781,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Dance Captain"
       name: "Mary Ann Niles"
       person_id: "75546"
@@ -831,6 +839,9 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Music Contractor"
+      name: "Marty Grupp"
+      person_id: "75413"
     - role: "General Press Representative"
       name: "John Springer Associates"
       person_id: "58589"
@@ -1249,7 +1260,7 @@ No guest appearances recorded.
 | Incidental music by | Wally Harper |
 | Lyricist | Joseph McCarthy |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | composer | Harry Tierney |
 | dance music arranger | Wally Harper |
 | lyricist | Joe McCarthy |
@@ -1278,6 +1289,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Debbie Reynolds' hairstyles | Pinky Babajian |
 | Debbie Reynolds' hairstyles by | Pinky Babajian |
 | Hair Design | Ted Azar |
@@ -1287,6 +1299,7 @@ No guest appearances recorded.
 | Lighting Designer | David F Segal |
 | Make-Up Design | Nicholas Guerico |
 | Make-up Designer | Nicholas Guerico |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | Sound Design | Anthony Alloy |
 | Sound Designer | Tony Alloy |
 | costume designer | Raoul Pène+Du+Bois |
@@ -1318,7 +1331,7 @@ No guest appearances recorded.
 | General Manager | Walter Fried |
 | General Press Representative | John Springer, John Springer Associates, The Merlin Group, Ltd. |
 | Minskoff Theatre General Manager | Walter Fried |
-| Music Contractor | Martin Grupp |
+| Music Contractor | Martin Grupp, Marty Grupp |
 | Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Musical Coordinator | Joseph A McCarthy |
 | Press | Henry Luhrman |

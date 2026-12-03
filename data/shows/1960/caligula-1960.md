@@ -430,6 +430,27 @@ people:
     - role: "Press Representative"
       name: "Ruth Cage"
       person_id: "97082"
+    - role: "General Manager"
+      name: "Aaron Kozak"
+      person_id: "ibdbp-aaronkozak"
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
+    - role: "Assistant Stage Manager"
+      name: "Paul Cambeilh"
+      person_id: "87497"
+    - role: "Assistant to Mr. Cowles"
+      name: "Judy Peabody"
+      person_id: "ibdbp-judypeabody"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Assistant to Will Steven Armstrong"
+      name: "Peter Wingate"
+      person_id: "89483"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -634,7 +655,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Stage Manager | Paul Cambeilh |
+| Assistant to Mr. Cowles | Judy Peabody |
+| Assistant to Will Steven Armstrong | Peter Wingate |
+| Company Manager | Thomas Bodkin |
+| General Manager | Aaron Kozak |
 | Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Richard Casey |
 | press representative | Ben Washer |

@@ -668,6 +668,14 @@ people:
       name: "Eddie Senz"
       person_id: "26816"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Marcel Vertés"
+      person_id: "72098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marcel Vertés"
+      person_id: "72098"
+    - department: "design"
       role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
@@ -928,11 +936,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marcel Vertés |
+| Costume Designer | Marcel Vertés |
 | Lighting Design | Feder |
 | Lighting Designer | Feder |
 | Make-Up Design | Eddie Senz |
 | Make-up Designer | Eddie Senz |
 | Scenic Design | Marcel Vertés |
+| Scenic Designer | Marcel Vertés |
 | make-up designer | Eddie Senz |
 | settings/costumes | Marcel Vertés |
 

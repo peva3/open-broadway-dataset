@@ -545,7 +545,7 @@ people:
       person_id: "20184"
     - role: "Vocal Coach"
       name: "Barbara Maier Gustern"
-      person_id: "pbp-barbaramaiergustern"
+      person_id: "ibdbp-barbaramaiergustern"
     - role: "Casting"
       name: "Jordan Thaler"
       person_id: "59268"

@@ -223,6 +223,12 @@ people:
     - role: "Production Stage Manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -493,6 +499,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Logan | Joseph Curtis |
+| Assistant to Mr. Mielziner | John Harvey |
 | Casting Consultant | Abe Newborn, Martin Baum |
 | General Manager | Walter Fried |
 | Press Representative | Abner D Klipstein, Frank Goodman, Leo Freedman |

@@ -350,6 +350,18 @@ people:
     - role: "Advertising"
       name: "J. Walter Thompson Co."
       person_id: "ibdbp-jwalterthompsonco"
+    - role: "Assistant to Mr. Ross"
+      name: "Tony Elmaleh"
+      person_id: "105883"
+    - role: "Assistant to Mr. Ritman"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
+    - role: "Assistant to Mr. Taylor"
+      name: "Lawrence Friedman"
+      person_id: "65295"
+    - role: "Assistant to Ms. Musser"
+      name: "Rick Belzer"
+      person_id: "93311"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -620,6 +632,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | J. Walter Thompson Co., The Entertainment Group of J. W. Thompson |
+| Assistant to Mr. Ritman | Carole Lee Carroll |
+| Assistant to Mr. Ross | Tony Elmaleh |
+| Assistant to Mr. Taylor | Lawrence Friedman |
+| Assistant to Ms. Musser | Rick Belzer |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Leo K Cohen, Susan Bell |
 | General Manager | Jose Véga |

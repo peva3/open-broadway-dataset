@@ -724,6 +724,10 @@ people:
       role: "Associate Choreographer"
       name: "Thommie Walsh"
       person_id: "104833"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Thommie Walsh"
+      person_id: "104833"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -863,6 +867,15 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "Dance Captain"
+      name: "Jerry Yoder"
+      person_id: "55055"
+    - role: "Assistant to Mr. Parichy"
+      name: "Toni Goldin"
+      person_id: "105797"
+    - role: "Assistant to Ms. Roth"
+      name: "Gary Jones"
+      person_id: "37720"
   orchestra:
     - instrument: "on stage musician"
       performer: "Ed Xiques"
@@ -1510,6 +1523,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Thommie Walsh |
 | Associate Choreographer | Thommie Walsh |
 | Director | Peter Masterson, Tommy Tune |
 | associate choreographer | Thommie Walsh |
@@ -1547,7 +1561,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Gina Ramsel, Nancy Lynch |
+| Assistant to Mr. Parichy | Toni Goldin |
+| Assistant to Ms. Roth | Gary Jones |
 | Company Manager | Leonard A Mulhern, Malcolm Allen |
+| Dance Captain | Jerry Yoder |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Press Representative | Warren Knowlton |

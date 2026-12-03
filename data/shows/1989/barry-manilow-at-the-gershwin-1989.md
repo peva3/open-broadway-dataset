@@ -110,10 +110,6 @@ people:
       name: "JT McDonald"
       person_id: "49999"
     - department: "design"
-      role: "Film Projection by"
-      name: "Homer & Associates"
-      person_id: "ibdbp-homerassociates"
-    - department: "design"
       role: "Slide Projection by"
       name: "Daniel Berkowitz"
       person_id: "pbp-danielberkowitz"
@@ -167,9 +163,12 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
+    - role: "Production Associate"
+      name: "Randy Doney"
+      person_id: "91361"
+    - role: "Production Associate"
+      name: "Kathy Carey"
+      person_id: "ibdbp-kathycarey"
   orchestra:
     - instrument: "drums"
       performer: "Bud Harner"
@@ -348,7 +347,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Film Projection | Homer &amp; Associates |
-| Film Projection by | Homer & Associates |
 | Lighting Design | JT McDonald |
 | Lighting Designer | JT McDonald |
 | Slide Projection | Daniel Berkowitz |
@@ -368,8 +366,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Production Associate | Kathy Carey, Randy Doney |
 | Production Manager | Gary Speakman |
 | Sound Consultant | Michael DeLugg |
 | Stage Manager | Jed DeFillipis |

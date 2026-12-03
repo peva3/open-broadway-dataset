@@ -121,7 +121,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Venus"
+      performer: "Brenda Bergman"
+      person_id: "12701"
+      covers: null
+      start: null
+      end: null
+    - character: "Mercury, Miss America, Neptune"
+      performer: "Jeanette Chastonay"
+      person_id: "53863"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel"
+      performer: "Jennifer Elder"
+      person_id: "54518"
+      covers: null
+      start: null
+      end: null
+    - character: "President, King Can, Dr. Bomb"
+      performer: "John Patrick Sundine"
+      person_id: "58312"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -169,6 +193,10 @@ people:
       role: "Director"
       name: "Paul Morrissey"
       person_id: "87855"
+    - department: "direction"
+      role: "Assistant to Director for Musical Numbers"
+      name: "Joy Javits"
+      person_id: "ibdbp-joyjavits"
     - department: "design"
       role: "sound designer"
       name: "Gary Harris"
@@ -217,6 +245,14 @@ people:
       role: "Sound Designer"
       name: "Gary Harris"
       person_id: "37712"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Roberto Vega"
+      person_id: "95106"
+    - department: "design"
+      role: "Costume Design Supervised by"
+      name: "Michael Yeargan"
+      person_id: "79307"
   producers:
     - role: "producer"
       name: "Andy Warhol"
@@ -234,13 +270,68 @@ people:
     - role: "Production Stage Manager"
       name: "Michael Maurer"
       person_id: "78948"
-    - role: "Press Representative"
+    - role: "General Manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Company Manager"
+      name: "Chester Fox"
+      person_id: "pbp-chesterfox"
+    - role: "Assistant General Manager"
+      name: "Susan Chase"
+      person_id: "102056"
+    - role: "Assistant Stage Manager"
+      name: "Thomas Vivian"
+      person_id: "ibdbp-thomasvivian"
+    - role: "Music Preparation Supervisor"
+      name: "Emile Charlap"
+      person_id: "30606"
+    - role: "General Press Representative"
       name: "Michael Sean O'Shea"
       person_id: "79157"
-    - role: "Press Representative"
+    - role: "Press Assistant"
       name: "Robert M. Zarem"
       person_id: "ibdbp-robertmzarem"
-  orchestra: []
+    - role: "Advertising Representative"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Production Assistant"
+      name: "Jeanette Chastonay"
+      person_id: "53863"
+    - role: "Assistant to Mr. Fisher"
+      name: "Daniel Adams"
+      person_id: "ibdbp-danieladams"
+  orchestra:
+    - instrument: "Organ, harp"
+      performer: "Ben Aronov"
+      person_id: "ibdbp-benaronov"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Harvey Estrin"
+      person_id: "44562"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jay Leonhart"
+      person_id: "53306"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Jeff Layton"
+      person_id: "ibdbp-jefflayton"
+      chair: null
+    - instrument: "Drums"
+      performer: "Hank Jaramillo"
+      person_id: "43049"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Warren Hard"
+      person_id: "109507"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -276,11 +367,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -350,7 +438,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angel | Jennifer Elder | Understudy/Swing |
+| Mercury, Miss America, Neptune | Jeanette Chastonay | Understudy/Swing |
+| President, King Can, Dr. Bomb | John Patrick Sundine | Understudy/Swing |
+| Venus | Brenda Bergman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -376,6 +469,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Director for Musical Numbers | Joy Javits |
 | Director | Paul Morrissey |
 | director | Paul Morrissey |
 
@@ -384,7 +478,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marsia Trender |
+| Costume Design Supervised by | Michael Yeargan |
 | Costume Designer | Marsia Trender |
+| Hair Designer | Roberto Vega |
 | Lighting Design | Jules Fisher |
 | Lighting Designer | Jules Fisher |
 | Scenic Design | John J. Moore |
@@ -408,13 +504,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Michael Sean O'Shea, Robert M. Zarem |
+| Advertising Representative | Hy Jacobs, Lawrence Weiner And Associates |
+| Assistant General Manager | Susan Chase |
+| Assistant Stage Manager | Thomas Vivian |
+| Assistant to Mr. Fisher | Daniel Adams |
+| Company Manager | Chester Fox |
+| General Manager | Ashton Springer |
+| General Press Representative | Michael Sean O'Shea |
+| Music Preparation Supervisor | Emile Charlap |
+| Press Assistant | Robert M. Zarem |
+| Production Assistant | Jeanette Chastonay |
 | Production Stage Manager | Michael Maurer |
 | production stage manager | Michael Maurer |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jay Leonhart |
+| Drums | Hank Jaramillo |
+| Guitars | Jeff Layton |
+| Organ, harp | Ben Aronov |
+| Percussion | Warren Hard |
+| Trumpet | Bob Millikan |
+| Woodwinds | Harvey Estrin |
 
 ## Other Credits
 
@@ -443,14 +556,12 @@ Set on Earth, the Moon, and Canis Minor, the story revolves around the evil scie
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

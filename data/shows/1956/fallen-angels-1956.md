@@ -196,6 +196,9 @@ people:
     - role: "General Press Representative"
       name: "Philip Bloom"
       person_id: "ibdbp-philipbloom"
+    - role: "Production Assistant"
+      name: "Robert P Tyler"
+      person_id: "94632"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -369,6 +372,7 @@ No music credits recorded.
 | Company Manager | Edward A Blatt |
 | General Press Representative | Philip Bloom, Phillip Bloom |
 | Press Representative | David Lipsky, David Shearer |
+| Production Assistant | Robert P Tyler |
 | Stage Manager | Edmund Baylies |
 | assistant stage manager | Jed Horner |
 | company manager | Edward A Blatt |

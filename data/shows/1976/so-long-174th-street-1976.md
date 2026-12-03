@@ -360,7 +360,7 @@ people:
       name: "Stan Daniels"
       person_id: "100784"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "writing"
@@ -454,9 +454,6 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
-    - role: "Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -613,8 +610,8 @@ No guest appearances recorded.
 | Composer | Stan Daniels |
 | Lyricist | Stan Daniels |
 | Music Orchestrations | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Director | John Lesko |
+| Orchestrator | Luther Henderson |
 | composer | Stan Daniels |
 | dance music arranger | Wally Harper |
 | musical director | John Lesko |
@@ -652,7 +649,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Solters & Roskin, Inc. |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Production Supervisor | Stone Widney |
 | Stage Manager | Bryan Young |

@@ -78,12 +78,15 @@ people:
     - role: "Company Manager"
       name: "James O'Neill"
       person_id: "51990"
+    - role: "Production Manager"
+      name: "Lévon Sayan"
+      person_id: "70544"
+    - role: "Musical Coordinator"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
-    - role: "Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
     - role: "Advertising"
       name: "Bill Lennon"
       person_id: "ibdbp-billlennon"
@@ -234,7 +237,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Bill Lennon, Tract Advertising |
 | Company Manager | James O'Neill |
-| Press Representative | Milly Schoenbaum, Solters & Roskin, Inc. |
+| Musical Coordinator | Mel Rodnon |
+| Press Representative | Milly Schoenbaum |
+| Production Manager | Lévon Sayan |
 
 ## Orchestra
 

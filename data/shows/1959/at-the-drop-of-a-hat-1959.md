@@ -81,6 +81,14 @@ people:
       role: "lyricist (additional)"
       name: "Sydney Carter"
       person_id: "102527"
+    - department: "music"
+      role: "Composer"
+      name: "Donald Swann"
+      person_id: "24383"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Flanders"
+      person_id: "78664"
     - department: "direction"
       role: "director"
       name: "Donald Swann"
@@ -103,6 +111,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Hair styling for The Girl With the Hat"
+      name: "Larry Matthews"
+      person_id: "pbp-larrymatthews"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Hair styling for The Girl With the Hat by"
       name: "Larry Matthews"
       person_id: "pbp-larrymatthews"
   producers:
@@ -268,6 +284,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Donald Swann |
+| Lyricist | Michael Flanders |
 | composer | Donald Swann |
 | lyricist | Michael Flanders |
 | lyricist (additional) | Sydney Carter |
@@ -284,7 +302,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair styling for The Girl With the Hat | Larry Matthews |
+| Hair styling for The Girl With the Hat by | Larry Matthews |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -358,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [At the Drop of a Hat](https://en.wikipedia.org/wiki/At_the_Drop_of_a_Hat) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/at-the-drop-of-a-hat-2752): opening-night credits, orchestra and understudies.

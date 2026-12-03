@@ -263,6 +263,9 @@ people:
     - role: "Company Manager"
       name: "George Oshrin"
       person_id: "39211"
+    - role: "Production Assistant to Oliver Smith"
+      name: "Adrian Moore"
+      person_id: "1167"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,6 +426,7 @@ No guest appearances recorded.
 | Business Manager | Victor Samrock |
 | Company Manager | Charles Strakosch, George Oshrin |
 | Press Representative | Frank Goodman, Richard Maney |
+| Production Assistant to Oliver Smith | Adrian Moore |
 | Stage Manager | Elliot Martin |
 | assistant stage manager | Paul Bertelsen |
 | business manager | Victor Samrock |

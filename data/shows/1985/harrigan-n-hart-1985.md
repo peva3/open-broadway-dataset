@@ -288,6 +288,22 @@ people:
       role: "Vocal Arrangements"
       name: "John McKinney"
       person_id: "58125"
+    - department: "music"
+      role: "Composer"
+      name: "Max Showalter"
+      person_id: "77410"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Walker"
+      person_id: "89464"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John McKinney"
+      person_id: "58125"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John McKinney"
+      person_id: "58125"
     - department: "writing"
       role: "source material (based on book)"
       name: "E.j. Kahn Jr."
@@ -296,6 +312,10 @@ people:
       role: "source material (based on material)"
       name: "Nedda Harrigan Logan"
       person_id: "84075"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "choreographer"
       name: "D J Giagni"
@@ -358,6 +378,34 @@ people:
       person_id: "87283"
     - department: "design"
       role: "Make-Up Design"
+      name: "Michelle Bruno"
+      person_id: "79413"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Masarone"
+      person_id: "76420"
+    - department: "design"
+      role: "Mr. Hamill's hair designed by"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Michelle Bruno"
       person_id: "79413"
   producers:
@@ -449,6 +497,21 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Company Manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "Music Contractor"
+      name: "Peter Howard"
+      person_id: "89231"
+    - role: "Assistant to Mr. Mitchell"
+      name: "Dana Kenn"
+      person_id: "20795"
   orchestra:
     - instrument: "double bass"
       performer: "Bill Ellison"
@@ -708,11 +771,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Max Showalter |
+| Lyricist | Peter Walker |
 | Music Arrangements | John McKinney |
 | Music Orchestrations | John McKinney |
 | Musical Director | Peter Howard |
 | Musical Supervisor | John McKinney |
+| Orchestrator | John McKinney |
 | Vocal Arrangements | John McKinney |
+| Vocal arrangements by | John McKinney |
 | composer | Max Showalter |
 | composer/lyricist (additional) | Edward Harrigan |
 | lyricist | Peter Walker |
@@ -732,12 +799,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Jerry Masarone |
+| Hair Designer | Masarone |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Make-Up Design | Michelle Bruno |
+| Make-up Designer | Michelle Bruno |
 | Mr. Hamill's hair designed | Patrik D Moreton |
+| Mr. Hamill's hair designed by | Patrik D Moreton |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Ann Hould Ward |
 | hair designer | Masarone |
 | make-up designer | Michelle Bruno |
@@ -759,14 +833,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Rita Calabro |
+| Assistant to Mr. Mitchell | Dana Kenn |
 | Casting | Marjorie Martin, Warren Pincus |
-| Company Manager | Mitzi C Harder |
+| Company Manager | Mitzi C Harder, Mitzi Harder |
 | Dance Captain | Michael Gorman |
-| General Manager | Joseph P. Harris Associates |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Fred Nathan &amp; Associates |
+| Music Contractor | Peter Howard |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Rita Calabro |
 | casting | Warren Pincus |
@@ -854,5 +930,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harrigan-n-hart-4358): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

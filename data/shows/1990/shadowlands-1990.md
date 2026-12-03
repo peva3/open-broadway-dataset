@@ -311,9 +311,6 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -660,7 +657,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Casting | Marjorie Martin |
 | General Manager | Ralph Roseman |
 | General Press Representative | Jeffrey Richards Associates |

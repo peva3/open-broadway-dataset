@@ -960,9 +960,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      covers: null
+      start: null
+      end: null
     - character: "Kim"
       performer: "Renee Bergeron"
       person_id: "pbp-reneebergeron"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie"
+      performer: "Raquela Burt"
+      person_id: "ibdbp-raquelaburt"
       covers: null
       start: null
       end: null
@@ -999,12 +1011,6 @@ people:
     - character: "Magnolia"
       performer: "Katherine Valentine"
       person_id: "62402"
-      covers: null
-      start: null
-      end: null
-    - character: "Ellie, Lottie"
-      performer: "Ann Van Cleave"
-      person_id: "5450"
       covers: null
       start: null
       end: null
@@ -1156,9 +1162,17 @@ people:
       name: "Arnold J. Mungioli"
       person_id: "pbp-arnoldjmungioli"
     - department: "direction"
-      role: "Livent Director of Casting and Creative Development"
-      name: "Arnold Mungioli"
-      person_id: "ibdbp-arnoldmungioli"
+      role: "Associate Choreographed by"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Ron Gibbs"
+      person_id: "95626"
+    - department: "direction"
+      role: "Livent Casting Director"
+      name: "Beth Russell"
+      person_id: "10340"
     - department: "design"
       role: "second assistant lighting designer"
       name: "Allen Hahn"
@@ -1280,10 +1294,6 @@ people:
       name: "Florence Klotz"
       person_id: "34110"
     - department: "design"
-      role: "Associate Costume Design"
-      name: "Domingo Rodriguez"
-      person_id: "23865"
-    - department: "design"
       role: "Lighting Designer"
       name: "Richard Pilbrow"
       person_id: "93041"
@@ -1291,6 +1301,30 @@ people:
       role: "Sound Designer"
       name: "Martin Levan"
       person_id: "75302"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Peter Baran"
+      person_id: "89008"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Melanie Huston"
+      person_id: "78043"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nancy Granfield"
+      person_id: "pbp-nancygranfield"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Robert K. Jackson"
+      person_id: "ibdbp-robertkjackson"
   producers:
     - role: "producer"
       name: "Inc. Livent"
@@ -1440,18 +1474,15 @@ people:
     - role: "General Manager"
       name: "Frank P Scardino"
       person_id: "35829"
-    - role: "Livent VP & General Manager of Production"
-      name: "Frank P Scardino"
-      person_id: "35829"
+    - role: "Music Preparation Supervisor"
+      name: "Holly Carroll"
+      person_id: "ibdbp-hollycarroll"
     - role: "Livent Press Representatives"
       name: "Norman Zagier"
       person_id: "85530"
     - role: "Livent Press Representatives"
       name: "Dennis Kucherawy"
       person_id: "pbp-denniskucherawy"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Bob Millikan"
@@ -2944,7 +2975,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dottie; Lottie | Laurie Walton | Understudy/Swing |
 | Drunk; Pete; Steve; Windy | David Earl Hart | Understudy/Swing |
 | Ellie | Karen Curlee | Understudy/Swing |
-| Ellie, Lottie | Ann Van Cleave | Understudy/Swing |
 | Frank | Steve Girardi | Understudy/Swing |
 | Frank | Bob Walton | Understudy/Swing |
 | Frank | Ron Gibbs | Understudy/Swing |
@@ -2957,6 +2987,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Julie | Debbie de Coudreaux | Understudy/Swing |
 | Julie | Derin Altay | Understudy/Swing |
 | Julie | Roberta Gumbel | Understudy/Swing |
+| Julie | Raquela Burt | Understudy/Swing |
 | Kim | Karen Lifshey | Understudy/Swing |
 | Kim | Kiri Lyn Muir | Understudy/Swing |
 | Kim | Renee Bergeron | Understudy/Swing |
@@ -2978,6 +3009,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Dottie; Ellie; Lottie | Tari Kelly | Understudy/Swing |
 | Swing; Ethel | Kimberley Michaels | Understudy/Swing |
 | Swing; Ethel | Louise St Cyr | Understudy/Swing |
+| Understudy/Swing | Ann Van Cleave | Understudy/Swing |
 | Understudy/Swing | Sherrita Duran | Understudy/Swing |
 | Understudy/Swing | Conny Sasfai | Understudy/Swing |
 | Understudy/Swing | Jeffery Ferguson | Understudy/Swing |
@@ -3051,13 +3083,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ron Gibbs |
 | Assistant Choreographer | Ron Gibbs |
+| Associate Choreographed by | Tara Young |
 | Associate Choreographer | Tara Young |
 | Associate Technical Director | Fred Mendelson |
 | Choreographer | Susan Stroman |
 | Director | Harold Prince |
 | Livent Associate Resident Director | Niki Harris |
-| Livent Director of Casting and Creative Development | Arnold J. Mungioli, Arnold Mungioli |
+| Livent Casting Director | Beth Russell |
+| Livent Director of Casting and Creative Development | Arnold J. Mungioli |
 | Livent Resident Director | Anne Allan, Madeline Paul |
 | Technical Director | Peter W Lamb |
 | associate choreographer | Tara Young |
@@ -3069,11 +3104,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Melanie Huston, Nancy Granfield |
+| Assistant Costume Design by | Melanie Huston, Nancy Granfield |
 | Assistant Scenic Designer / Properties Coordinator | Randi Savoy |
-| Assistant to Costume Designer | Robert Jackson |
-| Associate Costume Design | Domingo A Rodriguez, Domingo Rodriguez |
+| Assistant to Costume Designer | Robert Jackson, Robert K. Jackson |
+| Associate Costume Design | Domingo A Rodriguez |
+| Associate Costume Design by | Domingo Rodriguez |
 | Associate Lighting Design | Dawn Chiang |
+| Associate Lighting Design by | Dawn Chiang |
 | Associate Scenic Design | Peter Baran |
+| Associate Scenic Design by | Peter Baran |
 | Costume Design | Florence Klotz |
 | Costume Designer | Florence Klotz |
 | First Assistant Lighting Designer | Eric Cornwell |
@@ -3111,7 +3150,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Dance Captain | Louise St Cyr |
 | Assistant Stage Manager | Andrew Fenton, Lisa Dawn Cave |
 | Assistant to Mr. Prince | Ruth Mitchell |
@@ -3123,10 +3162,11 @@ No guest appearances recorded.
 | General Press Representative | Mary Bryant |
 | Livent Press Representatives | Dennis Kucherawy, Norman Zagier |
 | Livent Press Representatives (Canada) | Dennis Kucherawy, Norman Zagier |
-| Livent VP & General Manager of Production | Frank P Scardino, Frank Scardino |
+| Livent VP & General Manager of Production | Frank Scardino |
 | Livent VP, Casting and Creative Development | Beth Russell |
 | Marketing Consultant | Margery Singer |
 | Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Music Preparation Supervisor | Holly Carroll |
 | Musical Coordinator | John Monaco |
 | Press Associate | Wayne Wolfe |
 | Production Manager | Peter W Lamb |

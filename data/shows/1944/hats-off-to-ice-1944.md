@@ -618,6 +618,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Helga Brandt"
+      person_id: "45851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Inge Brandt"
+      person_id: "48280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dorothy Caley"
+      person_id: "24918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hazel Caley"
+      person_id: "44721"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -642,6 +670,22 @@ people:
       role: "Music Arrangements"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "music"
+      role: "Composer"
+      name: "James Littlefield"
+      person_id: "51820"
+    - department: "music"
+      role: "Composer"
+      name: "John Fortis"
+      person_id: "pbp-johnfortis"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Littlefield"
+      person_id: "51820"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Fortis"
+      person_id: "pbp-johnfortis"
     - department: "direction"
       role: "director (staging)"
       name: "Catherine Littlefield"
@@ -670,6 +714,26 @@ people:
       role: "Assistant Choreographer"
       name: "Dorothie Littlefield"
       person_id: "24829"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "direction"
+      role: "Director"
+      name: "William H Burke"
+      person_id: "110730"
+    - department: "direction"
+      role: "Director"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Burton McEvilly"
+      person_id: "13582"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Charles Washburn"
+      person_id: "17126"
     - department: "design"
       role: "scenic designer"
       name: "Bruno Maine"
@@ -694,6 +758,18 @@ people:
       role: "Lighting Design"
       name: "Eugene Braun"
       person_id: "32321"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eugene Braun"
+      person_id: "32321"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
@@ -704,7 +780,10 @@ people:
     - role: "Producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "John Berger"
+      person_id: "ibdbp-johnberger"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -747,7 +826,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -807,6 +885,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bing Stott |
 | Ensemble | Charlie Storey |
 | Ensemble | Claire Wilkins |
+| Ensemble | Dorothy Caley |
 | Ensemble | Alex Lindgren |
 | Ensemble | Dorothy Thomas |
 | Ensemble | Edith Kandel |
@@ -822,9 +901,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Gordon Holley |
 | Ensemble | Harper Flaherty |
 | Ensemble | Harvey Wolfers |
+| Ensemble | Hazel Caley |
 | Ensemble | Helen Carter |
 | Ensemble | Helen Dutcher |
 | Ensemble | Helen Thompson |
+| Ensemble | Helga Brandt |
+| Ensemble | Inge Brandt |
 | Ensemble | Jack Raffloer |
 | Ensemble | James Black |
 | Ensemble | James Carter |
@@ -901,6 +983,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Littlefield, John Fortis |
+| Lyricist | James Littlefield, John Fortis |
 | Music Arrangements | Paul Van Loan |
 | Musical Director | David Mendoza |
 | lyricist | James Littlefield |
@@ -911,9 +995,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dorothie Littlefield |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
+| Director | Catherine Littlefield, William H Burke |
+| Publicity Director | Charles Washburn |
 | Skating Director | May Judels |
+| Stage Director | Burton McEvilly |
 | Staging | Catherine Littlefield, William H Burke |
 | assistant choreographer | Dorothie Littlefield |
 | director (staging) | Catherine Littlefield |
@@ -923,8 +1011,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Eugene Braun |
+| Lighting Designer | Eugene Braun |
 | Scenic Design | Bruno Maine |
+| Scenic Designer | Bruno Maine |
 | costume designer | Grace Houston |
 | lighting designer | Eugene Braun |
 | scenic designer | Bruno Maine |
@@ -938,7 +1029,9 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | John Berger |
 
 ## Orchestra
 
@@ -972,7 +1065,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -985,3 +1077,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hats Off to Ice](https://en.wikipedia.org/wiki/Hats_Off_to_Ice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hats-off-to-ice-1315): opening-night credits, orchestra and understudies.

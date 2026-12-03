@@ -466,6 +466,12 @@ people:
       start: null
       end: null
     - character: "Robert"
+      performer: "Kenneth Cory"
+      person_id: "pbp-kennethcory"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
       performer: "John Cunningham"
       person_id: "57197"
       covers: null
@@ -525,7 +531,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -554,6 +560,10 @@ people:
       person_id: "78460"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Bob Avian"
       person_id: "11920"
     - department: "design"
@@ -621,10 +631,6 @@ people:
       name: "Robert Ornbo"
       person_id: "94623"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "William H Batchelder"
-      person_id: "110724"
-    - department: "design"
       role: "Projection Designer"
       name: "Boris Aronson"
       person_id: "12475"
@@ -690,7 +696,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Supervisor"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -733,6 +739,12 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Assistant to Mr. Prince"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - role: "Assistant to Mr. Ornbo"
+      name: "William H Batchelder"
+      person_id: "110724"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1268,6 +1280,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Larry, Harry | Bob Roman | Understudy/Swing |
 | Robert | John Cunningham | Understudy/Swing |
 | Robert | Larry Kert | Understudy/Swing |
+| Robert | Kenneth Cory | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1288,8 +1301,8 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Arthur Wagner, Harold Hastings |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Arnold Gross |
 | composer | Stephen Sondheim |
 | dance music arranger | Wally Harper |
@@ -1300,6 +1313,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Bob Avian |
 | Associate Choreographer | Bob Avian |
 | Director | Harold Prince |
 | Musical Staging | Michael Bennett |
@@ -1310,7 +1324,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | William H Batchelder |
 | Costume Design | DD Ryan |
 | Costume Designer | DD Ryan |
 | Hair Design | Roberto Vega |
@@ -1346,6 +1359,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Ornbo | William H Batchelder |
+| Assistant to Mr. Prince | Annette Brafman Meyers |
 | Casting | Joanna Merlin |
 | Company Manager | John Caruso |
 | General Manager | Carl Fisher |

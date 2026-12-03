@@ -186,7 +186,7 @@ people:
       name: "Oscar Brown Jr."
       person_id: "86212"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Mike Terry"
       person_id: "79648"
     - department: "writing"
@@ -401,8 +401,8 @@ No guest appearances recorded.
 | Lyricist | Oscar Brown Jr. |
 | Music Arrangements | Merl Saunders, Mike Terry |
 | Music Orchestrations | Mike Terry |
-| Music orchestrated by | Mike Terry |
 | Musical Director | Merl Saunders |
+| Orchestrator | Mike Terry |
 | bookwriter/composer/lyricist | Oscar Brown Jr. |
 | music arranger | Merl Saunders |
 | orchestrator | Mike Terry |

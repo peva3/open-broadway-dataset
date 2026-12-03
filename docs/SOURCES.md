@@ -542,10 +542,39 @@ y ≈ 3374–3760 measured from the top.
     because the block anchor inside `review_cast` never fires on those issues.
     The failure is therefore in the OCR text itself, not in a threshold: role
     and actor are not separable tokens on these pages, which is what page-image
-    OCR would fix. **Ingest: none. Precision: not established.** The window
-    stays open and the OCR dependency (tesseract-ocr + poppler-utils +
-    pytesseract, or easyocr) is recorded as a user decision, alongside NYPL
-    ProQuest credentials for 1931+.
+    OCR would fix. **Ingest: none. Precision: not established** at that point;
+    the OCR path opened next and is measured in the following bullet.
+
+  - The OCR path was then opened (permission granted for whatever tooling was
+    needed) and measured. `tesseract-ocr`, `poppler-utils`, `pytesseract` and
+    `pillow` are installed, and two facts came out of the exercise. First, the
+    coordinate convention was verified against a known word rather than assumed:
+    cropping the box reported for `Moana` on the 1927-12-27 page with the top-left
+    origin gives `h Moana |`, while reversing the y axis gives `or a Tre`. Second,
+    with the origin right, a **word-level reader** (title occurrence → credit
+    marker `staged by`/`book by`/`settings by` in the same column → the
+    `At the … Theatre.` terminator → the 560 px below it split on leaders)
+    reproduces the *White Eagle* table exactly, and cropping that band to an
+    image and running tesseract reads **15 rows, 10 with the correct actor** —
+    so row reading is solved and needs no OCR at all.
+  - What the reader cannot do is manufacture a table that the paper never
+    printed. A locator that accepts **every** title occurrence on a page (an ad
+    below a headline also prints the show's name and `at the … Theatre`),
+    restricts the credit marker and the terminator to the title's column, and
+    keeps the occurrence with the most rows, returns 0 on all 15 cast-known
+    controls and on 10 sampled productions from the 1927–1930 gap pool. Spot
+    checks show why: *Show Boat*'s own review page (1927-12-28, page 25) names
+    Norma Terris and Jules Bledsoe **inline in prose** and prints no cast block
+    at all; the same is true of *Strange Interlude* and *The Front Page*. The
+    *White Eagle* is the exception — an operetta advertised with a cast list — not
+    the rule. The Times printed a dotted “Cast of Characters” table for a
+    minority of musicals and almost no straight plays, which matches the earlier
+    text-layer measurement of 5 blocks across 42 gap shows.
+  - **Ingest: none. Precision: established only where a table exists** (10 of the
+    11 hand-checked *White Eagle* rows carry the right actor). The free window is
+    **exhausted as a source for these gaps**: the reader works, and the tables it
+    needs are absent. Reopening it would need OCR of page images for the ~5
+    shows whose reviews do carry a table, worth at most a few dozen rows.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
@@ -696,17 +725,21 @@ y ≈ 3374–3760 measured from the top.
   `matched:false` markers when a fetched page fails the matcher) and
   `--ibdb-live` in `generate`, whose pages are merged over the archive pages so
   a live page wins where both exist.
-- **Result:** the first pass ran newest-first over the gap shows and produced
-  **1,037 parsed pages, 5,578 shows with an IBDB source line, +5,122 credit
-  lines** (450,180 → 455,302). Modern productions are where the live page pays:
+- **Result:** the full sweep finished at **6,335 matched of 6,843 shows with a
+  slug** (`finished 6735: {'matched': 6335, 'unmatched': 400, 'throttled': 59}`;
+  8,295 page fetches, six candidates a show at most), and **5,996 shows** carry
+  an applied page. Cumulative live contribution: **+11,943 credit lines**
+  (450,180 → 462,123). Modern productions are where the live page pays:
   *The Music Man* (2020, IBDB 526102) went from **26 to 147 credit lines** and
   gained full understudy and orchestra lists in one regeneration, against ~3
   rows per page for 1920s–40s productions whose credits the seed already has.
-  Cast gaps 282 → 280, creative 133 → 132, producers 237 → 235, understudies
-  4,859 → 4,855, orchestra 6,442 → 6,440.
-- **Limits:** no bulk endpoint and a hard 1 req/s politeness floor, so a full
-  sweep of the 6,843 shows with a slug takes hours; the harvest is resumable
-  and continues in the background, and later regenerations pick it up.
+  After the final regeneration: cast 7,080 → 7,081, creative 7,228 → 7,230,
+  producers 7,125 → 7,126, **crew 4,231 → 4,274**, **understudies 2,505 →
+  2,554**, **orchestra 920 → 938**.
+- **Limits:** no bulk endpoint and a hard 1 req/s politeness floor, so the full
+  sweep took about three hours at 33–40 shows a minute. It is resumable, and
+  the 400 unmatched are titles with no candidate whose printed date and theatre
+  agree with the corpus (same as the archive pass).
 
 ### Playbill programmes on Internet Archive — house and stage staff
 
@@ -850,12 +883,12 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
-| cast | 7,080 | 280 | 4 of the 280 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
-| creative | 7,228 | 132 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows and live IBDB pages added 1 more. The rest are concert, dance and variety bills with no book or designers. |
-| producers | 7,125 | 235 | 118 of the 235 gaps are pre-1950; the seed and Playbill both lack a producer line for them, archived IBDB pages added 22 more shows, live IBDB pages added 4, and the Best Plays yearbooks supplied 3 (*The White Eagle*, *The Phantom Lover*, *The Second Little Show*). |
-| crew | 4,231 | 3,129 | 2,889 of the 3,129 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 96 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping. |
-| understudies | 2,505 | 4,855 | 3,392 of 4,855 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows and live IBDB pages added 4. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
-| orchestra | 920 | 6,440 | 3,330 of 6,440 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters and live IBDB pages added 2; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
+| cast | 7,081 | 279 | 4 of the 280 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
+| creative | 7,230 | 130 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows and live IBDB pages added 3 more. The rest are concert, dance and variety bills with no book or designers. |
+| producers | 7,126 | 234 | 118 of the 234 gaps are pre-1950; the seed and Playbill both lack a producer line for them, archived IBDB pages added 22 more shows, live IBDB pages added 5, and the Best Plays yearbooks supplied 3 (*The White Eagle*, *The Phantom Lover*, *The Second Little Show*). |
+| crew | 4,274 | 3,086 | 2,889 of the 3,086 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 96 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping, and the finished live IBDB sweep added 43 more shows. |
+| understudies | 2,554 | 4,806 | 3,392 of 4,806 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows and live IBDB pages added 53. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
+| orchestra | 938 | 6,422 | 3,330 of 6,422 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters and live IBDB pages added 20; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
 | people | 7,315 | 45 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
@@ -864,18 +897,18 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 ### Proven ceilings — where a page exists it prints nothing
 
 Every show with an empty bucket was crossed against the archived and live IBDB
-pages already saved (6,123 matched pages). For each bucket, the second number is
+pages already saved (6,461 matched pages). For each bucket, the second number is
 how many of the missing shows have a page on disk, and the third how many of
 those pages carry a row in that bucket:
 
 | Bucket | Missing | Page on disk | Page lists a row there |
 | --- | ---: | ---: | ---: |
-| cast | 280 | 139 | **0** |
-| understudies | 4,855 | 3,936 | **6** |
-| orchestra | 6,440 | 5,361 | **11** |
-| crew | 3,129 | 2,480 | **1** |
-| producers | 235 | 93 | **0** |
-| creative | 132 | 87 | **0** |
+| cast | 279 | 142 | **0** |
+| understudies | 4,806 | 4,167 | **0** |
+| orchestra | 6,422 | 5,662 | **0** |
+| crew | 3,086 | 2,613 | **0** |
+| producers | 234 | 96 | **0** |
+| creative | 130 | 87 | **0** |
 
 The zero column is the point: wherever the production page was fetched, it prints
 nothing in the empty bucket, so the gap is a fact about the source rather than a

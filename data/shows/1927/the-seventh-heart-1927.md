@@ -193,10 +193,6 @@ people:
       role: "Costume Designer"
       name: "Sophie Rosenberg"
       person_id: "100625"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Brilliant & O'Neil"
-      person_id: "ibdbp-brilliantoneil"
   producers:
     - role: "producer"
       name: "Inc. Lionel Productions"
@@ -339,7 +335,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beau Mode Frocks, Brilliant &amp; O'Neil, Sophie Rosenberg |
-| Costume Designer | Beau Mode Frocks, Brilliant & O'Neil, Sophie Rosenberg |
+| Costume Designer | Beau Mode Frocks, Sophie Rosenberg |
 | Scenic Design | R N Robbins |
 | Scenic Designer | R N Robbins |
 | costume designer | Sophie Rosenberg |

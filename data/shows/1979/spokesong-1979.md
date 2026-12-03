@@ -92,6 +92,18 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Kennedy"
+      person_id: "55671"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stewart Parker"
+      person_id: "101759"
+    - department: "music"
+      role: "Musical Director and Pianist"
+      name: "Tom Fay"
+      person_id: "105383"
     - department: "writing"
       role: "playwright"
       name: "Stewart Parker"
@@ -120,6 +132,10 @@ people:
       role: "Circle in the Square Public Relations Director"
       name: "Merle Debuskey"
       person_id: "78261"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Lynn Kressel"
+      person_id: "70446"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -150,6 +166,22 @@ people:
       person_id: "58126"
     - department: "design"
       role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -340,7 +372,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy Kennedy |
+| Lyricist | Stewart Parker |
 | Musical Director | Tom Fay |
+| Musical Director and Pianist | Tom Fay |
 | Musical Supervisor | Earl Shendell |
 | composer | Jimmy Kennedy |
 | musical supervisor | Earl Shendell |
@@ -349,6 +384,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Lynn Kressel |
 | Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Kenneth Frankel |
 | casting director | Lynn Kressel |
@@ -360,9 +396,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Bill Walker |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -446,4 +486,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spokesong](https://en.wikipedia.org/wiki/Spokesong) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spokesong-circle-in-the-square-theatre-vault-0000003281): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spokesong-3928): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

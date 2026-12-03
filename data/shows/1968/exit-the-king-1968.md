@@ -91,6 +91,10 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "writing"
       role: "playwright"
       name: "Eugene Ionesco"
@@ -125,6 +129,18 @@ people:
       person_id: "83569"
     - department: "design"
       role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
       name: "James Tilton"
       person_id: "52223"
   producers:
@@ -261,6 +277,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Conrad Susa |
+| Incidental music by | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
@@ -274,8 +291,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 | scenic designer | Rouben Ter Arutunian |
@@ -336,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/exit-the-king-3111): opening-night credits, orchestra and understudies.

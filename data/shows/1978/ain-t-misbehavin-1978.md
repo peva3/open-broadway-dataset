@@ -215,7 +215,11 @@ people:
       name: "Jeffrey Gutcheon"
       person_id: "54296"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Composer"
+      name: "Thomas \"Fats\" Waller"
+      person_id: "pbp-thomasfatswaller"
+    - department: "music"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
@@ -847,11 +851,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Hoagy Carmichael |
+| Composer | Hoagy Carmichael, Thomas "Fats" Waller |
 | Lyricist | Marty Grosz |
 | Music Orchestrations | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Supervisor | Luther Henderson |
+| Orchestrator | Luther Henderson |
 | Vocal Arrangements | Jeffrey Gutcheon, William Elliott |
 | Vocal arrangements by | Jeffrey Gutcheon, William Elliott |
 | composer | "Fats" Thomas Waller |

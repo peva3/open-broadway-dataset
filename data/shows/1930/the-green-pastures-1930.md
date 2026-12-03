@@ -788,10 +788,6 @@ people:
       role: "Assistant Choral Director"
       name: "Evelyn Burwell"
       person_id: "pbp-evelynburwell"
-    - department: "music"
-      role: "Assistant Choral Dir"
-      name: "Evelyn Burwell"
-      person_id: "pbp-evelynburwell"
     - department: "writing"
       role: "bookwriter"
       name: "Marc Connelly"
@@ -1127,7 +1123,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choral Dir | Evelyn Burwell |
 | Assistant Choral Director | Evelyn Burwell |
 | Musical Director | Hall Johnson |
 | musical director | Hall Johnson |

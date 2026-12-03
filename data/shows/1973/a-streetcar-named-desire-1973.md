@@ -470,6 +470,18 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Barry Williams"
+      person_id: "ibdbp-barrywilliams"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "Assistant to Ms. Potts"
+      name: "Steve Atha"
+      person_id: "101472"
+    - role: "Production Assistant to Mr. Gleason"
+      name: "Judy Binus"
+      person_id: "60762"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -720,7 +732,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
+| Assistant to Mr. Schmidt | Barry Williams, Paul Zalon |
+| Assistant to Ms. Potts | Steve Atha |
 | General Manager | Alan Mandell |
+| Production Assistant to Mr. Gleason | Judy Binus |
 | Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
 | Production Supervisor | Frank Bayer |

@@ -570,6 +570,18 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Music Contractor"
+      name: "Jack Maisell"
+      person_id: "50456"
+    - role: "Assistant to Miss Krupska"
+      name: "Rex Cooper"
+      person_id: "92311"
+    - role: "Assistant to Mr. Short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Assistant to Mr. Chaney"
+      name: "Melvin Bourne"
+      person_id: "78164"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -892,9 +904,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Krupska | Rex Cooper |
+| Assistant to Mr. Chaney | Melvin Bourne |
 | Assistant to Mr. Ffolkes | Frank Thompson |
+| Assistant to Mr. Short | William Strahlman |
 | Dance Captain | Richard France |
 | General Manager | Nick Holde |
+| Music Contractor | Jack Maisell |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | Jerry Adler |

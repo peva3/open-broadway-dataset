@@ -281,6 +281,9 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Production Associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -465,6 +468,7 @@ No guest appearances recorded.
 | Casting | Terry Fay |
 | Company Manager | Oscar E Olesen |
 | Press Representative | Barry Hyams, Martin Shwartz |
+| Production Associate | Virginia Bolen |
 | Stage Manager | Frederic de Wilde |
 | assistant stage manager | Howard Fischer |
 | assistant to mr. schneider | Joy Small |

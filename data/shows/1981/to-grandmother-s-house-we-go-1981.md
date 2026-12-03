@@ -283,9 +283,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -357,7 +357,7 @@ awards:
     result: "nominated"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32624"
+    person_id: "32623"
     productions:
       - "To Grandmother's House We Go"
     production_ids:
@@ -496,7 +496,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Edward Earle |
 | General Manager | Frank Scardino |
 | General Press Representative | Shirley+Herz+Associates |
@@ -504,7 +504,7 @@ No music credits recorded.
 | Press Intern | Peter Cromarty |
 | Production Stage Manager | Robert Corpora |
 | Stage Manager | Audrey Koran |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Edward Earle |
 | general manager | Frank Scardino |

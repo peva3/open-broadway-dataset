@@ -210,6 +210,14 @@ people:
       role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer (in association with)"
       name: "George McLain"
@@ -254,6 +262,9 @@ people:
     - role: "Press Representative"
       name: "June Greenwall"
       person_id: "61430"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,7 +403,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
@@ -408,6 +421,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joanna Albus |
+| Assistant to Mr. Oenslager | Charles Elson |
 | Company Manager | Charles Mulligan |
 | Press Representative | Bernard Simon, June Greenwall |
 | Stage Manager | Harry Altner |
@@ -459,3 +473,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-whitman-avenue-1437): opening-night credits, orchestra and understudies.

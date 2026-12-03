@@ -259,9 +259,6 @@ people:
     - role: "Producer"
       name: "Bavar &amp; Culver Productions"
       person_id: "pbp-bavarampculverproductions"
-    - role: "Producer"
-      name: "Bavar +Culver Productions"
-      person_id: "8696"
   crew:
     - role: "press representative"
       name: "Shirley Herz"
@@ -440,7 +437,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bavar &amp; Culver Productions, Bavar +Culver Productions |
+| Producer | Bavar &amp; Culver Productions |
 | producer | Bavar +Culver Productions |
 | producer (in association with) | James R Cunningham |
 

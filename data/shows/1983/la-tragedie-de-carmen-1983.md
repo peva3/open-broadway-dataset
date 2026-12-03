@@ -408,6 +408,10 @@ people:
       name: "Chloé Obolensky"
       person_id: "17652"
     - department: "design"
+      role: "Costume Designer"
+      name: "Chloé Obolensky"
+      person_id: "17652"
+    - department: "design"
       role: "Scenic Designer"
       name: "Jean Guy Lecat"
       person_id: "53826"
@@ -428,9 +432,6 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
-      name: "Roy A Somlyo"
-      person_id: "96474"
-    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -488,15 +489,15 @@ people:
     - role: "Stage Manager"
       name: "Christopher A Cohen"
       person_id: "17997"
+    - role: "Production Associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
     - role: "Casting Consultant"
       name: "Columbia Artists Management"
       person_id: "ibdbp-columbiaartistsmanagement"
-    - role: "Special Casting Services"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -682,6 +683,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Chloé Obolensky |
+| Costume Designer | Chloé Obolensky |
 | Scenic Design | Jean Guy Lecat |
 | Scenic Designer | Jean Guy Lecat |
 | costume designer | Chloé Obolensky |
@@ -692,7 +694,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Roy A Somlyo |
-| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
+| Producer | Alexander H Cohen, Hildy Parks |
 | producer | Hildy Parks |
 | producer (co-producer) | Roy A Somlyo |
 | producer (in association with) | Arthur Rubin |
@@ -705,8 +707,9 @@ No guest appearances recorded.
 | Casting Consultant | Columbia Artists Management, The Columbia Concerts Corporation |
 | Company Manager | Jodi Moss |
 | Press Representative | David Roggensack, Merle Debuskey Associates |
+| Production Associate | Seymour Herscher |
 | Production Stage Manager | Robert L Borod |
-| Special Casting Services | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Special Casting Services | Simon &amp; Kumin Casting, Inc. |
 | Stage Manager | Christopher A Cohen, Christopher Cohen, Christopher Gregory |
 | advertising | Scott Mauro |
 | casting consultant | Inc. Columbia Artist Theatricals |

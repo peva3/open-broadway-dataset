@@ -436,6 +436,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Diana Ede"
+      person_id: "23271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jim McArdle"
+      person_id: "ibdbp-jimmcardle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Gabrel Snapper"
       performer: "Charles Braswell"
@@ -458,6 +472,18 @@ people:
     - character: "Grobanykov; Pulski; Rami"
       performer: "Bill Richards"
       person_id: "11253"
+      covers: null
+      start: null
+      end: null
+    - character: "The Nadir of D'hum"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      covers: null
+      start: null
+      end: null
+    - character: "Sumner Tubb, Sr."
+      performer: "Jack Dabdoub"
+      person_id: "50175"
       covers: null
       start: null
       end: null
@@ -512,10 +538,50 @@ people:
       role: "Dance Music and Vocal Arrangements"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Composer"
+      name: "Mary Rodgers"
+      person_id: "76222"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Dance Music and Vocal Arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Dance Music and Vocal Arrangements by"
+      name: "John Morris"
+      person_id: "58197"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Weinstock"
       person_id: "50737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Willie Gilbert"
+      person_id: "pbp-williegilbert"
+    - department: "direction"
+      role: "Uncredited Direction and Choreography by"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Dances and Musical Numbers Choreographed by"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "costume designer"
       name: "Rouben Ter Arutunian"
@@ -532,6 +598,22 @@ people:
       role: "Lighting Design"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "John Herman"
@@ -545,6 +627,9 @@ people:
     - role: "Producer"
       name: "John Herman"
       person_id: "57709"
+    - role: "Assistant to the Producer"
+      name: "Paul Davis"
+      person_id: "87543"
   crew:
     - role: "press representative"
       name: "Betty Lee Hunt"
@@ -579,6 +664,21 @@ people:
     - role: "Press Representative"
       name: "Betty Lee Hunt"
       person_id: "10692"
+    - role: "Assistant to Mr. Rosenstock"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - role: "Production Associate"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Assistant to Rouben Ter-Arutunian, Scenery"
+      name: "Richard Casler"
+      person_id: "92584"
+    - role: "Assistant to Rouben Ter-Arutunian, Costumes"
+      name: "Patton Campbell"
+      person_id: "87378"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,6 +775,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bill Richards |
 | Ensemble | David Bean |
 | Ensemble | Dean Taliaferro |
+| Ensemble | Diana Ede |
 | Ensemble | Diane Coupé |
 | Ensemble | Diane Ede |
 | Ensemble | Doria Avila |
@@ -694,6 +795,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Sue Berry |
 | Ensemble | Rhett Dennis |
 | Ensemble | Sandra Devlin |
+| Ensemble | Jim McArdle |
 | Ensemble | Diana Eden |
 | Ensemble | Diane Coup&eacute; |
 | Ensemble; Mrs. Sumner Tubb | Virginia Craig |
@@ -736,6 +838,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Grobanykov; Pulski; Rami | Bill Richards | Understudy/Swing |
 | Sally Hopwinder | Marilyn Child | Understudy/Swing |
 | Shim | James Moore | Understudy/Swing |
+| Sumner Tubb, Sr. | Jack Dabdoub | Understudy/Swing |
+| The Nadir of D'hum | Conrad Bain | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -749,10 +853,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mary Rodgers |
 | Dance Music and Vocal Arrangements | John Morris, Trude Rittman |
+| Dance Music and Vocal Arrangements by | John Morris, Trude Rittman |
+| Lyricist | Martin Charnin |
 | Music Arrangements | Luther Henderson, Ralph Burns |
 | Music Orchestrations | Luther Henderson, Ralph Burns |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Luther Henderson, Ralph Burns |
 | composer | Mary Rodgers |
 | dance/vocal arrangements | Trude Rittman |
 | lyricist | Martin Charnin |
@@ -761,21 +869,29 @@ No guest appearances recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Dances and Musical Numbers Choreographed by | Onna White |
+| Uncredited Direction and Choreography by | Herbert Ross |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
+| Hair Styles by | Ronald Demann |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Rouben Ter Arutunian |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Paul Davis |
 | Producer | John Herman, Lawrence Carr, Robert Fryer |
 | producer | John Herman |
 
@@ -783,9 +899,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Assistant to Mr. Rosenstock | Joyce Brown |
+| Assistant to Rouben Ter-Arutunian, Costumes | Patton Campbell |
+| Assistant to Rouben Ter-Arutunian, Scenery | Richard Casler |
 | Company Manager | Sam Pagliaro |
 | General Manager | Joseph Harris |
 | Press Representative | Betty Lee Hunt |
+| Production Associate | Robert Linden |
 | Production Stage Manager | Robert Linden |
 | Stage Manager | David Bean, James Cresson, Jonathan Anderson, Paul Davis |
 | press representative | Betty Lee Hunt |
@@ -834,3 +955,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hot Spot (musical)](https://en.wikipedia.org/wiki/Hot_Spot_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hot-spot-3006): opening-night credits, orchestra and understudies.

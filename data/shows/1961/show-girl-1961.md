@@ -113,7 +113,7 @@ people:
       name: "Charles Gaynor"
       person_id: "16339"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Hunter"
       person_id: "94274"
     - department: "music"
@@ -262,6 +262,9 @@ people:
     - role: "Eugene O'Neill Theatre General Manager"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,8 +397,8 @@ No guest appearances recorded.
 | Composer | Charles Gaynor |
 | Lyricist | Charles Gaynor |
 | Music Orchestrations | Robert Hunter |
-| Music orchestrated by | Robert Hunter |
 | Musical Director | Robert Hunter |
+| Orchestrator | Robert Hunter |
 | assistant musical director | Sam Goldstein |
 | lyricist | Charles Gaynor |
 | orchestrator (additional orchestrations) | Clare Grundman |
@@ -435,6 +438,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jeff Warren |
+| Assistant to Oliver Smith | Jack Brown |
 | Company Manager | Paul Groll |
 | Eugene O'Neill Theatre General Manager | Richard Horner |
 | General Manager | Michael Goldreyer |

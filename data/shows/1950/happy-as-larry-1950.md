@@ -177,7 +177,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mrs. Larry"
+      performer: "Wana Allison"
+      person_id: "109385"
+      covers: null
+      start: null
+      end: null
+    - character: "The Widow"
+      performer: "Barbara Ashley"
+      person_id: "8118"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry"
+      performer: "Frank Milton"
+      person_id: "35778"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kenneth Utt"
+      person_id: "89528"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -288,9 +312,36 @@ people:
     - role: "stage manager"
       name: "Monroe B Hack"
       person_id: "81688"
-    - role: "Stage Manager"
+    - role: "General Manager"
+      name: "Al Golden"
+      person_id: "ibdbp-algolden"
+    - role: "General Stage Manager"
       name: "Monroe B Hack"
       person_id: "81688"
+    - role: "1st Assistant Stage Manager"
+      name: "Irving Stiber"
+      person_id: "ibdbp-irvingstiber"
+    - role: "2nd Assistant Stage Manager"
+      name: "Kenneth Utt"
+      person_id: "89528"
+    - role: "3rd Assistant Stage Manager"
+      name: "William Hogue"
+      person_id: "110862"
+    - role: "Assistant to Mr. Sillman"
+      name: "Jacqueline Adams"
+      person_id: "50921"
+    - role: "Casting Consultant"
+      name: "Deborah Coleman"
+      person_id: "22672"
+    - role: "Press Representative"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Assistant"
+      name: "Michael Gross"
+      person_id: "78734"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,11 +383,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -407,7 +456,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Larry | Frank Milton | Understudy/Swing |
+| Mrs. Larry | Wana Allison | Understudy/Swing |
+| The Widow | Barbara Ashley | Understudy/Swing |
+| Understudy/Swing | Kenneth Utt | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -464,7 +518,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Monroe B Hack |
+| 1st Assistant Stage Manager | Irving Stiber |
+| 2nd Assistant Stage Manager | Kenneth Utt |
+| 3rd Assistant Stage Manager | William Hogue |
+| Assistant to Mr. Sillman | Jacqueline Adams |
+| Casting Consultant | Deborah Coleman |
+| General Manager | Al Golden |
+| General Stage Manager | Monroe B Hack |
+| Press Assistant | Michael Gross |
+| Press Representative | David Lipsky, Phillip Bloom |
 | stage manager | Monroe B Hack |
 
 ## Orchestra
@@ -512,14 +574,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

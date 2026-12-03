@@ -472,7 +472,7 @@ people:
       name: "Anthony Burgess"
       person_id: "6137"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -530,7 +530,7 @@ people:
     - department: "design"
       role: "Scenic Design"
       name: "John T. Jensen, Jr."
-      person_id: "pbp-johntjensenjr"
+      person_id: "ibdbp-johntjensenjr"
     - department: "design"
       role: "Costume Design"
       name: "Desmond Heeley"
@@ -820,8 +820,8 @@ No guest appearances recorded.
 | Incidental music by | Clay Fullum |
 | Lyricist | Anthony Burgess |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Thomas Pierson |
+| Orchestrator | Philip J Lang |
 | bookwriter/lyricist | Anthony Burgess |
 | composer | Michael J Lewis |
 | orchestrator | Philip J Lang |

@@ -204,6 +204,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John T. Jensen, Jr."
+      person_id: "ibdbp-johntjensenjr"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,6 +361,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Foltz |
+| Assistant to Mr. Mielziner | John T. Jensen, Jr., Leor C Warner |
 | Company Manager | Oliver W Nicoll |
 | General Manager | Edward H Davis |
 | Press Representative | Harvey B Sabinson, Lee Solters, Robert Larkin |

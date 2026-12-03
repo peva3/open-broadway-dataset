@@ -382,6 +382,10 @@ people:
       role: "Associate Choreographer"
       name: "Toni Kaye"
       person_id: "105800"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Toni Kaye"
+      person_id: "105800"
     - department: "design"
       role: "hair designer"
       name: "Marc Daniels"
@@ -506,15 +510,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "Casting"
       name: "Stuart Howard Associates"
       person_id: "101839"
     - role: "General Press Representative"
       name: "Mark Goldstaub Public Relations"
       person_id: "pbp-markgoldstaubpublicrelations"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -687,6 +694,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Toni Kaye |
 | Associate Choreographer | Toni Kaye |
 | Choreographer | Ernest O Flatt |
 | Director | Ernest O Flatt |
@@ -724,13 +732,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Clifford Schwartz |
 | Casting | Stuart Howard, Stuart Howard Associates |
 | Dance Captain | Robin Kersey |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
+| Music Contractor | Seymour Red Press |
 | Production Stage Manager | Larry Forde |
-| Production Supervisor | Jeremiah J Harris |
+| Production Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | Stage Manager | Mark Rubinsky |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Clifford Schwartz |

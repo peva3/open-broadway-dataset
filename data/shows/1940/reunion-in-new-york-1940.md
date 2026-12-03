@@ -240,6 +240,14 @@ people:
       name: "George Heinz"
       person_id: "pbp-georgeheinz"
     - department: "music"
+      role: "Composer"
+      name: "André Singer"
+      person_id: "4850"
+    - department: "music"
+      role: "Composer"
+      name: "Werner Michel"
+      person_id: "pbp-wernermichel"
+    - department: "music"
       role: "Lyricist"
       name: "David Greggory"
       person_id: "pbp-davidgreggory"
@@ -489,6 +497,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | André Singer, Werner Michel |
 | Lyricist | Berenece Kazounoff, David Greggory |
 | Musical Director | George Heinz, Hans Herberth |
 | composer (additional) | Bert Silving |

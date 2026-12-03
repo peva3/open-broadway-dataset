@@ -464,6 +464,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Constable Warren"
+      performer: "E. Irving Locke"
+      person_id: "ibdbp-eirvinglocke"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Emily Webb"
       performer: "Teresa Wright"
@@ -506,6 +513,10 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "Producer"
       name: "Jed Harris"
@@ -541,7 +552,17 @@ people:
     - role: "Press Representative"
       name: "Robert Reud"
       person_id: "94727"
-  orchestra: []
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
+    - role: "Assistant Stage Manager"
+      name: "William Roehrick"
+      person_id: "111407"
+  orchestra:
+    - instrument: "Organ"
+      performer: "Bernice Richmond"
+      person_id: "9765"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Leon Rose"
@@ -630,7 +651,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -692,6 +712,7 @@ No pre-Broadway engagement recorded.
 | Baseball Player | Alfred Ryder |
 | Baseball Player | Alfred Ryder |
 | Constable Warren | E Irving Lock |
+| Constable Warren | E. Irving Locke |
 | Dr. Gibbs | Jay Fassett |
 | Emily Webb | Teresa Wright |
 | Emily Webb | Martha Scott |
@@ -787,6 +808,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | costume designer | Helene Pons |
 
 ## Producing and Management
@@ -799,8 +821,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Thomas Coley |
+| Assistant Stage Manager | Thomas Coley, William Roehrick |
 | Casting | Jane Broder |
+| Company Manager | Thomas Bodkin |
 | Press Representative | Robert Reud |
 | Stage Manager | Edward P Goodnow, Thomas Morgan |
 | assistant stage manager | William Roehrick |
@@ -811,7 +834,9 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organ | Bernice Richmond |
 
 ## Other Credits
 
@@ -853,7 +878,6 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -864,4 +888,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/our-town-10441): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

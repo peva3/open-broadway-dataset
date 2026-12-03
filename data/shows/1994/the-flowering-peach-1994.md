@@ -261,7 +261,7 @@ people:
       name: "Abe Jacob"
       person_id: "562"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Bobby H Grayson"
       person_id: "12285"
   producers:
@@ -512,7 +512,7 @@ No guest appearances recorded.
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Hair and Wig Design | Bobby H Grayson |
-| Hair and Wig Design by | Bobby H Grayson |
+| Hair and Wig Designer | Bobby H Grayson |
 | Lighting Design | Richard Nelson |
 | Lighting Designer | Richard Nelson |
 | Scenic Design | Ray Recht |

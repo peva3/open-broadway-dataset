@@ -275,6 +275,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Joseph Stein"
@@ -343,6 +355,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Stein"
+      name: "Sadie Stein"
+      person_id: "97797"
+    - role: "Press Associate"
+      name: "Ruth D Smuckler"
+      person_id: "97115"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -537,8 +555,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | John Gleason |
 | scenic designer | William Ritman |
@@ -556,9 +577,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | David Piel |
+| Assistant to Mr. Stein | Sadie Stein |
 | Company Manager | Ben Rosenberg |
 | General Manager | Richard Seader |
 | General Press Representative | Dorothy Ross |
+| Press Associate | Ruth D Smuckler |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Lewis Rosen |
 | advertising | Ingram Ash |
@@ -623,4 +646,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [We Bombed in New Haven](https://en.wikipedia.org/wiki/We_Bombed_in_New_Haven) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/we-bombed-in-new-haven-3426): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

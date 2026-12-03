@@ -277,6 +277,9 @@ people:
     - role: "Press Representative"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,6 +440,7 @@ No music credits recorded.
 | Company Manager | Ben Rosenberg |
 | General Manager | Victor Samrock |
 | Press Representative | Peggy Phillips, William Fields |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | Scott Jackson |
 | Stage Manager | John Armstrong |
 | assistant to mr. aronson | Lisa Jalowetz |

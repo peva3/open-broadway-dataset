@@ -113,6 +113,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Agnes"
+      performer: "Maryann Plunkett"
+      person_id: "76377"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes"
+      performer: "Judith Yerby"
+      person_id: "ibdbp-judithyerby"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -243,9 +255,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,7 +426,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Agnes | Maryann Plunkett | Understudy/Swing |
 | Agnes | Sally Klein | Understudy/Swing |
+| Agnes | Judith Yerby | Understudy/Swing |
 | Doctor Martha Livingstone; Mother Miriam Ruth | Susan Riskin | Understudy/Swing |
 
 ## Cast Replacements
@@ -467,7 +478,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Robb Lady |
 | General Manager | Edward H Davis, Theatre Now, Inc. |

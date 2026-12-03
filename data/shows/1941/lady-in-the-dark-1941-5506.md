@@ -689,6 +689,9 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "Assistant to Miss Sharaff"
+      name: "Brion"
+      person_id: "ibdbp-brion"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Lester Polakov"
@@ -1008,6 +1011,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Frank Spencer, John McCahill, Ward Tallmon |
+| Assistant to Miss Sharaff | Brion |
 | Casting | Myra Hampton Streger |
 | Company Manager | John H Potter |
 | General Manager | Morris Jacobs |

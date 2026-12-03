@@ -381,6 +381,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Voice Coach"
+      name: "Andrea Haring"
+      person_id: "4584"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,6 +572,7 @@ No guest appearances recorded.
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jack Gianino, Joe Lorden |
 | Vocal Coach | Andrea Haring |
+| Voice Coach | Andrea Haring |
 | advertising | The Golden Group |
 | casting | Judy Henderson |
 | company manager | Susan Elrod |

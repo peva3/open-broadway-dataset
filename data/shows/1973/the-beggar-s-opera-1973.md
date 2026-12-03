@@ -305,7 +305,7 @@ people:
       person_id: "57753"
     - role: "Producer"
       name: "City Center Acting Company"
-      person_id: "pbp-citycenteractingcompany"
+      person_id: "ibdbp-citycenteractingcompany"
     - role: "Producer"
       name: "John Houseman"
       person_id: "57753"
@@ -341,7 +341,7 @@ people:
       performer: "Jared Sakren"
       person_id: "53071"
       chair: null
-    - instrument: "Reed & Percussion"
+    - instrument: "Percussion"
       performer: "Peter Dvorsky"
       person_id: "89122"
       chair: null
@@ -550,7 +550,7 @@ No guest appearances recorded.
 | --- | --- |
 | Guitar | Benjamin Hendrickson, Jared Sakren |
 | Organ | Gerald Shaw |
-| Reed & Percussion | Peter Dvorsky |
+| Percussion | Peter Dvorsky |
 
 ## Other Credits
 

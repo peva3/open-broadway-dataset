@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madi Linden"
+      performer: "Marthe Errolle"
+      person_id: "ibdbp-martheerrolle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -299,6 +306,7 @@ No pre-Broadway engagement recorded.
 | Count Albert De Gronac | Robert Chisholm |
 | Lisel | Melissa Mason |
 | Madi Linden | Martha Errolle |
+| Madi Linden | Marthe Errolle |
 | Marchesa Sangiovani | Marguerite Namara |
 | Nella Vago | Helen Gleason |
 | Rubero | Frank Hornaday |

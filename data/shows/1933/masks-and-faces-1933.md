@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Paul E Martin"
       person_id: "87576"
+    - department: "direction"
+      role: "Director"
+      name: "Paul E Martin"
+      person_id: "87576"
   producers:
     - role: "Producer"
       name: "Paul E Martin"
@@ -243,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul E Martin |
 | Staging | Paul E Martin |
 | director (staging) | Paul E Martin |
 
@@ -302,3 +307,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Masks and Faces (play)](https://en.wikipedia.org/wiki/Masks_and_Faces_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/masks-and-faces-11742): opening-night credits, orchestra and understudies.

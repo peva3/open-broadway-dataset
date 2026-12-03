@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bud Lane"
+      performer: "Neil Buckley"
+      person_id: "84104"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -166,6 +173,10 @@ people:
       person_id: "72517"
     - department: "music"
       role: "Incidental Music"
+      name: "Margaret Larkin"
+      person_id: "72517"
+    - department: "music"
+      role: "Incidental music by"
       name: "Margaret Larkin"
       person_id: "72517"
     - department: "writing"
@@ -182,6 +193,10 @@ people:
       person_id: "65348"
     - department: "direction"
       role: "Staging"
+      name: "Lawrence Marston"
+      person_id: "65348"
+    - department: "direction"
+      role: "Director"
       name: "Lawrence Marston"
       person_id: "65348"
   producers:
@@ -281,6 +296,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Buck McKee | Walter Wilson |
+| Bud Lane | Neil Buckley |
 | Bud Lane | Nell Buckley |
 | Captain Jones | Robert Mulligan |
 | Dick Lane | Frank MacNeills |
@@ -318,12 +334,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Margaret Larkin |
+| Incidental music by | Margaret Larkin |
 | composer (incidental music) | Margaret Larkin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lawrence Marston |
 | Staging | Lawrence Marston |
 | director (staging) | Lawrence Marston |
 
@@ -383,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-round-up-11508): opening-night credits, orchestra and understudies.

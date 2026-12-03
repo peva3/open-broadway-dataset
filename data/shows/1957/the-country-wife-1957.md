@@ -161,6 +161,10 @@ people:
       role: "Incidental Music"
       name: "Tom Eastwood"
       person_id: "105372"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Tom Eastwood"
+      person_id: "105372"
     - department: "writing"
       role: "playwright"
       name: "William Wycherley"
@@ -191,6 +195,14 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -282,6 +294,12 @@ people:
     - role: "Press Associate"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Production Assistant"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Assistant to Motley"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,6 +475,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Tom Eastwood |
+| Incidental music by | Tom Eastwood |
 | composer (incidental music) | Tom Eastwood |
 
 ## Direction and Choreography
@@ -471,7 +490,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -490,12 +511,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill Penn |
+| Assistant to Motley | Betty Coe Armstrong |
 | Company Manager | Leonard Field |
 | General Manager | Victor Samrock |
 | Musical Personnel Manager | Morris Stonzek |
 | Press Assistant | Mae Lyons |
 | Press Associate | John L Toohey, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
+| Production Assistant | Edward H Davis |
 | Production Stage Manager | Howard Whitfield |
 | Production Supervisor | Motley |
 | Stage Manager | Fred Baker |
@@ -560,5 +583,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Wife](https://en.wikipedia.org/wiki/The_Country_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-country-wife-2659): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -301,12 +301,18 @@ people:
     - role: "Production Stage Manager"
       name: "Neil Hartley"
       person_id: "84128"
+    - role: "Assistant to Mr. Merrick"
+      name: "David M Pelham"
+      person_id: "22018"
     - role: "General Press Representative"
       name: "Harvey Sabinson"
       person_id: "ibdbp-harveysabinson"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Production Assistant"
+      name: "Eduard Fuller"
+      person_id: "27614"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,10 +527,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Assistant to Mr. Merrick | David M Pelham |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Harvey Sabinson |
 | Press Representative | Lewis Harmon, Sol Jacobson |
+| Production Assistant | Eduard Fuller |
 | Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney, Don Wilson, Roland Bull |
 | advertising | Fred Golden |

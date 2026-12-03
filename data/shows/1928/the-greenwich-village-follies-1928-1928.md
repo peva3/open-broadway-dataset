@@ -713,6 +713,22 @@ people:
       role: "Lyricist"
       name: "Nathaniel Lief"
       person_id: "83970"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Perkins"
+      person_id: "91595"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Rubens"
+      person_id: "77218"
+    - department: "music"
+      role: "Conductor"
+      name: "Arnold Johnson"
+      person_id: "6713"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harold Atteridge"
+      person_id: "43205"
     - department: "direction"
       role: "director"
       name: "J C Huffman"
@@ -749,6 +765,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Inc. The Bohemians"
@@ -762,6 +786,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -968,6 +995,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maurice Rubens, Ray Perkins |
+| Conductor | Arnold Johnson |
 | Lyricist | Max Lief, Nathaniel Lief |
 | Musical Director | Max Meth |
 | composer | Maurie Rubens |
@@ -989,7 +1018,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -997,7 +1028,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert, The Bohemians, Inc. |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.), The Bohemians, Inc. |
 | producer | Inc. The Bohemians |
 
 ## Stage Crew
@@ -1051,3 +1082,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Greenwich Village Follies](https://en.wikipedia.org/wiki/The_Greenwich_Village_Follies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-greenwich-village-follies-1928-10619): opening-night credits, orchestra and understudies.

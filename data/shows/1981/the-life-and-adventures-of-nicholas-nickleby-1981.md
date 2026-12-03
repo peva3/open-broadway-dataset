@@ -709,18 +709,6 @@ people:
       role: "Lighting Designer"
       name: "David Hersey"
       person_id: "21841"
-    - department: "design"
-      role: "Associate Scenic Design"
-      name: "Neil Peter Jampolis"
-      person_id: "84161"
-    - department: "design"
-      role: "Associate Lighting Design"
-      name: "Beverly Emmons"
-      person_id: "10931"
-    - department: "design"
-      role: "Associate Sound Design"
-      name: "Richard Fitzgerald"
-      person_id: "92720"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -831,9 +819,6 @@ people:
     - role: "Production Photographer and Playbill Cover Photograph"
       name: "Chris Davies"
       person_id: "17694"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
     - role: "Company Manager"
       name: "Robert H Wallner"
       person_id: "94194"
@@ -843,9 +828,12 @@ people:
     - role: "General Press Representative"
       name: "Cindy Valk"
       person_id: "18271"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Photographer and Playbill Cover Photograph by"
+      name: "Chris Davies"
+      person_id: "17694"
+    - role: "Assistant to Mr. Jampolis"
+      name: "Raymond Huessy"
+      person_id: "91724"
   orchestra:
     - instrument: "Piano"
       performer: "Donald Johnston"
@@ -1280,9 +1268,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Beverly Emmons |
-| Associate Scenic Design | Neil Peter Jampolis |
-| Associate Sound Design | Richard Fitzgerald |
 | Costume Design | John Napier |
 | Costume Designer | John Napier |
 | Lighting Design | David Hersey |
@@ -1308,14 +1293,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to Mr. Jampolis | Raymond Huessy |
 | Company Manager | Rob Wallner, Robert H Wallner |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Becky Flora, Cindy Valk, David LeShay, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Music Contractor | Mel Rodnon |
 | Production Coordinator | Brent Peek |
 | Production Photographer | John Napier |
 | Production Photographer and Playbill Cover Photograph | Chris Davies |
+| Production Photographer and Playbill Cover Photograph by | Chris Davies |
 | Production Stage Manager | Robert Bennett |
 | RSC Casting | Joyce Nettles |
 | RSC Company Manager | Harold Rogers |

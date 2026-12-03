@@ -613,6 +613,9 @@ people:
     - role: "Assistant in Casting"
       name: "Jane Broder"
       person_id: "52490"
+    - role: "Assistant to Mr. Rice"
+      name: "Selma Rich"
+      person_id: "99248"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -820,6 +823,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Charles Polacheck, John Triggs |
 | Assistant in Casting | Jane Broder |
+| Assistant to Mr. Rice | Selma Rich |
 | Business Manager | Victor Samrock |
 | Casting | Jane Broder |
 | Company Manager | John Tuerk |

@@ -271,11 +271,15 @@ people:
       name: "Barry Keating"
       person_id: "8550"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "James McElwaine"
       person_id: "51892"
     - department: "music"
       role: "Vocal arrangements by"
+      name: "Dianne Adams"
+      person_id: "23423"
+    - department: "music"
+      role: "Associate Musical Director"
       name: "Dianne Adams"
       person_id: "23423"
     - department: "writing"
@@ -308,6 +312,10 @@ people:
       person_id: "79373"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "TC Charlton"
+      person_id: "102869"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "TC Charlton"
       person_id: "102869"
     - department: "design"
@@ -809,12 +817,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Musical Director | Dianne Adams McDowell |
+| Associate Musical Director | Dianne Adams, Dianne Adams McDowell |
 | Composer | Barry Keating |
 | Lyricist | Barry Keating |
 | Music Orchestrations | James McElwaine |
-| Music orchestrated by | James McElwaine |
 | Musical Director | Henry Aronson |
+| Orchestrator | James McElwaine |
 | Vocal Arrangements | Dianne Adams McDowell |
 | Vocal arrangements by | Dianne Adams |
 | composer (additional music) | Freida Williams |
@@ -827,6 +835,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | TC Charlton |
 | Assistant Choreographer | TC Charlton |
 | Choreographer | Michele Assaf |
 | Director | Larry Carpenter |

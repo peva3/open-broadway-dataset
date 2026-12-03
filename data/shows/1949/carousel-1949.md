@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Penny Sinclair"
+      performer: "Evelyne Ross"
+      person_id: "ibdbp-evelyneross"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -401,6 +408,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Mullin | Louise Larabee |
 | Nettie Fowler | Christine Johnson |
 | Penny Sinclair | Evelyn Ross |
+| Penny Sinclair | Evelyne Ross |
 | Starkeeper | Calvin Thomas |
 | Susan Peters | Ruth Devorin |
 | Virginia Frazer | Jean Rogers |

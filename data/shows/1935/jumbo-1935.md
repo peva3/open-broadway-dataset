@@ -956,6 +956,13 @@ people:
       end: null
       note: null
     - character: "Circus Specialty"
+      performer: "The Nagyfys"
+      person_id: "ibdbp-thenagyfys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Circus Specialty"
       performer: "Olivette"
       person_id: "ibdbp-olivette"
       billing: null
@@ -1028,13 +1035,6 @@ people:
     - character: "Show Girl"
       performer: "Ethel Summerville"
       person_id: "ibdbp-ethelsummerville"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Circus Specialty"
-      performer: "The Nagyfys"
-      person_id: "ibdbp-thenagyfys"
       billing: null
       start: null
       end: null
@@ -1204,6 +1204,10 @@ people:
       role: "Scenic Designer"
       name: "Albert R Johnson"
       person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "Producer"
       name: "Billy Rose"
@@ -1497,6 +1501,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Reynolds, Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Albert R Johnson |
 | Scenic Designer | Albert R Johnson |
 | costume designer | James Reynolds |

@@ -536,6 +536,10 @@ people:
       name: "Edgar MacGregor"
       person_id: "26928"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "direction"
       role: "Choreography Supervised by"
       name: "Loretta Jefferson"
       person_id: "68595"
@@ -764,6 +768,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Henry LeTang |
 | Assistant Choreographer | Henry LeTang |
 | Choreographer | Felicia Sorel |
 | Choreography | Felicia Sorel |

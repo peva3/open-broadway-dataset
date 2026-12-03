@@ -123,6 +123,10 @@ people:
       role: "Staging"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
@@ -336,6 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Ferrer |
 | Staging | José Ferrer |
 
 ## Design

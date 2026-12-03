@@ -359,9 +359,6 @@ people:
     - role: "Assistant General Manager"
       name: "Tobias Beckwith"
       person_id: "105181"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -1740,7 +1737,7 @@ No guest appearances recorded.
 | Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | Tobias Beckwith |
 | Assistant Stage Manager | Maria Di Dia |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Casting | Feuer &amp; Ritzer |
 | Company Manager | Doris J. Buberl, James Fiore |
 | Dance Captain | Ron Nash |
 | General Manager | Doris J. Buberl, Norman Kean |

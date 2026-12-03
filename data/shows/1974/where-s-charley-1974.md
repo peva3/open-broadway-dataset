@@ -225,6 +225,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Student"
+      performer: "David James Carroll"
+      person_id: "22454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -244,12 +250,28 @@ people:
       role: "Music Arrangements"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Pierson"
+      person_id: "105562"
     - department: "writing"
       role: "source material (based on play)"
       name: "Brandon Thomas"
       person_id: "12672"
     - department: "writing"
       role: "bookwriter"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Abbott"
       person_id: "38274"
     - department: "direction"
@@ -304,6 +326,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Arthur Boccia"
+      person_id: "6865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -351,6 +385,30 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Music Contractor"
+      name: "Earl Shindell"
+      person_id: "26439"
+    - role: "Assistant to Mr. Pierson"
+      name: "Ben Aronov"
+      person_id: "ibdbp-benaronov"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "Production Associate"
+      name: "EJ Oshins"
+      person_id: "26292"
+    - role: "Dialect Coach"
+      name: "Marjorie Phillips"
+      person_id: "74471"
   orchestra:
     - instrument: "cello"
       performer: "David Everhart"
@@ -391,6 +449,10 @@ people:
     - instrument: "Violin"
       performer: "Ann Barak"
       person_id: "5191"
+      chair: null
+    - instrument: "Harpsicord and Piano"
+      performer: "Tom Pierson"
+      person_id: "105562"
       chair: null
   replacements: []
   guest_appearances: []
@@ -668,6 +730,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Spettigue | Leland Schwantes | Understudy/Swing |
 | Sir Francis Chesney | Craig Sandquist | Understudy/Swing |
 | Student | David Carroll | Understudy/Swing |
+| Student | David James Carroll | Understudy/Swing |
 | Young Lady | Martha Deering | Understudy/Swing |
 
 ## Cast Replacements
@@ -682,8 +745,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Arrangements | Thomas Pierson |
 | Music Director | Thomas Pierson |
+| Musical Director | Tom Pierson |
 | lyricist | Frank Loesser |
 | musical director | Tom Pierson |
 
@@ -704,8 +770,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Arthur Boccia |
+| Costume Designer | Arthur Boccia |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Arthur Boccia |
 | lighting designer | Thomas Skelton |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -721,9 +790,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson, Don Josephson |
+| Assistant to Mr. Pierson | Ben Aronov |
 | Assistant to Mr. Skelton | Shirley Prendergast |
 | Company Manager | William Conn |
+| Dialect Coach | Marjorie Phillips |
+| General Press Representative | Merle Debuskey |
+| Music Contractor | Earl Shindell |
 | Press Representative | Susan L Schulman |
+| Production Associate | EJ Oshins |
+| Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi, Randall Brooks |
 | assistant to mr. skelton | Shirley Prendergast |
 | company manager | William Conn |
@@ -740,7 +816,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Donald Palma |
 | Cello | David Everhart |
-| Harpsicord and Piano | Thomas Pierson |
+| Harpsicord and Piano | Thomas Pierson, Tom Pierson |
 | Viola | Hugh Loughran |
 | Violin | Ann Barak, Vladimir Weisman |
 | bass | Donald Palma |
@@ -810,5 +886,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Where's Charley?](https://en.wikipedia.org/wiki/Where%27s_Charley%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wheres-charley-3711): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

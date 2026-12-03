@@ -770,7 +770,7 @@ people:
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Stanley Simmons"
       person_id: "100957"
   producers:
@@ -865,6 +865,21 @@ people:
     - role: "Stage Manager"
       name: "Lawrence N Kasha"
       person_id: "65359"
+    - role: "Assistant to Mr. Engel"
+      name: "John Passaretti"
+      person_id: "58307"
+    - role: "Assistant to Mr. Kidd"
+      name: "Marc Breaux"
+      person_id: "71984"
+    - role: "Assistant to Mr. Kidd"
+      name: "Deedee Wood"
+      person_id: "22781"
+    - role: "Assistant to the Eckarts"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - role: "Assistant to the Eckarts"
+      name: "William Goodhart"
+      person_id: "110694"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1217,7 +1232,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Stanley Simmons |
+| Assistant Costume Design by | Stanley Simmons |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Lighting Design | William and Jean Eckart |
@@ -1242,6 +1257,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Lanier Davis |
+| Assistant to Mr. Engel | John Passaretti |
+| Assistant to Mr. Kidd | Deedee Wood, Marc Breaux |
+| Assistant to the Eckarts | Tharon Musser, William Goodhart |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
 | Music Contractor | Morris Stonzek |

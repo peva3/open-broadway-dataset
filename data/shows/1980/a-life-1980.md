@@ -214,9 +214,6 @@ people:
     - role: "Producer"
       name: "Lester Osterman"
       person_id: "66856"
-    - role: "Associate Producer"
-      name: "Spencer Berlin"
-      person_id: "ibdbp-spencerberlin"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -505,7 +502,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Lynne Stuart, Spencer Berlin, Spencer H Berlin |
+| Associate Producer | Lynne Stuart, Spencer H Berlin |
 | Producer | Freydberg-Cutler-Diamond Productions, Hinks Shimberg, Lester Osterman, Lester Osterman Jr., Richard Horner |
 | producer | Hinks Shimberg |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

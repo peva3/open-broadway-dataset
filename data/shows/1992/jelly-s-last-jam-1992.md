@@ -555,13 +555,9 @@ people:
       name: "Susan Birkenhead"
       person_id: "102034"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Daryl M Waters"
-      person_id: "21364"
     - department: "writing"
       role: "bookwriter"
       name: "George C Wolfe"
@@ -686,6 +682,14 @@ people:
       role: "Hair Designer"
       name: "Jeffrey Frank"
       person_id: "54294"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -723,9 +727,6 @@ people:
     - role: "Original Producer"
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
-    - role: "Associate Producer"
-      name: "Peggy Hill Rosenkranz"
-      person_id: "88585"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -799,15 +800,39 @@ people:
     - role: "Press Associate"
       name: "Carol R Fineman"
       person_id: "14804"
+    - role: "Assistant Company Manager"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
     - role: "Production Stage Manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Assistant to Mr. Henderson"
+      name: "Leonard Oxley"
+      person_id: "66430"
+    - role: "Assistant to Ms. Clarke"
+      name: "Ken Roberson"
+      person_id: "63223"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Assistant to Mr. Wagner"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - role: "Assistant to Mr. Wagner"
+      name: "Nancy E. Winters"
+      person_id: "ibdbp-nancyewinters"
+    - role: "Assistant to Ms. James"
+      name: "Stephen L Bornstein"
+      person_id: "101318"
+    - role: "Assistant to Mr. Munderloh"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Assistant to Ms. Pollitt"
+      name: "Nelson D. Lowry"
+      person_id: "ibdbp-nelsondlowry"
   orchestra:
     - instrument: "Jelly's Red Hot Peppers - Banjo"
       performer: "Steve Bargonetti"
@@ -1886,14 +1911,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Daryl M Waters, Daryl Waters |
+| Associate Conductor | Daryl Waters |
 | Composer | Jelly Roll Morton |
 | Conductor | Linda Twine |
 | Lyricist | Susan Birkenhead |
 | Music Orchestrator | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Director | Linda Twine |
 | Musical Supervisor | Luther Henderson |
+| Orchestrator | Luther Henderson |
 | associate conductor | Daryl M Waters |
 | composer | Jelly Roll Morton |
 | composer (additional) | Luther Henderson |
@@ -1917,6 +1942,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
+| Associate Lighting Design by | Peggy Eisenhauer |
 | Costume Design | Toni Leslie James |
 | Costume Designer | Toni Leslie James |
 | Hair Design | Jeffrey Frank |
@@ -1940,7 +1967,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Dentsu Inc., New York, Marilyn Hall, Peggy Hill, Peggy Hill Rosenkranz |
+| Associate Producer | Dentsu Inc., New York, Marilyn Hall, Peggy Hill |
 | Executive Producer | David, Strong, Warner, Inc. |
 | Original Producer | Center Theatre Group |
 | Producer | Margo Lion, Pamela Koslow |
@@ -1954,14 +1981,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
+| Assistant Company Manager | Joshua Rosenblum |
+| Assistant to Mr. Henderson | Leonard Oxley |
+| Assistant to Mr. Munderloh | Scott Sanders |
+| Assistant to Mr. Wagner | Atkin Pace, Nancy E. Winters |
+| Assistant to Ms. Clarke | Ken Roberson |
+| Assistant to Ms. James | Stephen L Bornstein |
+| Assistant to Ms. Pollitt | Nelson D. Lowry |
 | Casting | Hughes / Moss Casting, Stanley Soble |
 | Company Manager | Susan Gustafson |
 | Dance Captain | Ken Roberson |
 | Marketing | Caroline Jones Advertising, Inc. |
 | Musical Coordinator | John Miller |
 | Press Associate | Carol R Fineman |
-| Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
+| Press Representative | Richard Kornberg &amp; Associates |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Arturo E Porazzi, Bernita Robinson, Bonnie L Becker |
 | Technical Supervisor | Francis A Hauser |

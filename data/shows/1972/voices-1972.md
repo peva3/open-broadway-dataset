@@ -250,6 +250,9 @@ people:
     - role: "Advertising"
       name: "Willson / Frissora, Inc."
       person_id: "ibdbp-willsonfrissorainc"
+    - role: "Associate General Manager"
+      name: "David Relyea"
+      person_id: "22195"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,6 +404,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Willson / Frissora, Inc. |
+| Associate General Manager | David Relyea |
 | Casting | Howard Feuer |
 | General Manager | George Thorn, Leonard A Mulhern |
 | General Press Representative | Gifford / Wallace, Inc. |

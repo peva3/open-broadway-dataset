@@ -443,10 +443,34 @@ people:
       role: "Dance and incidental music"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Composer"
+      name: "Ervin M. Drake"
+      person_id: "ibdbp-ervinmdrake"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ervin M. Drake"
+      person_id: "ibdbp-ervinmdrake"
+    - department: "music"
+      role: "Dance and incidental music by"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ervin M. Drake"
+      person_id: "ibdbp-ervinmdrake"
     - department: "direction"
       role: "director"
       name: "Derek Goldby"
@@ -473,6 +497,18 @@ people:
       person_id: "78419"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -513,6 +549,9 @@ people:
     - role: "Press Representative"
       name: "Carl Samrock"
       person_id: "14373"
+    - role: "Assistant Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -678,10 +717,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ervin M. Drake |
 | Dance and incidental music | Peter Howard |
+| Dance and incidental music by | Peter Howard |
+| Lyricist | Ervin M. Drake |
 | Music Orchestrations | Don Walker |
 | Musical Director | Peter Howard |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Don Walker |
+| Vocal arrangements by | Don Walker |
 | composer (additional) | Jerry Bock |
 | lyricist | Ervin Drake |
 | lyricist (additional) | Sheldon Harnick |
@@ -700,8 +744,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Annals |
+| Costume Designer | Michael Annals |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Michael Annals |
+| Scenic Designer | Michael Annals |
 | costume designer | Michael Annals |
 | lighting designer | Martin Aronstein |
 
@@ -717,6 +764,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Cusack |
 | Press Representative | Carl Samrock, Max Eisen |
 | Production Manager | Tom Porter |
 | Stage Manager | Ellen Wittman, George Rondo |
@@ -770,3 +818,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Her First Roman](https://en.wikipedia.org/wiki/Her_First_Roman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/her-first-roman-3428): opening-night credits, orchestra and understudies.

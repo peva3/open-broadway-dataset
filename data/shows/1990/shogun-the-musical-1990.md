@@ -283,7 +283,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Osagi son of Lord Toranaga"
+    - character: "Osagi (son of Lord Toranaga)"
       performer: "Jason Ma"
       person_id: "pbp-jasonma"
       billing: null
@@ -463,7 +463,7 @@ people:
       name: "Paul Chihara"
       person_id: "87514"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
@@ -511,7 +511,7 @@ people:
       name: "Masahiro Kunii"
       person_id: "76418"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Kirk Peterson"
       person_id: "63932"
     - department: "design"
@@ -595,7 +595,7 @@ people:
       name: "Natasha Katz"
       person_id: "83878"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Patrik D Moreton"
       person_id: "87283"
     - department: "design"
@@ -630,12 +630,6 @@ people:
       name: "Hiroshi Sugawara"
       person_id: "47091"
     - role: "Co - Producer"
-      name: "Lloyd Phillips"
-      person_id: "pbp-lloydphillips"
-    - role: "Producer"
-      name: "Hiroshi Sugawara"
-      person_id: "47091"
-    - role: "Producer"
       name: "Lloyd Phillips"
       person_id: "pbp-lloydphillips"
   crew:
@@ -732,9 +726,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
+    - role: "Co-Dance Captain"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - role: "Co-Dance Captain"
+      name: "Jason Ma"
+      person_id: "pbp-jasonma"
+    - role: "Fight Captain"
+      name: "Eric Chan"
+      person_id: "31127"
   orchestra:
     - instrument: "John Blackthorne"
       performer: "Philip Casnoff"
@@ -1000,7 +1000,7 @@ No pre-Broadway engagement recorded.
 | Ninja Attacker | Tito Abeleda |
 | Ninja Attacker | Cheri Nakamura |
 | Ninja Attacker | Ron Navarre |
-| Osagi son of Lord Toranaga | Jason Ma |
+| Osagi (son of Lord Toranaga) | Jason Ma |
 | Performer | Ted Hewlett |
 | Performer | Victoria Lee |
 | Performer | Herman Sebek |
@@ -1060,8 +1060,8 @@ No guest appearances recorded.
 | Composer | Paul Chihara |
 | Lyricist | John Driver |
 | Music Orchestrations | David Cullen |
-| Music orchestrated by | David Cullen |
 | Musical Director | Edward G Robinson |
+| Orchestrator | David Cullen |
 | associate conductor | Janet Aycock |
 | bookwriter/lyricist | John Driver |
 | composer | Paul Chihara |
@@ -1074,8 +1074,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | J Steven White |
-| Choreographer | Kirk Peterson, Michael Smuin |
+| Choreographer | Michael Smuin |
 | Co - Choreographer | Kirk Peterson |
+| Co-Choreographed by | Kirk Peterson |
 | Director | Michael Smuin |
 | Fight Director | Masahiro Kunii |
 | assistant director | J Steven White |
@@ -1093,7 +1094,7 @@ No guest appearances recorded.
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
-| Hair and Wig Design by | Patrik D Moreton |
+| Hair and Wig Designer | Patrik D Moreton |
 | Japanese Costume Design Consultant | Atsuko Degawa |
 | Lighting Design | Natasha Katz |
 | Lighting Designer | Natasha Katz |
@@ -1117,7 +1118,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Hiroshi Sugawara, Lloyd Phillips |
-| Producer | Haruki Kadokawa, Hiroshi Sugawara, James Clavell, Joseph Harris, Lloyd Phillips |
+| Producer | Haruki Kadokawa, James Clavell, Joseph Harris |
 | producer | Haruki Kadokawa |
 | producer (co-producer) | Hiroshi Sugawara |
 
@@ -1125,13 +1126,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Fight Captain | Kenji Nakao |
 | Captain General Ferriera | Lee Lobenhofer |
 | Casting | Hughes / Moss Casting |
 | Co - Dance Captain | Jason Ma, JoAnn M Hunter |
+| Co-Dance Captain | Jason Ma, JoAnn M Hunter |
 | Company Manager | Robb Lady |
-| Fight Captain | Eric YL Chan |
+| Fight Captain | Eric Chan, Eric YL Chan |
 | General Manager | Joseph Harris |
 | Press Representative | Shirley+Herz+Associates |
 | Production Coordinator | Fred Gallo Jr. |

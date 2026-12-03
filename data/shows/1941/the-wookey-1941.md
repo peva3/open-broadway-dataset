@@ -308,6 +308,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Assistant to Jo Mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -475,6 +478,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Postance |
+| Assistant to Jo Mielziner | George Jenkins |
 | General Manager | Lewis J Deak |
 | Press Representative | Richard Maney, Ted Goldsmith |
 | Stage Manager | Karl Nielsen |

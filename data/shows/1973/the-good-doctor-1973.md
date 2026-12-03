@@ -146,7 +146,7 @@ people:
       name: "Sander Hacker"
       person_id: "98445"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "John Kasarda"
       person_id: "57861"
   producers:
@@ -384,7 +384,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | John Kasarda |
+| Assistant Scenic Design by | John Kasarda |
 | Costume Design | Tony Walton |
 | Costume Designer | Tony Walton |
 | Lighting Design | Tharon Musser |

@@ -37,14 +37,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performed October 21, 24, & 25 Performer"
+    - character: "Performer Performed October 21, 24, & 25"
       performer: "The Attractions"
       person_id: "ibdbp-theattractions"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Performed October 22 & 23 Performer"
+    - character: "Performer Performed October 22 & 23"
       performer: "The Confederates"
       person_id: "ibdbp-theconfederates"
       billing: null
@@ -66,12 +66,6 @@ people:
     - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
-    - role: "Associate Producer"
-      name: "Jonathan Scharer"
-      person_id: "59192"
-    - role: "Associate Producer"
-      name: "Peter Kapp"
-      person_id: "ibdbp-peterkapp"
   crew:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
@@ -169,9 +163,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performed October 21, 24, & 25 Performer | The Attractions |
-| Performed October 22 & 23 Performer | The Confederates |
 | Performer | Elvis Costello |
+| Performer Performed October 21, 24, & 25 | The Attractions |
+| Performer Performed October 22 & 23 | The Confederates |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -205,7 +199,6 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jonathan Scharer, Peter Kapp |
 | Producer | Ron Delsener |
 | producer | Ron Delsener |
 

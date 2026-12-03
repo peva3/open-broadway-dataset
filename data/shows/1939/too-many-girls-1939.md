@@ -592,6 +592,10 @@ people:
       role: "Scenic Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "Producer"
       name: "George Abbott"
@@ -803,6 +807,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 

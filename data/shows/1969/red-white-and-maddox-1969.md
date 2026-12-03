@@ -342,9 +342,6 @@ people:
     - role: "Producer"
       name: "Arthur Miller"
       person_id: "7189"
-    - role: "Associate Producer"
-      name: "Arthur Miller"
-      person_id: "7189"
   crew:
     - role: "Production Stage Manager"
       name: "Peter J. Perry"
@@ -527,7 +524,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Arthur Miller, William Domnitz |
+| Associate Producer | William Domnitz |
 | Producer | Arthur Miller, Edward Padula |
 | producer | Edward Padula |
 

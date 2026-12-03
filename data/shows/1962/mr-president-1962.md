@@ -719,7 +719,7 @@ people:
       name: "Irving Berlin"
       person_id: "48723"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "writing"
@@ -888,6 +888,15 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "House Manager"
+      name: "Leon Spachner"
+      person_id: "66276"
+    - role: "Dance Captain"
+      name: "Bob Bakanic"
+      person_id: "11921"
+    - role: "Assistant to Miss Aldredge"
+      name: "Connie Ross"
+      person_id: "19469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1184,8 +1193,8 @@ No guest appearances recorded.
 | Composer | Irving Berlin |
 | Lyricist | Irving Berlin |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Jay Blackton |
+| Orchestrator | Philip J Lang |
 | assistant conductor | Woody Kessler |
 | dance music arranger | Jack Elliott |
 | lyricist | Irving Berlin |
@@ -1237,9 +1246,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beau Tilden, Bob LaCrosse |
+| Assistant to Miss Aldredge | Connie Ross |
 | Company Manager | Warren O'Hara |
-| Dance Captain | Robert Bakanic |
+| Dance Captain | Bob Bakanic, Robert Bakanic |
 | General Manager | Herman Bernstein |
+| House Manager | Leon Spachner |
 | Music Copyist | Thomas Brown |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Howard Whitfield |

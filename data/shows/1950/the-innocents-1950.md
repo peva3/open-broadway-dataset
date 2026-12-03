@@ -171,6 +171,9 @@ people:
     - role: "Press Representative"
       name: "Harry Forwood"
       person_id: "43970"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,6 +387,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jeffrey Potter |
+| Assistant to Mr. Mielziner | John Harvey |
 | General Manager | Robert Rapport |
 | Press Representative | Harry Forwood |
 | Stage Manager | Stanley Gould |

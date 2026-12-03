@@ -79,7 +79,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Irene Elliott"
+      performer: "Jan Sherwood"
+      person_id: "52431"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Elliott"
+      performer: "Haila Stoddard"
+      person_id: "42849"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -228,11 +240,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -300,7 +310,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Irene Elliott | Haila Stoddard | Understudy/Swing |
+| Irene Elliott | Jan Sherwood | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -399,14 +412,11 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

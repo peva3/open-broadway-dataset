@@ -818,7 +818,7 @@ people:
       name: "Matt Dubey"
       person_id: "76573"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
     - department: "music"
@@ -999,6 +999,9 @@ people:
     - role: "Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Production Assistant"
+      name: "Paul Libin"
+      person_id: "87782"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1418,9 +1421,9 @@ No guest appearances recorded.
 | Assistant Conductor | Max Tarr |
 | Composer | Harold Karr |
 | Lyricist | Matt Dubey |
-| Music orchestrated by | Ted Royal |
 | Musical Director | Irving Actman, Jay Blackton |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | assistant conductor | Max Tarr |
 | composer | Harold Karr |
 | dance music arranger | Roger Adams |
@@ -1473,6 +1476,7 @@ No guest appearances recorded.
 | General Manager | Herman Bernstein |
 | Music Copyist | Carl Pagano |
 | Press Representative | Abner D Klipstein, Leo Freedman, Reginald Denenholz, Walter Alford, William Fields |
+| Production Assistant | Paul Libin |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | John Scott, Lo Hardin, Paul Libin, Word Baker |
 | assistant to irene sharaff | Patricia Zipprodt |

@@ -207,6 +207,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gerry, Michael"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Rosemary McNamara"
+      person_id: "96293"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -234,10 +246,6 @@ people:
       role: "Choreographer"
       name: "Terry John Bates"
       person_id: "103554"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Brian Brady"
-      person_id: "ibdbp-brianbrady"
     - department: "design"
       role: "scenic designer"
       name: "Joe Vanek"
@@ -269,7 +277,7 @@ people:
     - department: "design"
       role: "Associate Set Designer"
       name: "Duke Durfee"
-      person_id: "pbp-dukedurfee"
+      person_id: "ibdbp-dukedurfee"
     - department: "design"
       role: "Associate Lighting Designer"
       name: "Mike Baldassari"
@@ -291,11 +299,11 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Duke Durfee"
-      person_id: "pbp-dukedurfee"
+      person_id: "ibdbp-dukedurfee"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
   producers:
@@ -375,9 +383,9 @@ people:
     - role: "General Press Representative"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Casting Consultant"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1080,9 +1088,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Agnes; Chris | Bernadette Quigley | Understudy/Swing |
 | Gerry, Michael | Kenneth L Marks | Understudy/Swing |
+| Gerry, Michael | Robert Emmet | Understudy/Swing |
 | Gerry; Michael | Ken Marks | Understudy/Swing |
 | Jack | Liam Gannon | Understudy/Swing |
 | Kate | Alma Cuervo | Understudy/Swing |
+| Kate | Rosemary McNamara | Understudy/Swing |
 | Maggie; Rose | Selena Carey Jones | Understudy/Swing |
 
 ## Cast Replacements
@@ -1103,7 +1113,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Brian Brady |
 | Choreographer | Terry John Bates |
 | Director | Patrick Mason |
 | choreographer | Terry John Bates |
@@ -1113,9 +1122,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Baldassari |
-| Assistant Scenic Design | Duke Durfee |
+| Associate Lighting Design by | Michael Baldassari |
 | Associate Lighting Designer | Mike Baldassari |
+| Associate Scenic Design by | Duke Durfee |
 | Associate Set Designer | Duke Durfee |
 | Costume Design | Joe Vanek |
 | Costume Designer | Joe Vanek |
@@ -1143,7 +1152,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Casting Consultant | Hughes / Moss Casting |
 | Company Manager | Nancy Simmons |
 | General Manager | Joseph Harris |
 | General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |

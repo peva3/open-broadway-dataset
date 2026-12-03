@@ -205,9 +205,6 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
-    - role: "Producer"
-      name: "Aldrich & Myers"
-      person_id: "ibdbp-aldrichmyers"
   crew: []
   orchestra: []
   replacements: []
@@ -351,7 +348,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Aldrich & Myers, Richard Aldrich, Richard Meyers |
+| Producer | Richard Aldrich, Richard Meyers |
 | producer | Richard Meyers |
 
 ## Stage Crew

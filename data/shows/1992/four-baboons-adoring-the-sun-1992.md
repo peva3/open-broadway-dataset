@@ -225,7 +225,7 @@ people:
       name: "Stephen Edwards"
       person_id: "101252"
     - department: "music"
-      role: "Incidental music by"
+      role: "Composer"
       name: "Stephen Edwards"
       person_id: "101252"
     - department: "writing"
@@ -344,6 +344,34 @@ people:
       role: "Hair Designer"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Edward Check"
+      person_id: "ibdbp-edwardcheck"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Scott Anderson"
+      person_id: "ibdbp-scottanderson"
+    - department: "design"
+      role: "Assistant Designer/Props"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant Designer/Props"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Designer/Props"
+      name: "Charles E McCarry"
+      person_id: "16231"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -670,8 +698,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Edwards |
 | Incidental Music | Stephen Edwards |
-| Incidental music by | Stephen Edwards |
 | Musical Director | Michael Barrett |
 | composer (incidental music) | Stephen Edwards |
 | musical director | Michael Barrett |
@@ -692,6 +720,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Patrick Chevillot |
+| Assistant Designer/Props | Ann Waugh, Charles E McCarry, Larry Gruber |
+| Assistant Scenic Design by | Edward Check |
+| Assistant Sound Design by | Scott Anderson |
+| Associate Lighting Design by | Dawn Chiang |
 | Costume Design | Willa Kim |
 | Costume Designer | Willa Kim |
 | Hair Design | Angela Gari |

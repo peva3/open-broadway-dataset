@@ -190,7 +190,7 @@ people:
       name: "David Aldrich"
       person_id: "21486"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Aldrich"
       person_id: "21486"
     - department: "writing"
@@ -431,8 +431,8 @@ No guest appearances recorded.
 | Composer | David Aldrich |
 | Lyricist | David Aldrich |
 | Music Orchestrations | David Aldrich |
-| Music orchestrated by | David Aldrich |
 | Musical Director | Martin Silvestri |
+| Orchestrator | David Aldrich |
 | assistant conductor | Jeffrey Waxman |
 | composer | David Aldrich |
 | lyricist | Edward Gorey |

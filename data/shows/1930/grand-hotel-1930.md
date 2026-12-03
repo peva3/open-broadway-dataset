@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gigolo"
+      performer: "Milton LeRoy"
+      person_id: "80101"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -373,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Flaemmchen | Hortense Alden |
 | Gerstenkorn | Harry Hanlon |
 | Gigolo | Clarence Rock |
+| Gigolo | Milton LeRoy |
 | Grusinskaia | Eugenie Leontovich |
 | Inspectress | Florence Pendleton |
 | Justice Zinnowitz | Harry D Southard |

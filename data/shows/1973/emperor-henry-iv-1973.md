@@ -232,9 +232,6 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
-    - role: "Press Representative"
-      name: "Rogers, Cowan & Brenner"
-      person_id: "ibdbp-rogerscowanbrenner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,7 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Rogers, Cowan & Brenner |
+| Press Representative | Ben Washer |
 | Production Stage Manager | William Weaver |
 | Stage Manager | George Boyd |
 | press representative | Ben Washer |

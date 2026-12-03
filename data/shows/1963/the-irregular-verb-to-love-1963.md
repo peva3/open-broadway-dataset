@@ -93,7 +93,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hedda Rankin"
+      performer: "Paddy Edwards"
+      person_id: "86547"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -167,9 +173,18 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
     - role: "Press Representative"
       name: "Philip Bloom"
       person_id: "ibdbp-philipbloom"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -210,11 +225,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -270,7 +283,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hedda Rankin | Paddy Edwards | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -316,7 +331,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | C Edwin Knill |
 | Press Representative | Ben Washer, Philip Bloom, Phillip Bloom |
+| Production Stage Manager | Ben Janney |
 | Stage Manager | Ben Janney |
 | press representative | Ben Washer |
 | stage manager | Ben Janney |
@@ -351,14 +369,13 @@ An eccentric British family, including a mother who blows up a fur store to prot
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

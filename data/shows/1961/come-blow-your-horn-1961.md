@@ -173,6 +173,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peggy Evans, Connie Dayton"
+      performer: "Millette Alexander"
+      person_id: "79969"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie Dayton, Peggy Evans"
+      performer: "Joan Anderson"
+      person_id: "pbp-joananderson"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Baker"
+      performer: "James J. Cordes"
+      person_id: "ibdbp-jamesjcordes"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Baker"
+      performer: "Ron Rifkin"
+      person_id: "95681"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -412,10 +436,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alan Baker | Fred Starbuck | Understudy/Swing |
+| Alan Baker | James J. Cordes | Understudy/Swing |
 | Buddy Baker | Martin Huston | Understudy/Swing |
+| Buddy Baker | Ron Rifkin | Understudy/Swing |
+| Connie Dayton, Peggy Evans | Joan Anderson | Understudy/Swing |
 | Connie Dayton; Peggy Evans | Natalie Ross | Understudy/Swing |
 | Mr. Baker | E M Margolese | Understudy/Swing |
 | Mrs. Baker | Carolyn Brenner | Understudy/Swing |
+| Peggy Evans, Connie Dayton | Millette Alexander | Understudy/Swing |
 
 ## Cast Replacements
 

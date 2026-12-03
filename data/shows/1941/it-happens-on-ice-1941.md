@@ -772,7 +772,7 @@ people:
       name: "Catherine Littlefield"
       person_id: "15412"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Robert Linden"
       person_id: "94425"
     - department: "design"
@@ -1027,7 +1027,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Robert Linden |
+| Assistant Choreographed by | Robert Linden |
 | Choreographer | Catherine Littlefield |
 | Choreography | Catherine Littlefield, Gene Snyder |
 | Director | Leon Leonidoff |

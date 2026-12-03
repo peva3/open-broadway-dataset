@@ -69,10 +69,6 @@ people:
       role: "Conductor"
       name: "Wally Harper"
       person_id: "108876"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Mack Schlefer"
-      person_id: "71197"
     - department: "design"
       role: "sound designer"
       name: "Fred Miller"
@@ -183,9 +179,9 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Music Contractor"
+      name: "John Beal"
+      person_id: "56869"
   orchestra:
     - instrument: "Keyboard Coordinator"
       performer: "John Clifton"
@@ -345,7 +341,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Mack Schlefer |
 | Conductor | Wally Harper |
 | Music Arrangements | Wally Harper |
 | assistant conductor | Mack Schlefer |
@@ -390,7 +385,8 @@ No direction and choreography credits recorded.
 | Advertising | Attisano Levine, Inc. |
 | Company Manager | Bruce Birkenhead |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
+| Music Contractor | John Beal |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Jane E Cooper |
 | Technical Supervisor | Theatrical Services, Inc. |

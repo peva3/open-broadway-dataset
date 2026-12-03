@@ -560,7 +560,7 @@ people:
       name: "William Hammerstein"
       person_id: "110796"
     - department: "direction"
-      role: "Based the original choreography by"
+      role: "Based on the original choreography by"
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
@@ -616,6 +616,9 @@ people:
     - role: "Stage Manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Assistant to Mr. Hammerstein"
+      name: "Michael Shurtleff"
+      person_id: "79177"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -821,8 +824,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the original choreography by | Michael Kidd |
 | Based the original choreography | Michael Kidd |
-| Based the original choreography by | Michael Kidd |
 | Choreographer | Onna White |
 | Director | William Hammerstein |
 | Staging | William Hammerstein |
@@ -852,6 +855,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Hammerstein | Michael Shurtleff |
 | Costume Supervisor | Frank Spencer |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | Richard Blofson |

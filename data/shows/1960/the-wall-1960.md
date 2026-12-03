@@ -478,6 +478,15 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Assistant to Mr. Da Costa"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - role: "Assistant to Mr. Bay"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,6 +670,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Joseph Bernard, Robert Burr |
+| Assistant to Mr. Bay | Robert Randolph |
+| Assistant to Mr. Da Costa | Robert Merriman |
+| Assistant to Mr. Taylor | George Sullivan |
 | Casting | Lillian Stein |
 | Company Manager | Richard Seader |
 | General Manager | Max Allentuck |

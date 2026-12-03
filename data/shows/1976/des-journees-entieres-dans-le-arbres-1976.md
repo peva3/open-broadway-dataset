@@ -110,6 +110,10 @@ people:
       role: "Lighting Designer"
       name: "Geneviève Soubirou"
       person_id: "38145"
+    - department: "design"
+      role: "Settings supervised by"
+      name: "Mason Arvold"
+      person_id: "76426"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,9 +152,6 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
     - role: "Stage Manager"
       name: "Dominique Ehlinger"
       person_id: "ibdbp-dominiqueehlinger"
@@ -281,6 +282,7 @@ No music credits recorded.
 | Lighting Designer | Geneviève Soubirou |
 | Scenic Designer | Atelier du Theatre d'Orsay |
 | Settings Supervisor | Mason Arvold |
+| Settings supervised by | Mason Arvold |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Geneviève Soubirou |
 
@@ -299,7 +301,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Stage Manager | Dominique Ehlinger |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

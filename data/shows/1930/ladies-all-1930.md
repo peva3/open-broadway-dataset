@@ -88,7 +88,18 @@ people:
       role: "Adaptation"
       name: "Elmer Harris"
       person_id: "30157"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Marcel Varnel"
+      person_id: "ibdbp-marcelvarnel"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+  producers:
+    - role: "Producer"
+      name: "Shubert Theatre Corporation (Lee and J. J. Shubert, Directors)"
+      person_id: "ibdbp-shuberttheatrecorporationleeandjjshubertdirectors"
   crew: []
   orchestra: []
   replacements: []
@@ -202,15 +213,21 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Marcel Varnel |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | Rollo Wayne |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Shubert Theatre Corporation (Lee and J. J. Shubert, Directors) |
 
 ## Stage Crew
 
@@ -257,3 +274,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ladies-all-11133): opening-night credits, orchestra and understudies.

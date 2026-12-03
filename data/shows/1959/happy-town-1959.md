@@ -644,9 +644,6 @@ people:
     - role: "Producer"
       name: "B &amp; M Productions"
       person_id: "pbp-bampmproductions"
-    - role: "Producer"
-      name: "B & M Productions"
-      person_id: "ibdbp-bmproductions"
   crew:
     - role: "stage manager"
       name: "Jim Cavanaugh"
@@ -919,7 +916,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | B & M Productions, B &amp; M Productions |
+| Producer | B &amp; M Productions |
 | producer | Mitchell May |
 
 ## Stage Crew

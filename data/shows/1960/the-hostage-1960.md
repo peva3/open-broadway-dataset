@@ -256,6 +256,9 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Production Assistant"
+      name: "Harriet Slaughter"
+      person_id: "43594"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,6 +453,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Abner D Klipstein, John L Toohey |
+| Production Assistant | Harriet Slaughter |
 | Production Stage Manager | Perry Bruskin |
 | Production Supervisor | Bill Ross |
 | Stage Manager | Bernard Pollack |

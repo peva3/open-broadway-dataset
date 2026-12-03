@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Art Winton"
+      performer: "Lucian Self"
+      person_id: "69775"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -277,6 +284,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Art Winton | Lucian Self |
 | Art Winton | Lucien Self |
 | Corinne Bassett | Enid Markey |
 | Dan Harmon | Ben Laughlin |

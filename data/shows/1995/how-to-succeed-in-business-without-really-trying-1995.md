@@ -574,10 +574,6 @@ people:
       name: "Frank Loesser"
       person_id: "35685"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Danny Troob"
-      person_id: "21214"
-    - department: "music"
       role: "Vocal arrangements by"
       name: "Ted Sperling"
       person_id: "103286"
@@ -635,6 +631,10 @@ people:
       person_id: "109592"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Lisa Leguillou"
+      person_id: "68013"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Lisa Leguillou"
       person_id: "68013"
     - department: "design"
@@ -1744,7 +1744,6 @@ No guest appearances recorded.
 | Incidental Music Arrangements | Ted Sperling |
 | Incidental music arranged by | Ted Sperling |
 | Lyricist | Frank Loesser |
-| Music orchestrated by | Danny Troob |
 | Musical Director | Ted Sperling |
 | Orchestrator | Danny Troob |
 | Vocal Arrangements | Ted Sperling |
@@ -1759,6 +1758,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Lisa Leguillou |
 | Assistant Choreographer | Lisa Leguillou |
 | Choreographer | Wayne Cilento |
 | Director | Des McAnuff |

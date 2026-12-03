@@ -235,6 +235,9 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "Assistant to Roger L. Stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,6 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Assistant to Roger L. Stevens | Jean Bankier |
 | Casting | Terry Fay |
 | General Manager | Ralph Roseman |
 | General Press Representative | Bruce Lynn, Jeffrey Richards Associates, Warren Knowlton |

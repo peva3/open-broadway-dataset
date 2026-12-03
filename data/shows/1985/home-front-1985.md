@@ -248,12 +248,18 @@ people:
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
+    - role: "Dialect Coach"
+      name: "Barrett Heins"
+      person_id: "8492"
     - role: "Press Associate"
       name: "Peter Cromarty"
       person_id: "89086"
     - role: "Press Associate"
       name: "Sam Rudy"
       person_id: "98184"
+    - role: "Assistant to Mr. Fallabella"
+      name: "Richard Schurkamp"
+      person_id: "93127"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,7 +418,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
-| Dialect Coach | Barry Heins |
+| Assistant to Mr. Fallabella | Richard Schurkamp |
+| Dialect Coach | Barrett Heins, Barry Heins |
 | General Manager | Michael Kasdan |
 | General Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Press Associate | Peter Cromarty, Sam Rudy |

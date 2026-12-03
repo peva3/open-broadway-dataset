@@ -306,13 +306,9 @@ people:
       name: "John Forster"
       person_id: "57471"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ira Hearshen"
       person_id: "48357"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Al Cavaliere"
-      person_id: "1549"
     - department: "writing"
       role: "bookwriter"
       name: "Jeff Tambornino"
@@ -347,6 +343,10 @@ people:
       person_id: "75904"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Ron Chisholm"
+      person_id: "95606"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Ron Chisholm"
       person_id: "95606"
     - department: "direction"
@@ -498,6 +498,12 @@ people:
     - role: "Company Manager"
       name: "Mitzi Harder"
       person_id: "81233"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "General Press Representative"
       name: "The Jacksina Company"
       person_id: "103802"
@@ -659,13 +665,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Al Cavaliere |
 | Composer | Lee Holdridge |
 | Lyricist | John Forster |
 | Music Orchestrations | Ira Hearshen |
-| Music orchestrated by | Ira Hearshen |
 | Musical Director | Peter Howard |
 | Musical Supervisor | Stan Sheldone |
+| Orchestrator | Ira Hearshen |
 | assistant conductor | Al Cavaliere |
 | composer | Lee Holdridge |
 | lyricist | John Forster |
@@ -677,6 +682,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Ron Chisholm |
 | Assistant Choreographer | Ron Chisholm |
 | Assistant to the Director | Mary Dierson |
 | Choreographer | Mary Jane Houdina |
@@ -722,9 +728,10 @@ No guest appearances recorded.
 | Dance Captain | Ron Chisholm |
 | General Manager | Darwall Associates |
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
+| Music Contractor | Seymour Red Press |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Steven Shaw |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Reid Roman |
 | casting | Dennis D'Amico |

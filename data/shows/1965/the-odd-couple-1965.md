@@ -296,6 +296,15 @@ people:
     - role: "Press Representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Jean Rosenthal"
+      name: "Maxine Taylor"
+      person_id: "77515"
+    - role: "Assistant to Ann Roth"
+      name: "Albert Wolsky"
+      person_id: "2293"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -561,6 +570,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Ann Roth | Albert Wolsky |
+| Assistant to Jean Rosenthal | Maxine Taylor |
+| Assistant to Oliver Smith | Jack Brown |
 | Company Manager | William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

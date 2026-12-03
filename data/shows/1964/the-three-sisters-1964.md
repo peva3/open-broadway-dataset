@@ -338,7 +338,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kulygin Masha's husband"
+    - character: "Kulygin (Masha's husband)"
       performer: "Albert Paulsen"
       person_id: "ibdbp-albertpaulsen"
       billing: null
@@ -505,6 +505,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Assistant"
+      name: "Keith Cuerden"
+      person_id: "62972"
     - role: "For her aid in production details, Lee Strasberg wishes to express his gratitude to"
       name: "Tamara Daykarhanova"
       person_id: "102980"
@@ -617,7 +620,7 @@ No pre-Broadway engagement recorded.
 | Irina (Andrei's sister) | Shirley Knight |
 | Kulygin | Albert Paulson |
 | Kulygin (Masha's husband) | Albert Paulson |
-| Kulygin Masha's husband | Albert Paulsen |
+| Kulygin (Masha's husband) | Albert Paulsen |
 | Maid | Janice Mars |
 | Maid; Musician | Janice Mars |
 | Masha | Joan Potter |
@@ -706,6 +709,7 @@ No music credits recorded.
 | Assistant Stage Manager | Delos V. Smith, Jr. |
 | For her aid in production details, Lee Strasberg wishes to express his gratitude to | Tamara Daykarhanova |
 | General Manager | Arthur Waxman |
+| Production Assistant | Keith Cuerden |
 | Production Coordinator | Richard Blofson |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | John Strasberg |

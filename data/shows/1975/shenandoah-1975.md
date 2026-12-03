@@ -435,6 +435,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "David Eric"
+      person_id: "21710"
+      covers: null
+      start: null
+      end: null
     - character: "Gabriel"
       performer: "Christopher Blount"
       person_id: "18018"
@@ -474,6 +480,18 @@ people:
     - character: "James"
       performer: "Mark Zimmerman"
       person_id: "74853"
+      covers: null
+      start: null
+      end: null
+    - character: "Corporal"
+      performer: "Harry Fawcett"
+      person_id: "43953"
+      covers: null
+      start: null
+      end: null
+    - character: "Engineer"
+      performer: "Timothy Wallace"
+      person_id: "105111"
       covers: null
       start: null
       end: null
@@ -525,7 +543,7 @@ people:
       name: "Peter Udell"
       person_id: "89451"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -690,12 +708,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "Assistant to General Manager"
-      name: "Steven Suskin"
-      person_id: "101717"
     - role: "Production Stage Manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
+    - role: "Assistant to General Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
@@ -1185,7 +1203,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anne | Kathleen Gordon | Understudy/Swing |
 | Carol | J Kevin Scannell | Understudy/Swing |
 | Charlie Anderson | Edward Penn | Understudy/Swing |
+| Corporal | Harry Fawcett | Understudy/Swing |
 | Corporal; Henry; John | Robert Johanson | Understudy/Swing |
+| Engineer | Timothy Wallace | Understudy/Swing |
 | Engineer | James Bryan | Understudy/Swing |
 | Engineer; Marauder | E Allen Stevens | Understudy/Swing |
 | Gabriel | Brent Carter | Understudy/Swing |
@@ -1205,6 +1225,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sam | Richard Flanders | Understudy/Swing |
 | Sergeant Johnson | Casper Roos | Understudy/Swing |
 | Swing; John; Nathan | Matt Gavin | Understudy/Swing |
+| Understudy/Swing | David Eric | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1256,8 +1277,8 @@ No guest appearances recorded.
 | Conductor | Lynn Crigler |
 | Lyricist | Peter Udell |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Lynn Crigler |
+| Orchestrator | Don Walker |
 | associate conductor | Richard Hayman |
 | composer | Gary Geld |
 | dance music arranger | Russell Warner |

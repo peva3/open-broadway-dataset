@@ -228,7 +228,10 @@ people:
     - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,7 +274,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -387,7 +389,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Carl Fisher |
 
 ## Orchestra
 
@@ -418,7 +422,6 @@ No cast recordings, film or television adaptations recorded yet.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

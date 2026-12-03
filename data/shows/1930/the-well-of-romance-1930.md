@@ -651,17 +651,9 @@ people:
       name: "Schneider &amp; Blythe"
       person_id: "pbp-schneiderampblythe"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Gates  Morange"
-      person_id: "37806"
-    - department: "design"
       role: "Costume Designer"
       name: "Eaves Costume Company"
       person_id: "26502"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Schneider & Blythe"
-      person_id: "ibdbp-schneiderblythe"
   producers:
     - role: "producer"
       name: "G W McGregor"
@@ -884,9 +876,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company, Schneider &amp; Blythe |
-| Costume Designer | Eaves Costume Company, Schneider & Blythe |
+| Costume Designer | Eaves Costume Company |
 | Scenic Design | Gates &amp; Morange |
-| Scenic Designer | Gates  Morange |
 | costume designer | Eaves Costume Company |
 | scenic designer | Gates  Morange |
 

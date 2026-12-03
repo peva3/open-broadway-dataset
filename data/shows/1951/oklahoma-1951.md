@@ -381,13 +381,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Edmund Casper"
-      person_id: "ibdbp-edmundcasper"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Eileen Coffman"
       person_id: "ibdbp-eileencoffman"
@@ -677,7 +670,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Patricia Brooks |
 | Dancer | Peyton Townes |
 | Dancing Ensemble | Joe Ribeau |
-| Dancing Ensemble | Edmund Casper |
 | Dream Child | Audree Wilson |
 | Dream Child | Muriel Ives |
 | Dream Curley | Roy Milton |

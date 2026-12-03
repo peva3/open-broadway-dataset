@@ -206,9 +206,6 @@ people:
     - role: "Producer"
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
-    - role: "Producer"
-      name: "Goodman Theatre"
-      person_id: "ibdbp-goodmantheatre"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -288,6 +285,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,7 +579,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Bernhard, Elliot Martin, Goodman Theatre, The Goodman Theatre, The Shubert Organization |
+| Producer | Arnold Bernhard, Elliot Martin, The Goodman Theatre, The Shubert Organization |
 | producer | Theatre |
 
 ## Stage Crew
@@ -594,7 +594,7 @@ No music credits recorded.
 | Press Representative | Ben Morse, C George Willard, Eileen McMahon, Jeffrey Richards Associates, Richard Dahl, Robert Ganshaw |
 | Production Stage Manager | Joseph Drummond |
 | Stage Manager | Daniel Miller Morris |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | casting consultant | Marjorie Martin |
 | company manager | Mitzi C Harder |

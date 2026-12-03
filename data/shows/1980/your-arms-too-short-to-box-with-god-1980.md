@@ -287,7 +287,7 @@ people:
       name: "HB Barnum"
       person_id: "42762"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "HB Barnum"
       person_id: "42762"
     - department: "writing"
@@ -670,8 +670,8 @@ No guest appearances recorded.
 | Dance Music by | HB Barnum |
 | Lyricist | Alex Bradford |
 | Music Orchestrations | HB Barnum |
-| Music orchestrated by | HB Barnum |
 | Musical Director | Michael Powell |
+| Orchestrator | HB Barnum |
 | assistant conductor | Howard Grate |
 | composer (additional music) | Micki Grant |
 | composer/lyricist | Alex Bradford |

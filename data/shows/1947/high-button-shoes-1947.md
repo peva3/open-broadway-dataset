@@ -618,6 +618,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Harrison Floy"
+      performer: "Joey Faye"
+      person_id: "56655"
+      covers: null
+      start: null
+      end: null
+    - character: "Elmer Simpkins, Jr."
+      performer: "Sondra Lee"
+      person_id: "100513"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Anderson"
+      performer: "Howard Lenters"
+      person_id: "47467"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Hannah O'Leary"
+      person_id: "43074"
+      covers: null
+      start: null
+      end: null
+    - character: "Playmate of the Boy at the Picnic"
+      performer: "Aza Bard"
+      person_id: "7883"
+      covers: null
+      start: null
+      end: null
     - character: "Sara Longstreet"
       performer: "Carole Coleman"
       person_id: "14860"
@@ -630,9 +660,27 @@ people:
       covers: null
       start: null
       end: null
+    - character: "A Popular Girl"
+      performer: "Evelyn Giles"
+      person_id: "32885"
+      covers: null
+      start: null
+      end: null
     - character: "Uncle Willie"
       performer: "Fred Hearn"
       person_id: "36440"
+      covers: null
+      start: null
+      end: null
+    - character: "Stevie Longstreet"
+      performer: "Keith Russell"
+      person_id: "63019"
+      covers: null
+      start: null
+      end: null
+    - character: "A Boy at the Picnic"
+      performer: "Roy Tobias"
+      person_id: "96640"
       covers: null
       start: null
       end: null
@@ -823,6 +871,9 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. White"
+      name: "Frank Thompson"
+      person_id: "36014"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1077,15 +1128,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Boy at the Picnic | Ray Kirchner | Understudy/Swing |
+| A Boy at the Picnic | Roy Tobias | Understudy/Swing |
 | A Popular Girl | Elena Lane | Understudy/Swing |
+| A Popular Girl | Evelyn Giles | Understudy/Swing |
+| Elmer Simpkins, Jr. | Sondra Lee | Understudy/Swing |
 | Fran | Gloria Casper | Understudy/Swing |
+| Harrison Floy | Joey Faye | Understudy/Swing |
 | Henry Longstreet | Evans Davis | Understudy/Swing |
 | Hubert Ogglethorpe | Ben Murphy | Understudy/Swing |
+| Mr. Anderson | Howard Lenters | Understudy/Swing |
 | Mr. Pontdue | Nathaniel Frey | Understudy/Swing |
+| Nancy | Hannah O'Leary | Understudy/Swing |
 | Nancy | Audrey Peters | Understudy/Swing |
 | Playmate of the Boy at the Picnic | Eleonore Treiber | Understudy/Swing |
+| Playmate of the Boy at the Picnic | Aza Bard | Understudy/Swing |
 | Sara Longstreet | Carole Coleman | Understudy/Swing |
 | Stevie Longstreet | Donald Harris | Understudy/Swing |
+| Stevie Longstreet | Keith Russell | Understudy/Swing |
 | Uncle Willie | Fred Hearn | Understudy/Swing |
 
 ## Cast Replacements
@@ -1162,6 +1221,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Lenters |
+| Assistant to Mr. White | Frank Thompson |
 | Casting | Howard Hoyt |
 | Company Manager | Jesse Long |
 | General Manager | Jack Small |

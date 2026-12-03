@@ -120,6 +120,10 @@ people:
       role: "Incidental Music"
       name: "Sherman Edwards"
       person_id: "99786"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sherman Edwards"
+      person_id: "99786"
     - department: "writing"
       role: "playwright"
       name: "George Oppenheimer"
@@ -160,6 +164,18 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Edward Joy"
@@ -201,6 +217,12 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,6 +338,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sherman Edwards |
+| Incidental music by | Sherman Edwards |
 
 ## Direction and Choreography
 
@@ -329,8 +352,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Virginia Volland |
 | scenic designer | Frederick Fox |
 
@@ -346,7 +372,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Richard E French |
-| Press Representative | David Powers, Harvey B Sabinson, Lila Glaser King, Ted Goldsmith |
+| Press Representative | David Powers, Harvey B Sabinson, Harvey Sabinson, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Alan Bandler |
 | press representative | Harvey B Sabinson |
@@ -392,3 +418,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-mighty-man-is-he-2875): opening-night credits, orchestra and understudies.

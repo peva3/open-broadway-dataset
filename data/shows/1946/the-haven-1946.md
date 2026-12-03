@@ -165,6 +165,9 @@ people:
     - role: "Producer"
       name: "Johnnie Walker"
       person_id: "58902"
+    - role: "Producer"
+      name: "Violla Rubber"
+      person_id: "ibdbp-viollarubber"
   crew: []
   orchestra: []
   replacements: []
@@ -304,7 +307,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Johnnie Walker, Viola Rubber |
+| Producer | Johnnie Walker, Viola Rubber, Violla Rubber |
 | producer | Johnnie Walker |
 
 ## Stage Crew

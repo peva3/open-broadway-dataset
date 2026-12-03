@@ -644,9 +644,6 @@ people:
     - role: "Producer"
       name: "St John Ervine"
       person_id: "100727"
-    - role: "Producer"
-      name: "Demarest & Lohmuller, Inc."
-      person_id: "ibdbp-demarestlohmullerinc"
   crew: []
   orchestra: []
   replacements: []
@@ -859,7 +856,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Demarest & Lohmuller, Inc., Demarest &amp; Lohmuller, Inc, St John Ervine |
+| Producer | Demarest &amp; Lohmuller, Inc, St John Ervine |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

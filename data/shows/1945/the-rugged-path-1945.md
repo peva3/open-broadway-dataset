@@ -317,6 +317,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Edith Bowsmith"
+      performer: "Jan Sterling"
+      person_id: "52432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gil Hartnick"
+      performer: "Rex Williams"
+      person_id: "92339"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -361,10 +375,25 @@ people:
       role: "Costume Design"
       name: "Valentina"
       person_id: "pbp-valentina"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "production stage manager"
       name: "BD Kranz"
@@ -399,6 +428,12 @@ people:
     - role: "Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "Assistant to Captain Kanin"
+      name: "Don Richardson"
+      person_id: "24085"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -498,6 +533,7 @@ No pre-Broadway engagement recorded.
 | Costanzo | William Sands |
 | Dix | Sandy Campbell |
 | Doctor Querin | Edward Raquello |
+| Edith Bowsmith | Jan Sterling |
 | Edith Bowsmith | Margot Stevenson |
 | Ensemble | Simeon Ochoco |
 | Ensemble | Theodora Racaza |
@@ -517,6 +553,7 @@ No pre-Broadway engagement recorded.
 | Fred | Nick Dennis |
 | George Bowsmith | Clinton Sundberg |
 | Gil Hartnick | Efrem Zimbalist Jr. |
+| Gil Hartnick | Rex Williams |
 | Gregorio Felizardo | Vito Christi |
 | Guffey | David Stone |
 | Guffey | "ii" David Stone |
@@ -564,8 +601,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Valentina |
+| Costume Designer | Valentina |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -573,6 +613,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -580,9 +621,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Kanter, Henry Lascoe |
+| Assistant to Captain Kanin | Don Richardson |
 | Business Manager | Victor Samrock |
 | Press Representative | Walter Alford, William Fields |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Henry Lascoe |
 | assistant to captain kanin | Don Richardson |
 | business manager | Victor Samrock |
@@ -630,3 +672,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rugged Path](https://en.wikipedia.org/wiki/The_Rugged_Path) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rugged-path-1740): opening-night credits, orchestra and understudies.

@@ -1300,6 +1300,12 @@ people:
     - role: "Press Representative"
       name: "David Tebet"
       person_id: "22337"
+    - role: "Press Representative"
+      name: "Beverly Kelley"
+      person_id: "ibdbp-beverlykelley"
+    - role: "Assistant to Mr. Erik Charell"
+      name: "Frank Hall"
+      person_id: "35527"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1605,8 +1611,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Burton McEvilly, Hal Voeth, Jack Voeth, Richard Whale |
+| Assistant to Mr. Erik Charell | Frank Hall |
 | General Manager | CG Stewart |
-| Press Representative | Beverly Kelly, David Tebet, William Fields |
+| Press Representative | Beverly Kelley, Beverly Kelly, David Tebet, William Fields |
 | Stage Manager | Charles Mather |
 | assistant stage manager | Richard Whale |
 | assistant to mr. erik charell | Frank Hall |

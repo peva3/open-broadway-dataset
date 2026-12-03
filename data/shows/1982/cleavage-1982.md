@@ -266,6 +266,9 @@ people:
     - role: "General Manager"
       name: "Eddie Davis"
       person_id: "26719"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra:
     - instrument: "Keyboards"
       performer: "Keith Thompson"
@@ -439,7 +442,7 @@ No guest appearances recorded.
 | General Press Representative | Susan L Schulman |
 | Production Stage Manager | Gary Ware |
 | Stage Manager | Arlene Grayson |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Jon Wilner |
 | assistant company manager | Kathryn Frawley |
 | associate general manager | Charlotte W Wilcox |

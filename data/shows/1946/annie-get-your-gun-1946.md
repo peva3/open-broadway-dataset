@@ -848,6 +848,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Annie Oakley"
+      performer: "Marjorie Knapp"
+      person_id: "74426"
+      covers: null
+      start: null
+      end: null
     - character: "Iron Tail, Wild Horse"
       performer: "Jack Beaber"
       person_id: "50069"
@@ -857,6 +863,12 @@ people:
     - character: "Iron Tail, Wild Horse"
       performer: "William Weslow"
       person_id: "111698"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Oakley"
+      performer: "Mary Jane Walsh"
+      person_id: "75910"
       covers: null
       start: null
       end: null
@@ -1121,6 +1133,15 @@ people:
     - role: "Press Representative"
       name: "Helen Hoerle"
       person_id: "45288"
+    - role: "Assistant to Miss Ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra:
     - instrument: "music arrangements (piano)"
       performer: "Helmy Kresa"
@@ -1786,6 +1807,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Annie Oakley | Marjorie Knapp | Understudy/Swing |
+| Annie Oakley | Mary Jane Walsh | Understudy/Swing |
 | Foster Wilson, Pawnee's Messenger, Mac, Mr. Ernest Henderson | Wes Bowman | Understudy/Swing |
 | Iron Tail, Wild Horse | William Weslow | Understudy/Swing |
 | Iron Tail, Wild Horse | Jack Beaber | Understudy/Swing |
@@ -1929,6 +1952,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Philip McEneny |
+| Assistant to Miss Ballard | Ellen Freeman |
+| Assistant to Mr. Mielziner | John Harvey, Walter Jagemann |
 | Casting | John Fearnley |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |

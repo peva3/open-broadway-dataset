@@ -594,6 +594,10 @@ people:
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
+      role: "Assistant Music orchestrated by"
+      name: "Seymour Ginzler"
+      person_id: "99373"
+    - department: "music"
       role: "Assistant to the Musical Director"
       name: "John Morris"
       person_id: "58197"
@@ -753,6 +757,9 @@ people:
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Irene Sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -967,6 +974,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Music orchestrated by | Seymour Ginzler |
 | Assistant Musical Director | John Morris |
 | Assistant Orchestrator | Seymour Ginzler |
 | Assistant to the Musical Director | John Morris |
@@ -1022,6 +1030,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Jon Geyans, Tom Wells |
+| Assistant to Irene Sharaff | Florence Klotz |
 | General Manager | Paul Groll |
 | General Stage Manager | Joseph Olney |
 | Music Contractor | Meyer Davis |

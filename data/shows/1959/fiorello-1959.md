@@ -616,6 +616,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fiorello LaGuardia"
+      performer: "Jerry Jarrett"
+      person_id: "54951"
+      covers: null
+      start: null
+      end: null
     - character: "Mitzi Travers"
       performer: "Barbara Gilbert"
       person_id: "8229"
@@ -684,11 +690,11 @@ people:
       name: "Hal Hastings"
       person_id: "42898"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
     - department: "music"
-      role: "Assistant Conductor"
+      role: "Assistant Musical Director"
       name: "Mike Forman"
       person_id: "79595"
     - department: "writing"
@@ -1401,6 +1407,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dora | Patricia Harty | Understudy/Swing |
 | Fiorello LaGuardia | Sorrell Booke | Understudy/Swing |
 | Fiorello LaGuardia | Harvey Lembeck | Understudy/Swing |
+| Fiorello LaGuardia | Jerry Jarrett | Understudy/Swing |
 | Marie | Eileen Rodgers | Understudy/Swing |
 | Mitzi Travers | Barbara Gilbert | Understudy/Swing |
 | Mitzi Travers | Patsy Peterson | Understudy/Swing |
@@ -1443,14 +1450,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Mike Forman |
 | Assistant Music Director | Michael Forman |
+| Assistant Musical Director | Mike Forman |
 | Composer | Jerry Bock |
 | Conductor | Milton Greene |
 | Lyricist | Sheldon Harnick |
-| Music orchestrated by | Irwin Kostal |
 | Musical Director | Hal Hastings, Harold Hastings |
 | Orchestrations | Irwin Kostal |
+| Orchestrator | Irwin Kostal |
 | assistant conductor | Mike Forman |
 | composer | Jerry Bock |
 | dance music arranger | Jack Elliott |

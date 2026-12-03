@@ -367,9 +367,6 @@ people:
     - role: "General Manager"
       name: "William Court Cohen"
       person_id: "ibdbp-williamcourtcohen"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Assistant"
       name: "Scott Mauro"
       person_id: "99021"
@@ -544,7 +541,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dorie DonVito |
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |

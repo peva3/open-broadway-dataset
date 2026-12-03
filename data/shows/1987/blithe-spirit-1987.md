@@ -227,7 +227,7 @@ people:
       name: "Jan Nebozenko"
       person_id: "52422"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -289,12 +289,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Kingwill & Goossen, Inc."
-      person_id: "ibdbp-kingwillgoosseninc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,7 +448,7 @@ No guest appearances recorded.
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Richard Nelson |
 | Lighting Designer | Richard Nelson |
 | Scenic Design | Finlay James |
@@ -480,9 +474,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Hughes / Moss Casting |
-| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill &amp; Goossen, Inc. |
 | Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Murray Gitlin, TL Boston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

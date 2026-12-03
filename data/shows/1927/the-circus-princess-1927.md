@@ -576,8 +576,8 @@ people:
       person_id: "49872"
     - department: "direction"
       role: "Director"
-      name: "Marcel Varneli"
-      person_id: "72097"
+      name: "Marcel Varnel"
+      person_id: "ibdbp-marcelvarnel"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -799,7 +799,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Allan K Foster |
-| Director | JC Huffman, Marcel Varneli |
+| Director | JC Huffman, Marcel Varnel |
 | Staging | JC Huffman, Marcel Varneli |
 | choreographer | Allan K Foster |
 | director (staging) | Marcel Varneli |

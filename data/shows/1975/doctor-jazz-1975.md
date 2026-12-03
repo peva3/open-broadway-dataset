@@ -466,6 +466,30 @@ people:
       role: "Music Orchestrations"
       name: "Dick Hyman"
       person_id: "23479"
+    - department: "music"
+      role: "Lyricist"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Principal Orchestrator"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Associate Orchestrators"
+      name: "Dick Hyman"
+      person_id: "23479"
+    - department: "music"
+      role: "Associate Orchestrators"
+      name: "Sy Oliver"
+      person_id: "102449"
+    - department: "music"
+      role: "Incidental Music Composer"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "director/choreographer"
       name: "Donald McKayle"
@@ -510,6 +534,30 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Randy Coronato"
+      person_id: "91356"
+    - department: "design"
+      role: "Assistant Hair Stylist"
+      name: "Jerry Masarone"
+      person_id: "pbp-jerrymasarone"
   producers:
     - role: "producer"
       name: "Cyma Rubin"
@@ -517,6 +565,9 @@ people:
     - role: "Producer"
       name: "Cyma Rubin"
       person_id: "20171"
+    - role: "Assistant to the Producer"
+      name: "Lenore Edis"
+      person_id: "ibdbp-lenoreedis"
   crew:
     - role: "press representative"
       name: "David Powers"
@@ -542,6 +593,42 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "Assistant Stage Manager"
+      name: "Harrison Avery"
+      person_id: "43666"
+    - role: "Music Contractor"
+      name: "Felix Giglio"
+      person_id: "33616"
+    - role: "Assistant to Mr. McKayle"
+      name: "Gail Benedict"
+      person_id: "37504"
+    - role: "Assistant to Mr. McKayle"
+      name: "Michele Simmons"
+      person_id: "79397"
+    - role: "General Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "Press Associate"
+      name: "Jeff Richards"
+      person_id: "54216"
+    - role: "Advertising Agency"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Dance Captain"
+      name: "Gail Benedict"
+      person_id: "37504"
+    - role: "Assistant to Mr. du Bois"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Mr. Jacob"
+      name: "David Edgell"
+      person_id: "ibdbp-davidedgell"
   orchestra:
     - instrument: "musician"
       performer: "Earl Williams"
@@ -598,6 +685,58 @@ people:
     - instrument: "Musician"
       performer: "Earl Williams"
       person_id: "26456"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "George Davis Jr."
+      person_id: "38581"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Dennis Drury"
+      person_id: "pbp-dennisdrury"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "John Gill"
+      person_id: "pbp-johngill"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Vince Giordano"
+      person_id: "pbp-vincegiordano"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Haywood Henry"
+      person_id: "44699"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Danny Moore"
+      person_id: "pbp-dannymoore"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Sam Pilafian"
+      person_id: "pbp-sampilafian"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Candy Ross"
+      person_id: "pbp-candyross"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Bob Stewart"
+      person_id: "pbp-bobstewart"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Allan Vache"
+      person_id: "pbp-allanvache"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Warren Vache, Jr."
+      person_id: "pbp-warrenvachejr"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Earl Williams"
+      person_id: "26456"
+      chair: null
+    - instrument: "Onstage Musician"
+      performer: "Francis Williams"
+      person_id: "pbp-franciswilliams"
       chair: null
   replacements: []
   guest_appearances: []
@@ -829,10 +968,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Joyce Brown |
+| Associate Orchestrators | Dick Hyman, Sy Oliver |
 | Incidental Music | Luther Henderson |
+| Incidental Music Composer | Luther Henderson |
+| Lyricist | Buster Davis |
 | Music Orchestrations | Dick Hyman |
 | Musical Director | Buster Davis |
+| Principal Orchestrator | Luther Henderson |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | associate musical director | Joyce Brown |
 | bookwriter/lyricist | Buster Davis |
 | composer (additional music) | Harry Von Tilzer |
@@ -853,10 +997,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Stylist | Jerry Masarone |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
+| Hair Stylist | Randy Coronato |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | scenic designer | Raoul Pène+Du+Bois |
 | sound designer | Abe Jacob |
 
@@ -864,6 +1014,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Lenore Edis |
 | Producer | Cyma Rubin |
 | producer | Cyma Rubin |
 
@@ -871,6 +1022,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Agency | The Blaine Thompson Company |
+| Assistant Stage Manager | Harrison Avery |
+| Assistant to Mr. Jacob | David Edgell |
+| Assistant to Mr. McKayle | Gail Benedict, Michele Simmons |
+| Assistant to Mr. du Bois | Jack Brown |
+| Company Manager | James Mennen |
+| Dance Captain | Gail Benedict |
+| General Manager | C Edwin Knill |
+| General Press Representative | David Powers |
+| Music Contractor | Felix Giglio |
+| Press Associate | Jeff Richards |
 | Press Representative | David Powers |
 | Production Stage Manager | Michael Turque |
 | Production Supervisor | John Berry |
@@ -885,6 +1047,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Allan Vache, Bob Stewart, Candy Ross, Danny Moore, Dennis Drury, Earl Williams, Francis Williams, George Davis Jr., Haywood Henry, John Gill, Sam Pilafian, Vince Giordano, Warren Vache, Jr. |
+| Onstage Musician | Allan Vache, Bob Stewart, Candy Ross, Danny Moore, Dennis Drury, Earl Williams, Francis Williams, George Davis Jr., Haywood Henry, John Gill, Sam Pilafian, Vince Giordano, Warren Vache, Jr. |
 | musician | Earl Williams |
 
 ## Other Credits
@@ -941,5 +1104,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doctor Jazz (musical)](https://en.wikipedia.org/wiki/Doctor_Jazz_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/doctor-jazz-3737): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

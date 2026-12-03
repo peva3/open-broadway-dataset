@@ -339,7 +339,7 @@ people:
       name: "Lee Adams"
       person_id: "65547"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
     - department: "music"
@@ -359,7 +359,7 @@ people:
       name: "George Bunt"
       person_id: "38434"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "George Bunt"
       person_id: "38434"
     - department: "direction"
@@ -435,7 +435,7 @@ people:
       name: "Ronald Demann"
       person_id: "95743"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Hal Tiné"
       person_id: "42943"
   producers:
@@ -693,8 +693,8 @@ No guest appearances recorded.
 | Conductor | Kevin Farrell |
 | Lyricist | Lee Adams |
 | Music Orchestrations | Robert M Freedman |
-| Music orchestrated by | Robert M Freedman |
 | Musical Supervisor | Donald Pippin |
+| Orchestrator | Robert M Freedman |
 | Vocal Arrangements | Donald Pippin |
 | Vocal arrangements by | Donald Pippin |
 | dance music arranger | Donald Johnston |
@@ -707,7 +707,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book Assistant to the Director | Barry Moss |
-| Choreographer | George Bunt |
+| Co-Choreographed by | George Bunt |
 | Co-Choreographer | George Bunt |
 | Dance Assistant to the Director | Calvin McRae |
 | choreographer (co-choreographer) | George Bunt |
@@ -716,7 +716,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Scenic Design | Hal Tiné, Harold Tine |
+| Associate Scenic Design | Harold Tine |
+| Associate Scenic Design by | Hal Tiné |
 | Costume Design | Randy Barcelo |
 | Costume Designer | Randy Barcelo |
 | Hair Styles | Ronald Demann |

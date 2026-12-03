@@ -529,6 +529,9 @@ people:
     - role: "Press Representative"
       name: "Jack Charash"
       person_id: "50134"
+    - role: "Advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
     - role: "Electrician"
       name: "Al Alloy"
       person_id: "1532"
@@ -538,9 +541,6 @@ people:
     - role: "Wardrobe Supervisor"
       name: "Rose Le Gant"
       person_id: "96149"
-    - role: "Advertising"
-      name: "Kenneth Gray"
-      person_id: "63347"
   orchestra: []
   replacements: []
   guest_appearances: []

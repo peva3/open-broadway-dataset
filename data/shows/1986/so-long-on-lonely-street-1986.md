@@ -235,9 +235,6 @@ people:
     - role: "Press Associate"
       name: "Marie-Louise Silva"
       person_id: "ibdbp-marielouisesilva"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Assistant"
       name: "L Glenn Poppleton"
       person_id: "64344"
@@ -435,7 +432,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Michael Hartman |
 | Casting | Jay Binder |
 | Company Manager | Richard Seader |

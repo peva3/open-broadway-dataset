@@ -311,9 +311,6 @@ people:
     - role: "Producer"
       name: "Barbour, Crimmins &amp; Bryant"
       person_id: "pbp-barbourcrimminsampbryant"
-    - role: "Producer"
-      name: "Barbour, Crimmins & Bryant"
-      person_id: "ibdbp-barbourcrimminsbryant"
   crew:
     - role: "production supervisor"
       name: "Paul Dickey"
@@ -482,7 +479,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbour, Crimmins & Bryant, Barbour, Crimmins &amp; Bryant |
+| Producer | Barbour, Crimmins &amp; Bryant |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

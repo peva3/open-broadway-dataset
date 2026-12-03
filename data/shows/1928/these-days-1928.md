@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard"
+      performer: "Francis Corbin Burk"
+      person_id: "ibdbp-franciscorbinburk"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -338,6 +345,7 @@ No pre-Broadway engagement recorded.
 | Philip | Henry Lase |
 | Puss | Ruth Wilcox |
 | Richard | Francis Corbin Burke |
+| Richard | Francis Corbin Burk |
 | Rosilla Dow | Mary Hall |
 | Stephanie Bliss | Ruth Reed |
 | Stephen MacRae | Edwin Philips |

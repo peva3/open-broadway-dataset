@@ -429,6 +429,30 @@ people:
       name: "Linda Rice"
       person_id: "67813"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Steven Perty"
+      person_id: "101697"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "James Kronzer"
+      person_id: "51764"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lawrence Edward Nussbaum"
+      person_id: "pbp-lawrenceedwardnussbaum"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Barbara Beccio"
+      person_id: "pbp-barbarabeccio"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Stephen L Bornstein"
+      person_id: "101318"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Steven Rust"
+      person_id: "101703"
+    - department: "design"
       role: "Barber chair and razors by"
       name: "Drew Miller"
       person_id: "ibdbp-drewmiller"
@@ -1024,8 +1048,11 @@ No guest appearances recorded.
 | Additional Wig Design | Linda Rice |
 | Additional wigs designed by | Linda Rice |
 | Assistant Costume Design | Barbara Beccio, Stephen L Bornstein |
+| Assistant Costume Design by | Barbara Beccio, Stephen L Bornstein |
 | Assistant Lighting Design | Steven Rust |
+| Assistant Lighting Design by | Steven Rust |
 | Assistant Scenic Design | James Kronzer, Lawrence Edward Nussbaum, Steven Perty |
+| Assistant Scenic Design by | James Kronzer, Lawrence Edward Nussbaum, Steven Perty |
 | Barber chair and razors by | Drew Miller |
 | Costume Design | Beba Shamash |
 | Costume Designer | Beba Shamash |

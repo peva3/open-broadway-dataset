@@ -233,9 +233,6 @@ people:
     - role: "Producer"
       name: "Hildy Parks"
       person_id: "47057"
-    - role: "Associate Producer"
-      name: "Hildy Parks"
-      person_id: "47057"
   crew:
     - role: "press representative"
       name: "David Roggensack"
@@ -418,7 +415,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Hildy Parks |
 | Producer | Alexander H Cohen, Hildy Parks |
 | associate producer | Hildy Parks |
 | producer | Alexander H Cohen |

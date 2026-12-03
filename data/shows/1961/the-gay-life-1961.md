@@ -535,7 +535,7 @@ people:
       name: "Howard Dietz"
       person_id: "47391"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -982,8 +982,8 @@ No guest appearances recorded.
 | Composer | Arthur Schwartz, Howard Dietz |
 | Lyricist | Arthur Schwartz, Howard Dietz |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Herbert Greene |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Herbert Greene |
 | Vocal arrangements by | Herbert Greene |
 | associate conductor | Karen Gustafson |

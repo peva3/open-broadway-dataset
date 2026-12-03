@@ -125,6 +125,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter Kingsley"
+      performer: "Dan Travanty"
+      person_id: "ibdbp-dantravanty"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -144,6 +150,14 @@ people:
       role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Casting Director"
+      name: "John Edward Friend"
+      person_id: "pbp-johnedwardfriend"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Adrienne Luraschi"
+      person_id: "ibdbp-adrienneluraschi"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -180,6 +194,10 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Enrico Caruso"
+      person_id: "ibdbp-enricocaruso"
   producers:
     - role: "producer"
       name: "Frank Granat"
@@ -215,6 +233,24 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Technical Supervisor"
+      name: "Ralph O Willis"
+      person_id: "91146"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant to Miss Aldredge"
+      name: "Bill Hargate"
+      person_id: "11143"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -316,6 +352,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Harry Mills | Robert Baines | Understudy/Swing |
 | Joan Mills | Nancy Franklin | Understudy/Swing |
 | Mary Kingsley; Sarah Mills | Nancy Tribush | Understudy/Swing |
+| Peter Kingsley | Dan Travanty | Understudy/Swing |
 | Peter Kingsley | Don Travanty | Understudy/Swing |
 
 ## Cast Replacements
@@ -334,6 +371,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Adrienne Luraschi, John Edward Friend |
 | Director | Joseph Anthony |
 | director | Joseph Anthony |
 
@@ -343,6 +381,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
+| Hair Styles by | Enrico Caruso |
 | Lighting Design | Jean Rosenthal |
 | Lighting Designer | Jean Rosenthal |
 | Scenic Design | Peter Larkin |
@@ -362,9 +401,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Ingram Ash |
+| Assistant to Miss Aldredge | Bill Hargate |
+| General Manager | Edward H Davis |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Robert Baines |
+| Technical Supervisor | Ralph O Willis |
 | press representative | Lee Solters |
 | production stage manager | William Dodds |
 | stage manager | Robert Baines |

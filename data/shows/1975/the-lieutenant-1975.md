@@ -463,6 +463,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marius Hanford"
       person_id: "ibdbp-mariushanford"
+    - role: "Musical Coordinator"
+      name: "Earl Shendell"
+      person_id: "26438"
     - role: "Casting Consultant"
       name: "Ruby Theodore"
       person_id: "ibdbp-rubytheodore"
@@ -475,6 +478,9 @@ people:
     - role: "Advertising"
       name: "Gamut International"
       person_id: "ibdbp-gamutinternational"
+    - role: "Vocal Assistance and Coaching"
+      name: "Gene Curty"
+      person_id: "37921"
   orchestra:
     - instrument: "Rhythm Guitar"
       performer: "John Angelori"
@@ -859,9 +865,11 @@ No guest appearances recorded.
 | Dance Captain | Jim Patrick McMahon |
 | General Manager | Spofford J. Beadle |
 | General Press Representative | Alan Eichler |
+| Musical Coordinator | Earl Shendell |
 | Press Representative | Alan Eichler, Marilyn Percy |
 | Production Stage Manager | Bruce A Hoover, Bruce Hoover |
 | Stage Manager | Phillip Moser |
+| Vocal Assistance and Coaching | Gene Curty |
 | dance captain | Jim Patrick McMahon |
 | press representative | Marilyn Percy |
 | production stage manager | Bruce Hoover |

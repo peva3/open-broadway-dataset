@@ -443,9 +443,15 @@ people:
     - role: "Company Manager"
       name: "Martin Cohen"
       person_id: "75233"
+    - role: "Assistant to Mr. Merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -650,6 +656,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | John Hallow, Luke Andreas |
+| Assistant to Mr. Merrick | Helen Nickerson |
+| Assistant to Mr. Mielziner | Leor C Warner |
 | Company Manager | Martin Cohen, Richard Osorio |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Jay Russell |

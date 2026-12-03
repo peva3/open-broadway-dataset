@@ -521,7 +521,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anybodys A Jet"
+    - character: "Anybodys (A Jet)"
       performer: "Lee Becker"
       person_id: "ibdbp-leebecker"
       billing: null
@@ -655,6 +655,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Howard Jeffrey"
+      person_id: "47444"
+      covers: null
+      start: null
+      end: null
     - character: "Chino"
       performer: "Erne Castaldo"
       person_id: "31431"
@@ -664,6 +670,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Tommy Abbott"
       person_id: "105707"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Larry Fuller"
+      person_id: "64698"
       covers: null
       start: null
       end: null
@@ -757,7 +769,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Gladhand"
+    - character: "Krupke, Glad Hand"
       performer: "Larry Pool"
       person_id: "64773"
       covers: null
@@ -873,21 +885,17 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Leonard Bernstein"
       person_id: "66345"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Co-Music Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Co-Music Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Frederick Vogelgesang"
-      person_id: "37079"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -921,7 +929,7 @@ people:
       name: "Peter Gennaro"
       person_id: "89167"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Peter Gennaro"
       person_id: "89167"
     - department: "direction"
@@ -1068,6 +1076,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Lake"
       person_id: "38999"
+    - role: "Dance Assistant to Mr. Robbins and Mr. Gennaro"
+      name: "Howard Jeffrey"
+      person_id: "47444"
+    - role: "Dance Assistant to Mr. Robbins and Mr. Gennaro"
+      name: "Wallace Seibert"
+      person_id: "108849"
+    - role: "Production Associate"
+      name: "Sylvia Drulie"
+      person_id: "102641"
+    - role: "Dance Captain"
+      name: "Howard Jeffrey"
+      person_id: "47444"
+    - role: "Assistant to Oliver Smith"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Assistant to Miss Rosenthal"
+      name: "Mickey Kinsella"
+      person_id: "79490"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1525,7 +1551,7 @@ No pre-Broadway engagement recorded.
 | Anxious | Gene Gavin |
 | Anybody's | Lee Theodore |
 | Anybodys | Lee Theodore |
-| Anybodys A Jet | Lee Becker |
+| Anybodys (A Jet) | Lee Becker |
 | Baby John | David Winters |
 | Bernardo | Ken Le Roy |
 | Bernardo | Ken Leroy |
@@ -1621,9 +1647,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Doc, Schrank | Jerome Dempsey | Understudy/Swing |
 | Doc, Schrank | Ross Hertz | Understudy/Swing |
 | Doc; Schrank | John Harkins | Understudy/Swing |
-| Gladhand | Larry Pool | Understudy/Swing |
 | Krupke | Jack Murray | Understudy/Swing |
 | Krupke | Lowell Harris | Understudy/Swing |
+| Krupke, Glad Hand | Larry Pool | Understudy/Swing |
 | Maria | Stephanie Augustine | Understudy/Swing |
 | Maria | Jan Canada | Understudy/Swing |
 | Maria | Marlys Watters | Understudy/Swing |
@@ -1643,6 +1669,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tony | Robert Kole | Understudy/Swing |
 | Understudy/Swing | Stan Papich | Understudy/Swing |
 | Understudy/Swing | Tommy Abbott | Understudy/Swing |
+| Understudy/Swing | Howard Jeffrey | Understudy/Swing |
+| Understudy/Swing | Larry Fuller | Understudy/Swing |
 | Understudy/Swing | Bill Guske | Understudy/Swing |
 
 ## Cast Replacements
@@ -1714,13 +1742,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Charles Jaffe, Frederick Vogelgesang |
+| Assistant Conductor | Charles Jaffe |
+| Co-Music Orchestrator | Irwin Kostal, Sid Ramin |
 | Co-Orchestrator | Irwin Kostal, Sid Ramin |
 | Composer | Leonard Bernstein |
 | Lyricist | Stephen Sondheim |
-| Music orchestrated by | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | Musical Director | Max Goberman |
 | Orchestrations | Leonard Bernstein |
+| Orchestrator | Leonard Bernstein |
 | assistant conductor | Frederick Vogelgesang |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -1732,7 +1761,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Jerome Robbins, Peter Gennaro |
+| Choreographer | Jerome Robbins |
+| Co-Choreographed by | Peter Gennaro |
 | Co-Choreographer | Peter Gennaro |
 | Director | Jerome Robbins |
 | Directorial Assistant to Mr. Robbins | Gerald Freedman |
@@ -1770,10 +1800,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | George Lake |
+| Assistant to Miss Rosenthal | Mickey Kinsella |
+| Assistant to Oliver Smith | Robert O'Hearn |
 | Casting | Betty Wharton, Judith Abbott |
 | Company Manager | Clarence Jacobson |
+| Dance Assistant to Mr. Robbins and Mr. Gennaro | Howard Jeffrey, Wallace Seibert |
+| Dance Captain | Howard Jeffrey |
 | General Manager | Carl Fisher |
 | Press Representative | Helen Richards, Howard Newman, Reuben Rabinovitch |
+| Production Associate | Sylvia Drulie |
 | Production Stage Manager | George Eckert, Ruth Mitchell |
 | Stage Manager | Harry Howell, Joe Hill, Lo Hardin |
 | advertising | Ingram Ash |

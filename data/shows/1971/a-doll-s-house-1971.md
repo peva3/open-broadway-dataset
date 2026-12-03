@@ -79,7 +79,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nora Helmer"
+      performer: "Diane Kagan"
+      person_id: "23386"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +125,18 @@ people:
       role: "Lighting Design"
       name: "John Bury"
       person_id: "57003"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Bury"
+      person_id: "57003"
   producers:
     - role: "associate producer"
       name: "George Platt"
@@ -148,6 +166,33 @@ people:
     - role: "Press"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "General Manager"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "General Manager"
+      name: "Edmonstone F. Thompson, Jr."
+      person_id: "ibdbp-edmonstonefthompsonjr"
+    - role: "Stage Manager"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - role: "Assistant Stage Manager"
+      name: "Haig Shepherd"
+      person_id: "42848"
+    - role: "Assistant Stage Manager"
+      name: "Susan Walker"
+      person_id: "ibdbp-susanwalker"
+    - role: "Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,10 +259,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -285,7 +328,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nora Helmer | Diane Kagan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -311,8 +356,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | scenic designer | John Bury |
 
 ## Producing and Management
@@ -328,9 +376,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson, Ingram Ash, Matthew Serino |
+| Assistant Stage Manager | Haig Shepherd, Susan Walker |
+| General Manager | Bill Liberman, Edmonstone F. Thompson, Jr. |
 | Press | Shirley Herz |
-| Press Representative | Samuel J Friedman |
+| Press Representative | Samuel J Friedman, Shirley Herz |
 | Production Supervisor | Michael Thoma |
+| Stage Manager | F Mitchell Dana |
 | press representative | Shirley Herz |
 | production supervisor | Michael Thoma |
 
@@ -372,17 +424,17 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-playhouse-theatre-vault-0000013068): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-dolls-house-3578): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

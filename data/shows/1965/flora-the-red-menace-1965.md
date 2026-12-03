@@ -498,7 +498,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -771,8 +771,8 @@ No guest appearances recorded.
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
 | Music Orchestrator | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
+| Orchestrator | Don Walker |
 | composer | John Kander |
 | lyricist | Fred Ebb |
 | musical director | Harold Hastings |

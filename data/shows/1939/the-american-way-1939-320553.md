@@ -1927,7 +1927,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Karl Gunther, Age 9 Martin Gunther's grandchild"
+    - character: "Karl Gunther, Age 9 (Martin Gunther's grandchild)"
       performer: "Dickie Van Patten"
       person_id: "23553"
       billing: null
@@ -2056,6 +2056,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Miss Sharaff"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - role: "Assistant to Miss Sharaff"
+      name: "Florence Keady"
+      person_id: "34104"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2368,7 +2374,7 @@ No pre-Broadway engagement recorded.
 | Julia, Age 21; Julia, Age 21 | Barbara Wooddell |
 | Karl Gunther | David Wayne |
 | Karl Gunther, Age 9 | Dick Van Patten |
-| Karl Gunther, Age 9 Martin Gunther's grandchild | Dickie Van Patten |
+| Karl Gunther, Age 9 (Martin Gunther's grandchild) | Dickie Van Patten |
 | Karl Gunther; Karl Gunther | David Wayne |
 | Karl, Age 21 | Whitner Bissell |
 | Karl, Age 21; Karl, Age 21 | Whitner Bissell |
@@ -2483,6 +2489,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Barbara Adams, Franklin Heller, Henry Ephron, William Atlee, William Torpey |
+| Assistant to Miss Sharaff | Anna Hill Johnstone, Florence Keady |
 | Associate Press Representative | Ben Kornzweig |
 | Casting | Myra Hampton Streger |
 | Company Manager | William G Norton |

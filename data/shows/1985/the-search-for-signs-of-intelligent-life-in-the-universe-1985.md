@@ -109,7 +109,7 @@ people:
       name: "Phyllis Della"
       person_id: "90032"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Kirk Bookman"
       person_id: "63921"
   producers:
@@ -183,9 +183,6 @@ people:
     - role: "General Press Representative"
       name: "Cheryl Dolby"
       person_id: "ibdbp-cheryldolby"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Assistant"
       name: "Elizabeth Rogers"
       person_id: "ibdbp-elizabethrogers"
@@ -717,7 +714,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Kirk Bookman |
+| Assistant Lighting Design by | Kirk Bookman |
 | Hair Design | Phyllis Della |
 | Hair Designer | Phyllis Della |
 | Lighting Design | Neil Peter Jampolis |
@@ -743,7 +740,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | General Manager | Veronica Claypool |
 | General Press Representative | Cheryl Dolby, Cheryl Sue Dolby, Domino Media, Inc. |
 | Miss Tomlin's Press Representative | PMK Public Relations, PMK-BNC |

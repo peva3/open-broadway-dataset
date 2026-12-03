@@ -150,10 +150,6 @@ people:
       role: "Scenic Designer"
       name: "Cirker &amp; Robbins"
       person_id: "pbp-cirkeramprobbins"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
   producers:
     - role: "Producer"
       name: "Walter Hartwig"
@@ -287,7 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Cirker  Robbins, Cirker &amp; Robbins |
+| Scenic Designer | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management

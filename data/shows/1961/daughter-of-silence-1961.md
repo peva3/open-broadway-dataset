@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Villager"
+      performer: "Salvatore Lombardo"
+      person_id: "ibdbp-salvatorelombardo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Ascolini"
       performer: "Joe De Santis"
@@ -278,6 +285,12 @@ people:
     - character: "Carrese"
       performer: "Daniel Ades"
       person_id: "20855"
+      covers: null
+      start: null
+      end: null
+    - character: "Deodato"
+      performer: "Salvatore Lombardo"
+      person_id: "ibdbp-salvatorelombardo"
       covers: null
       start: null
       end: null
@@ -369,6 +382,33 @@ people:
     - role: "Press Representative"
       name: "Ben Washer"
       person_id: "9332"
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Thomas Kilpatrick"
+      person_id: "104588"
+    - role: "Assistant Stage Manager"
+      name: "VD Hughe"
+      person_id: "106511"
+    - role: "Assistant to Mr. Donehue"
+      name: "Janet O'Morrison"
+      person_id: "52922"
+    - role: "Assistant to Mr. Halliday"
+      name: "Bonnie Watt"
+      person_id: "ibdbp-bonniewatt"
+    - role: "Press Assistant"
+      name: "David Rothenberg"
+      person_id: "22220"
+    - role: "Assistant to Oliver Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Jean Rosenthal"
+      name: "Mickey Kinsella"
+      person_id: "79490"
+    - role: "Assistant to Helene Pons"
+      name: "Giesele Marziale"
+      person_id: "ibdbp-gieselemarziale"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,6 +562,7 @@ No pre-Broadway engagement recorded.
 | Villager | Lynn Morris |
 | Villager | Robert J Lance |
 | Villager | Sal Lombardo |
+| Villager | Salvatore Lombardo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -534,6 +575,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Carlo; Luigi | Frank Savino | Understudy/Swing |
 | Carrese | Daniel Ades | Understudy/Swing |
 | Deodato | Sal Lombardo | Understudy/Swing |
+| Deodato | Salvatore Lombardo | Understudy/Swing |
 | Fra Bonifacio | Robert J Lance | Understudy/Swing |
 | Professor Emilio Galuzzi | Allan Frank | Understudy/Swing |
 | Sergeant Manzoni | Al Viola | Understudy/Swing |
@@ -582,6 +624,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | VD Hughe |
+| Assistant to Helene Pons | Giesele Marziale |
+| Assistant to Jean Rosenthal | Mickey Kinsella |
+| Assistant to Mr. Donehue | Janet O'Morrison |
+| Assistant to Mr. Halliday | Bonnie Watt |
+| Assistant to Oliver Smith | Jack Brown |
+| Company Manager | Thomas Kilpatrick |
+| General Manager | Herman Bernstein |
+| Press Assistant | David Rothenberg |
 | Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen |

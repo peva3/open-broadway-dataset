@@ -407,6 +407,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Babe Williams"
+      performer: "Marion Colby"
+      person_id: "74001"
+      covers: null
+      start: null
+      end: null
     - character: "2nd Helper"
       performer: "Erik Kristen"
       person_id: "31344"
@@ -422,6 +428,12 @@ people:
     - character: "Sid Sorokin"
       performer: "Art Carroll"
       person_id: "6781"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys"
+      performer: "Sandra Devlin"
+      person_id: "98476"
       covers: null
       start: null
       end: null
@@ -630,6 +642,15 @@ people:
     - role: "Stage Manager"
       name: "Dennis Murray"
       person_id: "23058"
+    - role: "Assistant to Mr. Fosse"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - role: "Assistant to Mr. Ayers"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - role: "Assistant to Mr. Ayers"
+      name: "Frank Thompson"
+      person_id: "36014"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -973,10 +994,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | 2nd Helper | Eric Kristen | Understudy/Swing |
 | 2nd Helper | Erik Kristen | Understudy/Swing |
+| Babe Williams | Marion Colby | Understudy/Swing |
 | Babe Williams | Mary Stanton | Understudy/Swing |
 | Brenda | Mary Roche | Understudy/Swing |
 | Charlie | Gordon Woodburn | Understudy/Swing |
 | Gladys | Lynda Lynch | Understudy/Swing |
+| Gladys | Sandra Devlin | Understudy/Swing |
 | Gladys | Shirley MacLaine | Understudy/Swing |
 | Hasler, Pop | Ralph Chambers | Understudy/Swing |
 | Hasler; Pop | Ralph W Chambers | Understudy/Swing |
@@ -1070,6 +1093,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ayers | Frank Thompson, Robert O'Hearn |
+| Assistant to Mr. Fosse | Zoya Leporska |
 | Casting | Judith Abbott, Mary Wharton |
 | Company Manager | Richard Horner |
 | General Manager | Carl Fisher |

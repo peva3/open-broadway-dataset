@@ -260,7 +260,7 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
     - role: "Producer"
-      name: "Warner Theatre Productions, Inc./Claire Nichtern"
+      name: "Warner Theatre Productions, Inc. / Claire Nichtern"
       person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
     - role: "general manager"
@@ -326,12 +326,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -686,7 +680,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ethel Watt |
-| Producer | Francine LeFrak, Martin Richards, Mary Lea Johnson, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc./Claire Nichtern |
+| Producer | Francine LeFrak, Martin Richards, Mary Lea Johnson, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc. / Claire Nichtern |
 | Producer of the New York Premiere in 1980 | Manhattan+Theatre+Club |
 | associate producer | Ethel Watt |
 | producer | Martin Richards |
@@ -695,12 +689,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Mary Kelley |
 | Assistant Stage Manager | David Caine |
 | Casting | Shirley Rich |
 | Company Manager | Sam Pagliaro |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | MTC Casting | Deborah Brown |
 | Production Coordinator | Brent Peek |

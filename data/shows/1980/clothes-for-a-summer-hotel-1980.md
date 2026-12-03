@@ -412,15 +412,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Representative"
       name: "James Sapp"
       person_id: "ibdbp-jamessapp"
     - role: "Press Representative"
       name: "Clarence Allsopp"
       person_id: "ibdbp-clarenceallsopp"
+    - role: "Assistant to Mr. Smith"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -607,8 +607,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Palmer |
+| Assistant to Mr. Smith | Rosaria Sinisi |
 | Casting | Marjorie Martin |
 | Company Manager | John Larson |
 | General Manager | Victor Samrock |

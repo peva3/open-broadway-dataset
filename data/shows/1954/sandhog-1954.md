@@ -239,6 +239,10 @@ people:
       role: "Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "writing"
       role: "playwright"
       name: "Waldo Salt"
@@ -291,6 +295,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Ralph Holmes"
       person_id: "91084"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Ward"
+      person_id: "105819"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Ralph Holmes"
+      person_id: "91084"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,6 +340,12 @@ people:
     - role: "Press Representative"
       name: "Ned Armstrong"
       person_id: "84029"
+    - role: "General Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Company Manager"
+      name: "Nat Parnes"
+      person_id: "ibdbp-natparnes"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,6 +478,7 @@ No guest appearances recorded.
 | --- | --- |
 | Musical Director | Ben Steinberg |
 | Orchestrations | Hershy Kay |
+| Orchestrator | Hershy Kay |
 | musical director | Ben Steinberg |
 | orchestrator | Hershy Kay |
 
@@ -469,9 +496,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Ralph Holmes |
+| Assistant Lighting Design by | Ralph Holmes |
 | Costume Design | Toni Ward |
+| Costume Designer | Toni Ward |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Toni Ward |
 | scenic designer | Howard Bay |
 
@@ -487,6 +518,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Nat Parnes |
+| General Manager | Carl Fisher |
 | Press Representative | Ned Armstrong |
 | Production Manager | Robert Woods |
 | Production Stage Manager | Bernard Gersten |
@@ -537,3 +570,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sandhog-395593): opening-night credits, orchestra and understudies.

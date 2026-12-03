@@ -727,10 +727,30 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46592"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director"
       name: "Jack Sydow"
@@ -763,6 +783,18 @@ people:
       role: "Lighting Design"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul McGuire"
+      person_id: "87833"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -770,6 +802,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Music Theater of Lincoln Center"
+      person_id: "ibdbp-musictheateroflincolncenter"
   crew:
     - role: "Production Stage Manager"
       name: "Bill Ross"
@@ -783,6 +818,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Production Stage Manager"
+      name: "William Ross"
+      person_id: "111418"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1014,8 +1052,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Music Orchestrations | Robert Russell Bennett |
 | Musical Director | Jonathan Anderson |
+| Orchestrator | Robert Russell Bennett |
 | dance music arranger | Richard De+Benedictis |
 | lyricist | Irving Berlin |
 | musical director | Jonathan Anderson |
@@ -1033,8 +1074,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Peter Hunt |
+| Lighting Designer | Peter Hunt |
 | Scenic Design | Paul C McGuire |
+| Scenic Designer | Paul McGuire |
 | costume designer | Frank Thompson |
 | lighting designer | Peter Hunt |
 | scenic designer | Paul C McGuire |
@@ -1043,7 +1087,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Music Theater of Lincoln Center |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1051,7 +1095,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Richard Maney |
-| Production Stage Manager | Bill Ross |
+| Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Iris O'Connor, J P Regan |
 
 ## Orchestra
@@ -1113,4 +1157,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie Get Your Gun (musical)](https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-get-your-gun-broadway-theatre-vault-0000012276): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/annie-get-your-gun-3283): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

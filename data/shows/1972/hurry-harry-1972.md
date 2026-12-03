@@ -198,7 +198,7 @@ people:
       name: "David Finkle"
       person_id: "21733"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Lee Norris"
       person_id: "65690"
     - department: "writing"
@@ -321,6 +321,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Don Fenwick"
       person_id: "23959"
+    - role: "Music Preparation Supervision"
+      name: "Wally Dunn"
+      person_id: "108873"
     - role: "General Press Representative"
       name: "Lee Solters"
       person_id: "65735"
@@ -453,9 +456,9 @@ No guest appearances recorded.
 | Composer | Bill Weeden |
 | Lyricist | David Finkle |
 | Music Orchestrations | Lee Norris |
-| Music orchestrated by | Lee Norris |
 | Musical Director | Arthur Azenzer |
 | Musical Supervisor | Lee Norris |
+| Orchestrator | Lee Norris |
 | composer | Bill Weeden |
 | lyricist | David Finkle |
 | musical director | Arthur Azenzer |
@@ -501,6 +504,7 @@ No guest appearances recorded.
 | Company Manager | David Wyler |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Preparation Supervision | Wally Dunn |
 | Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Harvey Landa |

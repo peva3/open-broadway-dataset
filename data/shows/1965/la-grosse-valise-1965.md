@@ -358,11 +358,15 @@ people:
       name: "Harold J Rome"
       person_id: "43326"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gerard Calvi"
       person_id: "40027"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert Dhéry"
+      person_id: "93983"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Dhéry"
       person_id: "93983"
     - department: "direction"
@@ -387,6 +391,10 @@ people:
       person_id: "19284"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Tom Panko"
       person_id: "105550"
     - department: "design"
@@ -459,6 +467,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Solomon"
       person_id: "7311"
+    - role: "Costume Supervisor"
+      name: "Frederick Fox"
+      person_id: "36919"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -606,8 +617,8 @@ No guest appearances recorded.
 | Composer | Gerard Calvi |
 | Lyricist | Harold J Rome |
 | Music Orchestrations | Gerard Calvi |
-| Music orchestrated by | Gerard Calvi |
 | Musical Director | Lehman Engel |
+| Orchestrator | Gerard Calvi |
 | associate conductor | Karen Gustafson |
 | composer | Gerard Calvi |
 | lyricist | Harold J Rome |
@@ -617,6 +628,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Tom Panko |
 | Associate Choreographer | Tom Panko |
 | Choreographer | Colette Brosset |
 | Director | Robert Dhéry |
@@ -650,6 +662,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Sam Handelsman |
+| Costume Supervisor | Frederick Fox |
 | General Manager | Philip Adler |
 | Press Representative | Arthur Cantor, Arthur Solomon |
 | Production Stage Manager | Bob Burland |

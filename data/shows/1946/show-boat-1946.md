@@ -1311,10 +1311,22 @@ people:
       role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -1335,6 +1347,10 @@ people:
       role: "General Stage Director"
       name: "Reginald Hammerstein"
       person_id: "92043"
+    - department: "direction"
+      role: "Director"
+      name: "Hassard Short"
+      person_id: "44615"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -1349,6 +1365,14 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -1422,6 +1446,21 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Oscar Hammerstein"
+      name: "Leighton K Brill"
+      person_id: "65821"
+    - role: "Assistant to Hassard Short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Assistant to Helen Tamiris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
+    - role: "Assistant to Howard Bay"
+      name: "Steven Tichacek"
+      person_id: "101721"
+    - role: "Assistant to Lucinda Ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1788,6 +1827,8 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Choral Director | Will Vodery |
 | Choral Director | Pembroke Davenport |
+| Composer | Jerome Kern |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Edwin McArthur |
 | Orchestrator | Robert Russell Bennett |
 | choral director | Pembroke Davenport |
@@ -1803,6 +1844,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Helen Tamiris |
+| Director | Hassard Short |
 | General Stage Director | Reginald Hammerstein |
 | Staging | Hassard Short |
 | choreographer | Helen Tamiris |
@@ -1813,7 +1855,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Lucinda Ballard |
 | scenic designer | Howard Bay |
 
@@ -1830,6 +1874,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Paul Shiers, William Torpey |
+| Assistant to Hassard Short | William Strahlman |
+| Assistant to Helen Tamiris | Daniel Nagrin |
+| Assistant to Howard Bay | Steven Tichacek |
+| Assistant to Lucinda Ballard | Anna Hill Johnstone |
+| Assistant to Oscar Hammerstein | Leighton K Brill |
 | Dance Captain | Paula Kaye |
 | General Manager | Robert Milford |
 | General Press Representative | Michel Mok |
@@ -1906,3 +1955,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/show-boat-ziegfeld-theatre-vault-0000011705): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-boat-1760): opening-night credits, orchestra and understudies.

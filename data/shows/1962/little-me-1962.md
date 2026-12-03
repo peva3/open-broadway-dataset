@@ -472,6 +472,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Momma"
+      performer: "Marcia Gilford"
+      person_id: "72149"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Eggleston"
+      performer: "Adnia Rice"
+      person_id: "1103"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -604,9 +616,13 @@ people:
       name: "Robert Randolph"
       person_id: "94704"
     - department: "design"
-      role: "Hair Designer"
+      role: "Hair Styles by"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
+    - department: "design"
+      role: "Assistant Hair Stylist"
+      name: "Howard Rodney"
+      person_id: "47523"
   producers:
     - role: "producer"
       name: "Ernest Martin"
@@ -614,9 +630,6 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "company manager"
       name: "Arthur Glicksman"
@@ -660,9 +673,12 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
-    - role: "Company Manager"
-      name: "Arthur Glicksman"
-      person_id: "7018"
+    - role: "Assistant to Mr. Fosse"
+      name: "Merritt Thompson"
+      person_id: "78300"
+    - role: "Press Associate"
+      name: "Madi Ross"
+      person_id: "71474"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1000,6 +1016,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Defense Lawyer; German Soldier; Pinchley Junior; Production Assistant; Yulnick | Burt Bier | Understudy/Swing |
 | George Musgrove | David Gold | Understudy/Swing |
 | Miss Poitrine, Today; Momma; Mrs. Eggleston | Evelyn Page | Understudy/Swing |
+| Momma | Marcia Gilford | Understudy/Swing |
+| Mrs. Eggleston | Adnia Rice | Understudy/Swing |
 | Patrick Dennis | Ken Ayers | Understudy/Swing |
 
 ## Cast Replacements
@@ -1045,10 +1063,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Stylist | Howard Rodney |
 | Costume Design | Robert Fletcher |
 | Costume Designer | Robert Fletcher |
 | Hair Design | D Rusty Bonaccorso |
-| Hair Designer | D Rusty Bonaccorso |
+| Hair Styles by | D Rusty Bonaccorso |
 | Lighting Design | Robert Randolph |
 | Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
@@ -1061,7 +1080,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | producer | Ernest Martin |
 
 ## Stage Crew
@@ -1069,9 +1088,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Robert Merriman |
-| Company Manager | Arthur Glicksman, Marshall Young |
+| Assistant to Mr. Fosse | Merritt Thompson |
+| Company Manager | Marshall Young |
 | Head Music Copyist | Emile Charlap |
 | Orchestra Personnel Manager | Henry Topper |
+| Press Associate | Madi Ross |
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | William Dodds |

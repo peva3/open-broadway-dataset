@@ -335,7 +335,7 @@ people:
       name: "Dan Siretta"
       person_id: "20749"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Larry McMillian"
       person_id: "64751"
     - department: "design"
@@ -469,9 +469,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Sheila Tronn Cooper"
+      person_id: "99657"
+    - role: "Production Assistant"
+      name: "Allen Haines"
+      person_id: "3771"
     - role: "Press Intern"
       name: "Peter Cromarty"
       person_id: "89086"
@@ -635,7 +638,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Larry McMillan, Larry McMillian |
+| Assistant Choreographed by | Larry McMillian |
+| Assistant Choreographer | Larry McMillan |
 | Musical Staging and Choreography | Dan Siretta |
 | Musical Staging and Choreography by | Dan Siretta |
 | assistant choreographer | Larry McMillian |
@@ -674,7 +678,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Danute Debney |
 | Casting | Warren Pincus |
 | Dance Captain | Teri Corcoran |
@@ -682,6 +686,8 @@ No guest appearances recorded.
 | General Press Representative | Shirley+Herz+Associates |
 | Press Associate | Sam Rudy |
 | Press Intern | Peter Cromarty |
+| Production Assistant | Allen Haines |
+| Production Associate | Sheila Tronn Cooper |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | Peter Weicker |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

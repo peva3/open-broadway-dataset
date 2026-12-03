@@ -740,6 +740,9 @@ people:
     - role: "Company Manager"
       name: "Joseph Moss"
       person_id: "59869"
+    - role: "Production Associate"
+      name: "Thomas Hammond"
+      person_id: "104516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1068,6 +1071,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Joseph Moss, Josseph Moss |
 | Press Representative | Ben Washer, Howard Newman |
+| Production Associate | Thomas Hammond |
 | Production Stage Manager | Peter Zeisler |
 | Stage Manager | Jack Merigold, Joseph Bernard |
 | press representative | Howard Newman |

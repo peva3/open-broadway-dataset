@@ -610,12 +610,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Ensign Nellie Forbush"
-      performer: "Cloris Leachman"
-      person_id: "19193"
-      covers: null
-      start: null
-      end: null
     - character: "Lt. Buzz Adams"
       performer: "William McGraw"
       person_id: "111150"
@@ -625,6 +619,12 @@ people:
     - character: "Professor"
       performer: "Gene Smith"
       person_id: "38038"
+      covers: null
+      start: null
+      end: null
+    - character: "Emile de Becque"
+      performer: "George Britton"
+      person_id: "38424"
       covers: null
       start: null
       end: null
@@ -658,9 +658,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Betty Gillett"
+      person_id: "pbp-bettygillett"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "Katherine Graves"
+      person_id: "62264"
+      covers: null
+      start: null
+      end: null
     - character: "Stewpot"
       performer: "Steve Holland"
       person_id: "pbp-steveholland"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewpot"
+      performer: "Kermit Kegley"
+      person_id: "63554"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Joseph Cable, U.S.M.C."
+      performer: "Peter Kelley"
+      person_id: "89265"
       covers: null
       start: null
       end: null
@@ -670,9 +694,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ensign Nellie Forbush"
+      performer: "Cloris Leachman"
+      person_id: "19193"
+      covers: null
+      start: null
+      end: null
     - character: "Liat"
       performer: "Dorothy Maruki"
       person_id: "pbp-dorothymaruki"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "Virginia Paris"
+      person_id: "ibdbp-virginiaparis"
       covers: null
       start: null
       end: null
@@ -929,6 +965,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Evelyn Nolt"
+      person_id: "ibdbp-evelynnolt"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2186,22 +2225,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bloody Mary | Katherine Graves | Understudy/Swing |
 | Bloody Mary | Musa Williams | Understudy/Swing |
+| Bloody Mary | Virginia Paris | Understudy/Swing |
 | Captain George Brackett, U.S.N. | Thomas Gleason | Understudy/Swing |
 | Cmdr. William Harbison, U.S.N. | Henry Michel | Understudy/Swing |
 | Emile de Becque | Webb Tilton | Understudy/Swing |
 | Emile de Becque | Dickinson Eastham | Understudy/Swing |
+| Emile de Becque | George Britton | Understudy/Swing |
 | Ensign Nellie Forbush | Billie Worth | Understudy/Swing |
 | Ensign Nellie Forbush | Cloris Leachman | Understudy/Swing |
 | Ensign Nellie Forbush | Mimi Kelly | Understudy/Swing |
 | Ensign Nellie Forbush | Sandra Deel | Understudy/Swing |
 | Ensign Nellie Forbush | Betty Early | Understudy/Swing |
+| Ensign Nellie Forbush | Betty Gillett | Understudy/Swing |
 | Henry | Richard Loo | Understudy/Swing |
 | Jerome | George Finn | Understudy/Swing |
 | Liat | Dorothy Maruki | Understudy/Swing |
 | Lt. Buzz Adams | William McGraw | Understudy/Swing |
 | Lt. Joseph Cable, U.S.M.C. | William Diehl | Understudy/Swing |
 | Lt. Joseph Cable, U.S.M.C. | Alan Gilbert | Understudy/Swing |
+| Lt. Joseph Cable, U.S.M.C. | Peter Kelley | Understudy/Swing |
 | Lt. Joseph Cable, U.S.M.C. | Bill Thunhurst | Understudy/Swing |
 | Luther Billis | Dort Clark | Understudy/Swing |
 | Luther Billis | Henry Slate | Understudy/Swing |
@@ -2209,6 +2253,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ngana | Rosalie Davella | Understudy/Swing |
 | Professor | Gene Smith | Understudy/Swing |
 | Radio Operator Bob McCaffrey, Yeoman Herbert Quale | Arthur Hammond | Understudy/Swing |
+| Stewpot | Kermit Kegley | Understudy/Swing |
 | Stewpot | Steve Holland | Understudy/Swing |
 
 ## Cast Replacements
@@ -2321,7 +2366,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Beau Tilden, Eddie Rissien, James Hammerstein |
 | Assistant to Mr. Logan | James Awe |
 | Assistant to Mr. Mielziner | Furth Ullman, John Harvey |
-| Assistant to Mr. Rodgers | Margot Hopkins, Trude Rittman |
+| Assistant to Mr. Rodgers | Evelyn Nolt, Margot Hopkins, Trude Rittman |
 | Casting | John Fearnley |
 | Company Manager | Maurice Winters, Rube Bernstein |
 | General Manager | Morris Jacobs |

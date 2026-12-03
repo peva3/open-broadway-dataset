@@ -227,6 +227,10 @@ people:
       role: "composer"
       name: "Tom Bennett"
       person_id: "105295"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Bennett"
+      person_id: "105295"
     - department: "writing"
       role: "playwright"
       name: "Laurence Stallings"
@@ -251,6 +255,10 @@ people:
       role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Simonson"
+      person_id: "65733"
   producers:
     - role: "producer"
       name: "John C Wilson"
@@ -258,7 +266,22 @@ people:
     - role: "Producer"
       name: "John C Wilson"
       person_id: "57054"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "C W Hobbs"
+      person_id: "13858"
+    - role: "Company Manager"
+      name: "William G Tisdale"
+      person_id: "110655"
+    - role: "Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Press Representative"
+      name: "Willard Keefe"
+      person_id: "110103"
+    - role: "Press Representative"
+      name: "James Davis"
+      person_id: "51398"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,7 +325,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -390,6 +412,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Tom Bennett |
 | composer | Tom Bennett |
 
 ## Direction and Choreography
@@ -404,6 +427,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Simonson |
+| Scenic Designer | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -415,7 +439,12 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | William G Tisdale |
+| General Manager | C W Hobbs |
+| Press Representative | James Davis, Willard Keefe |
+| Stage Manager | John Effrat |
 
 ## Orchestra
 
@@ -448,7 +477,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -460,3 +488,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-streets-are-guarded-1598): opening-night credits, orchestra and understudies.

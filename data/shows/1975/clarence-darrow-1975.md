@@ -69,6 +69,14 @@ people:
       role: "Lighting Design"
       name: "H R Poindexter"
       person_id: "42697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "producer"
       name: "Mike Merrick"
@@ -92,6 +100,9 @@ people:
     - role: "Press Representative"
       name: "Patricia Krawitz"
       person_id: "87030"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -225,7 +236,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | H R Poindexter |
+| Scenic Designer | H R Poindexter |
 | lighting designer | H R Poindexter |
 
 ## Producing and Management
@@ -239,7 +252,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Stage Manager | Bernie Baker |
 | stage manager | Benny Baker |
 
@@ -290,4 +303,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/clarence-darrow-3727): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

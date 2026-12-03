@@ -216,9 +216,6 @@ people:
     - role: "Co - Producer"
       name: "Bernard Gersten"
       person_id: "9601"
-    - role: "Producer"
-      name: "Bernard Gersten"
-      person_id: "9601"
   crew:
     - role: "technical supervisor"
       name: "Arthur Siccardi"
@@ -265,6 +262,9 @@ people:
     - role: "General Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,7 +434,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Bernard Gersten |
-| Producer | Alexander H Cohen, Bernard Gersten, Hildy Parks |
+| Producer | Alexander H Cohen, Hildy Parks |
 | producer | Hildy Parks |
 | producer (co-producer) | Bernard Gersten |
 
@@ -448,7 +448,7 @@ No music credits recorded.
 | General Press Representative | Merle Debuskey |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Marc Schlackman |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | casting | Meg Simon |
 | company manager | G Warren McClane |
 | general manager | Martha Mason |

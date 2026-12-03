@@ -538,10 +538,6 @@ people:
       role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Don Smith"
-      person_id: "ibdbp-donsmith"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Richard Bissell"
@@ -575,10 +571,6 @@ people:
       name: "Zoya Leporska"
       person_id: "112640"
     - department: "direction"
-      role: "Originally choreographed by"
-      name: "Bob Fosse"
-      person_id: "11992"
-    - department: "direction"
       role: "Musical Staging"
       name: "Zoya Leporska"
       person_id: "112640"
@@ -586,6 +578,10 @@ people:
       role: "Assistant to the Director"
       name: "John Allen"
       person_id: "56762"
+    - department: "direction"
+      role: "Originally choreographed by"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "settings/costumes"
       name: "David Guthrie"
@@ -653,6 +649,12 @@ people:
     - role: "Stage Manager"
       name: "Bob Bernard"
       person_id: "11934"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
     - role: "General Press Representative"
       name: "Jay Bernstein Public Relations"
       person_id: "ibdbp-jaybernsteinpublicrelations"
@@ -674,6 +676,9 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Dance Captain"
+      name: "Dallas Johann"
+      person_id: "20559"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -853,7 +858,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Don Smith |
 | Composer | Jerry Ross, Richard Adler |
 | Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrations | Don Walker |
@@ -904,8 +908,10 @@ No guest appearances recorded.
 | Advertising | Blaine Thompson, Jeff Ash |
 | Casting | Janice Nevins, Martin Gage |
 | Company Manager | William Stewart |
+| Dance Captain | Dallas Johann |
 | General Manager | Helen Richards |
 | General Press Representative | Jay Bernstein Public Relations |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Press Representative | Jeffrey Richards, Ted Goldsmith |
 | Stage Manager | Bert Wood, Bob Bernard, James Sarnoff, Stan Page |
 | stage manager | Bert Wood |

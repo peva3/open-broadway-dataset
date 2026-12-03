@@ -452,8 +452,24 @@ people:
       role: "Musical Director"
       name: "Earl Busby"
       person_id: "26356"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
     - department: "writing"
       role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "P G Wodehouse"
       person_id: "86454"
     - department: "direction"
@@ -486,6 +502,14 @@ people:
       person_id: "58811"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks Costume Company"
       person_id: "13092"
   producers:
@@ -681,6 +705,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Musical Director | Earl Busby |
 | composer | George Gershwin |
 | musical director | Earl Busby |
@@ -699,7 +725,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks Costume Company |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Brooks Costume Company |
 | scenic designer | John Wenger |
 
@@ -766,3 +794,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh, Kay!](https://en.wikipedia.org/wiki/Oh%2C_Kay%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-kay-12978): opening-night credits, orchestra and understudies.

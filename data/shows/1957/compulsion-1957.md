@@ -439,6 +439,18 @@ people:
       role: "Lighting Design"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boxer"
+      person_id: "56944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer (co-producer)"
       name: "Len S Gruenberg"
@@ -455,6 +467,9 @@ people:
     - role: "Producer"
       name: "Michael Myerberg"
       person_id: "79007"
+    - role: "Assistant to the Producer"
+      name: "Robert Thom"
+      person_id: "94892"
   crew:
     - role: "general manager"
       name: "Ben Boyar"
@@ -489,6 +504,21 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "General Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Assistant to the General Manager"
+      name: "Frank Baldwin"
+      person_id: "35203"
+    - role: "Press"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Press"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Assistant Master of Properties"
+      name: "Abraham Einhorn"
+      person_id: "ibdbp-abrahameinhorn"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -711,8 +741,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boxer |
+| Costume Designer | John Boxer |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | John Boxer |
 | lighting designer | Charles Elson |
 | scenic designer | Peter Larkin |
@@ -721,6 +754,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Robert Thom |
 | Dramatization (Producer's Version) | Meyer Levin |
 | Producer | Michael Myerberg |
 | assistant to the producer | Robert Thom |
@@ -731,7 +765,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Master of Properties | Abraham Einhorn |
 | Assistant Stage Manager | Joseph Beruh, Julian Barry |
+| Assistant to the General Manager | Frank Baldwin |
+| General Manager | Ben Boyar |
+| Press | Robert Ullman, Shirley Herz |
 | Press Representative | Bob Ullman, Shirley Herz |
 | Production Stage Manager | John Paul |
 | Stage Manager | Joseph Kapfer |
@@ -795,4 +833,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Compulsion (Levin novel)](https://en.wikipedia.org/wiki/Compulsion_%28Levin_novel%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/compulsion-2651): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

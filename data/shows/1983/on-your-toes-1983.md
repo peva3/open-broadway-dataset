@@ -490,6 +490,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peggy Porterfield"
+      performer: "Michaela K Hughes"
+      person_id: "79319"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Phil Dolan III"
+      performer: "Steven Robert Ross"
+      person_id: "ibdbp-stevenrobertross"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -541,6 +553,22 @@ people:
       role: "Choral Arrangements"
       name: "Jeffrey Klitz"
       person_id: "54313"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Dirk Lumbard"
@@ -577,6 +605,18 @@ people:
       role: "Additional Ballet Choreography"
       name: "Peter Martins"
       person_id: "89321"
+    - department: "direction"
+      role: "Original choreography by"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Additional ballet choreography by"
+      name: "Peter Martins"
+      person_id: "89321"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Dirk Lumbard"
+      person_id: "23641"
     - department: "design"
       role: "make-up designer"
       name: "Charles Eisen"
@@ -627,6 +667,38 @@ people:
       person_id: "104807"
     - department: "design"
       role: "Assistant Lighting Design"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Wigs for Misses Makarova and Merrill by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles Eisen"
+      person_id: "16247"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Dennis Bergevin"
+      person_id: "pbp-dennisbergevin"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Charles Eisen"
+      person_id: "16247"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dennis Bergevin"
+      person_id: "pbp-dennisbergevin"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Thomas Warren"
+      person_id: "104807"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Ruth Roberts"
       person_id: "97385"
   producers:
@@ -736,6 +808,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Donnis Honeycutt"
       person_id: "24501"
+    - role: "Assistant to Mr. de Liagre"
+      name: "Dorothy Spellman"
+      person_id: "25406"
+    - role: "Production Associate"
+      name: "Jean Bankier"
+      person_id: "53425"
   orchestra:
     - instrument: "Piano"
       performer: "Jeff Lipham"
@@ -744,6 +822,14 @@ people:
     - instrument: "Piano"
       performer: "Jeffrey Klitz"
       person_id: "54313"
+      chair: null
+    - instrument: "At the piano"
+      performer: "Jeffrey Klitz"
+      person_id: "54313"
+      chair: null
+    - instrument: "At the piano"
+      performer: "Jeff Lipham"
+      person_id: "pbp-jefflipham"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1164,10 +1250,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lil Dolan | Dana Moore | Understudy/Swing |
 | Louie | Jerry Mitchell | Understudy/Swing |
 | Peggy Porterfield | Michaela Hughes | Understudy/Swing |
+| Peggy Porterfield | Michaela K Hughes | Understudy/Swing |
 | Sergei Alexandrovitch | David Gold | Understudy/Swing |
 | Sidney Cohn | Kirby Tepper | Understudy/Swing |
 | Vera Barnova | Starr Danias | Understudy/Swing |
 | Young Phil Dolan III | Steven Ross | Understudy/Swing |
+| Young Phil Dolan III | Steven Robert Ross | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1188,9 +1276,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Paul Schwartz |
 | Choral Arrangements | Jeffrey Klitz |
+| Choral arrangements by | Jeffrey Klitz |
+| Composer | Richard Rodgers |
 | Conductor | John Kim Bell, Paul Schwartz |
+| Lyricist | Lorenz Hart |
 | Music Orchestrations | Hans Spialek |
 | Musical Director | John Mauceri |
+| Orchestrator | Hans Spialek |
 | composer | Richard Rodgers |
 | conductor | Paul Schwartz |
 | lyricist | Lorenz Hart |
@@ -1203,9 +1295,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Ballet Choreography | Peter Martins |
+| Additional ballet choreography by | Peter Martins |
+| Assistant. to the Choreographer | Dirk Lumbard |
 | Choreographer | Donald Saddler |
 | Director | George Abbott |
 | Original Choreography | George Balanchine |
+| Original choreography by | George Balanchine |
 | assistant to the choreographer | Dirk Lumbard |
 | choreographer | Donald Saddler |
 | choreographer (additional choreography) | Peter Martins |
@@ -1217,11 +1312,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Ruth Roberts |
+| Assistant Lighting Design by | Ruth Roberts |
 | Assistant Scenic Design | Thomas Warren |
+| Assistant Scenic Design by | Thomas Warren |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Make-Up Design | Charles Eisen, Dennis Bergevin |
+| Make-up Designer | Charles Eisen, Dennis Bergevin |
 | Wig Design | Charles Eisen, Dennis Bergevin |
+| Wig Designer | Charles Eisen, Dennis Bergevin |
 | Wigs for Misses Makarova and Merrill | Paul Huntley |
+| Wigs for Misses Makarova and Merrill by | Paul Huntley |
 | assistant lighting designer | Ruth Roberts |
 | assistant scenic designer | Thomas Warren |
 | lighting designer | John McLain |
@@ -1244,6 +1345,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson, Fred Golden |
 | Assistant Stage Manager | Donnis Honeycutt, Sarah Whitham |
+| Assistant to Mr. de Liagre | Dorothy Spellman |
 | Ballet Dance Captain | Alexander Filipov |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Edwin Blacker |
@@ -1251,6 +1353,7 @@ No guest appearances recorded.
 | General Manager | C Edwin Knill, Charlene Harrington |
 | General Press Representative | Jeffrey Richards Associates |
 | Music Contractor | John Kim Bell |
+| Production Associate | Jean Bankier |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Amy Pell |
 | advertising | Ash  LeDonne |
@@ -1268,6 +1371,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| At the piano | Jeff Lipham, Jeffrey Klitz |
 | Piano | Jeff Lipham, Jeffrey Klitz |
 
 ## Other Credits
@@ -1340,5 +1444,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Toes](https://en.wikipedia.org/wiki/On_Your_Toes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-your-toes-4208): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

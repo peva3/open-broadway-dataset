@@ -269,6 +269,18 @@ people:
       role: "sketches/lyricist"
       name: "Howard Dietz"
       person_id: "47391"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "Director"
       name: "Hassard Short"
@@ -291,6 +303,14 @@ people:
       person_id: "44615"
     - department: "design"
       role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Albert R Johnson"
       person_id: "2202"
   producers:
@@ -443,6 +463,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Howard Dietz |
 | sketches/lyricist | Howard Dietz |
 
 ## Direction and Choreography
@@ -457,7 +479,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Hassard Short |
+| Lighting Designer | Hassard Short |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | lighting designer | Hassard Short |
 | scenic designer | Albert R Johnson |
 
@@ -517,3 +541,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three's a Crowd (musical)](https://en.wikipedia.org/wiki/Three%27s_a_Crowd_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/threes-a-crowd-11233): opening-night credits, orchestra and understudies.

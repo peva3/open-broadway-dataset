@@ -581,11 +581,11 @@ people:
       name: "Richard Adler"
       person_id: "92460"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
     - department: "music"
@@ -747,6 +747,9 @@ people:
     - role: "Press Assistant"
       name: "Fred Weterick"
       person_id: "36711"
+    - role: "Music Contractor"
+      name: "Hal Hastings"
+      person_id: "42898"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -981,9 +984,9 @@ No guest appearances recorded.
 | Composer | Richard Adler |
 | Lyricist | Richard Adler |
 | Music Orchestrations | Irwin Kostal, Sid Ramin |
-| Music orchestrated by | Irwin Kostal, Sid Ramin |
 | Musical and Choral Direction | Colin Romoff |
 | Musical and Choral Direction by | Colin Romoff |
+| Orchestrator | Irwin Kostal, Sid Ramin |
 | assistant conductor | John Berkman |
 | lyricist | Richard Adler |
 | musical director | Colin Romoff |
@@ -1033,7 +1036,7 @@ No guest appearances recorded.
 | Assistant to Will Steven Armstrong | Lloyd Burlingame |
 | Company Manager | Charles Gnys |
 | General Manager | C Edwin Knill |
-| Music Contractor | Harold Hastings |
+| Music Contractor | Hal Hastings, Harold Hastings |
 | Music Copyist Supervisor | Bert Clayton Williams |
 | Press Assistant | Fred Weterick |
 | Press Representative | Ben Washer, Frank Goodman |

@@ -741,7 +741,7 @@ people:
       name: "Hal David"
       person_id: "42875"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -782,6 +782,10 @@ people:
       person_id: "78460"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Bob Avian"
       person_id: "11920"
     - department: "direction"
@@ -967,9 +971,21 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Music Contractor"
+      name: "Julie Held"
+      person_id: "61186"
+    - role: "Assistant to Mr. Merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "Casting Consultant"
       name: "Alan Shayne Associates"
       person_id: "1931"
+    - role: "Assistant to Mr. Brooks"
+      name: "Connie Ross"
+      person_id: "19469"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Larry Metzler"
+      person_id: "64754"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1593,8 +1609,8 @@ No guest appearances recorded.
 | Composer | Burt Bacharach |
 | Lyricist | Hal David |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Arthur Azenzer, Harold Wheeler |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Arthur Azenzer |
 | composer | Burt Bacharach |
 | dance music arranger | Harold Wheeler |
@@ -1605,6 +1621,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Bob Avian |
 | Assistant Choreographer | Bob Avian |
 | Assistant to the Director | Henry Sutton |
 | Choreographer | Michael Bennett |
@@ -1649,13 +1666,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Peter Lombard, Robert St Clair |
+| Assistant to Mr. Aronstein | Larry Metzler |
+| Assistant to Mr. Brooks | Connie Ross |
+| Assistant to Mr. Merrick | Helen Nickerson |
 | Casting | Geri Windsor |
 | Casting Consultant | Alan Shayne Associates |
 | Company Manager | Richard Highley, Vince McKnight |
 | Dance Captain | Baayork Lee, Betsy Haug, Margo Sappington |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
-| Music Contractor | Julius Held |
+| Music Contractor | Julie Held, Julius Held |
 | Press Representative | David Powers, Marilynn LeVine, Ted Goldsmith |
 | Production Stage Manager | Alan Hall, Charles Blackwell |
 | Stage Manager | Andrea Wilson, Henry Velez |

@@ -277,7 +277,7 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -390,6 +390,21 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - role: "Assistant to Ms. Aldredge"
+      name: "Richard Graziano"
+      person_id: "ibdbp-richardgraziano"
+    - role: "Assistant to Ms. Aldredge"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Larry Metzler"
+      person_id: "64754"
+    - role: "Personal Assistant to Mr. Loquasto"
+      name: "Dan Leigh"
+      person_id: "pbp-danleigh"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,7 +595,7 @@ No music credits recorded.
 | Costume Designer | Theoni V Aldredge |
 | Graphic Designer | Susan Frank |
 | Hair and Wig Design | J Roy Helland |
-| Hair and Wig Design by | J Roy Helland |
+| Hair and Wig Designer | J Roy Helland |
 | Lighting Design | Martin Aronstein |
 | Lighting Designer | Martin Aronstein |
 | Scenic Design | Santo Loquasto |
@@ -608,11 +623,15 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Michael Chambers |
+| Assistant to Mr. Aronstein | Larry Metzler |
+| Assistant to Mr. Loquasto | Edward Pisoni |
+| Assistant to Ms. Aldredge | Hilary Rosenfeld, Richard Graziano |
 | Company Manager | Patricia Carney |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
 | NYSF at Lincoln Center General Manager | Robert Kamlot |
+| Personal Assistant to Mr. Loquasto | Dan Leigh |
 | Press Assistant | Sally Campbell, Sally Campbell Morse |
 | Press Representative | Faith Geer |
 | Production Stage Manager | Barnett Epstein |

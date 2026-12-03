@@ -265,10 +265,6 @@ people:
       role: "Associate Director"
       name: "David M Pardoll"
       person_id: "22017"
-    - department: "direction"
-      role: "Associate Director"
-      name: "David Pardoll"
-      person_id: "22121"
     - department: "design"
       role: "lighting designer"
       name: "John Harvey"
@@ -293,6 +289,10 @@ people:
       role: "Scenic Designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
     - department: "design"
       role: "Lighting Designer"
       name: "John Harvey"
@@ -459,7 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | David M Pardoll, David Pardoll |
+| Associate Director | David M Pardoll |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 
@@ -468,6 +468,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | John Harvey |
 | Lighting Designer | John Harvey |
 | Scenic Design | Oliver Smith |

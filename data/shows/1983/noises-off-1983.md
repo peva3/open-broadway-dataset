@@ -377,12 +377,18 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "Assistant to Mr. Blakemore"
+      name: "Elizabeth Cameron"
+      person_id: "29514"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - role: "Assistant to Mr. Annals"
+      name: "John Dunn"
+      person_id: "57328"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -721,13 +727,16 @@ No music credits recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Company Manager | Tom Santopietro |
 | Assistant Stage Manager | Patrick Clear |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Assistant to Mr. Annals | John Dunn |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Blakemore | Elizabeth Cameron |
+| Casting | Feuer &amp; Ritzer |
 | Company Manager | David Conte |
 | General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant company manager | Tom Santopietro |
 | assistant stage manager | Patrick Clear |

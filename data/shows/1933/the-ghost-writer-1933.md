@@ -170,10 +170,6 @@ people:
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
   producers:
     - role: "producer"
       name: "F Richard Hopkins"
@@ -317,7 +313,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Cirker  Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management

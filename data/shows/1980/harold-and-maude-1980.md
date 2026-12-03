@@ -396,18 +396,6 @@ people:
     - role: "Stage Manager"
       name: "Valentine Mayer"
       person_id: "106562"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "General Press Representative"
-      name: "Tom Trenkle"
-      person_id: "105650"
-    - role: "General Press Representative"
-      name: "David LeShay"
-      person_id: "21971"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,12 +567,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Doug Bergman |
 | Assistant to Miss Klotz | David Toser |
 | Company Manager | Malcolm Allen |
 | General Manager | Richard Horner, Richard Horner Associates, Ltd. |
-| General Press Representative | David LeShay, Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc., Tom Trenkle |
+| General Press Representative | Joshua Ellis, Solters &amp; Roskin, Inc. |
 | Music Contractor | John Monaco |
 | Press Assistant | Cindy Valk |
 | Press Associate | David LeShay |

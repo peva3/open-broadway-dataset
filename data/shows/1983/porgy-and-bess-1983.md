@@ -660,7 +660,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mingo The Undertaker"
+    - character: "Mingo (The Undertaker)"
       performer: "Timothy Allen"
       person_id: "ibdbp-timothyallen"
       billing: null
@@ -823,14 +823,6 @@ people:
       role: "Musical Director"
       name: "C William Harwood"
       person_id: "13870"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "John Miner"
-      person_id: "58174"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Edward Strauss"
-      person_id: "28320"
     - department: "writing"
       role: "librettist"
       name: "DuBose Heyward"
@@ -855,10 +847,6 @@ people:
       role: "Choreographer"
       name: "George Faison"
       person_id: "38704"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Helaine Head"
-      person_id: "44958"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -899,9 +887,6 @@ people:
     - role: "Producer"
       name: "Sherwin M. Goldman Productions"
       person_id: "ibdbp-sherwinmgoldmanproductions"
-    - role: "Associate Producer"
-      name: "Virginia Hymes"
-      person_id: "107909"
   crew:
     - role: "music preparation"
       name: "George Darden"
@@ -930,6 +915,9 @@ people:
     - role: "Company Manager"
       name: "Herbert Scholder"
       person_id: "46715"
+    - role: "Production Supervisor"
+      name: "Helaine Head"
+      person_id: "44958"
     - role: "Production Stage Manager"
       name: "John Actman"
       person_id: "56735"
@@ -939,6 +927,9 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Richert Easley"
       person_id: "93292"
+    - role: "Music Preparation"
+      name: "George Darden"
+      person_id: "38574"
     - role: "General Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
@@ -1144,7 +1135,7 @@ No pre-Broadway engagement recorded.
 | Jasbo Brown | Edward Strauss |
 | Maria | Gwendolyn Shepherd |
 | Maria | Loretta Holkmann |
-| Mingo The Undertaker | Timothy Allen |
+| Mingo (The Undertaker) | Timothy Allen |
 | Nelson | Everett McCorvey |
 | Peter | Mervin Bertel Wallace |
 | Policeman | William Moize |
@@ -1196,8 +1187,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Edward Strauss |
-| Associate Conductor | John Miner |
 | Composer | George Gershwin |
 | Lyricist | DuBose Heyward, Ira Gershwin |
 | Musical Director | C William Harwood |
@@ -1211,7 +1200,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Helaine Head |
 | Choreographer | George Faison |
 | Director | Jack O'Brien |
 | choreographer | George Faison |
@@ -1232,7 +1220,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Virginia Hymes |
 | Producer | Radio City Music Hall Productions, Sherwin M. Goldman Productions |
 | associate producer | Virginia Hymes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1246,7 +1233,9 @@ No guest appearances recorded.
 | First Assistant Stage Manager | Andre Love |
 | General Manager | Mario De Maria |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Music Preparation | George Darden |
 | Production Stage Manager | John Actman |
+| Production Supervisor | Helaine Head |
 | Second Assistant Stage Manager | Richert Easley |
 | company manager | Herbert Scholder |
 | general manager | Mario De Maria |

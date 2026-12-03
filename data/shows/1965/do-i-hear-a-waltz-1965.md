@@ -386,6 +386,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. McIlhenny"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      covers: null
+      start: null
+      end: null
+    - character: "Vito"
+      performer: "Frank Dyan"
+      person_id: "pbp-frankdyan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -425,8 +437,24 @@ people:
       role: "Assistant Conductor"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "source material (based on play)"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Book Writer"
       name: "Arthur Laurents"
       person_id: "7134"
     - department: "direction"
@@ -453,6 +481,10 @@ people:
       role: "Choreographic Associate"
       name: "Wakefield Poole"
       person_id: "108766"
+    - department: "direction"
+      role: "46th Street Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "scenic designer"
       name: "Beni Montresor"
@@ -481,6 +513,10 @@ people:
       role: "Hair Designer"
       name: "Phil Leto"
       person_id: "89595"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Inc. Aml Enterprises"
@@ -573,6 +609,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jere Admire"
       person_id: "54689"
+    - role: "46th Street Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Casting"
+      name: "Edward A Blum"
+      person_id: "27636"
+    - role: "Production Assistant to Mr. Fisher"
+      name: "Carl Seltzer"
+      person_id: "14382"
   orchestra:
     - instrument: "Bass"
       performer: "Steve Macho"
@@ -784,9 +829,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Leona Samish | Mitzi Welch | Understudy/Swing |
 | Mauro | Mathew Loscalzo | Understudy/Swing |
 | Mr. McIlhenny | Casper Roos | Understudy/Swing |
+| Mr. McIlhenny | Harry Clark | Understudy/Swing |
 | Mrs. McIlhenny | Helon Blount | Understudy/Swing |
 | Renato Di Rossi | James Luisi | Understudy/Swing |
 | Vito | Michael Lamont | Understudy/Swing |
+| Vito | Frank Dyan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -806,8 +853,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Robert Stanley |
+| Composer | Richard Rodgers |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrator | Ralph Burns |
 | Musical Director | Frederick Dvonch |
+| Orchestrator | Ralph Burns |
 | assistant conductor | Robert Stanley |
 | composer | Richard Rodgers |
 | dance music arranger | Richard De+Benidictis |
@@ -819,6 +869,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre Managing Director | Lester Osterman |
 | 46th street theatre managing director | Lester Osterman |
 | Choreographer | Herbert Ross |
 | Choreographic Associate | Wakefield Poole |
@@ -833,6 +884,7 @@ No guest appearances recorded.
 | Costume Designer | Beni Montresor |
 | Hair Designer | Phil Leto |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Designer | Beni Montresor |
 | hair designer | Phil Leto |
 | lighting designer | Jules Fisher |
@@ -850,15 +902,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre General Manager | Richard Horner |
 | 46th street theatre general manager | Richard Horner |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Harry Clark, Jere Admire |
+| Casting | Edward A Blum |
 | Casting Assistant | Edward Blum |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
 | Musical Coordinator | Harold Glick |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Frank Goodman, Martin Shwartz |
+| Production Assistant to Mr. Fisher | Carl Seltzer |
 | Production Stage Manager | Jean Barrere |
 | Production Supervisor | Jerome Whyte |
 | Stage Manager | Harry Clark, Harry Young |
@@ -936,4 +991,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Do I Hear a Waltz?](https://en.wikipedia.org/wiki/Do_I_Hear_a_Waltz%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/do-i-hear-a-waltz-3232): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

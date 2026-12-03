@@ -255,6 +255,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Heap"
+      person_id: "25686"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Terence Emery"
+      person_id: "103417"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
@@ -317,6 +329,21 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Company Manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "Production Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "Assistant Stage Manager"
+      name: "Meryl Jacobs"
+      person_id: "ibdbp-meryljacobs"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -573,8 +600,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Terence Emery |
+| Costume Designer | Terence Emery |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Douglas Heap |
+| Scenic Designer | Douglas Heap |
 | costume designer | Terence Emery |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas Heap |
@@ -592,11 +622,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | American Casting | Hughes / Moss Casting |
-| Company Manager | Kathy Lowe |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
+| Assistant Stage Manager | Meryl Jacobs |
+| Company Manager | Kathleen Lowe, Kathy Lowe |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Martin Gold |
-| Production Supervisor | Jeremiah Harris Associates |
+| Production Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | Stage Manager | John Vivian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
@@ -672,5 +703,6 @@ Alfred Doolittle, Eliza's father and a dustman, then arrives. He first appears t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pygmalion (play)](https://en.wikipedia.org/wiki/Pygmalion_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/pygmalion-plymouth-theatre-vault-0000009563): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pygmalion-4468): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

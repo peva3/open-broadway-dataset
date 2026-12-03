@@ -289,6 +289,9 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Production Assistant to Mr. Hays"
+      name: "Keith Cuerden"
+      person_id: "62972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -476,6 +479,7 @@ No music credits recorded.
 | General Manager | Robert Alex Baron |
 | General Press Representative | Howard Atlee |
 | Press Representative | Michael Sean O'Shea, Ruth Cage |
+| Production Assistant to Mr. Hays | Keith Cuerden |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | D S Wilson |
 | advertising | Fred Golden |

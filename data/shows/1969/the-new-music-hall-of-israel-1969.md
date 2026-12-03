@@ -114,10 +114,6 @@ people:
       role: "Choreographer"
       name: "Jonathan Karmon"
       person_id: "59153"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Gavri Levi"
-      person_id: "37819"
     - department: "design"
       role: "costume designer"
       name: "Lydia Pincus Gany"
@@ -264,7 +260,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Gavri Levi |
 | Choreographer | Jonathan Karmon |
 | Director | Jonathan Karmon |
 | assistant director | Gavri Levi |

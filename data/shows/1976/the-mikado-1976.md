@@ -338,7 +338,7 @@ people:
       name: "Peter Riley"
       person_id: "pbp-peterriley"
     - department: "direction"
-      role: "Technical & Stage Director for Bridget D'Oyly Carte Ltd"
+      role: "Stage Director for Bridget D'Oyly Carte Ltd"
       name: "Peter Riley"
       person_id: "pbp-peterriley"
     - department: "design"
@@ -583,7 +583,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Michael Heyland |
-| Technical & Stage Director for Bridget D'Oyly Carte Ltd | Peter Riley |
+| Stage Director for Bridget D'Oyly Carte Ltd | Peter Riley |
 | Technical & Stage Director for Bridget D'Oyly Carte Ltd. | Peter Riley |
 | director | Michael Heyland |
 

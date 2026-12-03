@@ -844,6 +844,10 @@ people:
       role: "Director"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Boots McKenna"
+      person_id: "12468"
     - department: "design"
       role: "scenic designer"
       name: "Henry Dreyfuss"
@@ -1099,6 +1103,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Boots McKenna |
 | Assistant Choreographer | Boots McKenna |
 | Ballet Staging | Tillie Losch |
 | Choreographer | Dave Gould |

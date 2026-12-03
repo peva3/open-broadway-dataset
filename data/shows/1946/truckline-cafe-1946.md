@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Girl"
+      performer: "Ann Morgan"
+      person_id: "ibdbp-annmorgan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -443,6 +450,7 @@ No pre-Broadway engagement recorded.
 | Celeste | Joanne Tree |
 | Evvie Garrett | Joann Dolan |
 | First Girl | Anne Morgan |
+| First Girl | Ann Morgan |
 | First Man | Solen Hayes |
 | First Woman | Lorraine Kirby |
 | Hutch | Kenneth Tobey |

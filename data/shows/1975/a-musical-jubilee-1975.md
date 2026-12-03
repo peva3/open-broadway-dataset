@@ -402,15 +402,11 @@ people:
       name: "Elman Anderson"
       person_id: "30138"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Elman Anderson"
       person_id: "30138"
     - department: "writing"
@@ -451,6 +447,10 @@ people:
       person_id: "94909"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Steven Boockvor"
+      person_id: "101628"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Steven Boockvor"
       person_id: "101628"
     - department: "direction"
@@ -563,6 +563,9 @@ people:
     - role: "Press Representative"
       name: "Joe Wolhandler Associates"
       person_id: "56554"
+    - role: "Assistant to Donald Brooks"
+      name: "Patricia Adshead"
+      person_id: "86912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -730,10 +733,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Woody Kessler |
 | Music Orchestrations | Elman Anderson, Philip J Lang |
-| Music orchestrated by | Elman Anderson, Hershy Kay, Philip J Lang |
 | Musical Director | John Lesko |
 | Musical Supervisor | Lehman Engel |
-| Orchestrator | Hershy Kay |
+| Orchestrator | Elman Anderson, Hershy Kay, Philip J Lang |
 | assistant conductor | Woody Kessler |
 | musical director | John Lesko |
 | musical supervisor | Lehman Engel |
@@ -743,6 +745,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Steven Boockvor |
 | Assistant Choreographer | Steven Boockvor |
 | Assistant to the Director | Janet O'Morrison |
 | Choreographer | Robert Tucker |
@@ -781,6 +784,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | James Frasher |
+| Assistant to Donald Brooks | Patricia Adshead |
 | Dance Captain | Steven Boockvor |
 | General Manager | Victor Samrock |
 | Press | Joe Wolhandler |

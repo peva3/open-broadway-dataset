@@ -149,6 +149,30 @@ people:
       role: "Associate Lighting Design"
       name: "Jeffrey Schissler"
       person_id: "54346"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Quaglia"
+      person_id: "58371"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert Philippe"
+      person_id: "94665"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
   producers:
     - role: "producer"
       name: "Lita Starr"
@@ -165,6 +189,9 @@ people:
     - role: "Producer"
       name: "David Krebs"
       person_id: "pbp-davidkrebs"
+    - role: "Producer"
+      name: "Steven Leber"
+      person_id: "101674"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,6 +241,15 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Production Assistant"
+      name: "Charles Suisman"
+      person_id: "17022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,11 +370,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Jeffrey Schissler |
+| Associate Lighting Design by | Jeffrey Schissler |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Hair Design | John D Quaglia |
+| Hair Designer | John Quaglia |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Robert Philippe |
+| Make-up Designer | Robert Philippe |
 | Scenic Design | Stuart Wurtzel |
+| Scenic Designer | Stuart Wurtzel |
 | associate lighting designer | Jeffrey Schissler |
 | costume designer | Albert Wolsky |
 | hair designer | John Quaglia |
@@ -350,7 +392,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry M Brown, David Krebs, Lita Starr, Steven E Leber |
+| Producer | Barry M Brown, David Krebs, Lita Starr, Steven E Leber, Steven Leber |
 | producer | Lita Starr |
 
 ## Stage Crew
@@ -359,10 +401,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Casting | Amos Abrams |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Associate | Sam Rudy |
 | Press Intern | Peter Cromarty |
-| Press Representative | Shirley+Herz+Associates |
+| Press Representative | Jan Greenberg, Shirley+Herz+Associates |
+| Production Assistant | Charles Suisman |
 | Production Stage Manager | James Pentecost |
 | advertising | Jon Wilner |
 | casting | Amos Abrams |
@@ -414,3 +457,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wallys-cafe-4123): opening-night credits, orchestra and understudies.

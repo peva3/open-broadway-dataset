@@ -594,11 +594,11 @@ people:
       name: "Morton Stevens"
       person_id: "81950"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Morton Stevens"
       person_id: "81950"
     - department: "writing"
@@ -969,8 +969,8 @@ No guest appearances recorded.
 | Composer | George Weiss, Jerry Bock, Larry Holofcener |
 | Lyricist | George Weiss, Jerry Bock, Larry Holofcener |
 | Music Orchestrations | Morton L Stevens, Ted Royal |
-| Music orchestrated by | Morton Stevens, Ted Royal |
 | Musical Director | Morton L Stevens, Morton Stevens |
+| Orchestrator | Morton Stevens, Ted Royal |
 | lyricist | George David Weiss |
 
 ## Direction and Choreography

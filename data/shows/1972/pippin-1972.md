@@ -358,6 +358,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Roger A Bigelow"
+      person_id: "95335"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eileen Casey"
+      person_id: "28730"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andy Keyser"
+      person_id: "4880"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Virginia MacColl"
+      person_id: "ibdbp-virginiamaccoll"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sally Neal"
+      person_id: "97962"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jill Owens"
+      person_id: "55400"
+      covers: null
+      start: null
+      end: null
+    - character: "Theo"
+      performer: "Matthew Douglas Anton"
+      person_id: "ibdbp-matthewdouglasanton"
+      covers: null
+      start: null
+      end: null
+    - character: "Theo"
+      performer: "Shamus Barnes"
+      person_id: "ibdbp-shamusbarnes"
+      covers: null
+      start: null
+      end: null
     - character: "Leading Player"
       performer: "Danny Beard"
       person_id: "21147"
@@ -370,9 +418,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Berthe"
+      performer: "Dortha Duckworth"
+      person_id: "25521"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Quitman Fludd III"
+      person_id: "90610"
+      covers: null
+      start: null
+      end: null
     - character: "Catherine"
       performer: "Joy Franz"
       person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Irving Lee"
+      person_id: "48777"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Verna Pierce"
+      person_id: "106975"
       covers: null
       start: null
       end: null
@@ -382,15 +454,39 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Theo"
+      performer: "J.C. Powell"
+      person_id: "ibdbp-jcpowell"
+      covers: null
+      start: null
+      end: null
     - character: "Berthe"
       performer: "Fay Sappington"
       person_id: "33529"
       covers: null
       start: null
       end: null
+    - character: "Theo"
+      performer: "Evan Turtz"
+      person_id: "ibdbp-evanturtz"
+      covers: null
+      start: null
+      end: null
     - character: "Fastrada"
       performer: "Mitzi Hamilton"
       person_id: "81232"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Louise Quick"
+      person_id: "69585"
+      covers: null
+      start: null
+      end: null
+    - character: "Fastrada"
+      performer: "Yolanda Ray Raven"
+      person_id: "ibdbp-yolandarayraven"
       covers: null
       start: null
       end: null
@@ -430,7 +526,7 @@ people:
       name: "Stephen Schwartz"
       person_id: "101397"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
@@ -576,7 +672,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Music Contractor"
       name: "Mel Rodnon"
       person_id: "78022"
@@ -728,7 +824,7 @@ people:
       chair: null
     - instrument: "Percussion"
       performer: "Bernie Karl"
-      person_id: "pbp-berniekarl"
+      person_id: "ibdbp-berniekarl"
       chair: null
     - instrument: "Percussion"
       performer: "Stanley Koor"
@@ -1316,22 +1412,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Berthe | Dortha Duckworth | Understudy/Swing |
 | Berthe | Fay Sappington | Understudy/Swing |
 | Berthe | Lucie Lancaster | Understudy/Swing |
+| Catherine | Verna Pierce | Understudy/Swing |
 | Catherine | Ann Reinking | Understudy/Swing |
 | Catherine | Joy Franz | Understudy/Swing |
+| Catherine | Louise Quick | Understudy/Swing |
 | Charles | Roger Hamilton | Understudy/Swing |
 | Dance Alternate | Cheryl Clark | Understudy/Swing |
 | Dance Alternate | Roger Bigelow | Understudy/Swing |
 | Fastrada | Candy Brown | Understudy/Swing |
 | Fastrada | Mitzi Hamilton | Understudy/Swing |
+| Fastrada | Yolanda Ray Raven | Understudy/Swing |
 | Leading Player | Danny Beard | Understudy/Swing |
 | Leading Player | Gene Foote | Understudy/Swing |
+| Leading Player | Irving Lee | Understudy/Swing |
 | Leading Player | Northern J Calloway | Understudy/Swing |
+| Leading Player | Quitman Fludd III | Understudy/Swing |
 | Pippin | Walter Willison | Understudy/Swing |
 | Pippin | Dean Pitchford | Understudy/Swing |
 | Theo | Will McMillan | Understudy/Swing |
+| Theo | Evan Turtz | Understudy/Swing |
+| Theo | J.C. Powell | Understudy/Swing |
+| Theo | Matthew Douglas Anton | Understudy/Swing |
+| Theo | Shamus Barnes | Understudy/Swing |
 | Theo | David Dewlow | Understudy/Swing |
+| Understudy/Swing | Eileen Casey | Understudy/Swing |
+| Understudy/Swing | Andy Keyser | Understudy/Swing |
+| Understudy/Swing | Jill Owens | Understudy/Swing |
+| Understudy/Swing | Roger A Bigelow | Understudy/Swing |
+| Understudy/Swing | Sally Neal | Understudy/Swing |
+| Understudy/Swing | Virginia MacColl | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1369,9 +1481,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Stephen Schwartz |
 | Lyricist | Stephen Schwartz |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Stanley Lebowsky |
 | Orchestrations | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | composer | Stephen Schwartz |
 | dance music arranger | John Berkman |
 | musical director | Stanley Lebowsky |

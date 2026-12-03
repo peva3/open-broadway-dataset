@@ -239,6 +239,18 @@ people:
       role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Charles Colville"
+      person_id: "16104"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Brian Monahan"
+      person_id: "12916"
   producers:
     - role: "producer"
       name: "Robert Fox Ltd"
@@ -310,15 +322,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Mitzi Harder"
       person_id: "81233"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "Assistant Company Manager"
+      name: "Stephen W. Nebgen"
+      person_id: "ibdbp-stephenwnebgen"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
@@ -800,8 +812,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Mitchell Bloom |
+| Assistant Costume Design by | Mitchell Bloom |
 | Assistant Lighting Design | Brian Monahan |
+| Assistant Lighting Design by | Brian Monahan |
 | Assistant Scenic Design | Charles Colville |
+| Assistant Scenic Design by | Charles Colville |
 | Costume Design | Frank Krenz |
 | Costume Designer | Frank Krenz |
 | Lighting Design | Ken Billington |
@@ -827,15 +842,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Company Manager | Stephen W. Nebgen |
 | Assistant Stage Manager | Tyrone Wilson |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Mitzi C Harder, Mitzi Harder |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative | William Schelble |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Tyrone Wilson |
 | casting | Johnson Liff  Zerman |

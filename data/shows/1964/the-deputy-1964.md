@@ -313,21 +313,39 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Doctor, S.S. Lt. Kurt Gerstein"
-      performer: "Gerald E. McGonagill"
-      person_id: "ibdbp-geraldemcgonagill"
-      covers: null
-      start: null
-      end: null
     - character: "Jacobson, Brother Iranaeus"
       performer: "Victor Arnold"
       person_id: "107127"
       covers: null
       start: null
       end: null
-    - character: "Monk, Vittorio, Prisoner, Scribe"
+    - character: "Monk, Vittorio, Another Prisoner, The Scribe"
       performer: "Richard Bengal"
       person_id: "92515"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Salzer, Sergeant Witzel, Officer of the Papal Guard, Officer of the Pope's Guard"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor, S.S. Lt. Kurt Gerstein"
+      performer: "Gerald E. McGonagill"
+      person_id: "ibdbp-geraldemcgonagill"
+      covers: null
+      start: null
+      end: null
+    - character: "Guard"
+      performer: "Jerome H. Michael"
+      person_id: "ibdbp-jeromehmichael"
+      covers: null
+      start: null
+      end: null
+    - character: "A Girl, A Woman"
+      performer: "Barbara Schneider"
+      person_id: "8380"
       covers: null
       start: null
       end: null
@@ -337,21 +355,9 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Italian Militiaman, Photographer, Officer of the Pope's Guard"
+    - character: "First Italian Militiaman, Photographer, Officer of the Papal Guard, Second Italian Militiaman"
       performer: "Paul Flores"
       person_id: "87604"
-      covers: null
-      start: null
-      end: null
-    - character: "Captain Salzer, Sergeant Witzel"
-      performer: "Roger Hamilton"
-      person_id: "95392"
-      covers: null
-      start: null
-      end: null
-    - character: "Girl, Woman"
-      performer: "Barbara Schneider"
-      person_id: "8380"
       covers: null
       start: null
       end: null
@@ -438,6 +444,18 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Company Manager"
+      name: "Alex Baron"
+      person_id: "ibdbp-alexbaron"
+    - role: "Assistant Stage Manager"
+      name: "Paul Flores"
+      person_id: "87604"
+    - role: "Assistant Stage Manager"
+      name: "Jerome H. Michael"
+      person_id: "ibdbp-jeromehmichael"
+    - role: "Assistant to Mr. Ter-Arutunian"
+      name: "Peter Harvey"
+      person_id: "89213"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -635,18 +653,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Captain Salzer, Sergeant Witzel | Roger Hamilton | Understudy/Swing |
+| A Girl, A Woman | Barbara Schneider | Understudy/Swing |
+| Captain Salzer, Sergeant Witzel, Officer of the Papal Guard, Officer of the Pope's Guard | Roger Hamilton | Understudy/Swing |
 | Cardinal | Jock Livingston | Understudy/Swing |
 | Count Fontana | Guy Repp | Understudy/Swing |
 | Doctor, S.S. Lt. Kurt Gerstein | Gerald E. McGonagill | Understudy/Swing |
 | Doctor; S.S. Lt. Kurt Gerstein | Gerald McGonagill | Understudy/Swing |
 | Father General; Papal Nuncio in Berlin; Prisoner | David Thomas | Understudy/Swing |
 | Father Riccardo Fontana, S.J. | Ion Berger | Understudy/Swing |
-| Girl, Woman | Barbara Schneider | Understudy/Swing |
-| Italian Militiaman, Photographer, Officer of the Pope's Guard | Paul Flores | Understudy/Swing |
+| First Italian Militiaman, Photographer, Officer of the Papal Guard, Second Italian Militiaman | Paul Flores | Understudy/Swing |
+| Guard | Jerome H. Michael | Understudy/Swing |
 | Jacobson, Brother Iranaeus | Victor Arnold | Understudy/Swing |
 | Little Girl | Bianca Flores | Understudy/Swing |
-| Monk, Vittorio, Prisoner, Scribe | Richard Bengal | Understudy/Swing |
+| Monk, Vittorio, Another Prisoner, The Scribe | Richard Bengal | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -700,6 +719,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerome H. Michael, Paul Flores |
+| Assistant to Mr. Ter-Arutunian | Peter Harvey |
+| Company Manager | Alex Baron |
 | Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Stage Manager | Howard Whitfield |
 | press representative | Lawrence Witchel |

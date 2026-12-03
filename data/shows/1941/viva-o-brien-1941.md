@@ -472,6 +472,10 @@ people:
       name: "Leonard De Paur"
       person_id: "87"
     - department: "music"
+      role: "Composer"
+      name: "María Grever"
+      person_id: "ibdbp-mariagrever"
+    - department: "music"
       role: "Lyricist"
       name: "Raymond Leveen"
       person_id: "91751"
@@ -712,7 +716,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Marie Grever |
+| Composer | Marie Grever, María Grever |
 | Lyricist | Raymond Leveen |
 | Vocal Arrangements | Leonard De Paur |
 | Vocal arrangements by | Leonard De Paur |

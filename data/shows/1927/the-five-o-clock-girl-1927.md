@@ -631,8 +631,36 @@ people:
       role: "Musical Director"
       name: "Gustave Salzer"
       person_id: "42279"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "Composer"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gus Salzer"
+      person_id: "42211"
     - department: "writing"
       role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "Fred Thompson"
       person_id: "36666"
     - department: "direction"
@@ -659,6 +687,14 @@ people:
       role: "Assistant Choreographer"
       name: "Danny Dare"
       person_id: "21156"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Danny Dare"
+      person_id: "21156"
     - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
@@ -669,6 +705,14 @@ people:
       person_id: "85359"
     - department: "design"
       role: "Scenic Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
@@ -879,7 +923,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Gustave Salzer |
+| Composer | Bert Kalmar, Harry Ruby |
+| Lyricist | Bert Kalmar, Harry Ruby |
+| Musical Director | Gus Salzer, Gustave Salzer |
 | composer | Harry Ruby |
 | lyricist | Bert Kalmar |
 | musical director | Gus Salzer |
@@ -888,8 +934,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Danny Dare |
 | Assistant Choreographer | Danny Dare |
 | Choreographer | Jack Haskell |
+| Director | John Harwood |
 | Staging | John Harwood |
 | assistant choreographer | Danny Dare |
 | choreographer | Jack Haskell |
@@ -899,7 +947,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Norman Bel Geddes |
+| Scenic Designer | Norman Bel Geddes |
 | costume designer | Charles LeMaire |
 | scenic designer | Norman Bel Geddes |
 
@@ -961,3 +1011,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Five O'Clock Girl](https://en.wikipedia.org/wiki/The_Five_O%27Clock_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-five-oclock-girl-7876): opening-night credits, orchestra and understudies.

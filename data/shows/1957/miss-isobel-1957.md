@@ -162,6 +162,10 @@ people:
       name: "Peter Larkin"
       person_id: "89287"
     - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
       role: "Lighting Designer"
       name: "Lee Watson"
       person_id: "65761"
@@ -362,6 +366,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Audré |
 | Lighting Design | Lee Watson |
 | Lighting Designer | Lee Watson |
 | Scenic Design | Peter Larkin |

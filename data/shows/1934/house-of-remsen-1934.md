@@ -177,6 +177,10 @@ people:
       role: "Staging"
       name: "Nicholas Soussanin"
       person_id: "84617"
+    - department: "direction"
+      role: "Director"
+      name: "Nicholas Soussanin"
+      person_id: "84617"
     - department: "design"
       role: "scenic designer"
       name: "Vail Studios"
@@ -185,6 +189,10 @@ people:
       role: "Scenic Design"
       name: "Vail Scenic Construction Co."
       person_id: "pbp-vailscenicconstructionco"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vail Studios"
+      person_id: "106521"
   producers:
     - role: "Producer"
       name: "Nicholas Soussanin"
@@ -315,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Nicholas Soussanin |
 | Staging | Nicholas Soussanin |
 | director (staging) | Nicholas Soussanin |
 
@@ -323,6 +332,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Vail Scenic Construction Co. |
+| Scenic Designer | Vail Studios |
 | scenic designer | Vail Studios |
 
 ## Producing and Management
@@ -376,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/house-of-remsen-11855): opening-night credits, orchestra and understudies.

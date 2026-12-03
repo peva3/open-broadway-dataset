@@ -467,9 +467,6 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
   orchestra:
     - instrument: "musician"
       performer: "Andy Seligson"
@@ -713,7 +710,7 @@ No guest appearances recorded.
 | Associate General Manager | Douglas C Baker |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Mark Andrews |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Music Contractor | John Monaco |
 | Production Stage Manager | Peter Lawrence |

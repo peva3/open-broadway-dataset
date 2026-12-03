@@ -158,6 +158,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Goldie, Rachel"
+      performer: "Caryl Jeanne Tenney"
+      person_id: "ibdbp-caryljeannetenney"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther, Leah"
+      performer: "Jane Coleman"
+      person_id: "52512"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -197,6 +209,18 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "writing"
       role: "source material (based on play)"
       name: "Clifford Odets"
@@ -207,6 +231,10 @@ people:
       person_id: "89439"
     - department: "writing"
       role: "Writer"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Stone"
       person_id: "89439"
     - department: "direction"
@@ -261,6 +289,22 @@ people:
       role: "Projection Consultant"
       name: "William H Batchelder"
       person_id: "110724"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Cris Alexander"
+      person_id: "20036"
   producers:
     - role: "Producer"
       name: "Richard Rodgers"
@@ -319,7 +363,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Supervisor"
       name: "Jerome Whyte"
       person_id: "90515"
@@ -347,6 +391,24 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Rodgers"
+      name: "Rita Chambers"
+      person_id: "93455"
+    - role: "Assistant to Mr. Layton"
+      name: "Scott Salmon"
+      person_id: "99052"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Assistant to Mr. Hays"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - role: "Assistant to Mr. Voelpel"
+      name: "Ray Simpson"
+      person_id: "91623"
+    - role: "Assistant to Mr. Gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -510,7 +572,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Esther, Leah | Jane Coleman | Understudy/Swing |
 | Esther; Leah | Janet McCall | Understudy/Swing |
+| Goldie, Rachel | Caryl Jeanne Tenney | Understudy/Swing |
 | Goldie; Rachel | Caryl Tenney | Understudy/Swing |
 | Ham; Japheth | Jess Richards | Understudy/Swing |
 | Noah | Harry Goz | Understudy/Swing |
@@ -530,9 +594,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Robert Stanley |
+| Composer | Richard Rodgers |
+| Lyricist | Martin Charnin |
 | Musical Director | Jay Blackton |
 | Orchestrator | Eddie Sauter |
 | Vocal Arrangements | Trude Rittman |
+| Vocal arrangements by | Trude Rittman |
 | associate conductor | Robert Stanley |
 | lyricist | Martin Charnin |
 | musical director | Jay Blackton |
@@ -551,11 +618,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Hair Stylist | Ronald Demann |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Projection Consultant | William H Batchelder |
 | Projection Design | Cris Alexander |
+| Projection Designer | Cris Alexander |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Fred Voelpel |
 | lighting designer | John Gleason |
 | projection consultant | William H Batchelder |
@@ -572,8 +643,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
+| Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Jess Richards |
+| Assistant to Mr. Gleason | Spencer Mosse |
+| Assistant to Mr. Hays | Marsha L Eck |
+| Assistant to Mr. Layton | Scott Salmon |
+| Assistant to Mr. Rodgers | Rita Chambers |
+| Assistant to Mr. Voelpel | Ray Simpson |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
 | Music Preparation | Al Miller, Mathilde Pincus |
@@ -654,5 +730,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two by Two (musical)](https://en.wikipedia.org/wiki/Two_by_Two_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/two-by-two-12578): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

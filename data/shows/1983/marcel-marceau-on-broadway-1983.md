@@ -79,9 +79,6 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jean-Pierre Burgard"
       person_id: "ibdbp-jeanpierreburgard"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -206,7 +203,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi |
 | Assistant Stage Manager | Jean-Pierre Burgard |
 | General Manager | Ken Myers |
 | Press Representative | Anne S. Abrams, Fred Nathan, John Howlett |

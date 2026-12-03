@@ -200,6 +200,12 @@ people:
     - role: "Associate Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Preminger"
+      name: "Charles J. Oppenheim, III"
+      person_id: "ibdbp-charlesjoppenheimiii"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,6 +356,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Mendrek |
+| Assistant to Mr. Oenslager | Isaac Benesch |
+| Assistant to Mr. Preminger | Charles J. Oppenheim, III |
 | Associate Press Representative | Frank Goodman |
 | Company Manager | Raymond Broeder |
 | Press Representative | Charles Washburn |

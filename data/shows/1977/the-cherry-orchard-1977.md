@@ -510,9 +510,9 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
-    - role: "Advertising"
-      name: "Case  McGrath"
-      person_id: "15228"
+    - role: "NYSF Production Supervisor"
+      name: "Jason Steven Cohen"
+      person_id: "53192"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -914,11 +914,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case  McGrath, Case &amp; McGrath |
+| Advertising | Case &amp; McGrath |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
+| NYSF Production Supervisor | Jason Steven Cohen |
 | NYSF at Lincoln Center Press Representative | Faith Geer |
 | Production Stage Manager | Julia Gillett |
 | Stage Manager | Stephen McCorkle |

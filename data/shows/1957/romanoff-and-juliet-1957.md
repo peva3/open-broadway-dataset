@@ -185,6 +185,10 @@ people:
       role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Settings and lighting supervised by"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "assistant to the producer"
       name: "David M Pelham"
@@ -476,6 +480,7 @@ No guest appearances recorded.
 | Scenic Design | Jean Denis Malclés |
 | Scenic Designer | Denis Malclés |
 | Settings and Lighting Supervisor | Howard Bay |
+| Settings and lighting supervised by | Howard Bay |
 | costume designer | Helene Pons |
 | scenic designer | Denis Malclés |
 

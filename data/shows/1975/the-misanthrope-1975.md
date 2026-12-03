@@ -341,9 +341,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
+    - role: "Production Assistant"
+      name: "Sandra Mandel"
+      person_id: "98496"
     - role: "Press Representative"
       name: "Bud Westman"
       person_id: "13392"
@@ -603,8 +603,9 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency |
 | Company Manager | Gino Giglio |
 | General Manager | Helen L Nickerson |
-| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Press Representative | Bud Westman |
+| Production Assistant | Sandra Mandel |
 | Production Stage Manager | Alan Hall |
 | Production Supervisor | Lucia Victor |
 | Stage Manager | Claudia Wilkens |

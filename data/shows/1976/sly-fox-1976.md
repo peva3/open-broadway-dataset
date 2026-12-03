@@ -326,6 +326,10 @@ people:
       role: "Make-up Designer"
       name: "Vincent Callaghan"
       person_id: "107396"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Bill Kellard"
+      person_id: "11175"
   producers:
     - role: "producer"
       name: "Martin Starger"
@@ -671,6 +675,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Bill Kellard |
+| Assistant Costume Design by | Bill Kellard |
 | Costume Design | Albert Wolsky |
 | Costume Designer | Albert Wolsky |
 | Lighting Design | George Jenkins |

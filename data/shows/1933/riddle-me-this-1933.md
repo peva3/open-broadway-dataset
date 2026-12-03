@@ -173,6 +173,14 @@ people:
       role: "Staging"
       name: "Howard Hall"
       person_id: "47425"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Burton"
+      person_id: "93826"
+    - department: "direction"
+      role: "Director"
+      name: "Howard Hall"
+      person_id: "47425"
   producers:
     - role: "producer"
       name: "O E Wee"
@@ -309,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Howard Hall, Robert Burton |
 | Staging | Howard Hall, Robert Burton |
 | director (staging) | Howard Hall |
 
@@ -368,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/riddle-me-this-11738): opening-night credits, orchestra and understudies.

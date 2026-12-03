@@ -262,6 +262,12 @@ people:
     - role: "General Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Assistant to Mr. Whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to Mr. Stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -412,6 +418,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Stevens | Jean Bankier |
+| Assistant to Mr. Whitehead | Doris Blum |
 | Casting | Terry Fay |
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen |

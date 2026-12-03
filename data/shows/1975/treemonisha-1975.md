@@ -506,7 +506,7 @@ people:
       name: "Scott Joplin"
       person_id: "99004"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Gunther Schuller"
       person_id: "42167"
     - department: "music"
@@ -543,6 +543,10 @@ people:
       person_id: "69140"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "James Thurston"
+      person_id: "52220"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "James Thurston"
       person_id: "52220"
     - department: "design"
@@ -678,6 +682,9 @@ people:
     - role: "Stage Manager"
       name: "Clinton Davis"
       person_id: "19157"
+    - role: "Production Associate to Mr. Colavecchia"
+      name: "Grethe Holby"
+      person_id: "42099"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -875,14 +882,15 @@ No guest appearances recorded.
 | Composer | Scott Joplin |
 | Conductor | Gunther Schuller |
 | Music Orchestrations | Gunther Schuller |
-| Music orchestrated by | Gunther Schuller |
 | Musical Supervisor | Gunther Schuller |
+| Orchestrator | Gunther Schuller |
 | conductor | Gunther Schuller |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | James Thurston |
 | Assistant Choreographer | James Thurston |
 | Choreographer | Louis Johnson |
 | Director | Frank Corsaro |
@@ -926,6 +934,7 @@ No guest appearances recorded.
 | Master of Properties | Barry-Robert Molitch |
 | Press Representative | Joshua Ellis |
 | Production Associate | Marian Kinsella |
+| Production Associate to Mr. Colavecchia | Grethe Holby |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Clinton Davis, Clinton Turner Davis, Elizabeth Caldwell |
 | assistant stage manager | David Drisin |

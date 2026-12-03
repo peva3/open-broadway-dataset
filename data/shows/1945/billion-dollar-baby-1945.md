@@ -755,6 +755,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dan Sattler"
       person_id: "20740"
+    - role: "Assistant to Jerome Robbins"
+      name: "Anita Alvarez"
+      person_id: "5076"
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
@@ -1043,6 +1046,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Beverly Hume, Dan Sattler, Dan W Sattler |
+| Assistant to Jerome Robbins | Anita Alvarez |
 | General Manager | Charles Harris |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Martha Dreiblatt, Thomas Barrows |

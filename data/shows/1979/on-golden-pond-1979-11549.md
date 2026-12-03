@@ -79,24 +79,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Ethel Thayer"
-      performer: "Helen Harrelson"
-      person_id: "45260"
-      covers: null
-      start: null
-      end: null
-    - character: "Billy Ray"
-      performer: "Eric Brown"
-      person_id: "31121"
-      covers: null
-      start: null
-      end: null
-    - character: "Norman Thayer, Jr., Charlie Martin, Bill Ray"
-      performer: "Bryan E Clark"
-      person_id: "13294"
-      covers: null
-      start: null
-      end: null
   swings: []
   standbys: []
   creative:
@@ -112,10 +94,6 @@ people:
       role: "Director"
       name: "Craig Anderson"
       person_id: "19949"
-    - department: "direction"
-      role: "Hudson Guild Theatre Associate Director"
-      name: "David Kerry Heefner"
-      person_id: "21914"
     - department: "design"
       role: "sound designer"
       name: "David S Rapkin"
@@ -144,10 +122,6 @@ people:
       role: "Lighting Designer"
       name: "Craig Miller"
       person_id: "19981"
-    - department: "design"
-      role: "Sound Designer"
-      name: "David S Rapkin"
-      person_id: "22239"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -171,11 +145,8 @@ people:
       name: "Nicholas Paleologos"
       person_id: "pbp-nicholaspaleologos"
     - role: "Producer"
-      name: "Arthur Cantor"
-      person_id: "6901"
-    - role: "Producer"
-      name: "Greer Garson"
-      person_id: "41871"
+      name: "Frederick M Zollo"
+      person_id: "36981"
   crew:
     - role: "press representative"
       name: "C George Willard"
@@ -210,27 +181,6 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
-    - role: "General Manager"
-      name: "Cantor +Garson Productions"
-      person_id: "14152"
-    - role: "General Manager"
-      name: "Harvey Elliott"
-      person_id: "44561"
-    - role: "Company Manager"
-      name: "Jim Fiore"
-      person_id: "55478"
-    - role: "Stage Manager"
-      name: "Judith Elizabeth Lowry"
-      person_id: "60690"
-    - role: "Press Representative"
-      name: "C George Willard"
-      person_id: "13742"
-    - role: "Press Representative"
-      name: "Kevin Patterson"
-      person_id: "pbp-kevinpatterson"
-    - role: "Advertising"
-      name: "Ash  LeDonne"
-      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,10 +283,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Billy Ray | Eric Brown | Understudy/Swing |
 | Chelsea Thayer Wayne | Judith Elizabeth Lowry | Understudy/Swing |
-| Ethel Thayer | Helen Harrelson | Understudy/Swing |
-| Norman Thayer, Jr., Charlie Martin, Bill Ray | Bryan E Clark | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -355,7 +302,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Craig Anderson |
-| Hudson Guild Theatre Associate Director | David Kerry Heefner |
 
 ## Design
 
@@ -367,14 +313,13 @@ No music credits recorded.
 | Lighting Designer | Craig Miller |
 | Scenic Design | Steven Rubin |
 | Scenic Designer | Steven Rubin |
-| Sound Designer | David S Rapkin |
 | sound designer | David S Rapkin |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Cantor, Frank Gero, Frederick Zollo, Greer Garson, Mark Gero, Nicholas Paleologos |
+| Producer | Frank Gero, Frederick M Zollo, Frederick Zollo, Mark Gero, Nicholas Paleologos |
 | producer | Frederick M Zollo |
 | producer (in association with) | Budd Block |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -383,13 +328,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner |
-| Company Manager | Jim Fiore |
-| General Manager | Cantor +Garson Productions, Harvey Elliott |
+| Advertising | Jon Wilner |
 | General Press Representative | Jan Greenberg, Shirley Herz |
-| Press Representative | C George Willard, Kevin Patterson |
 | Production Stage Manager | Daniel Morris |
-| Stage Manager | Judith Elizabeth Lowry |
 | advertising | Jon Wilner |
 | company manager | Jim Fiore |
 | general manager | Harvey Elliott |
@@ -454,4 +395,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-golden-pond-century-theatre-vault-0000013441): production synopsis.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-golden-pond-3923): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-golden-pond-3808): opening-night credits, orchestra and understudies.

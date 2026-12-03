@@ -794,7 +794,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Assistant"
       name: "Wiley Hausam"
       person_id: "109858"
@@ -861,12 +861,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andy Cadiff"
       person_id: "ibdbp-andycadiff"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Mr. Fuller"
+      name: "Linda Papworth"
+      person_id: "ibdbp-lindapapworth"
+    - role: "Assistant to Mr. Haines"
+      name: "Nina Skriloff"
+      person_id: "84980"
     - role: "Press Representative"
       name: "Patt Dale"
       person_id: "87326"
+    - role: "Assistant to Mr. Jacob"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - role: "Assistant to Mr. Allen"
+      name: "Esther Teller"
+      person_id: "31897"
+    - role: "Assistant to Mr. O'Brien and Ms. Firth"
+      name: "Donna Thomas"
+      person_id: "24485"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1644,8 +1656,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Andrew Cadiff, Andy Cadiff, Carlos Gorbea, John David Wilder, Kenneth Urmston |
+| Assistant to Mr. Allen | Esther Teller |
+| Assistant to Mr. Fuller | Linda Papworth |
+| Assistant to Mr. Haines | Nina Skriloff |
+| Assistant to Mr. Jacob | Larry Spurgeon |
+| Assistant to Mr. O'Brien and Ms. Firth | Donna Thomas |
 | Casting | Joanna Merlin |
 | Company Manager | John Caruso |
 | Dance Captain | Carlos Gorbea, Kenneth Urmston |

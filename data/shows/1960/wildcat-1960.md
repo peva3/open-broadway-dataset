@@ -505,7 +505,7 @@ people:
       name: "Michael Kidd"
       person_id: "78848"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Shelah Hackett"
       person_id: "99668"
     - department: "design"
@@ -803,7 +803,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Shelah Hackett |
+| Assistant Choreographed by | Shelah Hackett |
 | Choreographer | Michael Kidd |
 | Director | Michael Kidd |
 | choreographer | Michael Kidd |

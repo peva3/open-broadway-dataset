@@ -420,6 +420,10 @@ people:
       role: "Sound Designer"
       name: "Sandy Hacker"
       person_id: "98546"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Bernard Delfont"
@@ -433,9 +437,6 @@ people:
     - role: "Producer"
       name: "Bernard Delfont"
       person_id: "9581"
-    - role: "Associate Producer"
-      name: "Roy A Somlyo"
-      person_id: "96474"
   crew:
     - role: "stage manager"
       name: "Alisa Jill Adler"
@@ -534,6 +535,10 @@ people:
     - instrument: "Percussionist"
       performer: "Irwin Cooper"
       person_id: "48825"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Austin Wallace"
+      person_id: "7805"
       chair: null
   replacements: []
   guest_appearances: []
@@ -817,6 +822,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Marc B Weiss |
+| Associate Lighting Design by | Marc B Weiss |
 | Costume Design | Pearl Somner |
 | Costume Designer | Pearl Somner |
 | Lighting Design | Jules Fisher |
@@ -835,7 +841,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Roy A Somlyo |
 | Producer | Alexander H Cohen, Bernard Delfont |
 | associate producer | Roy A Somlyo |
 | producer | Bernard Delfont |
@@ -866,6 +871,7 @@ No guest appearances recorded.
 | Keyboards | Peter Phillips |
 | Musician | Irwin Cooper |
 | Percussionist | Irwin Cooper |
+| Tuba | Austin Wallace |
 | Violinist | Leo Kahn |
 | Woodwinds | Wallace Kane |
 | bass & tuba | Austin Wallace |

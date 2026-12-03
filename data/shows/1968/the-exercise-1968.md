@@ -90,6 +90,10 @@ people:
       role: "Director"
       name: "Alfred Ryder"
       person_id: "90486"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -114,6 +118,14 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Leslie J Stark"
@@ -130,6 +142,9 @@ people:
     - role: "Producer"
       name: "Leslie J Stark"
       person_id: "66706"
+    - role: "Assistant to the Producers"
+      name: "Lisa Stamm"
+      person_id: "68057"
   crew:
     - role: "production stage manager"
       name: "Wayne Carson"
@@ -137,6 +152,33 @@ people:
     - role: "Production Stage Manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Company Manager"
+      name: "James Awe"
+      person_id: "51166"
+    - role: "Assistant Stage Manager"
+      name: "Darryl Wells"
+      person_id: "ibdbp-darrylwells"
+    - role: "Assistant to Oscar Olesen"
+      name: "Jean Bankier"
+      person_id: "53425"
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Assistant to Miss Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -255,6 +297,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Terry Fay |
 | Director | Alfred Ryder |
 | director | Alfred Ryder |
 
@@ -264,7 +307,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Pauline Trigère |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Pauline Trigère |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -273,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Lisa Stamm |
 | Producer | Jay J. Cohen, Leslie J Stark, Lyn Austin, Oliver Smith |
 | producer | Leslie J Stark |
 
@@ -280,6 +326,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden |
+| Assistant Stage Manager | Darryl Wells |
+| Assistant to Miss Rosenthal | William H Batchelder |
+| Assistant to Oscar Olesen | Jean Bankier |
+| Company Manager | James Awe |
+| General Manager | Oscar Olesen |
+| General Press Representative | Samuel Lurie |
+| Press Representative | Stanley F. Kaminsky |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Wayne Carson |
 | production stage manager | Wayne Carson |
 
@@ -321,3 +376,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Exercise](https://en.wikipedia.org/wiki/The_Exercise) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-exercise-3391): opening-night credits, orchestra and understudies.

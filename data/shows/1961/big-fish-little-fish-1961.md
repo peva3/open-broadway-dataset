@@ -273,6 +273,9 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Assistant to Mr. Edwards"
+      name: "Robin Wagner"
+      person_id: "95189"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -515,6 +518,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant to Mr. Edwards | Robin Wagner |
 | Casting | Terry Fay |
 | General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Harvey B Sabinson |

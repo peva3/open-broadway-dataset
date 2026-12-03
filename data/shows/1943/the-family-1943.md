@@ -268,6 +268,22 @@ people:
       role: "Sound Design"
       name: "Saki Oura"
       person_id: "97827"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Moe Hack"
+      person_id: "81456"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carolyn Hancock"
+      person_id: "15016"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Saki Oura"
+      person_id: "97827"
   producers:
     - role: "producer"
       name: "Oscar Serlin"
@@ -418,9 +434,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carolyn Hancock |
+| Costume Designer | Carolyn Hancock |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | Sound Design | Saki Oura |
+| Sound Designer | Saki Oura |
 | costume designer | Carolyn Hancock |
 | lighting designer | Moe Hack |
 | scenic designer | Boris Aronson |
@@ -478,3 +498,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-family-1284): opening-night credits, orchestra and understudies.

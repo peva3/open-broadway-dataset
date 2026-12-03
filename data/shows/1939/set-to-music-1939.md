@@ -373,9 +373,16 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. F.N.J. Wilson Midnight Matinee"
+    - character: "Mrs. F.N.J. Wilson (Midnight Matinee)"
       performer: "Tilda Getze"
       person_id: "104901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer (A Fragonard Impression)"
+      performer: "Eva Ortega"
+      person_id: "ibdbp-evaortega"
       billing: null
       start: null
       end: null
@@ -401,6 +408,14 @@ people:
       name: "Hans Spialek"
       person_id: "43127"
     - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
       role: "Orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
@@ -410,6 +425,10 @@ people:
       person_id: "58129"
     - department: "writing"
       role: "Sketches"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Sketches by"
       name: "Noel Coward"
       person_id: "85087"
     - department: "direction"
@@ -575,9 +594,10 @@ No pre-Broadway engagement recorded.
 | Miss Rebecca Mosenthorpe | Laura Douglas |
 | Mr. Stuart Ingleby | Richard Haydn |
 | Mrs. F.N.J. Wilson | Tilda Getz |
-| Mrs. F.N.J. Wilson Midnight Matinee | Tilda Getze |
+| Mrs. F.N.J. Wilson (Midnight Matinee) | Tilda Getze |
 | Sasha | Robert Shackelton |
 | Serge | Sanders Draper |
+| Singer (A Fragonard Impression) | Eva Ortega |
 | Society Woman's Friend | Rosemary Lomax |
 | Tiger Plon Plon | Leonard Gibson |
 | Unnamed role | Eva Otega |
@@ -612,6 +632,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Music Orchestrations | Hans Spialek |
 | Musical Director | John McManus |
 | Orchestrator | Hans Spialek |

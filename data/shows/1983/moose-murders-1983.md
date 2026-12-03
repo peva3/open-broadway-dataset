@@ -326,12 +326,9 @@ people:
     - role: "Production Photographer"
       name: "Gerry Goodstein"
       person_id: "40109"
-    - role: "Casting"
-      name: "Pulvino & Howard, Ltd."
-      person_id: "ibdbp-pulvinohowardltd"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -498,16 +495,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant to Miss Kellogg | Matthew Bliss |
 | Assistant to the General Manager | Dorothy Finn |
-| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd., Stuart Howard |
+| Casting | Pulvino &amp; Howard, Ltd., Stuart Howard |
 | General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
 | General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, James Sapp, Maria Cristina Pucci, Maurice Turet |
 | Production Photographer | Gerry Goodstein |
 | Production Stage Manager | Jerry Bihm |
 | Stage Manager | Clifford Schwartz |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Stuart Howard |
 | general manager | Inc. Theatre Now |

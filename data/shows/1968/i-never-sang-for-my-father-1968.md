@@ -312,9 +312,21 @@ people:
     - role: "Production Stage Manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Assistant to Alan Schneider"
+      name: "Joy Small"
+      person_id: "60469"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Theoni Aldredge"
+      name: "Harry Curtis"
+      person_id: "43876"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John T. Jensen, Jr."
+      person_id: "ibdbp-johntjensenjr"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Leor C Warner"
+      person_id: "66574"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -500,6 +512,9 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Earl Sydnor |
+| Assistant to Alan Schneider | Joy Small |
+| Assistant to Mr. Mielziner | John T. Jensen, Jr., Leor C Warner |
+| Assistant to Theoni Aldredge | Harry Curtis |
 | Company Manager | Peter Neufeld |
 | General Manager | Robert Kamlot |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

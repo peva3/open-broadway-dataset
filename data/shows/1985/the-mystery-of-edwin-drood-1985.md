@@ -250,7 +250,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Loretta Swit"
-      person_id: "pbp-lorettaswit"
+      person_id: "ibdbp-lorettaswit"
       billing: null
       start: null
       end: null
@@ -656,7 +656,7 @@ people:
       name: "Rupert Holmes"
       person_id: "96883"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Rupert Holmes"
       person_id: "96883"
     - department: "writing"
@@ -772,7 +772,7 @@ people:
       name: "James Cochrane"
       person_id: "51341"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -912,12 +912,15 @@ people:
     - role: "NYSF General Manager"
       name: "Laurel Ann Wilson"
       person_id: "65048"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
     - role: "NYSF Press Representative"
       name: "Richard Kornberg"
       person_id: "92887"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Vocal Coach"
+      name: "Marge Rivingston"
+      person_id: "72755"
   orchestra:
     - instrument: "Keyboards"
       performer: "Edward Strauss"
@@ -2161,10 +2164,10 @@ No guest appearances recorded.
 | Assistant Conductor | Edward Strauss |
 | Composer | Rupert Holmes |
 | Lyricist | Rupert Holmes |
-| Music orchestrated by | Rupert Holmes |
 | Musical Director | Edward Strauss, Michael Starobin |
 | Orchestrations | Rupert Holmes |
 | Orchestrations Assistant | Deborah Grunfeld |
+| Orchestrator | Rupert Holmes |
 | lyricist | Rupert Holmes |
 | musical director | Edward Strauss |
 | orchestrator | Rupert Holmes |
@@ -2191,7 +2194,7 @@ No guest appearances recorded.
 | Costume Design | Lindsay W Davis |
 | Costume Designer | Lindsay W Davis |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
 | Lighting Designer | Paul Gallo |
 | Magic Lantern Projections | James Cochrane |
@@ -2220,7 +2223,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | Laurent Giroux, Michele Pigliavento |
 | Assistant to Mr. Davis | Laura Drawbaugh, Mary L. Hayes |
@@ -2232,6 +2235,7 @@ No guest appearances recorded.
 | Dance Captain | Rob Marshall |
 | Dialect Coach | Cindia Huppeler |
 | General Manager | Laurel Ann Wilson |
+| Music Contractor | Seymour Red Press |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Laurel Ann Wilson |
 | NYSF General Press Representative | Merle Debuskey |
@@ -2240,7 +2244,7 @@ No guest appearances recorded.
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | James Harker |
 | Stage Manager | Robin Herskowitz |
-| Vocal Coach | Marjorie Rivingston |
+| Vocal Coach | Marge Rivingston, Marjorie Rivingston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Susan Sampliner |
 | assistant stage manager | Michele Pigliavento |

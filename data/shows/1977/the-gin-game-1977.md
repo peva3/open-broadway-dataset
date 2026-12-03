@@ -185,9 +185,6 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
     - role: "Press Representative"
       name: "David A Powers"
       person_id: "21469"
@@ -513,7 +510,7 @@ No music credits recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | William Chance |
 | Company Manager | James Mennen |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | Press Representative | David A Powers, David Powers |
 | Production Supervisor | Nina Seely |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |

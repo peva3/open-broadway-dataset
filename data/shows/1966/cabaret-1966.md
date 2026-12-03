@@ -648,6 +648,12 @@ people:
       start: null
       end: null
     - character: "Master of Ceremonies"
+      performer: "Jay Fox"
+      person_id: "53273"
+      covers: null
+      start: null
+      end: null
+    - character: "Master of Ceremonies"
       performer: "Robert Scherkenbach"
       person_id: "pbp-robertscherkenbach"
       covers: null
@@ -697,7 +703,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -732,6 +738,10 @@ people:
       role: "Choreographer"
       name: "Ronald Field"
       person_id: "95752"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Shirley Rich"
+      person_id: "99948"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -776,10 +786,6 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "William H Batchelder"
-      person_id: "110724"
     - department: "design"
       role: "Hair Designer"
       name: "D Rusty Bonaccorso"
@@ -870,6 +876,36 @@ people:
     - role: "Dance Captain"
       name: "Bonnie Walker"
       person_id: "12453"
+    - role: "Assistant to Mr. Field"
+      name: "Michel Stuart"
+      person_id: "79367"
+    - role: "Press Assistant"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Aronson"
+      name: "Richard Casler"
+      person_id: "92584"
+    - role: "Assistant to Mr. Aronson"
+      name: "robert mitchell"
+      person_id: "112671"
+    - role: "Assistant to Mr. Aronson"
+      name: "Jay Moore"
+      person_id: "53326"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - role: "Assistant to Miss. Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1306,6 +1342,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fraulein Schneider | Peg Murray | Understudy/Swing |
 | Fraulein Schneider | Despo | Understudy/Swing |
 | Herr Schultz | Sol Frieder | Understudy/Swing |
+| Master of Ceremonies | Jay Fox | Understudy/Swing |
 | Master of Ceremonies | Bert Michaels | Understudy/Swing |
 | Master of Ceremonies | Robert Scherkenbach | Understudy/Swing |
 | Sally Bowles | Anita Gillette | Understudy/Swing |
@@ -1336,8 +1373,8 @@ No guest appearances recorded.
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings, Michael Forman |
+| Orchestrator | Don Walker |
 | composer | John Kander |
 | dance music arranger | David Baker |
 | lyricist | Fred Ebb |
@@ -1348,6 +1385,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Shirley Rich |
 | Choreographer | Ron Field, Ronald Field |
 | Director | Harold Prince |
 | choreographer | Ronald Field |
@@ -1356,7 +1394,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | William H Batchelder |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
 | Hair Design | D Rusty Bonaccorso |
@@ -1383,12 +1420,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | Edwin Aldridge, Nicholas Rinaldi, Tom Stone |
+| Assistant to Miss Zipprodt | Domingo A Rodriguez |
+| Assistant to Miss. Rosenthal | William H Batchelder |
+| Assistant to Mr. Aronson | Jay Moore, Lisa Jalowetz, Richard Casler, robert mitchell |
+| Assistant to Mr. Field | Michel Stuart |
 | Casting | Shirley Rich |
 | Company Manager | Warren O'Hara |
 | Dance Captain | Bonnie Walker, Bruce Becker, Steven Boockvor |
 | General Manager | Carl Fisher |
+| Press Assistant | Ellen Levene |
 | Press Representative | Ellen Levene, Mary Bryant |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Edwin Aldridge, James Bronson |
 | advertising | Ingram Ash |

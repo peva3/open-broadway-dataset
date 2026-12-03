@@ -539,6 +539,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Preebs"
+      performer: "Bob Roman"
+      person_id: "12136"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -566,6 +572,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on novel)"
       name: "B J Chute"
@@ -574,6 +592,14 @@ people:
       role: "bookwriter"
       name: "Lesser Samuels"
       person_id: "66800"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lesser Samuels"
+      person_id: "66800"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Loesser"
+      person_id: "35685"
     - department: "direction"
       role: "director"
       name: "George Roy Hill"
@@ -594,6 +620,10 @@ people:
       role: "Choreographer"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "John Smolko"
+      person_id: "58572"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -624,6 +654,26 @@ people:
       person_id: "pbp-feder"
     - department: "design"
       role: "Hair Design"
+      name: "Grady Bundrick"
+      person_id: "41751"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Hair Designer"
       name: "Grady Bundrick"
       person_id: "41751"
   producers:
@@ -697,6 +747,27 @@ people:
     - role: "Press Assistant"
       name: "Fred Weterick"
       person_id: "36711"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Linn"
+      person_id: "91110"
+    - role: "General Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
+    - role: "Production Assistant to Mr. Hill"
+      name: "Nora Ahern"
+      person_id: "85170"
+    - role: "Assistant to Mr. Colt"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - role: "Assistant to Mr. Feder"
+      name: "Blanche Roth"
+      person_id: "11850"
+    - role: "Master Electrician"
+      name: "James Orr"
+      person_id: "51999"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -970,6 +1041,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jabez Briggs | Thomas Norden | Understudy/Swing |
 | Martha Briggs | Maggie Task | Understudy/Swing |
 | Micah Briggs | Edmund Gaynes | Understudy/Swing |
+| Mr. Preebs | Bob Roman | Understudy/Swing |
 | Mr. Preebs | Robert Roman | Understudy/Swing |
 | Mrs. Hasty | Virginia Oswald | Understudy/Swing |
 | Nell | Patsi King | Understudy/Swing |
@@ -991,8 +1063,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Don Walker |
 | Musical Director | Abba Bogin |
+| Orchestrator | Don Walker |
 | assistant conductor | Frederick Vogelgesang |
 | composer | Frank Loesser |
 | musical director | Abba Bogin |
@@ -1002,6 +1077,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | John Smolko |
 | Choreographer | Joe Layton |
 | Director | George Roy Hill |
 | assistant to the choreographer | John Smolko |
@@ -1013,9 +1089,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Grady Bundrick |
+| Hair Designer | Grady Bundrick |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
+| Sound Designer | Sound Associates, Inc. |
 | costume designer | Alvin Colt |
 | hair designer | Grady Bundrick |
 | scenic designer | Peter Larkin |
@@ -1033,11 +1114,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Linn |
+| Assistant to Mr. Colt | Stanley Simmons |
+| Assistant to Mr. Feder | Blanche Roth |
 | General Manager | Joseph Harris |
-| General Press Representative | Phillip Bloom |
+| General Press Representative | Philip Bloom, Phillip Bloom |
+| Master Electrician | James Orr |
 | Music Contractor | Emory Davis |
 | Press Assistant | Fred Weterick |
 | Press Representative | David Lipsky |
+| Production Assistant to Mr. Hill | Nora Ahern |
+| Production Stage Manager | Terence Little |
 | Sound Consultant | C Robert Fine |
 | Stage Manager | Arthur Rubin |
 | assistant stage manager | Ralph Linn |
@@ -1116,5 +1203,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Greenwillow](https://en.wikipedia.org/wiki/Greenwillow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/greenwillow-2192): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

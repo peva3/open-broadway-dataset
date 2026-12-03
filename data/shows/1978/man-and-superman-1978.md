@@ -183,6 +183,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Anne Whitefield"
+      performer: "Deanna Dunagan"
+      person_id: "22615"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -506,6 +512,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anne Whitefield | Deanna Dunagan | Understudy/Swing |
 | Anne Whitefield | Deena Dunagan | Understudy/Swing |
 | John Tanner | Jerry ver Dorn | Understudy/Swing |
 

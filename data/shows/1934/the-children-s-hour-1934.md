@@ -128,7 +128,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Martha Dobie"
+      performer: "Norma Chambers"
+      person_id: "85275"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen Wright"
+      performer: "Kate Warriner"
+      person_id: "62138"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -240,11 +252,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -315,7 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Karen Wright | Kate Warriner | Understudy/Swing |
+| Martha Dobie | Norma Chambers | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -398,14 +411,13 @@ At Karen's insistence, Joe reluctantly asks her whether she and Martha had ever 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -141,6 +141,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Doc"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      covers: null
+      start: null
+      end: null
+    - character: "Leopold"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Dexter Wade, Jr."
+      performer: "Delos V. Smith, Jr."
+      person_id: "pbp-delosvsmithjr"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -335,7 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Doc | Ivor Francis | Understudy/Swing |
 | Gill Stanford | Carlton Colyer | Understudy/Swing |
+| Leopold | Ken Kercheval | Understudy/Swing |
+| Richard Dexter Wade, Jr. | Delos V. Smith, Jr. | Understudy/Swing |
 | Tish Stanford | Loretta Leversee | Understudy/Swing |
 
 ## Cast Replacements

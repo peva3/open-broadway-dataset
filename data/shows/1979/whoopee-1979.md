@@ -399,6 +399,10 @@ people:
       role: "Managing Director, ANTA Theatre"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Larry McMillan"
+      person_id: "64750"
     - department: "design"
       role: "costume designer"
       name: "David Toser"
@@ -772,6 +776,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Larry McMillan |
 | Assistant Choreographer | Larry McMillan |
 | Choreographer | Dan Siretta |
 | Director | Frank Corsaro |

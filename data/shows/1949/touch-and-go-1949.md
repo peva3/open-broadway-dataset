@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Bobby Trelease"
+      person_id: "ibdbp-bobbytrelease"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -541,7 +548,37 @@ people:
     - role: "Producer"
       name: "George Hall"
       person_id: "38858"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Charles Harris"
+      person_id: "16448"
+    - role: "Company Manager"
+      name: "Joe Harris"
+      person_id: "ibdbp-joeharris"
+    - role: "Production Stage Manager"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Assistant Stage Manager"
+      name: "Robert McCahon"
+      person_id: "94514"
+    - role: "Assistant Stage Manager"
+      name: "Dorothy Crutchfield"
+      person_id: "ibdbp-dorothycrutchfield"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Assistant to Helen Tamiris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Assistant to John Lloyd"
+      name: "Pembroke Squires"
+      person_id: "ibdbp-pembrokesquires"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -669,7 +706,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -767,6 +803,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nat Frey |
 | Performer | Pearl Hacker |
 | Performer | Richard Reed |
+| Performer | Bobby Trelease |
 | Singer | Beverly Purvin |
 | Singer | Arlyne Frank |
 | Singer | Lydia Fredericks |
@@ -831,7 +868,16 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Dorothy Crutchfield, Robert McCahon |
+| Assistant to Helen Tamiris | Daniel Nagrin |
+| Assistant to John Lloyd | Pembroke Squires |
+| Company Manager | Joe Harris |
+| General Manager | Charles Harris |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Press Representative | Frank Goodman, Richard Maney |
+| Production Stage Manager | Robert E Griffith |
 
 ## Orchestra
 
@@ -887,7 +933,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

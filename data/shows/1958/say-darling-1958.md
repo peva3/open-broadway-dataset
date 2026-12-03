@@ -437,9 +437,6 @@ people:
     - role: "Producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
-    - role: "Associate Producer"
-      name: "George Gilbert"
-      person_id: "38784"
   crew:
     - role: "stage manager"
       name: "Daniel S Broun"
@@ -489,6 +486,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Michael Wettach"
       person_id: "79287"
+    - role: "Assistant to Abe Burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - role: "Assistant Casting"
       name: "Daphne Mayo"
       person_id: "ibdbp-daphnemayo"
@@ -754,7 +754,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | George Gilbert |
 | Producer | Jule Styne, Lester Osterman Jr. |
 | associate producer | George Gilbert |
 
@@ -765,6 +764,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Casting | Daphne Mayo |
 | Assistant Stage Manager | Michael Wettach |
+| Assistant to Abe Burrows | Evelyn Greene |
 | Business Manager | Michael Goldreyer |
 | General Manager | Sylvia Herscher |
 | Press Representative | John L Toohey |

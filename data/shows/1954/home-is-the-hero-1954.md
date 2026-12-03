@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dovetail"
+      performer: "J Pat O'Malley"
+      person_id: "49681"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -118,6 +125,10 @@ people:
       person_id: "112130"
     - department: "direction"
       role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
+    - department: "direction"
+      role: "Director"
       name: "Worthington Miner"
       person_id: "112130"
   producers:
@@ -238,6 +249,7 @@ No pre-Broadway engagement recorded.
 | Bid | Ann Thomas |
 | Daylia | Glenda Farrell |
 | Dovetail | J Pat Malley |
+| Dovetail | J Pat O'Malley |
 | Josie | Peggy Ann Garner |
 | Lily Green | Loretta Leversee |
 | Manchester Monagham | Christopher Plummer |
@@ -268,6 +280,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Worthington Miner |
 | Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
@@ -335,4 +348,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/home-is-the-hero-2458): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -169,8 +169,24 @@ people:
       role: "Musical Director"
       name: "Augustus Barratt"
       person_id: "7727"
+    - department: "music"
+      role: "Composer"
+      name: "H Maurice Jacquet"
+      person_id: "42666"
+    - department: "music"
+      role: "Lyricist"
+      name: "William S Brady"
+      person_id: "111428"
     - department: "writing"
       role: "bookwriter"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William S Brady"
+      person_id: "111428"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alonzo Price"
       person_id: "4020"
     - department: "direction"
@@ -189,6 +205,10 @@ people:
       role: "Musical Staging"
       name: "LeRoy Prinz"
       person_id: "65462"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Leroy J Prinz"
+      person_id: "66588"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -207,6 +227,18 @@ people:
       person_id: "108695"
     - department: "design"
       role: "Costume Design"
+      name: "John Booth Jr."
+      person_id: "56931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ward and Harvey Studios"
+      person_id: "pbp-wardandharveystudios"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William H Matthews"
+      person_id: "110759"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Booth Jr."
       person_id: "56931"
   producers:
@@ -338,6 +370,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | H Maurice Jacquet |
+| Lyricist | William S Brady |
 | Musical Director | Augustus Barratt |
 | composer | H Maurice Jacquet |
 | lyricist | William S Brady |
@@ -348,7 +382,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Alonzo Price |
-| Musical Staging | LeRoy Prinz |
+| Musical Staging | LeRoy Prinz, Leroy J Prinz |
 | choreographer (musical staging) | Leroy J Prinz |
 | director | Alonzo Price |
 
@@ -357,7 +391,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Booth Jr., W.h. Matthews Jr. |
+| Costume Designer | John Booth Jr., William H Matthews |
 | Scene Designer | Ward and Harvey Studios |
+| Scenic Designer | Ward and Harvey Studios |
 | costume designer | William H Matthews |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -417,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-silver-swan-10996): opening-night credits, orchestra and understudies.

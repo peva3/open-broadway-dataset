@@ -114,6 +114,14 @@ people:
       role: "Staging"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Forrest C Haring"
+      person_id: "34433"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -253,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Forrest C Haring, Joshua Logan |
 | Staging | Forrest C Haring, Joshua Logan |
 | director (staging) | Joshua Logan |
 
@@ -314,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It's You I Want](https://en.wikipedia.org/wiki/It%27s_You_I_Want) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/its-you-i-want-11939): opening-night credits, orchestra and understudies.

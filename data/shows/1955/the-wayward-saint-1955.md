@@ -164,6 +164,10 @@ people:
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
       role: "Lighting Designer"
       name: "Frederick Fox"
       person_id: "36919"
@@ -216,7 +220,7 @@ people:
       person_id: "92682"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
@@ -226,6 +230,9 @@ people:
     - role: "Advertising Representative"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Assistant"
+      name: "Nella Hinton"
+      person_id: "84239"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,6 +381,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | Frederick Fox |
 | Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
@@ -397,6 +405,7 @@ No guest appearances recorded.
 | General Manager | Richard E French |
 | General Stage Manager | Charles Durand |
 | Press Representative | Marian Byram, Phyllis Perlman |
+| Production Assistant | Nella Hinton |
 | Production Supervisor | Elliott Nugent |
 | Stage Manager | Murray Queen |
 | advertising representative | Fred Golden |

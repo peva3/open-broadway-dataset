@@ -296,7 +296,7 @@ people:
       name: "Richard Nelson"
       person_id: "93005"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -361,9 +361,6 @@ people:
     - role: "General Press Representative"
       name: "Joshua Ellis"
       person_id: "60351"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Representative"
       name: "Becky Flora"
       person_id: "8977"
@@ -773,7 +770,7 @@ No music credits recorded.
 | Costume Design | Linda Fisher |
 | Costume Designer | Linda Fisher |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Richard Nelson |
 | Lighting Designer | Richard Nelson |
 | Scenic Design | William Ritman |
@@ -795,7 +792,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Barbara Darwall |
 | General Manager | Barbara Darwall |

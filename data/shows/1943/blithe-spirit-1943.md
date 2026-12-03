@@ -160,6 +160,9 @@ people:
     - role: "Press Representative"
       name: "Willard Keefe"
       person_id: "110103"
+    - role: "Production Assistant"
+      name: "Martin Manulis"
+      person_id: "75312"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,6 +315,7 @@ No music credits recorded.
 | Company Manager | C Edwin Knill |
 | General Manager | C W Hobbs |
 | Press Representative | Willard Keefe |
+| Production Assistant | Martin Manulis |
 | Stage Manager | Ward Bishop |
 
 ## Orchestra

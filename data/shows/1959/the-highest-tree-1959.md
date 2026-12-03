@@ -305,7 +305,7 @@ people:
       person_id: "89766"
     - role: "Production Associate"
       name: "Warren Caro"
-      person_id: "pbp-warrencaro"
+      person_id: "ibdbp-warrencaro"
     - role: "Production Associate"
       name: "Frank Perry"
       person_id: "35850"
@@ -315,6 +315,12 @@ people:
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Production Assistant"
+      name: "Daniel Selznick"
+      person_id: "21059"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -473,10 +479,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Klaus Holm |
 | Company Manager | Jesse Long |
 | General Manager | Peter Davis |
 | General Press Representative | Nat Dorfman |
 | Press Representative | Irvin Dorfman, Jane Randall |
+| Production Assistant | Daniel Selznick |
 | Production Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
 | Production Manager | Jean Barrere |
 | Stage Manager | Arthur Marlowe |

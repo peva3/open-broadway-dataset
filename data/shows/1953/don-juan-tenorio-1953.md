@@ -351,12 +351,20 @@ people:
       role: "Staging"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Director"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
       name: "Ramon Batlle"
       person_id: "91241"
     - department: "design"
       role: "Scenic Design"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
@@ -530,6 +538,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alejandro Ulloa |
 | Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
@@ -538,6 +547,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ramon Batlle |
+| Scenic Designer | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
@@ -602,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don Juan Tenorio](https://en.wikipedia.org/wiki/Don_Juan_Tenorio) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/don-juan-tenorio-13347): opening-night credits, orchestra and understudies.

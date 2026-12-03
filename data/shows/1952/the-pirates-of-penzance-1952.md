@@ -220,6 +220,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mabel (General Stanley's Daughter)"
+      performer: "Dorothy MacNeil"
+      person_id: "ibdbp-dorothymacneil"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "General Stanley's Ward"
       performer: "Sheila Matthews"
       person_id: "99646"
@@ -545,6 +552,7 @@ No pre-Broadway engagement recorded.
 | Isabel | Shirley Pringle |
 | Kate | Mary Roche |
 | Mabel | Dorothy MacNeill |
+| Mabel (General Stanley's Daughter) | Dorothy MacNeil |
 | Major General Stanley | Martyn Green |
 | Major-General Stanley | Martyn Green |
 | Pirate | Vincent Henry |

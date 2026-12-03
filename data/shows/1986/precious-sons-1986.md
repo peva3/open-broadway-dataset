@@ -299,15 +299,12 @@ people:
     - role: "Advertising"
       name: "Fisher &amp; Co."
       person_id: "pbp-fisherampco"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
-    - role: "Advertising"
-      name: "Fisher  Co"
-      person_id: "33787"
+    - role: "Technical Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
+    - role: "Dialect Coach"
+      name: "Timothy Monich"
+      person_id: "105085"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -646,15 +643,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher  Co, Fisher &amp; Co. |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Advertising | Fisher &amp; Co. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Susan Gustafson |
-| Dialect Coach | Tim Monich |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Dialect Coach | Tim Monich, Timothy Monich |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Jim Sapp, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Phil DiMaggio |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Fisher  Co |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |

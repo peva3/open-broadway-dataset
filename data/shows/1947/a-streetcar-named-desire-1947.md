@@ -210,6 +210,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Blanche Du Bois"
+      performer: "Polly Rowles"
+      person_id: "90311"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Du Bois"
+      performer: "Sonia Sorel"
+      person_id: "100542"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -359,6 +371,18 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Production Assistant"
+      name: "Ethel Winant"
+      person_id: "32237"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Arthur H Ross"
+      person_id: "7041"
+    - role: "Assistant to Mrs. Ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -549,6 +573,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Blanche Du Bois | Sonia Sorel | Understudy/Swing |
+| Blanche Du Bois | Polly Rowles | Understudy/Swing |
 | Stanley Kowalski | Jack Palance | Understudy/Swing |
 | Stella Kowalski | Virgnia Baker | Understudy/Swing |
 | Stella Kowalski | Carmelita Pope | Understudy/Swing |
@@ -607,8 +633,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Barnett Biro, Wright King |
+| Assistant to Mr. Mielziner | Arthur H Ross, John Harvey |
+| Assistant to Mrs. Ballard | Ellen Freeman |
 | Company Manager | Max Siegel |
 | Press Representative | Ben Kornzweig |
+| Production Assistant | Ethel Winant |
 | Production Stage Manager | Karl Nielsen, Robert Downing |
 | Stage Manager | Clinton Wilder, Guy Edward Thomajan, Jean Platt, Joanna Albus, Jose Véga |
 | advertising | Fred Golden |

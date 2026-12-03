@@ -368,6 +368,10 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
       role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
@@ -436,6 +440,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Sheldon Secunda"
       person_id: "pbp-sheldonsecunda"
+    - role: "Assistant to Motley"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -796,6 +803,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ming Cho Lee |
+| Assistant Scenic Design by | Ming Cho Lee |
 | Associate Designer to Mr. Melziner | John Harvey |
 | Costume Design | Motley |
 | Costume Designer | Motley |
@@ -823,6 +831,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | Sheldon Secunda |
 | Assistant Stage Manager | Lionel Kranitz |
+| Assistant to Motley | Betty Coe Armstrong |
 | Casting | Vaughan Bellaver |
 | Company Manager | Chandos Sweet |
 | General Manager | Max Allentuck |

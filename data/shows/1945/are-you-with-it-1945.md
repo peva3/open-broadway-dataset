@@ -490,6 +490,10 @@ people:
       role: "Book Writer"
       name: "George Balzer"
       person_id: "pbp-georgebalzer"
+    - department: "writing"
+      role: "Costume Design from sketches by"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "direction"
       role: "director"
       name: "Edward Reveaux"
@@ -585,6 +589,9 @@ people:
     - role: "Press Representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "Music Contractor"
+      name: "Murray Shusterman"
+      person_id: "83063"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -807,6 +814,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jimmy Allen |
 | General Manager | Leo Rose |
 | General Stage Manager | Frank Coletti |
+| Music Contractor | Murray Shusterman |
 | Press Representative | Bernard Simon, Dorothy Ross |
 | Stage Manager | George Hunter |
 | assistant stage manager | Jimmy Allen |

@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Toodie Wittmer"
+      person_id: "106001"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mrs. McNish"
       performer: "Jacqueline Britt"
@@ -511,7 +518,7 @@ people:
       name: "John Berkman"
       person_id: "56897"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
@@ -556,6 +563,10 @@ people:
       person_id: "71984"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Dennis Cole"
+      person_id: "23016"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Dennis Cole"
       person_id: "23016"
     - department: "design"
@@ -676,7 +687,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Dance Captain"
       name: "Dennis Cole"
       person_id: "23016"
@@ -710,6 +721,21 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Music Contractor"
+      name: "Joe Soldo"
+      person_id: "56516"
+    - role: "Production Assistant"
+      name: "Susan Bell"
+      person_id: "102029"
+    - role: "Assistant to Mr. Wexler"
+      name: "John Scheffler"
+      person_id: "58510"
+    - role: "Assistant to Mr. Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - role: "Assistant to Mr. Brooks"
+      name: "Connie Wexler"
+      person_id: "19480"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -858,6 +884,7 @@ No pre-Broadway engagement recorded.
 | E.F. Albee | Roland Winters |
 | Ensemble | Stephen Reinhardt |
 | Ensemble | Toodie Witmer |
+| Ensemble | Toodie Wittmer |
 | Ensemble | William W Sean |
 | Ensemble | Bjarne Buchtrup |
 | Ensemble | Carole Schweid |
@@ -934,8 +961,8 @@ No guest appearances recorded.
 | Lyricist | Hal Hackady |
 | Music Arrangements | John Berkman |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | John Berkman |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements | John Berkman |
 | Vocal arrangements by | John Berkman |
 | assistant musical director | Richard Leonard |
@@ -949,6 +976,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dennis Cole |
 | Assistant Choreographer | Dennis Cole |
 | Director | Stanley Prager |
 | Musical Staging | Marc Breaux |
@@ -989,12 +1017,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash, Matthew Serino |
 | Assistant Stage Manager | Ci Herzog, Doug Spingler |
+| Assistant to Mr. Brooks | Connie Wexler |
+| Assistant to Mr. Fisher | Marc B Weiss |
+| Assistant to Mr. Wexler | John Scheffler |
 | Casting | Larry Goossen |
 | Dance Captain | Dennis Cole |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Max Eisen |
+| Music Contractor | Joe Soldo |
 | Music Preparation | Al Miller, Mathilde Pincus |
 | Press Representative | Warren Pincus |
+| Production Assistant | Susan Bell |
 | Production Stage Manager | Frank Hamilton |
 | Stage Manager | John Andrews |
 | advertising | Matthew Serino |

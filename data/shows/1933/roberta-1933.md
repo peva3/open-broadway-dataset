@@ -598,6 +598,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "California Collegian"
+      performer: "Allan Jones"
+      person_id: "3680"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "Member of Alpha Beta Pi"
       performer: "Jimmy Ryan"
       person_id: "55698"
@@ -851,6 +858,7 @@ No pre-Broadway engagement recorded.
 | Billy Boyden | George Murphy |
 | California Collegian | Alan Jones |
 | California Collegian | Fred MacMurray |
+| California Collegian | Allan Jones |
 | California Collegian | Herb Montei |
 | California Collegian | Lou Wood |
 | California Collegian | Neil Wood |

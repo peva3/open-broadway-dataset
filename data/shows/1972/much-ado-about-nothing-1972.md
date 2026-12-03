@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Townsperson"
+      performer: "Lindsay Ann Crouse"
+      person_id: "ibdbp-lindsayanncrouse"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Don Pedro; Leonato"
       performer: "Maury Cooper"
@@ -354,6 +361,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hero"
+      performer: "Lindsay Ann Crouse"
+      person_id: "ibdbp-lindsayanncrouse"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -377,6 +390,14 @@ people:
       role: "Musical Supervisor"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "music"
+      role: "Conductor"
+      name: "Peter Phillips"
+      person_id: "89381"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -445,6 +466,22 @@ people:
       role: "Sound Design"
       name: "Peter Erskine"
       person_id: "pbp-petererskine"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -464,6 +501,15 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Assistant to the Producer"
+      name: "Gail Merrifield"
+      person_id: "37529"
+    - role: "Assistant to the Associate Producer"
+      name: "Mary Goldberg"
+      person_id: "75810"
   crew:
     - role: "production manager"
       name: "Andrew Mihok"
@@ -561,6 +607,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Beven"
       person_id: "56904"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Assistant to Mr. Saddler"
+      name: "Helen Gallagher"
+      person_id: "45199"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Miss Aldredge"
+      name: "Mary Colquhoun"
+      person_id: "75677"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   orchestra:
     - instrument: "clarinet"
       performer: "Aaron Sachs"
@@ -601,6 +662,26 @@ people:
     - instrument: "Tuba"
       performer: "Sam Pilafian"
       person_id: "pbp-sampilafian"
+      chair: null
+    - instrument: "Trumpet and Cornet"
+      performer: "Charles Lewis"
+      person_id: "16645"
+      chair: null
+    - instrument: "Drum, Banjo and Guitar"
+      performer: "Lenny Pogan"
+      person_id: "ibdbp-lennypogan"
+      chair: null
+    - instrument: "Tuba, Bass and Trombone"
+      performer: "Sam Pilafian"
+      person_id: "pbp-sampilafian"
+      chair: null
+    - instrument: "Piano and Trombone"
+      performer: "Peter Phillips"
+      person_id: "89381"
+      chair: null
+    - instrument: "Clarinet and Flute"
+      performer: "Aaron Sachs"
+      person_id: "500"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -886,6 +967,7 @@ No pre-Broadway engagement recorded.
 | Townsperson | Barbara Rubenstein |
 | Townsperson | Richard Schneider |
 | Townsperson | Rosamond Lynn |
+| Townsperson | Lindsay Ann Crouse |
 | Ursula | Bette Henritze |
 | Verges | Will Mackenzie |
 
@@ -903,6 +985,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Don Pedro; Leonato | Maury Cooper | Understudy/Swing |
 | First Watch; Second Watch | Leland Schwantes | Understudy/Swing |
 | Hero | Lindsay Crouse | Understudy/Swing |
+| Hero | Lindsay Ann Crouse | Understudy/Swing |
 | Margaret | Barbara Rubenstein | Understudy/Swing |
 | Messenger; Sexton | Richard Schneider | Understudy/Swing |
 | Signior Benedick of Padua | Will Mackenzie | Understudy/Swing |
@@ -924,7 +1007,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Peter Phillips |
 | Incidental Music | Peter Link |
+| Incidental music by | Peter Link |
 | Musical Supervisor | John Morris |
 | composer (incidental music) | Peter Link |
 | conductor | Peter Phillips |
@@ -946,9 +1031,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | Sound Design | Abe Jacob, Peter Erskine |
+| Sound Designer | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ming Cho Lee |
@@ -958,8 +1047,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Associate Producer | Mary Goldberg |
+| Assistant to the Producer | Gail Merrifield |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | assistant to the associate producer | Mary Goldberg |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
@@ -969,14 +1060,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson |
+| Advertising | Don Josephson, The Blaine Thompson Company |
 | Assistant Stage Manager | Dan Sedgwick, John Beven |
+| Assistant to Miss Aldredge | Mary Colquhoun |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Saddler | Helen Gallagher |
 | Casting | Vincent Gugleotti Jr. |
 | Company Manager | Robert Kamlot |
 | General Manager | Emanuel Azenberg, Eugene V Wolsk |
 | General Press Representative | Merle Debuskey |
 | Press Assistant | Norman L Berman |
-| Press Representative | Bob Ullman, Robert Larkin |
+| Press Representative | Bob Ullman, Robert Larkin, Robert Ullman |
 | Production Assistant | Mary Colquhoun |
 | Production Associate | Meir Zvi Ribalow |
 | Production Manager | Andrew Mihok |
@@ -1005,10 +1099,15 @@ No guest appearances recorded.
 | --- | --- |
 | Banjo | Lenny Pogen |
 | Clarinet | Aaron Sachs |
+| Clarinet and Flute | Aaron Sachs |
+| Drum, Banjo and Guitar | Lenny Pogan |
 | Drums | Jimmie Young |
 | Piano | Peter Phillips |
+| Piano and Trombone | Peter Phillips |
 | Trumpet | Charles Lewis |
+| Trumpet and Cornet | Charles Lewis |
 | Tuba | Sam Pilafian |
+| Tuba, Bass and Trombone | Sam Pilafian |
 | banjo | Lenny Pogen |
 | clarinet | Aaron Sachs |
 | drums | Jimmie Young |
@@ -1068,5 +1167,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-winter-garden-theatre-vault-0000011545): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/much-ado-about-nothing-3100): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -330,6 +330,9 @@ people:
     - role: "Press Representative"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "Production Assistant"
+      name: "Betsy Holland"
+      person_id: "10393"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -554,6 +557,7 @@ No music credits recorded.
 | Company Manager | Samuel H Schwartz |
 | General Manager | George Banyai |
 | Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Production Assistant | Betsy Holland |
 | Production Stage Manager | John Effrat |
 | assistant stage manager | Eugene Stuckmann |
 | company manager | Samuel H Schwartz |

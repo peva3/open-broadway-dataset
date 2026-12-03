@@ -313,6 +313,9 @@ people:
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "Assistant to Mr. Fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -567,6 +570,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Norman Roland |
+| Assistant to Mr. Fox | Margery Quitzau |
 | Company Manager | Warren P. Munsell, Jr. |
 | General Manager | Warren P Munsell |
 | Press Representative | Arthur Cantor, Walter Alford, William Fields |

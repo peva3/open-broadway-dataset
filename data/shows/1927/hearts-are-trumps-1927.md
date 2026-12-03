@@ -185,6 +185,10 @@ people:
       person_id: "49331"
     - department: "direction"
       role: "Director"
+      name: "J Clifford Brooke"
+      person_id: "49331"
+    - department: "direction"
+      role: "Director"
       name: "Clifford Brooke"
       person_id: "19059"
   producers:
@@ -322,7 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Clifford Brooke |
+| Director | Clifford Brooke, J Clifford Brooke |
 | Staging | J Clifford Brooke |
 | director (staging) | J Clifford Brooke |
 
@@ -382,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hearts-are-trumps-10274): opening-night credits, orchestra and understudies.

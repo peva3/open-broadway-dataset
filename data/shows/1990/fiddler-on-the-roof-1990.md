@@ -416,7 +416,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tevye the Dairyman"
+    - character: "Tevye (the Dairyman)"
       performer: "Topol"
       person_id: "ibdbp-topol"
       billing: null
@@ -520,15 +520,39 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Constable"
+      performer: "Michael J Farina"
+      person_id: "78789"
+      covers: null
+      start: null
+      end: null
     - character: "Understudy/Swing"
       performer: "James Horvath"
       person_id: "51664"
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Laura Patinkin"
+      person_id: "ibdbp-laurapatinkin"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      covers: null
+      start: null
+      end: null
     - character: "Mendel"
       performer: "Gary John La Rosa"
       person_id: "pbp-garyjohnlarosa"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "Brad Little"
+      person_id: "12575"
       covers: null
       start: null
       end: null
@@ -634,7 +658,7 @@ people:
       name: "Sammy Bayes"
       person_id: "98269"
     - department: "direction"
-      role: "Original production directed & choreographed by"
+      role: "Choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "direction"
@@ -693,6 +717,14 @@ people:
       role: "Hair Designer"
       name: "Robert DiNiro"
       person_id: "93984"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Assistant to Sound Designer"
+      name: "Richard Dunning"
+      person_id: "92677"
   producers:
     - role: "producer (in association with)"
       name: "\"Pashanel\" A. Deshe"
@@ -712,9 +744,6 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -794,6 +823,15 @@ people:
     - role: "General Manager"
       name: "Connie Weinstein"
       person_id: "ibdbp-connieweinstein"
+    - role: "Associate Company Manager"
+      name: "Jeffrey M Wilson"
+      person_id: "54328"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Stage Manager"
       name: "David John O'Brien"
       person_id: "21889"
@@ -803,6 +841,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Assistant to Ms. Zipprodt"
+      name: "Marcia McDonald"
+      person_id: "ibdbp-marciamcdonald"
   orchestra:
     - instrument: "Drums"
       performer: "John Gates"
@@ -843,6 +887,10 @@ people:
     - instrument: "French Horn"
       performer: "Leise Anschuetz"
       person_id: "ibdbp-leiseanschuetz"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Paul Woodiel"
+      person_id: "88100"
       chair: null
     - instrument: "Mandolin"
       performer: "Paul Woodiel"
@@ -1239,7 +1287,7 @@ No pre-Broadway engagement recorded.
 | Russian Dancer | Brian Arsenault |
 | Shprintze | Kathy St George |
 | Tevye | Chaim Topol |
-| Tevye the Dairyman | Topol |
+| Tevye (the Dairyman) | Topol |
 | The Fiddler | Stephen Wright |
 | Tzeitel | Sharon Lawrence |
 | Yente | Ruth Jaroslow |
@@ -1253,6 +1301,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Avram; Constable; Mordcha | Marty Ross | Understudy/Swing |
 | Bielke; Chava; Shprintze | Stacey Lynn Brass | Understudy/Swing |
 | Constable | Jeffrey Wilkins | Understudy/Swing |
+| Constable | Michael J Farina | Understudy/Swing |
 | Fyedka | Brian Henry | Understudy/Swing |
 | Golde; Yente | Lou Williford | Understudy/Swing |
 | Grandma Tzeitel | Judy Dodd | Understudy/Swing |
@@ -1261,14 +1310,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mendel | Todd Heughens | Understudy/Swing |
 | Mendel | Gary John La Rosa | Understudy/Swing |
 | Motel | David Pevsner | Understudy/Swing |
+| Perchik | Brad Little | Understudy/Swing |
 | Perchik | Keith Keen | Understudy/Swing |
 | Rabbi | David Masters | Understudy/Swing |
+| Rabbi | Gerry Burkhardt | Understudy/Swing |
 | Swing | Chris Jamison | Understudy/Swing |
 | Swing; Nachum | Newton Cole | Understudy/Swing |
 | Tevye | Mark Zeller | Understudy/Swing |
 | The Fiddler | David Enriquez | Understudy/Swing |
 | Tzeitel | Lisa Cartmell | Understudy/Swing |
 | Understudy/Swing | James Horvath | Understudy/Swing |
+| Understudy/Swing | Laura Patinkin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1306,10 +1358,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
 | Choreography Reproduced | Sammy Bayes |
 | Choreography reproduced by | Sammy Dallas Bayes |
 | Original Production Directed and Choreographed | Jerome Robbins |
-| Original production directed & choreographed by | Jerome Robbins |
 | choreographer (recreation) | Sammy Dallas Bayes |
 | director (recreation) | Ruth Mitchell |
 | director/choreographer | Jerome Robbins |
@@ -1318,6 +1370,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Sound Designer | Richard Dunning |
+| Associate Lighting Design by | Jason Kantrowitz |
 | Hair Design | Robert DiNiro |
 | Hair Designer | Robert DiNiro |
 | Lighting Design | Ken Billington |
@@ -1337,7 +1391,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, PACE Theatrical Group, Inc. |
+| Producer | Barry &amp; Fran Weissler, PACE Theatrical Group, Inc. |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
 | producer (in association with) | "Pashanel" A. Deshe |
@@ -1346,8 +1400,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Gwendolyn M Gilliam |
+| Assistant to Ms. Zipprodt | Marcia McDonald |
+| Associate Company Manager | Jeffrey M Wilson |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Constance Weinstein |
 | Dance Captain | Newton Cole |
@@ -1355,8 +1411,9 @@ No guest appearances recorded.
 | General Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Musical Coordinator | John Monaco |
 | Production Stage Manager | Martin Gold |
+| Production Supervisor | Arthur Siccardi |
 | Stage Manager | David John O'Brien, David O'Brien |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Gwendolyn M Gilliam |
 | casting | Amy Schecter |
@@ -1375,6 +1432,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Joseph Russo |
 | Cello | Gregorio Follari |
+| Concert Master | Paul Woodiel |
 | Drums | John Gates |
 | French Horn | Kaitilin Mahony, Leise Anschuetz |
 | Guitar | Vin Bell |

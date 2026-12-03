@@ -483,8 +483,40 @@ people:
       role: "Vocal Arrangements"
       name: "Arthur Johnston"
       person_id: "7101"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Jones"
+      person_id: "101302"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Arthur Johnston"
+      person_id: "7101"
     - department: "writing"
       role: "bookwriter"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "direction"
@@ -517,6 +549,14 @@ people:
       person_id: "pbp-woodmanthompson"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -697,9 +737,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Music Orchestrations | Frank Tours, Louis Katzman, Stephen Jones |
 | Musical Director | George Hirst |
+| Orchestrator | Frank Tours, Louis Katzman, Maurice DePackh, Stephen Jones |
 | Vocal Arrangements | Arthur Johnston |
+| Vocal arrangements by | Arthur Johnston |
 | lyricist | Irving Berlin |
 | musical director | George Hirst |
 | orchestrator | Frank Tours |
@@ -719,7 +763,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | costume designer | Charles LeMaire |
 | scenic designer | Thompson |
 
@@ -796,3 +842,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cocoanuts (musical)](https://en.wikipedia.org/wiki/The_Cocoanuts_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cocoanuts-473068): opening-night credits, orchestra and understudies.

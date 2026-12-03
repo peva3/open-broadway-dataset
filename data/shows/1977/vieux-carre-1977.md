@@ -344,9 +344,6 @@ people:
     - role: "Associate Producer"
       name: "Myles Spector"
       person_id: "83107"
-    - role: "Associate Producer"
-      name: "Milton Justice"
-      person_id: "80089"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -384,7 +381,7 @@ people:
     - role: "Advertising"
       name: "Michael DeLuise"
       person_id: "78596"
-    - role: "Advertising & Marketing"
+    - role: "Marketing"
       name: "Michael DeLuise"
       person_id: "78596"
   orchestra: []
@@ -558,7 +555,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christopher Rote, Eleanor Fortus, May Grindrod, Milton Justice, Myles Spector |
+| Associate Producer | Christopher Rote, Eleanor Fortus, May Grindrod, Myles Spector |
 | Producer | George R Nice, Golden Eagle Productions, Inc., Milton Justice |
 | associate producer | Myles Spector |
 | producer | George R Nice |
@@ -569,11 +566,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Michael DeLuise |
-| Advertising & Marketing | Michael DeLuise |
 | Assistant Stage Manager | Robert Colson, William Pomeroy |
 | Company Manager | Morry Efron |
 | General Manager | C Edwin Knill |
 | General Press Representative | David Lipsky |
+| Marketing | Michael DeLuise |
 | Production Stage Manager | Lee Murray |
 | assistant stage manager | William Pomeroy |
 | company manager | Morry Efron |

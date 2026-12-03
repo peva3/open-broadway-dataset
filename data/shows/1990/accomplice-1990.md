@@ -255,12 +255,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Production Associate to Mr. Cohen"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "General Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra:
     - instrument: "musician"
       performer: "Deborah Grunfeld"
@@ -488,12 +488,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Casting | Pat McCorkle |
 | Company Manager | Gerri Higgins |
 | Dialect Coach | Robert Easton |
 | General Manager | Joseph Harris, Peter T Kulok |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
+| Production Associate to Mr. Cohen | Seymour Herscher |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Glen Gardali |
 | Technical Supervisor | Jeremiah Harris Associates |

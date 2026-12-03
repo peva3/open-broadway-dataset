@@ -156,6 +156,18 @@ people:
       role: "Music Arrangements"
       name: "Fred Werner"
       person_id: "36710"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Lee Theodore"
@@ -363,6 +375,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Music Arrangements | Fred Werner |
 | Musical Director | Charles Schneider |
 | Musical Supervisor | Fred Werner |

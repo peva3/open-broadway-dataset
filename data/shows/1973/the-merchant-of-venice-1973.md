@@ -527,6 +527,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Personal Assistant to Mr. Tilton"
+      name: "Jim Fellows"
+      person_id: "ibdbp-jimfellows"
+    - role: "Assistant to Miss Roth"
+      name: "David Charles"
+      person_id: "21614"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -748,8 +754,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
+| Assistant to Miss Roth | David Charles |
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
+| Personal Assistant to Mr. Tilton | Jim Fellows |
 | Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
 | Production Supervisor | Frank Bayer |

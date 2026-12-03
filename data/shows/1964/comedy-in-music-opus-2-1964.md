@@ -143,6 +143,9 @@ people:
     - role: "General Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Production Assistant"
+      name: "Robin Rudd"
+      person_id: "95174"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,6 +283,7 @@ No direction and choreography credits recorded.
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
 | Music Contractor | Vincent Rifici |
+| Production Assistant | Robin Rudd |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Ross Miller |
 | company manager | Seymour Herscher |

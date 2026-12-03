@@ -457,7 +457,7 @@ people:
       person_id: "109591"
     - role: "Assistant Stage Manager"
       name: "Joe Hanrahan"
-      person_id: "pbp-joehanrahan"
+      person_id: "ibdbp-joehanrahan"
     - role: "Vocal Coach"
       name: "Robert Shattuck"
       person_id: "94802"

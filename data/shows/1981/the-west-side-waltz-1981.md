@@ -255,6 +255,21 @@ people:
     - role: "Stage Manager"
       name: "Valentine Mayer"
       person_id: "106562"
+    - role: "Assistant to Mr. Whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to Mr. Stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
+    - role: "Assistant to Mr. Edwards"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - role: "Assistant to Miss Greenwood"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - role: "Assistant to Mr. Skelton"
+      name: "Craig Miller"
+      person_id: "19981"
   orchestra:
     - instrument: "violin consultant"
       performer: "Louis Gabowitz"
@@ -449,6 +464,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Sally Lapiduss |
+| Assistant to Miss Greenwood | Eduardo Sicangco |
+| Assistant to Mr. Edwards | Eduardo Sicangco |
+| Assistant to Mr. Skelton | Craig Miller |
+| Assistant to Mr. Stevens | Jean Bankier |
+| Assistant to Mr. Whitehead | Doris Blum |
 | Casting | Terry Fay |
 | Company Manager | David Hedges |
 | General Manager | Oscar E Olesen |

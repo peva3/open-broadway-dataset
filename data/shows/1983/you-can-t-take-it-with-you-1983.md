@@ -290,7 +290,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "G-Man"
+    - character: "1st G-Man, 2nd G-Man"
       performer: "William Castleman"
       person_id: "110373"
       covers: null
@@ -597,11 +597,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| 1st G-Man, 2nd G-Man | William Castleman | Understudy/Swing |
 | Alice Sycamore; Essie | Rosemary Loar | Understudy/Swing |
 | Boris Kolenkhov; Mr. DePinna; Wilbur C. Henderson | Page Johnson | Understudy/Swing |
 | Donald | Wayne Elbert | Understudy/Swing |
 | Ed Carmichael; Tony Kirby | Orrin Reiley | Understudy/Swing |
-| G-Man | William Castleman | Understudy/Swing |
 | Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore | Frances Helm | Understudy/Swing |
 | Martin Vanderhof; Mr. Kirby; Paul Sycamore | William Cain | Understudy/Swing |
 | Rheba | Alyce Webb | Understudy/Swing |

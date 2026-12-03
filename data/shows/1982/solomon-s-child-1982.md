@@ -250,10 +250,7 @@ people:
       person_id: "pbp-serinocoyneampnappi"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
-      person_id: "pbp-dorothyolimassociatesinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+      person_id: "ibdbp-dorothyolimassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,7 +401,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robin Kevrick |
 | Casting | Johnson Liff Associates |
 | General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |

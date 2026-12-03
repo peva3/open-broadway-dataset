@@ -547,6 +547,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Doris Walker"
+      performer: "Jan McArt"
+      person_id: "52412"
+      covers: null
+      start: null
+      end: null
+    - character: "Tammany O'Halloran"
+      performer: "Ed Becker"
+      person_id: "26530"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris Walker"
+      performer: "Lisa Carroll"
+      person_id: "ibdbp-lisacarroll"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kris Kringle, Judge Martin Group"
+      performer: "Spencer Davis"
+      person_id: "ibdbp-spencerdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "District Attorney Thomas Mara"
+      performer: "Charles Dunn"
+      person_id: "16202"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Finfer"
+      performer: "Dewey Golkin"
+      person_id: "23216"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Sawyer"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan Walker"
+      performer: "Bridget Knapp"
+      person_id: "12986"
+      covers: null
+      start: null
+      end: null
+    - character: "R. H. Macy"
+      performer: "Robert Shafer"
+      person_id: "94797"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -599,7 +653,7 @@ people:
       name: "Elliot Lawrence"
       person_id: "30056"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -687,11 +741,11 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Designer to Mr. Colt"
       name: "Stanley Simmons"
       person_id: "100957"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Designer to Mr. Colt"
       name: "Frank Spencer"
       person_id: "35974"
   producers:
@@ -741,9 +795,24 @@ people:
     - role: "Press Representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "Company Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
     - role: "Production Stage Manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Music Copyist Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Assistant to Mr. Kidd"
+      name: "John Sharpe"
+      person_id: "58541"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant to the Eckarts"
+      name: "Richard Casler"
+      person_id: "92584"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -915,15 +984,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| District Attorney Thomas Mara | Charles Dunn | Understudy/Swing |
 | District Attorney Thomas Mara | Darrell Sandeen | Understudy/Swing |
+| Doris Walker | Jan McArt | Understudy/Swing |
 | Doris Walker | Leesa Troy | Understudy/Swing |
+| Doris Walker | Lisa Carroll | Understudy/Swing |
 | Fred Gaily | Larry Douglas | Understudy/Swing |
+| Harry Finfer | Dewey Golkin | Understudy/Swing |
 | Judge Martin Group; Mr. Kris Kringle | William Griffis | Understudy/Swing |
 | Marvin Shellhammer, Tammany O'Halloran | Bob McClure | Understudy/Swing |
 | Marvin Shellhammer; Tammany O'Halloran | Robert McClure | Understudy/Swing |
 | Mr. Gimbel; Mr. Psawyer | Del Horstmann | Understudy/Swing |
+| Mr. Kris Kringle, Judge Martin Group | Spencer Davis | Understudy/Swing |
+| Mr. Sawyer | Russell Goodwin | Understudy/Swing |
 | R. H. Macy | Hal Norman | Understudy/Swing |
+| R. H. Macy | Robert Shafer | Understudy/Swing |
+| Susan Walker | Bridget Knapp | Understudy/Swing |
 | Susan Walker | Debbie Breen | Understudy/Swing |
+| Tammany O'Halloran | Ed Becker | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -944,8 +1022,8 @@ No guest appearances recorded.
 | Composer | Meredith Willson |
 | Lyricist | Meredith Willson |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Elliot Lawrence |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Elliot Lawrence |
 | Vocal arrangements by | Elliot Lawrence |
 | associate conductor | Donald Smith |
@@ -967,8 +1045,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Frank Spencer, Stanley Simmons |
 | Assistant Costume Designer | Frank Spencer, Stanley Simmons |
+| Assistant Designer to Mr. Colt | Frank Spencer, Stanley Simmons |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
@@ -993,9 +1071,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant to Mr. Kidd | John Sharpe |
+| Assistant to the Eckarts | Richard Casler |
 | Casting Assistant | Edith Hamlin |
+| Company Manager | Sam Pagliaro |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
+| Music Copyist Supervisor | Mathilde Pincus |
 | Press Representative | Harry Nigro |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Arthur Rubin, Ralph Linn |

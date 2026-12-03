@@ -240,6 +240,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Choir Girl"
+      performer: "Marjorie Anderson"
+      person_id: "74309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Rita Barry"
+      person_id: "93444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Johnsie Bason"
+      person_id: "58984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Charlotte Bergmeier"
+      person_id: "ibdbp-charlottebergmeier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Jeannine Burke"
+      person_id: "ibdbp-jeannineburke"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Faith Dane"
+      person_id: "33379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Betty de Cormier"
+      person_id: "ibdbp-bettydecormier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Ed Dragon"
+      person_id: "ibdbp-eddragon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Bob Gari"
+      person_id: "11995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "William Golden"
+      person_id: "110689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mimi Gomber"
+      person_id: "80174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mary Grey"
+      person_id: "75823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Bernard Griffin"
+      person_id: "9607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Alfred Homan"
+      person_id: "2975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Dorothy Jeffers"
+      person_id: "25171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Nathalie Kelepovska"
+      person_id: "ibdbp-nathaliekelepovska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Terry Lasky"
+      person_id: "103563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Margaret Lide"
+      person_id: "ibdbp-margaretlide"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Michael Neale"
+      person_id: "79009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Karl Newart"
+      person_id: "ibdbp-karlnewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Nancy Newton"
+      person_id: "83552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mitzi Perry"
+      person_id: "81240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Jack Richards"
+      person_id: "50601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Sandra Scott"
+      person_id: "ibdbp-sandrascott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "William Segar"
+      person_id: "ibdbp-williamsegar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Boy"
+      performer: "Merrill Shea"
+      person_id: "ibdbp-merrillshea"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Betty Spain"
+      person_id: "10817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Kenny Springer"
+      person_id: "ibdbp-kennyspringer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Ruth Strickland"
+      person_id: "97432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir Girl"
+      performer: "Julie Van Dusen"
+      person_id: "ibdbp-julievandusen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Ronan York"
+      person_id: "ibdbp-ronanyork"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -272,10 +489,26 @@ people:
       role: "Musical Supervisor"
       name: "Joseph J Lilley"
       person_id: "59689"
+    - department: "music"
+      role: "Composer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - department: "music"
+      role: "Choral Director"
+      name: "Simon Rady"
+      person_id: "ibdbp-simonrady"
     - department: "writing"
       role: "bookwriter"
       name: "Morrie Ryskind"
       person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Quillan"
+      person_id: "pbp-josephquillan"
     - department: "direction"
       role: "director"
       name: "Edgar MacGregor"
@@ -296,6 +529,10 @@ people:
       role: "Choreographer"
       name: "Lee Sherman"
       person_id: "65729"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar MacGregor"
+      person_id: "26928"
     - department: "design"
       role: "Scenic Design"
       name: "Nat Karson"
@@ -308,6 +545,18 @@ people:
       role: "Lighting Design"
       name: "Nat Karson"
       person_id: "83728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nat Karson"
+      person_id: "83728"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nat Karson"
+      person_id: "83728"
   producers:
     - role: "Producer"
       name: "Nat Karson"
@@ -315,7 +564,28 @@ people:
     - role: "Producer"
       name: "Eddie Cantor"
       person_id: "26702"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Company Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "Production Stage Manager"
+      name: "Milton Stern"
+      person_id: "80149"
+    - role: "Stage Manager"
+      name: "Hal Voeth"
+      person_id: "42945"
+    - role: "Assistant Stage Manager"
+      name: "Joe Hahn"
+      person_id: "ibdbp-joehahn"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "General Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,7 +629,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -404,8 +673,39 @@ No pre-Broadway engagement recorded.
 | Battle Annie | Benay Venuta |
 | Bennett | Edward Robins |
 | Bennett; Second Sheik | Edward H Robins |
+| Choir Boy | William Golden |
+| Choir Boy | Alfred Homan |
+| Choir Boy | Bernard Griffin |
+| Choir Boy | Karl Newart |
+| Choir Boy | Merrill Shea |
+| Choir Girl | Betty Spain |
+| Choir Girl | Johnsie Bason |
+| Choir Girl | Marjorie Anderson |
+| Choir Girl | Ruth Strickland |
+| Choir Girl | Betty de Cormier |
+| Choir Girl | Jeannine Burke |
+| Choir Girl | Julie Van Dusen |
+| Choir Girl | Margaret Lide |
 | Copygirl | Suzie Baker |
 | Czar; French Mayor; Pulitzer | Walter Armin |
+| Dancing Boy | Bob Gari |
+| Dancing Boy | Jack Richards |
+| Dancing Boy | Ed Dragon |
+| Dancing Boy | Kenny Springer |
+| Dancing Boy | William Segar |
+| Dancing Girl | Terry Lasky |
+| Dancing Girl | Dorothy Jeffers |
+| Dancing Girl | Faith Dane |
+| Dancing Girl | Mary Grey |
+| Dancing Girl | Michael Neale |
+| Dancing Girl | Mimi Gomber |
+| Dancing Girl | Mitzi Perry |
+| Dancing Girl | Nancy Newton |
+| Dancing Girl | Rita Barry |
+| Dancing Girl | Charlotte Bergmeier |
+| Dancing Girl | Nathalie Kelepovska |
+| Dancing Girl | Ronan York |
+| Dancing Girl | Sandra Scott |
 | Deckhand | Harold Murray |
 | Deckhand; Official | Harold Murray |
 | Ferry Captain; Russian Captain; Santos Dumont | Fred Peters |
@@ -450,6 +750,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Simon Rady |
+| Composer | James Van+Heusen |
+| Lyricist | Johnny Burke |
 | Musical Director | Charles Drury |
 | Musical Supervisor | Joseph J Lilley |
 | Orchestrator | Elliott Jacoby, Ted Royal |
@@ -462,6 +765,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Edward Caton, Lee Sherman |
+| Director | Edgar MacGregor |
 | Staging | Edgar MacGregor |
 | choreographer | Robert Sidney |
 | director | Edgar MacGregor |
@@ -471,8 +775,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nat Karson |
+| Costume Designer | Nat Karson |
 | Lighting Design | Nat Karson |
+| Lighting Designer | Nat Karson |
 | Scenic Design | Nat Karson |
+| Scenic Designer | Nat Karson |
 
 ## Producing and Management
 
@@ -482,7 +789,14 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Joe Hahn |
+| Company Manager | SM Handelsman |
+| General Manager | Irving Cooper |
+| General Press Representative | Karl Bernstein, Martha Dreiblatt |
+| Production Stage Manager | Milton Stern |
+| Stage Manager | Hal Voeth |
 
 ## Orchestra
 
@@ -518,7 +832,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -530,3 +843,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/nellie-bly-1765): opening-night credits, orchestra and understudies.

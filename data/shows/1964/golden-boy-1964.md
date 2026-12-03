@@ -489,7 +489,7 @@ people:
       name: "Lee Adams"
       person_id: "65547"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
@@ -526,6 +526,10 @@ people:
       person_id: "24327"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Jaime Rogers"
+      person_id: "51076"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Jaime Rogers"
       person_id: "51076"
     - department: "design"
@@ -916,8 +920,8 @@ No guest appearances recorded.
 | Conductor | Joyce Brown |
 | Lyricist | Lee Adams |
 | Music Orchestrator | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Elliot Lawrence |
+| Orchestrator | Ralph Burns |
 | assistant musical director | Joyce Brown |
 | composer | Charles Strouse |
 | dance music arranger | Dorothea Freitag |
@@ -929,6 +933,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Jaime Rogers |
 | Assistant Choreographer | Jaime Rogers |
 | Choreographer | Donald McKayle |
 | Director | Arthur Penn |

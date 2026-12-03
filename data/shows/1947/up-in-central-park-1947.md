@@ -343,6 +343,10 @@ people:
       role: "Director"
       name: "Sammy Lambert"
       person_id: "98280"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schraps"
@@ -381,8 +385,8 @@ people:
       person_id: "41564"
     - department: "design"
       role: "Costume Designer"
-      name: "Ernest Schraps"
-      person_id: "31578"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Michael Todd"
@@ -553,7 +557,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Helen Tamaris |
+| Choreographer | Helen Tamaris, Helen Tamiris |
 | Director | John Kennedy, Sammy Lambert |
 | Staging | Sammy Lambert |
 | choreographer | Helen Tamaris |
@@ -564,7 +568,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schraps, Grace Houston |
-| Costume Designer | Ernest Schraps, Grace Houston |
+| Costume Designer | Ernest Schrapps, Grace Houston |
 | Lighting Design | Howard Bay |
 | Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |

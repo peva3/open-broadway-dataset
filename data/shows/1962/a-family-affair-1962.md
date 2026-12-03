@@ -547,7 +547,7 @@ people:
       name: "William Goldman"
       person_id: "110691"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "writing"
@@ -719,6 +719,9 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Production Associate"
+      name: "Leonard Aldrich"
+      person_id: "66334"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -900,7 +903,7 @@ No guest appearances recorded.
 | Composer | James Goldman, John Kander, William Goldman |
 | Lyricist | James Goldman, John Kander, William Goldman |
 | Music Orchestrations | Robert Ginzler |
-| Music orchestrated by | Robert Ginzler |
+| Orchestrator | Robert Ginzler |
 | composer | John Kander |
 | dance music arranger | Gerald Alters |
 | musical director | Stanley Lebowsky |
@@ -953,6 +956,7 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson |
 | Music Contractor | Emory Davis |
 | Press Representative | Lila Glaser, Lila Glaser King |
+| Production Associate | Leonard Aldrich |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | James Bronson |
 | advertising | Ingram Ash |

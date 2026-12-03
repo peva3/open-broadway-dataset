@@ -461,9 +461,24 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Supervisor"
+      name: "David Pardoll"
+      person_id: "22121"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Kanin"
+      name: "Joan Suny"
+      person_id: "56032"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Aronson"
+      name: "William Bellin"
+      person_id: "ibdbp-williambellin"
+    - role: "Master of Properties"
+      name: "Abe Einhorn"
+      person_id: "557"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -673,12 +688,15 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Peter Levin |
+| Assistant to Mr. Aronson | Lisa Jalowetz, William Bellin |
+| Assistant to Mr. Kanin | Joan Suny |
 | Associate Press Representative | Leo Stern |
 | Casting | Helen Clayton |
 | General Manager | Al Goldin |
 | General Press Representative | James D Proctor |
+| Master of Properties | Abe Einhorn |
 | Press Assistant | Louise Weiner |
-| Production Supervisor | David M Pardoll |
+| Production Supervisor | David M Pardoll, David Pardoll |
 | Stage Manager | Paul Leaf |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Peter Levin |

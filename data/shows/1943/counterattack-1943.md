@@ -203,6 +203,10 @@ people:
       role: "Scenic Design"
       name: "John Root"
       person_id: "58457"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "producer"
       name: "Lee Sabinson"
@@ -262,6 +266,9 @@ people:
     - role: "Press Representative"
       name: "Gerald Goode"
       person_id: "39879"
+    - role: "Assistant to Miss Webster"
+      name: "Thelma Chandler"
+      person_id: "104016"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,6 +403,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -410,6 +418,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Phillip Pine |
+| Assistant to Miss Webster | Thelma Chandler |
 | Company Manager | Leo Rose |
 | Costume Supervisor | Peggy Clark |
 | General Manager | Walter Fried |
@@ -467,3 +476,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/counterattack-1269): opening-night credits, orchestra and understudies.

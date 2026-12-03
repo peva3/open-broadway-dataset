@@ -166,8 +166,8 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Costume Designer"
-      name: "Ernest Shrapps"
-      person_id: "31583"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Russell Lewis"
@@ -317,7 +317,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Shrapps |
-| Costume Designer | Ernest Shrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Perry Watkins |
 | Scenic Designer | Perry Watkins |
 | costume designer | Ernest Shrapps |

@@ -619,9 +619,25 @@ people:
       name: "James Reynolds"
       person_id: "52087"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Costume Designer"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Morcom"
+      person_id: "51935"
   producers:
     - role: "Producer"
       name: "Eddie Dowling"
@@ -830,9 +846,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Morcom, James Reynolds, Raoul Pène+Du+Bois, Thomas Becher |
-| Costume Designer | James Reynolds |
+| Costume Designer | James Morcom, James Reynolds, Raoul Pène+Du+Bois, Thomas Becher |
 | Scenic Design | James Reynolds, Raoul Pène+Du+Bois, Ted Weidhaas |
-| Scenic Designer | James Reynolds, Ted Weidhaas |
+| Scenic Designer | James Reynolds, Raoul Pène+Du+Bois, Ted Weidhaas |
 | costume designer | James Reynolds |
 | scenic designer | Ted Weidhaas |
 

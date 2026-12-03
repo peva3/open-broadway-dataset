@@ -692,6 +692,18 @@ people:
       name: "John Bury"
       person_id: "57003"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ursula Belden"
+      person_id: "106458"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
       role: "Sound Designer"
       name: "Jack Mann"
       person_id: "50460"
@@ -785,9 +797,6 @@ people:
     - role: "Production Photographer"
       name: "Zoë Dominic"
       person_id: "112643"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1368,8 +1377,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | John David Ridge |
+| Associate Costume Design by | John David Ridge |
 | Associate Lighting Design | Beverly Emmons |
+| Associate Lighting Design by | Beverly Emmons |
 | Associate Scenic Design | Ursula Belden |
+| Associate Scenic Design by | Ursula Belden |
 | Costume Design | John Bury |
 | Costume Designer | John Bury |
 | Hair and Wig Design | Paul Huntley |
@@ -1403,7 +1415,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Richard Jay Alexander |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Merle Debuskey |
 | Movement Captain | Martin LaPlatney |
 | Press Representative | William Schelble |

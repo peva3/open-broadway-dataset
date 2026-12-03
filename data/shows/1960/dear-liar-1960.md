@@ -63,6 +63,10 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "writing"
       role: "playwright"
       name: "Jerome Kilty"
@@ -103,6 +107,14 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Guthrie McClintic"
@@ -126,6 +138,27 @@ people:
     - role: "Press"
       name: "Martin Feinstein"
       person_id: "75249"
+    - role: "General Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Company Manager"
+      name: "Richard Skinner"
+      person_id: "93155"
+    - role: "Assistant Stage Manager"
+      name: "Bruno Metsa"
+      person_id: "ibdbp-brunometsa"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Associate Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -241,6 +274,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sol Kaplan |
+| Incidental music by | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
@@ -255,7 +289,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Donald Oenslager |
 | costume designer | Cecil Beaton |
 | lighting designer | Jean Rosenthal |
@@ -273,7 +309,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
+| Assistant Stage Manager | Bruno Metsa |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | Richard Skinner |
+| General Manager | Gertrude Macy |
+| General Press Representative | Martin Feinstein |
 | Press | Martin Feinstein |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Stage Manager | Edmund Baylies |
 | press representative | Martin Feinstein |
 | stage manager | Edmund Baylies |
@@ -321,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear Liar](https://en.wikipedia.org/wiki/Dear_Liar) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dear-liar-2194): opening-night credits, orchestra and understudies.

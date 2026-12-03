@@ -348,9 +348,6 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -644,7 +641,7 @@ No guest appearances recorded.
 | Casting | Hughes / Moss Casting |
 | Company Manager | Michael Lonergan |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
 | Press Associate | Patt Dale |
 | Production Stage Manager | Patrick Horrigan |

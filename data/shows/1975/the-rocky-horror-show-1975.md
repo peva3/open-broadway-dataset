@@ -313,9 +313,6 @@ people:
     - role: "Press Representative"
       name: "Warren Knowlton"
       person_id: "109521"
-    - role: "General Manager"
-      name: "Avnet  Krauss"
-      person_id: "7848"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -564,7 +561,6 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Geri Windsor and Associates |
 | Costume Supervisor | Pearl Somner |
-| General Manager | Avnet  Krauss |
 | Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | David H Banks |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

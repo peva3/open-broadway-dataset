@@ -573,6 +573,10 @@ people:
       role: "Musical Director"
       name: "Donald Jennings"
       person_id: "24284"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Jim Stenborg"
+      person_id: "55567"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -626,7 +630,7 @@ people:
       name: "Lee Theodore"
       person_id: "65748"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Peter Gennaro"
       person_id: "89167"
     - department: "direction"
@@ -800,6 +804,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Technical Supervisor"
+      name: "Peter L Feller"
+      person_id: "ibdbp-peterlfeller"
     - role: "Press Associate"
       name: "Clarence Allsopp"
       person_id: "ibdbp-clarenceallsopp"
@@ -1077,7 +1084,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Musical Director | James Stenborg |
+| Assistant Musical Director | James Stenborg, Jim Stenborg |
 | Composer | Leonard Bernstein |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Irwin Kostal, Leonard Bernstein, Sid Ramin |
@@ -1094,9 +1101,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book Co-Director | Gerald Freedman |
-| Choreographer | Jerome Robbins, Peter Gennaro |
+| Choreographer | Jerome Robbins |
 | Choreography Reproduced with the Assistance of | Lee Theodore, Tom Abbott |
 | Choreography reproduced with the assistance of | Lee Becker Theodore |
+| Co-Choreographed by | Peter Gennaro |
 | Co-Choreographer | Peter Gennaro |
 | Director | Jerome Robbins |
 | choreographer | Jerome Robbins |
@@ -1150,6 +1158,7 @@ No guest appearances recorded.
 | Press Representative | Clarence Alsopp, Jim Sapp |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brenna Krupa |
+| Technical Supervisor | Peter L Feller |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Arlene Grayson |
 | casting | Barry Moss |

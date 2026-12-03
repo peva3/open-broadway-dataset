@@ -106,6 +106,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Herb"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      covers: null
+      start: null
+      end: null
+    - character: "Herb"
+      performer: "Bob Levine"
+      person_id: "ibdbp-boblevine"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +173,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Curt Ostermann"
       person_id: "20118"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
+      role: "Women's Hairstyles by"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -235,6 +267,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,6 +425,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Herb | Dick Latessa | Understudy/Swing |
+| Herb | Bob Levine | Understudy/Swing |
 | Libby | Valerie Landsberg | Understudy/Swing |
 | Steffy | Mimi Cozzens | Understudy/Swing |
 
@@ -417,10 +454,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Curt Ostermann |
+| Assistant Lighting Design by | Curt Ostermann |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Women's Hairstyles | Gerry Leddy |
+| Women's Hairstyles by | Gerry Leddy |
 | assistant lighting designer | Curt Ostermann |
 | costume designer | Nancy Potts |
 | lighting designer | Tharon Musser |
@@ -445,7 +487,7 @@ No music credits recorded.
 | General Press Representative | Bill Evans, Howard Atlee, Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Arlene Grayson |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | general manager | Jose Véga |
@@ -505,5 +547,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Ought to Be in Pictures](https://en.wikipedia.org/wiki/I_Ought_to_Be_in_Pictures) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/i-ought-to-be-in-pictures-3696): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

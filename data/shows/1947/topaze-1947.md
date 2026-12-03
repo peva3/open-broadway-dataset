@@ -247,6 +247,10 @@ people:
       name: "Oliver Smith"
       person_id: "85993"
     - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
       role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
@@ -409,6 +413,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |

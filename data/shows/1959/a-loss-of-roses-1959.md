@@ -275,6 +275,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Boris Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,7 +465,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Dennis Cooney |
-| Assistant to Boris Aronson | Ming Cho Lee |
+| Assistant to Boris Aronson | Lisa Jalowetz, Ming Cho Lee |
 | Assistant to Mr. Aronson | Lisa Jalowetz |
 | Casting | Louis Criss |
 | General Manager | C Edwin Knill |

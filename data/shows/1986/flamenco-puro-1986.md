@@ -311,9 +311,12 @@ people:
     - role: "Production Stage Manager"
       name: "Demetrio"
       person_id: "pbp-demetrio"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Sound Consultant"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
+    - role: "Sound Consultant"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   orchestra:
     - instrument: "Guitarrista"
       performer: "José Carmona Carmona"
@@ -490,11 +493,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | David Musselman, Mary T Nealon |
 | General Manager | Elizabeth I McCann, Elizabeth Ireland McCann |
 | General Press Representative | Meg Gordean, PR Partners, Susan Arons |
 | Production Stage Manager | Demetrio |
+| Sound Consultant | Richard Fitzgerald, Sound Associates, Inc. |
 | Stage Manager | Demetrio |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mary T Nealon |

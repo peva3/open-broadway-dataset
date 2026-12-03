@@ -405,6 +405,10 @@ people:
       role: "Lyricist"
       name: "Cole Porter"
       person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
@@ -465,6 +469,10 @@ people:
       role: "Costume Designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Al Alloy"
+      person_id: "1532"
   producers:
     - role: "Producer"
       name: "Lemuel Ayers"
@@ -652,6 +660,7 @@ No guest appearances recorded.
 | Composer | Cole Porter |
 | Lyricist | Cole Porter |
 | Musical Director | George Hirst |
+| Orchestrator | Robert Russell Bennett |
 | composer | Cole Porter |
 | musical director | George Hirst |
 
@@ -671,6 +680,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Lemuel Ayers |
 | Costume Designer | Lemuel Ayers |
+| Lighting Designer | Al Alloy |
 | Scenic Design | Lemuel Ayers |
 | Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |

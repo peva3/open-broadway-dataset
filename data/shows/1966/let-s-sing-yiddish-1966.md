@@ -218,6 +218,10 @@ people:
       role: "Assistant Choreographer"
       name: "Judith Fibich"
       person_id: "60693"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Judith Fibich"
+      person_id: "60693"
   producers:
     - role: "producer"
       name: "Ben Bonus"
@@ -244,6 +248,27 @@ people:
     - role: "General Press Representative"
       name: "Carl Samrock"
       person_id: "14373"
+    - role: "Company Manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "Jeanne Gibson Merrick"
+      person_id: "53975"
+    - role: "Yiddish Press Representative"
+      name: "Sol Dickstein"
+      person_id: "100461"
+    - role: "Press Assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising Representative"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,6 +400,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Judith Fibich |
 | Assistant Choreographer | Judith Fibich |
 | Assistant Director | Felix Fibich |
 | Choreographer | Felix Fibich |
@@ -398,8 +424,13 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden, The Blaine Thompson Company |
+| Company Manager | Lawrence Rothman |
 | General Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
+| Press Assistant | Carl Samrock |
+| Press Representative | Jeanne Gibson Merrick, Max Eisen |
 | Production Supervisor | Bernard Sauer |
+| Yiddish Press Representative | Sol Dickstein |
 | general press representative | Carl Samrock |
 | production supervisor | Bernard Sauer |
 
@@ -446,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lets-sing-yiddish-3344): opening-night credits, orchestra and understudies.

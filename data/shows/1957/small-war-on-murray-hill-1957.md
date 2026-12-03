@@ -310,6 +310,15 @@ people:
     - role: "Press Representative"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "Assistant to Mr. Kanin"
+      name: "Kip Good"
+      person_id: "63896"
+    - role: "Assistant to Mr. Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. Aronson"
+      name: "Robert Randolph"
+      person_id: "94704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -510,6 +519,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Miss Sharaff | Ann Roth |
+| Assistant to Mr. Aronson | Lisa Jalowetz, Robert Randolph |
+| Assistant to Mr. Kanin | Kip Good |
 | Company Manager | Ben Rosenberg |
 | Press Representative | Reginald Denenholz, Ted Goldsmith, William Fields |
 | Stage Manager | Porter Van Zandt, Warner LeRoy, William Strange |

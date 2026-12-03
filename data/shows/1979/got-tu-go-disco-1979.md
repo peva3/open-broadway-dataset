@@ -480,21 +480,17 @@ people:
       name: "Jerry Powell"
       person_id: "pbp-jerrypowell"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kenny Lehman"
       person_id: "63499"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ray Chew"
       person_id: "pbp-raychew"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "John Davis"
       person_id: "57237"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Brad Baker"
-      person_id: "pbp-bradbaker"
     - department: "music"
       role: "Incidental music by"
       name: "Kenny Lehman"
@@ -825,10 +821,9 @@ No guest appearances recorded.
 | Incidental music by | Kenny Lehman, Mitch Kerper |
 | Lyricist | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
 | Music Orchestrations | John Davis, Kenny Lehman, Ray Chew |
-| Music orchestrated by | Brad Baker, John Davis, Kenny Lehman, Ray Chew |
 | Musical Director | Kenny Lehman |
 | Musical Supervisor | Kenny Lehman |
-| Orchestrator | Brad Baker |
+| Orchestrator | Brad Baker, John Davis, Kenny Lehman, Ray Chew |
 | lyricist | Betty Rowland |
 | orchestrator | Kenny Lehman |
 

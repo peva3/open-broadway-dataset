@@ -445,6 +445,12 @@ people:
     - role: "Second Assistant. Stage Manager"
       name: "Jim Oyster"
       person_id: "55533"
+    - role: "Assistant to Miss Greenwood"
+      name: "Jack Edwards"
+      person_id: "50220"
+    - role: "Assistant to Miss Greenwood"
+      name: "Richard Fuhrman"
+      person_id: "92737"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -687,6 +693,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Hy Jacobs |
 | Assistant Stage Manager | William Webster |
+| Assistant to Miss Greenwood | Jack Edwards, Richard Fuhrman |
 | Associate Press Representative | Ruth Cage |
 | Casting | Terry Fay |
 | Company Manager | James Walsh |

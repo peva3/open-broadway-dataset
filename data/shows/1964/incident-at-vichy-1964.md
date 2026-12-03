@@ -250,10 +250,6 @@ people:
       role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Hugh Southern"
-      person_id: "ibdbp-hughsouthern"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -312,6 +308,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Assistant to Boris Aronson"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Production Assistant to Jean Rosenthal"
+      name: "Anne Sullivan"
+      person_id: "ibdbp-annesullivan"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -478,7 +480,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Hugh Southern |
 | Director | Harold Clurman |
 | director | Harold Clurman |
 
@@ -508,8 +509,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Patricia Fay |
+| Assistant to Boris Aronson | Lisa Jalowetz |
 | General Manager | Stanley Gilkey |
 | Press Representative | Barry Hyams |
+| Production Assistant to Jean Rosenthal | Anne Sullivan |
 | press representative | Barry Hyams |
 
 ## Orchestra

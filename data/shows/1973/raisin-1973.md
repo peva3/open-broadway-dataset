@@ -396,14 +396,6 @@ people:
       name: "Judd Woldin"
       person_id: "60647"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Al Cohn"
-      person_id: "1552"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Robert M Freedman"
-      person_id: "94468"
-    - department: "music"
       role: "Musical Director"
       name: "Howard A Roberts"
       person_id: "47344"
@@ -867,7 +859,6 @@ No guest appearances recorded.
 | Composer | Judd Woldin |
 | Conductor | Howard A Roberts |
 | Lyricist | Robert Brittan |
-| Music orchestrated by | Al Cohn, Robert M Freedman |
 | Musical Director | Howard A Roberts |
 | Orchestrator | Al Cohn, Robert M Freedman |
 | Vocal Arrangements | Howard A Roberts, Joyce Brown |

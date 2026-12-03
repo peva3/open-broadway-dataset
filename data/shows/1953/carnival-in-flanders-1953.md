@@ -436,7 +436,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Singer"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cornelia"
+      performer: "Susan Johnson"
+      person_id: "102114"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -568,6 +581,10 @@ people:
       role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Paula Stone"
@@ -587,6 +604,9 @@ people:
     - role: "Producer"
       name: "Michael Sloane"
       person_id: "pbp-michaelsloane"
+    - role: "Producer"
+      name: "Mike Sloane"
+      person_id: "ibdbp-mikesloane"
   crew:
     - role: "assistant stage manager"
       name: "Al Checco"
@@ -642,6 +662,15 @@ people:
     - role: "Press Representative"
       name: "Harvey Sabinson"
       person_id: "ibdbp-harveysabinson"
+    - role: "Assistant to Mr. Sturges"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - role: "Assistant to Miss Tamaris"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Assistant to Miss Ballard"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -693,11 +722,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -807,6 +834,7 @@ No pre-Broadway engagement recorded.
 | Singer | Mara Landi |
 | Singer | Mary Stanton |
 | Singer | Norman Weise |
+| Singer | Stokely Gray |
 | Siska | Pat Stanley |
 | Tailor | Paul Reed |
 | The Duke | John Raitt |
@@ -816,7 +844,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cornelia | Susan Johnson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -863,6 +893,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Lucinda Ballard |
 | Costume Designer | Lucinda Ballard |
+| Hair Designer | Ronald Demann |
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
 | costume designer | Lucinda Ballard |
@@ -871,7 +902,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James Van+Heusen, Johnny Burke, Michael Sloane, Paula Stone |
+| Producer | James Van+Heusen, Johnny Burke, Michael Sloane, Mike Sloane, Paula Stone |
 | producer | Paula Stone |
 | producer (in association with) | Van Heusen |
 
@@ -880,6 +911,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Al Checco |
+| Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Miss Tamaris | George Martin |
+| Assistant to Mr. Sturges | Fred Hebert |
 | General Manager | Samuel H Schwartz |
 | Orchestra Personnel Manager | Meyer Davis |
 | Press Representative | Harvey B Sabinson, Harvey Sabinson, Karl Bernstein, Karl N Bernstein, Robert Ganshaw |
@@ -934,14 +968,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

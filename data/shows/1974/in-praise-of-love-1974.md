@@ -231,12 +231,21 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Assistant to Mr. Cantor"
+      name: "Arline Mann"
+      person_id: "6613"
+    - role: "Assistant to Mr. Coe"
+      name: "Tom Greene"
+      person_id: "105417"
     - role: "General Press Representative"
       name: "C George Willard"
       person_id: "13742"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Lighting Assistant to Mr. Mielziner"
+      name: "Richard Nelson"
+      person_id: "93005"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,8 +437,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
+| Assistant to Mr. Cantor | Arline Mann |
+| Assistant to Mr. Coe | Tom Greene |
 | Company Manager | Maurice Schaded |
 | General Press Representative | Arthur Cantor Associates, C George Willard, Carl Samrock |
+| Lighting Assistant to Mr. Mielziner | Richard Nelson |
 | Press | C George Willard |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Research Assistant to Mr. Melziner | J Robin Modereger |

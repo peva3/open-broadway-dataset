@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Narrator"
+      performer: "Marc Connelly"
+      person_id: "71990"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gibbous Female, Mrs. Hippo, Bride, Wife, The Gang, Mandy, Spouse, Evangelist"
+      performer: "Patricia Bright"
+      person_id: "86933"
+      covers: null
+      start: null
+      end: null
+    - character: "Parrot, Wolf, Policeman, The Gang, Daddy, Mysterious Stranger, Congregation"
+      performer: "Douglas Clarke"
+      person_id: "25648"
+      covers: null
+      start: null
+      end: null
+    - character: "Gibbous Male, Hippo, Tourist, Groom, Professor, Dr. Clisbie, Ring Leader, Father Moth, Stork, Congregation, Restauranteur, Man, Mervyn, Old Moth, Waiter, Scholarly Lemming"
+      performer: "Joseph Dooley"
+      person_id: "59549"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Parrot, Frog, Wolfess, Nymph, Pouncetta, Mother Moth, Cigarette Girl, Congregation"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -155,11 +186,11 @@ people:
       name: "James Costigan"
       person_id: "51364"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
     - department: "music"
-      role: "Musical Director"
+      role: "Conductor"
       name: "Lehman Engel"
       person_id: "65787"
     - department: "writing"
@@ -167,7 +198,7 @@ people:
       name: "Haila Stoddard"
       person_id: "42849"
     - department: "writing"
-      role: "Book Writer"
+      role: "Adaptation by"
       name: "James Costigan"
       person_id: "51364"
     - department: "direction"
@@ -184,10 +215,6 @@ people:
       person_id: "57968"
     - department: "direction"
       role: "Musical Staging"
-      name: "John Butler"
-      person_id: "57004"
-    - department: "direction"
-      role: "Choreographer"
       name: "John Butler"
       person_id: "57004"
     - department: "design"
@@ -254,7 +281,54 @@ people:
     - role: "General Press Representative"
       name: "Richard O'Brien"
       person_id: "93015"
-  orchestra: []
+    - role: "Assistant Stage Manager"
+      name: "Douglas Clarke"
+      person_id: "25648"
+    - role: "Assistant to Bill Byers"
+      name: "Al Cohn"
+      person_id: "1552"
+    - role: "Press Assistant"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "Assistant to Miss Rosenthal"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+  orchestra:
+    - instrument: "Musician"
+      performer: "Judd Woldin"
+      person_id: "60647"
+      chair: null
+    - instrument: "Musician"
+      performer: "Al De Risi"
+      person_id: "ibdbp-alderisi"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bill Elton"
+      person_id: "ibdbp-billelton"
+      chair: null
+    - instrument: "Musician"
+      performer: "Buzz Brauner"
+      person_id: "13613"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bob Tricarico"
+      person_id: "ibdbp-bobtricarico"
+      chair: null
+    - instrument: "Musician"
+      performer: "Jim Raney"
+      person_id: "ibdbp-jimraney"
+      chair: null
+    - instrument: "Musician"
+      performer: "Maurice Mark"
+      person_id: "77192"
+      chair: null
+    - instrument: "Musician"
+      performer: "Steve Little"
+      person_id: "ibdbp-stevelittle"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -290,12 +364,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -343,6 +414,7 @@ No pre-Broadway engagement recorded.
 | Congregation; Dr. Clisbie; Father Moth; Gibbous Male; Groom; Hippo; Professor; Ring Leader; Stork; Tourist | Richard Hayes |
 | Congregation; Girl; Nymph; The Gang | Nancy Haywood |
 | Man; Mervyn; Old Moth; Restauranteur; Scholarly Lemming; Waiter | James Costigan |
+| Narrator | Marc Connelly |
 | Performer | Allyn Ann McLerie |
 | Performer | James Costigan |
 | Performer | Kaye Ballard |
@@ -354,7 +426,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gibbous Female, Mrs. Hippo, Bride, Wife, The Gang, Mandy, Spouse, Evangelist | Patricia Bright | Understudy/Swing |
+| Gibbous Male, Hippo, Tourist, Groom, Professor, Dr. Clisbie, Ring Leader, Father Moth, Stork, Congregation, Restauranteur, Man, Mervyn, Old Moth, Waiter, Scholarly Lemming | Joseph Dooley | Understudy/Swing |
+| Mrs. Parrot, Frog, Wolfess, Nymph, Pouncetta, Mother Moth, Cigarette Girl, Congregation | Nancy Haywood | Understudy/Swing |
+| Parrot, Wolf, Policeman, The Gang, Daddy, Mysterious Stranger, Congregation | Douglas Clarke | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -369,10 +446,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Don Elliott |
+| Conductor | Lehman Engel |
 | Lyricist | James Costigan |
 | Music Orchestrations | Bill Byers |
-| Music orchestrated by | Bill Byers |
-| Musical Director | Don Elliott, Lehman Engel |
+| Musical Director | Don Elliott |
+| Orchestrator | Bill Byers |
 | bookwriter/lyricist | James Costigan |
 | composer | Don Elliott |
 | dance music arranger | Judd Woldin |
@@ -383,7 +461,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | John Butler |
 | Director | John Lehne |
 | Musical Staging | John Butler |
 | choreographer | John Butler |
@@ -413,9 +490,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Douglas Clarke |
+| Assistant to Bill Byers | Al Cohn |
+| Assistant to Miss Rosenthal | Richard Burns |
 | Company Manager | Max Allentuck |
 | General Manager | Morton Gottlieb |
 | General Press Representative | Dorothy Ross, Richard O'Brien |
+| Press Assistant | Richard O'Brien |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Joseph Dooley |
 | production stage manager | Warren Crane |
@@ -423,7 +505,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Al De Risi, Bill Elton, Bob Tricarico, Buzz Brauner, Jim Raney, Judd Woldin, Maurice Mark, Steve Little |
 
 ## Other Credits
 
@@ -454,15 +538,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

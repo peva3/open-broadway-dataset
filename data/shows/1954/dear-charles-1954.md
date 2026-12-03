@@ -138,12 +138,20 @@ people:
       role: "Staging"
       name: "Edmund Baylies"
       person_id: "27278"
+    - department: "direction"
+      role: "Director"
+      name: "Edmund Baylies"
+      person_id: "27278"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -159,6 +167,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "Production Stage Manager"
       name: "Edmund Baylies"
@@ -282,6 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edmund Baylies |
 | Staging | Edmund Baylies |
 | director (staging) | Edmund Baylies |
 
@@ -290,13 +302,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers |
+| Producer | Richard Aldrich, Richard Meyers, Richard Myers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -350,3 +363,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dear-charles-2457): opening-night credits, orchestra and understudies.

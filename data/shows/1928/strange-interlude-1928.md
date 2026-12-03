@@ -113,6 +113,10 @@ people:
       role: "Director"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "design"
+      role: "Settings by"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Guild"
@@ -275,7 +279,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Settings by | Jo Mielziner |
 
 ## Producing and Management
 

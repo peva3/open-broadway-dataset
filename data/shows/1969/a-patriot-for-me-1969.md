@@ -689,6 +689,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Wittop"
+      name: "Joseph E Miller"
+      person_id: "59563"
   orchestra:
     - instrument: "violin"
       performer: "Eric Lewis"
@@ -998,6 +1001,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | John Handy |
+| Assistant to Mr. Wittop | Joseph E Miller |
 | Company Manager | Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

@@ -78,7 +78,7 @@ people:
       name: "David Gooding"
       person_id: "21782"
     - department: "music"
-      role: "Incidental music by"
+      role: "Composer"
       name: "David Gooding"
       person_id: "21782"
     - department: "writing"
@@ -161,6 +161,10 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Alan Steib"
+      person_id: "ibdbp-alansteib"
   producers:
     - role: "producer"
       name: "Ann Shanks"
@@ -183,10 +187,10 @@ people:
     - role: "Co - Producer"
       name: "Kenneth Feld"
       person_id: "pbp-kennethfeld"
-    - role: "Producer"
+    - role: "Co-Producer"
       name: "Bob Shanks"
       person_id: "12145"
-    - role: "Producer"
+    - role: "Co-Producer"
       name: "Kenneth Feld"
       person_id: "pbp-kennethfeld"
   crew:
@@ -235,6 +239,9 @@ people:
     - role: "Assistant to the General Managers"
       name: "Beth Riedmann"
       person_id: "10337"
+    - role: "Associate Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,8 +385,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Gooding |
 | Incidental Music | David Gooding |
-| Incidental music by | David Gooding |
 | composer (incidental music) | David Gooding |
 
 ## Direction and Choreography
@@ -394,6 +401,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Design by | Alan Steib |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Thomas R Skelton |
@@ -414,7 +422,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Bob Shanks, Kenneth Feld |
-| Producer | Ann Shanks, Bob Shanks, Kenneth Feld, Ronald S Lee, The John F. Kennedy Center for the Performing Arts |
+| Co-Producer | Bob Shanks, Kenneth Feld |
+| Producer | Ann Shanks, Ronald S Lee, The John F. Kennedy Center for the Performing Arts |
 | producer | Ann Shanks |
 | producer (co-producer) | Bob Shanks |
 
@@ -424,6 +433,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Norman Weiner |
 | Assistant to the General Managers | Beth Riedmann |
+| Associate Press Representative | Leo Stern |
 | General Manager | Alan C Wasser, Alan Wasser, Douglas C Baker |
 | General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |

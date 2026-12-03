@@ -599,10 +599,34 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
     - department: "writing"
       role: "bookwriter"
       name: "\"i\" John Mcgowan"
       person_id: "58119"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John McGowan"
+      person_id: "pbp-johnmcgowan"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "choreographer"
       name: "Bobby Connolly"
@@ -633,6 +657,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
   producers:
@@ -834,6 +866,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ray Henderson |
+| Lyricist | BG DeSylva, Lew Brown |
 | Musical Director | Al Goodman |
 | lyricist | B G DeSylva |
 | musical director | Al Goodman |
@@ -851,7 +885,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire |
+| Costume Designer | Charles LeMaire |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -911,3 +947,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flying High (musical)](https://en.wikipedia.org/wiki/Flying_High_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flying-high-11065): opening-night credits, orchestra and understudies.

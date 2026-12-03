@@ -135,6 +135,10 @@ people:
       role: "Staging"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Director"
+      name: "José Quintero"
+      person_id: "60421"
     - department: "design"
       role: "costume designer"
       name: "Keith Cuerden"
@@ -319,6 +323,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | José Quintero |
 | Staging | José Quintero |
 | director (staging) | José Quintero |
 

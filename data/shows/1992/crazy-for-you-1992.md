@@ -794,7 +794,7 @@ people:
       name: "Peter Howard"
       person_id: "89231"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William D Brohn"
       person_id: "110457"
     - department: "music"
@@ -849,6 +849,10 @@ people:
       role: "Fight Director"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Chris Peterson"
+      person_id: "17758"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -990,21 +994,49 @@ people:
       name: "Angela Gari"
       person_id: "4952"
     - department: "design"
-      role: "Make-Up Consultant"
-      name: "Randy Mercer"
-      person_id: "91382"
-    - department: "design"
       role: "Additional Hair Styles and Principal Wigs by"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Dave Peterson"
       person_id: "21434"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Scenic Design by"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Maureen Going"
+      person_id: "pbp-maureengoing"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Robert Jared"
       person_id: "94302"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Randy Mercer"
+      person_id: "91382"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -1151,18 +1183,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Sean Free"
       person_id: "99131"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Stage Manager"
       name: "John Bonanni"
       person_id: "56926"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Associate"
+      name: "Diana L Fairbanks"
+      person_id: "23290"
   orchestra:
     - instrument: "concert master"
       performer: "Suzanne Ornstein"
@@ -3061,9 +3090,9 @@ No guest appearances recorded.
 | Incidental Music Arrangements | Peter Howard |
 | Incidental music arranged by | Peter Howard |
 | Lyricist | Ira Gershwin |
-| Music orchestrated by | William D Brohn |
 | Musical Director | Paul Gemignani |
 | Orchestrations | William David Brohn |
+| Orchestrator | William D Brohn |
 | assistant conductor | Pam Drews Phillips |
 | composer | George Gershwin |
 | dance music arranger | Peter Howard |
@@ -3076,6 +3105,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Chris Peterson |
 | Assistant Choreographer | Chris Peterson |
 | Associate Director | Steven Zweigbaum |
 | Choreographer | Susan Stroman |
@@ -3093,11 +3123,17 @@ No guest appearances recorded.
 | Additional Hair Styles and Principal Wigs | Paul Huntley |
 | Additional Hair Styles and Principal Wigs by | Paul Huntley |
 | Assistant Costume Design | Carl Curnutte III, Nancy Palmatier, Thom Heyer |
-| Assistant Lighting Design | Bob Jared, Robert Jared, Vivien Leone |
-| Assistant Scenic Design | Atkin Pace, Dave Peterson, David Peterson, Maureen Going |
+| Assistant Costume Design by | Nancy Palmatier |
+| Assistant Lighting Design | Bob Jared, Vivien Leone |
+| Assistant Lighting Design by | Robert Jared, Vivien Leone |
+| Assistant Scenic Design | Atkin Pace, David Peterson, Maureen Going |
+| Assistant Scenic Design by | Atkin Pace, Dave Peterson, Maureen Going |
 | Assistant Sound Design | Scott Sanders |
+| Assistant Sound Design by | Scott Sanders |
 | Associate Costume Design | Scott Traugott |
+| Associate Costume Design by | Scott Traugott |
 | Associate Lighting Design | Michael Lincoln |
+| Associate Lighting Design by | Michael Lincoln |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Angela Gari |
@@ -3144,9 +3180,10 @@ No guest appearances recorded.
 | Company Manager | Abbie M Strassler, David Auster, Frank Lott, Richard Biederman, Susan Bristow |
 | Dance Captain | Chris Peterson, Scott Taylor |
 | Fight Captain | Ray Roderick |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Press Representative | Bill Evans &amp; Associates |
 | Press Representative | Erin Dunn, Jim Randolph, Susan L Schulman |
+| Production Associate | Diana L Fairbanks |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | John J Bonanni, Steven Zweigbaum |
 | Stage Manager | Brian Meister, John Bonanni, John J Bonanni, Mindy Farbrother |

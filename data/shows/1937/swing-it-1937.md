@@ -547,6 +547,12 @@ people:
     - role: "assistant to mr. calduel"
       name: "Paul Heinberger"
       person_id: "87684"
+    - role: "Assistant to Mr. Calduel"
+      name: "Harry Ferguson"
+      person_id: "ibdbp-harryferguson"
+    - role: "Assistant to Mr. Calduel"
+      name: "Paul Heinberger"
+      person_id: "87684"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -746,6 +752,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Calduel | Harry Ferguson, Paul Heinberger |
 | assistant to mr. calduel | Paul Heinberger |
 
 ## Orchestra

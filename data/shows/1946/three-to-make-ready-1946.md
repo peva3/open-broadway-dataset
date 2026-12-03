@@ -391,12 +391,32 @@ people:
       role: "Vocal Arrangements"
       name: "Joe Moon"
       person_id: "56433"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Bennett"
+      person_id: "96925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joe Moon"
+      person_id: "56433"
+    - department: "music"
+      role: "Composer"
+      name: "Morgan Lewis"
+      person_id: "81801"
     - department: "writing"
       role: "Sketches"
       name: "Nancy Hamilton"
       person_id: "83492"
     - department: "writing"
       role: "Direction of Sketches"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "writing"
+      role: "Sketches Directed by"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "direction"
@@ -415,6 +435,10 @@ people:
       role: "Musical Staging"
       name: "Robert Sidney"
       person_id: "99439"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Tom Bryson"
+      person_id: "105316"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -425,6 +449,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Audré"
       person_id: "pbp-audre"
   producers:
@@ -624,11 +656,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Morgan Lewis |
 | Conductor | Ray Kavanaugh |
 | Music Arrangements | Joe Moon |
 | Musical Director | Ray Kavanaugh |
-| Orchestrator | Charles L Cooke, Elliott Jacoby, Hans Spialek, Robert Russell Bennett, Ted Royal, Walter Paul |
+| Orchestrator | Charles L Cooke, Elliott Jacoby, Hans Spialek, Robert Russell Bennett, Russell Bennett, Ted Royal, Walter Paul |
 | Vocal Arrangements | Joe Moon |
+| Vocal arrangements by | Joe Moon |
 | lyricist | Nancy Hamilton |
 | musical director | Ray Kavanaugh |
 | orchestrator | Hans Spialek |
@@ -638,6 +672,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tom Bryson |
 | Musical Staging | Robert Sidney |
 | Staging | John Murray Anderson |
 | assistant to the director | Tom Bryson |
@@ -648,7 +683,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -716,3 +753,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three to Make Ready](https://en.wikipedia.org/wiki/Three_to_Make_Ready) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/three-to-make-ready-1777): opening-night credits, orchestra and understudies.

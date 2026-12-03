@@ -310,6 +310,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servant"
+      performer: "Robert Hendersen"
+      person_id: "94238"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Rhoda Butler"
@@ -362,6 +369,12 @@ people:
     - character: "1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don"
       performer: "Jeff Keller"
       person_id: "54188"
+      covers: null
+      start: null
+      end: null
+    - character: "Maximilian"
+      performer: "Robert Hendersen"
+      person_id: "94238"
       covers: null
       start: null
       end: null
@@ -612,9 +625,15 @@ people:
     - role: "Stage Manager"
       name: "Errol Selsby"
       person_id: "31680"
+    - role: "Assistant to Franne and Eugene Lee"
+      name: "Carrie Laurie Rosten"
+      person_id: "15120"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Tharon Musser"
+      name: "Richard Winkler"
+      person_id: "93268"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1077,6 +1096,7 @@ No pre-Broadway engagement recorded.
 | Old Lady | June Gable |
 | Paquette | Deborah St Darr |
 | Performer | Rhoda Butler |
+| Servant | Robert Hendersen |
 | Servant | Robert Henderson |
 | Voltaire | Lewis J Stadlen |
 | Westphalian Soldier | Chip Garnett |
@@ -1094,6 +1114,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cow | Chip Garnett | Understudy/Swing |
 | Cunegonde | Kathryn Ritter | Understudy/Swing |
 | Dr. Pangloss; Governor; Host; Sage; Voltaire | Sam Freed | Understudy/Swing |
+| Maximilian | Robert Hendersen | Understudy/Swing |
 | Maximilian | Robert Henderson | Understudy/Swing |
 | Old Lady | Renee Semes | Understudy/Swing |
 | Paquette | Lynne Gannaway | Understudy/Swing |
@@ -1173,6 +1194,8 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | Terry Grossman |
 | Assistant Stage Manager | Carlos Gorbea |
+| Assistant to Franne and Eugene Lee | Carrie Laurie Rosten |
+| Assistant to Tharon Musser | Richard Winkler |
 | Company Manager | Howard Haines |
 | Dance Captain | Carlos Gorbea |
 | General Manager | Howard Haines |

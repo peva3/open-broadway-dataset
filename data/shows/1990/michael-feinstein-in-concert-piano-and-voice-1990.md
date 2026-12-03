@@ -129,9 +129,6 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra:
     - instrument: "guitar"
       performer: "Bruce Uchitel"
@@ -313,7 +310,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | General Manager | David, Strong, Warner, Inc. |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Sam Ellis |

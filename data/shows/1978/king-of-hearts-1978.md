@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Claude (Le Coiffeur)"
+      performer: "Gordon J. Weiss"
+      person_id: "ibdbp-gordonjweiss"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Lieutenant McNeill"
       performer: "Richard Christopher"
@@ -406,7 +413,7 @@ people:
       name: "Peter Link"
       person_id: "89299"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Brohn"
       person_id: "11056"
     - department: "writing"
@@ -614,9 +621,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Wilbur"
+      name: "Howard Mammano"
+      person_id: "47478"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -771,6 +778,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Claude | Gordon Joseph Weiss |
+| Claude (Le Coiffeur) | Gordon J. Weiss |
 | Dahlia | Isabelle Farrell |
 | Demosthenes | Gary Morgan |
 | DuBac | Michael McCarty |
@@ -842,8 +850,8 @@ No guest appearances recorded.
 | Composer | Peter Link |
 | Lyricist | Jacob Brackman |
 | Music Orchestrations | William David Brohn |
-| Music orchestrated by | Bill Brohn |
 | Musical Director | Karen Gustafson |
+| Orchestrator | Bill Brohn |
 | composer | Peter Link |
 | conductor | Robert Billings |
 | dance music arranger | Dorothea Freitag |
@@ -898,7 +906,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to Wilbur | Howard Mammano |
 | Associate General Manager | Gary Gunas |
 | Casting | Peter Cereghetti |
 | Company Manager | Bob Skerry |

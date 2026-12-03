@@ -261,6 +261,9 @@ people:
     - role: "Stage Manager"
       name: "George Rondo"
       person_id: "39327"
+    - role: "Assistant to Miss Musser"
+      name: "Spencer Mosse"
+      person_id: "100687"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -534,6 +537,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash, Matthew Serino |
+| Assistant to Miss Musser | Spencer Mosse |
 | Casting | Linda Otto |
 | Company Manager | James Turner |
 | General Manager | C Edwin Knill |

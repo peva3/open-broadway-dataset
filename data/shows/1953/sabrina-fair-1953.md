@@ -230,6 +230,12 @@ people:
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -385,11 +391,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Michael Steele |
+| Assistant to Mr. Oenslager | Klaus Holm |
 | Associate Press Representative | Walter Alford |
 | Business Manager | Victor Samrock |
 | Company Manager | Ben Rosenberg |
 | Press Assistant | Pat Butler |
 | Press Representative | William Fields |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | David Gray Jr. |
 | assistant stage manager | Michael Steele |

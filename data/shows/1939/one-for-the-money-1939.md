@@ -300,12 +300,32 @@ people:
       role: "Vocal Arrangements"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "music"
+      role: "Composer"
+      name: "Morgan Lewis"
+      person_id: "81801"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
     - department: "writing"
       role: "Sketches"
       name: "Nancy Hamilton"
       person_id: "83492"
     - department: "writing"
       role: "Sketches Staged"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Nancy Hamilton"
+      person_id: "83492"
+    - department: "writing"
+      role: "Sketches Staged by"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "direction"
@@ -324,6 +344,10 @@ people:
       role: "Musical Staging"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Technical Director"
+      name: "William H Roberts"
+      person_id: "110771"
     - department: "design"
       role: "lighting designer"
       name: "John Murray Anderson"
@@ -344,6 +368,18 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Murray Anderson"
+      person_id: "58216"
   producers:
     - role: "producer"
       name: "Gertrude Macy"
@@ -507,9 +543,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Morgan Lewis |
 | Conductor | Ray Kavanaugh |
+| Lyricist | Nancy Hamilton |
 | Music Arrangements | Hans Spialek |
 | Vocal Arrangements | Hugh Martin |
+| Vocal arrangements by | Hugh Martin |
 | conductor | Ray Kavanaugh |
 | lyricist | Nancy Hamilton |
 | music arranger | Hans Spialek |
@@ -521,6 +560,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | John Murray Anderson |
 | Musical Staging | Robert Alton |
+| Technical Director | William H Roberts |
 | choreographer (musical staging) | Robert Alton |
 | technical director | William H Roberts |
 
@@ -529,8 +569,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | John Murray Anderson |
+| Lighting Designer | John Murray Anderson |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | costume designer | Raoul Pène+Du+Bois |
 | lighting designer | John Murray Anderson |
 
@@ -598,3 +641,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-for-the-money-12425): opening-night credits, orchestra and understudies.

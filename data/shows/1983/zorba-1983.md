@@ -461,7 +461,7 @@ people:
       name: "John Kander"
       person_id: "57857"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -580,6 +580,10 @@ people:
       role: "Make-up Designer"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -596,9 +600,6 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -684,9 +685,9 @@ people:
     - role: "Company Manager"
       name: "Robert H Wallner"
       person_id: "94194"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
+    - role: "Assistant to Miss Daniele"
+      name: "Tina Paul"
+      person_id: "105142"
   orchestra:
     - instrument: "Accordion"
       performer: "Charles Sauss"
@@ -928,9 +929,9 @@ No guest appearances recorded.
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Randolph Mauldin |
 | Musical Supervisor | Paul Gemignani |
+| Orchestrator | Don Walker |
 | assistant conductor | Antony Geralis |
 | composer | John Kander |
 | dance music arranger | Thomas Fay |
@@ -956,6 +957,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Hal George |
 | Costume Designer | Hal George |
 | Hair Design | Steve Atha |
@@ -980,7 +982,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Kenneth John Productions |
+| Producer | Barry &amp; Fran Weissler, Kenneth John Productions |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
 
@@ -991,11 +993,12 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Company Manager | Kathryn Frawley |
 | Assistant Stage Manager | James Lockhart |
+| Assistant to Miss Daniele | Tina Paul |
 | Casting | Howard Feuer, Jeremy Ritzer |
 | Company Manager | Rob Wallner, Robert H Wallner |
 | Dance Captain | Jim Litten |
 | General Manager | National Artists Management Company |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Music Contractor | John Monaco |
 | Music Preparation Supervisor | Mathilde Pincus, Victor Jaroway |
 | Production Stage Manager | Peter Lawrence |

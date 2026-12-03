@@ -578,7 +578,7 @@ people:
       name: "Don Pippin"
       person_id: "24069"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jim Tyler"
       person_id: "55579"
     - department: "music"
@@ -619,6 +619,10 @@ people:
       person_id: "99052"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Richard Balestrino"
+      person_id: "92490"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Richard Balestrino"
       person_id: "92490"
     - department: "design"
@@ -705,6 +709,18 @@ people:
       role: "Hair Designer"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Steve Saklad"
+      person_id: "101585"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
     - department: "design"
       role: "Make-up Designer"
       name: "Ted Azar"
@@ -888,16 +904,32 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
-    - role: "Casting"
-      name: "Pulvino & Howard, Ltd."
-      person_id: "ibdbp-pulvinohowardltd"
+    - role: "Assistant to Mr. Pippin"
+      name: "Nick Archer"
+      person_id: "84638"
+    - role: "Dance Captain"
+      name: "Bob Brubach"
+      person_id: "11946"
+    - role: "Production Assistant"
+      name: "Trey Hunt"
+      person_id: "106155"
+    - role: "Assistant to Mr. Laurents"
+      name: "Robert Schear"
+      person_id: "94783"
     - role: "Press Associate"
       name: "Peter Cromarty"
       person_id: "89086"
     - role: "Press Associate"
       name: "Sam Rudy"
       person_id: "98184"
-  orchestra: []
+    - role: "Personal Assistant to Ms. Aldredge"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+  orchestra:
+    - instrument: "Flute"
+      performer: "Albert David Block"
+      person_id: "ibdbp-albertdavidblock"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Jack Davison"
@@ -1954,7 +1986,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2129,9 +2160,9 @@ No guest appearances recorded.
 | Dance Music Arranged by | G Harrell |
 | Dance Music Arrangements | Gordon Lowry Harrell |
 | Lyricist | Jerry Herman |
-| Music orchestrated by | Jim Tyler |
 | Musical Director | Don Pippin, Donald Pippin |
 | Orchestrations | Jim Tyler |
+| Orchestrator | Jim Tyler |
 | Vocal Arrangements | Donald Pippin |
 | Vocal arrangements by | Don Pippin |
 | assistant conductor | Rudolph Bennett |
@@ -2144,6 +2175,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Richard Balestrino |
 | Assistant Choreographer | Richard Balestrino |
 | Choreographer | Scott Salmon |
 | Director | Arthur Laurents |
@@ -2156,8 +2188,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Steve Saklad |
+| Assistant Scenic Design by | Steve Saklad |
 | Associate Costume Design | Martin Pakledinaz |
+| Associate Costume Design by | Martin Pakledinaz |
 | Associate Lighting Design | Dawn Chiang |
+| Associate Lighting Design by | Dawn Chiang |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
@@ -2197,14 +2232,18 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Company Manager | Allan Williams |
 | Assistant Stage Manager | David Caine, Jay Adler |
-| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
+| Assistant to Mr. Laurents | Robert Schear |
+| Assistant to Mr. Pippin | Nick Archer |
+| Casting | Pulvino &amp; Howard, Ltd. |
 | Company Manager | Nina Skriloff |
-| Dance Captain | Dennis Callahan, Robert Brubach |
+| Dance Captain | Bob Brubach, Dennis Callahan, Robert Brubach |
 | General Manager | Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Peter Cromarty, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
 | Music Preparation | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
 | Musical Coordinator | John Monaco |
+| Personal Assistant to Ms. Aldredge | Suzy Benzinger |
 | Press Associate | Peter Cromarty, Sam Rudy |
+| Production Assistant | Trey Hunt |
 | Production Photographer | Martha Swope |
 | Production Stage Manager | Fritz Holt |
 | Stage Manager | James Pentecost, Robert Schear |
@@ -2224,7 +2263,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Flute | Albert David Block |
 
 ## Other Credits
 
@@ -2305,7 +2346,6 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

@@ -182,16 +182,28 @@ people:
       role: "Incidental Music"
       name: "Alexander Steinert"
       person_id: "2707"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Alexander Steinert"
+      person_id: "2707"
     - department: "writing"
       role: "Writer"
       name: "Ouida Bergère"
       person_id: "86390"
+    - department: "writing"
+      role: "Writer"
+      name: "Ouida Rathbone"
+      person_id: "ibdbp-ouidarathbone"
     - department: "direction"
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "direction"
       role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Director"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
@@ -208,6 +220,18 @@ people:
       person_id: "101745"
     - department: "design"
       role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -356,12 +380,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Alexander Steinert |
+| Incidental music by | Alexander Steinert |
 | composer (incidental music) | Alexander Steinert |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
@@ -370,8 +396,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
@@ -431,3 +460,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sherlock Holmes (play)](https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sherlock-holmes-2382): opening-night credits, orchestra and understudies.

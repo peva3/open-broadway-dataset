@@ -213,6 +213,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Robert Sloane"
+      performer: "Mark Lenard"
+      person_id: "74705"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -326,6 +332,15 @@ people:
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Donald Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "Assistant to Donald Oenslager"
+      name: "Richard Casler"
+      person_id: "92584"
+    - role: "Assistant to Miss Roth"
+      name: "Albert Wolsky"
+      person_id: "2293"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -470,6 +485,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | David Strong | Tom Hammond | Understudy/Swing |
 | Dennis Corcoran | Richard McMurray | Understudy/Swing |
 | Judge | Douglas McLean | Understudy/Swing |
+| Robert Sloane | Mark Lenard | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -516,6 +532,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Donald Oenslager | Klaus Holm, Richard Casler |
+| Assistant to Miss Roth | Albert Wolsky |
 | Casting | Terry Fay |
 | Company Manager | John Larson |
 | General Manager | Victor Samrock |

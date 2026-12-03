@@ -747,6 +747,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
   orchestra:
     - instrument: "Musician"
       performer: "Robert Van Hooton"
@@ -1103,6 +1106,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Kenneth Porter |
+| Assistant to Mr. Merrick | Helen Nickerson |
 | Casting | Mitchell Erickson |
 | Company Manager | Richard Highley |
 | Dance Captain | Patricia Cope |

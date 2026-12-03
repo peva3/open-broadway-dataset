@@ -140,6 +140,10 @@ people:
       role: "Writer"
       name: "A B Sheffrin"
       person_id: "122"
+    - department: "writing"
+      role: "Writer"
+      name: "A. B. Shiffrin"
+      person_id: "ibdbp-abshiffrin"
     - department: "direction"
       role: "director (staging)"
       name: "Eugene S Bryden"
@@ -148,12 +152,20 @@ people:
       role: "Staging"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene S Bryden"
+      person_id: "32433"
     - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
     - department: "design"
       role: "Scenic Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -166,7 +178,19 @@ people:
     - role: "Producer"
       name: "Martin Goodman"
       person_id: "75260"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Robert E. Levee"
+      person_id: "ibdbp-robertelevee"
+    - role: "Stage Manager"
+      name: "Robert Champlain"
+      person_id: "93868"
+    - role: "Press Representative"
+      name: "Leo Freedman"
+      person_id: "66072"
+    - role: "Press Representative"
+      name: "June Greenwall"
+      person_id: "61430"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -210,7 +234,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -289,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene S Bryden |
 | Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
@@ -297,6 +321,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
@@ -308,7 +333,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Robert E. Levee |
+| Press Representative | June Greenwall, Leo Freedman |
+| Stage Manager | Robert Champlain |
 
 ## Orchestra
 
@@ -339,7 +368,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -351,3 +379,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-on-leave-1314): opening-night credits, orchestra and understudies.

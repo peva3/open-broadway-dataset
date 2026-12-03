@@ -240,7 +240,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Edmund Gloucester's Bastard Son"
+    - character: "Edmund (Gloucester's Bastard Son)"
       performer: "Joseph Wiseman"
       person_id: "60114"
       billing: null
@@ -444,7 +444,7 @@ No pre-Broadway engagement recorded.
 | Earl of Kent | Martin Gabel |
 | Edgar | Wesley Addy |
 | Edmund | Joseph Weiseman |
-| Edmund Gloucester's Bastard Son | Joseph Wiseman |
+| Edmund (Gloucester's Bastard Son) | Joseph Wiseman |
 | Ensemble | Ted Baden |
 | Ensemble | Earl F Simmons |
 | Ensemble | Earl Simmons |

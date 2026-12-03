@@ -540,7 +540,7 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Mort Lindsey"
       person_id: "81902"
     - department: "writing"
@@ -572,7 +572,7 @@ people:
       name: "Wallace Seibert"
       person_id: "108849"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Wally Seibert"
       person_id: "108882"
     - department: "design"
@@ -918,8 +918,8 @@ No guest appearances recorded.
 | Composer | Walter Marks |
 | Lyricist | Walter Marks |
 | Music Orchestrations | Mort Lindsey |
-| Music orchestrated by | Mort Lindsey |
 | Musical Director | Lehman Engel |
+| Orchestrator | Mort Lindsey |
 | Vocal Arrangements | Lehman Engel |
 | Vocal arrangements by | Lehman Engel |
 | composer | Walter Marks |
@@ -931,7 +931,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Wallace Seibert, Wally Seibert |
+| Assistant Choreographed by | Wally Seibert |
+| Assistant Choreographer | Wallace Seibert |
 | Director | Lawrence Kasha |
 | assistant choreographer | Wally Seibert |
 | choreographer | Peter Gennaro |

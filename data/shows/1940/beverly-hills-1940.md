@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman"
+      performer: "Fred DeCordova"
+      person_id: "36376"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -167,6 +174,10 @@ people:
       role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Laurence Schwab"
@@ -177,6 +188,9 @@ people:
     - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
+    - role: "Producer"
+      name: "Otto L Preminger"
+      person_id: "86361"
   crew: []
   orchestra: []
   replacements: []
@@ -276,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Burnside | Effie Afton |
 | Pedro | Frank Chew |
 | Policeman | Fred De Cordova |
+| Policeman | Fred DeCordova |
 | Policeman | Frederick De Cordova |
 | Ted Farlow | William Talman |
 
@@ -309,13 +324,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Laurence Schwab, Otto Preminger |
+| Producer | Laurence Schwab, Otto L Preminger, Otto Preminger |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -363,3 +379,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beverly-hills-1031): opening-night credits, orchestra and understudies.

@@ -148,10 +148,6 @@ people:
       role: "Associate Director"
       name: "David M Pardoll"
       person_id: "22017"
-    - department: "direction"
-      role: "Associate Director"
-      name: "David Pardoll"
-      person_id: "22121"
     - department: "design"
       role: "costume designer"
       name: "J Michael Travis"
@@ -343,7 +339,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | David M Pardoll, David Pardoll |
+| Associate Director | David M Pardoll |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 

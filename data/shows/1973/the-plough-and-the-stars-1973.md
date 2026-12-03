@@ -465,6 +465,12 @@ people:
     - role: "Production Manager"
       name: "Bruce Hoover"
       person_id: "13186"
+    - role: "Assistant to Mr. Schmidt"
+      name: "Paul Zalon"
+      person_id: "88106"
+    - role: "Assistant to Miss Robbins"
+      name: "David James"
+      person_id: "21883"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -661,6 +667,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
+| Assistant to Miss Robbins | David James |
+| Assistant to Mr. Schmidt | Paul Zalon |
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
 | Production Assistant | Jane E Neufeld |

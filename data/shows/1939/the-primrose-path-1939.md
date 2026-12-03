@@ -145,10 +145,6 @@ people:
       name: "Helene Pons"
       person_id: "45824"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Cirker  Robbins"
-      person_id: "18277"
-    - department: "design"
       role: "Costume Designer"
       name: "Helene Pons"
       person_id: "45824"
@@ -291,7 +287,6 @@ No music credits recorded.
 | Costume Design | Helene Pons |
 | Costume Designer | Helene Pons |
 | Scenic Design | Cirker &amp; Robbins |
-| Scenic Designer | Cirker  Robbins |
 | costume designer | Helene Pons |
 | scenic designer | Cirker  Robbins |
 

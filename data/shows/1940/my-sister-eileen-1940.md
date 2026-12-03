@@ -469,6 +469,9 @@ people:
     - role: "Associate Press Representative"
       name: "Jack Charash"
       person_id: "50134"
+    - role: "Technical Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -666,6 +669,7 @@ No music credits recorded.
 | General Manager | Ben A Boyar |
 | Press Representative | Jack Charash, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | David Pardoll, Franklin Heller, Jack Charash |
+| Technical Assistant to Mr. Oenslager | Isaac Benesch |
 | advertising | Kevin Gray |
 | assistant stage manager | Kurt Steinbart |
 | associate press representative | Jack Charash |

@@ -400,7 +400,7 @@ people:
       name: "Charles Strouse"
       person_id: "17016"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -596,12 +596,15 @@ people:
     - role: "Company Manager"
       name: "Mitzi Harder"
       person_id: "81233"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - role: "Associate to the General Manager"
       name: "Nancy Simmons"
       person_id: "83590"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Skating coached and staged by"
+      name: "Blair Hammond"
+      person_id: "11697"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -764,8 +767,8 @@ No guest appearances recorded.
 | Dance Music | Glen Kelly |
 | Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Peter Howard |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Les Scott |
 | bookwriter/lyricist | Alan Jay Lerner |
 | composer | Charles Strouse |
@@ -816,7 +819,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dianne Trulock |
 | Associate to the General Manager | Nancy Simmons |
 | Company Manager | Mitzi C Harder, Mitzi Harder |
@@ -827,8 +830,9 @@ No guest appearances recorded.
 | Production Stage Manager | Alan Hall |
 | Production Supervisor | Stone Widney |
 | Skating Coached and Staged | Blair Hammond |
+| Skating coached and staged by | Blair Hammond |
 | Stage Manager | Steven Adler |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
 | associate to the general manager | Nancy Simmons |

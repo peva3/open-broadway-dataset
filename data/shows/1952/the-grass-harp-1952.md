@@ -176,10 +176,6 @@ people:
       role: "Incidental Music"
       name: "Virgil Thomson"
       person_id: "107771"
-    - department: "music"
-      role: "Incidental music by"
-      name: "Virgil Thomson"
-      person_id: "107771"
     - department: "writing"
       role: "playwright"
       name: "Truman Capote"
@@ -200,10 +196,6 @@ people:
       role: "Director"
       name: "Robert Lewis"
       person_id: "94419"
-    - department: "direction"
-      role: "Assistant to the Director"
-      name: "Andrew Lyndon"
-      person_id: "4752"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -240,9 +232,6 @@ people:
     - role: "Producer"
       name: "Saint Subber"
       person_id: "ibdbp-saintsubber"
-    - role: "Assistant to the Producer"
-      name: "Ellen Newald"
-      person_id: "29984"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,7 +275,39 @@ people:
     - role: "Production Stage Manager"
       name: "BD Kranz"
       person_id: "7987"
-  orchestra: []
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Assistant to Robert Lewis"
+      name: "Andrew Lyndon"
+      person_id: "4752"
+    - role: "Assistant to Saint-Subber"
+      name: "Ellen Newald"
+      person_id: "29984"
+    - role: "Assistant to Cecil Beaton"
+      name: "Stephen Tichacek"
+      person_id: "101417"
+  orchestra:
+    - instrument: "Flute"
+      performer: "Claude Monteux"
+      person_id: "18799"
+      chair: null
+    - instrument: "Harp"
+      performer: "Marga Hanson"
+      person_id: "ibdbp-margahanson"
+      chair: null
+    - instrument: "Violin"
+      performer: "Arthur Grossman"
+      person_id: "ibdbp-arthurgrossman"
+      chair: null
+    - instrument: "Viola"
+      performer: "Bernard Zaslav"
+      person_id: "ibdbp-bernardzaslav"
+      chair: null
+    - instrument: "Cello"
+      performer: "Francesco Tulli"
+      person_id: "ibdbp-francescotulli"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -327,7 +348,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -417,7 +437,6 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Claude Monteux |
 | Incidental Music | Virgil Thomson |
-| Incidental music by | Virgil Thomson |
 | composer (incidental music) | Virgil Thomson |
 | conductor | Claude Monteux |
 
@@ -425,7 +444,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | Andrew Lyndon |
 | Director | Robert Lewis |
 | assistant to the director | Andrew Lyndon |
 | director | Robert Lewis |
@@ -444,7 +462,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Producer | Ellen Newald |
 | Producer | Arnold Saint Subber, Saint Subber |
 | assistant to the producer | Ellen Newald |
 | producer | Subber |
@@ -455,8 +472,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jules Racine |
-| Assistant to Cecil Beaton | Edith Lutyens |
+| Assistant to Cecil Beaton | Edith Lutyens, Stephen Tichacek |
+| Assistant to Robert Lewis | Andrew Lyndon |
+| Assistant to Saint-Subber | Ellen Newald |
 | General Manager | Warren P. Munsell, Jr. |
+| Music Contractor | Morris Stonzek |
 | Press Associate | Madelin Blitzstein |
 | Press Representative | Dorothy Ross, George Ross |
 | Production Stage Manager | BD Kranz, Ben Kranz |
@@ -469,7 +489,13 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Cello | Francesco Tulli |
+| Flute | Claude Monteux |
+| Harp | Marga Hanson |
+| Viola | Bernard Zaslav |
+| Violin | Arthur Grossman |
 
 ## Other Credits
 
@@ -500,7 +526,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

@@ -184,6 +184,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Waiter"
+      performer: "Stephen C. Cheng"
+      person_id: "ibdbp-stephenccheng"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lee Wong"
+      performer: "Richard Kuen Loo"
+      person_id: "ibdbp-richardkuenloo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -194,6 +208,10 @@ people:
       person_id: "9606"
     - department: "music"
       role: "Incidental Music"
+      name: "Bernard Green"
+      person_id: "9606"
+    - department: "music"
+      role: "Incidental music by"
       name: "Bernard Green"
       person_id: "9606"
     - department: "writing"
@@ -226,6 +244,14 @@ people:
       person_id: "96433"
     - department: "design"
       role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
       name: "Ruth Morley"
       person_id: "97332"
   producers:
@@ -266,6 +292,12 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Stage Manager"
+      name: "Bert Gruver"
+      person_id: "9865"
+    - role: "Master Electrician"
+      name: "Thomas Fitzgerald"
+      person_id: "pbp-thomasfitzgerald"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,6 +428,7 @@ No pre-Broadway engagement recorded.
 | Harry Powell | Roland Winters |
 | Joe Bendix | Peter Gumeny |
 | Lee Wong | Richard Loo |
+| Lee Wong | Richard Kuen Loo |
 | McCarthy | Dan Frazer |
 | Michael Haney | Ray Walston |
 | Orlov | Larry Storch |
@@ -407,6 +440,7 @@ No pre-Broadway engagement recorded.
 | Secretary; Third Tenant | Joan Morgan |
 | Unnamed role | Larry Blyden |
 | Waiter | Stephen Cheng |
+| Waiter | Stephen C. Cheng |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -427,6 +461,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bernard Green |
+| Incidental music by | Bernard Green |
 | composer (incidental music) | Bernard Green |
 
 ## Direction and Choreography
@@ -441,7 +476,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Ruth Morley |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -458,9 +495,10 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Maurice Winters |
 | General Manager | Herman Bernstein |
+| Master Electrician | Thomas Fitzgerald |
 | Press Representative | Abner D Klipstein |
 | Production Stage Manager | David Gray Jr. |
-| Stage Manager | Elbert Gruver, Peter Gumeny, Robert Burr |
+| Stage Manager | Bert Gruver, Elbert Gruver, Peter Gumeny, Robert Burr |
 | press representative | Abner D Klipstein |
 | production stage manager | David Gray Jr. |
 | stage manager | Bert Gruver |
@@ -513,5 +551,6 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/who-was-that-lady-i-saw-you-with-2679): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

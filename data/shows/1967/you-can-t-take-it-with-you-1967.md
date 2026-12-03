@@ -552,6 +552,9 @@ people:
     - role: "General Manager"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Assistant General Manager"
+      name: "Marilyn S Miller"
+      person_id: "73876"
     - role: "Production Stage Manager"
       name: "Robert Moss"
       person_id: "94574"
@@ -567,6 +570,21 @@ people:
     - role: "Press Representative"
       name: "Anne Woll"
       person_id: "5946"
+    - role: "Assistant to Mr. Rabb"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - role: "Dance Coach"
+      name: "Thomas Pazik"
+      person_id: "pbp-thomaspazik"
+    - role: "Assistant to Mr. Tilton"
+      name: "Paula Salamone"
+      person_id: "88175"
+    - role: "Assistant to Miss Potts"
+      name: "Victor Leverett"
+      person_id: "ibdbp-victorleverett"
+    - role: "Assistant to Miss Potts"
+      name: "Ritchie Spencer"
+      person_id: "93558"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -909,6 +927,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant General Manager | Marilyn S Miller |
+| Assistant to Miss Potts | Ritchie Spencer, Victor Leverett |
+| Assistant to Mr. Rabb | Jack O'Brien |
+| Assistant to Mr. Tilton | Paula Salamone |
+| Dance Coach | Thomas Pazik |
 | General Manager | Norman Kean |
 | Press Representative | Anne Woll, Reginald Denenholz |
 | Production Stage Manager | Robert Moss |

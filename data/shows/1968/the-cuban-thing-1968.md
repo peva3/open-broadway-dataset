@@ -272,9 +272,6 @@ people:
     - role: "Associate Producer"
       name: "Samuel Bronstein"
       person_id: "98308"
-    - role: "Producer"
-      name: "Ivor David Balding & Associates, Ltd."
-      person_id: "ibdbp-ivordavidbaldingassociatesltd"
   crew:
     - role: "press representative"
       name: "Michael Alpert"
@@ -449,7 +446,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Bronstein |
-| Producer | Ivor David Balding & Associates, Ltd., Ivor David Balding &amp; Associates, Ltd. |
+| Producer | Ivor David Balding &amp; Associates, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

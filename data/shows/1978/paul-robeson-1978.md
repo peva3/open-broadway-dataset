@@ -193,6 +193,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Assistant to Mr. Reilly"
+      name: "Timothy Helgeson"
+      person_id: "105063"
+    - role: "Production Coordinator"
+      name: "Ed Gazich"
+      person_id: "26565"
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
@@ -373,11 +379,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Weiner Associates |
+| Assistant to Mr. Reilly | Timothy Helgeson |
 | Company Manager | L Liberatore |
 | General Manager | Leonard A Mulhern |
 | General Press Representative | Seymour Krawitz |
 | Press | Louise Weiner Ment |
 | Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
+| Production Coordinator | Ed Gazich |
 | Production Stage Manager | Phil Stein |
 | Stage Manager | Louis Mascolo |
 | advertising | Lawrence Weiner And Associates |

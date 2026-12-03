@@ -254,7 +254,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mary McKellaway, Tiffany Richards"
+      performer: "Patricia Bosworth"
+      person_id: "86929"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Braden"
+      person_id: "56950"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob McKellaway"
+      performer: "Joe Hanrahan"
+      person_id: "ibdbp-joehanrahan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,6 +292,10 @@ people:
       role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Helen Hayes Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "hair designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -306,6 +328,22 @@ people:
       role: "Hair Design"
       name: "Kenneth"
       person_id: "pbp-kenneth"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Kenneth (at Lilly Daché)"
+      person_id: "ibdbp-kennethatlillydache"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Collin Productions"
@@ -383,6 +421,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Assistant to Miss Aldredge"
+      name: "Margot Williamson"
+      person_id: "72899"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -438,10 +479,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -531,7 +570,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob McKellaway | Joe Hanrahan | Understudy/Swing |
+| Mary McKellaway, Tiffany Richards | Patricia Bosworth | Understudy/Swing |
+| Understudy/Swing | John Braden | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -552,6 +595,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Joseph Anthony |
+| Helen Hayes Theatre Managing Director | Louis A Lotito |
 | director | Joseph Anthony |
 
 ## Design
@@ -559,9 +603,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Kenneth |
+| Hair Designer | Kenneth (at Lilly Daché) |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
@@ -581,6 +629,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Aldredge | Margot Williamson |
 | Casting | Terry Fay |
 | Company Manager | Ben Rosenberg |
 | General Manager | Victor Samrock |
@@ -631,16 +680,16 @@ The plot focuses on wisecracking cynic Mary and infuriatingly-sensible Bob, who 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mary, Mary (play)](https://en.wikipedia.org/wiki/Mary%2C_Mary_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mary-mary-2296): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

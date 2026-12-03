@@ -283,6 +283,12 @@ people:
     - role: "Casting Consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "Assistant to Mr. Armstrong"
+      name: "Larry Reehling"
+      person_id: "64779"
+    - role: "Assistant to Mr. Willman"
+      name: "Janet O'Morrison"
+      person_id: "52922"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -478,6 +484,8 @@ No guest appearances recorded.
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | R. Tyler Gatchell, Jr. |
 | Assistant Stage Manager | Ty McConnell |
+| Assistant to Mr. Armstrong | Larry Reehling |
+| Assistant to Mr. Willman | Janet O'Morrison |
 | Casting Consultant | Michael Shurtleff |
 | General Manager | Emanuel Azenberg |
 | Press Representative | Frank Goodman, Martin Shwartz, Ruth Cage |

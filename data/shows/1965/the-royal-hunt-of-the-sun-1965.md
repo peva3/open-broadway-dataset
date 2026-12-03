@@ -426,10 +426,6 @@ people:
       role: "Incidental music by"
       name: "Marc Wilkinson"
       person_id: "72069"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Norman Grossman"
-      person_id: "85414"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Shaffer"
@@ -800,7 +796,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Norman Grossman |
 | Associate Conductor | Norman Grossman |
 | Incidental Music | Marc Wilkinson |
 | Incidental music by | Marc Wilkinson |

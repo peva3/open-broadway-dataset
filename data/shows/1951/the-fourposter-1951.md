@@ -160,6 +160,15 @@ people:
     - role: "Press Assistant"
       name: "Pat Butler"
       person_id: "86768"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
+    - role: "Assistant to Mr. Syrjala"
+      name: "Regina McKeever"
+      person_id: "ibdbp-reginamckeever"
+    - role: "Assistant to Mr. Syrjala"
+      name: "Gage Spencer"
+      person_id: "37498"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,9 +578,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Syrjala | Gage Spencer, Regina McKeever |
 | Business Manager | Victor Samrock |
 | Press Assistant | Pat Butler |
 | Press Representative | Walter Alford, William Fields |
+| Production Assistant | Malcolm Wells |
 | Stage Manager | Marjorie Winfield, William Weaver |
 | assistant to mr. syrjala | Gage Spencer |
 | business manager | Victor Samrock |

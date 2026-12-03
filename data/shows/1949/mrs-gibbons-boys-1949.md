@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "costume designer"
       name: "John Robert Lloyd"
@@ -158,6 +162,18 @@ people:
       role: "Costume Design"
       name: "John Robert Lloyd"
       person_id: "58444"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Root"
+      person_id: "58457"
   producers:
     - role: "Producer"
       name: "George Abbott"
@@ -293,6 +309,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | Staging | George Abbott |
 | director (staging) | George Abbott |
 
@@ -301,8 +318,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Robert Lloyd |
+| Costume Designer | John Robert Lloyd |
 | Lighting Design | John Root |
+| Lighting Designer | John Root |
 | Scenic Design | John Root |
+| Scenic Designer | John Root |
 | costume designer | John Robert Lloyd |
 | scenic designer | John Root |
 
@@ -358,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mrs. Gibbons' Boys](https://en.wikipedia.org/wiki/Mrs._Gibbons%27_Boys) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mrs-gibbons-boys-1834): opening-night credits, orchestra and understudies.

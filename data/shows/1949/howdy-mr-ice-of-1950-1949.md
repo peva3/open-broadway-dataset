@@ -611,14 +611,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"The Prestons\" Performer"
+    - character: "Performer \"The Prestons\""
       performer: "Mickee Preston"
       person_id: "79475"
       billing: null
       start: null
       end: null
       note: null
-    - character: "\"The Prestons\" Performer"
+    - character: "Performer \"The Prestons\""
       performer: "Paul Preston"
       person_id: "87921"
       billing: null
@@ -763,6 +763,10 @@ people:
       name: "Catherine Littlefield"
       person_id: "15412"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
+    - department: "direction"
       role: "Publicity Director"
       name: "S. J. Brody"
       person_id: "pbp-sjbrody"
@@ -833,7 +837,7 @@ people:
       person_id: "13582"
     - role: "Company Manager"
       name: "John Berger"
-      person_id: "pbp-johnberger"
+      person_id: "ibdbp-johnberger"
     - role: "Press Representative"
       name: "S. J. Brody"
       person_id: "pbp-sjbrody"
@@ -1047,8 +1051,6 @@ No pre-Broadway engagement recorded.
 | "Big City" Boy | William Wallenborn |
 | "Big City" Girl | Ann Boykin |
 | "Hearts Aglow" Cupid | Grace Bleckman |
-| "The Prestons" Performer | Mickee Preston |
-| "The Prestons" Performer | Paul Preston |
 | Performer | Sid Krofft |
 | Performer | Skippy Baxter |
 | Performer | The Bruises |
@@ -1072,6 +1074,8 @@ No pre-Broadway engagement recorded.
 | Performer | Nola Fairbanks |
 | Performer | Paul Castle |
 | Performer | Trixie |
+| Performer "The Prestons" | Mickee Preston |
+| Performer "The Prestons" | Paul Preston |
 | Pilot | James Sisk |
 | Skater | Stephen Stofka |
 | Skater | Theresa Rothacker |
@@ -1162,6 +1166,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dorothie Littlefield |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
 | Director | Catherine Littlefield |

@@ -155,6 +155,10 @@ people:
       role: "Staging"
       name: "Anne Nichols"
       person_id: "5889"
+    - department: "direction"
+      role: "Director"
+      name: "Anne Nichols"
+      person_id: "5889"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
@@ -298,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anne Nichols |
 | Staging | Anne Nichols |
 | director (staging) | Anne Nichols |
 
@@ -366,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abie's Irish Rose](https://en.wikipedia.org/wiki/Abie%27s_Irish_Rose) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/abies-irish-rose-12223): opening-night credits, orchestra and understudies.

@@ -280,6 +280,10 @@ people:
       role: "Costume Designer"
       name: "Marianne Custer"
       person_id: "73276"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   producers:
     - role: "producer"
       name: "Harry Rigby"
@@ -488,6 +492,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Shirley Prendergast |
+| Assistant Lighting Design by | Shirley Prendergast |
 | Costume Design | Marianne Custer |
 | Costume Designer | Marianne Custer |
 | Lighting Design | Clarke W Thornton |

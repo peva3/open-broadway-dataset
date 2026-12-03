@@ -296,10 +296,6 @@ people:
       role: "Lyricist"
       name: "Charles Burr"
       person_id: "pbp-charlesburr"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Buryl Red"
-      person_id: "13588"
     - department: "writing"
       role: "bookwriter"
       name: "[uncredited]"
@@ -436,9 +432,6 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-    - role: "General Manager"
-      name: "Wolsk  Azenberg"
-      person_id: "112089"
     - role: "Stage Manager"
       name: "Gregory A. Hirsch"
       person_id: "ibdbp-gregoryahirsch"
@@ -448,6 +441,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mitch Leigh"
+      name: "Sy Mann"
+      person_id: "102448"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,7 +590,6 @@ No guest appearances recorded.
 | Associate Conductor | Terrill Jory |
 | Composer | Mitch Leigh |
 | Lyricist | Charles Burr, Forman Brown |
-| Music orchestrated by | Buryl Red |
 | Musical Director | Ross Reimueller |
 | Orchestrator | Buryl Red |
 | associate conductor | Terrill Jory |
@@ -640,8 +635,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Mitch Leigh | Sy Mann |
 | Casting | Dwight Frye |
-| General Manager | Wolsk  Azenberg, Wolsk &amp; Azenberg |
+| General Manager | Wolsk &amp; Azenberg |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Musical Coordinator | Earl Shendell |
 | Press Representative | Ruth Cage |

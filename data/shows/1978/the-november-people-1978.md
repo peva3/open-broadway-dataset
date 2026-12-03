@@ -212,7 +212,7 @@ people:
       person_id: "25311"
     - role: "Company Manager"
       name: "Gail Bell"
-      person_id: "pbp-gailbell"
+      person_id: "ibdbp-gailbell"
     - role: "General Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
@@ -224,7 +224,7 @@ people:
       person_id: "ibdbp-kroneolimadvertisinginc"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
-      person_id: "pbp-dorothyolimassociatesinc"
+      person_id: "ibdbp-dorothyolimassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []

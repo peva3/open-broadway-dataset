@@ -262,6 +262,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Don Carney"
+      performer: "Ron Eldard"
+      person_id: "95618"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Morris Jerome, Arnold Epstein"
+      performer: "Evan Handler"
+      person_id: "32707"
+      covers: null
+      start: null
+      end: null
     - character: "Eugene Morris Jerome"
       performer: "Bruce Norris"
       person_id: "13226"
@@ -275,6 +287,12 @@ people:
       start: null
       end: null
     - character: "Roy Selridge, Joseph Wykowski"
+      performer: "David Warshofsky"
+      person_id: "22404"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Selridge, Joseph Wykowski"
       performer: "Holt Wilson"
       person_id: "ibdbp-holtwilson"
       covers: null
@@ -283,12 +301,6 @@ people:
     - character: "Sgt. Merwin J. Toomey"
       performer: "Dan Butler"
       person_id: "20608"
-      covers: null
-      start: null
-      end: null
-    - character: "Eugene Morris Jerome"
-      performer: "Evan Handler"
-      person_id: "32707"
       covers: null
       start: null
       end: null
@@ -471,12 +483,6 @@ people:
     - role: "Company Manager"
       name: "Bruce Birkenhead"
       person_id: "13127"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1087,14 +1093,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arnold Epstein; Eugene Morris Jerome | Greg Germann | Understudy/Swing |
 | Daisy Hannigan | Joyce O'Brien | Understudy/Swing |
 | Daisy Hannigan | Karin Sellon | Understudy/Swing |
+| Don Carney | Ron Eldard | Understudy/Swing |
 | Don Carney; James Hennesey | Jim Fyfe | Understudy/Swing |
 | Eugene Morris Jerome | Bruce Norris | Understudy/Swing |
-| Eugene Morris Jerome | Evan Handler | Understudy/Swing |
 | Eugene Morris Jerome | Geoffrey Sharp | Understudy/Swing |
 | Eugene Morris Jerome | Adam Silbar | Understudy/Swing |
+| Eugene Morris Jerome, Arnold Epstein | Evan Handler | Understudy/Swing |
 | Eugene Morris Jerome, Don Carney, James Hennesey | Jon Tenney | Understudy/Swing |
 | Joseph Wykowski; Roy Selridge | Woody Harrelson | Understudy/Swing |
 | Rowena | Joan Goodfellow | Understudy/Swing |
+| Roy Selridge, Joseph Wykowski | David Warshofsky | Understudy/Swing |
 | Roy Selridge, Joseph Wykowski | Holt Wilson | Understudy/Swing |
 | Roy Selridge, Joseph Wykowski | John Linton | Understudy/Swing |
 | Sgt. Merwin J. Toomey | Dan Butler | Understudy/Swing |
@@ -1159,12 +1167,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Joyce O'Brien |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Bruce Birkenhead, Leslie Butler |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Henry Velez |
 | Stage Manager | Charles Blackwell, Henry Velez, Jane E Cooper, Martin Herzer |
 | Technical Supervisor | Theatrical Services, Inc. |

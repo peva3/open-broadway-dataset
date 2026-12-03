@@ -344,6 +344,12 @@ people:
     - role: "Press Representative"
       name: "Dorothy Ross"
       person_id: "25361"
+    - role: "Production Associate"
+      name: "Benet Segal"
+      person_id: "9364"
+    - role: "Assistant to Mr. Morrison"
+      name: "Richard Burns"
+      person_id: "92565"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -641,9 +647,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Armitage |
+| Assistant to Mr. Morrison | Richard Burns |
 | General Manager | Paul Groll |
 | General Stage Manager | Bob Margulies |
 | Press Representative | Dorothy Ross, George Ross |
+| Production Associate | Benet Segal |
 | Production Supervisor | David Kanter |
 | assistant stage manager | William Armitage |
 | assistant to mr. morrison | Richard Burns |

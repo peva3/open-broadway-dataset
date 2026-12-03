@@ -282,6 +282,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Burlingame"
+      name: "Fred Allison"
+      person_id: "36286"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -447,6 +450,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Burlingame | Fred Allison |
 | Company Manager | William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

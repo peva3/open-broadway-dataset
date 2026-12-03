@@ -294,6 +294,9 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Assistant to the Manager"
+      name: "Michael Kasdan"
+      person_id: "78834"
     - role: "General Press Representative"
       name: "Howard Atlee"
       person_id: "47351"
@@ -615,6 +618,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant to Mr. Schneider | Joy Small |
+| Assistant to the Manager | Michael Kasdan |
 | Business Manager | Michael Goldreyer |
 | General Press Representative | Howard Atlee |
 | Press Representative | Eugene Secunda, Howard Atlee, Michael Sean O'Shea, Ruth Cage |

@@ -185,6 +185,9 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Assistant to Mr. Chaney"
+      name: "John Sutton"
+      person_id: "58626"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,6 +336,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Chaney | John Sutton |
 | Casting | Jane Broder |
 | General Manager | Hugo Schaaf |
 | Press Representative | Richard Maney, Sol Jacobson |

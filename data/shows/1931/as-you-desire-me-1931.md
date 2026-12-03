@@ -197,8 +197,8 @@ people:
       person_id: "89097"
     - department: "direction"
       role: "Director"
-      name: "Marcel Varneli"
-      person_id: "72097"
+      name: "Marcel Varnel"
+      person_id: "ibdbp-marcelvarnel"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
@@ -368,7 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Marcel Varneli |
+| Director | Marcel Varnel |
 | Staging | Marcel Varneli |
 | Technical Director | Peter Davis |
 | director (staging) | Marcel Varneli |

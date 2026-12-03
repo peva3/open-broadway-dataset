@@ -423,7 +423,7 @@ people:
       person_id: "77999"
     - role: "General Manager"
       name: "Edmonstone F. Thompson, Jr."
-      person_id: "pbp-edmonstonefthompsonjr"
+      person_id: "ibdbp-edmonstonefthompsonjr"
     - role: "Press Associate"
       name: "Samuel J Friedman"
       person_id: "98353"
@@ -442,6 +442,12 @@ people:
     - role: "Stage Manager"
       name: "Janet Beroza"
       person_id: "52833"
+    - role: "Production Associate"
+      name: "Bill Liberman"
+      person_id: "11191"
+    - role: "Assistant to Mr. Tilton"
+      name: "Eoin Sprott"
+      person_id: "31079"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -644,11 +650,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Janet Beroza |
+| Assistant to Mr. Tilton | Eoin Sprott |
 | Dance Captain | Mel Auston |
 | General Manager | Edmonstone F. Thompson, Jr. |
 | General Press Representative | Samuel J Friedman |
 | Press Associate | Louise Weiner Ment, Samuel J Friedman, Shirley Herz |
 | Press Representative | Shirley Herz |
+| Production Associate | Bill Liberman |
 | Production Supervisor | Michael Thoma |
 | Stage Manager | Greg Taylor, Harry Chittenden, Janet Beroza, John Actman |
 | assistant stage manager | Janet Beroza |

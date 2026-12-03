@@ -501,7 +501,7 @@ people:
       name: "Donald Pippin"
       person_id: "24351"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -657,9 +657,24 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Kidd"
+      name: "Tony Mordente"
+      person_id: "105939"
+    - role: "Assistant to Mr. Kidd"
+      name: "Suzanne France"
+      person_id: "102334"
+    - role: "Production Assistant"
+      name: "Nelle Nugent"
+      person_id: "84247"
     - role: "Casting Consultant"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - role: "Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Motley"
+      name: "Don Foote"
+      person_id: "23963"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -851,8 +866,8 @@ No guest appearances recorded.
 | Dance and incidental music by | Roger Adams |
 | Lyricist | Sidney Michaels |
 | Music Orchestrator | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Donald Pippin |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Donald Pippin |
 | Vocal arrangements by | Donald Pippin |
 | assistant conductor | Frederick Vogelgesang |
@@ -897,6 +912,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | John Hallow |
+| Assistant to Motley | Don Foote |
+| Assistant to Mr. Kidd | Suzanne France, Tony Mordente |
+| Assistant to Mr. Smith | David Guthrie |
 | Casting Consultant | Michael Shurtleff |
 | Company Manager | George Oshrin |
 | Dance Captain | Suzanne France |
@@ -905,6 +923,7 @@ No guest appearances recorded.
 | Music Contractor | Morris Stonzek |
 | Music Copyist | Thomas Brown |
 | Press Representative | David Powers |
+| Production Assistant | Nelle Nugent |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Ben Janney |
 | Technical Supervisor | Ralph O Willis |

@@ -401,7 +401,7 @@ people:
       person_id: "101633"
     - role: "LCT Associate General Manager"
       name: "Patrick Herold"
-      person_id: "pbp-patrickherold"
+      person_id: "ibdbp-patrickherold"
     - role: "LCT Company Manager"
       name: "Edward J Nelson"
       person_id: "28009"
@@ -420,6 +420,9 @@ people:
     - role: "Stage Manager"
       name: "Christopher Wigle"
       person_id: "18176"
+    - role: "Production Assistant"
+      name: "Bob E Gasper"
+      person_id: "11978"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -932,6 +935,7 @@ No guest appearances recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Production Assistant | Bob E Gasper |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Christopher C Wigle, Christopher Wigle |
 | advertising | Russek Advertising |

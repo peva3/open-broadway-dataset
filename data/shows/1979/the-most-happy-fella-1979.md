@@ -567,7 +567,7 @@ people:
       name: "Frank Loesser"
       person_id: "35685"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -936,8 +936,8 @@ No guest appearances recorded.
 | Conductor | Eric Stern |
 | Lyricist | Frank Loesser |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Andrew Meltzer |
+| Orchestrator | Don Walker |
 | associate conductor | Al Cavaliere |
 | conductor | Eric Stern |
 | lyricist | Frank Loesser |

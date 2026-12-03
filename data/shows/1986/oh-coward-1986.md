@@ -97,6 +97,14 @@ people:
       role: "Music Arrangements"
       name: "Rene Wiegert"
       person_id: "92169"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "direction"
       role: "director"
       name: "Roderick Cook"
@@ -217,9 +225,6 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Bass"
       performer: "Raymond Kilday"
@@ -426,6 +431,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Music Arrangements | Rene Wiegert |
 | Musical Director | Dennis Buck |
 | music arrangements | Rene Wiegert |
@@ -468,7 +475,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Myers  Teschner |
 | General Manager | Sylrich Management |
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |

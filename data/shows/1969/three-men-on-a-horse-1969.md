@@ -271,7 +271,7 @@ people:
       name: "Fred Allison"
       person_id: "36286"
     - department: "design"
-      role: "Women's hairstyles & makeup by"
+      role: "makeup by"
       name: "Joey Patton"
       person_id: "pbp-joeypatton"
   producers:
@@ -480,9 +480,9 @@ No music credits recorded.
 | Scenic Design | Boyd Dumrose |
 | Scenic Designer | Boyd Dumrose |
 | Women's hairstyles & makeup | Joey Patton |
-| Women's hairstyles & makeup by | Joey Patton |
 | costume designer | A Christina Giannini |
 | lighting designer | Fred Allison |
+| makeup by | Joey Patton |
 | scenic designer | Boyd Dumrose |
 
 ## Producing and Management

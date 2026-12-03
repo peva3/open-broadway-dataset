@@ -534,6 +534,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Dossie Hollingsworth"
+      person_id: "25527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Whitey"
       performer: "Chris Carter"
@@ -568,6 +575,12 @@ people:
     - character: "Wallace Cook"
       performer: "Lawrence Weber"
       person_id: "65399"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura Carew"
+      performer: "Dossie Hollingsworth"
+      person_id: "25527"
       covers: null
       start: null
       end: null
@@ -797,6 +810,24 @@ people:
     - role: "Stage Manager"
       name: "Freddie Nay"
       person_id: "36758"
+    - role: "Music Contractor"
+      name: "Phil Palmer"
+      person_id: "89609"
+    - role: "Assistant to Mr. Martin"
+      name: "Buster Davis"
+      person_id: "13598"
+    - role: "Assistant to Mr. Alton"
+      name: "Ward Ellis"
+      person_id: "ibdbp-wardellis"
+    - role: "Assistant to Mr. Alton"
+      name: "Svetlana McLee"
+      person_id: "102432"
+    - role: "Assistant to Mr. White"
+      name: "Morton Haack"
+      person_id: "81935"
+    - role: "Assistant to Mr. White"
+      name: "Elinor Robbins"
+      person_id: "29358"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1005,6 +1036,7 @@ No pre-Broadway engagement recorded.
 | Singer | Bob Davis |
 | Singer | David Carter |
 | Singer | David Randall |
+| Singer | Dossie Hollingsworth |
 | Singer | Dossie Hollongsworth |
 | Singer | Jerry Craig |
 | Singer | Mary Harmon |
@@ -1030,6 +1062,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dr. Downer | Jonathan Harris | Understudy/Swing |
 | Hazel Flagg | Dorothy Love | Understudy/Swing |
+| Laura Carew | Dossie Hollingsworth | Understudy/Swing |
 | Laura Carew | Dossie Hollongsworth | Understudy/Swing |
 | Wallace Cook | Lawrence Weber | Understudy/Swing |
 | Whitey | Chris Carter | Understudy/Swing |
@@ -1101,9 +1134,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant to Mr. Alton | Svetlana McLee, Ward Ellis |
+| Assistant to Mr. Martin | Buster Davis |
+| Assistant to Mr. White | Elinor Robbins, Morton Haack |
 | Company Manager | Michael Goldreyer |
 | General Manager | Rose Goldstein |
-| Music Contractor | Philip Palmer |
+| Music Contractor | Phil Palmer, Philip Palmer |
 | Press Assistant | Harriette Gelb |
 | Press Representative | Arthur Cantor, John L Toohey |
 | Production Assistant | George Gilbert |

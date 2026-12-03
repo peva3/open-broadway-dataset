@@ -170,7 +170,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Florence \"Our American Cousin\" cast member"
+    - character: "Florence (\"Our American Cousin\" cast member)"
       performer: "Ronnie Claire Edwards"
       person_id: "ibdbp-ronnieclaireedwards"
       billing: null
@@ -407,7 +407,7 @@ No pre-Broadway engagement recorded.
 | Edwin M. Stanton; Sir Edward | Joseph Warren |
 | Elizabeth Edwards | Tanny McDonald |
 | Florence | Ronnie Clair Edwards |
-| Florence "Our American Cousin" cast member | Ronnie Claire Edwards |
+| Florence ("Our American Cousin" cast member) | Ronnie Claire Edwards |
 | Georgina | Jean Bruno |
 | Georgina; Mrs. Shields | Jean Bruno |
 | Jenkins; Stewart; Vernon | Eric Tavaris |

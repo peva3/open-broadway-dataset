@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tootsie"
+      performer: "Patricia Leslie"
+      person_id: "ibdbp-patricialeslie"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -243,6 +250,10 @@ people:
       role: "Staging"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
@@ -257,6 +268,14 @@ people:
       person_id: "89534"
     - department: "design"
       role: "Costume Design"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Rowe Paddock"
+      person_id: "89534"
+    - department: "design"
+      role: "Costume Designer"
       name: "Grace Houston"
       person_id: "41564"
   producers:
@@ -294,6 +313,21 @@ people:
     - role: "Press Representative"
       name: "Marian Graham"
       person_id: "73202"
+    - role: "General Manager"
+      name: "Phillip Bloom"
+      person_id: "89896"
+    - role: "Production Stage Manager"
+      name: "Gus Schirmer Jr."
+      person_id: "42214"
+    - role: "Assistant Stage Manager"
+      name: "Norman Morgan"
+      person_id: "85459"
+    - role: "Production Assistant"
+      name: "Sylvia Friedlander"
+      person_id: "102652"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -434,6 +468,7 @@ No pre-Broadway engagement recorded.
 | Sugar | Ronnie Rogers |
 | Sylvia Marco | Joyce Matthews |
 | Tenor | Santo Scudi |
+| Tootsie | Patricia Leslie |
 | Unnamed role | Ann Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -463,6 +498,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Hopkins |
 | Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
@@ -471,7 +507,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Scenic Design | Robert Rowe Paddock |
+| Scenic Designer | Robert Rowe Paddock |
 | costume designer | Grace Houston |
 | scenic designer | Robert Rowe Paddock |
 
@@ -486,9 +524,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Norman Morgan |
 | Company Manager | Arthur Singer |
-| General Manager | Rex Connor |
-| Press Representative | Marian Graham |
+| General Manager | Phillip Bloom, Rex Connor |
+| Press Representative | David Lipsky, Marian Graham |
+| Production Assistant | Sylvia Friedlander |
+| Production Stage Manager | Gus Schirmer Jr. |
 | Stage Manager | Norman Morgan |
 | company manager | Arthur Singer |
 | general manager | Rex Connor |
@@ -551,4 +592,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burlesque (play)](https://en.wikipedia.org/wiki/Burlesque_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/burlesque-1495): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

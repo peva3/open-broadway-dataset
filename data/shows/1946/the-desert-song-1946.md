@@ -213,6 +213,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "French Girl"
+      performer: "Joan Bishop"
+      person_id: "55830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Lillian Bloch"
+      person_id: "ibdbp-lillianbloch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Fred Butterworth"
+      person_id: "ibdbp-fredbutterworth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jean Caples"
+      person_id: "ibdbp-jeancaples"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Natalie Carr"
+      person_id: "ibdbp-nataliecarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Warren Christian"
+      person_id: "ibdbp-warrenchristian"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Arthur Couture"
+      person_id: "ibdbp-arthurcouture"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Rita Currier"
+      person_id: "ibdbp-ritacurrier"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Beth Alba Cushing"
+      person_id: "ibdbp-bethalbacushing"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "John Donaty"
+      person_id: "ibdbp-johndonaty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Barbara Downie"
+      person_id: "ibdbp-barbaradownie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Georgine Dwyer"
+      person_id: "ibdbp-georginedwyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Dean Etmund"
+      person_id: "ibdbp-deanetmund"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Charles Fries"
+      person_id: "ibdbp-charlesfries"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Sterling Hall"
+      person_id: "101451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Lynn Hunt"
+      person_id: "ibdbp-lynnhunt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Rosemary Leisen"
+      person_id: "ibdbp-rosemaryleisen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Doris Luff"
+      person_id: "ibdbp-dorisluff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Joseph Malpasuto"
+      person_id: "ibdbp-josephmalpasuto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Allan Mars"
+      person_id: "ibdbp-allanmars"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Suzette Meredith"
+      person_id: "102405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Russell Sanders"
+      person_id: "ibdbp-russellsanders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "W. Vernon Sanders"
+      person_id: "ibdbp-wvernonsanders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Harvey Sauber"
+      person_id: "ibdbp-harveysauber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Dorothy Jean Sheppard"
+      person_id: "ibdbp-dorothyjeansheppard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Betty Slabe"
+      person_id: "ibdbp-bettyslabe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Margaret Smitherum"
+      person_id: "ibdbp-margaretsmitherum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Walter Swanson"
+      person_id: "ibdbp-walterswanson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "Helen Vey"
+      person_id: "ibdbp-helenvey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Girl"
+      performer: "June Walks"
+      person_id: "ibdbp-junewalks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff"
+      performer: "Stanley Wolfe"
+      person_id: "100981"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -229,6 +446,10 @@ people:
       role: "Musical Director"
       name: "Waldemar Guterson"
       person_id: "108771"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
     - department: "writing"
       role: "bookwriter"
       name: "Frank Mandel"
@@ -243,6 +464,18 @@ people:
       person_id: "86224"
     - department: "writing"
       role: "Libretto"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Libretto by"
       name: "Frank Mandel"
       person_id: "35716"
     - department: "direction"
@@ -269,6 +502,10 @@ people:
       role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
       name: "Howard Young"
@@ -279,7 +516,16 @@ people:
     - role: "Producer"
       name: "Howard Young"
       person_id: "47575"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "Stage Manager"
+      name: "Michael Jeffrey"
+      person_id: "78814"
+    - role: "Press Representative"
+      name: "Helen Hoerle"
+      person_id: "45288"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,7 +568,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -381,8 +626,25 @@ No pre-Broadway engagement recorded.
 | Benjamin Kidd | Jack Goode |
 | Captain Paul Fontaine | Wilton Clary |
 | Clementina | Jean Bartel |
+| Dancing Girl | Barbara Downie |
+| Dancing Girl | Betty Slabe |
+| Dancing Girl | Dorothy Jean Sheppard |
+| Dancing Girl | Jean Caples |
+| Dancing Girl | Lynn Hunt |
+| Dancing Girl | Natalie Carr |
+| Dancing Girl | Rita Currier |
 | Edith | Tamara Page |
 | Florette | Betina Orth |
+| French Girl | Suzette Meredith |
+| French Girl | Joan Bishop |
+| French Girl | Beth Alba Cushing |
+| French Girl | Doris Luff |
+| French Girl | Georgine Dwyer |
+| French Girl | Helen Vey |
+| French Girl | June Walks |
+| French Girl | Lillian Bloch |
+| French Girl | Margaret Smitherum |
+| French Girl | Rosemary Leisen |
 | General Birabeau | Lester Matthews |
 | Harem Guard | Richard Hughes |
 | Hassi | Thayer Roberts |
@@ -392,6 +654,20 @@ No pre-Broadway engagement recorded.
 | Nogi | Louis DeMagnus |
 | Omar | Jack Saunders |
 | Pierre Birabeau | Walter Cassel |
+| Riff | Stanley Wolfe |
+| Riff | Sterling Hall |
+| Riff | Allan Mars |
+| Riff | Arthur Couture |
+| Riff | Charles Fries |
+| Riff | Dean Etmund |
+| Riff | Fred Butterworth |
+| Riff | Harvey Sauber |
+| Riff | John Donaty |
+| Riff | Joseph Malpasuto |
+| Riff | Russell Sanders |
+| Riff | Walter Swanson |
+| Riff | Warren Christian |
+| Riff | W. Vernon Sanders |
 | Riff Runner | Paul Ruth |
 | Sentinel | William Bowers |
 | Sergeant DuBassac | Antonio Rovano |
@@ -419,6 +695,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
 | Musical Director | Waldemar Guterson |
 | composer | Sigmund Romberg |
 | musical director | Waldemar Guterson |
@@ -437,6 +714,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -448,7 +726,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Emmett Callahan |
+| Press Representative | Helen Hoerle |
+| Stage Manager | Michael Jeffrey |
 
 ## Orchestra
 
@@ -482,7 +764,6 @@ Margot tells Pierre that she secretly yearns to be swept into the arms of some b
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -494,3 +775,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Desert Song](https://en.wikipedia.org/wiki/The_Desert_Song) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-desert-song-472518): opening-night credits, orchestra and understudies.

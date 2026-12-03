@@ -443,7 +443,7 @@ people:
       name: "Jerry Herman"
       person_id: "54944"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -488,6 +488,10 @@ people:
       person_id: "24365"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Mercedes Ellington"
+      person_id: "78205"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Mercedes Ellington"
       person_id: "78205"
     - department: "design"
@@ -640,15 +644,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
     - role: "Advertising"
       name: "Weiner Associates"
       person_id: "ibdbp-weinerassociates"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -891,8 +889,8 @@ No guest appearances recorded.
 | Conductor | Gene Varrone |
 | Lyricist | Jerry Herman |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Wally Harper |
+| Orchestrator | Philip J Lang |
 | Uncredited Additional Vocal Arrangements | Larry Blank |
 | Uncredited additional vocal arrangements by | Larry Blank |
 | Vocal Arrangements | Donald Pippin |
@@ -909,6 +907,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Mercedes Ellington |
 | Assistant Choreographer | Mercedes Ellington |
 | Choreographer | Donald Saddler |
 | Director | Gerald Freedman |
@@ -949,10 +948,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi, Weiner Associates |
+| Advertising | Lawrence Weiner And Associates, Serino, Coyne &amp; Nappi, Weiner Associates |
 | Assistant Stage Manager | Debra Lyman, Marc Schlackman |
 | Associate General Manager | Charles Willard |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Casting | Feuer &amp; Ritzer |
 | Dance Captain | Tina Paul |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |

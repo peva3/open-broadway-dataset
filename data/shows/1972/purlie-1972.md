@@ -420,11 +420,11 @@ people:
       name: "Peter Udell"
       person_id: "89451"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Garry Sherman"
       person_id: "37658"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
@@ -686,8 +686,8 @@ No guest appearances recorded.
 | Conductor | Charles Austin |
 | Lyricist | Peter Udell |
 | Music Orchestrations | Garry Sherman, Luther Henderson |
-| Music orchestrated by | Garry Sherman, Luther Henderson |
 | Musical Supervisor | Garry Sherman |
+| Orchestrator | Garry Sherman, Luther Henderson |
 | composer | Gary Geld |
 | conductor | Charles Austin |
 | lyricist | Peter Udell |

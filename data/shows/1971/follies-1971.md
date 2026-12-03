@@ -534,6 +534,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Major-Domo, Theodore Whitman, Dimitri Weismann"
+      performer: "Fred Kelly"
+      person_id: "36493"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Durant Plummer"
+      performer: "Jan Clayton"
+      person_id: "52384"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Plummer"
+      performer: "Ted Lawrie"
+      person_id: "pbp-tedlawrie"
+      covers: null
+      start: null
+      end: null
+    - character: "Phyllis Rogers Stone, Carlotta Campion"
+      performer: "Marion Marlowe"
+      person_id: "74137"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Buddy"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Phyllis"
+      performer: "Suzanne Rogers"
+      person_id: "102379"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Ben"
+      performer: "Ken Urmston"
+      person_id: "63242"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -577,8 +619,28 @@ people:
       role: "Choral Arrangements"
       name: "Harold Hastings"
       person_id: "43306"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Harold Hastings"
+      person_id: "43306"
     - department: "writing"
       role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Goldman"
       person_id: "51569"
     - department: "direction"
@@ -607,6 +669,10 @@ people:
       person_id: "78460"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Bob Avian"
       person_id: "11920"
     - department: "design"
@@ -655,6 +721,30 @@ people:
       person_id: "103171"
     - department: "design"
       role: "Make-up Executor"
+      name: "Charles La France"
+      person_id: "16605"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Make-up executed by"
       name: "Charles La France"
       person_id: "16605"
   producers:
@@ -715,7 +805,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Supervisor"
       name: "Ruth Mitchell"
       person_id: "97326"
@@ -763,7 +853,7 @@ people:
       person_id: "100687"
     - role: "Production Assistant"
       name: "Ted Chapin"
-      person_id: "pbp-tedchapin"
+      person_id: "ibdbp-tedchapin"
     - role: "General Manager"
       name: "Carl Fisher"
       person_id: "14270"
@@ -788,6 +878,15 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
+    - role: "Assistant to Miss Klotz"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
   orchestra:
     - instrument: "party musician"
       performer: "John Blowers"
@@ -1390,13 +1489,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Benjamin Stone | Peter Walker | Understudy/Swing |
 | Buddy Plummer | Dick Latessa | Understudy/Swing |
+| Buddy Plummer | Ted Lawrie | Understudy/Swing |
 | Carlotta Campion; Phyllis Rogers Stone; Solange LaFitte | Sheila Smith | Understudy/Swing |
 | Christine Crane; Hattie Walker; Stella Deems | Helon Blount | Understudy/Swing |
 | Dimitri Weismann | Edwin Steffe | Understudy/Swing |
 | Dimitri Weismann; Major-Domo; Theodore Whitman | Fredric N Kelly | Understudy/Swing |
 | Heidi Schiller; Sally Durant Plummer | Ethel Barrymore Colt | Understudy/Swing |
+| Major-Domo, Theodore Whitman, Dimitri Weismann | Fred Kelly | Understudy/Swing |
+| Phyllis Rogers Stone, Carlotta Campion | Marion Marlowe | Understudy/Swing |
+| Sally Durant Plummer | Jan Clayton | Understudy/Swing |
 | Vanessa | Sonja Levkova | Understudy/Swing |
 | Vincent | Donald Weissmuller | Understudy/Swing |
+| Young Ben | Ken Urmston | Understudy/Swing |
+| Young Buddy | Ralph Nelson | Understudy/Swing |
+| Young Phyllis | Suzanne Rogers | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1433,8 +1539,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Paul Cianci |
 | Choral Arrangements | Harold Hastings |
+| Choral arrangements by | Harold Hastings |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrator | Jonathan Tunick |
 | Musical Director | Harold Hastings, Paul Gemignani |
+| Orchestrator | Jonathan Tunick |
 | assistant musical director | Paul Cianci |
 | composer | Stephen Sondheim |
 | dance music arranger | John Berkman |
@@ -1445,6 +1555,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Bob Avian |
 | Associate Choreographer | Bob Avian |
 | Choreographer | Michael Bennett |
 | Director | Harold Prince, Michael Bennett |
@@ -1457,12 +1568,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hairstylist | Joe Tubens |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Design | Ted Azar |
+| Make-up Designer | Ted Azar |
 | Make-up Executor | Charles La France |
+| Make-up executed by | Charles La France |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Florence Klotz |
 | lighting designer | Tharon Musser |
 | make-up designer | Ted Azar |
@@ -1482,7 +1599,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Donald Weissmuller, John Grigas |
-| Assistant to Miss Klotz | Domingo A Rodriguez, Joseph E Miller |
+| Assistant to Miss Klotz | Domingo A Rodriguez, Domingo Rodriguez, Joseph E Miller |
 | Assistant to Mr. Aronson | James F Göhl, John J. Moore, Lisa Jalowetz |
 | Assistant to Mr. Bennett | Graciela Daniele, Mary Jane Houdina |
 | Assistant to Mr. Prince | Annette Brafman Meyers |
@@ -1491,8 +1608,9 @@ No guest appearances recorded.
 | Company Manager | John Caruso |
 | Dance Captain | George Martin |
 | General Manager | Carl Fisher |
+| Music Copyist | Mathilde Pincus |
 | Music Preparation Supervisor | Al Miller, Mathilde Pincus |
-| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Stanley F. Kaminsky, Susan L Schulman |
 | Production Assistant | Ted Chapin |
 | Production Stage Manager | Fritz Holt |
 | Production Supervisor | Ruth Mitchell |
@@ -1593,5 +1711,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/follies-3596): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

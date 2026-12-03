@@ -323,9 +323,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1073,7 +1070,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Kamlot |
 | General Press Representative | The Joshua Ellis Office |

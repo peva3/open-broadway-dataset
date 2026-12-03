@@ -103,6 +103,9 @@ people:
     - role: "Production Manager"
       name: "Walter Mason"
       person_id: "109194"
+    - role: "Musical Coordinator"
+      name: "Mel Rodnon"
+      person_id: "78022"
     - role: "Press Associate"
       name: "Ellen Levene"
       person_id: "29959"
@@ -248,6 +251,7 @@ No design credits recorded.
 | --- | --- |
 | Advertising | Mike Mones, The Blaine Thompson Company |
 | General Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| Musical Coordinator | Mel Rodnon |
 | Press Assistant | Anne Obert Weinberg |
 | Press Associate | Ellen Levene |
 | Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |

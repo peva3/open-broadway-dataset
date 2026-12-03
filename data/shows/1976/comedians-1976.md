@@ -255,12 +255,6 @@ people:
     - role: "Co-Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
-    - role: "Producer"
-      name: "Hildy Parks"
-      person_id: "47057"
-    - role: "Producer"
-      name: "Roy A Somlyo"
-      person_id: "96474"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -307,6 +301,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Assistant to Miss Parks"
+      name: "Shelley Nadell"
+      person_id: "99717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -663,7 +660,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hildy Parks, Roy A Somlyo |
-| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
+| Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
 | producer (co-producer) | Roy A Somlyo |
 | producer (in association with) | Edward L Schuman |
@@ -674,6 +671,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Faizul Khan |
+| Assistant to Miss Parks | Shelley Nadell |
 | Casting | Meg Simon |
 | Company Manager | Joel Wyman |
 | Costume Supervisor | James Tilton |

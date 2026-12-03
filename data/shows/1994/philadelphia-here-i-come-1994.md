@@ -299,7 +299,7 @@ people:
       name: "Philip Campanella"
       person_id: "89678"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tom Watson"
       person_id: "105667"
   producers:
@@ -572,7 +572,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Catherine Zuber |
 | Costume Designer | Catherine Zuber |
-| Hair and Wig Design by | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Christopher Akerlind |
 | Lighting Designer | Christopher Akerlind |
 | Scenic Design | John Lee Beatty |

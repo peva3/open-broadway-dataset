@@ -273,6 +273,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,7 +552,7 @@ No music credits recorded.
 | Production Manager | Robert Bennett |
 | Sound Consultant | Otts Munderloh |
 | Stage Manager | Ed DeShae |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | The Golden Group |
 | casting consultant | Lynda Watson |
 | company manager | Lauren Somlyo |

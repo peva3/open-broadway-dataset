@@ -514,7 +514,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -706,9 +706,29 @@ people:
       name: "Jerome Sirlin"
       person_id: "54844"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Domingo Rodriguez"
       person_id: "23865"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Craig Clipper"
+      person_id: "19962"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Robert K. Jackson"
+      person_id: "ibdbp-robertkjackson"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Joseph Saint"
+      person_id: "59990"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Chris Jordan"
+      person_id: "17722"
   producers:
     - role: "producer"
       name: "Inc. Livent"
@@ -834,18 +854,18 @@ people:
     - role: "General Manager"
       name: "Frank P Scardino"
       person_id: "35829"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "Assistant Stage Manager"
+      name: "Jonathan Arak"
+      person_id: "ibdbp-jonathanarak"
+    - role: "Music Preparation"
+      name: "Don Oliver"
+      person_id: "ibdbp-donoliver"
     - role: "General Press Representative"
       name: "Mary Bryant"
       person_id: "75633"
     - role: "General Press Representative"
       name: "Norman Zagier"
       person_id: "85530"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
     - role: "Press Associate"
       name: "William Wolfe"
       person_id: "111723"
@@ -962,9 +982,13 @@ people:
       performer: "Katherine Sinsabaugh"
       person_id: "62385"
       chair: null
+    - instrument: "Keyboard I"
+      performer: "Jeff Saver"
+      person_id: "ibdbp-jeffsaver"
+      chair: null
     - instrument: "Keyboard II"
-      performer: "Gregory Dlugos"
-      person_id: "41960"
+      performer: "Greg Dlugos"
+      person_id: "ibdbp-gregdlugos"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2100,9 +2124,9 @@ No guest appearances recorded.
 | Dance music by | David Krane |
 | Lyricist | Fred Ebb |
 | Music Orchestrator | Michael Gibson |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Gregory J Dlugos |
 | Musical Supervisor | Jeffrey Huard |
+| Orchestrator | Michael Gibson |
 | composer | John Kander |
 | conductor | Ted Sperling |
 | dance music arranger | David Krane |
@@ -2134,11 +2158,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Robert Jackson |
+| Assistant Costume Design by | Robert K. Jackson |
 | Assistant Lighting Design | Joseph Saint |
+| Assistant Lighting Design by | Joseph Saint |
 | Assistant Scenic Design | Craig Clipper |
+| Assistant Scenic Design by | Craig Clipper |
 | Assistant Sound Design | Chris Jordan |
-| Associate Costume Design | Domingo A Rodriguez, Domingo Rodriguez |
+| Assistant Sound Design by | Chris Jordan |
+| Associate Costume Design | Domingo A Rodriguez |
+| Associate Costume Design by | Domingo Rodriguez |
 | Associate Lighting Design | Peter West |
+| Associate Lighting Design by | Peter West |
 | Costume Design | Florence Klotz |
 | Costume Designer | Florence Klotz |
 | Lighting Design | Howell Binkley |
@@ -2173,18 +2203,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Dance Captain | Nancy Hess |
-| Assistant Stage Manager | Bonnie Metzgar, Dale Kaufman |
+| Assistant Stage Manager | Bonnie Metzgar, Dale Kaufman, Jonathan Arak |
 | Assistant to Mr. Prince | Ruth Mitchell |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Alan R Markinson, Jim Brandeberry |
 | Dance Captain | Dan O'Grady, Keith McDaniel |
 | General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant, Norman Zagier |
 | General Press Representative (Canada) | Norman Zaiger |
 | General Press Representative (US) | Mary Bryant |
-| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Evan Morris |
+| Music Preparation | Chelsea Music Services, Inc., Don Oliver, Donald Oliver, Evan Morris |
 | Musical Coordinator | John Monaco |
 | Press Associate | Wayne Wolfe, William Wolfe |
 | Production Stage Manager | Beverley Randolph, Bonnie Panson |
@@ -2218,8 +2248,8 @@ No guest appearances recorded.
 | Cello | Caryl Paisner |
 | Drums | John Redsecker |
 | French Horn | Kate Dennis, Susan Panny |
-| Keyboard I | Jeffrey Saver |
-| Keyboard II | Gregory Dlugos, Gregory J Dlugos |
+| Keyboard I | Jeff Saver, Jeffrey Saver |
+| Keyboard II | Greg Dlugos, Gregory J Dlugos |
 | Percussion | Mark Sherman |
 | Trombone | Porter Poindexter |
 | Viola I | Susan Follari |

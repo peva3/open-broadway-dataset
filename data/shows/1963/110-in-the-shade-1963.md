@@ -429,6 +429,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Noah Curry"
+      performer: "John Carter"
+      person_id: "57094"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Starbuck"
+      performer: "David Cryer"
+      person_id: "21649"
+      covers: null
+      start: null
+      end: null
+    - character: "Lizzie Curry"
+      performer: "Leslie Daniel"
+      person_id: "66672"
+      covers: null
+      start: null
+      end: null
+    - character: "H. C. Curry"
+      performer: "Joe Hill"
+      person_id: "56346"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy Curry"
+      performer: "Joel Warfield"
+      person_id: "56630"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -484,10 +514,6 @@ people:
       role: "Lyricist"
       name: "Tom Jones"
       person_id: "105459"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
     - department: "music"
       role: "Vocal arrangements by"
       name: "Robert DeCormier"
@@ -667,6 +693,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Seth Riggs"
       person_id: "99345"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Assistant to Mr. Kay"
+      name: "Bill Stegmeyer"
+      person_id: "11291"
+    - role: "Assistant to Mr. Schlissel"
+      name: "David Payne"
+      person_id: "22129"
+    - role: "Assistant to Mr. Smith"
+      name: "Robin Wagner"
+      person_id: "95189"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -897,12 +935,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bill Starbuck | David Cryer | Understudy/Swing |
 | Bill Starbuck | Seth Riggs | Understudy/Swing |
 | File | Stan Page | Understudy/Swing |
+| H. C. Curry | Joe Hill | Understudy/Swing |
 | H. C. Curry | Robert Shepard | Understudy/Swing |
 | Jimmy Curry | Jerry Dodge | Understudy/Swing |
+| Jimmy Curry | Joel Warfield | Understudy/Swing |
 | Lizzie Curry | Joan Fagan | Understudy/Swing |
+| Lizzie Curry | Leslie Daniel | Understudy/Swing |
 | Noah Curry | Don Crabtree | Understudy/Swing |
+| Noah Curry | John Carter | Understudy/Swing |
 | Snookie | Florence Willson | Understudy/Swing |
 | Toby | Vernon Lusby | Understudy/Swing |
 | Toby | Carl Nicholas | Understudy/Swing |
@@ -924,7 +967,6 @@ No guest appearances recorded.
 | Assistant Musical Director | Frederick Vogelgesang |
 | Composer | Harvey Schmidt |
 | Lyricist | Tom Jones |
-| Music orchestrated by | Hershy Kay |
 | Musical Director | Donald Pippin |
 | Orchestrator | Hershy Kay |
 | Vocal Arrangements | Robert DeCormier |
@@ -978,6 +1020,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | May Muth, Seth Riggs |
+| Assistant to Mr. Kay | Bill Stegmeyer |
+| Assistant to Mr. Schlissel | David Payne |
+| Assistant to Mr. Smith | Robin Wagner |
 | Company Manager | Ethel Davis |
 | Dance Captain | Vernon Lusby |
 | General Manager | Jack Schlissel |
@@ -986,6 +1031,7 @@ No guest appearances recorded.
 | Music Copyist | Bob Haring Jr. |
 | Press Representative | David Powers |
 | Production Stage Manager | Bill Ross |
+| Production Supervisor | Neil Hartley |
 | Stage Manager | Charles Blackwell, May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | May Muth |

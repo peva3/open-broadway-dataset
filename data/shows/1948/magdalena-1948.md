@@ -666,6 +666,14 @@ people:
       role: "Director"
       name: "Jules Dassin"
       person_id: "60849"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Gwen Verdon"
+      person_id: "42421"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "George Martin"
+      person_id: "39096"
     - department: "design"
       role: "Scenic Design"
       name: "Howard Bay"
@@ -955,6 +963,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | George Martin, Gwen Verdon |
 | Assistant Choreographer | George Martin, Gwen Verdon |
 | Choreographer | Jack Cole |
 | Director | Jules Dassin |

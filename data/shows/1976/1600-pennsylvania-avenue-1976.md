@@ -652,13 +652,9 @@ people:
       name: "Leonard Bernstein"
       person_id: "66345"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
     - department: "writing"
       role: "Book Writer"
       name: "Alan Jay Lerner"
@@ -696,21 +692,17 @@ people:
       name: "Renee Rose"
       person_id: "92224"
     - department: "direction"
-      role: "Director"
+      role: "Co-Choreographed by"
       name: "Gilbert Moses"
       person_id: "40493"
     - department: "direction"
-      role: "Director"
+      role: "Co-Choreographed by"
       name: "George Faison"
       person_id: "38704"
     - department: "direction"
-      role: "Choreographer"
-      name: "Gilbert Moses"
-      person_id: "40493"
-    - department: "direction"
-      role: "Choreographer"
-      name: "George Faison"
-      person_id: "38704"
+      role: "Assistant Choreographed by"
+      name: "Renee Rose"
+      person_id: "92224"
     - department: "direction"
       role: "Casting Director"
       name: "Terry Fay"
@@ -773,9 +765,6 @@ people:
     - role: "Associate Producer"
       name: "Ambergris Corporation"
       person_id: "4230"
-    - role: "Associate Producer"
-      name: "Alan Jay Lerner Productions, Inc."
-      person_id: "ibdbp-alanjaylernerproductionsinc"
   crew:
     - role: "dance captain"
       name: "Al Perryman"
@@ -1059,9 +1048,8 @@ No guest appearances recorded.
 | Composer | Leonard Bernstein |
 | Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Sid Ramin |
-| Music orchestrated by | Hershy Kay, Sid Ramin |
 | Musical Director | Roland Gagnon |
-| Orchestrator | Hershy Kay |
+| Orchestrator | Hershy Kay, Sid Ramin |
 | composer | Leonard Bernstein |
 | lyricist | Alan Jay Lerner |
 | musical director | Roland Gagnon |
@@ -1071,12 +1059,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Renee Rose |
 | Assistant Choreographer | Renee Rose |
 | Casting Director | Terry Fay |
-| Choreographer | George Faison, Gilbert Moses |
+| Co-Choreographed by | George Faison, Gilbert Moses |
 | Co-Choreographer | George Faison, Gilbert Moses |
 | Co-Director | George Faison, Gilbert Moses |
-| Director | George Faison, Gilbert Moses |
 | assistant choreographer | Renee Rose |
 | casting director | Terry Fay |
 | choreographer (co-choreographer) | Gilbert Moses |
@@ -1099,7 +1087,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alan Jay Lerner, Alan Jay Lerner Productions, Inc., Ambergris Corporation |
+| Associate Producer | Alan Jay Lerner, Ambergris Corporation |
 | Producer | Robert Whitehead, Roger L Stevens |
 | associate producer | Ambergris Corporation |
 | producer | Robert Whitehead |

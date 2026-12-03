@@ -500,7 +500,7 @@ people:
       name: "Shepard Coleman"
       person_id: "99747"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Eddie Sauter"
       person_id: "26814"
     - department: "writing"
@@ -537,6 +537,10 @@ people:
       person_id: "78460"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Charlene Mehl"
+      person_id: "15842"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Charlene Mehl"
       person_id: "15842"
     - department: "design"
@@ -641,6 +645,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Randolph"
+      name: "Jay Moore"
+      person_id: "53326"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -866,8 +873,8 @@ No guest appearances recorded.
 | Composer | Bob Merrill |
 | Lyricist | Bob Merrill |
 | Music Orchestrations | Eddie Sauter |
-| Music orchestrated by | Eddie Sauter |
 | Musical Director | Shepard Coleman |
+| Orchestrator | Eddie Sauter |
 | Vocal Arrangements | Shepard Coleman |
 | Vocal arrangements by | Shepard Coleman |
 | composer | Bob Merrill |
@@ -879,6 +886,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Charlene Mehl |
 | Assistant Choreographer | Charlene Mehl |
 | Choreographer | Michael Bennett |
 | Director | George Roy Hill |
@@ -913,6 +921,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Neil Jones |
+| Assistant to Mr. Randolph | Jay Moore |
 | Company Manager | Virginia Snow |
 | General Manager | Sherman Gross |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

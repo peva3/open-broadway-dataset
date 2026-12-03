@@ -492,9 +492,21 @@ people:
       name: "Franz Lehár"
       person_id: "36252"
     - department: "music"
+      role: "Composer"
+      name: "Franz Lehár"
+      person_id: "36252"
+    - department: "music"
       role: "Lyricist"
       name: "Adrian Ross"
       person_id: "1173"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Stolz"
+      person_id: "94853"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Stein"
@@ -515,6 +527,10 @@ people:
       role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
     - department: "design"
       role: "costume designer"
       name: "Walter Florrell"
@@ -523,6 +539,10 @@ people:
       role: "Costume Design"
       name: "Walter Florrell"
       person_id: "109059"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
     - department: "design"
       role: "Costume Designer"
       name: "Walter Florell"
@@ -714,7 +734,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Lehár |
+| Conductor | Robert Stolz |
 | Lyricist | Adrian Ross |
+| Musical Director | Robert Stolz |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
 
@@ -723,6 +746,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Balanchine |
+| Director | Felix Brentano |
 | choreographer | George Balanchine |
 
 ## Design
@@ -731,6 +755,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Walter Florrell |
 | Costume Designer | Walter Florell |
+| Scenic Designer | Howard Bay |
 | costume designer | Walter Florrell |
 
 ## Producing and Management

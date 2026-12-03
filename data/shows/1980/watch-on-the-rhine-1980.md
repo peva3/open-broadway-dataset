@@ -146,7 +146,7 @@ people:
     - department: "design"
       role: "Scenic Design"
       name: "John T. Jensen, Jr."
-      person_id: "pbp-johntjensenjr"
+      person_id: "ibdbp-johntjensenjr"
     - department: "design"
       role: "Costume Design"
       name: "Bill Walker"
@@ -172,7 +172,7 @@ people:
       name: "Ronald Wallace"
       person_id: "95820"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -394,7 +394,7 @@ No music credits recorded.
 | Costume Design | Bill Walker |
 | Costume Designer | Bill Walker |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Ronald Wallace |
 | Lighting Designer | Ronald Wallace |
 | Scenic Design | John T. Jensen, Jr. |

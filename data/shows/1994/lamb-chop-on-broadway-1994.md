@@ -102,7 +102,7 @@ people:
       name: "Rob Battan"
       person_id: "93582"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stormy Sacks"
       person_id: "101786"
     - department: "music"
@@ -354,8 +354,8 @@ No guest appearances recorded.
 | Conductor | Stormy Sacks |
 | Lyricist | Rob Battan |
 | Music Orchestrations | Stormy Sacks |
-| Music orchestrated by | Stormy Sacks |
 | Musical Director | Stormy Sacks |
+| Orchestrator | Stormy Sacks |
 | composer | Stormy Sacks |
 | composer (additional music) | Lan O'Kun |
 | lyricist | Rob Battan |

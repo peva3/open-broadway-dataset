@@ -177,6 +177,321 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "James Andrews"
+      person_id: "ibdbp-jamesandrews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Barbara Bailey"
+      person_id: "8120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Jeanne Bal"
+      person_id: "53930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Phyllis Bateman"
+      person_id: "90007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Lyza Baugher"
+      person_id: "ibdbp-lyzabaugher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Mardi Bayne"
+      person_id: "72247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Donna Biroc"
+      person_id: "ibdbp-donnabiroc"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Florence Brundage"
+      person_id: "ibdbp-florencebrundage"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Betty Brusher"
+      person_id: "10512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Marydee Buscher"
+      person_id: "ibdbp-marydeebuscher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Jean Marie Caples"
+      person_id: "53648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Kathleen Cartmill"
+      person_id: "ibdbp-kathleencartmill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Elaine Corbett"
+      person_id: "28856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Dorothy Coulter"
+      person_id: "24967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Beth Alba Cushing"
+      person_id: "ibdbp-bethalbacushing"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Paul DePoyster"
+      person_id: "87550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "George Dempsey"
+      person_id: "38597"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Ray Drakeley"
+      person_id: "91505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Marietta Elliott"
+      person_id: "ibdbp-mariettaelliott"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Dean Etmund"
+      person_id: "ibdbp-deanetmund"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Betty Galavan"
+      person_id: "10598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Mitzi Gerber"
+      person_id: "ibdbp-mitzigerber"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Irene Hall"
+      person_id: "ibdbp-irenehall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Max Hart"
+      person_id: "77344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Florette Hillier"
+      person_id: "34337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Elton Howard"
+      person_id: "30466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Dale Johnson"
+      person_id: "ibdbp-dalejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Judy Landon"
+      person_id: "60798"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Joan Larkin"
+      person_id: "ibdbp-joanlarkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Rosemary Leisen"
+      person_id: "ibdbp-rosemaryleisen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Dani Nelson"
+      person_id: "ibdbp-daninelson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Betty Orth"
+      person_id: "ibdbp-bettyorth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andre (Marquis of Roncevalle)"
+      performer: "Gilbert Russell"
+      person_id: "40500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Bernice Saunders"
+      person_id: "9768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Nelda Scarsella"
+      person_id: "ibdbp-neldascarsella"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Richard Scott"
+      person_id: "93130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Robert Searles"
+      person_id: "ibdbp-robertsearles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Betty Slade"
+      person_id: "ibdbp-bettyslade"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Ray Smith"
+      person_id: "91625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "John Stamford"
+      person_id: "58591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Gypsy and Ballet"
+      performer: "Maria Taweel"
+      person_id: "73158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Peggy Weakland"
+      person_id: "ibdbp-peggyweakland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy, Gentleman, Bellboy, Waiter"
+      performer: "Stanley Wolfe"
+      person_id: "100981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin"
+      performer: "Helen Wysatt"
+      person_id: "45712"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -190,17 +505,9 @@ people:
       name: "Victor Herbert"
       person_id: "107173"
     - department: "music"
-      role: "Composer"
-      name: "Victor Herbert"
-      person_id: "107173"
-    - department: "music"
-      role: "Lyricist"
-      name: "George Forrest"
-      person_id: "38737"
-    - department: "music"
-      role: "Lyricist"
-      name: "Robert Wright"
-      person_id: "95018"
+      role: "Orchestral and Choral Arrangements by"
+      name: "Arthur Kay"
+      person_id: "7105"
     - department: "writing"
       role: "bookwriter"
       name: "Henry Myers"
@@ -209,6 +516,10 @@ people:
       role: "Book Writer"
       name: "Henry Myers"
       person_id: "46296"
+    - department: "writing"
+      role: "Musical Adaptation and Direction by"
+      name: "Arthur Kay"
+      person_id: "7105"
     - department: "direction"
       role: "choreographer"
       name: "Aida Broadbent"
@@ -276,7 +587,31 @@ people:
     - role: "Producer"
       name: "Edwin Lester"
       person_id: "28526"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Eleanor Pinkham"
+      person_id: "ibdbp-eleanorpinkham"
+    - role: "Company Manager"
+      name: "George Leffler"
+      person_id: "39024"
+    - role: "Technical Supervisor"
+      name: "Adrian Awan"
+      person_id: "1152"
+    - role: "Production Stage Manager"
+      name: "Michael Jeffrey"
+      person_id: "78814"
+    - role: "Stage Manager"
+      name: "Kay Hammond"
+      person_id: "62835"
+    - role: "Assistant Stage Manager"
+      name: "Paul DePoyster"
+      person_id: "87550"
+    - role: "Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,7 +655,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -362,9 +696,39 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andre (Marquis of Roncevalle) | Gilbert Russell |
 | Baron Pettibois | Clarence Derwent |
 | Boris | Melville Cooper |
+| Dancing Gypsy and Ballet | Elaine Corbett |
+| Dancing Gypsy and Ballet | Jean Marie Caples |
+| Dancing Gypsy and Ballet | Judy Landon |
+| Dancing Gypsy and Ballet | Maria Taweel |
+| Dancing Gypsy and Ballet | Barbara Bailey |
+| Dancing Gypsy and Ballet | Betty Orth |
+| Dancing Gypsy and Ballet | Betty Slade |
+| Dancing Gypsy and Ballet | Donna Biroc |
+| Dancing Gypsy and Ballet | Florence Brundage |
+| Dancing Gypsy and Ballet | Irene Hall |
+| Dancing Gypsy and Ballet | Joan Larkin |
+| Dancing Gypsy and Ballet | Kathleen Cartmill |
+| Dancing Gypsy and Ballet | Lyza Baugher |
+| Dancing Gypsy and Ballet | Marietta Elliott |
+| Dancing Gypsy and Ballet | Mitzi Gerber |
 | Fresco | Jack Goode |
+| Gypsy, Gentleman, Bellboy, Waiter | Stanley Wolfe |
+| Gypsy, Gentleman, Bellboy, Waiter | William James |
+| Gypsy, Gentleman, Bellboy, Waiter | Elton Howard |
+| Gypsy, Gentleman, Bellboy, Waiter | George Dempsey |
+| Gypsy, Gentleman, Bellboy, Waiter | John Stamford |
+| Gypsy, Gentleman, Bellboy, Waiter | Max Hart |
+| Gypsy, Gentleman, Bellboy, Waiter | Paul DePoyster |
+| Gypsy, Gentleman, Bellboy, Waiter | Ray Drakeley |
+| Gypsy, Gentleman, Bellboy, Waiter | Ray Smith |
+| Gypsy, Gentleman, Bellboy, Waiter | Richard Scott |
+| Gypsy, Gentleman, Bellboy, Waiter | Dale Johnson |
+| Gypsy, Gentleman, Bellboy, Waiter | Dean Etmund |
+| Gypsy, Gentleman, Bellboy, Waiter | James Andrews |
+| Gypsy, Gentleman, Bellboy, Waiter | Robert Searles |
 | M. Guilbert Armand | Bert Hillner |
 | Major-domo | Harvey Shahan |
 | Musetta | Helena Bliss |
@@ -382,6 +746,21 @@ No pre-Broadway engagement recorded.
 | The Great Alvarado | John Tyers |
 | The Undecided Mademoiselle | Suzette Meredith |
 | Valerie | Doreen Wilson |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Betty Brusher |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Betty Galavan |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Dorothy Coulter |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Florette Hillier |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Helen Wysatt |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Jeanne Bal |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Mardi Bayne |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Phyllis Bateman |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Bernice Saunders |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Beth Alba Cushing |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Dani Nelson |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Marydee Buscher |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Nelda Scarsella |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Peggy Weakland |
+| Young Lady of the Academy, Gypsy, Guest, Maid, Miannikin | Rosemary Leisen |
 | Yvonne | Kaye Connor |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -402,8 +781,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Victor Herbert |
-| Lyricist | George Forrest, Robert Wright |
+| Orchestral and Choral Arrangements by | Arthur Kay |
 | composer | Victor Herbert |
 | lyricist | Robert Wright |
 
@@ -440,7 +818,15 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Paul DePoyster |
+| Company Manager | George Leffler |
+| General Manager | Eleanor Pinkham |
+| Press Representative | Ben Kornzweig, CP Greneker |
+| Production Stage Manager | Michael Jeffrey |
+| Stage Manager | Kay Hammond |
+| Technical Supervisor | Adrian Awan |
 
 ## Orchestra
 
@@ -475,7 +861,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

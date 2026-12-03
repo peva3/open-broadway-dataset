@@ -2111,6 +2111,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Miss Sharaff"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - role: "Assistant to Miss Sharaff"
+      name: "Florence Keady"
+      person_id: "34104"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2542,6 +2548,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Barbara Adams, Franklin Heller, Henry Ephron, William Atlee, William Torpey |
+| Assistant to Miss Sharaff | Anna Hill Johnstone, Florence Keady |
 | Associate Press Representative | Ben Kornzweig |
 | Casting | Myra Hampton Streger |
 | Company Manager | William G Norton |

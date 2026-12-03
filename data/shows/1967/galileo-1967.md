@@ -149,7 +149,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Christopher Bernau"
+      person_id: "18017"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ronald Bishop"
+      person_id: "95728"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Roberta Callahan"
+      person_id: "95043"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Carpenter"
+      person_id: "57085"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Haswell"
+      person_id: "94227"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Symonds"
+      person_id: "94863"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ted Van Griethuysen"
+      person_id: "103301"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shirley Jac Wagner"
+      person_id: "99920"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ronald Weyand"
+      person_id: "95822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +233,18 @@ people:
       role: "composer"
       name: "Hanns Eisler"
       person_id: "43086"
+    - department: "music"
+      role: "Composer"
+      name: "Hanns Eisler"
+      person_id: "43086"
+    - department: "music"
+      role: "Composer"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Conductor"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -177,6 +261,10 @@ people:
       role: "Director"
       name: "John Hirsch"
       person_id: "57730"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "design"
       role: "costume designer"
       name: "James Hart Stearns"
@@ -201,6 +289,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -208,6 +308,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
   crew:
     - role: "stage manager"
       name: "James Kershaw"
@@ -215,6 +318,9 @@ people:
     - role: "Stage Manager"
       name: "James Kershaw"
       person_id: "51750"
+    - role: "Stage Manager"
+      name: "Timothy Ward"
+      person_id: "105112"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -266,11 +372,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -337,7 +441,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | Ted Van Griethuysen | Understudy/Swing |
+| Understudy/Swing | Christopher Bernau | Understudy/Swing |
+| Understudy/Swing | Earl Montgomery | Understudy/Swing |
+| Understudy/Swing | John Carpenter | Understudy/Swing |
+| Understudy/Swing | Ralph Drischell | Understudy/Swing |
+| Understudy/Swing | Robert Haswell | Understudy/Swing |
+| Understudy/Swing | Robert Phalen | Understudy/Swing |
+| Understudy/Swing | Robert Symonds | Understudy/Swing |
+| Understudy/Swing | Roberta Callahan | Understudy/Swing |
+| Understudy/Swing | Ronald Bishop | Understudy/Swing |
+| Understudy/Swing | Ronald Weyand | Understudy/Swing |
+| Understudy/Swing | Shirley Jac Wagner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -351,6 +468,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Hanns Eisler, Stanley Silverman |
+| Conductor | Roland Gagnon |
 | composer | Hanns Eisler |
 | lyricist | Albert Brush |
 
@@ -359,6 +478,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | John Hirsch |
+| Vocal Director | Roland Gagnon |
 | director | John Hirsch |
 
 ## Design
@@ -366,8 +486,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | James Hart Stearns |
 | lighting designer | Martin Aronstein |
 | scenic designer | Robin Wagner |
@@ -376,14 +499,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | James Kershaw |
+| Stage Manager | James Kershaw, Timothy Ward |
 | stage manager | James Kershaw |
 
 ## Orchestra
@@ -420,16 +543,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/galileo-2937): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

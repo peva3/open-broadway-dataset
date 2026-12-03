@@ -251,6 +251,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Anne Michaelson"
+      performer: "Billie Lou Watt"
+      person_id: "11392"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -547,6 +553,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | 1st Freshman; 2nd Freshman | Ron Welsh | Understudy/Swing |
 | Adele McDougall; Linda Lehman; Liz Michaelson | Karen Black | Understudy/Swing |
 | Alex Loomis | Walter Moulder | Understudy/Swing |
+| Anne Michaelson | Billie Lou Watt | Understudy/Swing |
 | Anne Michaelson | Judith Abbott | Understudy/Swing |
 | Emmett Whitmyer | Martin Huston | Understudy/Swing |
 | Emmett Whitmyer | Marty Huston | Understudy/Swing |

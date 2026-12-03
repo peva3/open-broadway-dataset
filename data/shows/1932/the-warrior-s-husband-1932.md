@@ -308,6 +308,10 @@ people:
       role: "Incidental Music"
       name: "Richard Malaby"
       person_id: "92945"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Malaby"
+      person_id: "92945"
     - department: "writing"
       role: "playwright"
       name: "Julian F Thompson"
@@ -338,6 +342,14 @@ people:
       person_id: "pbp-woodmanthompson"
     - department: "design"
       role: "Costume Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+    - department: "design"
+      role: "Costume Designer"
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
   producers:
@@ -381,6 +393,9 @@ people:
     - role: "Press Representative"
       name: "Milton Raison"
       person_id: "80124"
+    - role: "Music Contractor"
+      name: "Allen Robbins"
+      person_id: "3809"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -530,6 +545,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Malaby |
+| Incidental music by | Richard Malaby |
 | composer (incidental music) | Richard Malaby |
 
 ## Direction and Choreography
@@ -545,7 +561,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Woodman Thompson |
+| Costume Designer | Woodman Thompson |
 | Scenic Design | Woodman Thompson |
+| Scenic Designer | Woodman Thompson |
 | costume designer | Thompson |
 
 ## Producing and Management
@@ -561,6 +579,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Thaddeus Clancy |
 | Company Manager | Richard Berger |
+| Music Contractor | Allen Robbins |
 | Press Representative | Milton Raison |
 | Production Manager | Brewster Morgan |
 | Stage Manager | Phyllis Loughton |
@@ -615,3 +634,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Warrior's Husband](https://en.wikipedia.org/wiki/The_Warrior%27s_Husband) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-warriors-husband-11511): opening-night credits, orchestra and understudies.

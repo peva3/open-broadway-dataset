@@ -444,6 +444,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Winslow"
+      performer: "Kevin Berdini"
+      person_id: "63591"
+      covers: null
+      start: null
+      end: null
     - character: "Dipsey"
       performer: "Eugene Fleming"
       person_id: "32350"
@@ -571,6 +577,10 @@ people:
       role: "Musical Staging and Dances by"
       name: "Danny Daniels"
       person_id: "21155"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "D J Giagni"
+      person_id: "20337"
     - department: "design"
       role: "scenic designer"
       name: "Michael Hotopp"
@@ -719,9 +729,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "Production Associate"
+      name: "Roberta Haze"
+      person_id: "95059"
+    - role: "Production Associate"
+      name: "Sally Fisher"
+      person_id: "ibdbp-sallyfisher"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1080,6 +1096,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Willie | Hassoun Tatum | Understudy/Swing |
 | Winslow | D J Giagni | Understudy/Swing |
 | Winslow | JJ Jepson | Understudy/Swing |
+| Winslow | Kevin Berdini | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1112,6 +1129,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | D J Giagni |
 | Associate Choreographer | D J Giagni |
 | Director | Vivian Matalon |
 | Musical Staging and Dances | Danny Daniels |
@@ -1151,7 +1169,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Mark A Schweppe |
@@ -1159,9 +1177,10 @@ No guest appearances recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jacksina and Freedman |
 | Music Contractor | Seymour Red Press |
+| Production Associate | Roberta Haze, Sally Fisher |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ed Fitzgerald |
 | casting | Barry Moss |

@@ -64,7 +64,7 @@ people:
       name: "Patrick Horrigan"
       person_id: "87201"
     - department: "direction"
-      role: "Choreographer"
+      role: "\"Mira Bra\" Choreographed by"
       name: "Maria Rosa Merced"
       person_id: "ibdbp-mariarosamerced"
   producers:
@@ -75,9 +75,15 @@ people:
       name: "The Messrs Nederlander"
       person_id: "103841"
   crew:
+    - role: "Music Contractor"
+      name: "Seymour Press"
+      person_id: "99388"
     - role: "Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
+    - role: "Sound Consultant"
+      name: "Robert Maybaum"
+      person_id: "94508"
   orchestra:
     - instrument: "Guitarist"
       performer: "Paco Juanas"
@@ -191,7 +197,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Maria Rosa Merced |
+| "Mira Bra" Choreographed by | Maria Rosa Merced |
 | Director | Patrick Horrigan |
 | director | Patrick Horrigan |
 
@@ -210,7 +216,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Contractor | Seymour Press |
 | Press Representative | Gifford / Wallace, Inc. |
+| Sound Consultant | Robert Maybaum |
 
 ## Orchestra
 

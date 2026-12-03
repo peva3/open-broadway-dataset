@@ -640,12 +640,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Maria"
-      performer: "Queen Jahna"
-      person_id: "pbp-queenjahna"
-      covers: null
-      start: null
-      end: null
     - character: "Detective"
       performer: "John B Ross"
       person_id: "56815"
@@ -727,14 +721,6 @@ people:
       role: "Choreographer"
       name: "Mabel Robinson"
       person_id: "71090"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Mabel Robinson"
-      person_id: "71090"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Helaine Head"
-      person_id: "44958"
     - department: "design"
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
@@ -1304,7 +1290,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jim | William Penn | Understudy/Swing |
 | Lily; Strawberry Woman | Barbara Buck | Understudy/Swing |
 | Maria | Barbara Ann Webb | Understudy/Swing |
-| Maria | Queen Jahna | Understudy/Swing |
 | Mingo | Wardell Woodard | Understudy/Swing |
 | Peter | Kenneth Bates | Understudy/Swing |
 | Porgy | Hartwell Mace | Understudy/Swing |
@@ -1347,7 +1332,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Helaine Head, Mabel Robinson |
 | Choreographer | Mabel Robinson |
 | Director | Jack O'Brien |
 | assistant director | Mabel Robinson |

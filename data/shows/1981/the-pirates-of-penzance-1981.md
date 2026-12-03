@@ -395,6 +395,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pirate and Policeman"
+      performer: "Ellis \"Skeeter\" Williams"
+      person_id: "ibdbp-ellisskeeterwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Roy Alan"
@@ -462,6 +469,108 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Isabel"
+      performer: "Maria Guida"
+      person_id: "73093"
+      covers: null
+      start: null
+      end: null
+    - character: "The Pirate King"
+      performer: "Walter Niehenke"
+      person_id: "109230"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Iris Revson"
+      person_id: "48633"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederic"
+      performer: "Mark Beudert"
+      person_id: "74584"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth"
+      performer: "Spring Fairbank"
+      person_id: "100711"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      covers: null
+      start: null
+      end: null
+    - character: "Isabel"
+      performer: "Cheryl Hodges"
+      person_id: "pbp-cherylhodges"
+      covers: null
+      start: null
+      end: null
+    - character: "Samuel"
+      performer: "Nick Jolley"
+      person_id: "84674"
+      covers: null
+      start: null
+      end: null
+    - character: "The Pirate King, The Sergeant of Police"
+      performer: "Wally Kurth"
+      person_id: "pbp-wallykurth"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Janene Lovullo"
+      person_id: "pbp-janenelovullo"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith"
+      performer: "Donna Lee Marshall"
+      person_id: "24455"
+      covers: null
+      start: null
+      end: null
+    - character: "The Pirate King"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      covers: null
+      start: null
+      end: null
+    - character: "Mabel"
+      performer: "Kathy Morath"
+      person_id: "62727"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederic"
+      performer: "Robert Polenz"
+      person_id: "94673"
+      covers: null
+      start: null
+      end: null
+    - character: "The Pirate King"
+      performer: "Michael Scott"
+      person_id: "79152"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederic"
+      performer: "Louis Valenzi"
+      person_id: "pbp-louisvalenzi"
+      covers: null
+      start: null
+      end: null
+    - character: "Major General Stanley"
+      performer: "Martin Walsh"
+      person_id: "75388"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -473,6 +582,10 @@ people:
       role: "Associate Conductor"
       name: "Dan Berlinghoff"
       person_id: "pbp-danberlinghoff"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -559,6 +672,34 @@ people:
       person_id: "49744"
     - department: "design"
       role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wilford Leach"
+      person_id: "109861"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Don Ketteler"
+      person_id: "24010"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -662,6 +803,21 @@ people:
     - role: "Company Manager"
       name: "Mitzi C Harder"
       person_id: "81224"
+    - role: "Personnel Manager"
+      name: "Marty Grupp"
+      person_id: "75413"
+    - role: "Music Preparation Services"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Services"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
+    - role: "Music Preparation Services"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
+    - role: "Voice Coach"
+      name: "Marjorie Rivingston"
+      person_id: "pbp-marjorierivingston"
   orchestra:
     - instrument: "keyboard"
       performer: "Allen Shawn"
@@ -762,6 +918,46 @@ people:
     - instrument: "Trumpet"
       performer: "Lauren Draper"
       person_id: "pbp-laurendraper"
+      chair: null
+    - instrument: "Flutes"
+      performer: "Keith Underwood"
+      person_id: "63031"
+      chair: null
+    - instrument: "Flutes"
+      performer: "Sheryl Henze"
+      person_id: "99845"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Keith Green"
+      person_id: "62980"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dan Berlinghoff"
+      person_id: "pbp-danberlinghoff"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Allen Shawn"
+      person_id: "3816"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Susan Anderson"
+      person_id: "ibdbp-susananderson"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ada Janik"
+      person_id: "690"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Moersch"
+      person_id: "ibdbp-williammoersch"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Ruyle"
+      person_id: "ibdbp-williamruyle"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dennis Masuzzo"
+      person_id: "ibdbp-dennismasuzzo"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1246,6 +1442,7 @@ No pre-Broadway engagement recorded.
 | Pirate and Policeman | Michael Edwin Willson |
 | Pirate and Policeman | Ray Gill |
 | Pirate and Policeman | Scott Burkholder |
+| Pirate and Policeman | Ellis "Skeeter" Williams |
 | Ruth | Estelle Parsons |
 | Samuel | Stephen Hanan |
 | The Pirate King | Kevin Kline |
@@ -1274,17 +1471,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Edith | Donna Lee Marshall | Understudy/Swing |
 | Edith | Nancy Heikin | Understudy/Swing |
+| Frederic | Mark Beudert | Understudy/Swing |
+| Frederic | Robert Polenz | Understudy/Swing |
 | Frederic | Scott Burkholder | Understudy/Swing |
+| Frederic | Louis Valenzi | Understudy/Swing |
+| Isabel | Maria Guida | Understudy/Swing |
+| Isabel | Cheryl Hodges | Understudy/Swing |
+| Kate | Susan Goodman | Understudy/Swing |
 | Kate | Bonnie Simmons | Understudy/Swing |
 | Mabel | Karla DeVito | Understudy/Swing |
+| Mabel | Kathy Morath | Understudy/Swing |
+| Mabel | Janene Lovullo | Understudy/Swing |
 | Major General Stanley | Joe Pichette | Understudy/Swing |
+| Major General Stanley | Martin Walsh | Understudy/Swing |
+| Ruth | Spring Fairbank | Understudy/Swing |
 | Ruth | Wendy Wolfe | Understudy/Swing |
 | Samuel | G Eugene Moose | Understudy/Swing |
+| Samuel | Nick Jolley | Understudy/Swing |
 | Swing | Laurie Beechman | Understudy/Swing |
 | Swing | Roy Alan | Understudy/Swing |
+| The Pirate King | Walter Niehenke | Understudy/Swing |
+| The Pirate King | Jeff McCarthy | Understudy/Swing |
+| The Pirate King | Michael Scott | Understudy/Swing |
 | The Pirate King | Ray Gill | Understudy/Swing |
+| The Pirate King, The Sergeant of Police | Wally Kurth | Understudy/Swing |
 | The Sergeant of Police | Daniel Marcus | Understudy/Swing |
+| Understudy/Swing | Iris Revson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1322,6 +1536,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Dan Berlinghoff |
+| Composer | Sir Arthur Sullivan |
 | Conductor | William Elliott |
 
 ## Direction and Choreography
@@ -1340,11 +1555,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia McGourty |
+| Costume Designer | Patricia McGourty |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Bob Shaw, Wilford Leach |
+| Scenic Designer | Bob Shaw, Wilford Leach |
 | Sound Design | Don Ketteler |
+| Sound Designer | Don Ketteler |
 | costume designer | Patricia McGourty |
 | hair designer | J Roy Helland |
 | lighting designer | Jennifer Tipton |
@@ -1369,15 +1590,18 @@ No guest appearances recorded.
 | Assistant Stage Manager | Roy Alan |
 | Company Manager | Charles Willard, Mitzi C Harder |
 | Dance Captain | Dean Badolato |
+| Music Preparation Services | Al Miller, Chelsea Music Services, Inc., Mathilde Pincus |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
 | NYSF Production Supervisor | Jason Steven Cohen |
+| Personnel Manager | Marty Grupp |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Zane Weiner |
 | Stage Manager | Frank di Filia |
 | Vocal Coach | Marjorie Rivingston |
+| Voice Coach | Marjorie Rivingston |
 | advertising | Case  McGrath |
 | assistant company manager | Rheba Flegelman |
 | assistant stage manager | Roy Alan |
@@ -1397,13 +1621,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Denniz Masuzzo, Michael Tomasula |
+| Bass | Dennis Masuzzo, Denniz Masuzzo, Michael Tomasula |
 | Bassoon | Simeon Westbrooke |
 | Clarinet | Richard Cohen, Steven Hartman |
 | Flute | Gary Shocker, Keith Underwood, Sheryl Henze |
+| Flutes | Keith Underwood, Sheryl Henze |
 | Keyboard | Ada Janik, Allen Shawn, Dan Berlinghoff, Sue Anderson |
-| Percussion | Dick Koff, Larry Spivack |
+| Keyboards | Ada Janik, Allen Shawn, Dan Berlinghoff, Susan Anderson |
+| Percussion | Dick Koff, Larry Spivack, William Moersch, William Ruyle |
 | Trombone | Keith Green |
+| Trombones | Keith Green |
 | Trumpet | Lauren Draper, Ron Stinson |
 | bass | Michael Tomasula |
 | bassoon | Simeon Westbrooke |
@@ -1492,5 +1719,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-4088): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

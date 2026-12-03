@@ -253,9 +253,6 @@ people:
     - role: "Producer"
       name: "Light &amp; Rockmore"
       person_id: "pbp-lightamprockmore"
-    - role: "Producer"
-      name: "Light & Rockmore"
-      person_id: "ibdbp-lightrockmore"
   crew: []
   orchestra: []
   replacements: []
@@ -414,7 +411,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cleon Throckmorton, Light & Rockmore, Light &amp; Rockmore |
+| Producer | Cleon Throckmorton, Light &amp; Rockmore |
 | producer | Cleon Throckmorton |
 
 ## Stage Crew

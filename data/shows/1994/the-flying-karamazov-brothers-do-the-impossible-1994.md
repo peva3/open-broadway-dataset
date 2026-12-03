@@ -140,12 +140,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Technical Supervisor"
+      name: "Ken Keneally"
+      person_id: "63175"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Sound Consultant"
+      name: "Tom Morse"
+      person_id: "105525"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,9 +321,9 @@ No design credits recorded.
 | Company Manager | Abby Evans |
 | General Manager | Childs Management Corporation |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
-| Sound Consultant | Thomas Morse |
+| Sound Consultant | Thomas Morse, Tom Morse |
 | Stage Manager | Shannon Rhodes |
-| Technical Supervisor | Kenneth G Keneally |
+| Technical Supervisor | Ken Keneally, Kenneth G Keneally |
 | advertising | Inc. Serino Coyne |
 | company manager | Abby Evans |
 | general manager | Childs Management Corporation |

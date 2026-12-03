@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
@@ -142,10 +146,17 @@ people:
       role: "Scenic Design"
       name: "Cleon Throckmorton"
       person_id: "19001"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
   producers:
     - role: "Producer"
       name: "Arthur Beckhard"
       person_id: "pbp-arthurbeckhard"
+    - role: "Producer"
+      name: "Arthur J Beckhard"
+      person_id: "7085"
   crew: []
   orchestra: []
   replacements: []
@@ -274,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur J Beckhard |
 | Staging | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
@@ -282,13 +294,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Cleon Throckmorton |
+| Scenic Designer | Cleon Throckmorton |
 | scenic designer | Cleon Throckmorton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Beckhard |
+| Producer | Arthur Beckhard, Arthur J Beckhard |
 
 ## Stage Crew
 
@@ -341,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Another Language](https://en.wikipedia.org/wiki/Another_Language) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/another-language-9698): opening-night credits, orchestra and understudies.

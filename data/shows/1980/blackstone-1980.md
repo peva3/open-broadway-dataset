@@ -181,7 +181,7 @@ people:
       name: "Milton Setzer"
       person_id: "80137"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Richard Bellis"
       person_id: "92512"
     - department: "music"
@@ -311,9 +311,6 @@ people:
     - role: "Company Manager"
       name: "Hans Hortig"
       person_id: "43107"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,8 +465,8 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Milton Setzer |
 | Music Orchestrations | Richard Bellis |
-| Music orchestrated by | Richard Bellis |
 | Musical Supervisor | Milton Setzer |
+| Orchestrator | Richard Bellis |
 | composer (additional music) | Michael Valente |
 | conductor | Milton Setzer |
 | orchestrator | Richard Bellis |
@@ -510,7 +507,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Stephen Nimmer |
 | Company Manager | Hans Hortig |
 | General Manager | Theatre Now, Inc. |

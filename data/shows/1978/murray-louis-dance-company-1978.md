@@ -41,22 +41,6 @@ people:
   swings: []
   standbys: []
   creative:
-    - department: "music"
-      role: "Composer"
-      name: "Maurice Ravel"
-      person_id: "pbp-mauriceravel"
-    - department: "music"
-      role: "Composer"
-      name: "J S Bach"
-      person_id: "49746"
-    - department: "music"
-      role: "Composer"
-      name: "Franz Schubert"
-      person_id: "36254"
-    - department: "music"
-      role: "Composer"
-      name: "Cole Porter"
-      person_id: "19271"
     - department: "direction"
       role: "Choreographer"
       name: "Murray Louis"
@@ -70,11 +54,11 @@ people:
       name: "Frank Garcia"
       person_id: "ibdbp-frankgarcia"
     - department: "design"
-      role: "lighting designed by"
+      role: "\"Moments\" lighting designed by"
       name: "Barrow"
       person_id: "ibdbp-barrow"
     - department: "design"
-      role: "Scenic Designer"
+      role: "\"Schubert\" scenic design by"
       name: "Alwin Nikolais"
       person_id: "ibdbp-alwinnikolais"
   producers: []
@@ -182,9 +166,7 @@ No guest appearances recorded.
 
 ## Music
 
-| Role | Person |
-| --- | --- |
-| Composer | Cole Porter, Franz Schubert, J S Bach, Maurice Ravel |
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -196,10 +178,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Moments" lighting designed by | Barrow |
+| "Schubert" scenic design by | Alwin Nikolais |
 | Costume Designer | Frank Garcia |
 | Lighting Designer | Alwin Nikolais |
-| Scenic Designer | Alwin Nikolais |
-| lighting designed by | Barrow |
 
 ## Producing and Management
 

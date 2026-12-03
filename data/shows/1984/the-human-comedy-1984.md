@@ -373,7 +373,7 @@ people:
       name: "Galt MacDermot"
       person_id: "37568"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Galt MacDermot"
       person_id: "37568"
     - department: "writing"
@@ -568,9 +568,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant to Ms. Ryack"
+      name: "Richard Schurkamp"
+      person_id: "93127"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -812,8 +812,8 @@ No guest appearances recorded.
 | Composer | Galt MacDermot |
 | Conductor | Tania León |
 | Music Orchestrations | Galt MacDermot |
-| Music orchestrated by | Galt MacDermot |
 | Musical Director | Galt MacDermot |
+| Orchestrator | Galt MacDermot |
 | conductor | Tania León |
 | musical director | Galt MacDermot |
 
@@ -865,7 +865,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant to Ms. Ryack | Richard Schurkamp |
 | Company Manager | David Conte |
 | General Manager | Laurel Ann Wilson |
 | Music Contractor | Charles C. Brown III |

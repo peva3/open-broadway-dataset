@@ -150,7 +150,7 @@ people:
       name: "Bobby Scott"
       person_id: "12333"
     - department: "music"
-      role: "Incidental music by"
+      role: "Incidental Music Composed by"
       name: "Bobby Scott"
       person_id: "12333"
     - department: "writing"
@@ -173,6 +173,10 @@ people:
       role: "Director"
       name: "George Devine"
       person_id: "38603"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - department: "design"
       role: "costume designer"
       name: "Dorothy Jeakins"
@@ -276,12 +280,34 @@ people:
       name: "Arthur M Brilant"
       person_id: "7159"
     - role: "Company Manager"
-      name: "A Gino Giglio"
-      person_id: "198"
+      name: "Manny Davis"
+      person_id: "ibdbp-mannydavis"
+    - role: "Assistant Stage Manager"
+      name: "Kathleen A Sullivan"
+      person_id: "62431"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
-  orchestra: []
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Anne Sullivan"
+      person_id: "ibdbp-annesullivan"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Bobby Scott"
+      person_id: "12333"
+      chair: null
+    - instrument: "Horns"
+      performer: "Frank Socolow"
+      person_id: "ibdbp-franksocolow"
+      chair: null
+    - instrument: "Bass"
+      performer: "Red Kelly"
+      person_id: "ibdbp-redkelly"
+      chair: null
+    - instrument: "Drums"
+      performer: "Kenny Hume"
+      person_id: "ibdbp-kennyhume"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Frederick Combs"
@@ -354,7 +380,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -450,13 +475,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bobby Scott |
-| Incidental music by | Bobby Scott |
+| Incidental Music Composed by | Bobby Scott |
 | composer (incidental music) | Bobby Scott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Michael Shurtleff |
 | Director | George Devine, Tony Richardson |
 | director | Tony Richardson |
 
@@ -485,11 +511,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
-| Assistant Stage Manager | James Stark |
+| Assistant Stage Manager | James Stark, Kathleen A Sullivan |
 | Casting | Michael Shurtleff |
-| Company Manager | A Gino Giglio, Arthur M Brilant, Gino Giglio |
+| Company Manager | Arthur M Brilant, Gino Giglio, Manny Davis |
 | General Manager | Jack Schlissel |
 | Press Representative | Bill Doll |
+| Production Assistant to Miss Rosenthal | Anne Sullivan |
 | Production Stage Manager | Del Hughes |
 | Production Supervisor | Neil C Hartley |
 | Stage Manager | James Stark, Kathleen A Sullivan |
@@ -505,7 +532,12 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Red Kelly |
+| Drums | Kenny Hume |
+| Horns | Frank Socolow |
+| Piano | Bobby Scott |
 
 ## Other Credits
 
@@ -547,7 +579,6 @@ The audience next sees Jo irritable and depressed by her pregnancy, with Geoff p
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

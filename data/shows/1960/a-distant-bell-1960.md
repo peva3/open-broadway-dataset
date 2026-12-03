@@ -213,6 +213,14 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Mason"
+      person_id: "92963"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
       role: "Assistant to the Designer"
       name: "Richard Mason"
       person_id: "92963"
@@ -404,7 +412,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Bill Hargate |
+| Assistant Costume Design by | Bill Hargate |
 | Assistant Scenic Design | Richard Mason |
+| Assistant Scenic Design by | Richard Mason |
 | Assistant to the Designer | Richard Mason |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |

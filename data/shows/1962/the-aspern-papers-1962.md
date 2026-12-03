@@ -241,6 +241,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Mr. Edwards"
+      name: "Robin Wagner"
+      person_id: "95189"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,6 +397,7 @@ No music credits recorded.
 | Advertising | Fred Golden |
 | Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Doreen Richards |
+| Assistant to Mr. Edwards | Richard Burns, Robin Wagner |
 | Company Manager | Herb Cherin |
 | General Manager | Richard Horner |
 | Press Representative | Lewis Harmon, Sol Jacobson |

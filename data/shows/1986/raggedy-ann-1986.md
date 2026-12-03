@@ -369,7 +369,7 @@ people:
       name: "Joe Raposo"
       person_id: "56476"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Stan Applebaum"
       person_id: "100781"
     - department: "music"
@@ -408,6 +408,10 @@ people:
       role: "Technical Director"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Helena Andreyko"
+      person_id: "45718"
     - department: "direction"
       role: "Technical Director"
       name: "Jeremiah J. Harris Associates"
@@ -508,6 +512,10 @@ people:
       role: "Make-up Designer"
       name: "Hiram Ortiz"
       person_id: "47086"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Donald K Donald"
@@ -588,9 +596,6 @@ people:
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Associate"
       name: "Peter Cromarty"
       person_id: "89086"
@@ -778,9 +783,9 @@ No guest appearances recorded.
 | Conductor | Ross Allen |
 | Lyricist | Joe Raposo |
 | Music Orchestrations | Stanley Applebaum |
-| Music orchestrated by | Stan Applebaum |
 | Musical Director | Ross Allen, Roy M Rogosin, Roy Rogosin |
 | Musical Supervisor | Louis St Louis |
+| Orchestrator | Stan Applebaum |
 | assistant conductor | Lawrence Yurman |
 | composer | Joe Raposo |
 | musical director | Roy Rogosin |
@@ -791,6 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Helena Andreyko |
 | Assistant Choreographer | Helena Andreyko |
 | Assistant to the Director | Helena Andreyko |
 | Choreographer | Patricia Birch |
@@ -805,6 +811,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Carrie F Robbins |
 | Costume Designer | Carrie Robbins |
 | Hair Design | Hiram Ortiz |
@@ -837,7 +844,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Albert Tavares, Johnson Liff Associates |
 | Company Manager | Marion Finkler |
 | Dance Captain | Steve Owsley |

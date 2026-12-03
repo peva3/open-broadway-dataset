@@ -140,10 +140,6 @@ people:
       role: "Scenic Designer"
       name: "Gates &amp; Morange"
       person_id: "pbp-gatesampmorange"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Gates  Morange"
-      person_id: "37806"
   producers:
     - role: "producer"
       name: "George C Tyler"
@@ -289,7 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | Gates  Morange, Gates &amp; Morange |
+| Scenic Designer | Gates &amp; Morange |
 | scenic designer | Gates  Morange |
 
 ## Producing and Management

@@ -124,9 +124,6 @@ people:
     - role: "Press Assistant"
       name: "Timothy Fisher"
       person_id: "105054"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -254,7 +251,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant to the General Manager | Dorothy Finn |
 | General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen, William Court Cohen |
 | Press Assistant | Timothy Fisher |

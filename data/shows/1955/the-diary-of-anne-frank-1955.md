@@ -114,7 +114,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Miep Gies, Edith Frank, Margot Frank, Mrs. Van Daan"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne Frank"
+      performer: "Dina Doronne"
+      person_id: "pbp-dinadoronne"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +184,18 @@ people:
       person_id: "65897"
     - department: "design"
       role: "Sound Design"
+      name: "Saki Oura"
+      person_id: "97827"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leland Watson"
+      person_id: "65897"
+    - department: "design"
+      role: "Sound Designer"
       name: "Saki Oura"
       person_id: "97827"
   producers:
@@ -489,11 +513,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -566,7 +588,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Frank | Dina Doronne | Understudy/Swing |
+| Miep Gies, Edith Frank, Margot Frank, Mrs. Van Daan | Joan Copeland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -600,8 +625,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Leland Watson |
+| Lighting Designer | Leland Watson |
 | Sound Design | Saki Oura |
+| Sound Designer | Saki Oura |
 | costume designer | Helene Pons |
 | lighting designer | Leland Watson |
 | make-up consultant for mr. schildkraut | Eddie Senz |
@@ -686,18 +714,18 @@ Frances Goodrich and Albert Hackett's play is based on the true story of a young
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-diary-of-anne-frank-2533): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

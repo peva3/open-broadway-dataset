@@ -240,6 +240,12 @@ people:
     - role: "General Press Representative"
       name: "David Rothenberg"
       person_id: "22220"
+    - role: "Production Assistant"
+      name: "Annette Segal"
+      person_id: "6004"
+    - role: "Production Assistant"
+      name: "Virigina Snow"
+      person_id: "108088"
     - role: "Casting"
       name: "Warren McClane"
       person_id: "109528"
@@ -491,6 +497,7 @@ No music credits recorded.
 | Master Electrician | Milton Smith |
 | Music Contractor | Vincent Rifici |
 | Press Assistant | Michael Alpert, Robin Rudd |
+| Production Assistant | Annette Segal, Virigina Snow |
 | Production Associate | Andre Goulston, Gabriel Katzka |
 | Production Stage Manager | Alan Hall |
 | advertising | Ingram Ash |

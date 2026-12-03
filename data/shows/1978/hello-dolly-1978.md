@@ -684,15 +684,6 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "General Manager"
-      name: "Schlissel & Kingwill, Inc."
-      person_id: "ibdbp-schlisselkingwillinc"
-    - role: "General Manager"
-      name: "Robert Buckley"
-      person_id: "ibdbp-robertbuckley"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -959,8 +950,8 @@ No guest appearances recorded.
 | Casting | Julie Hughes, TNI Casting |
 | Company Manager | Morry Efron |
 | Dance Captain | Ron Crofoot |
-| General Manager | Robert A Buckley, Robert Buckley, Schlissel & Kingwill, Inc., Schlissel &amp; Kingwill, Inc. |
-| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Manager | Robert A Buckley, Schlissel &amp; Kingwill, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Pat Tolson |
 | Production Supervisor | Jerry Herman |
 | Stage Manager | TL Boston |

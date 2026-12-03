@@ -374,6 +374,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Garry Fleming"
+      person_id: "ibdbp-garryfleming"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -520,6 +527,12 @@ people:
     - role: "production associate"
       name: "David Lowe"
       person_id: "22009"
+    - role: "Production Associate"
+      name: "David Lowe"
+      person_id: "22009"
+    - role: "Production Associate"
+      name: "Sue Davidson"
+      person_id: "101915"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -631,6 +644,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Marcia Maier |
 | Dancer | Mary Alice Bingham |
 | Dancer | Aura Vainio |
+| Dancer | Garry Fleming |
 | Duke of Czechogovinio | Willie Howard |
 | Lily Bedlington | Bibi Osterwald |
 | Mickey Sinclair | Robert Shackleton |
@@ -733,6 +747,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | David Lowe, Sue Davidson |
 | production associate | David Lowe |
 
 ## Orchestra

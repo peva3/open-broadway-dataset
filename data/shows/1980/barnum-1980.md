@@ -600,12 +600,6 @@ people:
     - role: "Producer"
       name: "Lois F Rosenfield"
       person_id: "68320"
-    - role: "Associate Producer"
-      name: "Steven A. Greenberg"
-      person_id: "pbp-stevenagreenberg"
-    - role: "Associate Producer"
-      name: "Michael Scharf"
-      person_id: "pbp-michaelscharf"
   crew:
     - role: "press representative"
       name: "David Powers"
@@ -679,6 +673,9 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Technical Supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
@@ -1256,7 +1253,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Michael Scharf, Steven A. Greenberg |
 | Producer | Cy Coleman, Judy Gordon, Lois F Rosenfield, Maurice Rosenfield |
 | producer | Lois F Rosenfield |
 | producer (in association with) | Irvin Feld |
@@ -1275,7 +1271,7 @@ No guest appearances recorded.
 | Press Representative | Barbara Carroll, David Powers |
 | Production Supervisor | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
-| Technical Supervisor | Pete Feller |
+| Technical Supervisor | Pete Feller, Peter Feller Sr. |
 | advertising | Scott Mauro |
 | assistant stage manager | Michael Mann |
 | casting | Jeremy Ritzer |

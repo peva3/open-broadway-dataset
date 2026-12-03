@@ -140,6 +140,12 @@ people:
       start: null
       end: null
     - character: "The Daughter"
+      performer: "Maureen McNalley"
+      person_id: "ibdbp-maureenmcnalley"
+      covers: null
+      start: null
+      end: null
+    - character: "The Daughter"
       performer: "Nancy Pinkerton"
       person_id: "83566"
       covers: null
@@ -388,6 +394,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | The Daughter | Maureen McNally | Understudy/Swing |
 | The Daughter | Nancy Pinkerton | Understudy/Swing |
+| The Daughter | Maureen McNalley | Understudy/Swing |
 | The Gentleman Caller | William Traylor | Understudy/Swing |
 | The Mother | Florence Stanley | Understudy/Swing |
 | The Son | James Ray | Understudy/Swing |

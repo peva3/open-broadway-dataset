@@ -309,6 +309,12 @@ people:
     - role: "Press Representative"
       name: "Fred Weterick"
       person_id: "36711"
+    - role: "Production Assistant"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to Jules Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,11 +472,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | William Becker |
+| Assistant to Jules Fisher | Marc B Weiss |
 | Casting | Terry Fay |
 | Company Manager | David Hedges |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Fred Weterick |
+| Production Assistant | Doris Blum |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
 | advertising | Fred Golden |

@@ -562,7 +562,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Maria Marchese del Monte Nee Di Orsano"
+    - character: "Maria (Marchese del Monte Nee Di Orsano)"
       performer: "Natalie Hall"
       person_id: "83813"
       billing: null
@@ -852,7 +852,7 @@ No pre-Broadway engagement recorded.
 | Leonora | Isabel Lane |
 | Luigi | William Lilling |
 | Maria | Natalie Hall |
-| Maria Marchese del Monte Nee Di Orsano | Natalie Hall |
+| Maria (Marchese del Monte Nee Di Orsano) | Natalie Hall |
 | Pappio | Andrew Tombes |
 | Pidgy | Billy Rey |
 | Rudolfo | John Clarke |

@@ -360,11 +360,11 @@ people:
       name: "Sheldon Harnick"
       person_id: "99680"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Frank Matosich, Jr."
       person_id: "pbp-frankmatosichjr"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -435,6 +435,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Kathleen Marshall"
+      person_id: "62518"
     - department: "direction"
       role: "Roundabout Marketing Director"
       name: "David B Steffen"
@@ -548,9 +552,17 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "David H Lawrence"
       person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Amy Appleyard"
+      person_id: "4332"
   producers:
     - role: "producer (original production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -676,6 +688,15 @@ people:
     - role: "Marketing Consultant"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "Music Preparation"
+      name: "Frank Matosich, Jr."
+      person_id: "pbp-frankmatosichjr"
+    - role: "Music Preparation"
+      name: "Donald Oliver"
+      person_id: "24345"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1460,10 +1481,10 @@ No guest appearances recorded.
 | Conductor | David Loud |
 | Lyricist | Sheldon Harnick |
 | Music Orchestrator | Don Walker, Frank Matosich, Jr. |
-| Music orchestrated by | Don Walker, Frank Matosich, Jr. |
 | Musical Director | David Loud |
 | Orchestrations for "A Romantic Atmosphere" | David Krane |
 | Orchestrations for "A Romantic Atmosphere" by | David Krane |
+| Orchestrator | Don Walker, Frank Matosich, Jr. |
 | associate conductor | Todd Ellison |
 | composer | Jerry Bock |
 | composer (dance music (additional)) | David Loud |
@@ -1475,6 +1496,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Kathleen Marshall |
 | Assistant Choreographer | Kathleen Marshall |
 | Assistant to the Director | Padraic Lillis |
 | Director | Scott Ellis |
@@ -1496,13 +1518,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Amy Appleyard |
+| Assistant Lighting Design by | Amy Appleyard |
 | Assistant to the Costume Designer | David Brooks, Kevin Brainerd |
 | Assistant to the Set Designer | Joanie Schlafer |
 | Associate Scenic Design | Ann Waugh |
+| Associate Scenic Design by | Ann Waugh |
 | Costume Design | David Charles, Jane Greenwood |
 | Costume Designer | David Charles, Jane Greenwood |
 | Hair and Wig Design | David H Lawrence |
-| Hair and Wig Design by | David H Lawrence |
+| Hair and Wig Designer | David H Lawrence |
 | Lighting Design | Peter Kaczorowski |
 | Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Tony Walton |
@@ -1544,6 +1568,7 @@ No guest appearances recorded.
 | General Manager | Niko Companies, Ltd. |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing Consultant | Margery Singer |
+| Music Preparation | Chelsea Music Services, Inc., Donald Oliver, Frank Matosich, Jr. |
 | Musical Coordinator | Seymour Red Press |
 | Production Manager | Jeremiah J Harris |
 | Production Stage Manager | Kathy J Faul |

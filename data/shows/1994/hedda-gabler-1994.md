@@ -132,6 +132,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jorgen Tesman"
+      performer: "Michael S. Ouimet"
+      person_id: "ibdbp-michaelsouimet"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +298,9 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
+    - role: "Dialect Coach"
+      name: "Elizabeth Smith"
+      person_id: "29754"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,6 +458,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bertha; Miss Julia Tesman | April Black | Understudy/Swing |
 | George Tesman | Michael Ouimet | Understudy/Swing |
 | Hedda Tesman; Thea Elvsted | Sarah Long | Understudy/Swing |
+| Jorgen Tesman | Michael S. Ouimet | Understudy/Swing |
 | Judge Brack | Robert Jason Jackson | Understudy/Swing |
 
 ## Cast Replacements
@@ -512,6 +522,7 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
 | Company Manager | Denys Baker |
+| Dialect Coach | Elizabeth Smith |
 | Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |

@@ -407,6 +407,10 @@ people:
       role: "Hair Designer"
       name: "Howard Leonard"
       person_id: "47468"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "producer"
       name: "Rory Rosegarten"
@@ -475,15 +479,24 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Music Preparation"
+      name: "Emily Grishman"
+      person_id: "30708"
+    - role: "Synthesizer Programmer"
+      name: "Tim Stella"
+      person_id: "105001"
+    - role: "Synthesizer Programmer"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - role: "Synthesizer Programmer"
+      name: "Larry Gates"
+      person_id: "64701"
     - role: "General Press Representative"
       name: "Henry Luhrman Associates"
       person_id: "46249"
     - role: "Casting"
       name: "Linda Watson"
       person_id: "67837"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -669,6 +682,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | John McKernon |
+| Associate Lighting Design by | John McKernon |
 | Costume Design | Gail Cooper Hecht |
 | Costume Designer | Gail Cooper Hecht |
 | Hair Design | Howard Leonard |
@@ -699,15 +713,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Lorna Littleway |
 | Casting | Linda Watson, Lynda Watson |
 | Dance Captain | Danielle P Connell |
 | General Manager | Frank Scardino, Frank Scardino Associates, Inc. |
 | General Press Representative | Henry Luhrman, Henry Luhrman Associates |
 | Music Contractor | Bill Meade |
+| Music Preparation | Emily Grishman |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Brian A Kaufman |
+| Synthesizer Programmer | Larry Gates, Larry Hochman, Tim Stella |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Lorna Littleway |
 | casting | Linda Watson |

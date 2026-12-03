@@ -443,6 +443,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Linda Goodrich"
+      person_id: "pbp-lindagoodrich"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -494,6 +500,26 @@ people:
       role: "Musical Supervisor"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Don Pippin"
+      person_id: "24069"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Christopher Isherwood"
@@ -506,6 +532,10 @@ people:
       role: "source material (based on play)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Bonnie Walker"
@@ -530,6 +560,10 @@ people:
       role: "Assistant Director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "B. J. Hanford"
+      person_id: "ibdbp-bjhanford"
     - department: "design"
       role: "scenic designer (original)"
       name: "Boris Aronson"
@@ -582,6 +616,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della Illien"
+      person_id: "90033"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Mark Haack"
+      person_id: "ibdbp-markhaack"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -665,6 +723,30 @@ people:
     - role: "Production Stage Manager"
       name: "Beverley Randolph"
       person_id: "10917"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Assistant Stage Manager"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - role: "Music Copyist"
+      name: "Chelsea Music"
+      person_id: "ibdbp-chelseamusic"
+    - role: "Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Assistant to Ron Field"
+      name: "Bonnie Walker"
+      person_id: "12453"
+    - role: "Assistant to the General Manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Assistant to Mr. Weiss"
+      name: "Susan A White"
+      person_id: "102020"
   orchestra:
     - instrument: "Keyboards"
       performer: "Fred Barton"
@@ -773,6 +855,74 @@ people:
     - instrument: "Woodwinds"
       performer: "Ken Berger"
       person_id: "63137"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jim Sedlar"
+      person_id: "ibdbp-jimsedlar"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dave Rogers"
+      person_id: "ibdbp-daverogers"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Porter Poindexter"
+      person_id: "90350"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jim Miller"
+      person_id: "pbp-jimmiller"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Samson Giat"
+      person_id: "ibdbp-samsongiat"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Violins"
+      performer: "Kathy Livolsi"
+      person_id: "ibdbp-kathylivolsi"
+      chair: null
+    - instrument: "Violins"
+      performer: "Elene Dumitrescu"
+      person_id: "pbp-elenedumitrescu"
+      chair: null
+    - instrument: "Violins"
+      performer: "Al Cavaliere"
+      person_id: "1549"
+      chair: null
+    - instrument: "Violins"
+      performer: "Max Tarr"
+      person_id: "77423"
+      chair: null
+    - instrument: "Violas"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Violas"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Vin Bell"
+      person_id: "ibdbp-vinbell"
+      chair: null
+    - instrument: "Tenor Saxophone in Girl Orchestra"
+      performer: "Sheila Cooper"
+      person_id: "99621"
+      chair: null
+    - instrument: "Drums in Girl Orchestra"
+      performer: "Barbara Merjan"
+      person_id: "8322"
+      chair: null
+    - instrument: "Trombone in Girl Orchestra"
+      performer: "Panchali Null"
+      person_id: "86703"
+      chair: null
+    - instrument: "Piano in Girl Orchestra"
+      performer: "Eve Potfora"
+      person_id: "32778"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1231,6 +1381,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sally Bowles | Mary Munger | Understudy/Swing |
 | Swing | Candy Cook | Understudy/Swing |
 | Swing | Aurelio Padron | Understudy/Swing |
+| Understudy/Swing | Linda Goodrich | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1250,10 +1401,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Michael Gibson |
+| Additional orchestrations by | Michael Gibson |
 | Associate Conductor | Fred Barton |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
 | Musical Director | Donald Chan |
-| Musical Supervisor | Donald Pippin |
+| Musical Supervisor | Don Pippin, Donald Pippin |
+| Orchestrator | Don Walker |
 | composer | John Kander |
 | dance music arranger | Ronald Melrose |
 | lyricist | Fred Ebb |
@@ -1267,6 +1422,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Ruth Mitchell |
+| Assistant. to the Choreographer | B. J. Hanford |
 | Director | Harold Prince |
 | assistant director | Ruth Mitchell |
 | assistant to the choreographer | Bonnie Walker |
@@ -1278,11 +1434,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Associate Scenic Design by | Mark Haack |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della Illien |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant lighting designer | Susan A White |
 | costume designer | Patricia Zipprodt |
 | hair designer | Phyllis Della Illien |
@@ -1306,11 +1468,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Stage Manager | Bonnie Walker |
+| Assistant to Mr. Weiss | Susan A White |
+| Assistant to Ron Field | Bonnie Walker |
+| Assistant to the General Manager | Wendy Orshan |
 | Associate Company Manager | Robert Nolan |
-| Company Manager | Rob Wallner |
+| Company Manager | Rob Wallner, Robert H Wallner |
 | Dance Captain | Bonnie Walker |
 | General Manager | Kevmar Productions, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Copyist | Chelsea Music, Mathilde Pincus |
 | Musical Coordinator | John Monaco |
 | Production Stage Manager | Beverley Randolph, Scott Faris |
 | Stage Manager | Robert Kellogg |
@@ -1331,22 +1498,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Banjo | Vin Bell |
 | Banjo and Guitar | Vinnie Bell |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Cello | Ellen Hassmen, Marisol Estada |
 | Concert Master | Elliot Rosoff |
 | Drums | John Gates |
+| Drums in Girl Orchestra | Barbara Merjan |
 | French Horn | Richard Price |
 | Keyboards | Fred Barton |
 | Member of the Girl Orchestra - Drums | Barbara Merjan |
 | Member of the Girl Orchestra - Piano | Eve Potfora |
 | Member of the Girl Orchestra - Tenor Saxophone | Sheila Cooper |
 | Member of the Girl Orchestra - Trombone | Panchali Null |
+| Piano in Girl Orchestra | Eve Potfora |
+| Tenor Saxophone in Girl Orchestra | Sheila Cooper |
 | Trombone | Jim Miller, Porter Poindexter |
+| Trombone in Girl Orchestra | Panchali Null |
+| Trombones | Jim Miller, Porter Poindexter |
 | Trumpet | David Rogers, James Sedlar |
+| Trumpets | Dave Rogers, Jim Sedlar |
 | Viola | Richard Spencer, Susan Follari |
+| Violas | Richard Spencer, Susan Follari |
 | Violin | Alfonso Cavaliere, Elene Dumitrescu, Katherine Livolsi-Landau, Max Tarr |
-| Woodwinds | Al Bloch, Ken Adams, Ken Berger, Robert Keller, Sampson Giat |
+| Violins | Al Cavaliere, Elene Dumitrescu, Kathy Livolsi, Max Tarr |
+| Woodwinds | Al Bloch, Ken Adams, Ken Berger, Robert Keller, Sampson Giat, Samson Giat |
 
 ## Other Credits
 
@@ -1421,6 +1597,7 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cabaret-imperial-theatre-vault-0000006036): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cabaret-4484): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

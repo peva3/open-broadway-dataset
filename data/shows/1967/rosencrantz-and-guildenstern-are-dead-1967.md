@@ -572,6 +572,24 @@ people:
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "Stage Manager"
+      name: "Andre St. Jean"
+      person_id: "ibdbp-andrestjean"
+    - role: "Assistant to Mr. Merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
+    - role: "Production Associate"
+      name: "Sylvia Schwartz"
+      person_id: "102717"
+    - role: "Production Associate"
+      name: "Lynn Middleton"
+      person_id: "ibdbp-lynnmiddleton"
+    - role: "Production Associate"
+      name: "Linda Patton"
+      person_id: "ibdbp-lindapatton"
+    - role: "Production Assistant to Mr. Heeley"
+      name: "Andre St. Jean"
+      person_id: "ibdbp-andrestjean"
   orchestra:
     - instrument: "musician"
       performer: "Bruce Levine"
@@ -1017,13 +1035,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | John Handy |
+| Assistant to Mr. Merrick | Helen Nickerson |
 | Casting | Michael Shurtleff |
 | Company Manager | Hugh McGauley, Richard Osorio |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern, Robert Larkin |
+| Production Assistant to Mr. Heeley | Andre St. Jean |
+| Production Associate | Linda Patton, Lynn Middleton, Sylvia Schwartz |
 | Production Stage Manager | Mitchell Erickson |
-| Stage Manager | Andre St John, Charles Blackwell |
+| Stage Manager | Andre St John, Andre St. Jean, Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | John Handy |
 | assistant to mr. merrick | Helen Nickerson |

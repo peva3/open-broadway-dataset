@@ -117,6 +117,10 @@ people:
       role: "Make-up Designer"
       name: "Steve Laporte"
       person_id: "101538"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. Corniche Productions"
@@ -301,6 +305,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Judy Dearing |
 | Costume Designer | Judy Dearing |
 | Lighting Design | F Mitchell Dana |

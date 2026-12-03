@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble - Nov 1985"
+      performer: "Keith Curran"
+      person_id: "62973"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Ensemble"
       performer: "Krista Neumann"
@@ -138,6 +145,24 @@ people:
     - character: "Mayor Koch"
       performer: "Scott Robertson"
       person_id: "99047"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "John Sloman"
+      person_id: "58569"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Steven Kosinski"
+      person_id: "ibdbp-stevenkosinski"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Freyda Thomas"
+      person_id: "ibdbp-freydathomas"
       covers: null
       start: null
       end: null
@@ -169,7 +194,7 @@ people:
       name: "Charles Strouse"
       person_id: "17016"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Bankey"
       person_id: "18010"
     - department: "music"
@@ -441,6 +466,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ken Jennings |
 | Ensemble | Krista Neumann |
 | Ensemble | Marion J Caffey |
+| Ensemble - Nov 1985 | Keith Curran |
 | Leona Helmsley | Ilene Kristen |
 | Mayor Koch | Lenny Wolpe |
 | Mayor Koch | Scott Robertson |
@@ -455,7 +481,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ensemble | John Sloman | Understudy/Swing |
 | Ensemble | Krista Neumann | Understudy/Swing |
+| Ensemble | Freyda Thomas | Understudy/Swing |
+| Ensemble | Steven Kosinski | Understudy/Swing |
 | Mayor Koch | Scott Robertson | Understudy/Swing |
 
 ## Cast Replacements
@@ -474,8 +503,8 @@ No guest appearances recorded.
 | Conductor | Michael Kosarin |
 | Lyricist | Charles Strouse |
 | Music Orchestrations | Christopher Bankey |
-| Music orchestrated by | Christopher Bankey |
 | Musical Director | Michael Kosarin |
+| Orchestrator | Christopher Bankey |
 | musical director | Michael Kosarin |
 | orchestrator | Christopher Bankey |
 

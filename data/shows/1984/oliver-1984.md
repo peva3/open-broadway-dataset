@@ -687,10 +687,6 @@ people:
       role: "Lyricist"
       name: "Lionel Bart"
       person_id: "67897"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Eric Rogers"
-      person_id: "31238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
@@ -779,6 +775,18 @@ people:
       role: "Sound Designer"
       name: "Jack Mann"
       person_id: "50460"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Charles Schoonmaker"
+      person_id: "16959"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
@@ -874,15 +882,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -1107,7 +1109,6 @@ No guest appearances recorded.
 | Assistant Musical Director | Arthur Wagner |
 | Composer | Lionel Bart |
 | Lyricist | Lionel Bart |
-| Music orchestrated by | Eric Rogers |
 | Musical Director | John Lesko |
 | Orchestrator | Eric Rogers |
 | assistant musical director | Arthur Wagner |
@@ -1129,8 +1130,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Charles Schoonmaker |
+| Associate Costume Design by | Charles Schoonmaker |
 | Associate Lighting Design | Ruth Roberts |
+| Associate Lighting Design by | Ruth Roberts |
 | Associate Scenic Design | David Chapman |
+| Associate Scenic Design by | David Chapman |
 | Costume Design | Sean Kenny |
 | Costume Designer | Sean Kenny |
 | Lighting Design | Andrew Bridge |
@@ -1159,17 +1163,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Richard Jay Alexander |
 | Casting | Johnson Liff Associates |
 | Company Manager | Steven H David |
 | Dance Captain | Richard Jay Alexander |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Manager | Paul MacKay |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Bethe Ward |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Jay Alexander |
 | casting | Johnson Liff Associates |

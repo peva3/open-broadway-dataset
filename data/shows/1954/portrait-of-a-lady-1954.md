@@ -237,6 +237,12 @@ people:
     - role: "General Manager"
       name: "Oscar Olesen"
       person_id: "86252"
+    - role: "Production Assistant"
+      name: "Joan Hassett"
+      person_id: "55923"
+    - role: "Assistant to Mr. Quintero"
+      name: "Leigh Connell"
+      person_id: "65803"
   orchestra:
     - instrument: "Piano Accompanist"
       performer: "Baldwin Bergersen"
@@ -390,12 +396,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Quintero | Leigh Connell |
 | Assistant to William and Jean Eckart | Klaus Holm |
 | Casting | Terry Fay |
 | Company Manager | Clarence Taylor |
 | General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
 | Press Representative | Martin Shwartz |
+| Production Assistant | Joan Hassett |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | Michael Thoma |
 | assistant to mr. quintero | Leigh Connell |

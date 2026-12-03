@@ -202,6 +202,14 @@ people:
       role: "Costume Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -209,6 +217,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA (Robert Whitehead, Managing Director)"
+      person_id: "ibdbp-antarobertwhiteheadmanagingdirector"
   crew:
     - role: "stage manager"
       name: "James Gelb"
@@ -222,6 +233,9 @@ people:
     - role: "General Manager"
       name: "Joseph Harris"
       person_id: "59656"
+    - role: "Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,14 +378,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -379,7 +395,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Joseph Harris |
-| Stage Manager | James S Gelb |
+| Stage Manager | James Gelb, James S Gelb |
 | general manager | Joseph Harris |
 | stage manager | James Gelb |
 
@@ -426,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-anta-playhouse-vault-0000005328): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/golden-boy-2184): opening-night credits, orchestra and understudies.

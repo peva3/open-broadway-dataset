@@ -102,6 +102,21 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "General Manager"
+      name: "Sherman Gross"
+      person_id: "99789"
+    - role: "Company Manager"
+      name: "Jim Awe"
+      person_id: "ibdbp-jimawe"
+    - role: "Production Stage Manager"
+      name: "Rémi Julien"
+      person_id: "ibdbp-remijulien"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising"
+      name: "Betty Valdes"
+      person_id: "10836"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,8 +261,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Betty Valdes, Michael DeLuise |
+| Company Manager | Jim Awe |
+| General Manager | Sherman Gross |
 | Press Representative | Jeffrey Richards Associates, Robert Ganshaw |
-| Production Stage Manager | Remy Julien |
+| Production Stage Manager | Remy Julien, Rémi Julien |
 | Production Supervisor | Christopher Dunlop |
 | press representative | Robert Ganshaw |
 | production stage manager | Remy Julien |
@@ -298,4 +316,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aaah-oui-genty-4108): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

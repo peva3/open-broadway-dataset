@@ -232,6 +232,9 @@ people:
     - role: "Press Assistant"
       name: "Stanley F. Kaminsky"
       person_id: "pbp-stanleyfkaminsky"
+    - role: "Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,6 +399,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Smith | David Guthrie |
 | Casting | Terry Fay |
 | Company Manager | Ben Rosenberg |
 | General Press Representative | Samuel Lurie, Warren Pincus |

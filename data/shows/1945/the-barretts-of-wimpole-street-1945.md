@@ -195,6 +195,14 @@ people:
       role: "Costume Design"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Katharine Cornell"
@@ -230,6 +238,9 @@ people:
     - role: "Press Representative"
       name: "Regina Crewe"
       person_id: "pbp-reginacrewe"
+    - role: "Company Manager"
+      name: "William Tisdale"
+      person_id: "111605"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,7 +383,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jo Mielziner |
+| Costume Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
@@ -386,7 +399,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | William G Tisdale |
+| Company Manager | William G Tisdale, William Tisdale |
 | General Manager | Gertrude Macy |
 | Press Representative | Regina Crewe, William Fields |
 | Stage Manager | Elaine Perry |
@@ -439,3 +452,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Barretts of Wimpole Street](https://en.wikipedia.org/wiki/The_Barretts_of_Wimpole_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-barretts-of-wimpole-street-1688): opening-night credits, orchestra and understudies.

@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Blossom"
+      performer: "Earl Jones"
+      person_id: "ibdbp-earljones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -113,12 +120,20 @@ people:
       role: "Staging"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Director"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
     - department: "design"
       role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -131,7 +146,25 @@ people:
     - role: "Producer"
       name: "Russel Crouse"
       person_id: "96912"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Herman Bernstein"
+      person_id: "46776"
+    - role: "Company Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "General Stage Manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Stage Manager"
+      name: "June Stewart"
+      person_id: "61510"
+    - role: "Press Representative"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -174,7 +207,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -227,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blossom | Robert Earl Jones |
+| Blossom | Earl Jones |
 | Colonel | Edward Cooper |
 | Digger | John Campbell |
 | Kiwi | Victor Chapin |
@@ -258,6 +291,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bretaigne Windust |
 | Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
@@ -266,6 +300,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -277,7 +312,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Leo Rose |
+| General Manager | Herman Bernstein |
+| General Stage Manager | Walter Wagner |
+| Press Representative | Anne Woll, Richard Maney |
+| Stage Manager | June Stewart |
 
 ## Orchestra
 
@@ -312,7 +353,6 @@ Dunn comes to the ward and tells Lachie that he can return to Scotland immediate
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -324,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hasty Heart](https://en.wikipedia.org/wiki/The_Hasty_Heart) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-hasty-heart-1618): opening-night credits, orchestra and understudies.

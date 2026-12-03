@@ -243,6 +243,9 @@ people:
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
+    - role: "Assistant to Mr. Jampolis"
+      name: "Karen Roston"
+      person_id: "61830"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,6 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Jampolis | Karen Roston |
 | General Manager | Leonard Soloway |
 | Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Ben Janney |

@@ -185,6 +185,9 @@ people:
     - role: "Production Stage Manager"
       name: "Peter Pell"
       person_id: "89377"
+    - role: "Production Associate"
+      name: "Jacqueline Adams"
+      person_id: "50921"
     - role: "Press Representative"
       name: "Samuel J Friedman"
       person_id: "98353"
@@ -347,6 +350,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman, Samuel J Friedman |
+| Production Associate | Jacqueline Adams |
 | Production Stage Manager | Peter Pell |
 | press representative | Bill Doll |
 | production associate | Jacqueline Adams |

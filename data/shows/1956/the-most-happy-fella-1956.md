@@ -685,17 +685,13 @@ people:
       name: "Frank Loesser"
       person_id: "35685"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
       role: "Orchestra and choral direction by"
       name: "Herbert Greene"
       person_id: "46612"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Sam Farber"
-      person_id: "98077"
     - department: "writing"
       role: "source material (based on film)"
       name: "Sidney Howard"
@@ -760,6 +756,10 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Lynn Loesser"
@@ -819,6 +819,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Music Contractor"
+      name: "Al Nano"
+      person_id: "1645"
+    - role: "2nd Assistant to Mr. Mielziner"
+      name: "Ming Cho Lee"
+      person_id: "80250"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1217,13 +1223,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Sam Farber |
 | Composer | Frank Loesser |
 | Lyricist | Frank Loesser |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Orchestra and choral direction | Herbert Greene |
 | Orchestra and choral direction by | Herbert Greene |
+| Orchestrator | Don Walker |
 | assistant conductor | Sam Farber |
 | lyricist | Frank Loesser |
 | musical director | Herbert Greene |
@@ -1244,6 +1249,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd assistant designer to mr. mielziner | Ming Cho Lee |
+| Assistant Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Motley |
 | Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
@@ -1264,9 +1270,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant to Mr. Mielziner | Ming Cho Lee |
 | Assistant Stage Manager | Arthur Rubin |
 | Company Manager | Joseph Harris |
 | General Manager | Max Allentuck |
+| Music Contractor | Al Nano |
 | Press Representative | Arthur Cantor, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Henri Caubisens, Terence Little |

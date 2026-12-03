@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Third Guard"
+      performer: "Alexis Tcherkassky"
+      person_id: "ibdbp-alexistcherkassky"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -648,6 +655,7 @@ No pre-Broadway engagement recorded.
 | Solom's Wife | Roberta Bellininger |
 | The Elder | John Hendrick |
 | Third Guard | Alexei Tcherkassky |
+| Third Guard | Alexis Tcherkassky |
 | Uriah | Mark Schweid |
 | Uriah's Wife | Kay Wilt |
 | Zebulon | Hannam Clark |

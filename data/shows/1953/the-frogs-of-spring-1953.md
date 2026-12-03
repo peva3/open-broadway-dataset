@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
+    - department: "direction"
+      role: "Director"
+      name: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -159,6 +163,18 @@ people:
       person_id: "12475"
     - department: "design"
       role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
       name: "Alvin Colt"
       person_id: "4089"
   producers:
@@ -301,6 +317,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Burgess Meredith |
 | Staging | Burgess Meredith |
 | director (staging) | Meredith |
 
@@ -309,8 +326,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Boris Aronson |
+| Lighting Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Alvin Colt |
 | scenic designer | Boris Aronson |
 
@@ -371,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-frogs-of-spring-2378): opening-night credits, orchestra and understudies.

@@ -689,9 +689,6 @@ people:
     - role: "Associated Producer"
       name: "John J Wildberg"
       person_id: "57825"
-    - role: "Associate Producer"
-      name: "John Wildberg"
-      person_id: "58832"
   crew:
     - role: "stage manager"
       name: "Frank Coletti"
@@ -993,7 +990,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | John Wildberg |
 | Associated Producer | John J Wildberg |
 | Producer | Cheryl Crawford |
 | associate producer | John Wildberg |

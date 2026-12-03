@@ -506,6 +506,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nine of Clubs"
+      performer: "Sgt. Thomas Grace"
+      person_id: "ibdbp-sgtthomasgrace"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heart"
+      performer: "Pvt. James Rafferty"
+      person_id: "ibdbp-pvtjamesrafferty"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -526,6 +540,10 @@ people:
       role: "Conductor"
       name: "Tibor Kozma"
       person_id: "104880"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Addinsell"
+      person_id: "92459"
     - department: "writing"
       role: "playwright"
       name: "Eva Le Gallienne"
@@ -562,6 +580,10 @@ people:
       role: "Choreographer"
       name: "Ruth Wilton"
       person_id: "97489"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -578,6 +600,14 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Rowe Paddock"
+      person_id: "89534"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Rita Hassan"
@@ -588,6 +618,9 @@ people:
     - role: "Producer"
       name: "Rita Hassan"
       person_id: "93483"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -705,6 +738,7 @@ No pre-Broadway engagement recorded.
 | Heart | Dan Scott |
 | Heart | Gerald McCormack |
 | Heart | Robert Eric Carlson |
+| Heart | Pvt. James Rafferty |
 | Heart; Marionette Operator | Walter Neal |
 | Heart; Marionette Operator | Michel Corhan |
 | Heart; Marionette Operator | James Rafferty |
@@ -723,6 +757,7 @@ No pre-Broadway engagement recorded.
 | Marionette Operator; Nine of Clubs | Thomas Grace |
 | Marionette Operator; Other Voice | Mary Alice Moore |
 | Nine of Clubs | Thomas Grace |
+| Nine of Clubs | Sgt. Thomas Grace |
 | Other Voice | Eli Wallach |
 | Performer | Eugene Stuckman |
 | Performer | Henry Jones |
@@ -761,6 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Addinsell |
 | Conductor | Tibor Kozma |
 | Musical Director | Tibor Kozma |
 | composer/lyricist | Richard Addinsell |
@@ -771,6 +807,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Ruth Wilton |
+| Director | Eva LeGallienne |
 | Staging | Eva LeGallienne |
 | choreographer | Ruth Wilton |
 | director (staging) | Eva Le Gallienne |
@@ -780,7 +817,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | Robert Rowe Paddock |
+| Scenic Designer | Robert Rowe Paddock |
 | costume designer | Noel Taylor |
 | scenic designer | Robert Rowe Paddock |
 
@@ -788,7 +827,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | American Repertory Theater, Rita Hassan |
+| Producer | American Repertory Theater, Rita Hassan, The American Repertory Theatre |
 | producer | Rita Hassan |
 
 ## Stage Crew
@@ -841,3 +880,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alice-in-wonderland-1542): opening-night credits, orchestra and understudies.

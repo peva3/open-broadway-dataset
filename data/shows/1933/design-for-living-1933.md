@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "scenic designer"
       name: "Gladys E Calthrop"
@@ -288,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
 | Staging | Noel Coward |
 | director (staging) | Noel Coward |
 

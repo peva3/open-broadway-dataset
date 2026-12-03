@@ -1139,6 +1139,10 @@ people:
       role: "Sketches by"
       name: "Harold J Rome"
       person_id: "43326"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Joseph Erens"
+      person_id: "59575"
     - department: "direction"
       role: "director (dialogue)"
       name: "Arthur Pierson"
@@ -1258,6 +1262,15 @@ people:
     - role: "Stage Manager"
       name: "Fred DeCordova"
       person_id: "36376"
+    - role: "Assistant to Mr. Anderson"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+    - role: "Assistant to Watson Barratt"
+      name: "Albert A Ostrander"
+      person_id: "1992"
+    - role: "Assistant to Miles White"
+      name: "Mary Grant"
+      person_id: "75818"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1668,6 +1681,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miles White | Mary Grant |
+| Assistant to Mr. Anderson | Saint Subber |
+| Assistant to Watson Barratt | Albert A Ostrander |
 | Associate Press Representative | Howard Newman |
 | Company Manager | Phil Adler, Philip Adler |
 | Production Manager | Archie Thomson |

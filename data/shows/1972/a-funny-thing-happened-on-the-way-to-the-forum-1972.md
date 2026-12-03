@@ -266,11 +266,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Irwin Kostal"
-      person_id: "48834"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
@@ -684,8 +680,7 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Sid Ramin |
-| Music orchestrated by | Irwin Kostal, Sid Ramin |
-| Orchestrator | Irwin Kostal |
+| Orchestrator | Irwin Kostal, Sid Ramin |
 | composer | Stephen Sondheim |
 | dance music (additional) | Richard De+Benidictis |
 | dance music arranger | Hal Schaefer |

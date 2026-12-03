@@ -236,12 +236,20 @@ people:
       role: "Staging"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Settings by"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -251,7 +259,22 @@ people:
     - role: "Producer"
       name: "Albert Lewis"
       person_id: "2146"
-  crew: []
+  crew:
+    - role: "Business Manager"
+      name: "Ralph Kravette"
+      person_id: "91102"
+    - role: "Stage Manager"
+      name: "Albert West"
+      person_id: "2283"
+    - role: "Assistant Stage Manager"
+      name: "Burton Lewis"
+      person_id: "13580"
+    - role: "General Press Representative"
+      name: "Karl N Bernstein"
+      person_id: "61920"
+    - role: "Associate Press Representative"
+      name: "Max Gendel"
+      person_id: "77334"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,7 +317,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -393,6 +415,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
@@ -401,6 +424,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Settings by | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -412,7 +436,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Burton Lewis |
+| Associate Press Representative | Max Gendel |
+| Business Manager | Ralph Kravette |
+| General Press Representative | Karl N Bernstein |
+| Stage Manager | Albert West |
 
 ## Orchestra
 
@@ -443,7 +473,6 @@ An entertainment committee chairman rounds up past vaudeville headliners for an 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -455,3 +484,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Off to Buffalo](https://en.wikipedia.org/wiki/Off_to_Buffalo) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/off-to-buffalo-12432): opening-night credits, orchestra and understudies.

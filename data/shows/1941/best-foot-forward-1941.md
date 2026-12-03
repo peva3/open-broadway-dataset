@@ -694,6 +694,10 @@ people:
       role: "Orchestrator"
       name: "Hans Spialek"
       person_id: "43127"
+    - department: "music"
+      role: "Conductor"
+      name: "Archie Bleyer"
+      person_id: "ibdbp-archiebleyer"
     - department: "writing"
       role: "Book Writer"
       name: "John Cecil Holm"
@@ -956,7 +960,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Hugh Martin, Ralph Blane |
-| Conductor | Archey Bleyer |
+| Conductor | Archey Bleyer, Archie Bleyer |
 | Lyricist | Hugh Martin, Ralph Blane |
 | Orchestration | Don Walker, Hans Spialek |
 | Orchestrator | Don Walker, Hans Spialek |

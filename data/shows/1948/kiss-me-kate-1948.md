@@ -548,6 +548,12 @@ people:
       start: null
       end: null
     - character: "Lois Lane / Bianca"
+      performer: "Louise Howard"
+      person_id: "ibdbp-louisehoward"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
       performer: "Joan Kibrig"
       person_id: "55946"
       covers: null
@@ -756,6 +762,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bill Lilling"
       person_id: "11192"
+    - role: "Assistant to Mr. Ayers"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - role: "Assistant to Mr. Ayers"
+      name: "Forrest Thayer"
+      person_id: "34450"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1407,6 +1419,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lilli Vanessi / Katharine | Peggy Ferris | Understudy/Swing |
 | Lois Lane / Bianca | Gay Laurence | Understudy/Swing |
 | Lois Lane / Bianca | Joan Kibrig | Understudy/Swing |
+| Lois Lane / Bianca | Louise Howard | Understudy/Swing |
 | Paul | Fred Davis | Understudy/Swing |
 | Second Man | Dan Brennan | Understudy/Swing |
 
@@ -1483,6 +1496,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill Lilling, Dan Brennan, William Lilling |
+| Assistant to Mr. Ayers | Forrest Thayer, Peter Wolf |
 | Assistant to Mr. Ayers (Costumes) | Forrest Thayer |
 | Assistant to Mr. Ayers (Scenery) | Peter Wolf |
 | Dance Captain | Glen Tetley |

@@ -37,12 +37,142 @@ people:
       start: null
       end: null
       note: null
+    - character: "Szwejcerkez"
+      performer: "Juliusz Berger"
+      person_id: "ibdbp-juliuszberger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Escorting Soldier"
+      performer: "Mieczyslaw Bram"
+      person_id: "ibdbp-mieczyslawbram"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cook"
+      performer: "Seweryn Dalecki"
+      person_id: "ibdbp-seweryndalecki"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Copyist"
+      performer: "Izaak Dogim"
+      person_id: "ibdbp-izaakdogim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivette"
+      performer: "Dina Fijalkowska"
+      person_id: "ibdbp-dinafijalkowska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peasant's Wife"
+      performer: "Maria Fridman"
+      person_id: "ibdbp-mariafridman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Artisan"
+      performer: "Henryk Grynberg"
+      person_id: "ibdbp-henrykgrynberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katrin"
+      performer: "Ruth Kaminska"
+      person_id: "ibdbp-ruthkaminska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Artisan's Mother"
+      performer: "Ruth Kowalska"
+      person_id: "ibdbp-ruthkowalska"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eilif"
+      performer: "Karol Latowicz"
+      person_id: "ibdbp-karollatowicz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Sergeant Major"
+      performer: "Herman Lercher"
+      person_id: "ibdbp-hermanlercher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Chaplain"
+      performer: "Marian Melman"
+      person_id: "ibdbp-marianmelman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with a patch on his eye"
+      performer: "Jósef Retik"
+      person_id: "ibdbp-josefretik"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feldfebel"
+      performer: "Samuel Rettig"
+      person_id: "ibdbp-samuelrettig"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier"
+      performer: "Abraham Rozenbaum"
+      person_id: "ibdbp-abrahamrozenbaum"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armorer"
+      performer: "Marian Rudenski"
+      person_id: "ibdbp-marianrudenski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Commander"
+      performer: "Szymon Szurmiej"
+      person_id: "ibdbp-szymonszurmiej"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Recruiting Soldier"
+      performer: "Michael Szwejlich"
+      person_id: "ibdbp-michaelszwejlich"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer"
+      name: "Paul Dessau"
+      person_id: "87554"
+    - department: "music"
+      role: "Composer"
       name: "Paul Dessau"
       person_id: "87554"
     - department: "writing"
@@ -61,12 +191,20 @@ people:
       role: "Director"
       name: "Ida Kaminska"
       person_id: "48036"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Joe Pasmanik"
+      person_id: "ibdbp-joepasmanik"
     - department: "design"
       role: "scenic designer"
       name: "Zenobius Strzelecki"
       person_id: "112578"
     - department: "design"
       role: "Scenic Design"
+      name: "Zenobius Strzelecki"
+      person_id: "112578"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Zenobius Strzelecki"
       person_id: "112578"
   producers:
@@ -85,7 +223,28 @@ people:
     - role: "Original Producer"
       name: "Jewish State Theater of Poland"
       person_id: "pbp-jewishstatetheaterofpoland"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Richard Seader"
+      person_id: "93132"
+    - role: "Company Manager"
+      name: "Lawrence Rothman"
+      person_id: "65377"
+    - role: "Production Manager"
+      name: "Eugenia Blumenfeld-Lauterpacht"
+      person_id: "ibdbp-eugeniablumenfeldlauterpacht"
+    - role: "Stage Manager"
+      name: "Mieczyslaw Bram"
+      person_id: "ibdbp-mieczyslawbram"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Representative for Yiddish Press"
+      name: "Benjamin Rothman"
+      person_id: "pbp-benjaminrothman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -128,7 +287,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -179,7 +337,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Armorer | Marian Rudenski |
+| Copyist | Izaak Dogim |
+| Eilif | Karol Latowicz |
+| Escorting Soldier | Mieczyslaw Bram |
+| Feldfebel | Samuel Rettig |
+| Ivette | Dina Fijalkowska |
+| Katrin | Ruth Kaminska |
+| Man with a patch on his eye | Jósef Retik |
 | Mother Courage | Ida Kaminska |
+| Peasant's Wife | Maria Fridman |
+| Recruiting Soldier | Michael Szwejlich |
+| Soldier | Abraham Rozenbaum |
+| Szwejcerkez | Juliusz Berger |
+| The Chaplain | Marian Melman |
+| The Commander | Szymon Szurmiej |
+| The Cook | Seweryn Dalecki |
+| The Sergeant Major | Herman Lercher |
+| Young Artisan | Henryk Grynberg |
+| Young Artisan's Mother | Ruth Kowalska |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -199,6 +375,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Dessau |
 | composer | Paul Dessau |
 
 ## Direction and Choreography
@@ -206,6 +383,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Ida Kaminska |
+| Technical Director | Joe Pasmanik |
 | director | Ida Kaminska |
 
 ## Design
@@ -213,6 +391,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Zenobius Strzelecki |
+| Scenic Designer | Zenobius Strzelecki |
 | scenic designer | Zenobius Strzelecki |
 
 ## Producing and Management
@@ -226,7 +405,14 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Lawrence Rothman |
+| General Manager | Richard Seader |
+| Press Representative | Ben Kornzweig, Reginald Denenholz |
+| Production Manager | Eugenia Blumenfeld-Lauterpacht |
+| Representative for Yiddish Press | Benjamin Rothman |
+| Stage Manager | Mieczyslaw Bram |
 
 ## Orchestra
 
@@ -267,7 +453,6 @@ When Mother Courage is trading in the Protestant city of Halle, Kattrin is left 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -280,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mother Courage and Her Children](https://en.wikipedia.org/wiki/Mother_Courage_and_Her_Children) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mother-courage-and-her-children-billy-rose-theatre-vault-0000002764): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mother-courage-and-her-children-3378): opening-night credits, orchestra and understudies.

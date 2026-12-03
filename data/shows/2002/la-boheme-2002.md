@@ -1134,7 +1134,7 @@ people:
       chair: null
     - instrument: "Clarinet/Bass Clarinet"
       performer: "Larry Guy"
-      person_id: "pbp-larryguy"
+      person_id: "ibdbp-larryguy"
       chair: null
     - instrument: "Flute/Piccolo"
       performer: "Bob Bush"

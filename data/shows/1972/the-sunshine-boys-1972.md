@@ -195,7 +195,7 @@ people:
     - department: "direction"
       role: "Assistant to the Director"
       name: "Ted Chapin"
-      person_id: "pbp-tedchapin"
+      person_id: "ibdbp-tedchapin"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -314,9 +314,6 @@ people:
     - role: "Casting"
       name: "Otto &amp; Windsor"
       person_id: "pbp-ottoampwindsor"
-    - role: "Casting"
-      name: "Otto  Windsor"
-      person_id: "86337"
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
@@ -603,7 +600,7 @@ No music credits recorded.
 | Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | James Bernardi |
 | Assistant to Ms. Musser | Spencer Mosse |
-| Casting | Otto  Windsor, Otto &amp; Windsor |
+| Casting | Otto &amp; Windsor |
 | General Manager | Jose Véga |
 | Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Solters / Sabinson / Roskin Inc. |
 | Production Supervisor | Tom Porter |

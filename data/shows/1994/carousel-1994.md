@@ -689,6 +689,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lisa Mayer"
+      person_id: "68027"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Mullin"
+      performer: "Natascia A Díaz"
+      person_id: "83872"
+      covers: null
+      start: null
+      end: null
+    - character: "Fairground Boy"
+      performer: "Alexies Sânchez"
+      person_id: "2800"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ilene Bergelson"
+      person_id: "pbp-ilenebergelson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gregg Engle"
+      person_id: "pbp-greggengle"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Jovovich"
+      person_id: "99005"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "James Barbour"
+      person_id: "51196"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "Marcus Lovett"
+      person_id: "72228"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Bigelow"
+      performer: "Michael Park"
+      person_id: "79046"
+      covers: null
+      start: null
+      end: null
+    - character: "Nettie Fowler, Mrs. Mullin"
+      performer: "Anne Allgood"
+      person_id: "5770"
+      covers: null
+      start: null
+      end: null
+    - character: "David Bascombe, Enoch Snow"
+      performer: "Darius de Haas"
+      person_id: "21281"
+      covers: null
+      start: null
+      end: null
+    - character: "Jigger Craigin"
+      performer: "Jeffrey James"
+      person_id: "54309"
+      covers: null
+      start: null
+      end: null
+    - character: "Starkeeper"
+      performer: "Peter Maloney"
+      person_id: "89312"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Heather McFadden"
+      person_id: "44880"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jordan"
+      performer: "Jennifer Prescott"
+      person_id: "54585"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -728,6 +818,18 @@ people:
       role: "Music Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "writing"
       role: "lct dramaturg"
       name: "Anne Cattaneo"
@@ -744,6 +846,10 @@ people:
       role: "LCT Dramaturg"
       name: "Anne Cattaneo"
       person_id: "5791"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "lct casting director"
       name: "Daniel Swee"
@@ -832,6 +938,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Sir Kenneth MacMillan's choreography staged by"
+      name: "Jane Elliott"
+      person_id: "52553"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -928,6 +1038,58 @@ people:
       role: "Assistant Lighting Design"
       name: "Kevin Lawson"
       person_id: "63662"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Guy Nicholson"
+      person_id: "42362"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Christina Giannelli"
+      person_id: "17861"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Gerry Amies"
+      person_id: "pbp-gerryamies"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Kevin Lawson"
+      person_id: "63662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jim Bay"
+      person_id: "55438"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1938,25 +2100,40 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Billy Bigelow | Tony Capone | Understudy/Swing |
 | Billy Bigelow | Duane Boutté | Understudy/Swing |
+| Billy Bigelow | James Barbour | Understudy/Swing |
+| Billy Bigelow | Marcus Lovett | Understudy/Swing |
+| Billy Bigelow | Michael Park | Understudy/Swing |
 | Carrie Pipperidge | Lovette George | Understudy/Swing |
 | Carrie Pipperidge; Nettie Fowler | Paula Newsome | Understudy/Swing |
+| David Bascombe, Enoch Snow | Darius de Haas | Understudy/Swing |
 | David Bascombe; Jigger Craigin | Brian d'Arcy James | Understudy/Swing |
 | David Bascombe; Starkeeper | Devin Richards | Understudy/Swing |
 | Fairground Boy | Alex Sanchez | Understudy/Swing |
+| Fairground Boy | Alexies Sânchez | Understudy/Swing |
 | Fairground Boy | Glen Harris | Understudy/Swing |
 | Jigger Craigin | Taye Diggs | Understudy/Swing |
+| Jigger Craigin | Jeffrey James | Understudy/Swing |
 | Julie Jordan | Cindy Robinson | Understudy/Swing |
+| Julie Jordan | Jennifer Prescott | Understudy/Swing |
 | Julie Jordan | Lauren Ward | Understudy/Swing |
 | Louise | Dana Stackpole | Understudy/Swing |
+| Louise | Heather McFadden | Understudy/Swing |
 | Louise | Jennifer Alexander | Understudy/Swing |
 | Mrs. Mullin | Endalyn Taylor Shellman | Understudy/Swing |
+| Mrs. Mullin | Natascia A Díaz | Understudy/Swing |
 | Mrs. Mullin | Natascia Diaz | Understudy/Swing |
 | Mrs. Mullin; Nettie Fowler | Rebecca Eichenberger | Understudy/Swing |
+| Nettie Fowler, Mrs. Mullin | Anne Allgood | Understudy/Swing |
+| Starkeeper | Peter Maloney | Understudy/Swing |
 | Starkeeper | Robert Breuler | Understudy/Swing |
 | Swing | Reggie Valdez | Understudy/Swing |
 | Swing | Lisa A. Mayer | Understudy/Swing |
 | Swing; Enoch Snow | Thomas Titone | Understudy/Swing |
 | Swing; Louise | Donna Rubin | Understudy/Swing |
+| Understudy/Swing | Lisa Mayer | Understudy/Swing |
+| Understudy/Swing | Scott Jovovich | Understudy/Swing |
+| Understudy/Swing | Gregg Engle | Understudy/Swing |
+| Understudy/Swing | Ilene Bergelson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1987,9 +2164,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Lawrence Goldberg |
+| Composer | Richard Rodgers |
 | Conductor | Eric Stern |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | William David Brohn |
 | Musical Director | Eric Stern |
+| Orchestrator | William David Brohn |
 | associate conductor | Lawrence Goldberg |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
@@ -2011,6 +2191,7 @@ No guest appearances recorded.
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Thomas Cott |
 | LCT Director of Musical Theater | Ira Weitzman |
+| Sir Kenneth MacMillan's choreography staged by | Jane Elliott |
 | Staging of Sir Kenneth MacMillan's Choreography | Jane Elliott |
 | assistant dance director | Ginger Thatcher |
 | associate director | Fred Hanson |
@@ -2028,16 +2209,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Gerry Amies, Kevin Lawson |
+| Assistant Lighting Design by | Gerry Amies, Kevin Lawson |
 | Assistant Scenic Design | Guy Nicholson |
+| Assistant Scenic Design by | Guy Nicholson |
 | Associate Costume Design | Christine Rowland, Mitchell Bloom |
+| Associate Costume Design by | Christine Rowland, Mitchell Bloom |
 | Associate Lighting Design | Christina Giannelli |
+| Associate Lighting Design by | Christina Giannelli |
 | Associate Scenic Design | Stephan Olson |
+| Associate Scenic Design by | Stephan Olson |
 | Associate Sound Design | Jim Bay |
+| Associate Sound Design by | Jim Bay |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Paul Pyant |
+| Lighting Designer | Paul Pyant |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | assistant lighting designer | Kevin Lawson |
 | assistant scenic designer | Guy Nicholson |
 | associate costume designer | Christine Rowland |
@@ -2196,6 +2388,7 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/carousel-vivian-beaumont-theatre-vault-0000011243): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carousel-4598): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

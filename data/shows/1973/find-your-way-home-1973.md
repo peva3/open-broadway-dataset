@@ -58,7 +58,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alan Harrison"
+      performer: "Dalton Dearborn"
+      person_id: "ibdbp-daltondearborn"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Weston"
+      performer: "Joseph Lambie"
+      person_id: "59746"
+      covers: null
+      start: null
+      end: null
+    - character: "David Powell"
+      performer: "Tony Swartz"
+      person_id: "105975"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,11 +269,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -312,7 +328,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Harrison | Dalton Dearborn | Understudy/Swing |
+| David Powell | Tony Swartz | Understudy/Swing |
+| Julian Weston | Joseph Lambie | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -399,14 +419,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

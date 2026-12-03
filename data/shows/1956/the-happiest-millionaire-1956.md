@@ -201,6 +201,10 @@ people:
       name: "George Jenkins"
       person_id: "38939"
     - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
       role: "Lighting Designer"
       name: "George Jenkins"
       person_id: "38939"
@@ -265,13 +269,16 @@ people:
       person_id: "18920"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
     - role: "Press Assistant"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "Assistant to Mr. Jenkins"
+      name: "Robert Randolph"
+      person_id: "94704"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -464,6 +471,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | George Jenkins |
 | Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
@@ -481,6 +489,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Neil B Smith |
+| Assistant to Mr. Jenkins | Robert Randolph |
 | Casting | Gertrude Applebaum |
 | Company Manager | Clayre Ribner |
 | General Manager | C Edwin Knill |

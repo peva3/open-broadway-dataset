@@ -327,7 +327,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -366,6 +366,10 @@ people:
       role: "Choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Janie Gleason"
+      person_id: "53013"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -755,8 +759,8 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Les Scott |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -766,6 +770,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Janie Gleason |
 | Assistant Choreographer | Janie Gleason |
 | Choreographer | Larry Fuller, Ron Field |
 | Director | Harold Prince |

@@ -597,10 +597,6 @@ people:
       role: "Orchestrator"
       name: "Phil Lang"
       person_id: "89592"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Philip Parnes"
-      person_id: "ibdbp-philipparnes"
     - department: "writing"
       role: "source material (based on novel)"
       name: "T H White"
@@ -942,7 +938,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Philip Parnes |
 | Composer | Frederick Loewe |
 | Conductor | Terry James |
 | Lyricist | Alan Jay Lerner |

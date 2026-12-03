@@ -203,6 +203,10 @@ people:
       role: "Incidental Music"
       name: "Max Marlin"
       person_id: "77367"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Max Marlin"
+      person_id: "77367"
     - department: "writing"
       role: "playwright"
       name: "Sidney Howard"
@@ -231,6 +235,14 @@ people:
       role: "Choreographer"
       name: "Anna Sokolow"
       person_id: "5696"
+    - department: "direction"
+      role: "Director"
+      name: "Hume Cronyn"
+      person_id: "47793"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Lloyd"
+      person_id: "85439"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -241,6 +253,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -263,6 +283,9 @@ people:
     - role: "Company Stage Manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,6 +413,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Max Marlin |
+| Incidental music by | Max Marlin |
 | composer (incidental music) | Max Marlin |
 
 ## Direction and Choreography
@@ -397,6 +421,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Anna Sokolow |
+| Director | Hume Cronyn, Norman Lloyd |
 | Staging | Hume Cronyn, Norman Lloyd |
 | choreographer | Anna Sokolow |
 | director (staging) | Norman Lloyd |
@@ -406,7 +431,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
@@ -421,7 +448,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Stage Manager | Robert Woods |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | company stage manager | Robert Woods |
 | production stage manager | Paul A Foley |
 
@@ -468,3 +495,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/madam-will-you-walk-477855): opening-night credits, orchestra and understudies.

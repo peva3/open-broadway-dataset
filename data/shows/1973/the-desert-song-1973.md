@@ -374,7 +374,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "on Wednesday and Saturday matinees Margot Bonvalet Alternate"
+    - character: "Margot Bonvalet Alternate on Wednesday and Saturday matinees"
       performer: "Carol Jeanne Tenney"
       person_id: "ibdbp-caroljeannetenney"
       billing: null
@@ -645,11 +645,11 @@ No pre-Broadway engagement recorded.
 | Hassi | Mandingo Shaka |
 | Lt. Davergne | Kent Cottam |
 | Margot Bonvalet | Chris Callan |
+| Margot Bonvalet Alternate on Wednesday and Saturday matinees | Carol Jeanne Tenney |
 | Margot Vonvalet | Christopher Callen |
 | Mindar | Nicholas Scarpinati |
 | Neri | Ruby Greene |
 | Neri | Ruby Greene Aspinall |
-| on Wednesday and Saturday matinees Margot Bonvalet Alternate | Carol Jeanne Tenney |
 | Palace Guard | Frederick Sampson III |
 | Pierre Birabeau | David Cryer |
 | Sgt. Boussac | William Leyerle |

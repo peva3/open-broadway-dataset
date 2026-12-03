@@ -966,10 +966,6 @@ people:
       role: "Costume Designer"
       name: "Charles LeMaire"
       person_id: "16631"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Gates  Morange"
-      person_id: "37806"
   producers:
     - role: "producer"
       name: "Arthur Hammerstein"
@@ -1255,7 +1251,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Charles LeMaire |
 | Costume Designer | Charles LeMaire |
-| Scenic Designer | Gates  Morange |
 
 ## Producing and Management
 

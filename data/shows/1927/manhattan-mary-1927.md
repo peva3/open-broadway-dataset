@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Viola Fay"
+      performer: "Mae Clarke"
+      person_id: "ibdbp-maeclarke"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -498,6 +505,7 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Doree Leslie |
 | Unnamed role | Flo Brooks |
 | Viola Fay | Mae Clark |
+| Viola Fay | Mae Clarke |
 
 Roles are alphabetical; the source does not preserve billing order.
 

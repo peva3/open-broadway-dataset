@@ -208,6 +208,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Little Girl"
+      performer: "Kimi Parks"
+      person_id: "63872"
+      covers: null
+      start: null
+      end: null
+    - character: "Angel"
+      performer: "Mary Testa"
+      person_id: "76296"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -251,8 +263,24 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "writing"
       role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -283,6 +311,14 @@ people:
       role: "Assistant Choreographer"
       name: "Tina Paul"
       person_id: "105142"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Tina Paul"
+      person_id: "105142"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Betty McGonagle"
+      person_id: "10727"
     - department: "design"
       role: "associate costume designer"
       name: "Frank Krenz"
@@ -333,6 +369,30 @@ people:
       person_id: "49744"
     - department: "design"
       role: "Associate Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Associate Costume Design by"
       name: "Frank Krenz"
       person_id: "35646"
   producers:
@@ -441,7 +501,7 @@ people:
       person_id: "58990"
     - role: "Casting Associate"
       name: "Andrew M. Zerman"
-      person_id: "pbp-andrewmzerman"
+      person_id: "ibdbp-andrewmzerman"
     - role: "Dance Captain"
       name: "Rob Marshall"
       person_id: "93609"
@@ -469,6 +529,24 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
+    - role: "Assistant to Mr. Larkin"
+      name: "William Barclay"
+      person_id: "110223"
+    - role: "Assistant to Mr. Weiss"
+      name: "Susan A White"
+      person_id: "102020"
+    - role: "Assistant to Mr. Munderloh"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - role: "Personal Assistant to Ms. Aldredge"
+      name: "Caroline Newcomb"
+      person_id: "14939"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -778,10 +856,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Angel | Lenora Nemetz | Understudy/Swing |
+| Angel | Mary Testa | Understudy/Swing |
 | Anna | Patti Karr | Understudy/Swing |
 | Ben; Buddy | Jim Tushar | Understudy/Swing |
 | Guy | Frank Mastrocola | Understudy/Swing |
 | Lino; Lucky; Tony | Rob Marshall | Understudy/Swing |
+| Little Girl | Kimi Parks | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -802,9 +882,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ron Melrose |
+| Composer | John Kander |
 | Conductor | Tom Fay |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Michael Gibson |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Michael Gibson |
 | associate conductor | Ron Melrose |
 | composer | John Kander |
 | conductor | Tom Fay |
@@ -816,7 +899,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Tina Paul |
 | Assistant Choreographer | Tina Paul |
+| Assistant to the Director | Betty McGonagle |
 | Choreographer | Graciela Daniele |
 | Director | AJ Antoon |
 | assistant choreographer | Tina Paul |
@@ -829,11 +914,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Frank Krenz |
+| Associate Costume Design by | Frank Krenz |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | associate costume designer | Frank Krenz |
 | costume designer | Theoni V Aldredge |
 | hair designer | J Roy Helland |
@@ -860,16 +951,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Tom Capps |
+| Assistant to Mr. Larkin | William Barclay |
+| Assistant to Mr. Munderloh | Kurt Fischer |
+| Assistant to Mr. Weiss | Susan A White |
 | Casting | Johnson Liff Associates |
 | Casting Associate | Andrew M. Zerman |
 | Company Manager | Sue Frost |
 | Dance Captain | Rob Marshall |
-| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Steven C Callahan |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Merle Debuskey |
 | Music Preparation | Mathilde Pincus, Victor Jaroway |
 | Musical Coordinator | John Monaco |
+| Personal Assistant to Ms. Aldredge | Caroline Newcomb |
 | Press Representative | William Schelble |
-| Production Stage Manager | Edwin Aldridge |
+| Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tom Capps |
@@ -961,5 +1056,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rink (musical)](https://en.wikipedia.org/wiki/The_Rink_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rink-4333): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

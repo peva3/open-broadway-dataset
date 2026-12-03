@@ -740,10 +740,6 @@ people:
       role: "Vocal arrangements by"
       name: "Crane Calder"
       person_id: "20015"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Jay Chernis"
-      person_id: "53258"
     - department: "writing"
       role: "Book Writer"
       name: "Joseph Stein"
@@ -777,6 +773,14 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
@@ -793,6 +797,9 @@ people:
     - role: "Assistant to the Producer"
       name: "Edward Blum"
       person_id: "27709"
+    - role: "The producers gratefully acknowledge the invaluable assistance, research, and enthusiasm of"
+      name: "Marion Weaver"
+      person_id: "ibdbp-marionweaver"
   crew:
     - role: "company manager"
       name: "Al Jones"
@@ -1118,7 +1125,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Jay Chernis |
 | Composer | Albert Hague |
 | Lyricist | Arnold B Horwitt |
 | Musical Director | Frederick Dvonch |
@@ -1140,9 +1146,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -1151,6 +1159,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Producer | Edward Blum |
 | Producer | James W Gardiner, Richard Kollmar |
+| The producers gratefully acknowledge the invaluable assistance, research, and enthusiasm of | Marion Weaver |
 | assistant to the producer | Edward Blum |
 
 ## Stage Crew

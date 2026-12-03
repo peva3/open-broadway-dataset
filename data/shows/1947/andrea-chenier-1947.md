@@ -193,6 +193,10 @@ people:
       role: "Musical Director"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "music"
+      role: "Composer"
+      name: "Umberto Giordano"
+      person_id: "106409"
     - department: "writing"
       role: "librettist"
       name: "Luigia Mica"
@@ -201,6 +205,10 @@ people:
       role: "Libretto"
       name: "Luigia Mica"
       person_id: "70116"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Luigi Illica"
+      person_id: "70113"
     - department: "direction"
       role: "director (staging)"
       name: "Theodore Komisarjevsky"
@@ -217,12 +225,20 @@ people:
       role: "Choreographer"
       name: "William Dollar"
       person_id: "110506"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
       person_id: "42755"
     - department: "design"
       role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Designer"
       name: "HA Condell"
       person_id: "42755"
   producers:
@@ -232,6 +248,9 @@ people:
     - role: "Producer"
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
+    - role: "Producer"
+      name: "New York City Opera"
+      person_id: "pbp-newyorkcityopera"
   crew: []
   orchestra: []
   replacements: []
@@ -358,6 +377,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Umberto Giordano |
 | Musical Director | Laszlo Halasz |
 | composer | Umberto Giordano |
 | musical director | Laszlo Halasz |
@@ -367,6 +387,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | William Dollar |
+| Director | Theodore Komisarjevsky |
 | Staging | Theodore Komisarjevsky |
 | choreographer | William Dollar |
 | director (staging) | Theodore Komisarjevsky |
@@ -376,13 +397,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | New York City Center Light Opera Company |
+| Producer | New York City Center Light Opera Company, New York City Opera |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -432,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/andrea-chenier-473567): opening-night credits, orchestra and understudies.

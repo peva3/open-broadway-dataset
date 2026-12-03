@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Olive Lashbrooke, Sally Middleton"
+      performer: "Eileen Heckart"
+      person_id: "28759"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Middleton"
+      performer: "Louisa Horton"
+      person_id: "69322"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Middleton, Olive Lashbrooke"
+      performer: "Patricia Neal"
+      person_id: "87068"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,11 +247,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -297,7 +313,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Olive Lashbrooke, Sally Middleton | Eileen Heckart | Understudy/Swing |
+| Sally Middleton | Louisa Horton | Understudy/Swing |
+| Sally Middleton, Olive Lashbrooke | Patricia Neal | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -388,7 +408,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -396,7 +415,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

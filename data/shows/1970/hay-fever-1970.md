@@ -234,12 +234,6 @@ people:
     - role: "Associate Producer"
       name: "Brandon Maggart"
       person_id: "12662"
-    - role: "Associate Producer"
-      name: "Zenon R. Mocarski, Inc."
-      person_id: "pbp-zenonrmocarskiinc"
-    - role: "Associate Producer"
-      name: "James Catusi"
-      person_id: "51324"
   crew:
     - role: "assistant to miss greenwood"
       name: "David James"
@@ -292,6 +286,12 @@ people:
     - role: "Advertising"
       name: "Krone-Olim Advertising, Inc."
       person_id: "ibdbp-kroneolimadvertisinginc"
+    - role: "Assistant to Mr. Edwards"
+      name: "Harold Tine"
+      person_id: "43454"
+    - role: "Assistant to Miss Greenwood"
+      name: "David James"
+      person_id: "21883"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,7 +466,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Brandon Maggart, James Catusi, Zenon R. Mocarski, Inc. |
+| Associate Producer | Brandon Maggart |
 | Producer | Leonard Sillman |
 | associate producer | Brandon Maggart |
 | producer | Leonard Sillman |
@@ -476,6 +476,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Krone-Olim Advertising, Inc. |
+| Assistant to Miss Greenwood | David James |
+| Assistant to Mr. Edwards | Harold Tine |
 | General Manager | Norman Maibaum |
 | Press Assistant | Irene Gandy |
 | Press Representative | David Roggensack, Howard Atlee |

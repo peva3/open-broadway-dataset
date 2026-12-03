@@ -135,7 +135,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Helen Greenley"
+      performer: "Anne Britten"
+      person_id: "pbp-annebritten"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Bennett"
+      performer: "Maude Wallace"
+      person_id: "ibdbp-maudewallace"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,6 +191,18 @@ people:
       role: "Costume Design"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Henry Adrian"
@@ -223,6 +247,12 @@ people:
     - role: "Assistant Press Representative"
       name: "Michael O'Shea"
       person_id: "79027"
+    - role: "Production Manager"
+      name: "William MacFadden"
+      person_id: "111110"
+    - role: "Stage Manager"
+      name: "Hal Persons"
+      person_id: "ibdbp-halpersons"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -271,12 +301,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -339,7 +367,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dorothy Bennett | Maude Wallace | Understudy/Swing |
+| Helen Greenley | Anne Britten | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -369,8 +400,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lou Eisele |
+| Costume Designer | Lou Eisele |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Lou Eisele |
 | lighting designer | Ralph Alswang |
 
@@ -389,7 +423,8 @@ No music credits recorded.
 | Company Manager | Roy Jones |
 | General Manager | Emanuel Epstein |
 | Press Representative | Bernard Simon, Frank Goodman |
-| Stage Manager | Richard Baldwin |
+| Production Manager | William MacFadden |
+| Stage Manager | Hal Persons, Richard Baldwin |
 | assistant press representative | Michael O'Shea |
 | company manager | Roy Jones |
 | general manager | Emanuel Epstein |
@@ -424,7 +459,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -432,8 +466,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-young-mans-fancy-1548): opening-night credits, orchestra and understudies.

@@ -243,6 +243,9 @@ people:
     - role: "Press Representative"
       name: "Tom Trenkle"
       person_id: "105650"
+    - role: "Assistant to Mr. Burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,6 +397,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Burrows | Evelyn Greene |
 | Company Manager | Jack Potter |
 | General Manager | George Banyai |
 | Press Representative | Martin Shwartz, Richard Maney, Tom Trenkle |

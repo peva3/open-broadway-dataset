@@ -191,6 +191,27 @@ people:
     - role: "General Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "General Manager"
+      name: "Allentuck, Azenberg, and Wolsk"
+      person_id: "ibdbp-allentuckazenbergandwolsk"
+    - role: "Company Manager"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth Carr"
+      person_id: "63307"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Advertising Representative"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising Representative"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,7 +368,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Fred Golden, The Blaine Thompson Company |
+| Assistant Stage Manager | Kenneth Carr |
+| Company Manager | Peter Neufeld |
+| General Manager | Allentuck, Azenberg, and Wolsk |
 | General Press Representative | Frank Goodman, Martin Shwartz |
+| Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Murray Gitlin |
 | production stage manager | Murray Gitlin |
 

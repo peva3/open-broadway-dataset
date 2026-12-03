@@ -805,7 +805,7 @@ people:
       name: "Adolph Green"
       person_id: "1121"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Billy Byers"
       person_id: "11476"
     - department: "writing"
@@ -852,6 +852,10 @@ people:
       role: "Choreographic Assistant & Dance Captain"
       name: "Patti D'Beck"
       person_id: "87343"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jeff Calhoun"
+      person_id: "54150"
     - department: "design"
       role: "scenic design assistant"
       name: "Ann Waugh"
@@ -969,13 +973,33 @@ people:
       name: "Tony Walton"
       person_id: "105987"
     - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
       role: "Costume Designer"
       name: "Willa Kim"
       person_id: "110069"
     - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
       role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
     - department: "design"
       role: "Sound Designer"
       name: "Peter Fitzgerald"
@@ -985,7 +1009,7 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
     - department: "design"
-      role: "Associate Projection Design"
+      role: "Associate Projection Design by"
       name: "Bo Erickson"
       person_id: "11909"
     - department: "design"
@@ -1127,6 +1151,9 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Dance Captain"
+      name: "Patti D'Beck"
+      person_id: "87343"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -2646,8 +2673,8 @@ No guest appearances recorded.
 | Lyricist | Adolph Green, Betty Comden |
 | Music Arrangements | Cy Coleman |
 | Music Orchestrator | Bill Byers |
-| Music orchestrated by | Billy Byers |
 | Musical Director | Eric Stern |
+| Orchestrator | Billy Byers |
 | composer | Cy Coleman |
 | lyricist | Adolph Green |
 | music arranger | Cy Coleman |
@@ -2658,6 +2685,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jeff Calhoun |
 | Associate Choreographer | Jeff Calhoun |
 | Associate Director | Phillip Oesterman |
 | Choreographer | Tommy Tune |
@@ -2672,10 +2700,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Frank Krenz, Mitchell Bloom |
+| Assistant Costume Design by | Frank Krenz, Mitchell Bloom |
 | Assistant to Sound Designer | Dan Tramon, Ned Moore |
 | Associate Lighting Design | Peggy Eisenhauer |
-| Associate Projection Design | Bo Erickson, Bo G Eriksson |
+| Associate Lighting Design by | Peggy Eisenhauer |
+| Associate Projection Design | Bo G Eriksson |
+| Associate Projection Design by | Bo Erickson |
 | Associate Scenic Design | Sharon Sprague, Stephan Olson |
+| Associate Scenic Design by | Sharon Sprague, Stephan Olson |
 | Costume Design | Willa Kim |
 | Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher |
@@ -2722,6 +2754,7 @@ No guest appearances recorded.
 | Associate General Manager | Nina Skriloff |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Nina Skriloff |
+| Dance Captain | Patti D'Beck |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Judy Jacksina, Richard Kornberg &amp; Associates |
 | Music Contractor | John Miller |

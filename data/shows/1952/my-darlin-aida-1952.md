@@ -982,6 +982,21 @@ people:
     - role: "Press Representative"
       name: "Harvey Sabinson"
       person_id: "ibdbp-harveysabinson"
+    - role: "Assistant to Mr. Friedman"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - role: "Assistant to Miss Holm"
+      name: "Ray Harrison"
+      person_id: "91530"
+    - role: "Assistant to Mr. Short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Assistant to Mr. Ayers"
+      name: "Melvin Bourne"
+      person_id: "78164"
+    - role: "Assistant to Mr. Ayers"
+      name: "Frank Thompson"
+      person_id: "36014"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1282,6 +1297,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Gene Perlowin |
+| Assistant to Miss Holm | Ray Harrison |
+| Assistant to Mr. Ayers | Frank Thompson, Melvin Bourne |
+| Assistant to Mr. Friedman | Philip Mathias |
+| Assistant to Mr. Short | William Strahlman |
 | Company Manager | Clarence Taylor |
 | General Manager | Paul Vroom |
 | Music Contractor | Meyer Davis |

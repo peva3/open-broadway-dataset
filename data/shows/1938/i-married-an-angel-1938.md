@@ -698,12 +698,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elwell Cobb"
       person_id: "30499"
+    - role: "Assistant to Mr. Logan"
+      name: "Carmen Lewis"
+      person_id: "14628"
     - role: "Press Representative"
       name: "James Proctor"
       person_id: "52038"
     - role: "Assistant Press Representative"
       name: "Howard Newman"
       person_id: "47494"
+    - role: "Technical Assistant to Jo Mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
   orchestra:
     - instrument: "harp"
       performer: "Casper Reardon"
@@ -939,10 +945,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Press Representative | Howard Newman |
 | Assistant Stage Manager | Edward Brinkman, Edward Brinkmann, Elwell Cobb |
+| Assistant to Mr. Logan | Carmen Lewis |
 | Business Manager | JH Del Bondio, John H. Del Bondio |
 | General Manager | Forrest C Haring |
 | Press Representative | James Proctor |
 | Stage Manager | Edward Mendelsohn |
+| Technical Assistant to Jo Mielziner | Walter Jagemann |
 | assistant press representative | Howard Newman |
 | assistant stage manager | Elwell Cobb |
 | assistant to mr. logan | Carmen Lewis |

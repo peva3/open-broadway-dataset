@@ -387,6 +387,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Debonairs"
+      performer: "The Debonairs"
+      person_id: "103731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "The Hartmans"
+      person_id: "ibdbp-thehartmans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Specialty Dancer"
+      performer: "June Preisser"
+      person_id: "61489"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -471,10 +492,6 @@ people:
       role: "Source Material (from the Viennese Operetta \"Bei Kerzenleicht\")"
       name: "Karl Farkas"
       person_id: "61889"
-    - department: "writing"
-      role: "Book Writer"
-      name: "Rowland Leigh"
-      person_id: "96455"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -698,6 +715,9 @@ No pre-Broadway engagement recorded.
 | Showgirl | Mildred Riley |
 | Showgirl | Barbara Elliott |
 | Showgirl | Natasha Dana |
+| Specialty Dancer | June Preisser |
+| Specialty Dancer | The Hartmans |
+| The Debonairs | The Debonairs |
 | The Debonairs | Buddy Hertelle |
 | The Debonairs | Edwin Gale |
 | The Debonairs | Harold Murray |

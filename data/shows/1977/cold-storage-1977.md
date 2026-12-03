@@ -153,6 +153,10 @@ people:
       name: "William Mintzer"
       person_id: "111188"
     - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
       role: "Hair Designer"
       name: "Patrik D Moreton"
       person_id: "87283"
@@ -372,6 +376,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Curt Ostermann |
+| Assistant Lighting Design by | Curt Ostermann |
 | Costume Design | Karl Eigsti |
 | Costume Designer | Karl Eigsti |
 | Hair Design | Patrik D Moreton |

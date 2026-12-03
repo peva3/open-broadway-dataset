@@ -430,6 +430,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Good Fairy"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
     - character: "Daddy Johann Sebastian Brubeck"
       performer: "David Gold"
       person_id: "pbp-davidgold"
@@ -442,7 +448,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Rosie"
+    - character: "Rosie, Frug Specialty"
       performer: "Louise Quick"
       person_id: "69585"
       covers: null
@@ -494,7 +500,7 @@ people:
       name: "Dorothy Fields"
       person_id: "25071"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
@@ -594,9 +600,6 @@ people:
     - role: "Associate Producer"
       name: "John Bowab"
       person_id: "56939"
-    - role: "Producer"
-      name: "Fryer, Carr & Harris Inc"
-      person_id: "ibdbp-fryercarrharrisinc"
   crew:
     - role: "press representative"
       name: "Betty Lee Hunt"
@@ -661,6 +664,9 @@ people:
     - role: "Press Assistant"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "Assistant to Mr. Randolph"
+      name: "Jay Moore"
+      person_id: "53326"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1033,10 +1039,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Career Girl; Rosie | Suzanne Charny | Understudy/Swing |
 | Charity | Helen Gallagher | Understudy/Swing |
 | Daddy Johann Sebastian Brubeck | David Gold | Understudy/Swing |
+| Good Fairy | Joy Franz | Understudy/Swing |
 | Helene | Barbara Sharma | Understudy/Swing |
 | Nickie | Elaine Cancilla | Understudy/Swing |
 | Oscar | John Stratton | Understudy/Swing |
-| Rosie | Louise Quick | Understudy/Swing |
+| Rosie, Frug Specialty | Louise Quick | Understudy/Swing |
 | Ursula | Charlene Ryan | Understudy/Swing |
 | Ursula | Lynn Gay Lorino | Understudy/Swing |
 | Vittorio Vidal | Michael Davis | Understudy/Swing |
@@ -1074,8 +1081,8 @@ No guest appearances recorded.
 | Composer | Cy Coleman |
 | Lyricist | Dorothy Fields |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Fred Werner, Jack Lee |
+| Orchestrator | Ralph Burns |
 | composer | Cy Coleman |
 | dance music arranger | Fred Werner |
 | lyricist | Dorothy Fields |
@@ -1113,7 +1120,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | John Bowab |
-| Producer | Fryer Carr &amp; Harris Inc, Fryer, Carr & Harris Inc |
+| Producer | Fryer Carr &amp; Harris Inc |
 | associate producer | John Bowab |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1122,6 +1129,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Assistant to Mr. Randolph | Jay Moore |
 | Associate Press Representative | Fred Weterick |
 | Company Manager | Sam Pagliaro |
 | Dance Captain | Ray Chabeau |

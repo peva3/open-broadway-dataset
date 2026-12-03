@@ -128,7 +128,63 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "First Policeman"
+      performer: "James Mishler"
+      person_id: "ibdbp-jamesmishler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Finney"
+      performer: "Gene Roche"
+      person_id: "ibdbp-generoche"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Phoebe Flaherty, Alice McAnany"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Finney, Owen Brady, First Policeman"
+      performer: "Michael Bradford"
+      person_id: "78485"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie McAnany"
+      performer: "Arthur Garrison"
+      person_id: "7011"
+      covers: null
+      start: null
+      end: null
+    - character: "Sis McAnany"
+      performer: "Rue McKenzie"
+      person_id: "ibdbp-ruemckenzie"
+      covers: null
+      start: null
+      end: null
+    - character: "Brennan Farrell, Schultz"
+      performer: "James Mishler"
+      person_id: "ibdbp-jamesmishler"
+      covers: null
+      start: null
+      end: null
+    - character: "Tricky Hennessey, Joe McAnany"
+      performer: "Gene Roche"
+      person_id: "ibdbp-generoche"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Grace"
+      performer: "Lurlean Smaulding"
+      person_id: "ibdbp-lurleansmaulding"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +268,24 @@ people:
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
+    - role: "Company Manager"
+      name: "Paul Groll"
+      person_id: "87651"
+    - role: "General Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Associate"
+      name: "Walter Alford"
+      person_id: "108912"
+    - role: "Press Associate"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Production Assistant"
+      name: "Louise Weiner"
+      person_id: "69655"
+    - role: "Advertising"
+      name: "Sanders, Lowen, and Alexander"
+      person_id: "ibdbp-sanderslowenandalexander"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -278,10 +352,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -339,7 +411,9 @@ No pre-Broadway engagement recorded.
 | Brennan Farrell | Clifton James |
 | Dutchy | Elisabeth Fraser |
 | Father Finney | Eugene Roche |
+| Father Finney | Gene Roche |
 | First Policeman | James E Mishler |
+| First Policeman | James Mishler |
 | Joe McAnany | JD Cannon |
 | Mrs. Grace | Eulabelle Moore |
 | Owen Brady | David Canary |
@@ -354,7 +428,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brennan Farrell, Schultz | James Mishler | Understudy/Swing |
+| Father Finney, Owen Brady, First Policeman | Michael Bradford | Understudy/Swing |
+| Mrs. Grace | Lurlean Smaulding | Understudy/Swing |
+| Phoebe Flaherty, Alice McAnany | Tresa Hughes | Understudy/Swing |
+| Richie McAnany | Arthur Garrison | Understudy/Swing |
+| Sis McAnany | Rue McKenzie | Understudy/Swing |
+| Tricky Hennessey, Joe McAnany | Gene Roche | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -399,7 +481,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Sanders, Lowen, and Alexander |
+| Company Manager | Paul Groll |
+| General Press Representative | James D Proctor |
+| Press Associate | Leo Stern, Walter Alford |
 | Press Representative | James D Proctor |
+| Production Assistant | Louise Weiner |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | Don Garner |
 | press representative | James D Proctor |
@@ -439,14 +526,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

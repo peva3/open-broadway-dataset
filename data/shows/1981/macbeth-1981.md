@@ -434,9 +434,6 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
       person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
-    - role: "Executive Producer"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -501,9 +498,6 @@ people:
     - role: "Stage Manager"
       name: "Nancy Finn"
       person_id: "83480"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "bassoon"
       performer: "Andrew Schwartz"
@@ -725,7 +719,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Executive Producer | McCann &amp; Nugent Productions, Inc. |
 | Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -734,7 +728,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jean Passanante, Joey Parnes |
 | Assistant Stage Manager | Esquire Jauchem |
 | Casting | Johnson Liff Associates |

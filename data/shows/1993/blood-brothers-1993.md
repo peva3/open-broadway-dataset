@@ -490,6 +490,14 @@ people:
       role: "Sound Designer"
       name: "Paul Astbury"
       person_id: "87435"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
   producers:
     - role: "producer"
       name: "Bill Kenwright"
@@ -609,6 +617,9 @@ people:
     - role: "Press Associate"
       name: "Dennis Crowley"
       person_id: "23021"
+    - role: "Technical Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -1350,7 +1361,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Elizabeth Hope Clancy |
+| Assistant Costume Design by | Elizabeth Hope Clancy |
 | Assistant Scenic Design | Leigh Rand |
+| Assistant Scenic Design by | Leigh Rand |
 | Costume Design | Andy Walmsley |
 | Costume Designer | Andy Walmsley |
 | Hair Stylist | Robert Charles Vallance |
@@ -1392,7 +1405,7 @@ No guest appearances recorded.
 | Press Associate | Dennis Crowley, James LL Morrison |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | John C McNamara, John Lucas |
-| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan, Neil A Mazzella, Neil Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Nick Kaledin |
 | assistant stage manager | Douglas Weston |

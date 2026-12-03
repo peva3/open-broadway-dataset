@@ -254,7 +254,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Skating Marvels of The Century The Show"
+    - character: "The Skating Marvels of The Century (The Show)"
       performer: "Mack & La Rue"
       person_id: "ibdbp-macklarue"
       billing: null
@@ -482,7 +482,7 @@ No pre-Broadway engagement recorded.
 | The Sergeant | John O Hewitt |
 | The Skating Marvels of The Century | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Skating Marvels of the Century | Mack &amp; La Rue |
-| The Skating Marvels of The Century The Show | Mack & La Rue |
+| The Skating Marvels of The Century (The Show) | Mack & La Rue |
 | Tommy | H Yano |
 
 Roles are alphabetical; the source does not preserve billing order.

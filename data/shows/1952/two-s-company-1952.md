@@ -731,6 +731,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dancer of \"Clear Blue Sky\", Esther, Girl, Dancer in \"Roundabout\", The Stripper"
+      performer: "Babs Heath"
+      person_id: "8049"
+      covers: null
+      start: null
+      end: null
+    - character: "Dancer of \"Clear Blue Sky\", Esther, Girl, Dancer in \"Roundabout\", The Stripper"
+      performer: "Helen Murielle"
+      person_id: "45476"
+      covers: null
+      start: null
+      end: null
+    - character: "Rollo"
+      performer: "Jackie Scholle"
+      person_id: "pbp-jackiescholle"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -985,6 +1003,18 @@ people:
     - role: "Press"
       name: "Lenny Traube"
       person_id: "65982"
+    - role: "Assistant to Mr. Rosenstock"
+      name: "David Baker"
+      person_id: "21516"
+    - role: "Assistant to Mr. Robbins"
+      name: "June Graham"
+      person_id: "61429"
+    - role: "Casting"
+      name: "Violla Rubber"
+      person_id: "ibdbp-viollarubber"
+    - role: "Assistant to Mr. White"
+      name: "Elinor Robbins"
+      person_id: "29358"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1248,9 +1278,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Audience member; Singer of "Clear Blue Sky"; Voice | Teddy Tavenner | Understudy/Swing |
+| Dancer of "Clear Blue Sky", Esther, Girl, Dancer in "Roundabout", The Stripper | Helen Murielle | Understudy/Swing |
+| Dancer of "Clear Blue Sky", Esther, Girl, Dancer in "Roundabout", The Stripper | Babs Heath | Understudy/Swing |
 | Dudley Dawson; Melvin; Stanley; Strombolini | Stanley Prager | Understudy/Swing |
 | Helen; Jezebela; Performer of "Street Scenes"; Singer/Dancer of "Roll Along, Sadie"; Singer/Dancer of "Turn Me Loose on Broadway"; Sybill; That One | May Muth | Understudy/Swing |
 | Introducer of "Opening - Theatre is a Lady"; Performer of "Street Scenes"; Peter ("Going to the Studio"); Peter ("Purple Rose"); Reggie | George S Irving | Understudy/Swing |
+| Rollo | Jackie Scholle | Understudy/Swing |
 | Singer of "Clear Blue Sky"; Singer of "It Just Occurred to Me" | Art Carroll | Understudy/Swing |
 | Singer of "Haunted Hot Spot", Singer of "Roundabout" | Sue Hight | Understudy/Swing |
 | Singer of "Roundabout"; Singer of "Haunted Hot Spot" | Susan Hight | Understudy/Swing |
@@ -1318,7 +1351,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Graham, May Muth |
-| Casting | Viola Rubber |
+| Assistant to Mr. Robbins | June Graham |
+| Assistant to Mr. Rosenstock | David Baker |
+| Assistant to Mr. White | Elinor Robbins |
+| Casting | Viola Rubber, Violla Rubber |
 | General Manager | Clifford Hayman |
 | Press | Lenny Traube |
 | Production Stage Manager | Bill Ross |

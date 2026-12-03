@@ -326,7 +326,7 @@ people:
       note: null
     - character: "Gangster; Member of A. R.'s Gang; Tuxedo Dancer"
       performer: "Jonathan Cerullo"
-      person_id: "pbp-jonathancerullo"
+      person_id: "ibdbp-jonathancerullo"
       billing: null
       start: null
       end: null
@@ -463,6 +463,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Montano"
+      person_id: "94561"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -519,7 +525,7 @@ people:
       name: "Eric Stern"
       person_id: "31258"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -654,6 +660,18 @@ people:
       role: "Projection Designer"
       name: "Jonathan L Quitt"
       person_id: "59158"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Roberts"
+      person_id: "pbp-davidroberts"
   producers:
     - role: "producer"
       name: "George M. Steinbrenner III"
@@ -761,12 +779,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
+    - role: "Vocal Coach"
+      name: "Ronald Melrose"
+      person_id: "95783"
   orchestra:
     - instrument: "concertmaster"
       performer: "Bernard Zeller"
@@ -1229,6 +1244,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Steven Scionti | Understudy/Swing |
 | Swing | Dan O'Grady | Understudy/Swing |
 | Swing | Jennifer Rymer | Understudy/Swing |
+| Understudy/Swing | Robert Montano | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1248,8 +1264,8 @@ No guest appearances recorded.
 | Composer | Peter Allen |
 | Lyricist | Peter Allen |
 | Music Orchestrations | Michael Starobin |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Eric Stern |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | Eric Stern |
 | Vocal arrangements by | Eric Stern |
 | composer | Peter Allen |
@@ -1271,7 +1287,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | David Roberts, Richard Schurkamp |
+| Assistant Costume Design by | David Roberts, Richard Schurkamp |
 | Associate Lighting Design | Peggy Eisenhauer |
+| Associate Lighting Design by | Peggy Eisenhauer |
 | Associate Producer for Projections | Wendy Ehrlich |
 | Costume Design | Willa Kim |
 | Costume Designer | Willa Kim |
@@ -1311,9 +1329,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Robert B Gould |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Nina Skriloff |
 | Dance Captain | Jennifer Rymer |
 | General Manager | Gary Gunas, Joey Parnes |
@@ -1321,7 +1339,7 @@ No guest appearances recorded.
 | Musical Coordinator | John Monaco |
 | Production Stage Manager | Peter B Mumford |
 | Stage Manager | Gary M Zabinski |
-| Vocal Coach | Ron Melrose |
+| Vocal Coach | Ron Melrose, Ronald Melrose |
 | advertising | LeDonne  Wilner |
 | assistant stage manager | Robert B Gould |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

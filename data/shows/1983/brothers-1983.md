@@ -221,6 +221,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,7 +375,7 @@ No music credits recorded.
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz, Robert Larkin |
 | Production Stage Manager | Bethe Ward |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Hugh O'Connor |
 | casting | Barry Moss |

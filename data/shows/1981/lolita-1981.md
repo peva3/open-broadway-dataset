@@ -254,6 +254,10 @@ people:
       role: "Hair Designer"
       name: "Gerry Leddy"
       person_id: "40115"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Jerry Sherlock"
@@ -461,6 +465,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Nancy Potts |
 | Costume Designer | Nancy Potts |
 | Hair Design | Gerry Leddy |

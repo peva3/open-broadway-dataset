@@ -376,6 +376,9 @@ people:
     - role: "General Manager"
       name: "Emmett Callahan"
       person_id: "30956"
+    - role: "Production Assistant"
+      name: "Phil Friedman"
+      person_id: "89573"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,6 +552,7 @@ No music credits recorded.
 | General Manager | Emmett Callahan, Emmett R Callahan |
 | General Press Representative | Helen Hoerle |
 | Press Representative | Bert Stern |
+| Production Assistant | Phil Friedman |
 | Stage Manager | Glen Jordan |
 | assistant stage manager | Earl Dawson |
 | company manager | Louis Lissner |

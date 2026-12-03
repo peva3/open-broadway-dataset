@@ -510,7 +510,7 @@ people:
       name: "Ronny Graham"
       person_id: "95883"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
     - department: "music"
@@ -551,6 +551,10 @@ people:
       person_id: "14733"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Buzz Miller"
+      person_id: "13616"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Buzz Miller"
       person_id: "13616"
     - department: "design"
@@ -840,8 +844,8 @@ No guest appearances recorded.
 | Lyricist | Ronny Graham |
 | Music Arrangements | Robert Ginzler |
 | Music Orchestrations | Robert Ginzler |
-| Music orchestrated by | Robert Ginzler |
 | Musical Director | Anton Coppola |
+| Orchestrator | Robert Ginzler |
 | Vocal Arrangements | Anton Coppola |
 | Vocal arrangements by | Anton Coppola |
 | bookwriter/lyricist | A J Russell |
@@ -854,6 +858,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Buzz Miller |
 | Assistant Choreographer | Buzz Miller |
 | Choreographer | Carol Haney |
 | Director | Stanley Prager |

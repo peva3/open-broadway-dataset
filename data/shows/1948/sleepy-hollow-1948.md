@@ -451,8 +451,8 @@ people:
       end: null
       note: null
     - character: "Village Girl Who Dances"
-      performer: "Kaja Sumdsten"
-      person_id: "ibdbp-kajasumdsten"
+      performer: "Kaja Sundsten"
+      person_id: "ibdbp-kajasundsten"
       billing: null
       start: null
       end: null
@@ -830,7 +830,7 @@ No pre-Broadway engagement recorded.
 | Village Girl Who Dances | Saida Gerrard |
 | Village Girl Who Dances | Carmella Gutierrez |
 | Village Girl Who Dances | Clara Courdery |
-| Village Girl Who Dances | Kaja Sumdsten |
+| Village Girl Who Dances | Kaja Sundsten |
 | Village Girl Who Sings | Deda LaPetina |
 | Village Girl Who Sings | Ilona Albok |
 | Village Girl Who Sings | Janice Sprei |

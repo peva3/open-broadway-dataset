@@ -121,7 +121,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harold Mitchell \"Mitch\""
+    - character: "Harold Mitchell (\"Mitch\")"
       performer: "Biff McGuire"
       person_id: "11011"
       billing: null
@@ -399,8 +399,8 @@ No pre-Broadway engagement recorded.
 | Eunice Hubbell | Priscilla Pointer |
 | Flower Vendor | Antonia Rey |
 | Harold Mitchell | John Newton |
-| Harold Mitchell "Mitch" | Biff McGuire |
 | Harold Mitchell "Mitch" | John Newton |
+| Harold Mitchell ("Mitch") | Biff McGuire |
 | Negro Woman | Rosetta LeNoire |
 | Nurse | Sandra Seacat |
 | Pablo Gonzales | Santos Morales |

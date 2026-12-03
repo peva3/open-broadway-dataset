@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "H C Potter"
       person_id: "42541"
+    - department: "direction"
+      role: "Director"
+      name: "H C Potter"
+      person_id: "42541"
     - department: "design"
       role: "scenic designer"
       name: "Rollo Wayne"
@@ -158,6 +162,14 @@ people:
       person_id: "95554"
     - department: "design"
       role: "Scenic Design"
+      name: "Mary Merrill"
+      person_id: "76110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Mary Merrill"
       person_id: "76110"
   producers:
@@ -291,6 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | H C Potter |
 | Staging | H C Potter |
 | director (staging) | H C Potter |
 
@@ -299,6 +312,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Mary Merrill, Rollo Wayne |
+| Scenic Designer | Mary Merrill, Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
@@ -353,3 +367,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/double-door-11756): opening-night credits, orchestra and understudies.

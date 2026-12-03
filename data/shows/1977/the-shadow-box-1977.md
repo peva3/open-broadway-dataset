@@ -325,9 +325,6 @@ people:
     - role: "Producer"
       name: "Lester Osterman"
       person_id: "66856"
-    - role: "Associate Producer"
-      name: "Philip Getter"
-      person_id: "ibdbp-philipgetter"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -770,7 +767,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bernard Stuchin, Philip Getter, Philip M Getter |
+| Associate Producer | Bernard Stuchin, Philip M Getter |
 | Original Producer | Center Theatre Group, The Long Wharf Theatre |
 | Producer | Allan Francis, Ken Marsolais, Leonard Soloway, Lester Osterman, Lester Osterman Jr. |
 | associate producer | Bernard Stuchin |

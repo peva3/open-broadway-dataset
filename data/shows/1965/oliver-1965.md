@@ -401,6 +401,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Artful Dodger"
+      performer: "George Priolo"
+      person_id: "39261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner"
+      performer: "John M Kimbro"
+      person_id: "58019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Londoner"
+      performer: "Mary Ann Squitieri"
+      person_id: "ibdbp-maryannsquitieri"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Dr. Grimwig"
       performer: "Walter Blocher"
@@ -498,6 +519,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Artful Dodger"
+      performer: "Joey Baio"
+      person_id: "56642"
+      covers: null
+      start: null
+      end: null
+    - character: "Bet, Charlotte Sowerberry"
+      performer: "Mary Ann Squitieri"
+      person_id: "ibdbp-maryannsquitieri"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -530,7 +563,7 @@ people:
       name: "Lionel Bart"
       person_id: "67897"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Eric Rogers"
       person_id: "31238"
     - department: "writing"
@@ -678,6 +711,12 @@ people:
     - role: "Production Stage Manager"
       name: "Ben D Kranz"
       person_id: "9162"
+    - role: "Assistant to Mr. Liff"
+      name: "Linda Otto"
+      person_id: "67805"
+    - role: "Assistant to Mr. Schlissel"
+      name: "David Payne"
+      person_id: "22129"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -786,6 +825,7 @@ No pre-Broadway engagement recorded.
 | Londoner | Dominic Chianese |
 | Londoner | Georgia Dell |
 | Londoner | Gretchen Van Aken |
+| Londoner | John M Kimbro |
 | Londoner | Lesley Hunt |
 | Londoner | Marise Counsell |
 | Londoner | Michael McCormick |
@@ -794,6 +834,7 @@ No pre-Broadway engagement recorded.
 | Londoner | Richard Miller |
 | Londoner | Richard Wulf |
 | Londoner | Sally Cooke |
+| Londoner | Mary Ann Squitieri |
 | Mr. Brownlow | Bram Nossen |
 | Mr. Bumble | Alan Crofoot |
 | Mr. Sowerberry | John Miranda |
@@ -805,6 +846,7 @@ No pre-Broadway engagement recorded.
 | Noah Claypool | Bill Brandon |
 | Noah Claypool | Billy Brandon |
 | Oliver Twist | Victor Stiles |
+| The Artful Dodger | George Priolo |
 | The Artful Dodger | Joey Baio |
 | Workhouse Boy / Fagin's Gang | Sonny Rocco |
 | Workhouse Boy / Fagin's Gang | Tommy Battreall |
@@ -833,6 +875,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bet, Charlotte Sowerberry | Mary Ann Squitieri | Understudy/Swing |
 | Bet; Charlotte Sowerberry | Lesley Hunt | Understudy/Swing |
 | Bill Sikes | Richard Wulf | Understudy/Swing |
 | Dr. Grimwig | Walter Blocher | Understudy/Swing |
@@ -849,6 +892,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Oliver Twist | Ronnie K Douglas | Understudy/Swing |
 | The Artful Dodger | Eugene Endon | Understudy/Swing |
 | The Artful Dodger | Harry Gold | Understudy/Swing |
+| The Artful Dodger | Joey Baio | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -867,8 +911,8 @@ No guest appearances recorded.
 | Composer | Lionel Bart |
 | Lyricist | Lionel Bart |
 | Music Orchestrations | Eric Rogers |
-| Music orchestrated by | Eric Rogers |
 | Musical Director | Robert McNamee |
+| Orchestrator | Eric Rogers |
 | lyricist | Lionel Bart |
 | musical director | Robert McNamee |
 | orchestrator | Eric Rogers |
@@ -907,6 +951,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Moose Peting |
+| Assistant to Mr. Liff | Linda Otto |
+| Assistant to Mr. Schlissel | David Payne |
 | Casting | Alan Shayne, Michael Shurtleff |
 | Dance Captain | Moose Peting |
 | General Manager | Jack Schlissel |

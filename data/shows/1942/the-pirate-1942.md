@@ -450,6 +450,9 @@ people:
     - role: "Press Representative"
       name: "Phil Stevenson"
       person_id: "89632"
+    - role: "Assistant to Mr. White"
+      name: "Sylvia Saal"
+      person_id: "102714"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -632,6 +635,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Guy Moneypenny, Peter Garey |
+| Assistant to Mr. White | Sylvia Saal |
 | Business Manager | Victor Samrock |
 | Company Manager | Lawrence Farrell |
 | Press Representative | Phil Stevenson, William Fields |

@@ -149,6 +149,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Frankie Addams, Helen Fletcher, Doris"
+      performer: "Phyllis Love"
+      person_id: "90074"
+      covers: null
+      start: null
+      end: null
+    - character: "John Henry West"
+      performer: "Robert Mariotti"
+      person_id: "ibdbp-robertmariotti"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eugenia Wilson"
+      person_id: "ibdbp-eugeniawilson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -261,6 +279,12 @@ people:
     - role: "Company Manager"
       name: "Thomas Bodkin"
       person_id: "104362"
+    - role: "Production Associate"
+      name: "Virginia Bolen"
+      person_id: "107802"
+    - role: "Assistant to Mr. Clurman"
+      name: "Jus Addiss"
+      person_id: "61551"
   orchestra:
     - instrument: "Trumpet Player"
       performer: "Bill Robbins"
@@ -517,7 +541,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Frankie Addams, Helen Fletcher, Doris | Phyllis Love | Understudy/Swing |
+| John Henry West | Robert Mariotti | Understudy/Swing |
 | Understudy | Frederic de Wilde | Understudy/Swing |
+| Understudy/Swing | Eugenia Wilson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -562,10 +589,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Howard Fischer, Louis Peterson |
+| Assistant to Mr. Clurman | Jus Addiss |
 | Associate Press Representative | Robert Hector |
 | Casting | Terry Fay |
 | Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | Press Representative | Barry Hyams |
+| Production Associate | Virginia Bolen |
 | Stage Manager | Howard Fischer, Jus Addiss, Lester Polakov |
 | assistant stage manager | Louis Peterson |
 | associate press representative | Robert Hector |

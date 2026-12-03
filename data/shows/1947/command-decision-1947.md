@@ -276,6 +276,12 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Arthur H Ross"
+      person_id: "7041"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,6 +529,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Leonard Patrick, West Hooker |
+| Assistant to Mr. Mielziner | Arthur H Ross, John Harvey |
 | Casting | Jane Broder |
 | General Manager | Max Allentuck |
 | Press Representative | Frank Goodman, Richard Maney |

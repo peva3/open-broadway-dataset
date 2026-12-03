@@ -177,6 +177,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bank Manager"
+      performer: "George Addis"
+      person_id: "38277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Waiter, Juryman"
+      performer: "Dan Bly"
+      person_id: "20601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bank Manager"
+      performer: "Kermit Brown"
+      person_id: "63552"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Waiter, Juryman"
+      performer: "Reuben Greene"
+      person_id: "ibdbp-reubengreene"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Waiter, Juryman"
+      performer: "Gil Michaels"
+      person_id: "40443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Soldier, Waiter, Juryman"
+      performer: "Gastone Rossilli"
+      person_id: "37803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innocenti"
+      performer: "Sydney Walker"
+      person_id: "102585"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -187,10 +236,6 @@ people:
       person_id: "12039"
     - department: "music"
       role: "Incidental Music"
-      name: "Bob James"
-      person_id: "12039"
-    - department: "music"
-      role: "Incidental music by"
       name: "Bob James"
       person_id: "12039"
     - department: "writing"
@@ -221,6 +266,26 @@ people:
       role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rhoda Levine"
+      person_id: "92384"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
@@ -228,6 +293,9 @@ people:
     - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
+    - role: "Producer"
+      name: "Ellis Rabb"
+      person_id: "30110"
   crew:
     - role: "stage manager"
       name: "Nikos Kafkalis"
@@ -325,12 +393,15 @@ No pre-Broadway engagement recorded.
 | Anarchist | Keene Curtis |
 | Bamboola | Nat Simmons |
 | Bank Manager | Alan Brasington |
+| Bank Manager | George Addis |
+| Bank Manager | Kermit Brown |
 | Bank Manager; Soldier, Waiter, Juryman | Alan Brasington |
 | Bank Manager; Soldier, Waiter, Juryman | Harley Hackett |
 | Distinguished Counsel | Richard Woods |
 | First Soldier | George Pentecost |
 | General MacBroom | Joseph Bird |
 | Generalissimo | Gordon Gould |
+| Innocenti | Sydney Walker |
 | Innocenti | James Greene |
 | Officer | Alan Fudge |
 | Officer; Soldier, Waiter, Juryman | Alan Fudge |
@@ -340,9 +411,13 @@ No pre-Broadway engagement recorded.
 | Rachel Silbershatz | Patricia Conolly |
 | Second Soldier | James Whittle |
 | Soldier, Waiter, Juryman | Chet Leaming |
+| Soldier, Waiter, Juryman | Dan Bly |
 | Soldier, Waiter, Juryman | Drew Snyder |
+| Soldier, Waiter, Juryman | Gastone Rossilli |
+| Soldier, Waiter, Juryman | Gil Michaels |
 | Soldier, Waiter, Juryman | Harley Hackett |
 | Soldier, Waiter, Juryman | Michael Durrell |
+| Soldier, Waiter, Juryman | Reuben Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -363,27 +438,32 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bob James |
-| Incidental music by | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Ellis Rabb |
 | Assistant Director | Jack O'Brien |
+| Choreographer | Rhoda Levine |
 | Director | Ellis Rabb, John Houseman |
 | assistant director | Jack O'Brien |
 | director | Ellis Rabb |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Nancy Potts |
+| Lighting Designer | James Tilton |
+| Scenic Designer | James Tilton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | APA Phoenix Repertory Company |
+| Producer | APA Phoenix Repertory Company, Ellis Rabb |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
@@ -436,4 +516,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pantagleize-3406): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pantagleize-3381): opening-night credits, orchestra and understudies.

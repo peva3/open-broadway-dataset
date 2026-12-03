@@ -441,6 +441,18 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Assistant to Mr. Merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
+    - role: "Assistant to Mr. Schlissel"
+      name: "Joel Thurm"
+      person_id: "56624"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - role: "Assistant to Mr. Adler"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -666,6 +678,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Michael Nouri, Susan King |
+| Assistant to Mr. Adler | Ray Iagnocco |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Merrick | Helen Nickerson |
+| Assistant to Mr. Schlissel | Joel Thurm |
 | Casting | Alan Shayne Associates |
 | Company Manager | Richard Highley |
 | General Manager | Jack Schlissel |

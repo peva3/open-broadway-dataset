@@ -137,10 +137,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Oliver Smith"
-      person_id: "85993"
-    - department: "design"
       role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
@@ -212,6 +208,9 @@ people:
     - role: "Press Secretary"
       name: "Jane Tupper"
       person_id: "pbp-janetupper"
+    - role: "Production Assistant"
+      name: "Michael Mabry"
+      person_id: "78922"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -401,7 +400,6 @@ No music credits recorded.
 | Lighting Design | Tharon Musser |
 | Lighting Designer | Tharon Musser |
 | Scenic Design | Oliver Smith |
-| Scenic Designer | Oliver Smith |
 | lighting designer | Tharon Musser |
 | scenic designer | Oliver Smith |
 
@@ -423,6 +421,7 @@ No music credits recorded.
 | Press Associate | Mae Lyons, Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
 | Press Secretary | Jane Tupper |
+| Production Assistant | Michael Mabry |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | William Dodds |
 | assistant stage manager | William Bruce |

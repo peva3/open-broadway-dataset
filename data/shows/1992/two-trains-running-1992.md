@@ -93,7 +93,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sterling"
+    - character: "Broadway debut Sterling"
       performer: "Larry Fishburne"
       person_id: "ibdbp-larryfishburne"
       billing: null
@@ -110,6 +110,18 @@ people:
     - character: "Holloway; West"
       performer: "Ed Cambridge"
       person_id: "26539"
+      covers: null
+      start: null
+      end: null
+    - character: "Risa"
+      performer: "Sarah Davis"
+      person_id: "ibdbp-sarahdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Sterling, Wolf"
+      performer: "Ken LaRon"
+      person_id: "ibdbp-kenlaron"
       covers: null
       start: null
       end: null
@@ -254,6 +266,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -651,13 +666,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Sterling | Larry Fishburne |
 | Hambone | Sullivan Walker |
 | Holloway | Roscoe Lee Browne |
 | Memphis | Al White |
 | Memphis | Robinson Frank Adu |
 | Risa | Cynthia Martells |
 | Sterling | Laurence Fishburne |
-| Sterling | Larry Fishburne |
 | West | Chuck Patterson |
 | West | Ed Cambridge |
 | Wolf | Anthony Chisholm |
@@ -670,6 +685,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Hambone; Memphis | Robinson Frank Adu | Understudy/Swing |
 | Holloway; West | Ed Cambridge | Understudy/Swing |
+| Risa | Sarah Davis | Understudy/Swing |
+| Sterling, Wolf | Ken LaRon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -726,7 +743,7 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing Consultant | Delphine Lester |
 | Production Stage Manager | Karen L Carpenter |
-| Production Supervisor | Neil A Mazzella |
+| Production Supervisor | Neil A Mazzella, Neil Mazzella |
 | Stage Manager | Fred Seagraves |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |

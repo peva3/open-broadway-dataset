@@ -399,6 +399,18 @@ people:
     - role: "Press Representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Miss Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Prod. Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -647,10 +659,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Miss Rosenthal | William H Batchelder |
+| Assistant to Miss Zipprodt | Patricia Quinn Stuart |
+| Assistant to Mr. Smith | Jack Brown |
 | Company Manager | James Turner, William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Cheryl Sue Dolby, Harry Nigro |
+| Prod. Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Harvey Medlinsky, Wisner Washam |
 | Stage Manager | Gary Barton, Ronn Cummins, Wisner Washam |
 | advertising | Ingram Ash |

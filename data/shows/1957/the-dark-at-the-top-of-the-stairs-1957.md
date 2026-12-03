@@ -140,6 +140,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Flirt Conroy, Reenie Flood"
+      performer: "Sandy Dennis"
+      person_id: "98536"
+      covers: null
+      start: null
+      end: null
+    - character: "Flirt Conroy, Reenie Flood"
+      performer: "Joan Esme Rylander"
+      person_id: "ibdbp-joanesmerylander"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -465,6 +477,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Flirt Conroy, Reenie Flood | Sandy Dennis | Understudy/Swing |
+| Flirt Conroy, Reenie Flood | Joan Esme Rylander | Understudy/Swing |
 | Flirt Conroy; Reenie Flood | Tuesday Weld | Understudy/Swing |
 | Punky Givens; Sammy Goldenbaum | Anthony Ray | Understudy/Swing |
 | Sonny Flood | Jonathan Shawn | Understudy/Swing |

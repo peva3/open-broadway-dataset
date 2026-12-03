@@ -283,9 +283,18 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Associate Company Manager"
+      name: "Alan C Wasser"
+      person_id: "1777"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Zack Brown"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - role: "Assistant to Ann Roth"
+      name: "Clifford Capone"
+      person_id: "19063"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,7 +475,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Cathy Perry, Don Josephson, The Blaine Thompson Agency |
-| Associate Company Manager | Alan Wasser |
+| Assistant to Ann Roth | Clifford Capone |
+| Assistant to Zack Brown | Edward Pisoni |
+| Associate Company Manager | Alan C Wasser, Alan Wasser |
 | Casting | Deborah Brown, Lynn Kressel |
 | Circle In The Square Press Representative | David Roggensack |
 | Circle in the Square General Press Representative | Merle Debuskey |

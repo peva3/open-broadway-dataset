@@ -388,6 +388,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jill Mason, Nurse"
+      performer: "Mia Dillon"
+      person_id: "78374"
+      covers: null
+      start: null
+      end: null
     - character: "Horse"
       performer: "David M. Everard"
       person_id: "pbp-davidmeverard"
@@ -585,6 +591,9 @@ people:
     - role: "General Press Representative"
       name: "Marilynn LeVine"
       person_id: "73889"
+    - role: "Assistant to Mr. Bloomgarden"
+      name: "John Bloomgarden"
+      person_id: "56917"
     - role: "Press Representative"
       name: "Louis Sica"
       person_id: "69266"
@@ -1137,6 +1146,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Horse | David M. Everard | Understudy/Swing |
 | Jill Mason, Nurse | Deborah Hedwall | Understudy/Swing |
 | Jill Mason, Nurse | Ellen Parker | Understudy/Swing |
+| Jill Mason, Nurse | Mia Dillon | Understudy/Swing |
 | Jill Mason; Nurse | Dale Hodges | Understudy/Swing |
 | Martin Dysart | Alan Mixon | Understudy/Swing |
 | Martin Dysart | David Leary | Understudy/Swing |
@@ -1222,6 +1232,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | David M. Everard, Michael Wieben |
+| Assistant to Mr. Bloomgarden | John Bloomgarden |
 | Dialect Coach | Deborah Hecht |
 | General Manager | Max Allentuck |
 | General Press Representative | John Springer Associates, Marilynn LeVine, Michael Alpert Public Relations |

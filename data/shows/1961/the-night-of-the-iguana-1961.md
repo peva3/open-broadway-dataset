@@ -158,8 +158,14 @@ people:
       note: null
   understudies:
     - character: "Maxine Faulk"
-      performer: "Madeleine Sherwood"
-      person_id: "71277"
+      performer: "Paula Laurence"
+      person_id: "88147"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake Latta, Hank"
+      performer: "Michael Baseleon"
+      person_id: "78452"
       covers: null
       start: null
       end: null
@@ -178,6 +184,18 @@ people:
     - character: "Hannah Jelkes"
       performer: "Patricia Roe"
       person_id: "87104"
+      covers: null
+      start: null
+      end: null
+    - character: "Maxine Faulk"
+      performer: "Priscilla Morrill"
+      person_id: "90432"
+      covers: null
+      start: null
+      end: null
+    - character: "Maxine Faulk"
+      performer: "Madeleine Sherwood"
+      person_id: "71277"
       covers: null
       start: null
       end: null
@@ -283,6 +301,33 @@ people:
     - role: "Stage Manager"
       name: "Henry Garrard"
       person_id: "46140"
+    - role: "Production Supervisor"
+      name: "Violla Rubber"
+      person_id: "ibdbp-viollarubber"
+    - role: "Production Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Stage Manager"
+      name: "Heinz Hohenwald"
+      person_id: "44951"
+    - role: "Assistant to Mr. Bowden"
+      name: "Pearl Slonim"
+      person_id: "ibdbp-pearlslonim"
+    - role: "Press Assistant"
+      name: "Fred Weterick"
+      person_id: "36711"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -482,7 +527,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Hannah Jelkes | Patricia Roe | Understudy/Swing |
+| Jake Latta, Hank | Michael Baseleon | Understudy/Swing |
 | Maxine Faulk | Madeleine Sherwood | Understudy/Swing |
+| Maxine Faulk | Paula Laurence | Understudy/Swing |
+| Maxine Faulk | Priscilla Morrill | Understudy/Swing |
 | Miss Judith Fellowes, Charlotte Goodall | Adrienne Hazzard | Understudy/Swing |
 | The Reverend T. Lawrence Shannon | Jon Cypher | Understudy/Swing |
 
@@ -538,10 +586,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
+| Advertising Representative | Lawrence Weiner And Associates |
+| Assistant to Mr. Bowden | Pearl Slonim |
+| Assistant to Mr. Smith | Jack Brown |
+| Assistant to Mr. Taylor | George Sullivan |
 | General Manager | Irving Cooper |
+| Press Assistant | Fred Weterick |
 | Press Representative | Ben Washer, Frank Goodman |
-| Production Stage Manager | Heinz Hohenwald |
-| Stage Manager | Henry Garrard, John Maxtone Graham |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
+| Production Stage Manager | Heinz Hohenwald, John Maxtone Graham |
+| Production Supervisor | Violla Rubber |
+| Stage Manager | Heinz Hohenwald, Henry Garrard, John Maxtone Graham |
 | advertising | Lawrence Weiner And Associates |
 | general manager | Irving Cooper |
 | press representative | Ben Washer |

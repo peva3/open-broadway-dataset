@@ -334,7 +334,7 @@ people:
       name: "Jack O'Brien"
       person_id: "50540"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
@@ -370,7 +370,7 @@ people:
       name: "Ethel Martin"
       person_id: "32122"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Rick Atwell"
       person_id: "93308"
     - department: "design"
@@ -444,6 +444,9 @@ people:
     - role: "Company Manager"
       name: "John Caruso"
       person_id: "57095"
+    - role: "Production Supervisor"
+      name: "Arlene Caruso"
+      person_id: "ibdbp-arlenecaruso"
     - role: "Assistant Stage Manager"
       name: "Larry Ziegler"
       person_id: "64831"
@@ -456,6 +459,9 @@ people:
     - role: "Casting"
       name: "Arlene Caruso"
       person_id: "ibdbp-arlenecaruso"
+    - role: "Dance Captain"
+      name: "Rick Atwell"
+      person_id: "93308"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,8 +605,8 @@ No guest appearances recorded.
 | Composer | Bob James |
 | Lyricist | Jack O'Brien |
 | Music Orchestrations | Jonathan Tunick |
-| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Harold Hastings |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Arnold Gross |
 | composer | Bob James |
 | lyricist | Jack O'Brien |
@@ -610,7 +616,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Rick Atwell |
+| Assistant Choreographed by | Rick Atwell |
 | Choreographer | Ethel Martin |
 | Director | Robert H Livingston |
 | Musical Staging | Ethel Martin |
@@ -647,9 +653,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Larry Ziegler |
 | Casting | Arlene Caruso |
 | Company Manager | John Caruso |
+| Dance Captain | Rick Atwell |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Press Representative | Gifford / Wallace, Inc., Violet Welles |
 | Production Stage Manager | Martha Knight |
+| Production Supervisor | Arlene Caruso |
 | Stage Manager | Jason Travis |
 | press representative | Violet Welles |
 | production stage manager | Martha Knight |

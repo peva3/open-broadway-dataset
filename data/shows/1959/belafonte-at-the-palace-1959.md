@@ -74,7 +74,7 @@ people:
       name: "Robert Corman"
       person_id: "ibdbp-robertcorman"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Corman"
       person_id: "ibdbp-robertcorman"
     - department: "music"
@@ -108,10 +108,37 @@ people:
     - role: "Company Manager"
       name: "Carson Harris"
       person_id: "ibdbp-carsonharris"
+    - role: "Production Supervisor"
+      name: "Phil Stein"
+      person_id: "89631"
     - role: "Production Stage Manager"
       name: "Charles Colman"
       person_id: "16102"
-  orchestra: []
+  orchestra:
+    - instrument: "Musician"
+      performer: "Millard Thomas"
+      person_id: "79958"
+      chair: null
+    - instrument: "Musician"
+      performer: "Daniel Barrajanos"
+      person_id: "ibdbp-danielbarrajanos"
+      chair: null
+    - instrument: "Musician"
+      performer: "Raphael Boguslav"
+      person_id: "ibdbp-raphaelboguslav"
+      chair: null
+    - instrument: "Musician"
+      performer: "George Guadagno"
+      person_id: "ibdbp-georgeguadagno"
+      chair: null
+    - instrument: "Musician"
+      performer: "Norman Keenan"
+      person_id: "ibdbp-normankeenan"
+      chair: null
+    - instrument: "Musician"
+      performer: "Clarence Williams"
+      person_id: "18665"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -153,7 +180,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -219,8 +245,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music orchestrated by | Robert Corman |
 | Musical Director | Robert Corman |
+| Orchestrator | Robert Corman |
 | Vocal arrangements by | Robert Corman |
 
 ## Direction and Choreography
@@ -250,10 +276,13 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Carson Harris |
 | Production Stage Manager | Charles Colman |
+| Production Supervisor | Phil Stein |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Musician | Clarence Williams, Daniel Barrajanos, George Guadagno, Millard Thomas, Norman Keenan, Raphael Boguslav |
 
 ## Other Credits
 
@@ -279,7 +308,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

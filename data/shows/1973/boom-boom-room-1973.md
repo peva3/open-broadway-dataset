@@ -361,6 +361,12 @@ people:
     - role: "Press Representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Edward Pisoni"
+      person_id: "28210"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -625,6 +631,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Loquasto | Edward Pisoni |
 | Company Manager | Charles Willard |
 | General Manager | Robert Kamlot |
 | General Press Representative | Merle Debuskey |

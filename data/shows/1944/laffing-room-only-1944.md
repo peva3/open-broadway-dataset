@@ -1190,6 +1190,18 @@ people:
     - role: "Press Representative"
       name: "Stanley Seiden"
       person_id: "100949"
+    - role: "Assistant to Robert Alton"
+      name: "Harry Pogue"
+      person_id: "44309"
+    - role: "Assistant to John Murray Anderson"
+      name: "Arny Saint Subber"
+      person_id: "6765"
+    - role: "Assistant to Mr. Livingston"
+      name: "Kasia Spilos"
+      person_id: "61970"
+    - role: "Assistant to Mr. Chaney"
+      name: "Peggy Clark"
+      person_id: "88510"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1491,6 +1503,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Cliff Crist |
+| Assistant to John Murray Anderson | Arny Saint Subber |
+| Assistant to Mr. Chaney | Peggy Clark |
+| Assistant to Mr. Livingston | Kasia Spilos |
+| Assistant to Robert Alton | Harry Pogue |
 | Company Manager | George Leffler |
 | Press Representative | CP Greneker, Joe Flynn, Stanley Seiden |
 | Production Supervisor | Harry A Kaufman |

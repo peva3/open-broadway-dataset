@@ -314,6 +314,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Snake, Balladeer, Narrator"
+      performer: "James Moore"
+      person_id: "51931"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -366,7 +372,7 @@ people:
       name: "Elliot Lawrence"
       person_id: "30056"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Eddie Sauter"
       person_id: "26814"
     - department: "writing"
@@ -417,6 +423,10 @@ people:
       role: "Additional musical staging by"
       name: "Herbert Ross"
       person_id: "46704"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Jay Norman"
+      person_id: "53328"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -466,6 +476,10 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
     - department: "design"
+      role: "Sound Designer"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
       role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
@@ -474,9 +488,9 @@ people:
       name: "Joe Cranzano"
       person_id: "56281"
     - department: "design"
-      role: "Sound Designer"
-      name: "Robert Liftin"
-      person_id: "94422"
+      role: "Projectionist"
+      name: "Milton Olshin"
+      person_id: "ibdbp-miltonolshin"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -551,6 +565,18 @@ people:
     - role: "Secretary to General Managers"
       name: "Nancy Simmons"
       person_id: "83590"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
+    - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Scenic Assistant to Mr. Walton"
+      name: "Richard Casler"
+      person_id: "92584"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Maxine Glorsky"
+      person_id: "77482"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -799,6 +825,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Adam; Balladeer; Captain Sanjar; Flip, the Prince, Charming; Narrator; Snake | Ken Kercheval | Understudy/Swing |
 | Ella and Passionella; Eve; Princess Barbára | Carmen Alvarez | Understudy/Swing |
 | Eve, Princess Barbára, Ella and Passionella | Melissa Hart | Understudy/Swing |
+| Snake, Balladeer, Narrator | James Moore | Understudy/Swing |
 | Swing | William Reilly | Understudy/Swing |
 | Swing | Ceil Delli | Understudy/Swing |
 | Understudy/Swing | Bill Reilly | Understudy/Swing |
@@ -829,8 +856,8 @@ No guest appearances recorded.
 | Composer | Jerry Bock |
 | Lyricist | Sheldon Harnick |
 | Music Orchestrations | Eddie Sauter |
-| Music orchestrated by | Eddie Sauter |
 | Musical Director | Elliot Lawrence |
+| Orchestrator | Eddie Sauter |
 | Vocal Arrangements | Elliot Lawrence |
 | Vocal arrangements by | Elliot Lawrence |
 | associate conductor | Leon Hyman |
@@ -845,6 +872,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional musical staging | Herbert Ross |
 | Additional musical staging by | Herbert Ross |
+| Assistant Choreographed by | Jay Norman |
 | Assistant Choreographer | Jay Norman |
 | Choreographer | Lee Theodore |
 | Director | Mike Nichols |
@@ -864,6 +892,7 @@ No guest appearances recorded.
 | Lighting Designer | Jean Rosenthal |
 | Make-Up Design | Joe Cranzano |
 | Make-up Designer | Joe Cranzano |
+| Projectionist | Milton Olshin |
 | Sound Design | Robert Liftin |
 | Sound Designer | Robert Liftin |
 | hair designer | Ernest Adler |
@@ -884,11 +913,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Advertising Representative | Ingram Ash |
 | Casting | Michael Shurtleff |
+| Casting Consultant | Michael Shurtleff |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harry Nigro, Jay Russell |
+| Production Assistant to Miss Rosenthal | Maxine Glorsky |
 | Production Stage Manager | George Thorn, Jerry Adler |
+| Scenic Assistant to Mr. Walton | Richard Casler |
 | Secretary to General Managers | Nancy Simmons |
 | Stage Manager | George Thorn, Joseph Dooley, Tom Porter |
 | advertising | Ingram Ash |

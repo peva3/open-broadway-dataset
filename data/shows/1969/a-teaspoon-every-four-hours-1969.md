@@ -93,7 +93,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Replaced Lee Wallace in previews Mike"
+    - character: "Mike Replaced Lee Wallace in previews"
       performer: "Mac Robbins"
       person_id: "ibdbp-macrobbins"
       billing: null
@@ -241,6 +241,9 @@ people:
     - role: "Company Manager"
       name: "Michael L. Goldreyer"
       person_id: "ibdbp-michaellgoldreyer"
+    - role: "Production Supervisor"
+      name: "Mortimer Halpern"
+      person_id: "81912"
     - role: "Production Stage Manager"
       name: "Leonard Auerbach"
       person_id: "66337"
@@ -349,9 +352,9 @@ No pre-Broadway engagement recorded.
 | David Weiss | Roger Morgan |
 | Lou Abrams | Bernie West |
 | Mike | Lee Wallace |
+| Mike Replaced Lee Wallace in previews | Mac Robbins |
 | Nat Weiss | Jackie Mason |
 | Patty | Vera Moore |
-| Replaced Lee Wallace in previews Mike | Mac Robbins |
 | Sylvia Rubin | Marilyn Cooper |
 | Trixie | Lee Meredith |
 | Virginia | Billie Allen |
@@ -423,6 +426,7 @@ No guest appearances recorded.
 | Press Associate | Ellen Levene |
 | Press Representative | Ellen Levene, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach, Mortimer V Halpern |
+| Production Supervisor | Mortimer Halpern |
 | Stage Manager | Bernard Pollock, Leonard Auerbach |
 | press representative | Ellen Levene |
 | production stage manager | Mortimer Halpern |

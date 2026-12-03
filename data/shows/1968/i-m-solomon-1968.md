@@ -535,9 +535,16 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
+    - character: "Other Wife"
       performer: "Chris Callan"
       person_id: "ibdbp-chriscallan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
       billing: null
       start: null
       end: null
@@ -570,6 +577,60 @@ people:
     - character: "Ranor"
       performer: "Nat Horne"
       person_id: "83725"
+      covers: null
+      start: null
+      end: null
+    - character: "Mago"
+      performer: "Al Cohen"
+      person_id: "pbp-alcohen"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruria"
+      performer: "Jacque Dean"
+      person_id: "50914"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben-Hesed"
+      performer: "John Dorrin"
+      person_id: "57294"
+      covers: null
+      start: null
+      end: null
+    - character: "Yoel, Lemech"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      covers: null
+      start: null
+      end: null
+    - character: "Issac"
+      performer: "Keith Perry"
+      person_id: "63011"
+      covers: null
+      start: null
+      end: null
+    - character: "Tavern Dancer"
+      performer: "Martha Pollak"
+      person_id: "75150"
+      covers: null
+      start: null
+      end: null
+    - character: "F'htar"
+      performer: "Renee Rose"
+      person_id: "92224"
+      covers: null
+      start: null
+      end: null
+    - character: "Aviva"
+      performer: "Joan Tannen"
+      person_id: "56036"
+      covers: null
+      start: null
+      end: null
+    - character: "Rachel"
+      performer: "Myrna White"
+      person_id: "83153"
       covers: null
       start: null
       end: null
@@ -617,13 +678,13 @@ people:
       name: "Anne Croswell"
       person_id: "5796"
     - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
       role: "Vocal arrangements by"
       name: "Gershon Kingsley"
       person_id: "40131"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
     - department: "writing"
       role: "bookwriter"
       name: "Erich Segal"
@@ -640,6 +701,10 @@ people:
       role: "Book Writer"
       name: "Dan Almagor"
       person_id: "20596"
+    - department: "writing"
+      role: "American Adaptation in Collaboration with"
+      name: "Zvi Kolitz"
+      person_id: "pbp-zvikolitz"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -656,6 +721,14 @@ people:
       role: "Choreographer"
       name: "Donald McKayle"
       person_id: "24327"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Howard Rosenman"
+      person_id: "ibdbp-howardrosenman"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Leah Levin"
+      person_id: "ibdbp-leahlevin"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -751,6 +824,18 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Production Assistant"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Special Press"
+      name: "Ed Jaffe"
+      person_id: "ibdbp-edjaffe"
+    - role: "Advertising"
+      name: "L. Gratz"
+      person_id: "ibdbp-lgratz"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -887,7 +972,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Renee Rose |
 | Ensemble | Rodney Griffin |
 | Ensemble | Sherry Lambert |
-| Ensemble | Chris Callan |
+| Ensemble | Stokely Gray |
 | Ensemble | Al Cohen |
 | Ensemble; Issac | John Dorrin |
 | Ensemble; Lemech | Ed Ericksen |
@@ -900,6 +985,7 @@ No pre-Broadway engagement recorded.
 | Issac | John Dorrin |
 | Makedah | Salome Jens |
 | Na'Ama | Karen Morrow |
+| Other Wife | Chris Callan |
 | Performer | Stokeley Gray |
 | Performer | Carmen Mathews |
 | Performer | Christopher Callen |
@@ -920,11 +1006,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Aviva | Joan Tannen | Understudy/Swing |
 | Bathsheba | Lynn Archer | Understudy/Swing |
+| Ben-Hesed | John Dorrin | Understudy/Swing |
+| Bruria | Jacque Dean | Understudy/Swing |
+| F'htar | Renee Rose | Understudy/Swing |
+| Issac | Keith Perry | Understudy/Swing |
+| Mago | Al Cohen | Understudy/Swing |
 | Makedah; Princess Nofrit | Carol Flemming | Understudy/Swing |
 | Na'Ama | Alice Evans | Understudy/Swing |
+| Rachel | Myrna White | Understudy/Swing |
 | Ranor | Nat Horne | Understudy/Swing |
 | Solomon; Yoni | Alfred Toigo | Understudy/Swing |
+| Tavern Dancer | Martha Pollak | Understudy/Swing |
+| Yoel, Lemech | Garrett Morris | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -941,8 +1036,8 @@ No guest appearances recorded.
 | Composer | Ernest Gold |
 | Lyricist | Anne Croswell |
 | Music Orchestrations | Hershy Kay |
-| Music orchestrated by | Hershy Kay |
 | Musical Director | Gershon Kingsley |
+| Orchestrator | Hershy Kay |
 | Vocal Arrangements | Gershon Kingsley |
 | Vocal arrangements by | Gershon Kingsley |
 | composer | Ernest Gold |
@@ -955,6 +1050,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Howard Rosenman |
+| Assistant. to the Choreographer | Leah Levin |
 | Choreographer | Donald McKayle |
 | Director | Michael Benthall |
 | choreographer | Donald McKayle |
@@ -987,10 +1084,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | L. Gratz |
 | Company Manager | Oscar Berlin |
 | General Manager | Al Goldin |
+| General Press Representative | Max Eisen |
 | Press Representative | Carl Samrock, Cheryl Sue Dolby, Max Eisen |
+| Production Assistant | Cheryl Sue Dolby |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Special Press | Ed Jaffe |
 | Stage Manager | Bert Wood, Norman Shelly |
 | press representative | Max Eisen |
 | production stage manager | Mortimer Halpern |

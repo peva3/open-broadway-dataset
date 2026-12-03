@@ -122,6 +122,22 @@ people:
       role: "Sound Design"
       name: "Kieran Kelly"
       person_id: "63760"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rusty Smith"
+      person_id: "97023"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William B Warfel"
+      person_id: "110210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kieran Kelly"
+      person_id: "63760"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,6 +172,9 @@ people:
     - role: "Associate Producer"
       name: "Christopher Hart"
       person_id: "18088"
+    - role: "Executive Producer"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
   crew:
     - role: "general press representative"
       name: "Bill Evans +Associates"
@@ -214,6 +233,12 @@ people:
     - role: "Advertising"
       name: "Fisher &amp; Co."
       person_id: "pbp-fisherampco"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "Assistant Company Manager"
+      name: "Debbie Levy"
+      person_id: "22634"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,9 +451,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | William B Warfel |
+| Lighting Designer | William B Warfel |
 | Scenic Design | Rusty Smith |
+| Scenic Designer | Rusty Smith |
 | Sound Design | Kieran Kelly |
+| Sound Designer | Kieran Kelly |
 | costume designer | Susan Hilferty |
 | lighting designer | William B Warfel |
 | scenic designer | Rusty Smith |
@@ -439,7 +468,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Christopher Hart |
-| Executive Producer | Fremont Associates |
+| Executive Producer | Fremont Associates, Fremont Associates, Inc. |
 | Original Producer | Yale Repertory Theatre |
 | Producer | Estrin Rose Berman Productions, James B Freydberg, Lucille Lortel, Max Weitzenhoffer |
 | associate producer | Christopher Hart |
@@ -452,7 +481,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fisher &amp; Co., Jon Wilner |
-| General Manager | Dana Sherman, Fremont Associates, James B Freydberg, Maria Di Dia, Maria Productions, Inc. |
+| Assistant Company Manager | Debbie Levy |
+| General Manager | Dana Sherman, Fremont Associates, Fremont Associates, Inc., James B Freydberg, Maria Di Dia, Maria Productions, Inc. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Neal Ann Stephens |
 | Stage Manager | Chan Chandler |
@@ -528,5 +558,6 @@ The play ends with no real resolution. Morris and Zachariah will, apparently, re
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blood Knot](https://en.wikipedia.org/wiki/Blood_Knot) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blood-knot-4387): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

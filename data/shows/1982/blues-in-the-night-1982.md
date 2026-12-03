@@ -143,10 +143,6 @@ people:
       name: "Chapman Roberts"
       person_id: "15817"
     - department: "music"
-      role: "Musical Director"
-      name: "Sy Johnson"
-      person_id: "102446"
-    - department: "music"
       role: "Vocal arrangements by"
       name: "Chapman Roberts"
       person_id: "15817"
@@ -238,6 +234,10 @@ people:
       role: "Sound Designer"
       name: "Bill Merrill"
       person_id: "11211"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Alan J Schuster"
@@ -263,9 +263,6 @@ people:
     - role: "Producer"
       name: "Alan J Schuster"
       person_id: "1846"
-    - role: "Associate Producer"
-      name: "Elaine Brownstein"
-      person_id: "ibdbp-elainebrownstein"
   crew:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -318,9 +315,6 @@ people:
     - role: "Production Stage Manager"
       name: "Zoya Wyeth"
       person_id: "112642"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,7 +457,7 @@ No guest appearances recorded.
 | Conductor | Charles Coleman, Charles H Coleman |
 | Music Arrangements | Sy Johnson |
 | Music Orchestrations | Sy Johnson |
-| Musical Director | Chapman Roberts, Sy Johnson |
+| Musical Director | Chapman Roberts |
 | Musical Supervisor | Chapman Roberts |
 | Orchestrator | Sy Johnson |
 | Vocal Arrangements | Chapman Roberts |
@@ -485,6 +479,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Jeff Davis |
+| Associate Lighting Design by | Jeff Davis |
 | Costume Design | David Murin |
 | Costume Designer | David Murin |
 | Lighting Design | Ken Billington |
@@ -503,7 +498,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Elaine Brownstein, Joshua Silver |
+| Associate Producer | Joshua Silver |
 | Producer | Alan J Schuster, Alan Schuster, Fred H. Krones, Mitchell Maxwell, M² Entertainment, Inc. |
 | associate producer | Joshua Silver |
 | producer | Alan J Schuster |
@@ -512,7 +507,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | David Brunetti |
 | Casting | Chapman Roberts, Jim Pitt |
 | Company Manager | Paul Matwiow |

@@ -200,9 +200,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Assistant"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,11 +346,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
 | General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc. |
 | Press Associate | Warren Knowlton |
+| Production Assistant | Thomas P Santopietro |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

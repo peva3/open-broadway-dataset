@@ -280,6 +280,9 @@ people:
     - role: "Company Manager"
       name: "Oscar E Olesen"
       person_id: "86216"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,6 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | Klaus Holm |
 | Casting | Terry Fay |
 | Company Manager | Arthur Waxman, Oscar E Olesen |
 | Press Representative | Merle Debuskey, Seymour Krawitz |

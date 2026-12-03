@@ -471,7 +471,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Maeve Harrigan"
+      performer: "Leigh Allen"
+      person_id: "65798"
+      covers: null
+      start: null
+      end: null
+    - character: "Tirsa Shanahan"
+      performer: "Michele Burke"
+      person_id: "79375"
+      covers: null
+      start: null
+      end: null
+    - character: "Owen Roe Tavish, Tim Shanahan"
+      performer: "Walter Burke"
+      person_id: "108960"
+      covers: null
+      start: null
+      end: null
+    - character: "Randal Devlin, Jamie McRuin"
+      performer: "Wilton Clary"
+      person_id: "111905"
+      covers: null
+      start: null
+      end: null
+    - character: "Power O'Malley, McCaffrey, Big Patrick"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      covers: null
+      start: null
+      end: null
+    - character: "Jess Proddy"
+      performer: "Dick Foote"
+      person_id: "23466"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Bid, Nora"
+      performer: "Marie Gibson"
+      person_id: "73478"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis O'Ryan"
+      performer: "Greg O'Brien"
+      person_id: "41900"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin"
+      performer: "Jackie Scholle"
+      person_id: "pbp-jackiescholle"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Kerrigan, Shiel Harrigan, Sheriff Haines"
+      performer: "Richard Vine"
+      person_id: "93223"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -495,6 +555,26 @@ people:
       role: "Choral Arrangements"
       name: "William Ellfeldt"
       person_id: "110564"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Choral Arrangements by"
+      name: "William Ellfeldt"
+      person_id: "110564"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles O'Neal"
+      person_id: "pbp-charlesoneal"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "director (staging)"
       name: "Abe Burrows"
@@ -527,6 +607,18 @@ people:
       role: "Costume Design"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Arthur Lewis"
@@ -544,6 +636,24 @@ people:
     - role: "Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "General Manager"
+      name: "Robert Rapport"
+      person_id: "94706"
+    - role: "Production Manager"
+      name: "David Kanter"
+      person_id: "21898"
+    - role: "Assistant Stage Manager"
+      name: "Robert Radnitz"
+      person_id: "ibdbp-robertradnitz"
+    - role: "Orchestra Personnel Manager"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -619,11 +729,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -746,7 +854,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aunt Bid, Nora | Marie Gibson | Understudy/Swing |
+| Dennis O'Ryan | Greg O'Brien | Understudy/Swing |
+| Father Kerrigan, Shiel Harrigan, Sheriff Haines | Richard Vine | Understudy/Swing |
+| Jess Proddy | Dick Foote | Understudy/Swing |
+| Kevin | Jackie Scholle | Understudy/Swing |
+| Maeve Harrigan | Leigh Allen | Understudy/Swing |
+| Owen Roe Tavish, Tim Shanahan | Walter Burke | Understudy/Swing |
+| Power O'Malley, McCaffrey, Big Patrick | Clifford Fearl | Understudy/Swing |
+| Randal Devlin, Jamie McRuin | Wilton Clary | Understudy/Swing |
+| Tirsa Shanahan | Michele Burke | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -761,7 +880,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | William Ellfeldt |
+| Choral Arrangements by | William Ellfeldt |
+| Composer | Ralph Blane |
 | Conductor | Joseph Littau |
+| Lyricist | Ralph Blane |
 | Orchestrations | Robert Russell Bennett |
 | composer | Ralph Blane |
 | vocal music arranger | William Ellfeldt |
@@ -780,7 +902,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
+| Lighting Designer | Feder |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 
 ## Producing and Management
 
@@ -793,6 +918,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Radnitz |
+| General Manager | Robert Rapport |
+| Orchestra Personnel Manager | Meyer Davis |
+| Press Representative | Harvey B Sabinson, Karl Bernstein |
+| Production Manager | David Kanter |
 | Stage Manager | Phil Friedman |
 | stage manager | Phil Friedman |
 
@@ -842,17 +972,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
-
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Wishes for Jamie](https://en.wikipedia.org/wiki/Three_Wishes_for_Jamie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-wishes-for-jamie-2188): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

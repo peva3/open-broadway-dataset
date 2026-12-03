@@ -547,6 +547,26 @@ people:
       role: "Musical Director"
       name: "Charles Drury"
       person_id: "16198"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Stamper"
+      person_id: "21451"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anne Caldwell"
+      person_id: "5786"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gene Buck"
+      person_id: "37905"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anne Caldwell"
+      person_id: "5786"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gene Buck"
+      person_id: "37905"
     - department: "direction"
       role: "director"
       name: "Alexander Leftwich"
@@ -585,6 +605,22 @@ people:
       person_id: "19689"
     - department: "design"
       role: "Costume Design"
+      name: "Evelyn McHorter"
+      person_id: "32952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Oden Waller"
+      person_id: "111263"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cora MacGeachy"
+      person_id: "19689"
+    - department: "design"
+      role: "Costume Designer"
       name: "Evelyn McHorter"
       person_id: "32952"
   producers:
@@ -770,6 +806,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dave Stamper |
+| Lyricist | Anne Caldwell, Gene Buck |
 | Musical Director | Charles Drury |
 | composer | Dave Stamper |
 | lyricist | Anne Caldwell |
@@ -789,7 +827,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles LeMaire, Cora MacGeachy, Evelyn McHorter |
+| Costume Designer | Charles LeMaire, Cora MacGeachy, Evelyn McHorter |
 | Scenic Design | William Oden Waller |
+| Scenic Designer | William Oden Waller |
 | costume designer | Evelyn McHorter |
 | scenic designer | William Oden Waller |
 
@@ -851,3 +891,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/take-the-air-10499): opening-night credits, orchestra and understudies.

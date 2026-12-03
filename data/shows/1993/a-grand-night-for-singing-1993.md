@@ -143,13 +143,17 @@ people:
       name: "Richard Rodgers"
       person_id: "93093"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Leonard Oxley"
+      person_id: "66430"
     - department: "music"
       role: "Conductor"
       name: "Fred Wells"
@@ -204,8 +208,8 @@ people:
       person_id: "86686"
     - department: "direction"
       role: "Assistant to the Director"
-      name: "Eric Price"
-      person_id: "31229"
+      name: "Jonathan Bernstein"
+      person_id: "59097"
     - department: "design"
       role: "hair designer"
       name: "Antonio Soddu"
@@ -650,13 +654,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Leonard Oxley |
 | Composer | Richard Rodgers |
 | Conductor | Fred Wells |
 | Lyricist | Oscar Hammerstein II |
 | Music Arrangements | Fred Wells |
 | Music Orchestrations | Jonathan Tunick, Michael Gibson |
-| Music orchestrated by | Jonathan Tunick, Michael Gibson |
 | Musical Director | Fred Wells |
+| Orchestrator | Jonathan Tunick, Michael Gibson |
 | composer | Richard Rodgers |
 | conductor | Fred Wells |
 | lyricist | Oscar Hammerstein II |
@@ -668,7 +673,7 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Staging | Pamela Sousa |
 | Additional Staging by | Pamela Sousa |
-| Assistant to the Director | Eric Price |
+| Assistant to the Director | Jonathan Bernstein |
 | Director | Walter Bobbie |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Marketing | David B Steffen |

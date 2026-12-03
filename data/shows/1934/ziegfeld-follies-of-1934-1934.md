@@ -1213,6 +1213,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Soul Saving Sadie\" Singer"
+      performer: "Fannie Brice"
+      person_id: "ibdbp-fanniebrice"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1248,7 +1255,7 @@ people:
     - department: "music"
       role: "Composer"
       name: "Billy Hill"
-      person_id: "pbp-billyhill"
+      person_id: "ibdbp-billyhill"
     - department: "music"
       role: "Composer"
       name: "H I Phillips"
@@ -1374,13 +1381,29 @@ people:
       name: "Albert R Johnson"
       person_id: "2202"
     - department: "design"
-      role: "Lighting Designer"
-      name: "John Murray Anderson"
-      person_id: "58216"
+      role: "Costume Designer"
+      name: "Kiviette"
+      person_id: "pbp-kiviette"
     - department: "design"
       role: "Costume Designer"
       name: "Russell Patterson"
       person_id: "96987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles LeMaire"
+      person_id: "16631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Murray Anderson"
+      person_id: "58216"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
@@ -1413,6 +1436,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Al Bloom"
       person_id: "1544"
+    - role: "Assistant to John Murray Anderson"
+      name: "Carlton Winckler"
+      person_id: "14572"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1513,6 +1539,7 @@ No pre-Broadway engagement recorded.
 | "I Like The Likes Of You" Singer | Vivian Janis |
 | "I Like The Likes Of You" Singer; "This Is Not A Song" Singer; Rosie | Vivian Janis |
 | "Sarah, The Sunshine Girl" Singer | Fanny Brice |
+| "Soul Saving Sadie" Singer | Fannie Brice |
 | "Suddenly" Singer; "To The Beat Of The Heart" Singer; "Wagon Wheels" Singer; "Water Under The Bridge" Singer; The Groom | Everett Marshall |
 | "That's Where We Come In" Singer | Carlotta Mann |
 | "That's Where We Come In" Singer | Hope Dare |
@@ -1710,7 +1737,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Billy Livingston, Charles LeMaire, Kiviette, Raoul Pène+Du+Bois, Russell Patterson |
-| Costume Designer | Russell Patterson |
+| Costume Designer | Billy Livingston, Charles LeMaire, Kiviette, Raoul Pène+Du+Bois, Russell Patterson |
 | Lighting Design | John Murray Anderson |
 | Lighting Designer | John Murray Anderson |
 | Scenic Design | Albert R Johnson, Watson Barratt |
@@ -1729,6 +1756,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Al Bloom |
+| Assistant to John Murray Anderson | Carlton Winckler |
 | Stage Manager | Dan Brennan |
 | assistant stage manager | Al Bloom |
 | assistant to john murray anderson | Carlton Winckler |

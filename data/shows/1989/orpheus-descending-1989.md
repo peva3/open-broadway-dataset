@@ -429,18 +429,27 @@ people:
     - role: "UK Production Photographer"
       name: "John Haynes"
       person_id: "57680"
-    - role: "Properties"
-      name: "Richard Popock"
-      person_id: "ibdbp-richardpopock"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "Vocal Coach"
+      name: "Tim Monich"
+      person_id: "104975"
+    - role: "Vocal Coach"
+      name: "Joan Washington"
+      person_id: "56055"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Photographer"
+      name: "Martha Swope"
+      person_id: "75168"
+    - role: "Production Photographer"
+      name: "John Haynes"
+      person_id: "57680"
     - role: "Press Representative"
       name: "Adrian Bryan Brown"
       person_id: "1156"
+    - role: "Properties"
+      name: "Richard Popock"
+      person_id: "ibdbp-richardpopock"
   orchestra:
     - instrument: "Guitar instructor for Mr. Anderson"
       performer: "Hector Milia"
@@ -740,10 +749,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | General Manager | Barbara Darwall |
 | General Press Representative | The Joshua Ellis Office |
 | Press Representative | Adrian Bryan Brown |
+| Production Photographer | John Haynes, Martha Swope |
 | Production Stage Manager | William Dodds |
 | Properties | Richard Popock |
 | Stage Manager | Steven Shaw |
@@ -751,6 +761,7 @@ No guest appearances recorded.
 | UK Vocal Coach | Joan Washington |
 | US Production Photographer | Martha Swope |
 | US Vocal Coach | Tim Monich |
+| Vocal Coach | Joan Washington, Tim Monich |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | general manager | Barbara Darwall |

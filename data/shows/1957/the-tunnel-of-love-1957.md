@@ -292,6 +292,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Production Associate"
+      name: "Philip Langner"
+      person_id: "89766"
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -492,6 +495,7 @@ No music credits recorded.
 | Company Manager | Ira Bernstein |
 | General Manager | Peter Davis |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Associate | Philip Langner |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Elsa Walden |
 | casting | Ruth Frankenstein |

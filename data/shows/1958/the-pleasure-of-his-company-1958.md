@@ -263,6 +263,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jeff Killion"
       person_id: "54189"
+    - role: "Assistant to Mr. Samrock"
+      name: "Claire Nichtern"
+      person_id: "18399"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -501,6 +507,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jeff Killion |
+| Assistant to Mr. Oenslager | Klaus Holm |
+| Assistant to Mr. Samrock | Claire Nichtern |
 | Business Manager | Victor Samrock |
 | Company Manager | Ben Rosenberg |
 | Press Associate | Reginald Denenholz, Walter Alford |

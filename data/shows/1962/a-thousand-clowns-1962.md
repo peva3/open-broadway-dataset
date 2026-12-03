@@ -113,6 +113,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sandra Markowitz"
+      performer: "Jane Alexander"
+      person_id: "52452"
+      covers: null
+      start: null
+      end: null
     - character: "Nick Burns"
       performer: "Jared Hershkowitz"
       person_id: "pbp-jaredhershkowitz"
@@ -386,6 +392,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Murray Burns | Richard Mulligan | Understudy/Swing |
 | Nick Burns | Harry Nichols | Understudy/Swing |
 | Nick Burns | Jared Hershkowitz | Understudy/Swing |
+| Sandra Markowitz | Jane Alexander | Understudy/Swing |
 | Sandra Markowitz | Phyllis Wynn | Understudy/Swing |
 
 ## Cast Replacements

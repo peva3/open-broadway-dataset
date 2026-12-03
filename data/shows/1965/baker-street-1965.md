@@ -537,7 +537,7 @@ people:
       name: "Raymond Jessel"
       person_id: "91736"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -727,6 +727,15 @@ people:
     - role: "Assistant to General Manager"
       name: "Robin Rudd"
       person_id: "95174"
+    - role: "Assistant to Oliver Smith"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - role: "Assistant to Jean Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Assistant to Motley"
+      name: "Don Foote"
+      person_id: "23963"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1095,8 +1104,8 @@ No guest appearances recorded.
 | Conductor | Arthur Wagner |
 | Lyricist | Marian Grudeff, Raymond Jessel |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
+| Orchestrator | Don Walker |
 | conductor | Arthur Wagner |
 | lyricist | Raymond Jessel |
 | musical director | Harold Hastings |
@@ -1145,6 +1154,9 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Jack Dabdoub, Nicholas Rinaldi |
 | Assistant to General Manager | Robin Rudd |
+| Assistant to Jean Rosenthal | Marian Kinsella |
+| Assistant to Motley | Don Foote |
+| Assistant to Oliver Smith | Robin Wagner |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |

@@ -604,10 +604,22 @@ people:
       role: "Assistant Conductor"
       name: "Robert Stanley"
       person_id: "94835"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "source material (based on play)"
       name: "Lynn Riggs"
       person_id: "70467"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -638,6 +650,10 @@ people:
       person_id: "1397"
     - department: "direction"
       role: "Miss De Mille's choreography recreated"
+      name: "Gemze de Lappe"
+      person_id: "37882"
+    - department: "direction"
+      role: "Miss De Mille's choreography recreated by"
       name: "Gemze de Lappe"
       person_id: "37882"
     - department: "design"
@@ -680,6 +696,30 @@ people:
       role: "Make-Up Design"
       name: "Barbara Kelly"
       person_id: "8274"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Alan D'Angerio"
+      person_id: "1795"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Barbara Kelly"
+      person_id: "8274"
   producers:
     - role: "producer (in association with)"
       name: "Donald C Carter"
@@ -693,6 +733,9 @@ people:
     - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -754,6 +797,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Associate General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1046,6 +1092,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Robert Stanley |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Jay Blackton |
 | assistant conductor | Robert Stanley |
 | composer | Richard Rodgers |
@@ -1059,6 +1107,7 @@ No guest appearances recorded.
 | Choreographer | Agnes de+Mille |
 | Director | William Hammerstein |
 | Miss De Mille's choreography recreated | Gemze de Lappe |
+| Miss De Mille's choreography recreated by | Gemze de Lappe |
 | choreographer | Agnes De Mille |
 | choreographer (recreation) | Gemze De+Lappe |
 | choreographer (rope choreography) | Montie Montana |
@@ -1070,10 +1119,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Hargate |
+| Costume Designer | Bill Hargate |
 | Hair Design | Alan D'Angerio |
+| Hair Designer | Alan D'Angerio |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Make-Up Design | Barbara Kelly |
+| Make-up Designer | Barbara Kelly |
 | Scenic Design | Michael J Hotopp, Paul dePass |
+| Scenic Designer | Michael J Hotopp, Paul dePass |
 | costume designer | Bill Hargate |
 | hair designer | Alan D'Angerio |
 | lighting designer | Thomas Skelton |
@@ -1083,7 +1137,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James M Nederlander, Zev Buffman |
+| Producer | James M Nederlander, Zev Buffman, Zev Bufman |
 | producer | James M Nederlander |
 | producer (in association with) | Donald C Carter |
 
@@ -1093,7 +1147,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Philip Rash |
-| Associate General Manager | Charlotte W Wilcox |
+| Associate General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | James Awe |
 | General Manager | Theatre Now, Inc. |
@@ -1177,5 +1231,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-palace-theatre-vault-0000009151): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oklahoma-3825): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

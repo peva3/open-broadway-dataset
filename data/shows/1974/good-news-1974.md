@@ -428,6 +428,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Professor Kenyon"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      covers: null
+      start: null
+      end: null
     - character: "Babe O'Day"
       performer: "Rebecca Urich"
       person_id: "91906"
@@ -502,7 +508,7 @@ people:
       name: "Ray Henderson"
       person_id: "91535"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -555,6 +561,10 @@ people:
       person_id: "24365"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Arthur Faria"
       person_id: "6989"
     - department: "design"
@@ -624,9 +634,6 @@ people:
     - role: "Associate Producer"
       name: "Frank Montalvo"
       person_id: "35785"
-    - role: "Associate Producer"
-      name: "Stan Hurwitz"
-      person_id: "ibdbp-stanhurwitz"
   crew:
     - role: "stage manager"
       name: "Craig Jacobs"
@@ -649,6 +656,9 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman Associates"
       person_id: "46249"
+    - role: "Assistant to Mr. Oenslager"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -845,6 +855,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Millie | Marcia Lynn Watkins | Understudy/Swing |
 | Pat | Paula Cinko | Understudy/Swing |
 | Pooch Kearney; Sylvester | James Brennan | Understudy/Swing |
+| Professor Kenyon | Jana Robbins | Understudy/Swing |
 | Slats | Tim Cassidy | Understudy/Swing |
 | Swing | David Fredericks | Understudy/Swing |
 | Swing | Kathel Carson | Understudy/Swing |
@@ -870,9 +881,9 @@ No guest appearances recorded.
 | Dance and incidental music composed and arranged by | Luther Henderson |
 | Lyricist | BG DeSylva, Lew Brown, Ray Henderson |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Liza Redfield |
 | Musical Supervisor | Hugh Martin, Timothy Gray |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Hugh Martin, Timothy Gray |
 | Vocal arrangements by | Hugh Martin, Timothy Gray |
 | dance/incidental music | Luther Henderson |
@@ -884,6 +895,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Arthur Faria |
 | Assistant Choreographer | Arthur Faria |
 | Choreographer | Donald Saddler |
 | Director | Abe Burrows |
@@ -911,7 +923,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Frank Montalvo, Robert Anglund, Stan Hurwit, Stan Hurwitz |
+| Associate Producer | Frank Montalvo, Robert Anglund, Stan Hurwit |
 | Producer | Harry Rigby, Terry Allen Kramer |
 | associate producer | Frank Montalvo |
 
@@ -919,6 +931,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Oenslager | John J. Moore |
 | Casting | Howard Feuer |
 | Press Representative | Henry Luhrman Associates |
 | Production Stage Manager | Phil Friedman |

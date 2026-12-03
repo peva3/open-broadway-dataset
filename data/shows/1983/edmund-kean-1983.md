@@ -175,6 +175,9 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Production Associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
@@ -324,6 +327,7 @@ No music credits recorded.
 | Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Company Manager | Jodi Moss |
 | Press Representative | David Roggensack |
+| Production Associate | Seymour Herscher |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Joseph Monaco |

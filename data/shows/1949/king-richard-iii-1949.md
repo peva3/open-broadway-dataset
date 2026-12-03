@@ -198,7 +198,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Stafford Duke of Buckingham"
+    - character: "Henry Stafford (Duke of Buckingham)"
       performer: "Philip Bourneuf"
       person_id: "90534"
       billing: null
@@ -275,6 +275,9 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Barr"
+      name: "Henry Colman"
+      person_id: "46057"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,7 +370,7 @@ No pre-Broadway engagement recorded.
 | Elizabeth | Polly Rowles |
 | George, Duke of Clarence | Will Kuluva |
 | Henry Stafford | Philip Bourneuf |
-| Henry Stafford Duke of Buckingham | Philip Bourneuf |
+| Henry Stafford (Duke of Buckingham) | Philip Bourneuf |
 | Henry Tudor | Michael Sivy |
 | Lady Anne | Frances Reid |
 | Lady Margaret Plantagenet | Grace Coppin |
@@ -430,6 +433,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Nahabedian |
+| Assistant to Mr. Barr | Henry Colman |
 | Business Manager | Irving Cooper |
 | Press Representative | Frank Goodman, Richard Maney |
 | Stage Manager | Joseph Leon |

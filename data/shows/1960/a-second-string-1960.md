@@ -159,6 +159,9 @@ people:
     - role: "Press Representative"
       name: "Betty Lee Hunt"
       person_id: "10692"
+    - role: "Production Associate"
+      name: "Jacqueline Adams"
+      person_id: "50921"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,6 +303,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Betty Lee Hunt |
+| Production Associate | Jacqueline Adams |
 | Production Stage Manager | Peter Pell |
 | Stage Manager | Bruce Laffey |
 | press representative | Betty Lee Hunt |

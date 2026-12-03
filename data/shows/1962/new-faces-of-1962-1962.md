@@ -363,26 +363,6 @@ people:
       role: "Orchestrator"
       name: "David Terry"
       person_id: "22338"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Jay Bower"
-      person_id: "pbp-jaybower"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Mark Bucci"
-      person_id: "pbp-markbucci"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Sy Oliver"
-      person_id: "102449"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Ted Royal"
-      person_id: "103270"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "David Terry"
-      person_id: "22338"
     - department: "writing"
       role: "sketches"
       name: "Jean Shepherd"
@@ -508,7 +488,7 @@ people:
       name: "Marvin Reiss"
       person_id: "75486"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Tommy Beratta"
       person_id: "105715"
   producers:
@@ -573,6 +553,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Diane Judge"
       person_id: "23385"
+    - role: "Assistant to Mr. Reiss"
+      name: "Doris Blum"
+      person_id: "24626"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -716,7 +699,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Music orchestrated by | David Terry, Jay Bower, Mark Bucci, Sy Oliver, Ted Royal |
 | Musical Director | Abba Bogin |
 | Orchestrator | David Terry, Jay Bower, Mark Bucci, Sy Oliver, Ted Royal |
 | composer | Arthur Siegel |
@@ -741,7 +723,7 @@ No guest appearances recorded.
 | Costume Design | Thomas Becher |
 | Costume Designer | Thomas Becher |
 | Hair and Wig Design | Tommy Beratta |
-| Hair and Wig Design by | Tommy Beratta |
+| Hair and Wig Designer | Tommy Beratta |
 | Lighting Design | Marvin Reiss |
 | Lighting Designer | Marvin Reiss |
 | Scenic Design | Marvin Reiss |
@@ -762,6 +744,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Diane Judge |
+| Assistant to Mr. Reiss | Doris Blum |
 | Company Manager | Leonard Soloway |
 | General Manager | Richard Horner |
 | General Press Representative | Betty Lee Hunt |

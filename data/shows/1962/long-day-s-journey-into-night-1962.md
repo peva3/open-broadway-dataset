@@ -65,7 +65,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary Cavan Tyrone James' wife"
+    - character: "Mary Cavan Tyrone (James' wife)"
       performer: "Inga Tidblad"
       person_id: "ibdbp-ingatidblad"
       billing: null
@@ -222,7 +222,7 @@ No pre-Broadway engagement recorded.
 | James Tyrone | Georg Rydeberg |
 | James Tyrone, Jr. | Ulf Palme |
 | Mary Cavan Tyrone | Inge Tidblad |
-| Mary Cavan Tyrone James' wife | Inga Tidblad |
+| Mary Cavan Tyrone (James' wife) | Inga Tidblad |
 
 Roles are alphabetical; the source does not preserve billing order.
 

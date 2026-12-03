@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hester"
+      performer: "Josie Intropidi"
+      person_id: "ibdbp-josieintropidi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,6 +207,7 @@ No pre-Broadway engagement recorded.
 | Daniel Curtis | Roger Pryor |
 | Ezra Hunniwell | Jefferson De+Angelis |
 | Hester | Josie Intropodi |
+| Hester | Josie Intropidi |
 | Inez Wakefield | Ethel Intropidi |
 | John Olwell | Frank Monroe |
 | Mrs. Olwell | Maidel Turner |

@@ -229,6 +229,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Assistant to Mr. Smith"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,6 +405,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
+| Assistant to Mr. Smith | Rosaria Sinisi |
 | Casting | Terry Fay |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |

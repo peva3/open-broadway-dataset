@@ -799,13 +799,9 @@ people:
       name: "Lee Adams"
       person_id: "65547"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Ginzler"
       person_id: "94155"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Sam Kramer"
-      person_id: "98126"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
@@ -832,6 +828,10 @@ people:
       person_id: "41384"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Gene Bayliss"
+      person_id: "37900"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Gene Bayliss"
       person_id: "37900"
     - department: "design"
@@ -958,6 +958,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elsa Walden"
       person_id: "30278"
+    - role: "Music Contractor"
+      name: "Stanley Fishelson"
+      person_id: "100869"
+    - role: "Assistant to Mr. Champion"
+      name: "Tony Mordente"
+      person_id: "105939"
+    - role: "Production Associate"
+      name: "Dorian Granowski"
+      person_id: "24597"
+    - role: "Assistant to Mr. White"
+      name: "Elinor Robbins"
+      person_id: "29358"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1386,12 +1398,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Sam Kramer |
 | Composer | Charles Strouse |
 | Lyricist | Lee Adams |
 | Music Orchestrations | Robert Ginzler |
-| Music orchestrated by | Robert Ginzler |
 | Musical Director | Elliot Lawrence, Sherman Frank |
+| Orchestrator | Robert Ginzler |
 | assistant conductor | Don Plumby |
 | composer | Charles Strouse |
 | dance music arranger | John Morris |
@@ -1403,6 +1414,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Gene Bayliss |
 | Associate Choreographer | Gene Bayliss |
 | Choreographer | Gower Champion |
 | Director | Gower Champion |
@@ -1439,10 +1451,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Elsa Walden |
+| Assistant to Mr. Champion | Tony Mordente |
+| Assistant to Mr. White | Elinor Robbins |
 | Company Manager | Michael Goldreyer |
 | General Manager | Robert Rapport |
 | Martin Beck General Manager | Louis A Lotito |
+| Music Contractor | Stanley Fishelson |
 | Press Representative | Reuben Rabinovitch |
+| Production Associate | Dorian Granowski |
 | Production Coordinator | Duane Camp |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Edward Nayor, Elsa Walden |

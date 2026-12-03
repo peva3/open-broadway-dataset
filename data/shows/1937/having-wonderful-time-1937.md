@@ -358,12 +358,20 @@ people:
       role: "Staging"
       name: "Marc Connelly"
       person_id: "71990"
+    - department: "direction"
+      role: "Director"
+      name: "Marc Connelly"
+      person_id: "71990"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
     - department: "design"
       role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -536,6 +544,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Marc Connelly |
 | Staging | Marc Connelly |
 | director (staging) | Marc Connelly |
 
@@ -544,6 +553,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
@@ -602,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Having Wonderful Time](https://en.wikipedia.org/wiki/Having_Wonderful_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/having-wonderful-time-12202): opening-night credits, orchestra and understudies.

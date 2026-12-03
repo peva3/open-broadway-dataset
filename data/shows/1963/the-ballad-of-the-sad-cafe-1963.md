@@ -292,10 +292,6 @@ people:
       role: "Fight Director"
       name: "Max Kleven"
       person_id: "pbp-maxkleven"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Melvin Bernhardt"
-      person_id: "78163"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -402,9 +398,18 @@ people:
     - role: "Company Manager"
       name: "Thomas Bodkin"
       person_id: "104362"
+    - role: "Assistant to Mr. Allen"
+      name: "Elinor Wright"
+      person_id: "29367"
+    - role: "Assistant to Mr. Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
     - role: "General Press Representative"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "Advertising Representative"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "percussion"
       performer: "Herbert Harris"
@@ -703,7 +708,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Melvin Bernhardt |
 | Director | Alan Schneider |
 | Fight Director | Max Kleven |
 | assistant director | Melvin Bernhardt |
@@ -733,7 +737,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | The Blaine Thompson Company |
 | Assistant Stage Manager | Ernest Austin |
+| Assistant to Mr. Allen | Elinor Wright |
+| Assistant to Mr. Edwards | Richard Burns |
 | Business Manager | Oscar E Olesen, Oscar Olesen |
 | Company Manager | Thomas Bodkin, Thomas V Bodkin |
 | General Press Representative | Howard Atlee |

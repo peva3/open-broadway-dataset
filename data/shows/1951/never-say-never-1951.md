@@ -147,6 +147,9 @@ people:
     - role: "Stage Manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "Production Associate"
+      name: "Gilda Dahlberg"
+      person_id: "40526"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | Gilda Dahlberg |
 | Stage Manager | Karl Nielsen |
 | production associate | Gilda Dahlberg |
 | stage manager | Karl Nielsen |

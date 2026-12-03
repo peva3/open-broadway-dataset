@@ -537,10 +537,6 @@ people:
       role: "Composer"
       name: "Gene de Paul"
       person_id: "38062"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Irwin Kostal"
-      person_id: "48834"
     - department: "writing"
       role: "source material (based on story)"
       name: "Stephen Vincent Benet"
@@ -892,7 +888,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Gene de Paul |
 | Lyricist | Johnny Mercer |
-| Music orchestrated by | Irwin Kostal |
 | Musical Director | Richard Parrinello |
 | Orchestrator | Irwin Kostal |
 | composer | Gene de Paul |

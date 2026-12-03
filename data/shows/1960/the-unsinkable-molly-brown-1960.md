@@ -576,6 +576,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Princess DeLong"
+      performer: "Mony Dalmes"
+      person_id: "ibdbp-monydalmes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Molly Tobin"
       performer: "Iva Withers"
@@ -658,8 +665,28 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "writing"
       role: "bookwriter"
+      name: "Richard Morris"
+      person_id: "92992"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard Morris"
       person_id: "92992"
     - department: "direction"
@@ -682,6 +709,10 @@ people:
       role: "Choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Wally Seibert"
+      person_id: "108882"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -714,6 +745,26 @@ people:
       role: "Tammy Grimes' Hair Styles"
       name: "Robert Verdi"
       person_id: "pbp-robertverdi"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Tammy Grimes' Hair Styles by"
+      name: "Robert Verdi"
+      person_id: "pbp-robertverdi"
   producers:
     - role: "associate producer"
       name: "Walter Reilly"
@@ -727,6 +778,9 @@ people:
     - role: "Associate Producer"
       name: "Walter Reilly"
       person_id: "109275"
+    - role: "Producer"
+      name: "The Theatre Guild (Lawrence Langner and Armina Marshall)"
+      person_id: "ibdbp-thetheatreguildlawrencelangnerandarminamarshall"
   crew:
     - role: "assistant stage manager"
       name: "Beau Tilden"
@@ -773,6 +827,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1101,6 +1158,7 @@ No pre-Broadway engagement recorded.
 | Patrick Tobin | Bob Daley |
 | Prince DeLong | Mitchell Gregg |
 | Princess DeLong | Mony Daimes |
+| Princess DeLong | Mony Dalmes |
 | Professor Gardella | Dale Malone |
 | Roberts | Christopher Hewett |
 | Saloon Girl | Anna Marie Moylan |
@@ -1196,9 +1254,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ballet Music Arrangements | Sol Berkowitz |
+| Composer | Meredith Willson |
+| Lyricist | Meredith Willson |
 | Music Orchestrations | Don Walker |
 | Musical Director | Herbert Greene, Max Meth |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer | Meredith Willson |
 | dance music arranger | Sol Berkowitz |
 | musical director | Max Meth |
@@ -1208,6 +1270,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Wally Seibert |
 | Choreographer | Peter Gennaro |
 | Director | Dore Schary |
 | assistant to the choreographer | Wally Seibert |
@@ -1219,10 +1282,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Tammy Grimes' Hair Styles | Robert Verdi |
+| Tammy Grimes' Hair Styles by | Robert Verdi |
 | costume designer | Miles White |
 | hair designer | Ernest Adler |
 | lighting designer | Peggy Clark |
@@ -1232,7 +1300,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Walter Reilly |
-| Producer | Dore Schary, The Theatre Guild |
+| Producer | Dore Schary, The Theatre Guild, The Theatre Guild (Lawrence Langner and Armina Marshall) |
 | associate producer | Walter Reilly |
 
 ## Stage Crew
@@ -1242,7 +1310,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Beau Tilden, Tom Larson |
 | Company Manager | John Larson |
 | General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Representative | Irvin Dorfman |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Elliot Martin |
@@ -1314,4 +1382,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Unsinkable Molly Brown (musical)](https://en.wikipedia.org/wiki/The_Unsinkable_Molly_Brown_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-unsinkable-molly-brown-2267): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -855,10 +855,6 @@ people:
       role: "Lyricist"
       name: "Oscar Hammerstein II"
       person_id: "86224"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Fred Manzella"
-      person_id: "36536"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
@@ -944,9 +940,6 @@ people:
     - role: "Producer"
       name: "Lee Guber"
       person_id: "65622"
-    - role: "Associate Producer"
-      name: "Fred Walker"
-      person_id: "36696"
   crew:
     - role: "production stage manager"
       name: "Ed Preston"
@@ -1005,9 +998,6 @@ people:
     - role: "Stage Manager"
       name: "Conwell Worthington II"
       person_id: "19661"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -1017,6 +1007,9 @@ people:
     - role: "Casting"
       name: "TNI Casting"
       person_id: "102898"
+    - role: "Assistant to Mr. Skelton"
+      name: "Judy Binus"
+      person_id: "60762"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1355,7 +1348,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Fred Manzella |
 | Composer | Richard Rodgers |
 | Lyricist | Oscar Hammerstein II |
 | Musical Director | John Lesko |
@@ -1395,7 +1387,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Fred Walker |
 | Producer | Lee Guber, Shelly Gross |
 | associate producer | Fred Walker |
 | producer | Lee Guber |
@@ -1405,11 +1396,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Company |
+| Assistant to Mr. Skelton | Judy Binus |
 | Casting | TNI Casting |
 | Company Manager | Robb Lady |
 | Dance Captain | Susan Kikuchi |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters & Roskin, Inc. |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum |
 | Production Stage Manager | Ed Preston |
 | Stage Manager | Conwell Worthington II, Thomas J Rees |
 | Technical Supervisor | Mitch Miller |

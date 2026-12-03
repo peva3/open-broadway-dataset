@@ -1426,7 +1426,7 @@ people:
       chair: null
     - instrument: "Clarinet"
       performer: "Larry Guy"
-      person_id: "pbp-larryguy"
+      person_id: "ibdbp-larryguy"
       chair: null
     - instrument: "Clarinet"
       performer: "Jon Manasse"

@@ -334,6 +334,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Jane Greenwood"
+      name: "David Charles"
+      person_id: "21614"
+    - role: "Assistant to Tharon Musser"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -513,6 +519,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
+| Assistant to Jane Greenwood | David Charles |
+| Assistant to Tharon Musser | Marilyn Rennagel |
 | Casting | Geri Windsor |
 | Company Manager | Jose Véga |
 | Press Representative | Bill Evans |

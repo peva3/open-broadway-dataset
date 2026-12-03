@@ -266,9 +266,6 @@ people:
     - role: "Press Representative"
       name: "Bud Westman"
       person_id: "13392"
-    - role: "Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -355,7 +352,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Travesties"
     production_ids:
@@ -534,7 +531,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bud Westman, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Press Representative | Bud Westman, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Susie Cordon |
 | press representative | Bud Westman |

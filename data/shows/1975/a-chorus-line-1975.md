@@ -425,6 +425,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Cassie"
+      performer: "Sandahl Bergman"
+      person_id: "98440"
+      covers: null
+      start: null
+      end: null
     - character: "Richie"
       performer: "Kevin Chinn"
       person_id: "pbp-kevinchinn"
@@ -719,6 +725,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Al"
+      performer: "Kelly Patterson"
+      person_id: "63102"
+      covers: null
+      start: null
+      end: null
     - character: "Larry, Don, Al, Mike"
       performer: "Matthew Pedersen"
       person_id: "76751"
@@ -800,6 +812,18 @@ people:
     - character: "Bebe, Diana, Maggie"
       performer: "Tracy Shayne"
       person_id: "106088"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Sheila"
+      performer: "Laurie Dawn Skinner"
+      person_id: "65179"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark, Don"
+      performer: "Timothy Smith"
+      person_id: "105104"
       covers: null
       start: null
       end: null
@@ -937,15 +961,11 @@ people:
       name: "Edward Kleban"
       person_id: "28043"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "music"
@@ -997,7 +1017,7 @@ people:
       name: "Rosemarie Tichler"
       person_id: "96268"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Bob Avian"
       person_id: "11920"
     - department: "direction"
@@ -1248,12 +1268,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant to Mr. Hamlisch, Rehearsal Pianist"
+      name: "Fran Liebergall"
+      person_id: "34496"
+    - role: "Music Copyist"
+      name: "Larry Abel"
+      person_id: "64632"
     - role: "Assistant to the General Manager"
       name: "Sally Campbell"
       person_id: "97899"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Jacob"
+      name: "David Congdon"
+      person_id: "21632"
   orchestra:
     - instrument: "percussion"
       performer: "Benjamin Herman"
@@ -4089,6 +4118,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Al | Kelly Patterson | Understudy/Swing |
 | Al | Steve Riley | Understudy/Swing |
 | Al, Greg, Mike | William Mead | Understudy/Swing |
 | Al, Mike, Larry, Don | Dale Stotts | Understudy/Swing |
@@ -4106,11 +4136,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bobby; Greg; Larry | Michael Serrecchia | Understudy/Swing |
 | Cassie | Angelique Ilo | Understudy/Swing |
 | Cassie | Bebe Neuwirth | Understudy/Swing |
+| Cassie | Sandahl Bergman | Understudy/Swing |
 | Cassie | Deborah Henry | Understudy/Swing |
 | Cassie, Diana | Diana Kavilis | Understudy/Swing |
 | Cassie, Diana, Maggie, Bebe | Chesley Santoro | Understudy/Swing |
 | Cassie, Judy, Sheila | Dana Moore | Understudy/Swing |
 | Cassie, Maggie, Diana, Bebe | Karen Ziemba | Understudy/Swing |
+| Cassie, Sheila | Laurie Dawn Skinner | Understudy/Swing |
 | Cassie, Sheila | Gail Mae Ferguson | Understudy/Swing |
 | Cassie, Sheila, Kristine, Judy | Ann Louise Schaut | Understudy/Swing |
 | Cassie, Sheila, Val | Catherine Cooper | Understudy/Swing |
@@ -4132,6 +4164,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Maggie, Connie, Val | Kiel Junius | Understudy/Swing |
 | Mark | Morris Freed | Understudy/Swing |
 | Mark, Bobby, Don | Fraser Ellis | Understudy/Swing |
+| Mark, Don | Timothy Smith | Understudy/Swing |
 | Mark, Larry | Tom Kosis | Understudy/Swing |
 | Mark, Larry | David Fredericks | Understudy/Swing |
 | Mark, Larry | Joe Langworth | Understudy/Swing |
@@ -4382,9 +4415,8 @@ No guest appearances recorded.
 | Composer | Marvin Hamlisch |
 | Lyricist | Edward Kleban |
 | Music Orchestrations | Bill Byers, Jonathan Tunick |
-| Music orchestrated by | Bill Byers, Hershy Kay, Jonathan Tunick |
 | Musical Director | Donald Pippin, Jerry Goldberg, Robert Rogers |
-| Orchestrator | Hershy Kay |
+| Orchestrator | Bill Byers, Hershy Kay, Jonathan Tunick |
 | Vocal Arrangements | Donald Pippin |
 | Vocal arrangements by | Donald Pippin |
 | associate conductor | Jerry Goldberg |
@@ -4399,7 +4431,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant. to the Choreographers | Baayork Lee |
 | Casting Director for NYSF | Rosemarie Tichler |
-| Choreographer | Bob Avian, Michael Bennett |
+| Choreographer | Michael Bennett |
+| Co-Choreographed by | Bob Avian |
 | Co-Choreographer | Bob Avian |
 | Director | Michael Bennett |
 | Technical Director for the NYSF | Mervyn Haines Jr. |
@@ -4444,13 +4477,15 @@ No guest appearances recorded.
 | Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Scott Allen |
 | Assistant to Miss Musser | Richard Winkler |
+| Assistant to Mr. Hamlisch, Rehearsal Pianist | Fran Liebergall |
+| Assistant to Mr. Jacob | David Congdon |
 | Assistant to the General Manager | Sally Campbell |
 | Associate General Manager for NYSF | Susan Sampliner |
 | Company Manager | Bob MacDonald, Bob Reilly, Mitchell Weiss, Patricia Carney, Susan Sampliner |
 | Dance Captain | Baayork Lee, Michael Ricardo, Patti D'Beck, T Michael Reed, Troy Garza |
 | General Manager for NYSF | Bob MacDonald, Robert Kamlot |
 | General Press Representative for NYSF | Merle Debuskey |
-| Music Copyist | Larry H. Abel |
+| Music Copyist | Larry Abel, Larry H. Abel |
 | Musical Coordinator | Robert Thomas |
 | Orchestra Personnel Manager | Herbert Harris |
 | Press Assistant | Bruce Cohen, Norman L Berman |

@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "George Schaefer"
       person_id: "39374"
+    - department: "direction"
+      role: "Director"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
@@ -136,6 +140,14 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Maurice Evans Productions"
@@ -143,6 +155,9 @@ people:
     - role: "Producer"
       name: "Maurice Evans"
       person_id: "77141"
+    - role: "Producer"
+      name: "Maurice Evans Productions"
+      person_id: "77142"
   crew: []
   orchestra: []
   replacements: []
@@ -269,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Schaefer |
 | Staging | George Schaefer |
 | director (staging) | George Schaefer |
 
@@ -277,7 +293,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | costume designer | Frank Thompson |
 | scenic designer | Peter Wolf |
 
@@ -285,7 +303,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Maurice Evans |
+| Producer | Maurice Evans, Maurice Evans Productions |
 | producer | Maurice Evans Productions |
 
 ## Stage Crew
@@ -333,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Linden Tree](https://en.wikipedia.org/wiki/The_Linden_Tree) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-linden-tree-1810): opening-night credits, orchestra and understudies.

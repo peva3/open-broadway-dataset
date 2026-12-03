@@ -244,9 +244,18 @@ people:
     - role: "West Coast Press Representative"
       name: "Frank Liberman"
       person_id: "pbp-frankliberman"
+    - role: "Assistant to Mr. Gregory"
+      name: "John Disborough"
+      person_id: "57280"
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. Donehue"
+      name: "Janet O'Morrison"
+      person_id: "52922"
+    - role: "Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,6 +423,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Miss Rosenthal | Marian Kinsella |
+| Assistant to Mr. Donehue | Janet O'Morrison |
+| Assistant to Mr. Gregory | John Disborough |
 | Assistant to Mr. Smith | Jack Brown |
 | General Manager | Irving Cooper |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |

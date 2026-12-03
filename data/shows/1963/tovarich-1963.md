@@ -667,7 +667,7 @@ people:
       name: "Stanley Lebowsky"
       person_id: "100910"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -840,6 +840,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Music Preparation"
+      name: "Thomas P Brown"
+      person_id: "104686"
+    - role: "Production Assistant"
+      name: "Delman Hendricks"
+      person_id: "22878"
+    - role: "Assistant to Motley"
+      name: "E Oliver Olsen"
+      person_id: "26189"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1160,8 +1169,8 @@ No guest appearances recorded.
 | Dance music composed by | Lee Pockriss |
 | Lyricist | Anne Croswell |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Stanley Lebowsky |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Stanley Lebowsky |
 | Vocal arrangements by | Stanley Lebowsky |
 | assistant conductor | Ed Simon |
@@ -1213,12 +1222,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Beau Tilden, Tom Abbott |
+| Assistant to Motley | E Oliver Olsen |
 | Company Manager | Richard Grayson |
 | Dance Captain | Tom Abbott |
 | General Manager | Monty Shaff |
 | Music Contractor | Emory Davis |
-| Music Preparation | Thomas Brown |
+| Music Preparation | Thomas Brown, Thomas P Brown |
 | Press Representative | Martin Shwartz, Richard Maney |
+| Production Assistant | Delman Hendricks |
 | Production Manager | Jean Barrere |
 | Stage Manager | Harry Young |
 | advertising | Lawrence Weiner And Associates |

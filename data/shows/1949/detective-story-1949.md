@@ -343,9 +343,6 @@ people:
     - role: "Producer"
       name: "Howard Lindsay"
       person_id: "47471"
-    - role: "Associate Producer"
-      name: "May Kirshner"
-      person_id: "77696"
   crew:
     - role: "company manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -392,6 +389,12 @@ people:
     - role: "Production Stage Manager"
       name: "David Gray Jr."
       person_id: "21791"
+    - role: "Production Assistant"
+      name: "Miriam Doyle"
+      person_id: "80389"
+    - role: "Production Assistant"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -793,7 +796,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | May Kirshner |
 | Producer | Howard Lindsay, Russel Crouse |
 | associate producer | May Kirshner |
 | producer | Howard Lindsay |
@@ -806,6 +808,7 @@ No music credits recorded.
 | Company Manager | Warren P. Munsell, Jr. |
 | General Manager | Herman Bernstein |
 | Press Representative | Abner D Klipstein, Leo Freedman |
+| Production Assistant | Gertrude Appelbaum, Miriam Doyle |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Arthur Hughes, David Gray Jr. |
 | assistant to mr. aronson | Lisa Jalowetz |

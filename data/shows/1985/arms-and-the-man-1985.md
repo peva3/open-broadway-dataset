@@ -129,6 +129,10 @@ people:
       role: "Incidental Music"
       name: "Louis Rosen"
       person_id: "69241"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Louis Rosen"
+      person_id: "69241"
     - department: "writing"
       role: "Writer"
       name: "George Bernard Shaw"
@@ -157,6 +161,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Dorothy C Haase"
+      person_id: "24915"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -187,6 +195,22 @@ people:
       person_id: "93005"
     - department: "design"
       role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -239,6 +263,18 @@ people:
     - role: "Press Representative"
       name: "William Schelble"
       person_id: "111459"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Special props by"
+      name: "Abby Okin"
+      person_id: "pbp-abbyokin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,6 +464,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Louis Rosen |
+| Incidental music by | Louis Rosen |
 | composer (incidental music) | Louis Rosen |
 
 ## Direction and Choreography
@@ -435,6 +472,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Director of Development | Dorothy C Haase |
 | Director | John Malkovich |
 | Director of Development | Dorothy C Haase |
 | Managing Director | Paul Libin |
@@ -446,9 +484,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | costume designer | Ann Roth |
 | hair designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -466,11 +508,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
 | Press Representative | William Schelble |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Senior Press Agent | Merle Debuskey |
 | Special Props | Abby Okin |
+| Special props by | Abby Okin |
 | Stage Manager | Ted William Sowa |
 | Voice and Speech Coach | Cindia Huppeler |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -535,4 +580,5 @@ While Raina is now unattached, Bluntschli protests that—being 34 and believing
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arms and the Man](https://en.wikipedia.org/wiki/Arms_and_the_Man) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/arms-and-the-man-4374): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

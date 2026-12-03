@@ -211,7 +211,7 @@ people:
       name: "Claibe Richardson"
       person_id: "18307"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bruce Pomahac"
       person_id: "13234"
     - department: "writing"
@@ -367,16 +367,10 @@ people:
       person_id: "pbp-serinocoyneampnappi"
     - role: "General Manager"
       name: "Dorothy Olim Associates, Inc."
-      person_id: "pbp-dorothyolimassociatesinc"
+      person_id: "ibdbp-dorothyolimassociatesinc"
     - role: "Assistant to the Company Manager"
       name: "George Elmer"
       person_id: "38675"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,7 +498,7 @@ No guest appearances recorded.
 | Incidental Music | Claibe Richardson |
 | Incidental music by | Claibe Richardson |
 | Music Orchestrations | Bruce Pomahac |
-| Music orchestrated by | Bruce Pomahac |
+| Orchestrator | Bruce Pomahac |
 | composer (incidental music) | Claibe Richardson |
 | orchestrator | Bruce Pomahac |
 
@@ -549,12 +543,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Mary E Baird |
 | Assistant to the Company Manager | George Elmer |
 | Casting | Johnson Liff Associates |
 | General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Franklin Keysar |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mary E Baird |

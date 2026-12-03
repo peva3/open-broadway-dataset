@@ -112,6 +112,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Phil Romano"
+      performer: "Joe Mascolo"
+      person_id: "56410"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Romano"
+      performer: "Sam J. Coppola"
+      person_id: "ibdbp-samjcoppola"
+      covers: null
+      start: null
+      end: null
+    - character: "Coach"
+      performer: "Alfred Hinckley"
+      person_id: "2970"
+      covers: null
+      start: null
+      end: null
+    - character: "George Sikowski"
+      performer: "Eddie Jones"
+      person_id: "26761"
+      covers: null
+      start: null
+      end: null
+    - character: "James Daley, Tom Daley"
+      performer: "Edwin Owens"
+      person_id: "28559"
+      covers: null
+      start: null
+      end: null
+    - character: "George Sikowski"
+      performer: "Leon B Stevens"
+      person_id: "66168"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +179,10 @@ people:
       role: "NYSF Technical Director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
+    - department: "direction"
+      role: "NYSF Casting Director"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
     - department: "design"
       role: "lighting designer"
       name: "Ian Calderon"
@@ -175,6 +215,18 @@ people:
       role: "Graphic Designer"
       name: "Larry Frank"
       person_id: "pbp-larryfrank"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,6 +246,12 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Assistant to the Producer"
+      name: "Gail Merrifield"
+      person_id: "37529"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -263,7 +321,7 @@ people:
       person_id: "30525"
     - role: "Company Manager"
       name: "Edmonstone F. Thompson, Jr."
-      person_id: "pbp-edmonstonefthompsonjr"
+      person_id: "ibdbp-edmonstonefthompsonjr"
     - role: "NYSF General Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
@@ -285,6 +343,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Susan Bell"
       person_id: "102029"
+    - role: "General Manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "Company Manager"
+      name: "Edmonstone Thompson Jr."
+      person_id: "27270"
+    - role: "NYSF Resident Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Loquasto"
+      name: "William Mickley"
+      person_id: "111182"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -661,9 +734,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Coach | Alfred Hinckley | Understudy/Swing |
 | Coach | Harry Bellaver | Understudy/Swing |
+| George Sikowski | Eddie Jones | Understudy/Swing |
+| George Sikowski | Leon B Stevens | Understudy/Swing |
 | George Sikowski | Ron McClarty | Understudy/Swing |
+| James Daley, Tom Daley | Edwin Owens | Understudy/Swing |
 | James Daley; Tom Daley | Bernie McInerney | Understudy/Swing |
+| Phil Romano | Joe Mascolo | Understudy/Swing |
+| Phil Romano | Sam J. Coppola | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -686,6 +765,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | AJ Antoon |
+| NYSF Casting Director | Vincent Gugleotti Jr. |
 | NYSF Technical Director | Mervyn Haines Jr. |
 | director | A J Antoon |
 | nysf casting director | Vincent Gugleotti Jr. |
@@ -696,9 +776,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Graphic Designer | Larry Frank, Susan Frank |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ian Calderon |
 | scenic designer | Santo Loquasto |
@@ -707,9 +790,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Gail Merrifield |
 | Associate Producer | Bernard Gersten |
 | Consultant to the Producer | Novella Nelson |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -718,17 +802,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | Susan Bell |
 | Assistant Stage Manager | Joseph Kavanaugh |
+| Assistant to Mr. Loquasto | William Mickley |
 | Casting | Otto &amp; Windsor, Vincent Gugleotti Jr. |
-| Company Manager | Edmonstone F. Thompson, Jr. |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| Company Manager | Edmonstone F. Thompson, Jr., Edmonstone Thompson Jr. |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk, Eugene Wolsk |
 | Musical Coordinator | Herbert Harris |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
-| NYSF Resident Press Representative | Bob Ullman |
+| NYSF Resident Press Representative | Bob Ullman, Robert Ullman |
 | Press Representative | Faith Geer |
 | Production Stage Manager | Ron Abbott |
 | advertising | Don Josephson |
@@ -811,5 +896,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That Championship Season](https://en.wikipedia.org/wiki/That_Championship_Season) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/that-championship-season-3549): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

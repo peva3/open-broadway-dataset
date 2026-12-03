@@ -209,7 +209,7 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Michael Baldassari"
       person_id: "78436"
   producers:
@@ -289,9 +289,6 @@ people:
     - role: "Company Manager"
       name: "Thomas P Santopietro"
       person_id: "104692"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,7 +436,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
+| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design by | Michael Baldassari |
 | Costume Design | Joe Vanek |
 | Costume Designer | Joe Vanek |
 | Lighting Design | Mick Hughes |
@@ -468,7 +466,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting Consultant | Hughes / Moss Casting |
 | Company Manager | Thomas P Santopietro, Tom Santopietro |
 | General Manager | Joseph Harris |

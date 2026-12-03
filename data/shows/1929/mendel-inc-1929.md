@@ -181,6 +181,14 @@ people:
       role: "Assistant Stage Director"
       name: "Phil White"
       person_id: "89638"
+    - department: "direction"
+      role: "Director"
+      name: "Lew Cantor"
+      person_id: "66924"
+    - department: "direction"
+      role: "Technical Director"
+      name: "George Holtrey"
+      person_id: "38902"
   producers:
     - role: "producer"
       name: "Lew Cantor"
@@ -320,8 +328,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Director | Phil White |
+| Director | Lew Cantor |
 | Stage Director | Ralph Sanford |
 | Staging | Lew Cantor |
+| Technical Director | George Holtrey |
 | director (stage director) | Ralph Sanford |
 | technical director | George Holtrey |
 
@@ -385,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mendel-inc-10989): opening-night credits, orchestra and understudies.

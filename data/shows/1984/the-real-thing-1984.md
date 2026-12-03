@@ -467,9 +467,6 @@ people:
     - role: "Production Electrician"
       name: "Brian Lynch"
       person_id: "12898"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -900,7 +897,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Simon &amp; Kumin Casting, Inc. |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Leslie Butler |
 | Assistant Stage Manager | Jane E Cooper |
 | Casting | DAVID RUBIN, Mary Goldberg |

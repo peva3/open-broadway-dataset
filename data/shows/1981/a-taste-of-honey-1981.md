@@ -189,9 +189,6 @@ people:
     - role: "General Press Representative"
       name: "Susan Bloch &amp; Company"
       person_id: "pbp-susanblochampcompany"
-    - role: "General Press Representative"
-      name: "Susan Bloch & Company"
-      person_id: "ibdbp-susanblochcompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,7 +426,7 @@ No music credits recorded.
 | Assistant Stage Manager | Clarence Sims II |
 | Company Manager | Mark Johnson |
 | General Manager | Paul B Berkowsky |
-| General Press Representative | Susan Bloch & Company, Susan Bloch &amp; Company |
+| General Press Representative | Susan Bloch &amp; Company |
 | Production Stage Manager | Howard Kolins |
 | assistant stage manager | Clarence Sims II |
 | company manager | Mark Johnson |

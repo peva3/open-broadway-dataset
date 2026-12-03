@@ -278,6 +278,9 @@ people:
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Production Associate"
+      name: "Marjorie Martin"
+      person_id: "74444"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -490,6 +493,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Al Goldin |
 | General Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Associate | Marjorie Martin |
 | Production Stage Manager | William Weaver |
 | Stage Manager | Alfred Hinckley |
 | general manager | Al Goldin |

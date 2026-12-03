@@ -588,6 +588,10 @@ people:
       name: "Rob Iscove"
       person_id: "93603"
     - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Vera Mazzeo"
+      person_id: "106898"
+    - department: "direction"
       role: "Technical Director"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -655,6 +659,10 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Richard Schurkamp"
+      person_id: "93127"
   producers:
     - role: "producer"
       name: "Mike Merrick"
@@ -965,6 +973,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Vera Mazzeo |
 | Assistant Choreographer | Vera Mazzeo |
 | Assistant Director | Harold de Felice |
 | Choreographer | Rob Iscove, Robert Iscove |
@@ -980,6 +989,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Richard Schurkamp |
+| Assistant Costume Design by | Richard Schurkamp |
 | Costume Design | John David Ridge |
 | Costume Designer | John David Ridge |
 | Lighting Design | Ken Billington |

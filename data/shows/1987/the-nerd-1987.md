@@ -133,6 +133,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Willum Cubbert, Rick Steadman, Axel Hammond, Warnock Waldgrave"
+      performer: "Daniel Hagen"
+      person_id: "ibdbp-danielhagen"
+      covers: null
+      start: null
+      end: null
+    - character: "Thor Waldgrave"
+      performer: "Daren Edward Higgins"
+      person_id: "ibdbp-darenedwardhiggins"
+      covers: null
+      start: null
+      end: null
+    - character: "Tansy McGinnis, Clelia Waldgrave"
+      performer: "Sofia Landon"
+      person_id: "ibdbp-sofialandon"
+      covers: null
+      start: null
+      end: null
+    - character: "Thor Waldgrave"
+      performer: "Josh Saviano"
+      person_id: "ibdbp-joshsaviano"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +220,30 @@ people:
       role: "Hair Design"
       name: "Vito Mastrogiovanni"
       person_id: "108101"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deborah Shaw"
+      person_id: "22712"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Timothy Helgeson"
+      person_id: "105063"
+    - department: "design"
+      role: "Monster costume designed by"
+      name: "Andrew Benepe"
+      person_id: "pbp-andrewbenepe"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vito Mastrogiovanni"
+      person_id: "108101"
   producers:
     - role: "producer (by arrangement with)"
       name: "AndrÃ© Ptaszynski"
@@ -242,6 +290,9 @@ people:
     - role: "Associate Producer"
       name: "Yentl Productions"
       person_id: "112261"
+    - role: "Producer"
+      name: "Susan Rose"
+      person_id: "ibdbp-susanrose"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,6 +348,12 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "Production Stage Manager"
+      name: "Robert T Bennett"
+      person_id: "94864"
+    - role: "General Press Representative"
+      name: "Josh Ellis"
+      person_id: "60298"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -691,8 +748,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Axel Hammond; Rick Steadman; Warnock Waldgrave; Willum Cubbert | Edward Edwards | Understudy/Swing |
+| Tansy McGinnis, Clelia Waldgrave | Sofia Landon | Understudy/Swing |
 | Tansy McGinnis; Clelia Waldgrave | Caryn West | Understudy/Swing |
 | Thor Waldgrave | Jeremy Cummins | Understudy/Swing |
+| Thor Waldgrave | Daren Edward Higgins | Understudy/Swing |
+| Thor Waldgrave | Josh Saviano | Understudy/Swing |
+| Willum Cubbert, Rick Steadman, Axel Hammond, Warnock Waldgrave | Daniel Hagen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -718,11 +779,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Deborah Shaw |
+| Costume Designer | Deborah Shaw |
 | Hair Design | Vito Mastrogiovanni |
+| Hair Designer | Vito Mastrogiovanni |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Monster costume designed | Andrew Benepe |
+| Monster costume designed by | Andrew Benepe |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Timothy Helgeson |
+| Sound Designer | Timothy Helgeson |
 | costume designer | Deborah Shaw |
 | hair designer | Vito Mastrogiovanni |
 | lighting designer | Dennis Parichy |
@@ -735,7 +802,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Allan Matthews, Gintare Sileika Everett, Yentl Productions |
 | Original Producer | Milwaukee Repertory Company |
-| Producer | Gail Berman, Joan Stein, Kevin Dowling, Lynn Dowling, Melvyn J. Estrin, Susan R. Rose |
+| Producer | Gail Berman, Joan Stein, Kevin Dowling, Lynn Dowling, Melvyn J. Estrin, Susan R. Rose, Susan Rose |
 | associate producer | Yentl Productions |
 | producer | Joan Stein |
 | producer (by arrangement with) | AndrÃ© Ptaszynski |
@@ -750,8 +817,8 @@ No music credits recorded.
 | Casting | Deborah Brown |
 | Company Manager | Susan Gustafson |
 | General Manager | Proscenium Services, Inc, TheatrePop, Inc. |
-| General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
-| Production Stage Manager | Robert Bennett |
+| General Press Representative | Adrian Bryan Brown, Josh Ellis, Joshua Ellis, Reva Cooper |
+| Production Stage Manager | Robert Bennett, Robert T Bennett |
 | Stage Manager | Daniel R Bauer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown |
@@ -819,4 +886,5 @@ At the climax, Willum finally finds what Tansy calls the "gumption" to order Ric
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Nerd (play)](https://en.wikipedia.org/wiki/The_Nerd_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-nerd-4445): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

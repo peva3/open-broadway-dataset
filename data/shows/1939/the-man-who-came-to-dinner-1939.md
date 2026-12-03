@@ -425,12 +425,20 @@ people:
       role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Director"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
       role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
@@ -486,6 +494,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Company Manager"
+      name: "William G Norton"
+      person_id: "110652"
+    - role: "Technical Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -653,6 +667,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -661,6 +676,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -677,10 +693,11 @@ No music credits recorded.
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Harold Woolf |
 | Casting | Myra Hampton Streger |
-| Company Manager | William Norton |
+| Company Manager | William G Norton, William Norton |
 | General Manager | Morris Jacobs |
 | Press Representative | Ben Kornzweig, John Peter Toohey |
 | Stage Manager | William McFadden |
+| Technical Assistant to Mr. Oenslager | Isaac Benesch |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Harold Woolf |
 | casting | Myra Hampton Streger |
@@ -737,3 +754,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-man-who-came-to-dinner-music-box-theatre-vault-0000002670): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-man-who-came-to-dinner-12627): opening-night credits, orchestra and understudies.

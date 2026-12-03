@@ -198,7 +198,7 @@ people:
       name: "Larry Frank"
       person_id: "pbp-larryfrank"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Arnold Goland"
       person_id: "6709"
     - department: "music"
@@ -247,6 +247,10 @@ people:
       person_id: "84015"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Bonnie Ano"
+      person_id: "12387"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Bonnie Ano"
       person_id: "12387"
     - department: "design"
@@ -473,8 +477,8 @@ No guest appearances recorded.
 | Conductor | Jack Holmes |
 | Lyricist | Larry Frank, Skip Redwine |
 | Music Orchestrations | Arnold Goland |
-| Music orchestrated by | Arnold Goland |
 | Musical Director | Jack Lee |
+| Orchestrator | Arnold Goland |
 | Vocal Arrangements | Jack Lee |
 | Vocal arrangements by | Jack Lee |
 | dance music arranger | Jack Holmes |
@@ -484,6 +488,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Bonnie Ano |
 | Assistant Choreographer | Bonnie Ano |
 | Choreographer | Neal Kenyon |
 | Director | Neal Kenyon |

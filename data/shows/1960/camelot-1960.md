@@ -784,6 +784,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Guenevere"
+      performer: "Mary Millar"
+      person_id: "ibdbp-marymillar"
+      covers: null
+      start: null
+      end: null
     - character: "Nimue"
       performer: "Mary Sue Berry"
       person_id: "76280"
@@ -960,11 +966,11 @@ people:
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -1154,6 +1160,15 @@ people:
     - role: "Company Manager"
       name: "Charles Gnys"
       person_id: "16356"
+    - role: "Assistant to Mr. Smith"
+      name: "Bill Pitkin"
+      person_id: "11240"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Mr. Duquette"
+      name: "Stanley Simmons"
+      person_id: "100957"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1681,6 +1696,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Guenevere | Helena Scott | Understudy/Swing |
 | Guenevere | Inga Swenson | Understudy/Swing |
 | Guenevere | Janet Pavek | Understudy/Swing |
+| Guenevere | Mary Millar | Understudy/Swing |
 | Guenevere | Jan Moody | Understudy/Swing |
 | Guenevere; Morgan Le Fey | Leesa Troy | Understudy/Swing |
 | Herald | Howard Kahl | Understudy/Swing |
@@ -1776,8 +1792,8 @@ No guest appearances recorded.
 | Dance and choral arrangements by | Trude Rittman |
 | Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
-| Music orchestrated by | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Franz Allers |
+| Orchestrator | Philip J Lang, Robert Russell Bennett |
 | assistant conductor | Max Tarr |
 | choral assistant to mr. allers | Mary Sue Berry |
 | composer | Frederick Loewe |
@@ -1832,6 +1848,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant General Manager | Charles Gnys |
+| Assistant to Mr. Duquette | Stanley Simmons |
+| Assistant to Mr. Smith | Bill Pitkin, Jack Brown |
 | Company Manager | Charles Gnys |
 | General Manager | C Edwin Knill |
 | Orchestra Personnel Manager | Sol Gusikoff |

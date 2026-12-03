@@ -177,6 +177,10 @@ people:
       role: "Writer"
       name: "Bob Whittington"
       person_id: "12179"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "costume designer"
       name: "Alexander Jones"
@@ -343,7 +347,9 @@ No guest appearances recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Helen Tamiris |
 
 ## Design
 

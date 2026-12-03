@@ -163,7 +163,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Saffi"
+    - character: "Sáffi"
       performer: "Polyna Stoska"
       person_id: "90328"
       billing: null
@@ -375,9 +375,9 @@ No pre-Broadway engagement recorded.
 | Ottokar | Arthur Ulisse |
 | Ottokar | Nathaniel Sprinzena |
 | Saffi | Brenda Lewis |
-| Saffi | Polyna Stoska |
 | Solo Dancer | Ruth Harris |
 | Solo Dancer | Tashamira |
+| Sáffi | Polyna Stoska |
 | Zsupan | Stanley Carlson |
 | Zsupan | George Lipton |
 

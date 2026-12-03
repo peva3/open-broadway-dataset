@@ -382,6 +382,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ann, Jillian"
+      performer: "Toni Kaye"
+      person_id: "105800"
+      covers: null
+      start: null
+      end: null
     - character: "Mickey"
       performer: "Rudy Tronto"
       person_id: "96830"
@@ -508,7 +514,7 @@ people:
       name: "Ralph Blane"
       person_id: "91008"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Dick Hyman"
       person_id: "23479"
     - department: "writing"
@@ -559,6 +565,10 @@ people:
       role: "Choreographer"
       name: "Ernest Flatt"
       person_id: "31490"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Toni Kaye"
+      person_id: "105800"
     - department: "design"
       role: "hair designer"
       name: "Joseph Dal Corso"
@@ -583,6 +593,14 @@ people:
       role: "Hair Design"
       name: "Joseph Dal Corso"
       person_id: "59522"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "design"
       role: "Lighting Designer"
       name: "Gilbert V. Hemsley Jr."
@@ -692,9 +710,6 @@ people:
     - role: "General Manager:"
       name: "Larry Goossen"
       person_id: "64707"
-    - role: "Props Assistant to Mr. du Bois"
-      name: "Suri Bieler"
-      person_id: "ibdbp-suribieler"
     - role: "Production Stage Manager"
       name: "Thomas Kelly"
       person_id: "104583"
@@ -704,6 +719,24 @@ people:
     - role: "Press Representative"
       name: "Terry M. Lilly"
       person_id: "pbp-terrymlilly"
+    - role: "Assistant to Mr. Hemsley"
+      name: "James Sprading"
+      person_id: "52169"
+    - role: "Costume Assistant to Mr. du Bois"
+      name: "John Helgerson"
+      person_id: "ibdbp-johnhelgerson"
+    - role: "Costume Assistant to Mr. du Bois"
+      name: "Lee Austin"
+      person_id: "65553"
+    - role: "Costume Assistant to Mr. du Bois"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - role: "Scenic Assistant to Mr. du Bois"
+      name: "Fred Kolouch"
+      person_id: "ibdbp-fredkolouch"
+    - role: "Props Assistant to Mr. du Bois"
+      name: "Suri Bieler"
+      person_id: "ibdbp-suribieler"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1055,6 +1088,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ann | Jane Summerhays | Understudy/Swing |
 | Ann | Rose Scudder | Understudy/Swing |
+| Ann, Jillian | Toni Kaye | Understudy/Swing |
 | Jack; Jimmy; Mickey; Peter; Sid | Tom Boyd | Understudy/Swing |
 | Jillian | Diane Duncan | Understudy/Swing |
 | Jillian | Michele Rogers | Understudy/Swing |
@@ -1097,8 +1131,8 @@ No guest appearances recorded.
 | Composer | Jimmy McHugh |
 | Lyricist | Al Dubin, Dorothy Fields |
 | Music Orchestrations | Dick Hyman |
-| Music orchestrated by | Dick Hyman |
 | Musical Director | Glen Roven |
+| Orchestrator | Dick Hyman |
 | Vocal Arrangements | Arthur Malvin |
 | Vocal arrangements by | Arthur Malvin |
 | associate conductor | Patrick Holland |
@@ -1119,6 +1153,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Toni Kaye |
 | Assistant Choreographer | Toni Kaye |
 | Choreographer | Ernest Flatt, Ernest O Flatt |
 | Director | Ernest Flatt |
@@ -1131,11 +1166,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Hair Design | Joseph Dal Corso |
 | Hair Designer | Joseph Dal Corso |
 | Lighting Design | Gilbert V. Hemsley Jr. |
 | Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | hair designer | Joseph Dal Corso |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -1153,8 +1190,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Campbell, Jay B Jacobson |
+| Assistant to Mr. Hemsley | James Sprading |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Alan Wasser |
+| Costume Assistant to Mr. du Bois | Bill Kellard, John Helgerson, Lee Austin |
 | Dance Captain | Bob Heath, Hank Brunjes, Laurie Sloan |
 | Entire Production Supervisor | Ernest O Flatt |
 | General Manager | Jack Schlissel, Jay Kingwill, The Kingwill Office |
@@ -1163,6 +1202,7 @@ No guest appearances recorded.
 | Press Representative | Kevin P McAnarney, Terry M. Lilly |
 | Production Stage Manager | Kay Vance, Thomas A Kelly, Thomas Kelly |
 | Props Assistant to Mr. du Bois | Suri Bieler |
+| Scenic Assistant to Mr. du Bois | Fred Kolouch |
 | Stage Manager | Bob Burland |
 | assistant stage manager | Jay B Jacobson |
 | assistant to mr. hemsley | James Sprading |

@@ -425,13 +425,9 @@ people:
       name: "Larry Grossman"
       person_id: "64709"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Tom Fay"
-      person_id: "105383"
     - department: "writing"
       role: "Book Writer"
       name: "Betty Comden"
@@ -625,12 +621,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
     - role: "Press Associate"
       name: "Becky Flora"
       person_id: "8977"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -873,12 +872,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Tom Fay |
 | Composer | Larry Grossman |
 | Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Bill Byers |
-| Music orchestrated by | Bill Byers |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Bill Byers |
 | composer | Larry Grossman |
 | lyricist | Adolph Green |
 | musical director | Paul Gemignani |
@@ -927,12 +925,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Apprentice Company Manager | Nina Skriloff |
 | Assistant Stage Manager | Steven Kelley |
 | Casting | Joanna Merlin |
 | Dance Captain | David Evans |
 | General Manager | Howard Haines |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Press Associate | Becky Flora |
 | Press Representative | Mary Bryant |
 | Production Coordinator | Arthur Masella |

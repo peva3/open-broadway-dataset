@@ -199,6 +199,14 @@ people:
       role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   producers:
     - role: "producer"
       name: "Cynthia Wood"
@@ -218,9 +226,6 @@ people:
     - role: "Producer"
       name: "Cynthia Wood"
       person_id: "20244"
-    - role: "Producer"
-      name: "Roy A Somlyo"
-      person_id: "96474"
   crew:
     - role: "company manager"
       name: "Charles Willard"
@@ -279,6 +284,9 @@ people:
     - role: "Stage Manager"
       name: "Christopher A Cohen"
       person_id: "17997"
+    - role: "Production Associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
@@ -418,7 +426,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Assistant Scenic Design | Rosaria Sinisi |
+| Assistant Scenic Design by | Rosaria Sinisi |
 | Costume Design | Pearl Somner |
 | Costume Designer | Pearl Somner |
 | Lighting Design | Marc B Weiss |
@@ -435,7 +445,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Roy A Somlyo |
-| Producer | Alexander H Cohen, Cynthia Wood, Hildy Parks, Roy A Somlyo |
+| Producer | Alexander H Cohen, Cynthia Wood, Hildy Parks |
 | producer | Cynthia Wood |
 | producer (co-producer) | Roy A Somlyo |
 
@@ -449,6 +459,7 @@ No music credits recorded.
 | Company Manager | Charles Willard |
 | General Manager | Roy A Somlyo |
 | Press Representative | David Roggensack |
+| Production Associate | Seymour Herscher |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Christopher A Cohen, Christopher Cohen |
 | advertising | Scott Mauro |

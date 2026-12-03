@@ -1381,6 +1381,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mary Carroll"
+      person_id: "75652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dorothy Donnelly"
+      person_id: "25031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Harriet Fink"
+      person_id: "43529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Virginia Franck"
+      person_id: "107874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Rosalind Golden"
+      person_id: "95977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Maxine Gross"
+      person_id: "77484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Patty Hastings"
+      person_id: "87393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mary Lange"
+      person_id: "75971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Connie MacKenzie"
+      person_id: "ibdbp-conniemackenzie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Evelyn March"
+      person_id: "32944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marion Martin"
+      person_id: "74139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dorothy Nodine"
+      person_id: "25308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dorothy Patterson"
+      person_id: "25321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Sunny Southern Smile\" Dancer"
+      performer: "Theo Phane"
+      person_id: "104088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marie Shea"
+      person_id: "73694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Zecel Silvonia"
+      person_id: "ibdbp-zecelsilvonia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Drucilla Strain"
+      person_id: "25850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ruth Tara"
+      person_id: "97436"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1454,6 +1580,10 @@ people:
       name: "Jack Norworth"
       person_id: "50537"
     - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
       role: "Composer"
       name: "Harry Revel"
       person_id: "44337"
@@ -1469,6 +1599,34 @@ people:
       role: "Composer"
       name: "Dimitri Tiomkin"
       person_id: "23591"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Composer"
+      name: "Nora Bayes"
+      person_id: "85173"
+    - department: "music"
+      role: "Composer"
+      name: "James Monaco"
+      person_id: "ibdbp-jamesmonaco"
+    - department: "music"
+      role: "Composer"
+      name: "Chick Endor"
+      person_id: "pbp-chickendor"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Donaldson"
+      person_id: "109020"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Composer"
+      name: "Hugo Riesenfeld"
+      person_id: "47777"
     - department: "music"
       role: "Orchestrator"
       name: "Maurice DePackh"
@@ -1696,6 +1854,7 @@ No pre-Broadway engagement recorded.
 | "Legend of the Islands" Performer; Boy; Waiter | Tom Kendall |
 | "Mailu" Performer | Arthur Campbell |
 | "Sunny Southern Smile" Dancer | The Collette Sisters |
+| "Sunny Southern Smile" Dancer | Theo Phane |
 | "Tom Tom Dance" Dancer | Dorothy Flood |
 | "Tom Tom Dance" Dancer | Faith Bacon |
 | "Tom Tom Dance" Dancer | Grace Moore |
@@ -1835,6 +1994,23 @@ No pre-Broadway engagement recorded.
 | Jackie Jean; Impressionist | Albert J Carroll |
 | Joe Eppes; Frank and Milt Britton and Their "Gang"; Guest in "You Made Me Love You" | Gene Gory |
 | Judge Crater Horn | Jack Pearl |
+| Lady of the Ensemble | Virginia Franck |
+| Lady of the Ensemble | Dorothy Donnelly |
+| Lady of the Ensemble | Dorothy Nodine |
+| Lady of the Ensemble | Dorothy Patterson |
+| Lady of the Ensemble | Drucilla Strain |
+| Lady of the Ensemble | Evelyn March |
+| Lady of the Ensemble | Harriet Fink |
+| Lady of the Ensemble | Marie Shea |
+| Lady of the Ensemble | Marion Martin |
+| Lady of the Ensemble | Mary Carroll |
+| Lady of the Ensemble | Mary Lange |
+| Lady of the Ensemble | Maxine Gross |
+| Lady of the Ensemble | Patty Hastings |
+| Lady of the Ensemble | Rosalind Golden |
+| Lady of the Ensemble | Ruth Tara |
+| Lady of the Ensemble | Connie MacKenzie |
+| Lady of the Ensemble | Zecel Silvonia |
 | Lena; Nora Bayes; "(Shine On) Harvest Moon" Performer; "Cigarettes, Cigars" Performer; Cigarette Girl | Ruth Etting |
 | Lillian Russell; Girl | Frieda Mierse |
 | Louella; Polly Adlervitch; "Half-Caste Woman" Performer; "I'm With You" Performer" | Helen Morgan |
@@ -1871,8 +2047,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Ben Oakland, Dave Stamper, Dimitri Tiomkin, Harry Revel |
-| Lyricist | Barry Trivers, Charles Farrell, EY Harburg, Gene Buck, JP Murray, Jack Norworth, Joseph McCarthy, Mack Gordon |
+| Composer | Ben Oakland, Chick Endor, Dave Stamper, Dimitri Tiomkin, Harry Revel, Hugo Riesenfeld, James Monaco, Jay Gorney, Noel Coward, Nora Bayes, Walter Donaldson |
+| Lyricist | Barry Trivers, Charles Farrell, EY Harburg, Gene Buck, JP Murray, Jack Norworth, Joseph McCarthy, Mack Gordon, Noel Coward |
 | Musical Director | Oscar Bradley |
 | Orchestration | Howard Jackson, Joe Jordan, Maurice DePackh, Will Vodery |
 | Orchestrator | Howard Jackson, Joe Jordan, Maurice DePackh, Will Vodery |

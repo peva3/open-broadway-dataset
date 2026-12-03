@@ -177,21 +177,17 @@ people:
       name: "Jerry Herman"
       person_id: "54944"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Christopher Bankey"
       person_id: "18010"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Joseph Gianono"
       person_id: "59615"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jim Tyler"
       person_id: "55579"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Maida Libkin"
-      person_id: "71688"
     - department: "direction"
       role: "director"
       name: "Larry Alford"
@@ -218,6 +214,10 @@ people:
       person_id: "109592"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Sarah Miles"
       person_id: "98774"
     - department: "design"
@@ -377,6 +377,9 @@ people:
     - role: "Stage Manager"
       name: "Brenna Krupa Holden"
       person_id: "ibdbp-brennakrupaholden"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
@@ -389,6 +392,12 @@ people:
     - role: "Press Associate"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "Assistant to Mr. Tiné"
+      name: "Carl Baldasso"
+      person_id: "ibdbp-carlbaldasso"
+    - role: "Assistant to Mr. Tiné"
+      name: "Alan Muraoka"
+      person_id: "1892"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,13 +537,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Maida Libkin |
 | Composer | Jerry Herman |
 | Lyricist | Jerry Herman |
 | Music Orchestrations | Christopher Bankey, Jim Tyler, Joseph Gianono |
-| Music orchestrated by | Christopher Bankey, Jim Tyler, Joseph Gianono |
 | Musical Director | Janet Glazener |
 | Musical Supervisor | Donald Pippin |
+| Orchestrator | Christopher Bankey, Jim Tyler, Joseph Gianono |
 | associate conductor | Maida Libkin |
 | composer/lyricist | Jerry Herman |
 | dance music arranger | Mark Hummel |
@@ -546,6 +554,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Sarah Miles |
 | Assistant Choreographer | Sarah Miles |
 | Choreographer | Wayne Cilento |
 | Director | Larry Alford |
@@ -588,6 +597,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fisher / Feld, Inc. |
+| Assistant to Mr. Tiné | Alan Muraoka, Carl Baldasso |
 | Casting | Mark Reiner |
 | Company Manager | Sally Campbell, Sally Campbell Morse |
 | Dance Captain | Mark Hummel |
@@ -597,7 +607,7 @@ No guest appearances recorded.
 | Production Stage Manager | Patrick Horrigan |
 | Production Supervisor | Ethel R Bayer |
 | Stage Manager | Barbara Schneider, Brenna Krupa, Brenna Krupa Holden, Larry Bussard |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mark Reiner |
 | company manager | Sally Campbell |

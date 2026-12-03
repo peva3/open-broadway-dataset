@@ -93,6 +93,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Max Pollack, Jerry Wexler"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Pollack"
+      performer: "Albert Macklin"
+      person_id: "2153"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve Pollack"
+      performer: "Nicholas Strouse"
+      person_id: "ibdbp-nicholasstrouse"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,9 +218,6 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
       person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
-    - role: "Executive Producer"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -252,9 +267,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -439,6 +451,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Enid Pollack | Tresa Hughes | Understudy/Swing |
+| Max Pollack, Jerry Wexler | Ronn Carroll | Understudy/Swing |
+| Paul Pollack | Albert Macklin | Understudy/Swing |
+| Steve Pollack | Nicholas Strouse | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -486,7 +501,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Executive Producer | McCann &amp; Nugent Productions, Inc. |
 | Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -494,7 +509,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jean Passanante, Joey Parnes |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |

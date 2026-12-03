@@ -723,9 +723,6 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "assistant stage manager"
       name: "David Collyer"
@@ -781,6 +778,9 @@ people:
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1167,7 +1167,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | producer | Feuer  Martin |
 
 ## Stage Crew
@@ -1175,6 +1175,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Collyer |
+| Assistant to Mr. Mielziner | John Harvey |
 | Casting | Ira Bernstein |
 | Company Manager | Joseph Harris |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |

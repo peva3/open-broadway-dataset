@@ -352,9 +352,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Detective"
-      performer: "Jack Williams"
-      person_id: "90513"
+    - character: "Binnie"
+      performer: "Abbie Mitchell"
+      person_id: "522"
       billing: null
       start: null
       end: null
@@ -403,10 +403,6 @@ people:
       role: "Scenic Designer"
       name: "S Syrjala"
       person_id: "97679"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Sointu Syrjala"
-      person_id: "100451"
   producers:
     - role: "producer"
       name: "Inc. Theatre Union"
@@ -507,6 +503,7 @@ No pre-Broadway engagement recorded.
 | Bill Larkin | Jack Hartley |
 | Bill Larkin; Mitch | David Lesan |
 | Binnie | Georgette Harvey |
+| Binnie | Abbie Mitchell |
 | Blacksnake | Canada Lee |
 | Blacksnake | Rex Ingram |
 | Bobo Valentine | Carrington Lewis |
@@ -514,7 +511,6 @@ No pre-Broadway engagement recorded.
 | Cop; Detective; Marty Fox | Donald Black |
 | Detective | Jack Williams |
 | Detective | Martin Wolfson |
-| Detective | Jack Williams |
 | Ensemble | William Myers |
 | Ensemble | CM Bootsie Davis |
 | Ensemble | Cal Bellaver |
@@ -578,7 +574,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Scenic Designer | S Syrjala, Sointu Syrjala |
+| Scenic Designer | S Syrjala |
 | scenic designer | Sointu Syrjala |
 
 ## Producing and Management
@@ -633,4 +629,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stevedore-11863): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stevedore-9818): opening-night credits, orchestra and understudies.

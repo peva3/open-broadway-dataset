@@ -645,6 +645,22 @@ people:
       role: "Musical Director"
       name: "Tom Jones"
       person_id: "105459"
+    - department: "music"
+      role: "Composer"
+      name: "Russell Tarbox"
+      person_id: "97003"
+    - department: "music"
+      role: "Composer"
+      name: "Maury Rubens"
+      person_id: "77275"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles O Locke"
+      person_id: "16799"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Bannister"
+      person_id: "pbp-frankbannister"
     - department: "writing"
       role: "bookwriter"
       name: "Edgar Smith"
@@ -653,6 +669,10 @@ people:
       role: "Source Material"
       name: "Homer Croy"
       person_id: "47176"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Edgar Smith"
+      person_id: "26953"
     - department: "direction"
       role: "director"
       name: "Ben Holmes"
@@ -667,6 +687,10 @@ people:
       person_id: "9215"
     - department: "direction"
       role: "Choreography"
+      name: "Pal'mere Brandeaux"
+      person_id: "86575"
+    - department: "direction"
+      role: "Choreographer"
       name: "Pal'mere Brandeaux"
       person_id: "86575"
     - department: "design"
@@ -697,6 +721,10 @@ people:
       role: "Costume Design"
       name: "Schneider &amp; Blythe"
       person_id: "pbp-schneiderampblythe"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -707,6 +735,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -897,6 +928,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Maury Rubens, Russell Tarbox |
+| Lyricist | Charles O Locke, Frank Bannister |
 | Musical Director | Tom Jones |
 | composer | Russell Tarbox |
 | lyricist | Charles O Locke |
@@ -906,6 +939,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Pal'mere Brandeaux |
 | Choreography | Pal'mere Brandeaux |
 | Director | Ben Holmes |
 | choreographer | Pal'mere Brandeaux |
@@ -918,6 +952,7 @@ No guest appearances recorded.
 | Costume Design | Eaves Costume Company, Schneider &amp; Blythe |
 | Costume Designer | Bonwitt Teller &amp; Co., Marguerite &amp; Strauss |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Marguerite  Strauss |
 | scenic designer | Watson Barratt |
 
@@ -925,7 +960,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -979,3 +1014,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-paris-11263): opening-night credits, orchestra and understudies.

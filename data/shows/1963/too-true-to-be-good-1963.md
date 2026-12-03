@@ -151,6 +151,10 @@ people:
       role: "Incidental Music"
       name: "Mitch Leigh"
       person_id: "81171"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mitch Leigh"
+      person_id: "81171"
     - department: "writing"
       role: "playwright"
       name: "George Bernard Shaw"
@@ -187,6 +191,18 @@ people:
       role: "Costume Design"
       name: "Edith Lutyens"
       person_id: "27129"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens Bel Geddes"
+      person_id: "ibdbp-edithlutyensbelgeddes"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "associate producer"
       name: "Robert M Newsom"
@@ -196,7 +212,7 @@ people:
       person_id: "88067"
     - role: "Producer"
       name: "Buff Cobb"
-      person_id: "pbp-buffcobb"
+      person_id: "ibdbp-buffcobb"
     - role: "Producer"
       name: "Burry Fredrik"
       person_id: "13535"
@@ -240,6 +256,12 @@ people:
     - role: "Press Representative"
       name: "Fred Weterick"
       person_id: "36711"
+    - role: "Production Assistant"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Production Assistant"
+      name: "Jerry Zafer"
+      person_id: "55056"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,6 +404,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Mitch Leigh |
+| Incidental music by | Mitch Leigh |
 | composer (incidental music) | Mitch Leigh |
 
 ## Direction and Choreography
@@ -396,8 +419,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens Bel Geddes |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Edith Lutyens |
 | lighting designer | Paul Morrison |
 
@@ -416,6 +442,7 @@ No guest appearances recorded.
 | Assistant to Mr. Morrison | Richard Burns |
 | General Manager | Paul Vroom |
 | Press Representative | David Lipsky, Fred Weterick |
+| Production Assistant | Doris Blum, Jerry Zafer |
 | Production Stage Manager | James S Gelb |
 | Stage Manager | Ian Cadenhead |
 | assistant to mr. morrison | Richard Burns |
@@ -473,4 +500,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Too True to Be Good](https://en.wikipedia.org/wiki/Too_True_to_Be_Good) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/too-true-to-be-good-54th-street-theatre-vault-0000003728): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/too-true-to-be-good-2994): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

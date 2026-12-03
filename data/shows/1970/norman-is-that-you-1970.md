@@ -125,6 +125,18 @@ people:
       role: "Lighting Design"
       name: "Fred Allison"
       person_id: "36286"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Allison"
+      person_id: "36286"
   producers:
     - role: "producer"
       name: "Harold D Cohen"
@@ -275,8 +287,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Fred Allison |
+| Lighting Designer | Fred Allison |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | lighting designer | Fred Allison |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -334,3 +349,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Norman, Is That You?](https://en.wikipedia.org/wiki/Norman%2C_Is_That_You%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/norman-is-that-you-3506): opening-night credits, orchestra and understudies.

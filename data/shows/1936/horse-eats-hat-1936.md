@@ -665,9 +665,6 @@ people:
     - role: "Managing Producer"
       name: "John Houseman"
       person_id: "57753"
-    - role: "Assistant Producer"
-      name: "Ted Thomas"
-      person_id: "103293"
   crew:
     - role: "Stage Manager"
       name: "Thomas Carnahan"
@@ -893,7 +890,6 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Ted Thomas |
 | Managing Producer | John Houseman |
 | Producer | Classic Theatre Branch of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

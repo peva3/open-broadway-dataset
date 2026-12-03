@@ -203,6 +203,10 @@ people:
       role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Richard Casler"
+      person_id: "92584"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -265,6 +269,9 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Joe Codori"
+      person_id: "56274"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -437,6 +444,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Richard Casler |
+| Assistant Scenic Design by | Richard Casler |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
@@ -461,6 +469,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Zipprodt | Joe Codori |
 | Company Manager | Arthur Waxman |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |

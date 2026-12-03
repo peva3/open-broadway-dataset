@@ -191,16 +191,19 @@ people:
       start: null
       end: null
       note: null
+    - character: "Soldier, Waiter, Juryman"
+      performer: "Reuben Greene"
+      person_id: "ibdbp-reubengreene"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "Incidental Music"
-      name: "Bob James"
-      person_id: "12039"
-    - department: "music"
-      role: "Incidental music by"
       name: "Bob James"
       person_id: "12039"
     - department: "writing"
@@ -249,6 +252,18 @@ people:
       person_id: "83569"
     - department: "design"
       role: "Lighting Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
       name: "Nancy Potts"
       person_id: "83569"
   producers:
@@ -397,6 +412,7 @@ No pre-Broadway engagement recorded.
 | Soldier, Waiter, Juryman | Gastone Rossilli |
 | Soldier, Waiter, Juryman | Gil Michaels |
 | Soldier, Waiter, Juryman | Reuben Green |
+| Soldier, Waiter, Juryman | Reuben Greene |
 | Unnamed role | James Greene |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -424,7 +440,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bob James |
-| Incidental music by | Bob James |
 
 ## Direction and Choreography
 
@@ -441,8 +456,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Nancy Potts |
+| Lighting Designer | James Tilton |
 | Scenic Design | Nancy Potts |
+| Scenic Designer | James Tilton |
 | lighting designer | Nancy Potts |
 
 ## Producing and Management
@@ -502,4 +520,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pantagleize-3406): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pantagleize-3381): opening-night credits, orchestra and understudies.

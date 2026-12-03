@@ -441,10 +441,22 @@ people:
       role: "Associate Conductor"
       name: "Milton Granger"
       person_id: "80078"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
     - department: "writing"
       role: "source material (based on novel)"
       name: "T H White"
       person_id: "102789"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "director"
       name: "Norbert Joerder"
@@ -517,6 +529,46 @@ people:
       role: "Assistant Sound Design"
       name: "Hugh M Hardyman"
       person_id: "47699"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Dennis Moyes"
+      person_id: "23057"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "additional costume design by"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Hugh M Hardyman"
+      person_id: "47699"
+    - department: "design"
+      role: "Lighting Design Assistant"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Kris Golembewski"
+      person_id: "ibdbp-krisgolembewski"
+    - department: "design"
+      role: "Sound Design Assistant"
+      name: "John Senter"
+      person_id: "ibdbp-johnsenter"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -606,6 +658,15 @@ people:
     - role: "Advertising"
       name: "Triton Advertising"
       person_id: "106200"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Assistant Company Manager"
+      name: "LA Glassburn"
+      person_id: "64413"
+    - role: "Stage Manager"
+      name: "John McNamara"
+      person_id: "58131"
   orchestra:
     - instrument: "trumpet 2"
       performer: "Bud Burridge"
@@ -986,7 +1047,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Milton Granger |
+| Composer | Frederick Loewe |
 | Conductor | John Visser |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | John Visser |
 | associate conductor | Milton Granger |
 | composer | Frederick Loewe |
@@ -1008,11 +1071,21 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Costume Design | Franne Lee |
 | Assistant Costume Design | Daniele Hollywood |
+| Assistant Costume Design by | Daniele Hollywood |
 | Assistant Lighting Design | Jeffrey Whitsett |
+| Assistant Lighting Design by | Jeffrey Whitsett |
 | Assistant Scenic Design | Dennis Moyes |
+| Assistant Scenic Design by | Dennis Moyes |
 | Assistant Sound Design | Hugh M Hardyman |
+| Assistant Sound Design by | Hugh M Hardyman |
+| Costume Design Assistant | Kris Golembewski |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Design Assistant | Alexandra Pontone |
+| Lighting Designer | Neil Peter Jampolis |
 | Sound Design | Thomas Morse |
+| Sound Design Assistant | John Senter |
+| Sound Designer | Tom Morse |
+| additional costume design by | Franne Lee |
 | assistant costume designer | Daniele Hollywood |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Dennis Moyes |
@@ -1035,17 +1108,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Triton Advertising |
+| Assistant Company Manager | LA Glassburn |
 | Assistant Stage Manager | William James |
 | Casting | Sherie L Seff |
 | Company Manager | Ken Myers |
 | Dance Captain | Lisa Guignard |
 | Fight Captain | Steve Asciolla |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Musical Coordinator | John Monaco |
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Martin Gold |
 | Production Supervisor | Neil Peter Jampolis |
-| Stage Manager | John C McNamara |
+| Stage Manager | John C McNamara, John McNamara |
 | advertising | Triton Advertising |
 | assistant company manager | LA Glassburn |
 | assistant stage manager | William James |
@@ -1158,4 +1232,5 @@ In the 1981 revision of the stage musical, the action starts at the end of the p
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/camelot-george-gershwin-theatre-vault-0000011034): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/camelot-4571): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

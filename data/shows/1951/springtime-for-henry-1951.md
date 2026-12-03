@@ -121,6 +121,12 @@ people:
     - role: "Stage Manager"
       name: "James Hagerman"
       person_id: "51609"
+    - role: "Assistant Stage Manager"
+      name: "Althea Murphy"
+      person_id: "4051"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,6 +276,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Althea Murphy |
+| General Press Representative | Samuel J Friedman |
 | Stage Manager | James Hagerman |
 | stage manager | James Hagerman |
 

@@ -66,7 +66,7 @@ people:
     - department: "music"
       role: "Conductor for Miss Merman"
       name: "Eric Knight"
-      person_id: "pbp-ericknight"
+      person_id: "ibdbp-ericknight"
     - department: "music"
       role: "Conductor for Miss Martin"
       name: "John Lesko"

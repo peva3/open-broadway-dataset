@@ -515,10 +515,6 @@ people:
       name: "Nigel Hess"
       person_id: "84816"
     - department: "music"
-      role: "Associate Conductor"
-      name: "Dennis Elliott"
-      person_id: "23034"
-    - department: "music"
       role: "Fight Arranger"
       name: "Ian McKay"
       person_id: "pbp-ianmckay"
@@ -579,6 +575,10 @@ people:
       name: "Ralph Koltai"
       person_id: "91100"
     - department: "design"
+      role: "American production settings designed in association with"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
       role: "Costume Designer"
       name: "Alexander Reid"
       person_id: "2688"
@@ -590,10 +590,6 @@ people:
       role: "American production lighting designed in association with"
       name: "Jeffrey Beecroft"
       person_id: "ibdbp-jeffreybeecroft"
-    - department: "design"
-      role: "Associate Sound Design"
-      name: "John A Leonard"
-      person_id: "56723"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -704,9 +700,9 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Music Contractor"
+      name: "Mel Rodnon"
+      person_id: "78022"
   orchestra:
     - instrument: "horn"
       performer: "Brooks Tillotson"
@@ -803,6 +799,10 @@ people:
     - instrument: "Bassoon/Bamboo Flute"
       performer: "Ethan Bauch"
       person_id: "ibdbp-ethanbauch"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dennis Elliot"
+      person_id: "ibdbp-denniselliot"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1012,7 +1012,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Dennis Elliott |
 | Fight Arranger | Ian McKay |
 | Incidental Music | Nigel Hess |
 | Incidental music by | Nigel Hess |
@@ -1036,7 +1035,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | American production lighting designed in association with | Jeffrey Beecroft |
-| Associate Sound Design | John A Leonard |
+| American production settings designed in association with | John Kasarda |
 | Costume Design | Alexander Reid |
 | Costume Designer | Alexander Reid |
 | Lighting Design | Terry Hands |
@@ -1065,8 +1064,9 @@ No guest appearances recorded.
 | Company Manager | Susan Gustafson |
 | Company Stage Manager | Jane Tamlyn |
 | Deputy Stage Manager | Hilary Groves |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
+| Music Contractor | Mel Rodnon |
 | New York Casting Consultant | Johnson Liff Associates |
 | Production Manager | Simon Opie |
 | Production Stage Manager | Alan Hall |
@@ -1096,7 +1096,7 @@ No guest appearances recorded.
 | Horn | Brooks Tillotson, Richard Hagen |
 | Oboe | Harriet Orenstein |
 | Percussion | Jan Hagiwara, Michael Hinton |
-| Trombone | Dennis Elliott |
+| Trombone | Dennis Elliot, Dennis Elliott |
 | Trumpet | Richard Henly, Robert Zottola |
 | cello | Joan Spergel |
 | clarinet | Mathew Goodman |

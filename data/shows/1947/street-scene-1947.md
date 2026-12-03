@@ -332,6 +332,18 @@ people:
       role: "Musical Director"
       name: "Maurice Abravanel"
       person_id: "77094"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Elmer Rice"
+      person_id: "30168"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -348,6 +360,10 @@ people:
       role: "Musical Staging"
       name: "Anna Sokolow"
       person_id: "5696"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -362,6 +378,18 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
@@ -575,12 +603,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Langston Hughes |
 | Musical Director | Maurice Abravanel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Friedman |
 | Musical Staging | Anna Sokolow |
 | Staging | Charles Friedman |
 | choreographer | Anna Sokolow |
@@ -591,8 +622,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -658,4 +692,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Street Scene](https://en.wikipedia.org/wiki/Street_Scene) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/street-scene-1506): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

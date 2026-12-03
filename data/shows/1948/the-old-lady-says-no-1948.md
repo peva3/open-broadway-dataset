@@ -180,6 +180,18 @@ people:
       name: "Molly MacEwen"
       person_id: "81543"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Molly MacEwen"
+      person_id: "81543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michéal MacLiammóir"
+      person_id: "79468"
+    - department: "design"
       role: "Lighting Designer"
       name: "Hilton Edwards"
       person_id: "47075"
@@ -199,12 +211,6 @@ people:
     - role: "Producer"
       name: "The Dublin Gate Theatre"
       person_id: "pbp-thedublingatetheatre"
-    - role: "Producer"
-      name: "Aldrich & Myers"
-      person_id: "ibdbp-aldrichmyers"
-    - role: "Producer"
-      name: "Dublin Gate Theatre"
-      person_id: "25873"
   crew: []
   orchestra: []
   replacements: []
@@ -338,16 +344,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michéal MacLiammóir |
+| Costume Designer | Michéal MacLiammóir |
 | Lighting Design | Hilton Edwards |
 | Lighting Designer | Hilton Edwards |
 | Scenic Design | Michéal MacLiammóir, Molly MacEwen |
+| Scenic Designer | Michéal MacLiammóir, Molly MacEwen |
 | costume designer | Michéal MacLiammóir |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Aldrich & Myers, Brian Doherty, Dublin Gate Theatre, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
+| Producer | Brian Doherty, Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
 | producer | Dublin Gate Theatre |
 
 ## Stage Crew

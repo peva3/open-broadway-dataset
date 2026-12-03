@@ -132,6 +132,9 @@ people:
     - role: "General Manager"
       name: "C Edwin Knill"
       person_id: "13730"
+    - role: "Production Assistant"
+      name: "Jane Romano"
+      person_id: "52737"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -272,6 +275,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Peter Eilers |
 | General Manager | C Edwin Knill |
+| Production Assistant | Jane Romano |
 | Stage Manager | Peter Zeisler |
 | assistant stage manager | Peter Eilers |
 | general manager | C Edwin Knill |

@@ -299,7 +299,7 @@ people:
       name: "Thommie Walsh"
       person_id: "104833"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Thommie Walsh"
       person_id: "104833"
     - department: "design"
@@ -378,6 +378,10 @@ people:
       role: "Make-up Designer"
       name: "Joe Cranzano"
       person_id: "56281"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "William Sohmer"
+      person_id: "111519"
   producers:
     - role: "producer"
       name: "Hildy Parks"
@@ -506,6 +510,24 @@ people:
     - role: "Stage Manager"
       name: "Christopher A Cohen"
       person_id: "17997"
+    - role: "Assistant to Mr. Cohen"
+      name: "Suzanne Golden"
+      person_id: "102337"
+    - role: "Assistant to Ms. Parks"
+      name: "Mary Louise Robbins"
+      person_id: "76019"
+    - role: "Production Associate"
+      name: "Seymour Herscher"
+      person_id: "99375"
+    - role: "Production Assistant"
+      name: "Margaret Barrett"
+      person_id: "72289"
+    - role: "Assistant to Mr. Walton"
+      name: "Stephen Graham"
+      person_id: "ibdbp-stephengraham"
+    - role: "Assistant to Mr. Walton"
+      name: "Pim Koenig"
+      person_id: "90220"
   orchestra:
     - instrument: "Musician"
       performer: "John Sloman"
@@ -876,7 +898,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Thommie Walsh, Tommy Tune |
+| Choreographer | Tommy Tune |
+| Co-Choreographed by | Thommie Walsh |
 | Co-Choreographer | Thommie Walsh |
 | Director | Tommy Tune |
 | choreographer | Tommy Tune |
@@ -887,6 +910,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | William Sohmer |
+| Assistant Scenic Design by | William Sohmer |
 | Costume Design | Michel Stuart |
 | Costume Designer | Michel Stuart |
 | Hair Design | Joseph Dal Corso |
@@ -923,6 +947,9 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Company Manager | Jodi Moss |
 | Assistant Stage Manager | Jack Magradey |
+| Assistant to Mr. Cohen | Suzanne Golden |
+| Assistant to Mr. Walton | Pim Koenig, Stephen Graham |
+| Assistant to Ms. Parks | Mary Louise Robbins |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Charles Willard, Joel Wyman |
 | Dance Captain | Albert Stephenson |
@@ -930,6 +957,8 @@ No guest appearances recorded.
 | Music Contractor | John Monaco |
 | Press Associate | Mark Goldstaub |
 | Press Representative | Alpert  LeVine |
+| Production Assistant | Margaret Barrett |
+| Production Associate | Seymour Herscher |
 | Production Stage Manager | Thomas A Kelly, Thomas Kelly |
 | Stage Manager | Christopher A Cohen, Christopher Cohen |
 | Technical Supervisor | Joseph Monaco |

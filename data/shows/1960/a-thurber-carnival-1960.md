@@ -244,10 +244,6 @@ people:
       role: "ANTA Theatre Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
-    - department: "direction"
-      role: "Associate Director"
-      name: "James Starbuck"
-      person_id: "52174"
     - department: "design"
       role: "scenic designer"
       name: "Marvin Reiss"
@@ -466,7 +462,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | ANTA Theatre Managing Director | Louis A Lotito |
-| Associate Director | James Starbuck |
 | Director | Burgess Meredith |
 | associate director | James Starbuck |
 | director | Meredith |

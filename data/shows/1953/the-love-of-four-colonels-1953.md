@@ -199,6 +199,9 @@ people:
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Mr. Gerard"
+      name: "Paul C McGuire"
+      person_id: "87494"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,6 +382,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Haim Winant |
+| Assistant to Mr. Gerard | Paul C McGuire |
 | Casting | Bettina Cerf |
 | Company Manager | Peter Davis |
 | General Manager | Chandos Sweet |

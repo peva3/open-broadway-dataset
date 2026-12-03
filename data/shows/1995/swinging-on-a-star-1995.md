@@ -400,7 +400,7 @@ people:
       person_id: "102831"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Wig Designer"
@@ -899,7 +899,7 @@ No guest appearances recorded.
 | Lighting Design | Richard Nelson |
 | Lighting Designer | Richard Nelson |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Scenic Design | James Youmans |
 | Scenic Designer | James Youmans |
 | Sound Design | T Richard Fitzgerald |

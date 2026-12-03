@@ -501,6 +501,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Incomparable Rosalie"
+      performer: "Dell Brownlee"
+      person_id: "22843"
+      covers: null
+      start: null
+      end: null
+    - character: "Lili"
+      performer: "Julie Migenes"
+      person_id: "ibdbp-juliemigenes"
+      covers: null
+      start: null
+      end: null
+    - character: "Marco the Magnificent"
+      performer: "Buff Shurr"
+      person_id: "13455"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -590,6 +608,10 @@ people:
       person_id: "41384"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Gene Bayliss"
+      person_id: "37900"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Gene Bayliss"
       person_id: "37900"
     - department: "design"
@@ -717,9 +739,21 @@ people:
     - role: "Dance Captain"
       name: "Buff Shurr"
       person_id: "13455"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Production Associate"
+      name: "Robert Schear"
+      person_id: "94783"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Armstrong"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - role: "Assistant to Mr. Wittop"
+      name: "Mary McKinley"
+      person_id: "76093"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1057,6 +1091,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jacquot | Michel Moinot | Understudy/Swing |
 | Lili | Wendy Waring | Understudy/Swing |
 | Lili | Anita Gillette | Understudy/Swing |
+| Lili | Julie Migenes | Understudy/Swing |
+| Marco the Magnificent | Buff Shurr | Understudy/Swing |
 | Marco the Magnificent | George Marcy | Understudy/Swing |
 | Mr. Schlegel, Grobert | Woody Romoff | Understudy/Swing |
 | Mr. Schlegel, Grobert | C K Alexander | Understudy/Swing |
@@ -1064,6 +1100,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Roustabout | Alvin Beam | Understudy/Swing |
 | The Incomparable Rosalie | Carvel Carter | Understudy/Swing |
 | The Incomparable Rosalie | Christine Bartel | Understudy/Swing |
+| The Incomparable Rosalie | Dell Brownlee | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1102,6 +1139,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Gene Bayliss |
 | Associate Choreographer | Gene Bayliss |
 | Choreographer | Gower Champion |
 | Director | Gower Champion |
@@ -1135,6 +1173,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | C K Alexander, Pat Tolson |
+| Assistant to Mr. Armstrong | Lloyd Burlingame |
+| Assistant to Mr. Wittop | Mary McKinley |
 | Casting | Michael Shurtleff |
 | Company Manager | Richard Grayson |
 | Dance Captain | Buff Shurr |
@@ -1142,7 +1182,8 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson |
 | Music Contractor | Morris Stonzek |
 | Press Representative | David Powers |
-| Production Supervisor | Neil C Hartley |
+| Production Associate | Robert Schear |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | Pat Tolson |

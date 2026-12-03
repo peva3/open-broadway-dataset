@@ -199,12 +199,6 @@ people:
     - role: "Associate Producer"
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
-    - role: "Producer"
-      name: "Terri & Timothy Childs"
-      person_id: "ibdbp-territimothychilds"
-    - role: "Associate Producer"
-      name: "Herb Goldsmith"
-      person_id: "46492"
   crew:
     - role: "press representative"
       name: "Bill Evans +Associates"
@@ -251,9 +245,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -499,8 +490,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Herb Goldsmith, Herbert Goldsmith |
-| Producer | Lars Schmidt, Robert Whitehead, Roger L Stevens, Spring Sirkin, Terri & Timothy Childs, Terri B. Childs, Timothy Childs |
+| Associate Producer | Herbert Goldsmith |
+| Producer | Lars Schmidt, Robert Whitehead, Roger L Stevens, Spring Sirkin, Terri B. Childs, Timothy Childs |
 | associate producer | Herb Goldsmith |
 | producer | Robert Whitehead |
 | producer (in association with) | Herb Alpert |
@@ -513,7 +504,7 @@ No guest appearances recorded.
 | Casting | Jay Binder, Terry Fay |
 | Company Manager | Tom Santopietro |
 | General Manager | Stuart Thompson |
-| Press Representative | Bill Evans, Bill Evans +Associates |
+| Press Representative | Bill Evans |
 | Production Stage Manager | Pamela Singer |
 | Stage Manager | Diane DiVita |
 | advertising | Inc. Serino Coyne |

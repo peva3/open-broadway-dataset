@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mistress of Cceremonies"
+      performer: "Soo Yong"
+      person_id: "100591"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -49,6 +56,10 @@ people:
       role: "Director"
       name: "FC Coppicus"
       person_id: "33319"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Ernest K. May"
+      person_id: "ibdbp-ernestkmay"
   producers:
     - role: "Producer"
       name: "FC Coppicus"
@@ -56,7 +67,13 @@ people:
     - role: "Producer"
       name: "China Institute of America"
       person_id: "pbp-chinainstituteofamerica"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Chia Chu-Chang"
+      person_id: "ibdbp-chiachuchang"
+    - role: "Press Representative"
+      name: "Murdock Pemberton"
+      person_id: "82884"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -100,7 +117,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -142,6 +158,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Mistress of Cceremonies | Soo Yong |
 | Performer | Mei Lan Fang |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -167,6 +184,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | FC Coppicus |
+| Technical Director | Ernest K. May |
 | director | FC Coppicus |
 
 ## Design
@@ -181,7 +199,10 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Chia Chu-Chang |
+| Press Representative | Murdock Pemberton |
 
 ## Orchestra
 
@@ -212,7 +233,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -224,3 +244,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mei-lan-fang-11056): opening-night credits, orchestra and understudies.

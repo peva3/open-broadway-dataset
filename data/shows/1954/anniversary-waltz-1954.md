@@ -234,6 +234,12 @@ people:
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Frederick Fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
+    - role: "Assistant to Robert Mackintosh"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,6 +394,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Frederick Fox | Margery Quitzau |
+| Assistant to Robert Mackintosh | Jocelyn |
 | General Manager | Al Goldin |
 | Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Don Hershey, Donald Hershey |

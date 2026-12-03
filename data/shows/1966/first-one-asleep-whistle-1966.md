@@ -118,6 +118,10 @@ people:
       role: "Director"
       name: "John Berry"
       person_id: "pbp-johnberry"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Jewel Howard"
+      person_id: "ibdbp-jewelhoward"
     - department: "design"
       role: "scenic designer"
       name: "Lloyd Burlingame"
@@ -188,6 +192,27 @@ people:
     - role: "Press Representative"
       name: "Jeannie Gibson Merrick"
       person_id: "54106"
+    - role: "Assistant Stage Manager"
+      name: "Sam Waterston"
+      person_id: "98226"
+    - role: "Assistant to Mr. Beruh"
+      name: "Al Isaac"
+      person_id: "1606"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Assistant"
+      name: "Carl Samrock"
+      person_id: "14373"
+    - role: "Production Assistant"
+      name: "Leni Friedman"
+      person_id: "ibdbp-lenifriedman"
+    - role: "Production Assistant"
+      name: "Max Jeremy"
+      person_id: "ibdbp-maxjeremy"
+    - role: "Production Assistant"
+      name: "Dale Soules"
+      person_id: "20543"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -303,6 +328,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Jewel Howard |
 | Director | John Berry |
 | director | "i" John Berry |
 
@@ -330,9 +356,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sam Waterston |
+| Assistant to Mr. Beruh | Al Isaac |
 | Company Manager | M. Weinberg |
 | General Manager | Joseph Beruh |
+| General Press Representative | Max Eisen |
+| Press Assistant | Carl Samrock |
 | Press Representative | Jeannie Gibson Merrick, Max Eisen, Robert Larkin |
+| Production Assistant | Dale Soules, Leni Friedman, Max Jeremy |
 | Production Stage Manager | Gigi Cascio |
 | Stage Manager | Sam Waterston |
 | press representative | Max Eisen |

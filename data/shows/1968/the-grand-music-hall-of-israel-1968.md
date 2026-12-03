@@ -81,10 +81,6 @@ people:
       role: "Musical Director"
       name: "Itzchak Graziani"
       person_id: "49078"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Ami Gilad"
-      person_id: "4308"
     - department: "direction"
       role: "assistant director"
       name: "Gavri Levi"
@@ -101,10 +97,6 @@ people:
       role: "Choreographer"
       name: "Jonathan Karmon"
       person_id: "59153"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Gavri Levi"
-      person_id: "37819"
     - department: "design"
       role: "costume designer"
       name: "Hovav Kruvi"
@@ -125,9 +117,6 @@ people:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-    - role: "Producer"
-      name: "Guber, Ford & Gross"
-      person_id: "ibdbp-guberfordgross"
   crew:
     - role: "production stage manager"
       name: "John Actman"
@@ -266,7 +255,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Ami Gilad |
 | Musical Director | Itzchak Graziani |
 | assistant conductor | Ami Gilad |
 | musical director | Itzchak Graziani |
@@ -275,7 +263,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Gavri Levi |
 | Choreographer | Jonathan Karmon |
 | Director | Jonathan Karmon |
 | assistant director | Gavri Levi |
@@ -294,7 +281,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Guber, Ford & Gross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

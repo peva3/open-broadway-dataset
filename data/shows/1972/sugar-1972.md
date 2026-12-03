@@ -532,17 +532,13 @@ people:
       name: "Bob Merrill"
       person_id: "12091"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
       role: "Vocal arrangements by"
       name: "Elliot Lawrence"
       person_id: "30056"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "William Elton"
-      person_id: "110569"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Billy Wilder"
@@ -581,6 +577,10 @@ people:
       person_id: "41384"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Bert Michaels"
+      person_id: "9897"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Bert Michaels"
       person_id: "9897"
     - department: "design"
@@ -734,9 +734,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Bob St Clair"
       person_id: "12156"
+    - role: "Assistant to Mr. Merrick"
+      name: "Helen Nickerson"
+      person_id: "45489"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Colt"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   orchestra:
     - instrument: "Drums"
       performer: "Pamela Blair"
@@ -1088,12 +1097,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | William Elton |
 | Composer | Jule Styne |
 | Lyricist | Bob Merrill |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Elliot Lawrence |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Elliot Lawrence |
 | Vocal arrangements by | Elliot Lawrence |
 | composer | Jule Styne |
@@ -1105,6 +1113,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Bert Michaels |
 | Associate Choreographer | Bert Michaels |
 | Choreographer | Gower Champion |
 | Director | Gower Champion |
@@ -1143,6 +1152,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bob St Clair, Robert St Clair |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Colt | Domingo Rodriguez |
+| Assistant to Mr. Merrick | Helen Nickerson |
 | Casting | Geri Windsor |
 | Company Manager | Vince McKnight |
 | Dance Captain | Sandra Brewer |

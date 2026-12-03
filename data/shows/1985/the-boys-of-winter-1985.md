@@ -309,15 +309,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Kingwill & Goossen, Inc."
-      person_id: "ibdbp-kingwillgoosseninc"
     - role: "General Press Representative"
       name: "The Jacksina Company"
       person_id: "103802"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -503,10 +497,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Howard Feuer, Marsha Kleinman |
 | Fight Captain | Wendell Pierce |
-| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill &amp; Goossen, Inc. |
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Jay B Jacobson |

@@ -302,7 +302,7 @@ people:
       name: "Jimmy Horowitz"
       person_id: "pbp-jimmyhorowitz"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jimmy Horowitz"
       person_id: "pbp-jimmyhorowitz"
     - department: "music"
@@ -313,10 +313,6 @@ people:
       role: "Vocal arrangements by"
       name: "Patrick Jude"
       person_id: "87206"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Don Rebic"
-      person_id: "24078"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Rost"
@@ -455,9 +451,6 @@ people:
     - role: "Associate Producer"
       name: "Raymond Serra"
       person_id: "91795"
-    - role: "Producer"
-      name: "Robert R Blume"
-      person_id: "94691"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -513,6 +506,9 @@ people:
     - role: "Press Representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "Production Associate"
+      name: "Leon Gast"
+      person_id: "66209"
     - role: "Press Associate"
       name: "Alan Eichler"
       person_id: "1808"
@@ -700,14 +696,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Don Rebic |
 | Choral Director | Billy Cunningham |
 | Composer | Jimmy Horowitz |
 | Lyricist | Jimmy Horowitz, Leo Rost |
 | Music Orchestrations | Jimmy Horowitz |
-| Music orchestrated by | Jimmy Horowitz |
 | Musical Director | Kinny Landrum |
 | Musical Supervisor | Larry Fallon |
+| Orchestrator | Jimmy Horowitz |
 | Vocal Arrangements | Jimmy Horowitz, Patrick Jude |
 | Vocal arrangements by | Jimmy Horowitz, Patrick Jude |
 | choral director | Billy Cunningham |
@@ -756,7 +751,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Raymond Serra |
 | Co-Producer | Robert R Blume |
-| Producer | John Annunziato, Robert R Blume, Tony Conforti |
+| Producer | John Annunziato, Tony Conforti |
 | associate producer | Raymond Serra |
 | producer (co-producer) | Robert R Blume |
 | producer (in association with) | Billy Gaff |
@@ -771,6 +766,7 @@ No guest appearances recorded.
 | General Manager | Weiler / Miller / Carrellas |
 | Press Associate | Alan Eichler, Maria Somma |
 | Press Representative | Max Eisen |
+| Production Associate | Leon Gast |
 | Production Stage Manager | Alisa Adler |
 | Production Supervisor | Tony Conforti |
 | Stage Manager | Bo Metzler |

@@ -320,6 +320,9 @@ people:
     - role: "Company Manager"
       name: "Sally Campbell"
       person_id: "97899"
+    - role: "Production Supervisor"
+      name: "Neil Mazzella"
+      person_id: "84144"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -982,7 +985,7 @@ No guest appearances recorded.
 | Marketing Consultant | Delphine Lester |
 | Press Representative | David LeShay |
 | Production Stage Manager | Karen L Carpenter |
-| Production Supervisor | Neil A Mazzella |
+| Production Supervisor | Neil A Mazzella, Neil Mazzella |
 | Stage Manager | Russell W Johnson |
 | advertising | Inc. Serino Coyne |
 | casting | Meg Simon |

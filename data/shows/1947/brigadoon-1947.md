@@ -737,6 +737,9 @@ people:
     - role: "Press Representative"
       name: "Mary Ward"
       person_id: "76325"
+    - role: "Production Assistant"
+      name: "Bea Lawrence"
+      person_id: "8715"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1176,6 +1179,7 @@ No guest appearances recorded.
 | General Manager | John Yorke |
 | Musical Assistant to Miss de Mille | Trude Rittman |
 | Press Representative | Mary Ward |
+| Production Assistant | Bea Lawrence |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Jules Racine |
 | assistant stage manager | John Herman |

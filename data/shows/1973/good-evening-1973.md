@@ -133,6 +133,9 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Production Assistant"
+      name: "Jane Tishman"
+      person_id: "52778"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,6 +271,7 @@ No music credits recorded.
 | Associate General Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | Press Representative | David Powers |
+| Production Assistant | Jane Tishman |
 | Production Stage Manager | Alan Coleridge |
 | Stage Manager | Tom Urban |
 | associate general manager | Seymour Herscher |

@@ -135,10 +135,90 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Member of the Prozorov Household"
+      performer: "Nita Angeletti"
+      person_id: "85024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Prozorov Household"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Prozorov Household"
+      performer: "John Michalski"
+      person_id: "58160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Prozorov Household"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Olga, Masha, Dounyasha"
+      performer: "Nita Angeletti"
+      person_id: "85024"
+      covers: null
+      start: null
+      end: null
+    - character: "Irina, Natasha, Anfisa"
+      performer: "Leah Chandler"
+      person_id: "65488"
+      covers: null
+      start: null
+      end: null
+    - character: "Solyony"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Tuzenbach"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Fedotik, Rode"
+      performer: "John Michalski"
+      person_id: "58160"
+      covers: null
+      start: null
+      end: null
+    - character: "Chebutykin, Kulygin, Vershinin"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      covers: null
+      start: null
+      end: null
+    - character: "Ferapont"
+      performer: "Jared Sakren"
+      person_id: "53071"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrey Prozorov"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Gerald Shaw"
+      person_id: "39941"
     - department: "writing"
       role: "Writer"
       name: "Anton Chekhov"
@@ -183,6 +263,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
@@ -190,6 +282,15 @@ people:
     - role: "Producer"
       name: "City Center"
       person_id: "pbp-citycenter"
+    - role: "Producer"
+      name: "City Center Acting Company"
+      person_id: "ibdbp-citycenteractingcompany"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
   crew:
     - role: "stage manager"
       name: "Peter B Mumford"
@@ -242,12 +343,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -299,6 +398,10 @@ No pre-Broadway engagement recorded.
 | Irina | Patti LuPone |
 | Kulygin | David Ogden Stiers |
 | Masha | Mary Joan Negro |
+| Member of the Prozorov Household | Joel Colodner |
+| Member of the Prozorov Household | John Michalski |
+| Member of the Prozorov Household | Nita Angeletti |
+| Member of the Prozorov Household | Richard Ooms |
 | Natalya Ivanovna | Cynthia Herman |
 | Olga | Mary Lou Rosato |
 | Rode | Jared Sakren |
@@ -309,7 +412,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrey Prozorov | Sam Tsoutsouvas | Understudy/Swing |
+| Baron Tuzenbach | Peter Dvorsky | Understudy/Swing |
+| Chebutykin, Kulygin, Vershinin | Richard Ooms | Understudy/Swing |
+| Fedotik, Rode | John Michalski | Understudy/Swing |
+| Ferapont | Jared Sakren | Understudy/Swing |
+| Irina, Natasha, Anfisa | Leah Chandler | Understudy/Swing |
+| Olga, Masha, Dounyasha | Nita Angeletti | Understudy/Swing |
+| Solyony | Joel Colodner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -321,7 +433,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Gerald Shaw |
 
 ## Direction and Choreography
 
@@ -337,8 +451,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas W Schmidt |
@@ -347,7 +464,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | City Center |
+| Producer | City Center, City Center Acting Company, John Houseman, Margot Harley |
 | producer | John Houseman |
 
 ## Stage Crew
@@ -390,16 +507,16 @@ Sisters Olga, Masha and Irina long to leave their provincial military town for M
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-billy-rose-theatre-vault-0000002736): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-3665): opening-night credits, orchestra and understudies.

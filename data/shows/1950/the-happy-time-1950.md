@@ -148,6 +148,14 @@ people:
       role: "Director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Casting Director"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Assistant Casting Director"
+      name: "Shirley Rich"
+      person_id: "99948"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
@@ -162,6 +170,14 @@ people:
       person_id: "3554"
     - department: "design"
       role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -232,6 +248,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Philip Mathias"
       person_id: "89789"
+    - role: "Assistant Stage Manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "Assistant to Mrs. Bernstein"
+      name: "Herbert Andrews"
+      person_id: "46516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -592,6 +614,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Casting Director | Shirley Rich |
+| Casting Director | John Fearnley |
 | Director | Robert Lewis |
 | director | Robert Lewis |
 
@@ -600,7 +624,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | costume designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
@@ -616,8 +642,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
-| Assistant Stage Manager | Philip Mathias |
+| Assistant Stage Manager | Jules Racine, Philip Mathias |
 | Assistant To Aline Bernstein | Herbert Andrews |
+| Assistant to Mrs. Bernstein | Herbert Andrews |
 | Casting | John Fearnley |
 | Company Manager | Rube Bernstein |
 | General Manager | Morris Jacobs |
@@ -694,4 +721,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happy Time](https://en.wikipedia.org/wiki/The_Happy_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-happy-time-1858): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

@@ -423,6 +423,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dolly Trull"
+      performer: "Lavina Nielsen"
+      person_id: "65225"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -560,6 +567,15 @@ people:
     - role: "Press Representative"
       name: "Lorella Val Mery"
       person_id: "68534"
+    - role: "Orchestra Personnel Manager"
+      name: "Al Pearl"
+      person_id: "1653"
+    - role: "Assistant to Miss Bettis"
+      name: "Paul Godkin"
+      person_id: "87643"
+    - role: "Assistant to Mr. Florrell"
+      name: "Patricia Brohan"
+      person_id: "86936"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -678,6 +694,7 @@ No pre-Broadway engagement recorded.
 | Dancer; Policeman; Strip | Lucas Hoving |
 | Dancer; The Other Eye; The Pursued | Thomas Gomez |
 | Dancer; Trixy Turner | Malka Farber |
+| Dolly Trull | Lavina Nielsen |
 | Dolly Trull | Lavina Nielson |
 | Fingersmith; Member of Mac's Gang | Stanley Carlson |
 | Hamilton Peachum | Zero Mostel |
@@ -766,9 +783,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Bettis | Paul Godkin |
+| Assistant to Mr. Florrell | Patricia Brohan |
 | General Manager | Leo Rose |
 | General Stage Manager | Frank Coletti |
-| Orchestra Personnel Manager | Albert Pearl |
+| Orchestra Personnel Manager | Al Pearl, Albert Pearl |
 | Press Representative | Lorella Val Mery |
 | Stage Manager | Charles O. Carey, Kevin Smith |
 | Technical Supervisor | Peggy Clark |

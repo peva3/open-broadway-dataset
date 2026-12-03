@@ -176,6 +176,9 @@ people:
     - role: "Press Representative"
       name: "Abner D Klipstein"
       person_id: "598"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
 | Company Manager | Abe Cohen |
 | General Manager | Herman Bernstein |
 | Press Representative | Abner D Klipstein, Leo Freedman |

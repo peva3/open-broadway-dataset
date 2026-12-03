@@ -735,18 +735,15 @@ people:
     - role: "Advertising"
       name: "Matthew Serino &amp; Associates"
       person_id: "pbp-matthewserinoampassociates"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Drew Murphy"
       person_id: "25829"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "Advertising"
-      name: "Matthew Serino & Associates"
-      person_id: "ibdbp-matthewserinoassociates"
+    - role: "Special Assistant to Mr. Straiges"
+      name: "Kate Edmunds"
+      person_id: "62025"
+    - role: "Special Assistant to Mr. Calderon"
+      name: "Marilyn Lowey"
+      person_id: "73853"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1081,13 +1078,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
+| Advertising | Matthew Serino &amp; Associates |
 | Company Manager | Drew Murphy |
 | Dance Captain | Miguel Godreau |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Donald Christy |
+| Special Assistant to Mr. Calderon | Marilyn Lowey |
+| Special Assistant to Mr. Straiges | Kate Edmunds |
 | Stage Manager | Jeanna Belkin, Pat Trott |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Drew Murphy |

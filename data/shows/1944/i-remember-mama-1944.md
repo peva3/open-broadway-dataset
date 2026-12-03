@@ -224,6 +224,10 @@ people:
       role: "Writer"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "direction"
+      role: "Director"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -244,6 +248,14 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
@@ -303,6 +315,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to George Jenkins"
+      name: "Chase Adams"
+      person_id: "17427"
+    - role: "Assistant to Lucinda Ballard"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,14 +459,18 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
 | costume designer | Lucinda Ballard |
 | lighting designer | George Jenkins |
@@ -466,6 +488,8 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Herbert Kenwith |
+| Assistant to George Jenkins | Chase Adams |
+| Assistant to Lucinda Ballard | Anna Hill Johnstone |
 | Associate Press Representative | Mary Ward |
 | Company Manager | Maurice Winters |
 | General Manager | Morris Jacobs |
@@ -526,3 +550,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Remember Mama (play)](https://en.wikipedia.org/wiki/I_Remember_Mama_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-remember-mama-1586): opening-night credits, orchestra and understudies.

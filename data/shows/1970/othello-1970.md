@@ -350,6 +350,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Senator"
+      performer: "Tom Tarpey"
+      person_id: "105633"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -363,6 +369,10 @@ people:
       person_id: "19513"
     - department: "music"
       role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "music"
+      role: "Incidental music by"
       name: "Conrad Susa"
       person_id: "19513"
     - department: "writing"
@@ -409,6 +419,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -425,6 +447,9 @@ people:
     - role: "Executive Producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
     - role: "general manager"
       name: "Berenice Weiler"
@@ -598,6 +623,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lodovico | Paul Corum | Understudy/Swing |
 | Messenger | Ron Lohse | Understudy/Swing |
 | Roderigo | Josef Warik | Understudy/Swing |
+| Senator | Tom Tarpey | Understudy/Swing |
 | Soldier | Tim Riley | Understudy/Swing |
 | Soldier | Garland Wright | Understudy/Swing |
 
@@ -614,6 +640,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Conrad Susa |
+| Incidental music by | Conrad Susa |
 | Musical Director | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
@@ -630,8 +657,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Jane Greenwood |
 | lighting designer | John Gleason |
 | scenic designer | Karl Eigsti |
@@ -642,6 +672,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Joseph Verner Reed |
 | Managing Producer | Berenice Weiler |
+| Producer | The American National Theatre and Academy |
 | executive producer | Joseph Verner Reed |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -711,3 +742,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Othello](https://en.wikipedia.org/wiki/Othello) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/othello-anta-playhouse-vault-0000005268): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/othello-3085): opening-night credits, orchestra and understudies.

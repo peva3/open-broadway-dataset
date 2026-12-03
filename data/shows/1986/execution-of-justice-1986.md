@@ -528,6 +528,9 @@ people:
     - role: "Stage Manager"
       name: "Fredric Hanson"
       person_id: "37121"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -812,7 +815,7 @@ No music credits recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Fred Hanson, Fredric Hanson |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | The Golden Group |
 | assistant stage manager | Elise Warner |
 | casting | Johnson Liff Associates |

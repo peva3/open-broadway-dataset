@@ -255,15 +255,15 @@ people:
     - role: "Company Manager"
       name: "Thomas P Santopietro"
       person_id: "104692"
+    - role: "Technical Supervisor"
+      name: "Harris Production Services"
+      person_id: "43656"
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
     - role: "General Press Representative"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
     - role: "Casting Consultant"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
@@ -672,7 +672,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Casting Consultant | Hughes / Moss Casting |
 | Company Manager | Thomas P Santopietro, Tom Santopietro |
 | General Manager | Joseph Harris |
@@ -680,6 +680,7 @@ No music credits recorded.
 | Production Stage Manager | Sally Jacobs |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Dan Hild |
+| Technical Supervisor | Harris Production Services |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |

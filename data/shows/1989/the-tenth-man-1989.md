@@ -291,6 +291,18 @@ people:
       role: "Sound Designer"
       name: "Daniel Schreier"
       person_id: "21057"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Deborah Constantine"
+      person_id: "ibdbp-deborahconstantine"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Linda K. Burns"
+      person_id: "ibdbp-lindakburns"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -341,6 +353,9 @@ people:
     - role: "LCT General Press Agent"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
     - role: "Press Representative"
       name: "Bruce Campbell"
       person_id: "pbp-brucecampbell"
@@ -552,6 +567,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | David Charles |
+| Assistant Lighting Design by | Deborah Constantine |
+| Assistant to the Set Designer | Linda K. Burns |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Dennis Parichy |
@@ -577,6 +595,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
 | Assistant Stage Manager | David Pittu |
 | Company Manager | Lynn Landis |
 | LCT General Manager | Steven C Callahan |

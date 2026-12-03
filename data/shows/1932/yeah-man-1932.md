@@ -377,10 +377,62 @@ people:
       role: "Orchestration"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "music"
+      role: "Composer"
+      name: "Al Wilson"
+      person_id: "1712"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Weinberg"
+      person_id: "pbp-charlesweinberg"
+    - department: "music"
+      role: "Composer"
+      name: "Ken Macomber"
+      person_id: "63189"
+    - department: "music"
+      role: "Composer"
+      name: "Porter Grainger"
+      person_id: "90347"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Wilson"
+      person_id: "1712"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Weinberg"
+      person_id: "pbp-charlesweinberg"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ken Macomber"
+      person_id: "63189"
+    - department: "music"
+      role: "Lyricist"
+      name: "Porter Grainger"
+      person_id: "90347"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Billy Butler"
+      person_id: "11475"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charles L Cooke"
+      person_id: "16590"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Lorenzo Caldwell"
+      person_id: "ibdbp-lorenzocaldwell"
     - department: "writing"
       role: "bookwriter"
       name: "Leigh Whipper"
       person_id: "65813"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leigh Whipper"
+      person_id: "65813"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Billy Mills"
+      person_id: "11582"
     - department: "direction"
       role: "choreographer"
       name: "Marcus Slayter"
@@ -391,6 +443,10 @@ people:
       person_id: "108969"
     - department: "direction"
       role: "Choreography"
+      name: "Marcus Slayter"
+      person_id: "72235"
+    - department: "direction"
+      role: "Choreographer"
       name: "Marcus Slayter"
       person_id: "72235"
     - department: "design"
@@ -407,6 +463,14 @@ people:
       person_id: "37108"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fredericks Studios"
+      person_id: "37108"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -569,8 +633,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Al Wilson, Charles Weinberg, Ken Macomber, Porter Grainger |
+| Lyricist | Al Wilson, Charles Weinberg, Ken Macomber, Porter Grainger |
 | Musical Director | Billy Butler |
 | Orchestration | Billy Butler, Charles L Cooke, Lorenzo Calduel |
+| Orchestrator | Billy Butler, Charles L Cooke, Lorenzo Caldwell |
 | composer | Al Wilson |
 | musical director | Billy Butler |
 | orchestrator | Charles L Cooke |
@@ -579,6 +646,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marcus Slayter |
 | Choreography | Marcus Slayter |
 | Director | Walter Campbell |
 | choreographer | Marcus Slayter |
@@ -588,7 +656,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | Scenic Design | Fredericks Studios |
+| Scenic Designer | Fredericks Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Fredericks Studios |
 
@@ -648,3 +718,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yeah-man-11597): opening-night credits, orchestra and understudies.

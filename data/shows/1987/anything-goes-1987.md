@@ -886,6 +886,22 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ann Sheffield"
+      person_id: "5418"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -957,18 +973,15 @@ people:
     - role: "Assistant Dance Captain"
       name: "Rob Ashford"
       person_id: "93578"
-    - role: "Press"
-      name: "John W. Redsecker"
-      person_id: "ibdbp-johnwredsecker"
-    - role: "Press"
-      name: "Roger Rosenberg"
-      person_id: "95458"
-    - role: "Press"
-      name: "Santo Russo"
-      person_id: "98592"
-    - role: "Press"
-      name: "Andrew Stein"
-      person_id: "4802"
+    - role: "Assistant Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Assistant to Mr. Smuin"
+      name: "Alice Ann Oakes"
+      person_id: "3128"
+    - role: "Dance Captain"
+      name: "Alice Ann Oakes"
+      person_id: "3128"
   orchestra:
     - instrument: "Musician"
       performer: "Jane Labanz"
@@ -989,6 +1002,66 @@ people:
     - instrument: "Musician"
       performer: "Jack Dabdoub"
       person_id: "50175"
+      chair: null
+    - instrument: "Musician"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Musician"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Musician"
+      performer: "Raymound Beckenstein"
+      person_id: "ibdbp-raymoundbeckenstein"
+      chair: null
+    - instrument: "Musician"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Musician"
+      performer: "William Butler"
+      person_id: "110319"
+      chair: null
+    - instrument: "Musician"
+      performer: "Burt Collins"
+      person_id: "ibdbp-burtcollins"
+      chair: null
+    - instrument: "Musician"
+      performer: "Garfield Fobbs"
+      person_id: "37603"
+      chair: null
+    - instrument: "Musician"
+      performer: "Laurie A. Frink"
+      person_id: "ibdbp-laurieafrink"
+      chair: null
+    - instrument: "Musician"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Musician"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "Musician"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+    - instrument: "Musician"
+      performer: "John W. Redsecker"
+      person_id: "ibdbp-johnwredsecker"
+      chair: null
+    - instrument: "Musician"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Musician"
+      performer: "Santo Russo"
+      person_id: "98592"
+      chair: null
+    - instrument: "Musician"
+      performer: "Andrew Stein"
+      person_id: "4802"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2125,8 +2198,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ann Sheffield |
+| Assistant Scenic Design by | Ann Sheffield |
 | Assistant Sound Design | Dan Moses Schreier |
+| Assistant Sound Design by | Dan Moses Schreier |
+| Assistant to Lighting Designer | Vivien Leone |
 | Associate Lighting Design | Michael Lincoln |
+| Associate Lighting Design by | Michael Lincoln |
 | Costume Design | Tony Walton |
 | Costume Designer | Tony Walton |
 | Hair Design | David H Lawrence |
@@ -2157,15 +2234,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant Company Manager | Edward Nelson |
 | Assistant Dance Captain | Rob Ashford |
+| Assistant to Mr. Smuin | Alice Ann Oakes |
 | Associate Press Representative | William Schelble |
-| Dance Captain | Alice Anne Oakes |
+| Dance Captain | Alice Ann Oakes, Alice Anne Oakes |
 | LCT Company Manager | Lynn Landis |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Music Contractor | Seymour Red Press |
-| Press | Andrew Stein, John W. Redsecker, Roger Rosenberg, Santo Russo |
 | Production Stage Manager | George Darveris |
 | Stage Manager | Chet Leaming, Leslie Loeb |
 | advertising | Russek Advertising |
@@ -2181,7 +2259,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musician | Jack Dabdoub, Jane Labanz, Ken Shepski, Kim Darwin, Michaela Hughes |
+| Musician | Andrew Stein, Bruce Bonvissuto, Burt Collins, Dennis Anderson, Eric Kivnick, Garfield Fobbs, Jack Dabdoub, Jane Labanz, John W. Redsecker, Kamau Adilifu, Ken Shepski, Kim Darwin, Laurie A. Frink, Michaela Hughes, Raymound Beckenstein, Roger Rosenberg, Ronald Raffio, Santo Russo, Seymour Red Press, William Butler |
 
 ## Other Credits
 

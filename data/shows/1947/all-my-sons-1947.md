@@ -134,6 +134,10 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "lighting designer"
       name: "Mordecai Gorelik"
@@ -152,6 +156,18 @@ people:
       person_id: "81777"
     - department: "design"
       role: "Costume Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -371,6 +387,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director | Elia Kazan |
 
@@ -379,8 +396,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Mordecai Gorelik |
+| Lighting Designer | Mordecai Gorelik |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | costume designer | Paul Morrison |
 | lighting designer | Mordecai Gorelik |
 
@@ -461,5 +481,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All My Sons](https://en.wikipedia.org/wiki/All_My_Sons) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-my-sons-coronet-theatre-vault-0000004782): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-my-sons-1511): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -357,9 +357,6 @@ people:
     - role: "General Press Representative"
       name: "Mark Goldstaub"
       person_id: "74639"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,7 +552,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | P'nenah Goldstein |
 | Casting | Terry Fay |
 | Company Manager | Michael Lonergan |

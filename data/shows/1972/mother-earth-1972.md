@@ -186,10 +186,6 @@ people:
       role: "Lyricist"
       name: "Ron Thronson"
       person_id: "95699"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Alf Clausen"
-      person_id: "2827"
     - department: "writing"
       role: "Book Writer"
       name: "Ron Thronson"
@@ -422,7 +418,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Toni Shearer |
 | Lyricist | Ron Thronson |
-| Music orchestrated by | Alf Clausen |
 | Musical Director | Larry White |
 | Musical Supervisor | Larry White |
 | Orchestrator | Alf Clausen |

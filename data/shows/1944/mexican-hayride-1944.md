@@ -1072,6 +1072,21 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Mr. Todd"
+      name: "Harry Bloomfield"
+      person_id: "43772"
+    - role: "Assistant to Mr. Haakon"
+      name: "Margaret Sande"
+      person_id: "72639"
+    - role: "Assistant to Mr. Short"
+      name: "William Strahlman"
+      person_id: "111546"
+    - role: "Assistant to Mr. Jenkins"
+      name: "Chase Adams"
+      person_id: "17427"
+    - role: "Assistant to Mr. Jenkins"
+      name: "Peggy Clark"
+      person_id: "88510"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1376,6 +1391,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Margaret Sande |
+| Assistant to Mr. Haakon | Margaret Sande |
+| Assistant to Mr. Jenkins | Chase Adams, Peggy Clark |
+| Assistant to Mr. Short | William Strahlman |
+| Assistant to Mr. Todd | Harry Bloomfield |
 | Company Manager | William G Norton |
 | General Press Representative | Bill Doll |
 | General Stage Manager | Sammy Lambert |

@@ -248,9 +248,6 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-    - role: "Associate Producer"
-      name: "Armina Marshall"
-      person_id: "6666"
   crew:
     - role: "stage manager"
       name: "Buford Armitage"
@@ -444,7 +441,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Armina Marshall |
 | Producer | The Theatre Guild |
 | associate producer | Armina Marshall |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

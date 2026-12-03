@@ -289,21 +289,9 @@ people:
       name: "Anthony Newley"
       person_id: "6222"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Ian Fraser"
-      person_id: "47915"
-    - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Lindup"
       person_id: "ibdbp-davidlindup"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Burt Rhodes"
-      person_id: "13559"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Gordon Langford"
-      person_id: "pbp-gordonlangford"
     - department: "writing"
       role: "Book Writer"
       name: "Leslie Bricusse"
@@ -425,6 +413,9 @@ people:
     - role: "Stage Manager"
       name: "May Muth"
       person_id: "77741"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
@@ -662,10 +653,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Anthony Newley, Leslie Bricusse |
 | Lyricist | Anthony Newley, Leslie Bricusse |
-| Music orchestrated by | Burt Rhodes, David Lindup, Gordon Langford, Ian Fraser |
 | Musical Director | Milton Rosenstock |
 | Musical Supervisor | Ian Fraser |
-| Orchestrator | Burt Rhodes, Dave Lindup, Gordon Langford, Ian Fraser |
+| Orchestrator | Burt Rhodes, Dave Lindup, David Lindup, Gordon Langford, Ian Fraser |
 | lyricist | Anthony Newley |
 | musical director | Milton Rosenstock |
 | musical supervisor | Ian Fraser |
@@ -710,7 +700,7 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel |
 | General Stage Manager | Ben Strobach |
 | Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Strobach, May Muth |
 | advertising | Fred Golden |
 | company manager | Vince McKnight |

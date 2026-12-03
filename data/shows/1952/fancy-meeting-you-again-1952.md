@@ -211,6 +211,9 @@ people:
     - role: "Associate Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Production Associate"
+      name: "Ann Noyes"
+      person_id: "5377"
     - role: "Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -364,6 +367,7 @@ No music credits recorded.
 | Associate Press Representative | Irvin Dorfman |
 | General Manager | Paul Groll |
 | Press Representative | Nat Dorfman, Nat N Dorfman |
+| Production Associate | Ann Noyes |
 | Stage Manager | Joseph Olney |
 | assistant stage manager | Donald Keyes |
 | associate press representative | Irvin Dorfman |

@@ -381,6 +381,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Richard Hepburn"
       person_id: "92813"
+    - role: "Assistant to Miss Lutyens"
+      name: "Evelyn Erb"
+      person_id: "32864"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -631,6 +634,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Allen Collins, Richard Hepburn |
+| Assistant to Miss Lutyens | Evelyn Erb |
 | Company Manager | Irving Cooper |
 | Production Supervisor | Lawrence Langner, Theresa Helburn |
 | Stage Manager | Karl Nielsen |

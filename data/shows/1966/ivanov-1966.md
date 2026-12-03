@@ -376,6 +376,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Anna Minot"
       person_id: "5648"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "Press Representative"
       name: "Robert W Larkin"
       person_id: "94944"
@@ -568,6 +571,7 @@ No music credits recorded.
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
 | Press Representative | Robert Larkin, Robert W Larkin |
+| Production Associate | Hildy Parks |
 | Production Manager | Jean Barrere |
 | Production Stage Manager | Harry Young |
 | advertising | Ingram Ash |

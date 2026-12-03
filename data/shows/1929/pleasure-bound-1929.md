@@ -718,8 +718,8 @@ people:
       person_id: "30584"
     - department: "music"
       role: "Orchestrator"
-      name: "Archey Bleyer"
-      person_id: "6448"
+      name: "Archie Bleyer"
+      person_id: "ibdbp-archiebleyer"
     - department: "writing"
       role: "bookwriter"
       name: "Harold Atteridge"
@@ -988,7 +988,7 @@ No guest appearances recorded.
 | Lyricist | Harold Atteridge, Max Leif, Nathaniel Lief |
 | Musical Director | Harold Stern |
 | Orchestration | Archey Bleyer, Emil Gerstenberger |
-| Orchestrator | Archey Bleyer, Emil Gerstenberger |
+| Orchestrator | Archie Bleyer, Emil Gerstenberger |
 | composer | Muriel Pollock |
 | composer (additional music) | Maurice Rubens |
 | lyricist | Nathaniel Lief |

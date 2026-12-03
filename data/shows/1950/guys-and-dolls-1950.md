@@ -472,6 +472,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miss Adelaide"
+      performer: "Sheila Arnold"
+      person_id: "99613"
+      covers: null
+      start: null
+      end: null
     - character: "Sky Masterson"
       performer: "Edward Chappel"
       person_id: "27759"
@@ -491,8 +497,8 @@ people:
       start: null
       end: null
     - character: "Sarah Brown"
-      performer: "Maureen McNally"
-      person_id: "77075"
+      performer: "Maureen McNalley"
+      person_id: "ibdbp-maureenmcnalley"
       covers: null
       start: null
       end: null
@@ -660,9 +666,6 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "press representative"
       name: "Harvey B Sabinson"
@@ -1222,9 +1225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lt. Brannigan | Hal Saunders | Understudy/Swing |
 | Miss Adelaide | Beverly Lawrence | Understudy/Swing |
 | Miss Adelaide | Gretchen Wyler | Understudy/Swing |
+| Miss Adelaide | Sheila Arnold | Understudy/Swing |
 | Nathan Detroit | Sammy Schwartz | Understudy/Swing |
 | Sarah Brown | Christine Matsios | Understudy/Swing |
-| Sarah Brown | Maureen McNally | Understudy/Swing |
+| Sarah Brown | Maureen McNalley | Understudy/Swing |
 | Sarah Brown | Toni Reynolds | Understudy/Swing |
 | Sky Masterson | Tom Rieder | Understudy/Swing |
 | Sky Masterson | Edward Chappel | Understudy/Swing |
@@ -1321,7 +1325,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Ira Bernstein |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | assistant to the producer | Ira Bernstein |
 | producer | Feuer  Martin |
 

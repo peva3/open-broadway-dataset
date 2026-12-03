@@ -223,6 +223,9 @@ people:
     - role: "Stage Manager"
       name: "Amby Costello"
       person_id: "4240"
+    - role: "Assistant to Mr. Wiman"
+      name: "Lina Abarbanell"
+      person_id: "67695"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,6 +446,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Noble |
+| Assistant to Mr. Wiman | Lina Abarbanell |
 | Business Manager | Forrest C Haring, JH Del Bondio, John H. Del Bondio |
 | Press Representative | Tom Weatherly |
 | Production Supervisor | Forrest C Haring |

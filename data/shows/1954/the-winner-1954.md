@@ -200,6 +200,9 @@ people:
     - role: "Associate Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,6 +349,7 @@ No music credits recorded.
 | Company Manager | George Oshrin |
 | General Manager | Victor Samrock |
 | Press Representative | William Fields |
+| Production Assistant | Malcolm Wells |
 | Stage Manager | David Clive |
 | assistant stage manager | Phillip Pruneau |
 | associate press representative | John L Toohey |

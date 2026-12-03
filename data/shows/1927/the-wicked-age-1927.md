@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bert Astor"
+      performer: "Arthur Boran"
+      person_id: "ibdbp-arthurboran"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -280,6 +287,10 @@ people:
       role: "Writer"
       name: "Anton Scibilia"
       person_id: "6331"
+    - department: "writing"
+      role: "Writer"
+      name: "Mae West"
+      person_id: "71596"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Elsner"
@@ -389,6 +400,7 @@ No pre-Broadway engagement recorded.
 | Annie Lawrence | Billy LeSuer |
 | Aunt Elizabeth | Emily Francis |
 | Bert Astor | Arthur Borani |
+| Bert Astor | Arthur Boran |
 | Bob Miles | David Newell |
 | Bob Miles | "ii" David Newell |
 | Chauffeur | Pete Stegreto |

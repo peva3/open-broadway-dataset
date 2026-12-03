@@ -465,6 +465,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Stokely Gray"
+      person_id: "ibdbp-stokelygray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Charlie"
       performer: "Chad Block"
@@ -486,7 +493,7 @@ people:
       end: null
     - character: "Dick Hicks"
       performer: "Stokely Gray"
-      person_id: "pbp-stokelygray"
+      person_id: "ibdbp-stokelygray"
       covers: null
       start: null
       end: null
@@ -550,7 +557,7 @@ people:
       name: "Milton Rosenstock"
       person_id: "80129"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "James Mundy"
       person_id: "pbp-jamesmundy"
     - department: "music"
@@ -587,6 +594,14 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
@@ -836,6 +851,7 @@ No pre-Broadway engagement recorded.
 | Singer | Ralph Wayne |
 | Singer | Roger Franklin |
 | Singer | Bernice Massi |
+| Singer | Stokely Gray |
 | Stark Clayton | Malcolm Lee Beggs |
 | Tyrolean Couple | Cathryn Damon |
 | Tyrolean Couple | Helen Silver |
@@ -877,9 +893,9 @@ No guest appearances recorded.
 | Incidental Music | Jack Pfeiffer |
 | Incidental music by | Jack Pfeiffer |
 | Lyricist | John Latouche |
-| Music orchestrated by | James Mundy |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | James Mundy |
+| Orchestrator | James Mundy |
 | Vocal Arrangements | Milton Rosenstock |
 | Vocal arrangements by | Milton Rosenstock |
 | lyricist | John La Touche |
@@ -897,7 +913,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management

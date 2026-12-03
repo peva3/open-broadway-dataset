@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry Brock"
+      performer: "Edward Asner"
+      person_id: "ibdbp-edwardasner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Billie Dawn"
       performer: "Charlotte Booker"
@@ -202,6 +209,10 @@ people:
       role: "Fight Choreographer"
       name: "Terry Hinns"
       person_id: "pbp-terryhinns"
+    - department: "direction"
+      role: "Director"
+      name: "Josephine R. Abady"
+      person_id: "ibdbp-josephinerabady"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -242,6 +253,26 @@ people:
       role: "Hair Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Potts"
+      person_id: "22152"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lia Vollack"
+      person_id: "67100"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -270,6 +301,12 @@ people:
     - role: "Associate Producer"
       name: "Martha Wilson"
       person_id: "75185"
+    - role: "Producer"
+      name: "Columbia Artists Management"
+      person_id: "ibdbp-columbiaartistsmanagement"
+    - role: "Producer"
+      name: "The Cleveland Play House"
+      person_id: "ibdbp-theclevelandplayhouse"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -325,6 +362,9 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
+    - role: "Production Stage Manager"
+      name: "Don Walters"
+      person_id: "24135"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -547,6 +587,7 @@ No pre-Broadway engagement recorded.
 | Eddie Brock | Joel Bernstein |
 | Harry Brock | Ed Asner |
 | Harry Brock | Robert Murch |
+| Harry Brock | Edward Asner |
 | Helen | Heather Ehlers |
 | Mrs. Hedges | Pamela Pascoe |
 | Mrs. Hedges | Peggy Cosgrave |
@@ -583,7 +624,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Josephine Abady |
+| Director | Josephine Abady, Josephine R. Abady |
 | Fight Choreographer | Terry Hinns |
 | director | Josephine Abady |
 
@@ -592,10 +633,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Scenic Design | David Potts |
+| Scenic Designer | David Potts |
 | Sound Design | Lia Vollack |
+| Sound Designer | Lia Vollack |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | "ii" Jeff Davis |
@@ -608,7 +654,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Martha Wilson |
 | Original Producer | Cleveland Play House |
-| Producer | A Joseph Tandet, Cleveland Play House, Jay H Fuchs, The Columbia Concerts Corporation |
+| Producer | A Joseph Tandet, Cleveland Play House, Columbia Artists Management, Jay H Fuchs, The Cleveland Play House, The Columbia Concerts Corporation |
 | associate producer | Martha Wilson |
 | producer | A Joseph Tandet |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -622,7 +668,7 @@ No music credits recorded.
 | Company Manager | Douglas C Baker |
 | General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
-| Production Stage Manager | Donald Walters |
+| Production Stage Manager | Don Walters, Donald Walters |
 | Production Supervisor | John Tillinger |
 | Stage Manager | Peggy Peterson |
 | Technical Supervisor | Theatrical Services, Inc. |
@@ -692,5 +738,6 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/born-yesterday-4529): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

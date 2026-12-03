@@ -256,9 +256,6 @@ people:
     - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
-    - role: "Casting"
-      name: "Pulvino & Howard, Ltd."
-      person_id: "ibdbp-pulvinohowardltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,7 +576,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
+| Casting | Pulvino &amp; Howard, Ltd. |
 | Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |

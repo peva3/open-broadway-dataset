@@ -219,7 +219,7 @@ people:
       name: "Jules Fisher"
       person_id: "60857"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Robert Davis"
       person_id: "93964"
   producers:
@@ -492,7 +492,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Robert Davis |
+| Assistant Lighting Design by | Robert Davis |
 | Hair Design | Phyllis Della |
 | Hair Designer | Phyllis Della |
 | Lighting Design | Jules Fisher |

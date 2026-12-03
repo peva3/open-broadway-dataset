@@ -223,9 +223,13 @@ people:
       name: "Clarke Dunham"
       person_id: "18736"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "B Ursula Belden"
       person_id: "7976"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Donna Tomas"
+      person_id: "24486"
   producers:
     - role: "producer"
       name: "Adela Holzer"
@@ -423,7 +427,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Donna Tomas |
-| Assistant Scenic Design | B Ursula Belden, Ursula Belden |
+| Assistant Costume Design by | Donna Tomas |
+| Assistant Scenic Design | Ursula Belden |
+| Assistant Scenic Design by | B Ursula Belden |
 | Costume Design | Lawrence S King, Michael Yeargan |
 | Costume Designer | Lawrence S King, Michael H Yeargan |
 | Lighting Design | Clarke Dunham |

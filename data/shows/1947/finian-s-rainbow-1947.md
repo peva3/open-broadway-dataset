@@ -689,6 +689,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sharon McLonergan"
+      performer: "Connie Baxter"
+      person_id: "19434"
+      covers: null
+      start: null
+      end: null
     - character: "1st Geologist"
       performer: "George Charles"
       person_id: "38511"
@@ -818,6 +824,10 @@ people:
       role: "Vocal arrangements by"
       name: "Lyn Murray"
       person_id: "70363"
+    - department: "music"
+      role: "Assistant Vocal arrangements by"
+      name: "Ray Charles"
+      person_id: "91480"
     - department: "writing"
       role: "adaptation"
       name: "\"US\" Charlotte Moore"
@@ -969,6 +979,9 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Music Contractor"
+      name: "Philip Palmer"
+      person_id: "89810"
     - role: "Press Representative"
       name: "Theodore Goldsmith"
       person_id: "104138"
@@ -1495,6 +1508,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Robust | Brayton Lewis | Understudy/Swing |
 | Og | Philip Truex | Understudy/Swing |
 | Og, 1st Geologist | Charles J. Davis | Understudy/Swing |
+| Sharon McLonergan | Connie Baxter | Understudy/Swing |
 | Sharon McLonergan | Kitty Kallen | Understudy/Swing |
 | Sheriff | Royal Dano | Understudy/Swing |
 | Susan Mahoney | Eleanore Gregory | Understudy/Swing |
@@ -1552,6 +1566,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Vocal Arrangements | Ray Charles |
+| Assistant Vocal arrangements by | Ray Charles |
 | Associate Conductor | Joseph Benavente |
 | Composer | Burton Lane |
 | Conductor | Max Meth, Milton Rosenstock |
@@ -1609,6 +1624,7 @@ No guest appearances recorded.
 | Dance Captain | Frank Neal |
 | General Manager | Charles Harris |
 | General Press Representative | Samuel J Friedman |
+| Music Contractor | Philip Palmer |
 | Press Assistant | Harvey B Sabinson, Harvey Sabinson |
 | Press Representative | Ted Goldsmith, Theodore Goldsmith |
 | Production Stage Manager | James Gelb, James S Gelb |

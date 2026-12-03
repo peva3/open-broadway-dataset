@@ -287,6 +287,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ann Nunnally"
+      person_id: "ibdbp-annnunnally"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -319,7 +325,7 @@ people:
       name: "Rick Besoyan"
       person_id: "93312"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Arnold Goland"
       person_id: "6709"
     - department: "writing"
@@ -362,6 +368,14 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "design"
       role: "Lighting Designer"
       name: "Paul Morrison"
@@ -535,6 +549,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Merry May Glockenspiel | Joleen Fodor | Understudy/Swing |
 | Swing | Edward Royce | Understudy/Swing |
 | Swing | Anne Nunnally | Understudy/Swing |
+| Understudy/Swing | Ann Nunnally | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -552,8 +567,8 @@ No guest appearances recorded.
 | Lyricist | Rick Besoyan |
 | Music Arrangements | Arnold Goland |
 | Music Orchestrations | Arnold Goland |
-| Music orchestrated by | Arnold Goland |
 | Musical Director | Shepard Coleman |
+| Orchestrator | Arnold Goland |
 | musical director | Shepard Coleman |
 | orchestrator | Arnold Goland |
 
@@ -571,9 +586,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Paul Morrison |
 | Lighting Designer | Paul Morrison |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management

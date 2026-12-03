@@ -402,6 +402,10 @@ people:
       role: "Hair and Wig Designer"
       name: "Bobby H Grayson"
       person_id: "12285"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -479,12 +483,12 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Assistant to Craig Lucas"
+      name: "Ben Pesner"
+      person_id: "9269"
     - role: "Press Consultant"
       name: "Gary Murphy"
       person_id: "37750"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
     - role: "Press Representative"
       name: "Adrian Bryan Brown"
       person_id: "1156"
@@ -1043,6 +1047,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Walker Hicklin |
 | Costume Designer | Walker Hicklin |
 | Hair Design | Bobby H Grayson |
@@ -1078,7 +1083,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
+| Assistant to Craig Lucas | Ben Pesner |
 | Casting Consultant | LaPadura- Hart |
 | Company Manager | Douglas C Baker |
 | General Manager | David, Strong, Warner, Inc. |

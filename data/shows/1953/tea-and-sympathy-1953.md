@@ -217,6 +217,9 @@ people:
     - role: "Associate Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Production Assistant"
+      name: "Malcolm Wells"
+      person_id: "71793"
     - role: "For his assistance in casting, Mr. Kazan gratefully acknowledges the assistance of"
       name: "Karl Malden"
       person_id: "90527"
@@ -449,6 +452,7 @@ No music credits recorded.
 | Casting | Karl Malden |
 | For his assistance in casting, Mr. Kazan gratefully acknowledges the assistance of | Karl Malden |
 | Press Representative | William Fields |
+| Production Assistant | Malcolm Wells |
 | Production Stage Manager | Seymour Milbert |
 | assistant stage manager | Yale Wexler |
 | associate press representative | Walter Alford |

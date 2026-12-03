@@ -621,10 +621,6 @@ people:
       role: "Vocal arrangements by"
       name: "Herbert Greene"
       person_id: "46612"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Philip J Lang"
-      person_id: "89751"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
@@ -731,6 +727,15 @@ people:
     - role: "Company Manager"
       name: "David Lawlor"
       person_id: "21963"
+    - role: "Assistant to Mr. DaCosta"
+      name: "Robert Merriman"
+      person_id: "94536"
+    - role: "Assistant to Mr. Beaumont"
+      name: "Merritt Thompson"
+      person_id: "78300"
+    - role: "Assistant to Mr. Beaton"
+      name: "Richard Randolph"
+      person_id: "93071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -960,7 +965,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Harold Arlen |
 | Lyricist | Johnny Mercer |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Jerry Arlen |
 | Orchestrator | Philip J Lang |
 | Vocal Arrangements | Herbert Greene |
@@ -997,6 +1001,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Lanier Davis, Louis Kosman, Merritt Thompson |
+| Assistant to Mr. Beaton | Richard Randolph |
+| Assistant to Mr. Beaumont | Merritt Thompson |
+| Assistant to Mr. DaCosta | Robert Merriman |
 | Company Manager | Arthur Klein, David Lawlor |
 | General Manager | Ben F Stein |
 | General Press Representative | Arthur Cantor |

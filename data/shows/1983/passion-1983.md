@@ -343,9 +343,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Scott Green"
+      person_id: "98982"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,11 +536,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Mary Colquhoun |
 | Company Manager | David Hedges |
 | General Manager | Brent Peek Productions |
 | General Press Representative | Hunt / Pucci Associates |
+| Production Associate | Scott Green |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Jody Boese |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

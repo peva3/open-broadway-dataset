@@ -140,6 +140,10 @@ people:
       role: "Special music arrangements"
       name: "Rudolph Bennett"
       person_id: "96786"
+    - department: "music"
+      role: "Special music arrangements by"
+      name: "Rudolph Bennett"
+      person_id: "96786"
     - department: "writing"
       role: "playwright"
       name: "Paul Zindel"
@@ -282,6 +286,15 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Loquasto"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - role: "Assistant to Miss Robbins"
+      name: "Karen Roston"
+      person_id: "61830"
+    - role: "Assistant to Mr. Skelton"
+      name: "Mark Kruger"
+      person_id: "74691"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,6 +412,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Special music arrangements | Rudolph Bennett |
+| Special music arrangements by | Rudolph Bennett |
 
 ## Direction and Choreography
 
@@ -441,6 +455,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bill McIntyre |
+| Assistant to Miss Robbins | Karen Roston |
+| Assistant to Mr. Loquasto | Leigh Rand |
+| Assistant to Mr. Skelton | Mark Kruger |
 | General Manager | Ralph Roseman |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
 | Press Representative | Sandra Manley |

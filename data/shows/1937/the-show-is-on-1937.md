@@ -695,7 +695,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fan Dancer Burlesque"
+    - character: "Fan Dancer (Burlesque)"
       performer: "Mary Phillips"
       person_id: "76180"
       billing: null
@@ -960,7 +960,7 @@ No pre-Broadway engagement recorded.
 | Fan Dancer | Mary Philips |
 | Fan Dancer | Peggy Thomas |
 | Fan Dancer | Sherry Stuart |
-| Fan Dancer Burlesque | Mary Phillips |
+| Fan Dancer (Burlesque) | Mary Phillips |
 | Fan Dancer; Page Girl; Supporting Cast; The Broth | Hazel Boffinger |
 | Fanny; Juliet; Mrs. Jackson; Supporting Cast | Marie Carroll |
 | First Girl | Jane Lane |

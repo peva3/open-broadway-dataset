@@ -99,6 +99,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter"
+      performer: "Don Pomes"
+      person_id: "ibdbp-donpomes"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,10 +130,6 @@ people:
       person_id: "24236"
     - department: "design"
       role: "Scenic Design"
-      name: "Donald F Jensen"
-      person_id: "24236"
-    - department: "design"
-      role: "Scenic Designer"
       name: "Donald F Jensen"
       person_id: "24236"
   producers:
@@ -162,6 +164,15 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "General Manager"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "Company Manager"
+      name: "Richard Osorio"
+      person_id: "93028"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,6 +271,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Georgia; Penny | Lynne Charnay | Understudy/Swing |
 | Harry; Jim | John Garner | Understudy/Swing |
+| Peter | Don Pomes | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -285,7 +297,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Donald F Jensen |
-| Scenic Designer | Donald F Jensen |
 | scenic designer | Donald F Jensen |
 
 ## Producing and Management
@@ -299,6 +310,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Richard Osorio |
+| General Manager | Paul Vroom |
 | Press Representative | David Lipsky, Lawrence Witchel, Ted Goldsmith |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | John Garner |

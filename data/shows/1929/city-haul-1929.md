@@ -184,6 +184,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dora MacHugh"
+      performer: "Dorothy Libaire"
+      person_id: "25233"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -305,6 +312,7 @@ No pre-Broadway engagement recorded.
 | Brady | Lynn Root |
 | Dan Kelly | Doan Borup |
 | Dora MacHugh | Dorothy Lebaire |
+| Dora MacHugh | Dorothy Libaire |
 | Dr. Andrew Sprague | John Stokes |
 | Edwards | Donald Kellogg |
 | Fisher | Gene Miller |

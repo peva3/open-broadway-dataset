@@ -209,6 +209,9 @@ people:
     - role: "Assistant Press Representative"
       name: "MJ Boyer"
       person_id: "70875"
+    - role: "Production Associate"
+      name: "Gerald Thomas"
+      person_id: "ibdbp-geraldthomas"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,6 +363,7 @@ No music credits recorded.
 | Assistant Press Representative | MJ Boyer |
 | General Manager | Al Goldin |
 | General Press Representative | David Lipsky, Marian Graham |
+| Production Associate | Gerald Thomas |
 | Production Stage Manager | Tom Sawyer |
 | Stage Manager | Mark Healy |
 | production stage manager | Tom Sawyer |

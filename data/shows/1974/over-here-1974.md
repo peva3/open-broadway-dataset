@@ -319,8 +319,26 @@ people:
       start: null
       end: null
     - character: "Sam"
+      performer: "Charles Douglass"
+      person_id: "16188"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulette de Paul, Pauline de Paul, Mitzi, Mother"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
       performer: "Paul Reid Roman"
       person_id: "87934"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky, Make-out"
+      performer: "John Scoullar"
+      person_id: "58524"
       covers: null
       start: null
       end: null
@@ -384,11 +402,11 @@ people:
       name: "Louis St Louis"
       person_id: "69275"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jim Tyler"
       person_id: "55579"
     - department: "writing"
@@ -562,9 +580,6 @@ people:
     - role: "Press Representative"
       name: "Maria Pucci"
       person_id: "73141"
-    - role: "Casting"
-      name: "Otto  Windsor"
-      person_id: "86337"
   orchestra:
     - instrument: "guitar / banjo"
       performer: "Carmen Mastren"
@@ -1046,7 +1061,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Father; Norwin Spokesman; Rankin; Sarge | Jack Naughton | Understudy/Swing |
 | June, Maggie, Donna, Wilma | Chris Callan | Understudy/Swing |
 | Lucky, Make-out | Steven Boockvor | Understudy/Swing |
+| Lucky, Make-out | John Scoullar | Understudy/Swing |
 | Mitzi; Mother; Paulette de Paul; Pauline de Paul | Chevi Colton | Understudy/Swing |
+| Paulette de Paul, Pauline de Paul, Mitzi, Mother | Beth Fowler | Understudy/Swing |
+| Sam | Charles Douglass | Understudy/Swing |
 | Sam | Edmond Wesley | Understudy/Swing |
 | Sam | Paul Reid Roman | Understudy/Swing |
 
@@ -1068,8 +1086,8 @@ No guest appearances recorded.
 | Composer | Richard M Sherman, Robert B Sherman |
 | Lyricist | Richard M Sherman, Robert B Sherman |
 | Music Orchestrations | Jim Tyler, Michael Gibson |
-| Music orchestrated by | Jim Tyler, Michael Gibson |
 | Musical Director | Joseph Klein |
+| Orchestrator | Jim Tyler, Michael Gibson |
 | Vocal Arrangements | Louis St Louis |
 | Vocal arrangements by | Louis St Louis |
 | composer/lyricist | Robert B Sherman |
@@ -1121,7 +1139,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fennessy, John Scoullar, Richard Maxon |
-| Casting | Otto  Windsor, Otto &amp; Windsor |
+| Casting | Otto &amp; Windsor |
 | Company Manager | Leo K Cohen |
 | Dance Captain | John Mineo |
 | General Manager | Edward H Davis |

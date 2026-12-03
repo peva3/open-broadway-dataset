@@ -210,10 +210,6 @@ people:
       role: "Director"
       name: "Ronald Eyre"
       person_id: "95751"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Howard Panter"
-      person_id: "47502"
     - department: "design"
       role: "scenic designer"
       name: "Alan Tagg"
@@ -560,7 +556,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Howard Panter |
 | Director | Ronald Eyre |
 | director | Ronald Eyre |
 

@@ -45,6 +45,10 @@ people:
       role: "composer"
       name: "Aaron Copeland"
       person_id: "463"
+    - department: "music"
+      role: "Composer"
+      name: "Aaron Copland"
+      person_id: "pbp-aaroncopland"
     - department: "direction"
       role: "Original Choreography"
       name: "Eugene Loring"
@@ -53,6 +57,10 @@ people:
       role: "Re-Staging"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Original choreography by"
+      name: "Eugene Loring"
+      person_id: "32387"
   producers:
     - role: "producer"
       name: "Eugene Loring"
@@ -180,6 +188,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Aaron Copland |
 | composer | Aaron Copeland |
 
 ## Direction and Choreography
@@ -187,6 +196,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Choreography | Eugene Loring |
+| Original choreography by | Eugene Loring |
 | Re-Staging | Michael Kidd |
 
 ## Design
@@ -249,3 +259,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy the Kid](https://en.wikipedia.org/wiki/Billy_the_Kid) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/billy-the-kid-1189): opening-night credits, orchestra and understudies.

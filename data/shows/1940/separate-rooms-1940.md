@@ -157,6 +157,9 @@ people:
     - role: "General Press Representative"
       name: "CP Greneker"
       person_id: "13932"
+    - role: "General Manager"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,7 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Ben F Stein |
+| General Manager | Ben F Stein, Ben Stein |
 | General Press Representative | CP Greneker |
 | Stage Manager | Alan Dinehart |
 | general manager | Ben F Stein |
@@ -343,3 +346,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/separate-rooms-1000): opening-night credits, orchestra and understudies.

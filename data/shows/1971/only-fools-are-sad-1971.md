@@ -165,7 +165,7 @@ people:
     - department: "design"
       role: "Lighting Design"
       name: "Robert Brand"
-      person_id: "pbp-robertbrand"
+      person_id: "ibdbp-robertbrand"
     - department: "design"
       role: "Scenic Designer"
       name: "Dani Karavan"
@@ -181,7 +181,7 @@ people:
     - department: "design"
       role: "Lighting Designer"
       name: "Robert Brand"
-      person_id: "pbp-robertbrand"
+      person_id: "ibdbp-robertbrand"
   producers:
     - role: "producer"
       name: "Yaacov Agmon"

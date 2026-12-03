@@ -370,6 +370,9 @@ people:
     - role: "NYSF General Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Sound Consultant"
+      name: "William Dreisbach"
+      person_id: "110519"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -637,7 +640,7 @@ No guest appearances recorded.
 | NYSF Production Supervisor | Jason Steven Cohen |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Michael Chambers |
-| Sound Consultant | Bill Dreisbach |
+| Sound Consultant | Bill Dreisbach, William Dreisbach |
 | Stage Manager | Anne King |
 | company manager | Rheba Flegelman |
 | general manager | Robert Kamlot |

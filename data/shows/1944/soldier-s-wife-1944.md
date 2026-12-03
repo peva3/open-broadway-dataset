@@ -169,6 +169,12 @@ people:
     - role: "Company Manager"
       name: "Edward O'Keefe"
       person_id: "28181"
+    - role: "Production Assistant"
+      name: "Ruth Champlain"
+      person_id: "97093"
+    - role: "Assistant to Mr. Sovey"
+      name: "Johnnie Johnstone"
+      person_id: "58897"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,9 +313,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Sovey | Johnnie Johnstone |
 | Company Manager | Edward O'Keefe |
 | Costume Supervisor | Bianca Stroock |
 | Press Representative | Leo Freedman |
+| Production Assistant | Ruth Champlain |
 | Production Associate | Buford Armitage, Peter Davis |
 | Stage Manager | Robert Champlain |
 | assistant to mr. sovey | Johnnie Johnstone |

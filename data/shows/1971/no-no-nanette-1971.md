@@ -535,17 +535,13 @@ people:
       name: "Otto Harbach"
       person_id: "86350"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
       role: "Incidental music by"
       name: "Luther Henderson"
       person_id: "70250"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Charles Coleman"
-      person_id: "16100"
     - department: "writing"
       role: "adaptation"
       name: "Burt Shevelove"
@@ -724,9 +720,6 @@ people:
     - role: "General Manager for the 46th Street Theatre"
       name: "Richard Horner"
       person_id: "92828"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -1175,14 +1168,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Charles Coleman, Charles H Coleman, Woody Kessler |
+| Assistant Conductor | Charles H Coleman, Woody Kessler |
 | Composer | Vincent Youmans |
 | Incidental Music | Luther Henderson |
 | Incidental music by | Luther Henderson |
 | Lyricist | Irving Caesar, Otto Harbach |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Buster Davis |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements by | Buster Davis |
 | assistant conductor | Woody Kessler |
 | composer | Vincent Youmans |
@@ -1232,7 +1225,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | John H. Lowe III |
 | Casting | Buster Davis |
 | Dance Captain | Bob Becker |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Manager for the 46th Street Theatre | Richard Horner |
 | General Press Representative | Merle Debuskey |
 | Music Contractor | Morris Stonzek |

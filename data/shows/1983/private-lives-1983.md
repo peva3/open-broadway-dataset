@@ -270,12 +270,6 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "Press Representative to Elizabeth Theatre Group"
-      name: "Chen Sam & Associates"
-      person_id: "ibdbp-chensamassociates"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,9 +437,9 @@ No guest appearances recorded.
 | Casting | Shirley Rich |
 | Company Manager | Michael Lonergan |
 | General Manager | Alexander Morr |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
-| Press Representative to Elizabeth Theatre Group | Chen Sam & Associates, Chen Sam &amp; Associates |
+| Press Representative to Elizabeth Theatre Group | Chen Sam &amp; Associates |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
 | Technical Supervisor | Jeremiah J Harris |

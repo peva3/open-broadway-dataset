@@ -296,6 +296,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fred Douglas"
+      performer: "Augustus Smith Jr."
+      person_id: "7745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Ross"
+      performer: "Augustus Smith Sr."
+      person_id: "ibdbp-augustussmithsr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -476,12 +490,14 @@ No pre-Broadway engagement recorded.
 | Edgar Price | Irving Barnes |
 | Ellen | Valerie Black |
 | Emanuel Price | Louis Peterson |
+| Fred Douglas | Augustus Smith Jr. |
 | Fred Douglas; Joe Ross | Augustus Smith |
 | Gabe Peltier | Ferman Phillips |
 | Georgana | Virginia Chapman |
 | Hank Saunders | Charles Lillienthal |
 | James | Harold Conklin |
 | Joe Ross | Augustus Smith |
+| Joe Ross | Augustus Smith Sr. |
 | John Burkhardt | Frank Tweddell |
 | Joshua Tain | William Veasey |
 | Lem | Chauncey Reynolds |

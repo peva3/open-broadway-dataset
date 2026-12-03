@@ -500,15 +500,15 @@ people:
       name: "Arthur Siegel"
       person_id: "7305"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Albert Sendrey"
       person_id: "2238"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Joe Glover"
       person_id: "56331"
     - department: "writing"
@@ -864,9 +864,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Arthur Siegel, Dean Fuller, John Rox |
 | Lyricist | June Carroll, Marshall Barer |
-| Music orchestrated by | Albert Sendrey, Joe Glover, Ted Royal |
 | Musical Director | Anton Coppola, Jay Blackton |
 | Orchestrations | Albert Sendrey, Joe Glover, Ted Royal |
+| Orchestrator | Albert Sendrey, Joe Glover, Ted Royal |
 | lyricist | Sid Silvers |
 | orchestrator | Albert Sendrey |
 

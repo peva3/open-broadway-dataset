@@ -176,12 +176,20 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director (staging)"
       name: "Cedric Hardwicke"
       person_id: "15686"
     - department: "direction"
       role: "Staging"
+      name: "Cedric Hardwicke"
+      person_id: "100346"
+    - department: "direction"
+      role: "Director"
       name: "Cedric Hardwicke"
       person_id: "100346"
     - department: "design"
@@ -198,6 +206,14 @@ people:
       person_id: "24343"
     - department: "design"
       role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
       name: "Motley"
       person_id: "pbp-motley"
   producers:
@@ -253,6 +269,12 @@ people:
     - role: "Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Assistant to Robert Woods"
+      name: "Dorothy Willard"
+      person_id: "25490"
+    - role: "Assistant to Donald Oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -408,6 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cedric Hardwicke |
 | Staging | Cedric Hardwicke |
 | director (staging) | Cedric Hardwicke |
 
@@ -416,7 +439,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -432,6 +457,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Walter Kapp |
+| Assistant to Donald Oenslager | Charles Elson |
+| Assistant to Robert Woods | Dorothy Willard |
 | Company Manager | Chandos Sweet |
 | General Stage Manager | Moe Hack |
 | Press Representative | Walter Alford, William Fields |
@@ -496,3 +523,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pygmalion (play)](https://en.wikipedia.org/wiki/Pygmalion_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pygmalion-ethel-barrymore-theatre-vault-0000004406): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pygmalion-1757): opening-night credits, orchestra and understudies.

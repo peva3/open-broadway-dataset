@@ -183,6 +183,10 @@ people:
       name: "G Thomas Clark"
       person_id: "37379"
     - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan A White"
+      person_id: "102020"
+    - department: "design"
       role: "Men's Hairstyles by"
       name: "Gerry Leddy"
       person_id: "40115"
@@ -257,9 +261,6 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,6 +554,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
+| Assistant Lighting Design by | Susan A White |
 | Costume Design | Ellen V McCartney |
 | Costume Designer | Ellen V McCartney |
 | Lighting Design | Richard Riddell |
@@ -581,7 +583,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Fran Kumin, Meg Simon |
 | General Manager | Leonard Soloway |
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |

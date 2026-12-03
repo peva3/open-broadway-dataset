@@ -423,6 +423,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jane"
+      performer: "Marisa Morell"
+      person_id: "74263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirate"
+      performer: "Beth Caton"
+      person_id: "ibdbp-bethcaton"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Jack Magradey"
@@ -475,6 +489,12 @@ people:
     - character: "Mr. Smee"
       performer: "Trey Wilson"
       person_id: "106158"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Darling"
+      performer: "Beth Caton"
+      person_id: "ibdbp-bethcaton"
       covers: null
       start: null
       end: null
@@ -616,15 +636,15 @@ people:
       name: "Robert Iscove"
       person_id: "94285"
     - department: "direction"
-      role: "Director"
+      role: "Entire Production Directed and Choreographed by"
       name: "Rob Iscove"
       person_id: "93603"
     - department: "direction"
-      role: "Choreographer"
-      name: "Rob Iscove"
-      person_id: "93603"
+      role: "Uncredited Direction and Choreography by"
+      name: "Ron Field"
+      person_id: "95623"
     - department: "direction"
-      role: "Original production conceived, choreographed and directed by"
+      role: "Original Production Conceived, Directed, and Choreographed by"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
@@ -679,10 +699,6 @@ people:
       role: "Hair Designer"
       name: "Werner Sherer"
       person_id: "109731"
-    - department: "design"
-      role: "Sound Designer"
-      name: "Richard Fitzgerald"
-      person_id: "92720"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -787,15 +803,27 @@ people:
     - role: "Company Manager"
       name: "Robb Lady"
       person_id: "93637"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "General Press Representative"
-      name: "Joshua Ellis"
-      person_id: "60351"
-    - role: "General Press Representative"
-      name: "David LeShay"
-      person_id: "21971"
+    - role: "Assistant General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "Production Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Assistant to Mr. Iscove"
+      name: "Penny Peters McGuire"
+      person_id: "88786"
+    - role: "Casting"
+      name: "Julie Hughes"
+      person_id: "61193"
+    - role: "Casting"
+      name: "Barry Moss"
+      person_id: "8577"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1030,6 +1058,7 @@ No pre-Broadway engagement recorded.
 | Indian; Tree | CJ McCaffrey |
 | Indian; Tree | David Storey |
 | Indian; Turtle | Cleve Asbury |
+| Jane | Marisa Morell |
 | Jane; Wendy Darling | Marsha Kramer |
 | John | Alexander Winter |
 | John Darling | Alex Winter |
@@ -1056,6 +1085,7 @@ No pre-Broadway engagement recorded.
 | Pirate | Jack Magradey |
 | Pirate | James Cook |
 | Pirate | Jon Vandertholen |
+| Pirate | Beth Caton |
 | Slightly | Chris Farr |
 | Smee | Arnold Soboloff |
 | Tiger Lily | Maria Pogee |
@@ -1083,6 +1113,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Smee | Trey Wilson | Understudy/Swing |
 | Mr. Smee | Gibby Brand | Understudy/Swing |
 | Mrs. Darling | Neva Rae Powers | Understudy/Swing |
+| Mrs. Darling | Beth Caton | Understudy/Swing |
 | Nana | Nelson K Wilson | Understudy/Swing |
 | Peter Pan | Karyn Cole | Understudy/Swing |
 | Peter Pan; Tiger Lily | Maggy Gorrill | Understudy/Swing |
@@ -1142,11 +1173,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Rob Iscove, Robert Iscove |
-| Director | Rob Iscove, Robert Iscove |
+| Choreographer | Robert Iscove |
+| Director | Robert Iscove |
+| Entire Production Directed and Choreographed by | Rob Iscove |
 | Original Choreography | Jerome Robbins |
+| Original Production Conceived, Directed, and Choreographed by | Jerome Robbins |
 | Original Production Conception, Choreographer and Director | Jerome Robbins |
-| Original production conceived, choreographed and directed by | Jerome Robbins |
+| Uncredited Direction and Choreography by | Ron Field |
 | director | Rob Iscove |
 
 ## Design
@@ -1160,7 +1193,6 @@ No guest appearances recorded.
 | Lighting Design | Thomas R Skelton |
 | Lighting Designer | Thomas Skelton |
 | Sound Design | T Richard Fitzgerald |
-| Sound Designer | Richard Fitzgerald |
 | costume designer | Bill Hargate |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -1181,14 +1213,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Assistant General Manager | Charlotte W Wilcox |
+| Assistant General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | Assistant Stage Manager | Nelson K Wilson, Sherry Cohen |
-| Casting | TNI Casting |
+| Assistant to Mr. Iscove | Penny Peters McGuire |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Camille Ranson, Robb Lady |
 | Dance Captain | Bonnie Walker, Reed Jones |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | David LeShay, Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Orchestra Personnel Manager | Earl Shendell |
+| Production Manager | Barbara Mae Phillips |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | David Rubinstein |
 | Technical Supervisor | Mitch Miller |

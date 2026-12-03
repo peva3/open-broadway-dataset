@@ -705,10 +705,6 @@ people:
       role: "Orchestrator"
       name: "Ted Royal"
       person_id: "103270"
-    - department: "music"
-      role: "Assistant Choral Dir"
-      name: "John Schmidt"
-      person_id: "58518"
     - department: "writing"
       role: "Book Writer"
       name: "Alan Jay Lerner"
@@ -815,6 +811,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Schmidt"
       person_id: "58518"
+    - role: "Production Associate"
+      name: "Bea Lawrence"
+      person_id: "8715"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1166,7 +1165,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choral Dir | John Schmidt |
 | Assistant Choral Director | John Schmidt |
 | Assistant Conductor | David Sackson |
 | Choral Director | Franz Allers |
@@ -1218,6 +1216,7 @@ No guest appearances recorded.
 | General Manager | John Yorke |
 | General Press Representative | Wolfe Kaufman |
 | Press Assistant | Merle Debuskey |
+| Production Associate | Bea Lawrence |
 | Production Stage Manager | Ward Bishop |
 | Stage Manager | Stone Widney |
 | assistant stage manager | John Schmidt |

@@ -375,6 +375,14 @@ people:
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "John Murray Anderson"
       person_id: "58216"
@@ -410,6 +418,12 @@ people:
     - role: "Press Representative"
       name: "Fred Spooner"
       person_id: "36645"
+    - role: "Assistant to Mr. Anderson"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Mary Grant"
+      person_id: "75818"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,9 +593,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | John Murray Anderson |
 | Lighting Designer | John Murray Anderson |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -595,6 +611,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frank Spencer |
+| Assistant to Mr. Anderson | Lauretta Jefferson |
+| Assistant to Mr. Du Bois | Mary Grant |
 | Press Representative | Fred Spooner |
 | Stage Manager | Kurt Steinbart |
 | assistant stage manager | Frank Spencer |

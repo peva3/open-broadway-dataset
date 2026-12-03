@@ -177,6 +177,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Billie Dawn"
+      performer: "Jean Hagen"
+      person_id: "53575"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Brock"
+      performer: "Sam Sweet"
+      person_id: "98214"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,7 +249,7 @@ people:
       name: "Ruth Kanin"
       person_id: "97250"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -556,6 +568,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Billie Dawn | Jean Hagen | Understudy/Swing |
+| Harry Brock | Sam Sweet | Understudy/Swing |
 | Paul Verrall | James Daly | Understudy/Swing |
 
 ## Cast Replacements
@@ -587,7 +601,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Charles Elson |
+| Assistant Scenic Design by | Charles Elson |
 | Costume Design | Ruth Kanin |
 | Costume Designer | Ruth Kanin |
 | Scenic Design | Donald Oenslager |

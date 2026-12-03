@@ -602,7 +602,7 @@ people:
       name: "Robert Waldman"
       person_id: "94954"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert Waldman"
       person_id: "94954"
     - department: "writing"
@@ -1136,7 +1136,7 @@ No guest appearances recorded.
 | Incidental Music | Robert Waldman |
 | Incidental music by | Robert Waldman |
 | Music Orchestrations | Robert Waldman |
-| Music orchestrated by | Robert Waldman |
+| Orchestrator | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography

@@ -544,9 +544,6 @@ people:
     - role: "Producer"
       name: "Bolton, Kalmar &amp; Ruby, Ltd."
       person_id: "pbp-boltonkalmaramprubyltd"
-    - role: "Producer"
-      name: "Bolton, Kalmar & Ruby, Ltd."
-      person_id: "ibdbp-boltonkalmarrubyltd"
   crew: []
   orchestra: []
   replacements: []
@@ -751,7 +748,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bolton, Kalmar & Ruby, Ltd., Bolton, Kalmar &amp; Ruby, Ltd. |
+| Producer | Bolton, Kalmar &amp; Ruby, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

@@ -230,9 +230,17 @@ people:
       name: "Claudio Segovia"
       person_id: "18880"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
+    - department: "design"
       role: "Costume Designer"
       name: "Claudio Segovia"
       person_id: "18880"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hector Orezzoli"
+      person_id: "pbp-hectororezzoli"
     - department: "design"
       role: "Hair Designer"
       name: "Jean Luc Don Vito"
@@ -288,9 +296,6 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
     - role: "Company Manager"
       name: "Daniel Kearns"
       person_id: "20964"
@@ -346,10 +351,6 @@ people:
     - instrument: "Violincello"
       performer: "Dino Carlos Quarleri"
       person_id: "23607"
-      chair: null
-    - instrument: "Piano by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -691,13 +692,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Claudio Segovia, Hector Orezzoli |
-| Costume Designer | Claudio Segovia |
+| Costume Designer | Claudio Segovia, Hector Orezzoli |
 | Hair Design | Jean Luc Don Vito |
 | Hair Designer | Jean Luc Don Vito |
 | Make-Up Design | Jean Luc Don Vito |
 | Make-up Designer | Jean Luc Don Vito |
 | Scenic Design | Claudio Segovia, Hector Orezzoli |
-| Scenic Designer | Claudio Segovia |
+| Scenic Designer | Claudio Segovia, Hector Orezzoli |
 | hair designer | Jean Luc Don Vito |
 
 ## Producing and Management
@@ -712,7 +713,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Company Manager | Daniel F Kearns, Daniel Kearns |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | Press Representative | Marilynn LeVine, Meg Gordean |
 | Stage Manager | Otto von Breuning |
 | advertising | Jon Wilner |
@@ -729,7 +730,6 @@ No guest appearances recorded.
 | Bandoneón, Flute | Oscar Rubén Gonzalez |
 | Bass | Osvaldo Aulicino |
 | Piano | Oscar Palermo, Osvaldo Berlingieri |
-| Piano by | Steinway & Sons |
 | Violin | Eduardo Walczak, Juan Schiaffino, Mario Abramovich, Rodolfo Fernández |
 | Violincello | Dino Carlos Quarleri |
 | bass | Osvaldo Aulicino |

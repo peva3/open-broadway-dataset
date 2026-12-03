@@ -288,6 +288,9 @@ people:
     - role: "Production Stage Manager"
       name: "Zoya Wyeth"
       person_id: "112642"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
@@ -567,7 +570,7 @@ No music credits recorded.
 | Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
-| Production Supervisor | Arthur P Siccardi |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stacey Fleischer |
 | casting | Deborah Brown Casting |

@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lawrence Young (The Play)"
+      performer: "Lawrence Young"
+      person_id: "ibdbp-lawrenceyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -397,6 +404,7 @@ No pre-Broadway engagement recorded.
 | Johnny | Mario Santamaria |
 | Johnny (The Opera); Mario Santamaria (The Play) | Mario Santamaria |
 | Lawrence Young | Lawerence Young |
+| Lawrence Young (The Play) | Lawrence Young |
 | Lawrence Young (The Play); Sammy (The Opera) | Lawerence Young |
 | Mrs. Baggott | Rosalind Nadell |
 | Mrs. Baggott (The Opera); Rosalind Nadell (The Play) | Rosalind Nadell |

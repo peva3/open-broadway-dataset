@@ -278,6 +278,10 @@ people:
       role: "Staging"
       name: "Henry Herbert"
       person_id: "46180"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Herbert"
+      person_id: "46180"
   producers:
     - role: "producer"
       name: "The Players Club"
@@ -435,6 +439,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Herbert |
 | Staging | Henry Herbert |
 | director (staging) | Henry Herbert |
 
@@ -502,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Troilus and Cressida](https://en.wikipedia.org/wiki/Troilus_and_Cressida) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/troilus-and-cressida-11603): opening-night credits, orchestra and understudies.

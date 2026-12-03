@@ -198,6 +198,97 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Elsa Crowell"
+      performer: "Marthe Errolle"
+      person_id: "ibdbp-martheerrolle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Quincy Adams"
+      performer: "Gloria Anderson"
+      person_id: "41018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Ker-Ker-Ker"
+      performer: "Judi Blacque"
+      person_id: "ibdbp-judiblacque"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Follansbee-Stokes"
+      performer: "Carol Chandler"
+      person_id: "14686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Stuyvesant"
+      performer: "Eileen Coffman"
+      person_id: "ibdbp-eileencoffman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Wright, Jr., Sr., 3rd"
+      performer: "Margaret Gibson"
+      person_id: "72432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Cathcart"
+      performer: "June Graham"
+      person_id: "61429"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Cathcart-Cartcath"
+      performer: "Betty Low"
+      person_id: "10710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Follansbee-Stokes-Follansbee"
+      performer: "Betty Ann Lynn"
+      person_id: "ibdbp-bettyannlynn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Cadwallader"
+      performer: "Kyle MacDonnell"
+      person_id: "64271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Kerr"
+      performer: "Virginia Morris"
+      person_id: "107975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Stokes"
+      performer: "Adelle Rasey"
+      person_id: "ibdbp-adellerasey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brenda Follansbee"
+      performer: "Sherry Shadburne"
+      person_id: "99831"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -218,6 +309,14 @@ people:
       role: "Lyricist"
       name: "Ira Gershwin"
       person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Sanford"
+      person_id: "16946"
     - department: "writing"
       role: "Book Writer"
       name: "Nunnally Johnson"
@@ -226,6 +325,10 @@ people:
       role: "Book Writer"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "writing"
+      role: "Vocal direction and musical adaptation for dances by"
+      name: "Clay Warnick"
+      person_id: "18917"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
@@ -238,10 +341,6 @@ people:
       role: "Choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
-    - department: "direction"
-      role: "Director"
-      name: "George S Kaufman"
-      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -263,10 +362,6 @@ people:
       name: "Donald Oenslager"
       person_id: "24343"
     - department: "design"
-      role: "Costume Designer"
-      name: "Tina Leser"
-      person_id: "pbp-tinaleser"
-    - department: "design"
       role: "Lighting Designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -281,6 +376,39 @@ people:
     - role: "Production Supervisor"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Stage Manager"
+      name: "Barbara Adams"
+      person_id: "8104"
+    - role: "Assistant Stage Manager"
+      name: "Randell Henderson"
+      person_id: "91313"
+    - role: "Assistant to Miss Tamiris"
+      name: "Dorothy Bird"
+      person_id: "24881"
+    - role: "Assistant to Miss Tamiris"
+      name: "Daniel Nagrin"
+      person_id: "21019"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Associate Press Representative"
+      name: "Marian Byram"
+      person_id: "ibdbp-marianbyram"
+    - role: "Advertising"
+      name: "Kenneth Gray"
+      person_id: "63347"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Charles Elson"
+      person_id: "16252"
+    - role: "Assistant to Miss Leser"
+      name: "Kasia"
+      person_id: "pbp-kasia"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,6 +500,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Brenda Cadwallader | Kyle MacDonnell |
+| Brenda Cathcart | June Graham |
+| Brenda Cathcart-Cartcath | Betty Low |
+| Brenda Follansbee | Sherry Shadburne |
+| Brenda Follansbee-Stokes | Carol Chandler |
+| Brenda Follansbee-Stokes-Follansbee | Betty Ann Lynn |
+| Brenda Ker-Ker-Ker | Judi Blacque |
+| Brenda Kerr | Virginia Morris |
+| Brenda Quincy Adams | Gloria Anderson |
+| Brenda Stokes | Adelle Rasey |
+| Brenda Stuyvesant | Eileen Coffman |
+| Brenda Wright, Jr., Sr., 3rd | Margaret Gibson |
 | Carlton | Byron Russell |
 | Carole Benswanger | Virginia Gordon |
 | Charles Crowell | Robert Chisholm |
@@ -382,6 +522,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Betty Nelson | Mary Wickes |
 | Mrs. Beverly Meredith | Joan Mann |
 | Mrs. Elsa Crowell | Martha Errolle |
+| Mrs. Elsa Crowell | Marthe Errolle |
 | Mrs. Laura Woods | Dorothy Bird |
 | Mrs. Myra Fox | Ruth Matteson |
 | Mrs. Sybil Bennett | Leonora Corbett |
@@ -416,8 +557,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Arthur Schwartz |
+| Conductor | Charles Sanford |
 | Lyricist | Ira Gershwin |
 | Musical Director | Charles Sanford |
+| Orchestrator | Don Walker |
 | musical director | Charles Sanford |
 
 ## Direction and Choreography
@@ -425,7 +568,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Helen Tamiris |
-| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -434,7 +576,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tina Leser |
-| Costume Designer | Tina Leser |
 | Lighting Design | Donald Oenslager |
 | Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
@@ -451,7 +592,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
+| Assistant Stage Manager | Randell Henderson |
+| Assistant to Miss Leser | Kasia |
+| Assistant to Miss Tamiris | Daniel Nagrin, Dorothy Bird |
+| Assistant to Mr. Oenslager | Charles Elson |
+| Associate Press Representative | Marian Byram |
+| Company Manager | Michael Goldreyer |
+| General Manager | Ben A Boyar |
+| General Press Representative | Nat Dorfman |
 | Production Supervisor | Arnold Saint Subber |
+| Stage Manager | Barbara Adams |
 | production supervisor | Arnold Saint Subber |
 
 ## Orchestra

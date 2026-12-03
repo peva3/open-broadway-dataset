@@ -881,6 +881,12 @@ people:
     - role: "Associate Press Representative"
       name: "Alfred H Tamarin"
       person_id: "2953"
+    - role: "Assistant to Mr. Sillman"
+      name: "Jacqueline Adams"
+      person_id: "50921"
+    - role: "Assistant to John Murray Anderson"
+      name: "Carlton Winckler"
+      person_id: "14572"
     - role: "General Press Representative"
       name: "Karl Bernstein"
       person_id: "61881"
@@ -1130,6 +1136,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David Beale, Frank Milton |
+| Assistant to John Murray Anderson | Carlton Winckler |
+| Assistant to Mr. Sillman | Jacqueline Adams |
 | Associate Press Representative | Alfred H Tamarin |
 | General Manager | Joseph Goldin |
 | General Press Representative | Karl Bernstein, Karl N Bernstein |

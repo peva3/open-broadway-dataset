@@ -901,12 +901,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Buckley  Urbanski"
-      person_id: "13363"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Dialogue Coach"
+      name: "Timothy Monich"
+      person_id: "105085"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -1251,13 +1248,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Fred Tyson |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Martin Cohen |
 | Dance Captain | Joanna Beck |
-| Dialogue Coach | Tim Monich |
-| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
+| Dialogue Coach | Tim Monich, Timothy Monich |
+| General Manager | Buckley &amp; Urbanski |
 | General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Amy Pell |

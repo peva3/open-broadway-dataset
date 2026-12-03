@@ -281,6 +281,10 @@ people:
       role: "Settings"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Settings by"
+      name: "Peter Larkin"
+      person_id: "89287"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -593,6 +597,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Settings | Peter Larkin |
+| Settings by | Peter Larkin |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management

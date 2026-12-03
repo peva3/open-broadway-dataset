@@ -366,6 +366,9 @@ people:
     - role: "General Press Representative"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "Assistant to Miss Crawford"
+      name: "Richard R Chandler"
+      person_id: "93067"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -547,6 +550,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Crawford | Richard R Chandler |
 | General Press Representative | Howard Atlee |
 | Production Stage Manager | Charles Forsythe |
 | Stage Manager | Jack Merigold |

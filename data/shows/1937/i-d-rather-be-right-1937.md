@@ -709,7 +709,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Seal American Couple"
+    - character: "A Seal (American Couple)"
       performer: "Don Carter"
       person_id: "23924"
       billing: null
@@ -901,7 +901,7 @@ No pre-Broadway engagement recorded.
 | A Flower Girl; Dancing Girl | Clarise Sitomer |
 | A Photographer | Jack Whitney |
 | A Photographer; Ringmaster | Jack Whitney |
-| A Seal American Couple | Don Carter |
+| A Seal (American Couple) | Don Carter |
 | A Seal; Dancing Boy | Donald C Carter |
 | Acrobat | Sol Black |
 | Acrobat | Jack Reynolds |

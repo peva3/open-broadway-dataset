@@ -244,6 +244,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Assistant to Raymond Sovey"
+      name: "Jean Tait"
+      person_id: "53772"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,6 +410,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fearnley |
+| Assistant to Raymond Sovey | Jean Tait |
 | Company Manager | Herman Bernstein |
 | Press Representative | Richard Maney |
 | Stage Manager | Elbert Gruver |

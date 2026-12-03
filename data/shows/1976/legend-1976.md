@@ -400,9 +400,6 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Stage Manager"
       name: "Valentine Mayer"
       person_id: "106562"
@@ -611,7 +608,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | John Stewart |
 | Casting | Terry Fay |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Music Contractor | Martin Grupp |
 | Production Supervisor | Larry Forde |

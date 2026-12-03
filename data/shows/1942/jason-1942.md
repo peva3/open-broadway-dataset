@@ -160,7 +160,25 @@ people:
     - role: "Producer"
       name: "George Abbott"
       person_id: "38274"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Leo Rose"
+      person_id: "66135"
+    - role: "Business Manager"
+      name: "Carl Fisher"
+      person_id: "14270"
+    - role: "Stage Manager"
+      name: "Robert Griffin"
+      person_id: "94176"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Press Representative"
+      name: "Marian Byram"
+      person_id: "ibdbp-marianbyram"
+    - role: "Production Assistant"
+      name: "Judith Abbott"
+      person_id: "60666"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -204,7 +222,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -302,7 +319,13 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Business Manager | Carl Fisher |
+| Company Manager | Leo Rose |
+| Press Representative | Marian Byram, Phyllis Perlman |
+| Production Assistant | Judith Abbott |
+| Stage Manager | Robert Griffin |
 
 ## Orchestra
 
@@ -333,7 +356,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

@@ -190,6 +190,10 @@ people:
       role: "Staging"
       name: "Albert Lewis"
       person_id: "2146"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Lewis"
+      person_id: "2146"
   producers:
     - role: "producer (in association with)"
       name: "Sam H Harris"
@@ -336,6 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Lewis |
 | Staging | Albert Lewis |
 | director (staging) | Albert Lewis |
 
@@ -396,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Jazz Singer (play)](https://en.wikipedia.org/wiki/The_Jazz_Singer_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-jazz-singer-10284): opening-night credits, orchestra and understudies.

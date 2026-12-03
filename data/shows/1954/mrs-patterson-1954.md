@@ -278,6 +278,14 @@ people:
       role: "Costume Design"
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
   producers:
     - role: "assistant to the producer"
       name: "Jacqueline Adams"
@@ -340,6 +348,12 @@ people:
     - role: "Associate Press Representative"
       name: "Robert Ullman"
       person_id: "94916"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Willa Kim"
+      person_id: "110069"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,7 +503,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | costume designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -505,6 +521,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Du Bois | Mason Arvold, Willa Kim |
 | Associate Press Representative | Bob Ullman, Merle Debuskey, Robert Ullman |
 | General Manager | Leon Spachner |
 | National Press Representative | Bill Doll |

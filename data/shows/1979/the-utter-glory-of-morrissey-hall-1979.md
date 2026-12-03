@@ -366,11 +366,11 @@ people:
       name: "Clark Gesner"
       person_id: "18710"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jay Blackton"
       person_id: "53245"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Russell Warner"
       person_id: "97010"
     - department: "writing"
@@ -692,8 +692,8 @@ No guest appearances recorded.
 | Composer | Clark Gesner |
 | Lyricist | Clark Gesner |
 | Music Orchestrations | Jay Blackton, Russell Warner |
-| Music orchestrated by | Jay Blackton, Russell Warner |
 | Musical Director | John Lesko |
+| Orchestrator | Jay Blackton, Russell Warner |
 | associate conductor | Woody Kessler |
 | composer | Clark Gesner |
 | dance music arranger | Allen Cohen |

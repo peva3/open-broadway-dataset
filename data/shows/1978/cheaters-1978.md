@@ -254,9 +254,6 @@ people:
     - role: "Company Manager"
       name: "Robert H Wallner"
       person_id: "94194"
-    - role: "Advertising"
-      name: "Matthew Serino & Associates"
-      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,7 +403,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Matthew Serino & Associates |
+| Advertising | Matthew Serino |
 | Casting Consultant | Elizabeth R Woodman |
 | Company Manager | Rob Wallner, Robert H Wallner |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |

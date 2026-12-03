@@ -1017,6 +1017,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"He Hasn't A Thing Except Me\" Singer"
+      performer: "Fannie Brice"
+      person_id: "ibdbp-fanniebrice"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1556,6 +1563,7 @@ No pre-Broadway engagement recorded.
 | "Harlem Waltz" Dancer | Cherry Preisser |
 | "Harlem Waltz" Singer | Del Arden |
 | "Harlem Waltz" Singer | Joe Frederic |
+| "He Hasn't A Thing Except Me" Singer | Fannie Brice |
 | "He Hasn't A Thing Except Me" Singer; Baby Snooks; Myrtle Oppenshaw; Norma Shaeffer; Ruby Blondell; Zuleika | Fanny Brice |
 | "I Can't Get Started With You" Singer; "The Voice of Friendship" Performer; Bing Powell; Director; Operator; Rexford Givewell; Sir Robert | Bob Hope |
 | "Isle in the West Indies" Dancer | Ruth Harrison |

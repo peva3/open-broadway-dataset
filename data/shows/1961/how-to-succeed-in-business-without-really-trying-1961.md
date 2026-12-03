@@ -641,10 +641,6 @@ people:
       role: "46th Street Theatre Managing Director"
       name: "Lester Osterman"
       person_id: "66856"
-    - department: "direction"
-      role: "Assistant to the Director"
-      name: "Evelyn Greene"
-      person_id: "32893"
     - department: "design"
       role: "costume designer"
       name: "Robert Fletcher"
@@ -699,9 +695,6 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "dance captain"
       name: "Dale Moreda"
@@ -796,9 +789,15 @@ people:
     - role: "Stage Manager"
       name: "Lawrence N Kasha"
       person_id: "65359"
+    - role: "Assistant to Mr. Burrows"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - role: "Press Associate"
       name: "Madi Ross"
       person_id: "71474"
+    - role: "Assistant to Mr. Fletcher"
+      name: "Frank Spencer"
+      person_id: "35974"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1390,7 +1389,6 @@ No guest appearances recorded.
 | --- | --- |
 | 46th Street Theatre Managing Director | Lester Osterman |
 | 46th street theatre managing director | Lester Osterman |
-| Assistant to the Director | Evelyn Greene |
 | Choreographer | Hugh Lambert |
 | Director | Abe Burrows |
 | Musical Staging | Bob Fosse |
@@ -1418,7 +1416,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | producer | Ernest Martin |
 | producer (in association with) | Inc. Frank Productions |
 
@@ -1429,6 +1427,8 @@ No guest appearances recorded.
 | 46th Street Theatre General Manager | Richard Horner |
 | 46th street theatre general manager | Richard Horner |
 | Assistant Stage Manager | Darrell Notara, Lanier Davis, Stuart Fleming |
+| Assistant to Mr. Burrows | Evelyn Greene |
+| Assistant to Mr. Fletcher | Frank Spencer |
 | Based on "How To Succeed in Business Without Really Trying" by | Shepherd Mead |
 | Based on the book <i>How To Succeed in Business Without Really Trying</i> | Shepherd Mead |
 | Dance Captain | Dale Moreda |

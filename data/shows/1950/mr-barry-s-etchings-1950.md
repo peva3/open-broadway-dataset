@@ -204,6 +204,9 @@ people:
     - role: "Costume Supervisor"
       name: "Margaret Pemberton"
       person_id: "72608"
+    - role: "Production Assistant"
+      name: "Archer King"
+      person_id: "6444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -356,6 +359,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Supervisor | Margaret Pemberton |
+| Production Assistant | Archer King |
 | costume supervisor | Margaret Pemberton |
 | production assistant | Archer King |
 

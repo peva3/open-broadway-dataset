@@ -516,7 +516,7 @@ people:
       name: "Donald Pippin"
       person_id: "24351"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -620,13 +620,13 @@ people:
       name: "Vincent Prestia"
       person_id: "107458"
     - department: "design"
-      role: "Make-up Consultant"
-      name: "Dick Smith"
-      person_id: "23525"
-    - department: "design"
       role: "Sound Designer"
       name: "Robert Liftin"
       person_id: "94422"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "Dick Smith"
+      person_id: "23525"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -743,6 +743,24 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to Mr. Layton"
+      name: "Wakefield Poole"
+      person_id: "108766"
+    - role: "Production Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Assistant to Miss Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Assistant to Mr. Wittop"
+      name: "Harry Curtis"
+      person_id: "43876"
+    - role: "Thanks for coaching assistance in sign language to"
+      name: "The National Theatre of the Deaf"
+      person_id: "ibdbp-thenationaltheatreofthedeaf"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -964,9 +982,9 @@ No guest appearances recorded.
 | Composer | Jerry Herman |
 | Dance and incidental music arrangements by | Dorothea Freitag |
 | Lyricist | Jerry Herman |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Donald Pippin |
 | Orchestrations | Philip J Lang |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Donald Pippin |
 | Vocal arrangements by | Donald Pippin |
 | assistant conductor | Skip Redwine |
@@ -1021,7 +1039,9 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | Sal Pernice |
-| Assistant to Mr. Layton | Jay Norman |
+| Assistant to Miss Rosenthal | William H Batchelder |
+| Assistant to Mr. Layton | Jay Norman, Wakefield Poole |
+| Assistant to Mr. Wittop | Harry Curtis |
 | Casting | Linda Otto |
 | Company Manager | Seymour Herscher |
 | Dance Captain | Nicole Barth |
@@ -1031,9 +1051,12 @@ No guest appearances recorded.
 | Music Contractor | Morris Stonzek |
 | Press Representative | Ted Goldsmith |
 | Production Assistant | Ann Levack, Sally Black |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
+| Production Assistant to Mr. Smith | David Guthrie |
 | Production Associate | Roy A Somlyo |
 | Production Supervisor | Jerry Adler |
 | Stage Manager | Robert L Borod |
+| Thanks for coaching assistance in sign language to | The National Theatre of the Deaf |
 | advertising | Ingram Ash |
 | assistant stage manager | Sal Pernice |
 | assistant to miss rosenthal | William H Batchelder |

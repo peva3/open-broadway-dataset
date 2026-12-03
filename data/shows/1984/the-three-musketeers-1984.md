@@ -268,6 +268,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Patrick"
+      performer: "Perry Arthur"
+      person_id: "88923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Susan Postel"
+      person_id: "102164"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "De Dwight Baxter"
@@ -377,6 +391,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Planchet"
+      performer: "Perry Arthur"
+      person_id: "88923"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Anne of France"
+      performer: "Susan Postel"
+      person_id: "102164"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -416,6 +442,38 @@ people:
       role: "Additional orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Bill Brohn"
+      person_id: "11056"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Père Alexandre Dumas"
@@ -428,6 +486,10 @@ people:
       role: "Music Adaptation"
       name: "Kirk Nurock"
       person_id: "63931"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "Director"
       name: "Tom O'Horgan"
@@ -444,6 +506,10 @@ people:
       role: "Assistant Choreographer"
       name: "De Dwight Baxter"
       person_id: "22514"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Dwight Baxter"
+      person_id: "25968"
     - department: "design"
       role: "Scenic Design"
       name: "Nancy Winters"
@@ -458,6 +524,22 @@ people:
       person_id: "63139"
     - department: "design"
       role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jan Nebozenko"
       person_id: "52422"
   producers:
@@ -504,6 +586,33 @@ people:
     - role: "General Press Representative"
       name: "Jacksina and Freedman"
       person_id: "50842"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Technical Supervisor"
+      name: "Jeremiah Harris"
+      person_id: "54702"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Assistant to Joseph Harris"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "Voice and Speech Coach"
+      name: "Mary Warren"
+      person_id: "ibdbp-marywarren"
+    - role: "Production Assistant"
+      name: "Jonathan Cerullo"
+      person_id: "ibdbp-jonathancerullo"
+    - role: "Assistant to Ms. Winters"
+      name: "Alan E. Muraoka"
+      person_id: "ibdbp-alanemuraoka"
+    - role: "Assistant to Mr. Wittop"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - role: "Assistant to Mr. Wittop"
+      name: "Elizabeth Shelton"
+      person_id: "29751"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,6 +727,7 @@ No pre-Broadway engagement recorded.
 | De Beauverais; The Cardinal's Guard; Ensemble | Steve Dunnington |
 | Ensemble | Steve Blanchard |
 | Ensemble | Steven Blanchard |
+| Ensemble | Susan Postel |
 | Ensemble | Terri Garcia |
 | Ensemble | Tina Belis |
 | Ensemble | Wynonna Smith |
@@ -632,6 +742,7 @@ No pre-Broadway engagement recorded.
 | Lady Constance Bonacieux | Liz Callaway |
 | Lady; Laundress; Ensemble | Susan Goodman |
 | Milady de Winter | Marianne Tatum |
+| Patrick | Perry Arthur |
 | Patrick; Ensemble | Perry Arthur Kroeger |
 | Porthos | Ron Taylor |
 | Queen Anne of France | Darlene Anders |
@@ -659,7 +770,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lady Constance Bonacieux | Elisa Fiorillo | Understudy/Swing |
 | Lady Constance Bonacieux; Milady de Winter | Janet Aldrich | Understudy/Swing |
 | Laundress | Patty Holley | Understudy/Swing |
+| Planchet | Perry Arthur | Understudy/Swing |
 | Planchet | Perry Arthur Kroeger | Understudy/Swing |
+| Queen Anne of France | Susan Postel | Understudy/Swing |
 | Queen Anne of France | Suzan Postel | Understudy/Swing |
 | Sergeant Jussac | Faruma Williams | Understudy/Swing |
 | Swing | Todd Lester | Understudy/Swing |
@@ -684,9 +797,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Danny Troob, Harold Wheeler |
 | Additional orchestrations | William David Brohn |
+| Additional orchestrations by | Bill Brohn, Danny Troob, Harold Wheeler |
+| Composer | Rudolf Friml |
+| Conductor | Gordon Lowry Harrell |
+| Lyricist | Clifford Grey, P G Wodehouse |
 | Music Orchestrations | Larry Wilcox |
 | Music arrangements | Kirk Nurock |
 | Musical Supervisor | Kirk Nurock |
+| Orchestrator | Larry Wilcox |
 | Vocal arrangements | Kirk Nurock |
 | composer | Rudolf Friml |
 | lyricist | P G Wodehouse |
@@ -695,6 +813,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dwight Baxter |
 | Assistant Choreographer | De Dwight Baxter |
 | Choreographer | Lester Wilson |
 | Director | Joe Layton, Tom O'Horgan |
@@ -704,9 +823,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Nancy Winters |
+| Scenic Designer | Nancy Winters |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 
 ## Producing and Management
 
@@ -719,14 +842,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Amy Pell, Todd Lester |
+| Assistant to Joseph Harris | Nancy Simmons |
+| Assistant to Mr. Wittop | Elizabeth Shelton, Richard Schurkamp |
+| Assistant to Ms. Winters | Alan E. Muraoka |
 | Casting | Slater-Wilson |
 | Company Manager | Steven H David |
 | Dance Captain | De Dwight Baxter |
-| General Manager | Joseph P. Harris Associates |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Jacksina and Freedman |
+| Music Contractor | Seymour Red Press |
+| Production Assistant | Jonathan Cerullo |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
+| Voice and Speech Coach | Mary Warren |
 
 ## Orchestra
 
@@ -785,4 +914,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Three Musketeers (musical)](https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-musketeers-broadway-theatre-vault-0000012261): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-musketeers-4351): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

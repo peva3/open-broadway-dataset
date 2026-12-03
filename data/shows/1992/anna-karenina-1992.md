@@ -264,7 +264,7 @@ people:
   understudies:
     - character: "Swing"
       performer: "Jonathan Cerullo"
-      person_id: "pbp-jonathancerullo"
+      person_id: "ibdbp-jonathancerullo"
       covers: null
       start: null
       end: null
@@ -357,10 +357,6 @@ people:
       role: "Orchestrator"
       name: "Peter Matz"
       person_id: "89326"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "David Geist"
-      person_id: "21763"
     - department: "writing"
       role: "dramaturg"
       name: "Nancy Bosco"
@@ -400,7 +396,7 @@ people:
     - department: "direction"
       role: "Associate Choreographer"
       name: "Jonathan Cerullo"
-      person_id: "pbp-jonathancerullo"
+      person_id: "ibdbp-jonathancerullo"
     - department: "direction"
       role: "Circle in the Square Director of Development"
       name: "Craig Raia"
@@ -409,6 +405,10 @@ people:
       role: "Managing Director"
       name: "Robert A Buckley"
       person_id: "93662"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jonathan Cerullo"
+      person_id: "ibdbp-jonathancerullo"
     - department: "design"
       role: "costume designer"
       name: "Carrie Robbins"
@@ -500,7 +500,7 @@ people:
       person_id: "99389"
     - role: "Dance Captain"
       name: "Jonathan Cerullo"
-      person_id: "pbp-jonathancerullo"
+      person_id: "ibdbp-jonathancerullo"
     - role: "Production Stage Manager"
       name: "Wm. Hare"
       person_id: "pbp-wmhare"
@@ -794,7 +794,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | David Geist |
 | Composer | Daniel Levine |
 | Conductor | Nicholas Archer |
 | Lyricist | Peter Kellogg |
@@ -812,6 +811,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Associate Choreographed by | Jonathan Cerullo |
 | Associate Choreographer | Jonathan Cerullo |
 | Circle in the Square Director of Development | Craig Raia |
 | Director | Theodore Mann |

@@ -547,7 +547,7 @@ people:
       name: "Carol Hall"
       person_id: "14731"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Peter Matz"
       person_id: "89326"
     - department: "music"
@@ -610,6 +610,10 @@ people:
       role: "Musical and Vocal Director"
       name: "Karl Jurman"
       person_id: "61898"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Niki Harris"
+      person_id: "84835"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Steven Minning"
@@ -687,7 +691,7 @@ people:
       name: "Tony Meola"
       person_id: "105935"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Bobby H Grayson"
       person_id: "12285"
   producers:
@@ -800,12 +804,39 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Music Preparation"
+      name: "Peter R Miller"
+      person_id: "89390"
     - role: "Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "Grey Entertainment & Media"
-      person_id: "42110"
+    - role: "Assistant to Mr. Arnone"
+      name: "Patrick Fahey"
+      person_id: "87175"
+    - role: "Assistant to Mr. Arnone"
+      name: "David Gallo"
+      person_id: "21753"
+    - role: "Assistant to Mr. Arnone"
+      name: "David Kutos"
+      person_id: "21941"
+    - role: "Assistant to Mr. Arnone"
+      name: "Mark Fitzgibbons"
+      person_id: "ibdbp-markfitzgibbons"
+    - role: "Assistant to Mr. Arnone"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - role: "Assistant to Mr. Fisher"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - role: "Assistant to Mr. Mackie"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - role: "Assistant to Mr. Mackie"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - role: "Assistant to Mr. Mackie"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
   orchestra:
     - instrument: "cello"
       performer: "Bruce Wang"
@@ -925,7 +956,7 @@ people:
       chair: null
     - instrument: "Woodwind"
       performer: "Wally Kane"
-      person_id: "pbp-wallykane"
+      person_id: "ibdbp-wallykane"
       chair: null
     - instrument: "Woodwind"
       performer: "Vincent DellaRocca"
@@ -1195,9 +1226,9 @@ No guest appearances recorded.
 | Conductor | Robert Billig |
 | Lyricist | Carol Hall |
 | Music Orchestrations | Peter Matz |
-| Music orchestrated by | Peter Matz |
 | Musical Director | Karl Jurman |
 | Musical Supervisor | Wally Harper |
+| Orchestrator | Peter Matz |
 | Vocal arrangements | Wally Harper |
 | Vocal arrangements by | Wally Harper |
 | conductor | Robert Billig |
@@ -1210,6 +1241,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant. to the Choreographer | Steven Minning |
+| Associate Choreographed by | Niki Harris |
 | Associate Choreographer | Niki Harris |
 | Associate Director | Phillip Oesterman |
 | Choreographer | Jeff Calhoun, Tommy Tune |
@@ -1227,7 +1259,7 @@ No guest appearances recorded.
 | Costume Design | Bob Mackie |
 | Costume Designer | Bob Mackie |
 | Hair | Bobby H Grayson |
-| Hair and Wig Design by | Bobby H Grayson |
+| Hair and Wig Designer | Bobby H Grayson |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | John Arnone |
@@ -1255,13 +1287,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Kimberly Russell |
+| Assistant to Mr. Arnone | Dan Kuchar, David Gallo, David Kutos, Mark Fitzgibbons, Patrick Fahey |
+| Assistant to Mr. Fisher | Jeffrey Whitsett |
+| Assistant to Mr. Mackie | Nancy Palmatier, Scott Traugott, Wade Laboissonniere |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Lauren Singer |
 | Dance Captain | Niki Harris |
 | General Manager | David, Strong, Warner, Inc. |
-| Music Preparation | Peter Miller |
+| Music Preparation | Peter Miller, Peter R Miller |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Arturo E Porazzi |

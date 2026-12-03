@@ -324,6 +324,12 @@ people:
     - role: "Associate Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Production Assistant"
+      name: "Jan Monkhouse"
+      person_id: "52418"
+    - role: "Production Assistant"
+      name: "Gloria Banta"
+      person_id: "41021"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -618,6 +624,7 @@ No music credits recorded.
 | General Manager for Alexander H. Cohen | Roy Somlyo |
 | General Press Representative | James D Proctor |
 | Press Representative | Lawrence Belling, Max Gendel |
+| Production Assistant | Gloria Banta, Jan Monkhouse |
 | Production Stage Manager | Jake Hamilton, John Drew Devereaux |
 | Production Supervisor | Jerry Adler |
 | Stage Manager | Jake Hamilton, Robert Hewitt |

@@ -204,6 +204,10 @@ people:
       role: "Staging"
       name: "Victor Wolfson"
       person_id: "107265"
+    - department: "direction"
+      role: "Director"
+      name: "Victor Wolfson"
+      person_id: "107265"
     - department: "design"
       role: "scenic designer"
       name: "Irene Sharaff"
@@ -360,6 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Victor Wolfson |
 | Staging | Victor Wolfson |
 | director (staging) | Victor Wolfson |
 
@@ -426,3 +431,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crime and Punishment (play)](https://en.wikipedia.org/wiki/Crime_and_Punishment_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crime-and-punishment-7933): opening-night credits, orchestra and understudies.

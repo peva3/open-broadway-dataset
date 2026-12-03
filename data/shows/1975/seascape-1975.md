@@ -238,6 +238,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Tilton"
+      name: "Elizabeth Holloway"
+      person_id: "29607"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -518,6 +521,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | Michael O'Rand |
+| Assistant to Mr. Tilton | Elizabeth Holloway |
 | General Manager | Michael Kasdan |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Press Associate | Maria Cristina Pucci, Stanley F. Kaminsky |

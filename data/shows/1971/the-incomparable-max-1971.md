@@ -392,6 +392,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to Mr. Abbott"
+      name: "Evelyn Petrillo"
+      person_id: "32977"
+    - role: "Assistant to Mr. Freedman"
+      name: "Kelly English"
+      person_id: "63082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -578,6 +584,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Stephen Schnetzer |
+| Assistant to Mr. Abbott | Evelyn Petrillo |
+| Assistant to Mr. Freedman | Kelly English |
 | Casting | Frederick Brahms |
 | General Manager | Al Goldin |
 | Press Representative | David Powers |

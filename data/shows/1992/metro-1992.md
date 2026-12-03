@@ -495,6 +495,18 @@ people:
       role: "Sound Designer"
       name: "Jaroslaw Regulski"
       person_id: "53086"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Brian Monahan"
+      person_id: "12916"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mary Myers"
+      person_id: "76139"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Laura Manteuffel"
+      person_id: "64964"
   producers:
     - role: "executive producer"
       name: "Donald C Farber"
@@ -581,12 +593,39 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
+    - role: "Moving Light Programmer"
+      name: "Brad Malkus"
+      person_id: "ibdbp-bradmalkus"
+    - role: "Associate Company Manager"
+      name: "Laura Green"
+      person_id: "64914"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Music Preparation Supervisor"
+      name: "Peter R Miller"
+      person_id: "89390"
+    - role: "Music Preparation Supervisor"
+      name: "Miller Music Services"
+      person_id: "79963"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant Vocal Coach"
+      name: "Barbara Maier Gustern"
+      person_id: "ibdbp-barbaramaiergustern"
+    - role: "Assistant Vocal Coach"
+      name: "Joseph Gustern"
+      person_id: "ibdbp-josephgustern"
+    - role: "Assistant Vocal Coach"
+      name: "Ellen Latorraca"
+      person_id: "ibdbp-ellenlatorraca"
+    - role: "Assistant Vocal Coach"
+      name: "Stacy Jones"
+      person_id: "ibdbp-stacyjones"
+    - role: "Assistant Vocal Coach"
+      name: "Sean Grover"
+      person_id: "ibdbp-seangrover"
   orchestra:
     - instrument: "Trumpet 1"
       performer: "Jeffrey Kievit"
@@ -890,7 +929,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Mary Myers |
+| Assistant Lighting Design by | Laura Manteuffel |
 | Associate Lighting Design | Brian Monahan |
+| Associate Lighting Design by | Brian Monahan |
 | Costume Design | Juliet Polcsa, Marie Anne Chiment |
 | Costume Designer | Juliet Polcsa, Marie Anne Chiment |
 | Lighting Design | Ken Billington |
@@ -920,16 +962,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Michael Pule |
+| Assistant Vocal Coach | Barbara Maier Gustern, Ellen Latorraca, Joseph Gustern, Sean Grover, Stacy Jones |
+| Associate Company Manager | Laura Green |
 | Company Manager | Stanley D Silver |
 | Dance Captain | Bill Burns |
 | English Vocal Coach | William Young |
 | General Manager | Leonard Soloway |
+| Moving Light Programmer | Brad Malkus |
+| Music Preparation Supervisor | Miller Music Services, Peter R Miller |
 | Musical Coordinator | John Monaco |
-| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Susan L Schulman |
+| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
 | Production Stage Manager | Beverley Randolph |
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Dale Kaufman |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Michael Pule |
 | company manager | Stanley D Silver |

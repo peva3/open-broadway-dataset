@@ -345,11 +345,11 @@ people:
       name: "Micki Grant"
       person_id: "79504"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Danny Holgate"
       person_id: "21177"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Neal Tate"
       person_id: "84021"
     - department: "music"
@@ -677,8 +677,8 @@ No guest appearances recorded.
 | Conductor | Coleridge Taylor Perkinson |
 | Lyricist | Micki Grant |
 | Music Orchestrations | Danny Holgate |
-| Music orchestrated by | Danny Holgate, Neal Tate |
 | Musical Director | Coleridge Taylor Perkinson |
+| Orchestrator | Danny Holgate, Neal Tate |
 | assistant conductor | William Gregg Hunter |
 | dance music arranger | Carl Maultsby |
 | lyricist | Micki Grant |

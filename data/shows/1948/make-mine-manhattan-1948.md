@@ -520,6 +520,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nick (First Avenue Gets Ready)"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Anything Can Happen In New York\" Singer"
+      performer: "Larry Carr"
+      person_id: "ibdbp-larrycarr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Anything Can Happen In New York\" Dancer"
+      performer: "Nelle Fisher"
+      person_id: "84245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Anything Can Happen In New York\" Dancer"
+      performer: "Tommy Morton"
+      person_id: "105753"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "The Actress; The Model"
       performer: "Stephanie Augustine"
@@ -737,6 +765,12 @@ people:
     - role: "Press Representative"
       name: "Michael O'Shea"
       person_id: "79027"
+    - role: "Production Assistant"
+      name: "Ann Brooks Oakman"
+      person_id: "5202"
+    - role: "Assistant to Mr. Short"
+      name: "William Strahlman"
+      person_id: "111546"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -991,11 +1025,13 @@ No pre-Broadway engagement recorded.
 | "A Night Out" Performer; "Penny Gum Machine" Performer; "The Good Old Days" Performer; A Delegate; Another Delegate; Bassett; Herman W. Willoughby, Jr.; Mr. Bigelow; Still Another Delegate; Street Cleaner | Sid Caesar |
 | "Anything Can Happen In New York" Dancer | Skip Randall |
 | "Anything Can Happen In New York" Dancer | Therese Miele |
+| "Anything Can Happen In New York" Dancer | Tommy Morton |
 | "Anything Can Happen In New York" Dancer | Betty Lind |
 | "Anything Can Happen In New York" Dancer | Wayne Lamb |
 | "Anything Can Happen In New York" Dancer | Hal Loman |
 | "Anything Can Happen In New York" Dancer | Annabelle Gold |
 | "Anything Can Happen In New York" Dancer | Louise Ferrand |
+| "Anything Can Happen In New York" Dancer | Nelle Fisher |
 | "Anything Can Happen In New York" Dancer; "Gentleman Friend" Performer; "Saturday Night in Central Park" Dancer; Dancer; The Horse | Hal Loman |
 | "Anything Can Happen In New York" Dancer; "I Fell in Love With You" Dancer; "Saturday Night in Central Park" Dancer; Nurse; The Heroine | Ina Kurland |
 | "Anything Can Happen In New York" Dancer; "Saturday Night in Central Park" Dancer; Ballroom Dancer; Dancer | Willis Brunner |
@@ -1011,6 +1047,7 @@ No pre-Broadway engagement recorded.
 | "Anything Can Happen In New York" Dancer; The Lackeys | Wayne Lamb |
 | "Anything Can Happen In New York" Singer | Ed Chappel |
 | "Anything Can Happen In New York" Singer | Eric Brotherson |
+| "Anything Can Happen In New York" Singer | Larry Carr |
 | "Anything Can Happen In New York" Singer; "I Fell in Love With You" Singer; "Phil The Fiddler" Singer; "Saturday Night in Central Park" Singer; Passerby; Singer; Slovanian; The Boy; The Choir; The Clerks | Ed Chappel |
 | "Anything Can Happen In New York" Singer; "I Fell in Love With You" Singer; Ballroom Dancer; Singer; The Choir | Stephanie Augustine |
 | "Anything Can Happen In New York" Singer; "I Fell In Love With You" Singer; Passer-by; Photographer; The Choir; The Clerks; The Lackeys | William Biff McGuire |
@@ -1038,6 +1075,7 @@ No pre-Broadway engagement recorded.
 | Great Aunt | Rhoda Johannson |
 | Mother-in-law | Jean Jones |
 | Mother; "Anything Can Happen In New York" Dancer; "Saturday Night in Central Park" Dancer; Ballroom Dancer; Dancer | Phyllis Mayo |
+| Nick (First Avenue Gets Ready) | David Burns |
 | Passer-by | Biff McGuire |
 | Patient | Max Showalter |
 | Performer | Susan Svetlik |
@@ -1126,12 +1164,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner |
+| Assistant to Mr. Short | William Strahlman |
 | Associate Press Representative | Abner D Klipstein |
 | Casting | Jane Deacy, Maurice Lapue |
 | General Manager | Al Goldin |
 | General Press Representative | Bill Doll, Michel Mok |
 | General Stage Manager | Don Hershey |
 | Press Representative | Dick Williams, Michael O'Shea |
+| Production Assistant | Ann Brooks Oakman |
 | Stage Manager | Francis Spencer, Sterling Mace |
 | advertising | Lawrence Weiner |
 | assistant to mr. short | William Strahlman |

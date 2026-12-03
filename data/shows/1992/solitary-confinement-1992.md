@@ -301,9 +301,6 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,7 +486,7 @@ No guest appearances recorded.
 | 2nd Assistant Stage Manager | Michael J Thompson |
 | 2nd Assistant. Stage Manager | Michael J Thompson |
 | 2nd assistant stage manager | Michael J Thompson |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Bruce Gooch |
 | Company Manager | Brig Berney |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |

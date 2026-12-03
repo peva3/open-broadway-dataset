@@ -201,6 +201,22 @@ people:
       role: "Lighting Designer"
       name: "Dennis Parichy"
       person_id: "23065"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Stephen Bishop"
+      person_id: "pbp-stephenbishop"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sue Gandy"
+      person_id: "101923"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeremy Kumin"
+      person_id: "ibdbp-jeremykumin"
   producers:
     - role: "associate producer"
       name: "David Young"
@@ -278,15 +294,15 @@ people:
     - role: "Stage Manager"
       name: "Brian Kaufman"
       person_id: "12885"
-    - role: "Press Representative"
-      name: "Keith Sherman Associates"
-      person_id: "63023"
     - role: "Press Associate"
       name: "Kevin P McAnarney"
       person_id: "63696"
     - role: "Press Associate"
       name: "Stuart Ginsberg"
       person_id: "101832"
+    - role: "Sound Consultant"
+      name: "Tom Morse"
+      person_id: "105525"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -447,8 +463,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Sue Gandy |
+| Assistant Lighting Design by | Jeremy Kumin |
+| Assistant Scenic Design by | Vicki Davis |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
+| Hair Designer | Stephen Bishop |
 | Lighting Design | Dennis Parichy |
 | Lighting Designer | Dennis Parichy |
 | Scenic Design | Marjorie Kellogg |
@@ -475,8 +495,9 @@ No music credits recorded.
 | Casting | Pat McCorkle |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Associate | Jim Byk, Kevin P McAnarney, Stuart Ginsberg |
-| Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |
+| Press Representative | Keith Sherman &amp; Associates |
 | Production Stage Manager | Pamela Singer |
+| Sound Consultant | Tom Morse |
 | Stage Manager | Brian A Kaufman, Brian Kaufman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Elizabeth M Blitzer |

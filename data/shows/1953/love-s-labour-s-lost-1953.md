@@ -219,10 +219,6 @@ people:
       role: "Director"
       name: "Albert Marre"
       person_id: "2158"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Richard Baldridge"
-      person_id: "92488"
     - department: "design"
       role: "costume designer"
       name: "Robert Fletcher"
@@ -253,6 +249,9 @@ people:
     - role: "Company Manager"
       name: "Gilman Haskell"
       person_id: "40570"
+    - role: "Production Supervisor"
+      name: "Lemuel Ayers"
+      person_id: "65915"
     - role: "Stage Manager"
       name: "Burry Fredrik"
       person_id: "13535"
@@ -395,7 +394,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Richard Baldridge |
 | Director | Albert Marre |
 | director (staging) | Albert Marre |
 
@@ -421,6 +419,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Gilman Haskell |
 | Press Representative | Philip Bloom |
+| Production Supervisor | Lemuel Ayers |
 | Stage Manager | Burry Fredrik, Richard Baldridge |
 | production supervisor | Lemuel Ayers |
 

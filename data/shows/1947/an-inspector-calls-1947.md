@@ -162,10 +162,13 @@ people:
       person_id: "2095"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
+    - role: "Production Assistant"
+      name: "Al Checco"
+      person_id: "1550"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,6 +326,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Albert H Rosen |
 | Press Representative | Marian Byram, Phyllis Perlman |
+| Production Assistant | Al Checco |
 | Stage Manager | Frank S Stevens |
 | general manager | Albert H Rosen |
 | press representative | Phyllis Perlman |

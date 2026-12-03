@@ -380,6 +380,22 @@ people:
       role: "Orchestrations"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Composer"
+      name: "Ernest G. Schweikert"
+      person_id: "pbp-ernestgschweikert"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Reardon"
+      person_id: "pbp-frankreardon"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irving Phillips"
+      person_id: "pbp-irvingphillips"
     - department: "direction"
       role: "Director"
       name: "Jack Donohue"
@@ -404,6 +420,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "Producer"
       name: "Paula Stone"
@@ -411,6 +439,9 @@ people:
     - role: "Producer"
       name: "Michael Sloane"
       person_id: "pbp-michaelsloane"
+    - role: "Producer"
+      name: "Mike Sloane"
+      person_id: "ibdbp-mikesloane"
   crew:
     - role: "stage manager"
       name: "Chet O'Brien"
@@ -621,8 +652,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ernest G. Schweikert |
+| Lyricist | Frank Reardon |
 | Musical Director | Frederick Dvonch |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 
 ## Direction and Choreography
 
@@ -636,15 +670,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | lighting designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Michael Sloane, Paula Stone |
+| Producer | Michael Sloane, Mike Sloane, Paula Stone |
 
 ## Stage Crew
 
@@ -707,4 +744,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rumple (musical)](https://en.wikipedia.org/wiki/Rumple_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rumple-2655): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

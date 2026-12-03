@@ -490,7 +490,7 @@ people:
       name: "Dorothy Fields"
       person_id: "25071"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
@@ -505,10 +505,6 @@ people:
       role: "Additional orchestrations by"
       name: "Billy May"
       person_id: "pbp-billymay"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Don Rebic"
-      person_id: "24078"
     - department: "writing"
       role: "conceiver"
       name: "Bob Fosse"
@@ -696,9 +692,15 @@ people:
     - role: "Company Manager"
       name: "Kathleen Lowe"
       person_id: "62509"
-    - role: "Advertising"
-      name: "Fisher  Co"
-      person_id: "33787"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Assistant to Mr. Fosse"
+      name: "Gwen Verdon"
+      person_id: "42421"
+    - role: "Associate Dance Captain"
+      name: "Chet Walker"
+      person_id: "17577"
   orchestra:
     - instrument: "trombone"
       performer: "Bob Hankle"
@@ -1451,12 +1453,11 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Billy May, Fred Werner, Richard Bellis |
 | Additional orchestrations by | Billy May, Fred Werner, Richard Bellis |
-| Assistant Conductor | Don Rebic |
 | Composer | Cy Coleman |
 | Lyricist | Dorothy Fields |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Fred Werner |
+| Orchestrator | Ralph Burns |
 | assistant conductor | Don Rebic |
 | composer | Cy Coleman |
 | lyricist | Dorothy Fields |
@@ -1503,13 +1504,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher  Co, Fisher &amp; Co. |
+| Advertising | Fisher &amp; Co. |
 | Assistant Stage Manager | David Blackwell |
+| Assistant to Mr. Fosse | Gwen Verdon |
+| Associate Dance Captain | Chet Walker |
 | Casting | Howard Feuer |
 | Company Manager | Kathleen Lowe, Kathy Lowe |
 | Dance Captain | Mimi Quillin |
 | General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Jeffrey Richards Associates |
+| Music Contractor | John Miller |
 | Production Manager | Phil Friedman |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Lani Ball |

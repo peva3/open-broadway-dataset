@@ -675,6 +675,21 @@ people:
     - role: "Press Associate"
       name: "Louise Weiner"
       person_id: "69655"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Production Associate"
+      name: "Milton Chwasky"
+      person_id: "ibdbp-miltonchwasky"
+    - role: "Production Assistant"
+      name: "Davina Crawford"
+      person_id: "22460"
+    - role: "Assistant to Motley"
+      name: "Don Foote"
+      person_id: "23963"
+    - role: "Assistant to Mr. Ter-Artunian"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -895,10 +910,14 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Frank Rowley, Harry Clark |
+| Assistant to Motley | Don Foote |
+| Assistant to Mr. Ter-Artunian | Klaus Holm |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor, Max Gendel |
 | Press Associate | Louise Weiner |
+| Production Assistant | Davina Crawford |
+| Production Associate | Hildy Parks, Milton Chwasky |
 | Production Stage Manager | Jean Barrere |
 | Sound Consultant | Robert Liftin |
 | Stage Manager | Jake Hamilton |

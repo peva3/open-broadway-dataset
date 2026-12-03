@@ -260,7 +260,7 @@ people:
       name: "Norman L Berman"
       person_id: "85429"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
     - department: "writing"
@@ -532,8 +532,8 @@ No guest appearances recorded.
 | Conductor | Robert Billig |
 | Lyricist | Judd Woldin |
 | Music Orchestrations | Robert M Freedman |
-| Music orchestrated by | Robert M Freedman |
 | Musical Director | Robert Billig |
+| Orchestrator | Robert M Freedman |
 | Vocal Arrangements | Norman L Berman |
 | Vocal arrangements by | Norman L Berman |
 | composer | Judd Woldin |

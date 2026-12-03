@@ -142,9 +142,6 @@ people:
     - role: "Associate Producer"
       name: "Terrence Shank"
       person_id: "103497"
-    - role: "Associate Producer"
-      name: "Robert Waters"
-      person_id: "94967"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,7 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Robert Waters, Terrence Shank |
+| Associate Producer | Terrence Shank |
 | Producer | Elmer and Jalmia, Jon Voight, Susan Bloom |
 | associate producer | Terrence Shank |
 | producer | Jon Voight |

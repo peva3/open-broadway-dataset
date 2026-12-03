@@ -250,15 +250,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Assistant Stage Manager"
       name: "John Weeks"
       person_id: "58802"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Representative"
       name: "Bryant Montiro"
       person_id: "ibdbp-bryantmontiro"
@@ -664,10 +658,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | John F Weeks, John Weeks |
 | Company Manager | Mark Andrews |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Bill Miller, Bryan Montiro, Bryant Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
 | Production Stage Manager | Fred Reinglas |

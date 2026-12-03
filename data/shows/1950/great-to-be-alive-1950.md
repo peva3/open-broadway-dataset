@@ -381,8 +381,40 @@ people:
       role: "Vocal Arrangements"
       name: "Crane Calder"
       person_id: "20015"
+    - department: "music"
+      role: "Composer"
+      name: "Abraham Ellstein"
+      person_id: "611"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Bullock"
+      person_id: "108958"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Donald J Walker"
+      person_id: "24283"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Crane Calder"
+      person_id: "20015"
     - department: "writing"
       role: "bookwriter"
+      name: "Sylvia Regan"
+      person_id: "102710"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Walter Bullock"
+      person_id: "108958"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sylvia Regan"
       person_id: "102710"
     - department: "direction"
@@ -441,6 +473,34 @@ people:
       role: "Assistant Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Wig Designer"
+      name: "David Lerch"
+      person_id: "21984"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Elizabeth Arden"
+      person_id: "29485"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Elizabeth Arden"
+      person_id: "29485"
   producers:
     - role: "producer (in association with)"
       name: "Russell Markert"
@@ -497,6 +557,18 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Production Stage Manager"
+      name: "BD Kranz"
+      person_id: "7987"
+    - role: "Assistant to Miss Hunter"
+      name: "Ruth Bedford"
+      person_id: "97054"
+    - role: "Assistant to Miss Tamaris"
+      name: "Rod Alexander"
+      person_id: "95248"
+    - role: "Assistant to Mr. Chaney"
+      name: "Robert Davison"
+      person_id: "93965"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -656,9 +728,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Abraham Ellstein, Robert Russell Bennett |
+| Lyricist | Walter Bullock |
 | Musical Director | Max Meth |
 | Orchestrations | Don Walker, Robert Russell Bennett |
+| Orchestrations by | Donald J Walker, Robert Russell Bennett |
 | Vocal Arrangements | Crane Calder |
+| Vocal arrangements by | Crane Calder |
 | composer | Abraham Ellstein |
 | lyricist | Walter Bullock |
 | musical director | Max Meth |
@@ -677,12 +753,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Frank Thompson |
+| Assistant Costume Design by | Frank Thompson |
 | Costume Design | Stewart Chaney |
+| Costume Designer | Stewart Chaney |
 | Hair Design | Elizabeth Arden |
+| Hair Designer | Elizabeth Arden |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Make-Up Design | Elizabeth Arden |
+| Make-up Designer | Elizabeth Arden |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | Wig Design | David Lerch |
+| Wig Designer | David Lerch |
 | assistant costume designer | Frank Thompson |
 | lighting designer | Stewart Chaney |
 | make-up designer | Elizabeth Arden |
@@ -701,10 +784,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ted Cappy |
+| Assistant to Miss Hunter | Ruth Bedford |
+| Assistant to Miss Tamaris | Rod Alexander |
+| Assistant to Mr. Chaney | Robert Davison |
 | General Manager | Robert Milford |
 | General Press Representative | Karl N Bernstein |
 | Press Representative | Harvey B Sabinson |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | BD Kranz, Ben Kranz |
 | Stage Manager | Larry Baker |
 | assistant stage manager | Ted Cappy |
 | assistant to miss hunter | Ruth Bedford |
@@ -775,4 +861,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/great-to-be-alive-2138): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

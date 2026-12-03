@@ -209,10 +209,6 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
-    - department: "music"
-      role: "Incidental music by"
-      name: "David Amram"
-      person_id: "21492"
     - department: "writing"
       role: "Writer"
       name: "Euripides"
@@ -225,6 +221,10 @@ people:
       role: "Director"
       name: "Robert Whitehead"
       person_id: "94992"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -283,9 +283,6 @@ people:
     - role: "Producer"
       name: "Barry &amp; Fran Weissler"
       person_id: "pbp-barryampfranweissler"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "assistant general manager"
       name: "Alecia Parker"
@@ -335,6 +332,15 @@ people:
     - role: "Press Representative"
       name: "Tom Trenkle"
       person_id: "105650"
+    - role: "Assistant to Mr. Whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Production Photographer"
+      name: "Jack Buxbaum"
+      person_id: "50112"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -602,13 +608,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
-| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Terry Fay |
 | Director | Robert Whitehead |
 | director | Robert Whitehead |
 
@@ -633,7 +639,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
+| Producer | Barry &amp; Fran Weissler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Bunny Austin |
 
@@ -641,11 +647,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
 | Assistant General Manager | Alecia Parker |
+| Assistant to Mr. Whitehead | Doris Blum |
 | Casting | Terry Fay |
 | General Manager | Max Allentuck |
 | General Press Representative | David Powers |
 | Press Representative | Barbara Carroll, Tom Trenkle |
+| Production Photographer | Jack Buxbaum |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Stephen Nasuta |
 | assistant general manager | Alecia Parker |

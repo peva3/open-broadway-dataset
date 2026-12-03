@@ -439,6 +439,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Rhoda Butler Blank"
+      person_id: "ibdbp-rhodabutlerblank"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily Garland"
+      performer: "Leslie Easterbrook"
+      person_id: "66678"
+      covers: null
+      start: null
+      end: null
     - character: "Lily Garland"
       performer: "Christine Ebersole"
       person_id: "17916"
@@ -504,14 +522,6 @@ people:
       role: "Composer"
       name: "Cy Coleman"
       person_id: "20159"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Nick Cerrato"
-      person_id: "84651"
     - department: "writing"
       role: "source material (based on play)"
       name: "Bruce Milholland"
@@ -546,6 +556,10 @@ people:
       person_id: "64698"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Gerald Teijelo"
+      person_id: "39949"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Gerald Teijelo"
       person_id: "39949"
     - department: "direction"
@@ -614,8 +628,8 @@ people:
       person_id: "92466"
     - department: "design"
       role: "Sound Designer"
-      name: "Robin Wagner"
-      person_id: "95189"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "associate producer"
       name: "André Pastoria"
@@ -1139,6 +1153,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Letitia Primrose | Peggy Cooper | Understudy/Swing |
 | Lily Garland | Christine Ebersole | Understudy/Swing |
 | Lily Garland | Judy Kaye | Understudy/Swing |
+| Lily Garland | Leslie Easterbrook | Understudy/Swing |
 | Max Jacobs | Craig Lucas | Understudy/Swing |
 | Oscar Jaffee | George Lee Andrews | Understudy/Swing |
 | Owen O'Malley | David Vogel | Understudy/Swing |
@@ -1146,6 +1161,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Porter | Ted Williams | Understudy/Swing |
 | Swing | Gerald Teijelo | Understudy/Swing |
 | Swing | Linda Poser | Understudy/Swing |
+| Understudy/Swing | Mark Zimmerman | Understudy/Swing |
+| Understudy/Swing | Rhoda Butler Blank | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1166,10 +1183,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Nicholas Cerrato, Nick Cerrato |
+| Assistant Conductor | Nicholas Cerrato |
 | Composer | Cy Coleman |
 | Lyricist | Adolph Green, Betty Comden |
-| Music orchestrated by | Hershy Kay |
 | Musical Director | Paul Gemignani |
 | Orchestrator | Hershy Kay |
 | assistant conductor | Nick Cerrato |
@@ -1182,6 +1198,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Gerald Teijelo |
 | Assistant Choreographer | Gerald Teijelo |
 | Assistant to the Director | Ruth Mitchell |
 | Director | Harold Prince |
@@ -1205,7 +1222,7 @@ No guest appearances recorded.
 | Scenic Design | Robin Wagner |
 | Scenic Designer | Robin Wagner |
 | Sound Design | Jack Mann |
-| Sound Designer | Robin Wagner |
+| Sound Designer | Jack Mann |
 | costume designer | Florence Klotz |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |

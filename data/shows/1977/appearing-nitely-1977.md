@@ -105,7 +105,7 @@ people:
     - department: "design"
       role: "Lighting Design"
       name: "Daniel Adams"
-      person_id: "pbp-danieladams"
+      person_id: "ibdbp-danieladams"
     - department: "design"
       role: "Costume Designer"
       name: "J Allen Highfill"
@@ -113,7 +113,7 @@ people:
     - department: "design"
       role: "Lighting Designer"
       name: "Daniel Adams"
-      person_id: "pbp-danieladams"
+      person_id: "ibdbp-danieladams"
     - department: "design"
       role: "Sound Designer"
       name: "Jack Mann"
@@ -125,9 +125,6 @@ people:
     - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
-    - role: "Associate Producer"
-      name: "George Boyd"
-      person_id: "38409"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -270,7 +267,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | George Boyd |
 | Producer | Ron Delsener |
 | producer | Ron Delsener |
 

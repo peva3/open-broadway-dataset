@@ -549,6 +549,15 @@ people:
     - role: "General Manager"
       name: "Barney Klawans"
       person_id: "8467"
+    - role: "Assistant to Miss Morley"
+      name: "Dale Clement"
+      person_id: "ibdbp-daleclement"
+    - role: "Assistant to Miss Morley"
+      name: "Jean Vaughn"
+      person_id: "53788"
+    - role: "Assistant to Mr. Larkin"
+      name: "Blanche Wise"
+      person_id: "11883"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1078,6 +1087,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Morley | Dale Clement, Jean Vaughn |
+| Assistant to Mr. Larkin | Blanche Wise |
 | General Manager | Barney Klawans, Thomas Kilpatrick |
 | General Press Representative | Leo Freedman |
 | General Stage Manager | Lucia Victor |

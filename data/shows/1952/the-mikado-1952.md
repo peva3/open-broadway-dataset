@@ -206,6 +206,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peep-Bo (one of Three Sisters, ward of Ko-Ko)"
+      performer: "Dorothy MacNeil"
+      person_id: "ibdbp-dorothymacneil"
+      billing: null
+      start: null
+      end: null
+      note: null
     - character: "School Girl"
       performer: "Stella Matthews"
       person_id: "ibdbp-stellamatthews"
@@ -541,6 +548,7 @@ No pre-Broadway engagement recorded.
 | Noble | Michael Rich |
 | Noble | Stanley Propper |
 | Peep-Bo | Dorothy MacNeill |
+| Peep-Bo (one of Three Sisters, ward of Ko-Ko) | Dorothy MacNeil |
 | Pish-Tush | Frank Rogier |
 | Pitti-Sing | Mary Roche |
 | Pooh-Bah | Robert Eckles |

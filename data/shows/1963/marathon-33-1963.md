@@ -468,15 +468,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Strasberg"
       person_id: "58617"
-    - role: "Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
-    - role: "Press Representative"
-      name: "Midori Tsuji"
-      person_id: "79523"
-    - role: "Press Representative"
-      name: "Shirley Herz"
-      person_id: "99918"
+    - role: "Assistant to Miss Crawford"
+      name: "Richard Chandler"
+      person_id: "ibdbp-richardchandler"
     - role: "Advertising Representative"
       name: "Fred Golden"
       person_id: "36413"
@@ -745,8 +739,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising Representative | Blaine Thompson, Fred Golden |
 | Assistant Stage Manager | Gordon Phillips, John Strasberg |
+| Assistant to Miss Crawford | Richard Chandler |
 | Press | Midori Tsuji, Shirley Herz |
-| Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Midori Tsuji, Shirley Herz |
+| Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Martin Fried |
 | Production Supervisor | Lee Strasberg |
 | Stage Manager | Bernard Pollack |

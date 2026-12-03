@@ -961,6 +961,10 @@ people:
       performer: "Bud Freeman"
       person_id: "13376"
       chair: null
+    - instrument: "Musician"
+      performer: "Bud Freeman and The Summa Cum Laude"
+      person_id: "ibdbp-budfreemanandthesummacumlaude"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -1222,7 +1226,7 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Musician | Bud Freeman, The Benny Goodman Sextet |
+| Musician | Bud Freeman, Bud Freeman and The Summa Cum Laude, The Benny Goodman Sextet |
 | musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Other Credits

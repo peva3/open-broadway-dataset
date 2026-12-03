@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hatty Stowe"
+      performer: "Phyllis Renee Campbell"
+      person_id: "ibdbp-phyllisreneecampbell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -377,6 +384,7 @@ No pre-Broadway engagement recorded.
 | Harriet Beecher Stowe | "i" Helen Hayes |
 | Harriet Beecher Stowe | Helen Hayes |
 | Hatty Stowe | Phyllis Rene Campbell |
+| Hatty Stowe | Phyllis Renee Campbell |
 | Henry Ward Beecher | Richard Wilder |
 | Isabella Beecher | Ethel Craft |
 | James Beecher | Val Wrenne |

@@ -279,6 +279,9 @@ people:
     - role: "Stage Manager"
       name: "Paul Shiers"
       person_id: "87982"
+    - role: "Production Associate"
+      name: "William Hammerstein"
+      person_id: "110796"
   orchestra:
     - instrument: "violin and bassoon"
       performer: "David Edelman"
@@ -531,6 +534,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | William Hammerstein |
 | Production Stage Manager | David M Pardoll |
 | Stage Manager | Paul Shiers |
 | production associate | William Hammerstein |

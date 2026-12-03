@@ -494,6 +494,9 @@ people:
     - role: "Stage Manager"
       name: "Glenn Coulter"
       person_id: "40959"
+    - role: "Assistant to Mr. Rice"
+      name: "Paul C Krebs"
+      person_id: "87493"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -835,6 +838,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Triggs |
+| Assistant to Mr. Rice | Paul C Krebs |
 | Business Manager | Victor Samrock |
 | Casting | Jane Broder |
 | Press Representative | Phil Stevenson, William Fields |

@@ -263,6 +263,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Helga"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      covers: null
+      start: null
+      end: null
+    - character: "Marc, Man #2, Consul Sharpless"
+      performer: "Michael Hammond"
+      person_id: "78746"
+      covers: null
+      start: null
+      end: null
+    - character: "Song Liling, Comrade Chin"
+      performer: "Francis Jue"
+      person_id: "35027"
+      covers: null
+      start: null
+      end: null
+    - character: "Rene Gallimard"
+      performer: "Curt Karibalis"
+      person_id: "20112"
+      covers: null
+      start: null
+      end: null
+    - character: "Helga"
+      performer: "Anita Keal"
+      person_id: "5129"
+      covers: null
+      start: null
+      end: null
+    - character: "Renee"
+      performer: "Kathleen McCall"
+      person_id: "ibdbp-kathleenmccall"
+      covers: null
+      start: null
+      end: null
+    - character: "Song Liling, Comrade Chin, Suzuki, Shu Fang"
+      performer: "Chris Odo"
+      person_id: "17751"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,6 +336,14 @@ people:
       role: "Live Music Arrangements"
       name: "Yukio Tsuji"
       person_id: "112341"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Giacomo Puccini"
+      person_id: "40407"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lucia Hwong"
+      person_id: "69760"
     - department: "writing"
       role: "playwright"
       name: "David Henry Hwang"
@@ -365,11 +415,43 @@ people:
     - department: "design"
       role: "Associate Scenic Design"
       name: "Duke Durfee"
-      person_id: "pbp-dukedurfee"
+      person_id: "ibdbp-dukedurfee"
     - department: "design"
       role: "Associate Costume Design"
       name: "John Dunn"
       person_id: "57328"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eiko Ishioka"
+      person_id: "28713"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eiko Ishioka"
+      person_id: "28713"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Duke Durfee"
+      person_id: "ibdbp-dukedurfee"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "John Dunn"
+      person_id: "57328"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Campayno"
+      person_id: "56264"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -456,6 +538,30 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jon Krause"
       person_id: "59039"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Assistant to Mr. Dexter"
+      name: "Miguel Braganza Jr."
+      person_id: "79547"
+    - role: "Production Associate"
+      name: "June Reimer"
+      person_id: "61495"
+    - role: "Assistant to Phillips"
+      name: "Brian Nason"
+      person_id: "12919"
+    - role: "Assistant to Ms. Ishioka"
+      name: "Susan O'Donnell"
+      person_id: "102153"
   orchestra:
     - instrument: "violin and percussion"
       performer: "Jason Hwang"
@@ -1383,10 +1489,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Comrade Chin; Shu Fang; Song Liling; Suzuki | Alec Mapa | Understudy/Swing |
 | Girl in Magazine; Renee; Woman at Party | Elizabeth Hess | Understudy/Swing |
+| Helga | Catherine Byers | Understudy/Swing |
+| Helga | Anita Keal | Understudy/Swing |
 | Helga | Kathleen Chalfant | Understudy/Swing |
 | M. Toulon | Tom Klunis | Understudy/Swing |
+| Marc, Man #2, Consul Sharpless | Michael Hammond | Understudy/Swing |
 | Marc; Rene Gallimard | Richard Poe | Understudy/Swing |
+| Rene Gallimard | Curt Karibalis | Understudy/Swing |
 | Renee | Kathryn Layng | Understudy/Swing |
+| Renee | Kathleen McCall | Understudy/Swing |
+| Song Liling, Comrade Chin | Francis Jue | Understudy/Swing |
+| Song Liling, Comrade Chin, Suzuki, Shu Fang | Chris Odo | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1406,6 +1519,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Giacomo Puccini, Lucia Hwong |
+| Incidental music by | Giacomo Puccini, Lucia Hwong |
 | Live Music Arrangements | Jason Hwang, Yukio Tsuji |
 | Musical Director | Lucia Hwong |
 | composer (incidental music) | Giacomo Puccini |
@@ -1423,13 +1537,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | John Dunn |
+| Associate Costume Design by | John Dunn |
 | Associate Scenic Design | Duke Durfee |
+| Associate Scenic Design by | Duke Durfee |
 | Costume Design | Eiko Ishioka |
+| Costume Designer | Eiko Ishioka |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Andy Phillips |
+| Lighting Designer | Andy Phillips |
 | Make-Up Design | Joe Campayno |
+| Make-up Designer | Joe Campayno |
 | Scenic Design | Eiko Ishioka |
+| Scenic Designer | Eiko Ishioka |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | associate costume designer | John Dunn |
 | associate scenic designer | Durfee |
 | costume designer | Eiko Ishioka |
@@ -1451,13 +1573,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
 | Assistant Stage Manager | Glen Gardali, Jon Krause |
+| Assistant to Mr. Dexter | Miguel Braganza Jr. |
+| Assistant to Ms. Ishioka | Susan O'Donnell |
+| Assistant to Phillips | Brian Nason |
 | Casting | Fran Kumin, Meg Simon |
-| General Manager | Joseph Harris |
-| General Press Representative | Springer Associates PR |
+| General Manager | Joseph Harris, Joseph Harris Associates, Inc. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Musical Coordinator | John Miller |
-| Production Stage Manager | Robert L Borod |
+| Production Associate | June Reimer |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Barry Kearsley |
-| Technical Supervisor | Jeremiah J Harris |
+| Technical Supervisor | Jeremiah J Harris, Jeremiah J. Harris Associates |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Glen Gardali |
 | assistant to mr. dexter | Miguel Braganza Jr. |
@@ -1554,6 +1680,7 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [M. Butterfly](https://en.wikipedia.org/wiki/M._Butterfly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/m-butterfly-eugene-oneill-theatre-vault-0000004705): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/m-butterfly-4497): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

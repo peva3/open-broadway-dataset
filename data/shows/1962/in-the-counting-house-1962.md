@@ -182,6 +182,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madeline Hanes"
+      performer: "Barbara Hayes"
+      person_id: "8248"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -269,6 +275,18 @@ people:
     - role: "Press Representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
+    - role: "Production Assistant to David Hays"
+      name: "Keith Cuerden"
+      person_id: "62972"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,6 +394,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Madeline Hanes | Barbara Hayes | Understudy/Swing |
 | Mary Buckley | Kate Wilkinson | Understudy/Swing |
 | Max Hartman | Ben Hammer | Understudy/Swing |
 | Woody Hartman | Martin Brooks | Understudy/Swing |
@@ -425,7 +444,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Arthur Waxman |
-| Press Representative | Harvey B Sabinson, Lee Solters |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro, Harvey B Sabinson, Lee Solters |
+| Production Assistant to David Hays | Keith Cuerden |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Otis Young |
 | press representative | Lee Solters |

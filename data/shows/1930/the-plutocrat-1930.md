@@ -183,6 +183,9 @@ people:
     - role: "Producer"
       name: "Ivah Wills Coburn"
       person_id: "49089"
+    - role: "Producer"
+      name: "Mrs. Charles Coburn"
+      person_id: "ibdbp-mrscharlescoburn"
   crew: []
   orchestra: []
   replacements: []
@@ -320,7 +323,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Charles Coburn, Ivah Wills Coburn |
+| Producer | Charles Coburn, Ivah Wills Coburn, Mrs. Charles Coburn |
 | producer | Charles Coburn |
 
 ## Stage Crew
@@ -370,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-plutocrat-11059): opening-night credits, orchestra and understudies.

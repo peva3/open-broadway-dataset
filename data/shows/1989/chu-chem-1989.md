@@ -321,7 +321,7 @@ people:
       name: "Jack Wohl"
       person_id: "50762"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "writing"
@@ -487,9 +487,6 @@ people:
     - role: "Assistant to the General Manager"
       name: "Richard Shulman"
       person_id: "93146"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Brett Alan Sommer"
@@ -735,7 +732,7 @@ No guest appearances recorded.
 | Composer | Mitch Leigh |
 | Lyricist | Jack Wohl, Jim Haines |
 | Music Orchestrations | Michael Gibson |
-| Music orchestrated by | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | composer | Mitch Leigh |
 | lyricist | Jack Wohl |
 | musical director | "i" Don Jones |
@@ -780,7 +777,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Company Manager | Erich Hamner |
 | Assistant Stage Manager | David Stoll |
 | Assistant to the General Manager | Richard Shulman |

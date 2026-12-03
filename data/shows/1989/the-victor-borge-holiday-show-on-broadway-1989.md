@@ -120,6 +120,9 @@ people:
     - role: "Advertising"
       name: "Tract Advertising"
       person_id: "106059"
+    - role: "Assistant to Mr. Borge"
+      name: "Jim Colias"
+      person_id: "55461"
     - role: "Press Associate"
       name: "Kevin P McAnarney"
       person_id: "63696"
@@ -255,6 +258,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Tract Advertising |
+| Assistant to Mr. Borge | Jim Colias |
 | Company Manager | Dana FX Amendola |
 | General Press Representative | Daniel JP Kellachan |
 | Press Associate | Kevin P McAnarney |

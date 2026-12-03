@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Man"
+      performer: "Gene Troobnick"
+      person_id: "ibdbp-genetroobnick"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,6 +245,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dog | L. P. |
 | Man | Gene Trobnic |
+| Man | Gene Troobnick |
 | Woman | Marian Seldes |
 
 Roles are alphabetical; the source does not preserve billing order.

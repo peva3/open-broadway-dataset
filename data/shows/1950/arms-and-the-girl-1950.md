@@ -471,12 +471,40 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on play)"
       name: "Armina Marshall"
       person_id: "6666"
     - department: "writing"
       role: "bookwriter"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rouben Mamoulian"
       person_id: "96432"
     - department: "direction"
@@ -507,6 +535,14 @@ people:
       role: "Scenic Design"
       name: "Horace Armistead"
       person_id: "47264"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
   producers:
     - role: "producer (in association with)"
       name: "Anthony Brady Farrell"
@@ -752,8 +788,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Morton Gould |
 | Conductor | Frederick Dvonch |
+| Lyricist | Dorothy Fields |
 | Orchestrations | Morton Gould, Philip J Lang |
+| Orchestrator | Morton Gould, Philip J Lang |
 | composer | Morton Gould |
 | conductor | Frederick Dvonch |
 | orchestrator | Philip J Lang |
@@ -772,7 +811,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Scenic Design | Horace Armistead |
+| Scenic Designer | Horace Armistead |
 | scenic designer | Horace Armistead |
 
 ## Producing and Management
@@ -848,4 +889,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arms and the Girl (musical)](https://en.wikipedia.org/wiki/Arms_and_the_Girl_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/arms-and-the-girl-1864): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

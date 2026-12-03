@@ -330,7 +330,7 @@ people:
       name: "Gary Harris"
       person_id: "37712"
     - department: "design"
-      role: "Projection Designer"
+      role: "Projections by"
       name: "Ken Isaacs"
       person_id: "pbp-kenisaacs"
     - department: "design"
@@ -360,6 +360,9 @@ people:
     - role: "General Press Representative"
       name: "Nancy Love"
       person_id: "pbp-nancylove"
+    - role: "Assistant to Jules Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,7 +525,7 @@ No music credits recorded.
 | Lighting Designer | Jules Fisher |
 | Projection Consultant | Jules Fisher |
 | Projection Design | Ken Isaacs |
-| Projection Designer | Ken Isaacs |
+| Projections by | Ken Isaacs |
 | Scenic Design | Karl Eigsti |
 | Scenic Designer | Karl Eigsti |
 | Sound Design | Gary Harris |
@@ -543,6 +546,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jules Fisher | Marc B Weiss |
 | General Press Representative | Mike Merrick, Nancy Love |
 | Stage Manager | Bill Callan |
 

@@ -304,6 +304,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miss Marmelstein"
+      performer: "May Muth"
+      person_id: "77741"
+      covers: null
+      start: null
+      end: null
     - character: "Sheldon Bushkin"
       performer: "Larry Gradus"
       person_id: "pbp-larrygradus"
@@ -319,6 +325,12 @@ people:
     - character: "Sheldon Bushkin"
       performer: "Eliot Feld"
       person_id: "29374"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Marmelstein, Blanche Bushkin"
+      performer: "Susan Lehman"
+      person_id: "ibdbp-susanlehman"
       covers: null
       start: null
       end: null
@@ -372,7 +384,7 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Sid Ramin"
       person_id: "100038"
     - department: "music"
@@ -551,6 +563,9 @@ people:
     - role: "Company Manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
@@ -737,6 +752,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Maurice Pulvermacher; Meyer Bushkin | Stanley Simmonds | Understudy/Swing |
 | Miss Marmelstein | Elly Stone | Understudy/Swing |
 | Miss Marmelstein | Louise Lasser | Understudy/Swing |
+| Miss Marmelstein | May Muth | Understudy/Swing |
+| Miss Marmelstein, Blanche Bushkin | Susan Lehman | Understudy/Swing |
 | Mrs. Bogen | Phoebe Brand | Understudy/Swing |
 | Ruthie Rivkin | Francine Bond | Understudy/Swing |
 | Sheldon Bushkin | Eliot Feld | Understudy/Swing |
@@ -770,8 +787,8 @@ No guest appearances recorded.
 | Dance and incidental music arranged by | Peter Howard |
 | Lyricist | Harold Rome |
 | Music Orchestrations | Sid Ramin |
-| Music orchestrated by | Sid Ramin |
 | Musical Director | Lehman Engel |
+| Orchestrator | Sid Ramin |
 | Vocal Arrangements | Lehman Engel |
 | Vocal arrangements by | Lehman Engel |
 | composer/lyricist | Harold Rome |
@@ -829,7 +846,7 @@ No guest appearances recorded.
 | Plays and Casting for David Merrick | Michael Shurtleff |
 | Press Representative | David Powers |
 | Production Stage Manager | Richard Blofson |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | May Muth |
 | advertising | Fred Golden |
 | assistant stage manager | Robert Schear |

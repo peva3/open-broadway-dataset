@@ -381,9 +381,6 @@ people:
     - role: "Advertising"
       name: "A. C. &amp; R. Advertising"
       person_id: "pbp-acampradvertising"
-    - role: "Advertising"
-      name: "A. C. & R. Advertising"
-      person_id: "ibdbp-acradvertising"
     - role: "Press Representative"
       name: "Bruce Campbell"
       person_id: "pbp-brucecampbell"
@@ -661,7 +658,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | A. C. & R. Advertising, A. C. &amp; R. Advertising |
+| Advertising | A. C. &amp; R. Advertising |
 | Casting | Fran Kumin, Meg Simon |
 | General Manager | Steven Suskin |
 | General Press Representative | Merle Debuskey |

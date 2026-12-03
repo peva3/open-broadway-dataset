@@ -170,7 +170,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Carling, Robert, Accountant, Security Guard"
+      performer: "Bill Christ"
+      person_id: "11077"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Michael Hammond"
+      person_id: "78746"
+      covers: null
+      start: null
+      end: null
+    - character: "Pamfilo, Roger, Nunez, Hotel Clerk, Bus Driver"
+      performer: "Robert Jiménez"
+      person_id: "94311"
+      covers: null
+      start: null
+      end: null
+    - character: "Ron, Dr. Waxling"
+      performer: "John Juback"
+      person_id: "ibdbp-johnjuback"
+      covers: null
+      start: null
+      end: null
+    - character: "Lauren, Jackie, Marie"
+      performer: "Mary McCann"
+      person_id: "76078"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +340,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Fight Captain"
+      name: "Mike Hodge"
+      person_id: "79600"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,10 +468,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -518,7 +549,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carling, Robert, Accountant, Security Guard | Bill Christ | Understudy/Swing |
+| Kim | Michael Hammond | Understudy/Swing |
+| Lauren, Jackie, Marie | Mary McCann | Understudy/Swing |
+| Pamfilo, Roger, Nunez, Hotel Clerk, Bus Driver | Robert Jiménez | Understudy/Swing |
+| Ron, Dr. Waxling | John Juback | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -576,6 +613,7 @@ No music credits recorded.
 | Assistant Stage Manager | Jack Gianino |
 | Casting | Alycia Aumuller, Judy Henderson |
 | Company Manager | Susan Elrod |
+| Fight Captain | Mike Hodge |
 | Press Agent | Maria Somma |
 | Production Stage Manager | Wm. Hare |
 | advertising | The Golden Group |
@@ -633,12 +671,9 @@ Middle-aged Martin Mirkhein (Griffin Dunne) is a complete failure. He has run a 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

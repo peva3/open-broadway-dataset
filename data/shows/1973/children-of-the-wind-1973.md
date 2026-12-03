@@ -162,7 +162,7 @@ people:
       person_id: "99749"
     - role: "Producer"
       name: "Buff Cobb"
-      person_id: "pbp-buffcobb"
+      person_id: "ibdbp-buffcobb"
   crew:
     - role: "production stage manager"
       name: "Larry Forde"

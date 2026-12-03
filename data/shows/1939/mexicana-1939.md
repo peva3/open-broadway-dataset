@@ -426,6 +426,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Eduardo Moncada"
+      person_id: "27624"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Mario Ruiz"
+      person_id: "ibdbp-marioruiz"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Baron"
+      person_id: "87444"
     - department: "direction"
       role: "director"
       name: "Celestino Gorostiza"
@@ -458,19 +470,14 @@ people:
       role: "Costume Design"
       name: "Augustin Lazo"
       person_id: "7715"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Julio Castellanos"
-      person_id: "61316"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Augustin Lazo"
-      person_id: "7715"
   producers:
     - role: "Producer"
       name: "Republic of Mexico"
       person_id: "pbp-republicofmexico"
-  crew: []
+  crew:
+    - role: "Costume Supervisor"
+      name: "Augustin Lazo"
+      person_id: "7715"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,7 +521,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -629,7 +635,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Paul Baron |
+| Musical Supervisor | Eduardo Moncada, Mario Ruiz |
 
 ## Direction and Choreography
 
@@ -645,9 +654,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Augustin Lazo |
-| Costume Designer | Augustin Lazo |
 | Scenic Design | Julio Castellanos |
-| Scenic Designer | Julio Castellanos |
 | costume designer | Augustin Lazo |
 | scenic designer | Julio Castellanos |
 
@@ -659,7 +666,9 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Supervisor | Augustin Lazo |
 
 ## Orchestra
 
@@ -690,7 +699,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

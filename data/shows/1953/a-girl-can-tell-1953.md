@@ -230,6 +230,9 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Herbert"
+      name: "Betty Dickman"
+      person_id: "10562"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,6 +382,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Herbert | Betty Dickman |
 | General Manager | Chandos Sweet |
 | Press Representative | Frank Goodman, Richard Maney |
 | Production Stage Manager | Nick Mayo |

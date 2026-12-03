@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Peter (their child)"
+      performer: "David Green"
+      person_id: "21792"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -438,6 +445,7 @@ No pre-Broadway engagement recorded.
 | Performer; Matilda Herrmann | Valerie Van Martens |
 | Performer; Prof. Theodore W. Herrmann | Curt Goetz |
 | Peter | David Greene |
+| Peter (their child) | David Green |
 | Prof. Theodore W. Herrmann | Curt Goetz |
 | Rev. Endicott | Whitford Kane |
 | Rosita | Elaine Carter |

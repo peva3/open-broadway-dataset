@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stanislaus"
+      performer: "Hugh Miller"
+      person_id: "47711"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -207,6 +214,7 @@ No pre-Broadway engagement recorded.
 | Mr. William Danvers | Arthur Hohl |
 | Rosamund | Chrystal Herne |
 | Stanislaus | Hugh Millar |
+| Stanislaus | Hugh Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 

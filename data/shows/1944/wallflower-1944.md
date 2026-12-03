@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wardwell James"
+      performer: "Fred Irving Lewis"
+      person_id: "36465"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -194,6 +201,14 @@ people:
       person_id: "98375"
     - department: "design"
       role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Designer"
       name: "Bianca Stroock"
       person_id: "10996"
   producers:
@@ -304,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Larry Oakleaf | Frank McNellis |
 | Mrs. Hennicut | Ann Dere |
 | Ruth Hennicutt | Mary Orr |
+| Wardwell James | Fred Irving Lewis |
 | Wardwell James | Fred Lewis |
 | Wardwell James | Frederick G Lewis |
 | Warren James | Joel Marson |
@@ -338,7 +354,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bianca Stroock |
+| Costume Designer | Bianca Stroock |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Samuel Leve |
 | costume designer | Bianca Stroock |
 | scenic designer | Samuel Leve |
 
@@ -394,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wallflower-1385): opening-night credits, orchestra and understudies.

@@ -331,7 +331,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mac Filling Station Attendant"
+    - character: "Mac (Filling Station Attendant)"
       performer: "Lew Christensen"
       person_id: "66926"
       billing: null
@@ -345,7 +345,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roy Truck Driver"
+    - character: "Roy (Truck Driver)"
       performer: "Erick Hawkins"
       person_id: "ibdbp-erickhawkins"
       billing: null
@@ -359,7 +359,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ray Truck Driver"
+    - character: "Ray (Truck Driver)"
       performer: "Eugene Loring"
       person_id: "32387"
       billing: null
@@ -560,7 +560,7 @@ No pre-Broadway engagement recorded.
 | Juryman | Frank Chamberlain |
 | Justice Hathorne | Clair Kramer |
 | King Philip | Philip Whitfield |
-| Mac Filling Station Attendant | Lew Christensen |
+| Mac (Filling Station Attendant) | Lew Christensen |
 | Mary Stone | Nancy McCord |
 | Morton | James Chartrand |
 | Motorist | Harold Christensen |
@@ -569,8 +569,8 @@ No pre-Broadway engagement recorded.
 | Mr. Scratch | George Rasely |
 | Old Man | Lee Couch |
 | Old Woman | Alice Tobin |
-| Ray Truck Driver | Eugene Loring |
-| Roy Truck Driver | Erick Hawkins |
+| Ray (Truck Driver) | Eugene Loring |
+| Roy (Truck Driver) | Erick Hawkins |
 | School Teacher | Telete Lester |
 | Simon Girty | Ernice Lawrence |
 | State Trooper | Ray Weamer |

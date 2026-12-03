@@ -430,7 +430,7 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "John Harvey"
       person_id: "57667"
     - department: "design"
@@ -438,11 +438,11 @@ people:
       name: "Dorothy Jeakins"
       person_id: "25169"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Ming Cho Lee"
       person_id: "80250"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Will Steven Armstrong"
       person_id: "110050"
   producers:
@@ -525,9 +525,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "William Becker"
       person_id: "110242"
+    - role: "Assistant to Mr. Merrick"
+      name: "Eduard Fuller"
+      person_id: "27614"
+    - role: "Production Associate"
+      name: "Michael Mindlin Jr."
+      person_id: "78993"
     - role: "Press Assistant"
       name: "Ruth Cage"
       person_id: "97082"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -784,8 +793,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Ming Cho Lee, Will Steven Armstrong |
-| Associate Lighting Design | John Harvey |
+| Assistant Scenic Design by | Ming Cho Lee, Will Steven Armstrong |
+| Associate Lighting Design by | John Harvey |
 | Costume Design | Dorothy Jeakins |
 | Costume Designer | Dorothy Jeakins |
 | Lighting Design | Jo Mielziner |
@@ -810,10 +819,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | William Becker, William Garrett |
+| Assistant to Mr. Logan | Joseph Curtis |
+| Assistant to Mr. Merrick | Eduard Fuller |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | Press Assistant | Ruth Cage |
 | Press Representative | Frank Goodman, James D Proctor, Merle Debuskey, Seymour Krawitz |
+| Production Associate | Michael Mindlin Jr. |
 | Production Stage Manager | Neil Hartley |
 | Stage Manager | John Drew Devereaux |
 | assistant stage manager | "ii" William Garrett |

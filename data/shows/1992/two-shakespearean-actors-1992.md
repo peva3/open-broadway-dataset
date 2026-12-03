@@ -359,7 +359,7 @@ people:
       name: "Bob James"
       person_id: "12039"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Bob James"
       person_id: "12039"
     - department: "writing"
@@ -874,7 +874,7 @@ No guest appearances recorded.
 | Incidental Music | Bob James |
 | Incidental music by | Bob James |
 | Music Orchestrations | Bob James |
-| Music orchestrated by | Bob James |
+| Orchestrator | Bob James |
 | orchestrator | Bob James |
 
 ## Direction and Choreography

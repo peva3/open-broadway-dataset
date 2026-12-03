@@ -114,10 +114,25 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Matthews Alternate"
+      performer: "Dan Frazer"
+      person_id: "20646"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Avery Hopwood"
+      person_id: "7831"
+    - department: "writing"
+      role: "Writer"
+      name: "Charlton Andrews"
+      person_id: "pbp-charltonandrews"
   producers:
     - role: "producer"
       name: "George W Brandt"
@@ -223,6 +238,7 @@ No pre-Broadway engagement recorded.
 | Performer | Dagmar |
 | Professor Matthews | Dan Frazier |
 | Professor Matthews | Danny Dayton |
+| Professor Matthews Alternate | Dan Frazer |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -302,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ladies-night-in-a-turkish-bath-543893): opening-night credits, orchestra and understudies.

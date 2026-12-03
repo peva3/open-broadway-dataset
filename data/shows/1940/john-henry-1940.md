@@ -615,6 +615,18 @@ people:
       role: "Musical Supervisor"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "music"
+      role: "Lyricist"
+      name: "Roark Bradford"
+      person_id: "93576"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Wolfe"
+      person_id: "51046"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Roark Bradford"
+      person_id: "93576"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Friedman"
@@ -627,12 +639,28 @@ people:
       role: "Staging"
       name: "Charles Friedman"
       person_id: "16313"
+    - department: "direction"
+      role: "Director"
+      name: "Anthony Brown"
+      person_id: "6135"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Friedman"
+      person_id: "16313"
     - department: "design"
       role: "Scenic Design"
       name: "Albert R Johnson"
       person_id: "2202"
     - department: "design"
       role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Hambleton"
       person_id: "57643"
   producers:
@@ -837,6 +865,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Leonard De Paur |
+| Composer | Jacques Wolfe |
+| Lyricist | Roark Bradford |
 | Musical Director | Don Voorhees |
 | Musical Supervisor | Leonard De Paur |
 | Orchestrator | Charles L Cooke, Hans Spialek |
@@ -847,6 +877,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anthony Brown, Charles Friedman |
 | Staging | Anthony Brown, Charles Friedman |
 | director (staging) | Charles Friedman |
 
@@ -855,7 +886,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Hambleton |
+| Costume Designer | John Hambleton |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 
 ## Producing and Management
 
@@ -915,3 +948,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Henry (musical)](https://en.wikipedia.org/wiki/John_Henry_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/john-henry-13223): opening-night credits, orchestra and understudies.

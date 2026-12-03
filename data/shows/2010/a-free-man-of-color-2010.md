@@ -728,7 +728,7 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Projection Designer"
-      name: "Batwin & Robin Productions, Inc."
+      name: "Batwin + Robin Productions, Inc."
       person_id: "ibdbp-batwinrobinproductionsinc"
     - department: "design"
       role: "Sound Designer"
@@ -1164,7 +1164,7 @@ No guest appearances recorded.
 | Make-Up Design | Cynthia Demand |
 | Make-up Designer | Cynthia Demand |
 | Projection Design | batwin + robin productions |
-| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Designer | Batwin + Robin Productions, Inc. |
 | Scenic Designer | David Rockwell |
 | Sound Design | Scott Stauffer |
 | Sound Designer | Scott Stauffer |

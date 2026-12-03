@@ -239,6 +239,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Giorgio, Ludovic"
+      performer: "John Antony"
+      person_id: "pbp-johnantony"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Augenti, Fosca's Father, Lieutenant Barri, Major Rizzolli, Lieutenant Torasso"
+      performer: "Chuck Cooper"
+      person_id: "18209"
+      covers: null
+      start: null
+      end: null
+    - character: "Giorgio"
+      performer: "Christopher Peccaro"
+      person_id: "pbp-christopherpeccaro"
+      covers: null
+      start: null
+      end: null
+    - character: "Private Augenti"
+      performer: "Luis Perez"
+      person_id: "70137"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Rizzolli"
+      performer: "Peter Reardon"
+      person_id: "89395"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant Torasso, Major Rizzolli, Lieutenant Barri, Sergeant Lombardi"
+      performer: "Andy Umberger"
+      person_id: "4913"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara, Fosca's Mother"
+      performer: "Elizabeth Ward"
+      person_id: "pbp-elizabethward"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +320,18 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on film)"
       name: "Ettore Scola"
@@ -288,6 +342,10 @@ people:
       person_id: "47878"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -386,6 +444,26 @@ people:
       role: "Assistant Hair Designer"
       name: "Robert Fama"
       person_id: "94086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -484,6 +562,15 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Technical Supervisor"
+      name: "Fred J. Gallo, Jr."
+      person_id: "ibdbp-fredjgallojr"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "bass"
       performer: "Judith Sugarman"
@@ -580,6 +667,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Les Scott"
       person_id: "66611"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Paul Ford"
+      person_id: "87607"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1292,14 +1383,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Clara | Juliet Lambert | Understudy/Swing |
+| Clara, Fosca's Mother | Elizabeth Ward | Understudy/Swing |
 | Clara; Fosca; Fosca's Mother; Mistress | Colleen Fitzpatrick | Understudy/Swing |
 | Colonel Ricci | William Parry | Understudy/Swing |
 | Doctor Tambourri; Fosca's Father; Private Augenti | Gibby Brand | Understudy/Swing |
 | Fosca | Linda Balgord | Understudy/Swing |
 | Giorgio | Matthew Porretta | Understudy/Swing |
+| Giorgio | Christopher Peccaro | Understudy/Swing |
+| Giorgio, Ludovic | John Antony | Understudy/Swing |
 | Giorgio; Ludovic | George Dvorsky | Understudy/Swing |
 | Lieutenant Barri; Lieutenant Torasso; Major Rizzolli; Sergeant Lombardi | John Leslie Wolfe | Understudy/Swing |
+| Lieutenant Torasso, Major Rizzolli, Lieutenant Barri, Sergeant Lombardi | Andy Umberger | Understudy/Swing |
+| Major Rizzolli | Peter Reardon | Understudy/Swing |
 | Private Augenti | Frank Lombardi | Understudy/Swing |
+| Private Augenti | Luis Perez | Understudy/Swing |
+| Private Augenti, Fosca's Father, Lieutenant Barri, Major Rizzolli, Lieutenant Torasso | Chuck Cooper | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1324,9 +1422,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Thad Wheeler |
 | Associate Conductor | Nicholas Archer |
+| Composer | Stephen Sondheim |
 | Conductor | Paul Gemignani |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Nick Archer |
 | composer | Stephen Sondheim |
 | conductor | Paul Gemignani |
@@ -1352,10 +1453,15 @@ No guest appearances recorded.
 | Assistant Scenic Designer | James C. Feng, Joel Reynolds, Matthew Bliss, Nancy Winters |
 | Associate Sound Designer | Scott Sanders |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Adrianne Lobel |
+| Scenic Designer | Adrianne Lobel |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Jane Greenwood |
 | hair designer | Phyllis Della |
 | lighting designer | Beverly Emmons |
@@ -1375,20 +1481,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Frank Lombardi |
 | Assistant to Mr. Lapine | BT McNicholl |
 | Associate Company Manager | Elizabeth M Blitzer |
 | Casting | Wendy Ettinger |
 | Company Manager | Nina Skriloff |
 | Dialect Coach | Deborah Hecht |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Music Preparation | Chelsea Music Services, Inc. |
 | Press Representative | James LL Morrison, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Mireya Hepner |
-| Technical Supervisor | Fred Gallo Jr. |
+| Technical Supervisor | Fred Gallo Jr., Fred J. Gallo, Jr. |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Elizabeth M Blitzer |
 | casting | Wendy Ettinger |
@@ -1405,6 +1511,7 @@ No guest appearances recorded.
 | Bass | Judith Sugarman |
 | Cello | Scott Ballantyne |
 | Horns | Michael Ishii, Ronald Sell |
+| Keyboard | Paul Ford |
 | Keyboards | Nicholas Archer, Paul Ford |
 | Percussion | Thad Wheeler |
 | Trumpet | Stu Satalof |
@@ -1505,6 +1612,7 @@ The musical is usually presented in one act. An intermission was added only for 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passion (musical)](https://en.wikipedia.org/wiki/Passion_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/passion-plymouth-theatre-vault-0000009555): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/passion-4606): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

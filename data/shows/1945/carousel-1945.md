@@ -603,6 +603,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Julie Jordan"
+      performer: "Virginia Haskins"
+      person_id: "ibdbp-virginiahaskins"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie Jordan"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -791,6 +803,15 @@ people:
     - role: "Press Representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Lisa Jalowetz"
+      person_id: "68001"
+    - role: "Assistant to Mr. White"
+      name: "John Birchenall"
+      person_id: "56910"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1064,6 +1085,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Carrie Pipperidge | Joan Keenan | Understudy/Swing |
+| Julie Jordan | Iva Withers | Understudy/Swing |
+| Julie Jordan | Virginia Haskins | Understudy/Swing |
 | Mrs. Mullin | Ruth Miller | Understudy/Swing |
 
 ## Cast Replacements
@@ -1140,6 +1163,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Herman Magidson, Verlyn Webb |
+| Assistant to Mr. Mielziner | John Harvey, Lisa Jalowetz |
+| Assistant to Mr. White | John Birchenall |
 | Company Manager | John H Potter |
 | General Press Representative | Alfred H Tamarin |
 | General Stage Manager | Andy Anderson |

@@ -460,7 +460,7 @@ people:
       name: "Julian Stein"
       person_id: "61109"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
     - department: "music"
@@ -797,8 +797,8 @@ No guest appearances recorded.
 | Dance Music by | David Baker |
 | Lyricist | Herbert Martin |
 | Music Orchestrations | Larry Wilcox |
-| Music orchestrated by | Larry Wilcox |
 | Musical Director | Julian Stein |
+| Orchestrator | Larry Wilcox |
 | Vocal Arrangements | Julian Stein |
 | Vocal arrangements by | Julian Stein |
 | composer | Michael Leonard |

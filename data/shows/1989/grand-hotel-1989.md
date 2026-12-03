@@ -526,6 +526,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elizaveta Grushinskaya"
+      performer: "Tina Paul"
+      person_id: "105142"
+      covers: null
+      start: null
+      end: null
+    - character: "Felix Von Gaigern"
+      performer: "Walter Willison"
+      person_id: "109369"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -577,6 +589,26 @@ people:
       role: "Music Orchestrations"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Composer"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "writing"
       role: "bookwriter"
       name: "Luther Davis"
@@ -589,6 +621,10 @@ people:
       role: "source material (based on play)"
       name: "Vicki Baum"
       person_id: "107087"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Luther Davis"
+      person_id: "70247"
     - department: "direction"
       role: "associate choreographer"
       name: "Ken Tosti"
@@ -631,6 +667,26 @@ people:
       person_id: "63237"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "JJ Jepson"
+      person_id: "49931"
+    - department: "direction"
+      role: "Ballroom Choreography by"
+      name: "Yvonne Marceau"
+      person_id: "112427"
+    - department: "direction"
+      role: "Ballroom Choreography by"
+      name: "Pierre Dulaine"
+      person_id: "90167"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Niki Harris"
+      person_id: "84835"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Ken Tosti"
+      person_id: "63237"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "JJ Jepson"
       person_id: "49931"
     - department: "design"
@@ -713,6 +769,50 @@ people:
       role: "Assistant Costume Design"
       name: "Ellen Ryba"
       person_id: "30001"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Maud Kersnowski"
+      person_id: "pbp-maudkersnowski"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Ellen Ryba"
+      person_id: "30001"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ann Sheffield"
+      person_id: "5418"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
   producers:
     - role: "associate producer"
       name: "Kim Poster"
@@ -829,6 +929,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Production Associate"
+      name: "Kathleen Raitt"
+      person_id: "62546"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Julianne Waldheim"
+      person_id: "ibdbp-juliannewaldheim"
+    - role: "Press Representative"
+      name: "Laura Leinweber"
+      person_id: "ibdbp-lauraleinweber"
+    - role: "Press Representative"
+      name: "Brig Berney"
+      person_id: "12997"
   orchestra:
     - instrument: "bass trombone"
       performer: "Alan Ralph"
@@ -932,7 +1050,7 @@ people:
       chair: null
     - instrument: "Trumpet"
       performer: "Burt Collins"
-      person_id: "pbp-burtcollins"
+      person_id: "ibdbp-burtcollins"
       chair: null
     - instrument: "Viola"
       performer: "Al Brown"
@@ -965,6 +1083,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Mort Silver"
       person_id: "81907"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1270,7 +1392,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95018"
+    person_id: "95017"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1345,7 +1467,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95018"
+    person_id: "95017"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1669,7 +1791,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Colonel Doctor Otternschlag; Felix Von Gaigern; General Director Preysing, Saxonia Mills | Mark Jacoby | Understudy/Swing |
+| Elizaveta Grushinskaya | Tina Paul | Understudy/Swing |
 | Elizaveta Grushinskaya; Madame Peepee; Raffaela | Penny Worth | Understudy/Swing |
+| Felix Von Gaigern | Walter Willison | Understudy/Swing |
 | Flaemmchen | Lynnette Perry | Understudy/Swing |
 | Otto Kringelein; The Gigolo | JJ Jepson | Understudy/Swing |
 | Rohna; The Chauffeur | William Ryall | Understudy/Swing |
@@ -1695,10 +1819,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Michael Kosarin |
+| Composer | George Forrest, Robert Wright |
 | Conductor | Michael Kosarin |
 | First Associate Conductor | Sande Campbell |
+| Lyricist | George Forrest, Robert Wright |
 | Music Orchestrations | Peter Matz |
 | Musical Supervisor | Wally Harper |
+| Orchestrator | Peter Matz |
 | composer (additional music) | Maury Yeston |
 | composer/lyricist | Robert Wright |
 | composer/lyricist (additional) | Maury Yeston |
@@ -1711,9 +1838,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | JJ Jepson, Ken Tosti, Niki Harris |
 | Associate Choreographer | JJ Jepson, Ken Tosti, Niki Harris |
 | Associate Director | Bruce Lumpkin |
 | Ballroom Choreography | Pierre Dulaine, Yvonne Marceau |
+| Ballroom Choreography by | Pierre Dulaine, Yvonne Marceau |
 | Choreographer | Tommy Tune |
 | Director | Tommy Tune |
 | associate choreographer | Ken Tosti |
@@ -1725,14 +1854,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Ellen Ryba, Maud Kersnowski, Mitchell Bloom |
+| Assistant Costume Design by | Ellen Ryba, Maud Kersnowski, Mitchell Bloom |
 | Assistant Scenic Design | Ann Sheffield |
+| Assistant Scenic Design by | Ann Sheffield |
 | Associate Lighting Design | Peggy Eisenhauer |
+| Associate Lighting Design by | Peggy Eisenhauer |
 | Associate Scenic Design | Stephan Olson |
+| Associate Scenic Design by | Stephan Olson |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant costume designer | Ellen Ryba |
 | assistant scenic designer | Ann Sheffield |
 | associate lighting designer | Peggy Eisenhauer |
@@ -1758,15 +1896,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jeff Capitola |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Nina Skriloff |
 | Dance Captain | Niki Harris |
 | Dialect Coach | Lilene Mansell |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Judy Jacksina |
 | Musical Coordinator | John Monaco |
+| Press Representative | Brig Berney, Julianne Waldheim, Laura Leinweber |
+| Production Associate | Kathleen Raitt |
 | Stage Manager | Bruce Lumpkin, David Wolfe, Robert Kellogg |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jeff Capitola |
@@ -1784,7 +1924,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Bass Trombone | Alan Ralph |
 | Cello | Allesandro Benetello, Anne Callahan |
 | Concert Master | Elliot Rosoff |
@@ -1907,6 +2047,7 @@ Otto offers to take Flaemmchen to Paris; he has plenty of money now, so they can
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grand Hotel (musical)](https://en.wikipedia.org/wiki/Grand_Hotel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grand-hotel-4254): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

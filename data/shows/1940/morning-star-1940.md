@@ -135,7 +135,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Young Hymie as a Boy"
+    - character: "Young Hymie (as a Boy)"
       performer: "Kenneth LeRoy"
       person_id: "63387"
       billing: null
@@ -318,7 +318,7 @@ No pre-Broadway engagement recorded.
 | Sadie | Ruth Yorke |
 | Young Hymie | Ken Leroy |
 | Young Hymie | Kenneth Le Roy |
-| Young Hymie as a Boy | Kenneth LeRoy |
+| Young Hymie (as a Boy) | Kenneth LeRoy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -134,12 +134,21 @@ people:
     - role: "Mark Hellinger Theatre General Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Music Contractor"
+      name: "Julius Held"
+      person_id: "61343"
     - role: "General Press Representative"
       name: "John Springer Associates"
       person_id: "58589"
     - role: "Press Representative"
       name: "Louise Weiner"
       person_id: "69655"
+    - role: "Production Associate"
+      name: "Ann Levack"
+      person_id: "5333"
+    - role: "Production Associate"
+      name: "Sally Black"
+      person_id: "pbp-sallyblack"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,8 +288,10 @@ No direction and choreography credits recorded.
 | General Manager | Roy A Somlyo |
 | General Press Representative | John Springer Associates |
 | Mark Hellinger Theatre General Manager | Arthur Rubin |
+| Music Contractor | Julius Held |
 | Press | John Springer Associates, Louise Weiner |
 | Press Representative | Louise Weiner |
+| Production Associate | Ann Levack, Sally Black |
 | Production Stage Manager | Bennett Thomson |
 | Production Supervisor | Jerry Adler |
 | advertising | Ingram Ash |

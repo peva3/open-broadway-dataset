@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Stafford (Duke of Buckingham)"
+      performer: "Philip Bourneuf"
+      person_id: "90534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir James Blunt"
+      performer: "John Ford"
+      person_id: "90518"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +220,16 @@ people:
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
+      name: "George Coulouris"
+      person_id: "38546"
+    - department: "direction"
+      role: "Director"
       name: "George Coulouris"
       person_id: "38546"
     - department: "design"
@@ -218,10 +240,21 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Productions"
       person_id: "103977"
+    - role: "Producer"
+      name: "Theater Productions"
+      person_id: "ibdbp-theaterproductions"
   crew: []
   orchestra: []
   replacements: []
@@ -316,6 +349,7 @@ No pre-Broadway engagement recorded.
 | Fourth Citizen | John Sylvester |
 | George, Duke of Clarence | Harold Young |
 | Henry Stafford | Philip Bourneuf |
+| Henry Stafford (Duke of Buckingham) | Philip Bourneuf |
 | Henry Tudor | Harry Irvine |
 | King Edward the Fourth | Tom Rutherfurd |
 | Lady Anne | Helen Waren |
@@ -327,6 +361,7 @@ No pre-Broadway engagement recorded.
 | Richard, Duke of York | Michael Artist |
 | Scrivener | Bertram Tanswell |
 | Second Messenger | Eugene Stuckmann |
+| Sir James Blunt | John Ford |
 | Sir James Blunt | John Ford |
 | Sir James Tyrrel | Herbert Ratner |
 | Sir Richard Ratcliffe | John Parrish |
@@ -355,12 +390,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Coulouris |
 | director | George Coulouris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | Jean Rosenthal |
+| Scenic Designer | Motley |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -368,6 +406,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Theater Productions |
 | producer | Productions |
 
 ## Stage Crew
@@ -415,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-richard-iii-1281): opening-night credits, orchestra and understudies.

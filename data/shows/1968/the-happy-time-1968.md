@@ -582,7 +582,7 @@ people:
       name: "Oscar Kosarin"
       person_id: "86235"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -621,6 +621,10 @@ people:
       role: "Associate Choreographer"
       name: "Kevin Carlisle"
       person_id: "63606"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Kevin Carlisle"
+      person_id: "63606"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -657,10 +661,6 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
-    - department: "design"
-      role: "Assistant Lighting Design"
-      name: "William H Batchelder"
-      person_id: "110724"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -753,9 +753,33 @@ people:
     - role: "Production Stage Manager"
       name: "Bob Bernard"
       person_id: "11934"
+    - role: "Music Copyist"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Contractor"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Wexler"
+      name: "Bill Cruse"
+      person_id: "ibdbp-billcruse"
+    - role: "Assistant to Mr. Wexler"
+      name: "Ken Fryer"
+      person_id: "ibdbp-kenfryer"
+    - role: "Assistant to Mr. Wittop"
+      name: "Connie Ross"
+      person_id: "19469"
+    - role: "Assistant to Miss. Rosenthal"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1134,8 +1158,8 @@ No guest appearances recorded.
 | Dance and incidental music arrangements by | Marvin Laird |
 | Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Oscar Kosarin |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Oscar Kosarin |
 | Vocal arrangements by | Oscar Kosarin |
 | composer | John Kander |
@@ -1148,6 +1172,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Kevin Carlisle |
 | Associate Choreographer | Kevin Carlisle |
 | Choreographer | Gower Champion |
 | associate choreographer | Kevin Carlisle |
@@ -1157,7 +1182,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | William H Batchelder |
 | Costume Design | Freddy Wittop |
 | Costume Designer | Freddy Wittop |
 | Lighting Design | Jean Rosenthal |
@@ -1183,12 +1207,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Dance Captain | Lowell Purvis |
+| Assistant to Miss. Rosenthal | William H Batchelder |
+| Assistant to Mr. Wexler | Bill Cruse, Ken Fryer |
+| Assistant to Mr. Wittop | Connie Ross |
 | Casting | Michael Shurtleff |
+| Casting Consultant | Michael Shurtleff |
 | Company Manager | Fred Cuneo |
 | Dance Captain | Nicole Barth |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Contractor | Morris Stonzek |
+| Music Copyist | Mathilde Pincus |
 | Press Representative | David Powers |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Manager | Michael Thoma |
 | Production Stage Manager | Bob Bernard, Bob D Bernard |
 | Stage Manager | Jeff Chambers |

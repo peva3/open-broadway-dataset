@@ -277,6 +277,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Assistant General Manager"
+      name: "Dana Hummel"
+      person_id: "ibdbp-danahummel"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -669,6 +672,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
+| Assistant General Manager | Dana Hummel |
 | Assistant Stage Manager | Bill McComb |
 | Casting | McCorkleCole Casting |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |

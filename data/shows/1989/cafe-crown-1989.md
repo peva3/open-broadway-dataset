@@ -310,7 +310,7 @@ people:
       name: "Richard Nelson"
       person_id: "93005"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -399,9 +399,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
-    - role: "Press Representative"
-      name: "Richard Kornberg +Associates"
-      person_id: "92888"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
     - role: "Advertising"
       name: "Weiner Associates"
       person_id: "ibdbp-weinerassociates"
@@ -661,7 +661,7 @@ No music credits recorded.
 | Costume Design | Santo Loquasto |
 | Costume Designer | Santo Loquasto |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Richard Nelson |
 | Lighting Designer | Richard Nelson |
 | Scenic Design | Santo Loquasto |
@@ -687,11 +687,11 @@ No music credits recorded.
 | Advertising | Lawrence Weiner And Associates, Weiner Associates |
 | Casting | Nancy Piccione, Rosemarie Tichler |
 | General Manager | Joseph Harris, Peter T Kulok |
-| Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Shirley+Herz+Associates |
+| Press Representative | Richard Kornberg &amp; Associates, Shirley+Herz+Associates |
 | Production Stage Manager | Thomas A Kelly |
 | Sound Consultant | Peter Fitzgerald |
 | Stage Manager | Lisa Buxbaum |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Lawrence Weiner And Associates |
 | casting | Rosemarie Tichler |
 | general manager | Peter T Kulok |

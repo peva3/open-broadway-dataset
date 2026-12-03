@@ -838,6 +838,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bill"
+      performer: "Rex Cooper"
+      person_id: "92311"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Esmond, Sr."
+      performer: "Crandall Diehl"
+      person_id: "20013"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Lemanteur"
+      performer: "William Diehl"
+      person_id: "110498"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Ella Spofford"
+      performer: "Alicia Krug"
+      person_id: "3531"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Lemanteur"
+      performer: "Howard Morris"
+      person_id: "47490"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorelei Lee, Dorothy Shaw"
+      performer: "Bibi Osterwald"
+      person_id: "11000"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Phyllis Beekman"
+      performer: "Lucille Udovick"
+      person_id: "69962"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Stark"
+      performer: "Polly Ward"
+      person_id: "90321"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Lemanteur"
+      performer: "Eddie Weston"
+      person_id: "26832"
+      covers: null
+      start: null
+      end: null
+    - character: "Taxi Driver"
+      performer: "James White"
+      person_id: "52295"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -869,8 +929,24 @@ people:
       role: "Musical Director"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Anita Loos"
+      person_id: "5134"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
+    - department: "writing"
+      role: "Book Writer"
       name: "Anita Loos"
       person_id: "5134"
     - department: "direction"
@@ -889,6 +965,10 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -907,6 +987,14 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -974,6 +1062,12 @@ people:
     - role: "Press Representative"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "Company Manager"
+      name: "Alex Cohen"
+      person_id: "2468"
+    - role: "Assistant to Miss deMille"
+      name: "Dania Krupska"
+      person_id: "20848"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1465,11 +1559,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bill | Rex Cooper | Understudy/Swing |
 | Dorothy Shaw | Joan Coburn | Understudy/Swing |
 | Gloria Stark | Evelyn Taylor | Understudy/Swing |
+| Gloria Stark | Polly Ward | Understudy/Swing |
 | Henry Spofford | George S Irving | Understudy/Swing |
 | Josephus Gage | Curt Stafford | Understudy/Swing |
+| Lady Phyllis Beekman | Lucille Udovick | Understudy/Swing |
+| Lorelei Lee, Dorothy Shaw | Bibi Osterwald | Understudy/Swing |
+| Louis Lemanteur | Eddie Weston | Understudy/Swing |
+| Mr. Esmond, Sr. | Crandall Diehl | Understudy/Swing |
+| Mrs. Ella Spofford | Alicia Krug | Understudy/Swing |
+| Robert Lemanteur | William Diehl | Understudy/Swing |
+| Robert Lemanteur | Howard Morris | Understudy/Swing |
 | Taxi Driver | Bill Bradley | Understudy/Swing |
+| Taxi Driver | James White | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1492,6 +1596,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Leo Robin |
 | Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | Trude Rittman |
@@ -1505,6 +1611,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Agnes de+Mille |
+| Director | John C Wilson |
 | Staging | John C Wilson |
 | choreographer | Agnes De Mille |
 | director (staging) | John C Wilson |
@@ -1514,7 +1621,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 | production designer | Oliver Smith |
@@ -1531,8 +1640,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Richard Smith |
 | Assistant to Miss De Mille | Dania Krupska |
+| Assistant to Miss deMille | Dania Krupska |
 | Assistant to Mr. White | Frank Thompson |
 | Assistant to Mr. Wilson | Bob Ingham |
+| Company Manager | Alex Cohen |
 | General Manager | Philip Adler |
 | General Stage Manager | Frank Coletti |
 | Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
@@ -1616,4 +1727,5 @@ The Americans miss the United States ("Homesick Blues") and go home. Lorelei del
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gentlemen Prefer Blondes (musical)](https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gentlemen-prefer-blondes-1845): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

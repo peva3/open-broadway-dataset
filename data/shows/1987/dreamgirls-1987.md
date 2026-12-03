@@ -409,6 +409,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "James Thunder Early"
+      performer: "Herbert L. Rawlings, Jr."
+      person_id: "ibdbp-herbertlrawlingsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Charlene; Edna Burke; Joanne; Lorrell Robinson; One of \"The Sweethearts\""
       performer: "Brenda Braxton"
@@ -518,6 +525,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Darryl Eric Tribble"
+      person_id: "21343"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Yvette Louise Cason"
+      person_id: "112381"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones, Michelle Morris"
+      performer: "R Lachanze Sapp"
+      person_id: "90707"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -557,8 +582,28 @@ people:
       role: "Vocal Arrangements"
       name: "Cleavant Derricks"
       person_id: "18944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Cleavant Derricks"
+      person_id: "18944"
     - department: "writing"
       role: "bookwriter"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tom Eyen"
       person_id: "105381"
     - department: "direction"
@@ -585,6 +630,10 @@ people:
       role: "Assistant to the Choreographers"
       name: "Karen Burke"
       person_id: "61762"
+    - department: "direction"
+      role: "Co-Choreographed by"
+      name: "Michael Peters"
+      person_id: "79062"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -619,6 +668,26 @@ people:
       person_id: "86389"
     - department: "design"
       role: "Hair Styles"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Styles by"
       name: "Ted Azar"
       person_id: "103171"
   producers:
@@ -710,6 +779,12 @@ people:
     - role: "Company Manager"
       name: "Beth Williams"
       person_id: "10352"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "New York Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -927,6 +1002,7 @@ No pre-Broadway engagement recorded.
 | Frank | Tim Cassidy |
 | James Thunder Early | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | James Thunder Early | Herbert Lee Rawlings, Jr. |
+| James Thunder Early | Herbert L. Rawlings, Jr. |
 | Jerry | Leonard Piggee |
 | Joanne | Lynda McConnell |
 | Little Albert & The Tru-Tones | Harold Perrineau |
@@ -959,11 +1035,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | C.C. White | Bobby Daye | Understudy/Swing |
 | Curtis Taylor, Jr.; James Thunder Early; Jerry; Marty; The M.C. | Milton Craig Nealy | Understudy/Swing |
 | Dave | Tim Cassidy | Understudy/Swing |
+| Deena Jones, Michelle Morris | R Lachanze Sapp | Understudy/Swing |
 | Deena Jones; Lorrell Robinson | Susan Beaubian | Understudy/Swing |
 | Deena Jones; Michelle Morris | LaChanze | Understudy/Swing |
 | Deena Jones; Michelle Morris | Lynda McConnell | Understudy/Swing |
 | Dwight; Wayne | Robert Clater | Understudy/Swing |
 | Effie Melody White | Yvette Cason | Understudy/Swing |
+| Effie Melody White | Yvette Louise Cason | Understudy/Swing |
 | Effie Melody White | Fuschia Walker | Understudy/Swing |
 | Effie Melody White | Arnetia Walker | Understudy/Swing |
 | Frank | David Thomé | Understudy/Swing |
@@ -974,6 +1052,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Carl; Frank; Security Guard; Tiny Joe Dixon | Darryl Tribble | Understudy/Swing |
 | Swing; Charlene; Edna Burke; Joanne; Lorrell Robinson; One of "The Sweethearts" | Brenda Braxton | Understudy/Swing |
 | Swing; Charlene; Edna Burke; Joanne; One of "The Sweethearts" | Graciela Simpson | Understudy/Swing |
+| Understudy/Swing | Darryl Eric Tribble | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -988,10 +1067,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Beth Williams, Jeff Conrad |
+| Composer | Henry Krieger |
+| Lyricist | Tom Eyen |
 | Music Orchestrations | Harold Wheeler |
 | Musical Director | Marc Falcone |
 | Musical Supervisor | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | Cleavant Derricks |
+| Vocal arrangements by | Cleavant Derricks |
 | assistant conductor | Beth Fremgen |
 | composer | Henry Krieger |
 | vocal music arranger | Cleavant Derricks |
@@ -1002,6 +1085,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Choreographers | Karen Burke |
 | Choreographer | Michael Bennett |
+| Co-Choreographed by | Michael Peters |
 | Co-Choreographer | Michael Peters |
 | Director | Michael Bennett |
 | choreographer | Michael Bennett |
@@ -1012,10 +1096,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Styles | Ted Azar |
+| Hair Styles by | Ted Azar |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | Robin Wagner |
@@ -1037,9 +1126,9 @@ No guest appearances recorded.
 | Casting | Johnson Liff Associates |
 | Company Manager | Allan Williams, Beth Williams |
 | Dance Captain | Brenda Braxton |
-| General Manager | Joey Parnes, Marvin A. Krauss Associates |
+| General Manager | Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Musical Coordinator | Yolanda Segovia |
-| New York Press Representative | Fred Nathan &amp; Associates |
+| New York Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative International Tour | Norman Zagier |
 | Production Stage Manager | Peter B Mumford |
 | Production Supervisor | Bob Avian |
@@ -1121,6 +1210,7 @@ Strongly determined to make his Black singers household names, Curtis transforms
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dreamgirls-ambassador-theatre-vault-0000000983): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dreamgirls-4474): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

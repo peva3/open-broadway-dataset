@@ -118,6 +118,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "LCT Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,6 +272,7 @@ No design credits recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Company Manager | Edward J Nelson |
+| LCT Company Manager | Edward J Nelson |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
@@ -323,4 +327,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grays-anatomy-4588): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

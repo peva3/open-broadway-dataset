@@ -261,6 +261,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Albert Birk"
+      person_id: "2022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Biddy Boyd"
+      person_id: "ibdbp-biddyboyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Casewell"
+      person_id: "ibdbp-jeancasewell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Felday"
+      person_id: "ibdbp-mariefelday"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Glass"
+      person_id: "ibdbp-bettyglass"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "R P Hall"
+      person_id: "90729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Pauline Hartman"
+      person_id: "ibdbp-paulinehartman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine Huth"
+      person_id: "15390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Evelyn Kane"
+      person_id: "ibdbp-evelynkane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eddie Larkin"
+      person_id: "ibdbp-eddielarkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jay Lindsey"
+      person_id: "53309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bob Matthews"
+      person_id: "12084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Helen Mirtel"
+      person_id: "45462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anna Mycue"
+      person_id: "5653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bud Penny"
+      person_id: "13384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gloria Rymar"
+      person_id: "ibdbp-gloriarymar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ted Schultz"
+      person_id: "103273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Grace Shipp"
+      person_id: "ibdbp-graceshipp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Shirley"
+      person_id: "ibdbp-bettyshirley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Urlida Smith"
+      person_id: "ibdbp-urlidasmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charles Townsend"
+      person_id: "17059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank White"
+      person_id: "36087"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -453,20 +607,42 @@ No pre-Broadway engagement recorded.
 | Chee-Chee | Helen Ford |
 | Dancing Idol | Violetta Aoki |
 | Dancing Idol | Masa Sanami |
+| Ensemble | Ted Schultz |
 | Ensemble | Ted White |
 | Ensemble | Velma Valentine |
+| Ensemble | Bob Matthews |
+| Ensemble | Bud Penny |
 | Ensemble | Bunny Moore |
+| Ensemble | Catherine Huth |
+| Ensemble | Charles Townsend |
+| Ensemble | Albert Birk |
 | Ensemble | Eugenia Renon |
 | Ensemble | Evelyn Hannons |
+| Ensemble | Frank White |
 | Ensemble | Gene Byron |
 | Ensemble | George C Lehrian |
+| Ensemble | Helen Mirtel |
 | Ensemble | Helen Shepard |
 | Ensemble | James Dale |
+| Ensemble | Jay Lindsey |
+| Ensemble | Anna Mycue |
 | Ensemble | Paul Jensen |
+| Ensemble | R P Hall |
 | Ensemble | Richardson Brown |
 | Ensemble | Robert Davis |
 | Ensemble | Ruby Poe |
 | Ensemble | Rudolph Anders |
+| Ensemble | Betty Glass |
+| Ensemble | Betty Shirley |
+| Ensemble | Biddy Boyd |
+| Ensemble | Eddie Larkin |
+| Ensemble | Evelyn Kane |
+| Ensemble | Gloria Rymar |
+| Ensemble | Grace Shipp |
+| Ensemble | Jean Casewell |
+| Ensemble | Marie Felday |
+| Ensemble | Pauline Hartman |
+| Ensemble | Urlida Smith |
 | Innkeeper | Philip Loeb |
 | Innkeeper; Produndity and Meditation | Philip Loeb |
 | Leader of Khonghouses | Marshall Bradford |

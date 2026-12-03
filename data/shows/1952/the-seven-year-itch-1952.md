@@ -236,10 +236,13 @@ people:
       person_id: "57625"
     - role: "Press Representative"
       name: "Marian Byram"
-      person_id: "pbp-marianbyram"
+      person_id: "ibdbp-marianbyram"
     - role: "Press Representative"
       name: "Phyllis Perlman"
       person_id: "90091"
+    - role: "Assistant to Mr. Fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -453,6 +456,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Fox | Margery Quitzau |
 | Company Manager | John H Potter |
 | General Manager | Richard E French |
 | Press Representative | Marian Byram, Phyllis Perlman |

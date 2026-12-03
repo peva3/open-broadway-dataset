@@ -473,7 +473,7 @@ people:
       name: "Frank Loesser"
       person_id: "35685"
     - department: "music"
-      role: "Assistant Conductor"
+      role: "Assistant Conductor/Pianist"
       name: "Michael Rafter"
       person_id: "79089"
     - department: "writing"
@@ -525,7 +525,7 @@ people:
       name: "Liza Gennaro"
       person_id: "68152"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant to the Choreographer"
       name: "Ramon Galindo"
       person_id: "91245"
     - department: "design"
@@ -659,9 +659,9 @@ people:
     - role: "Company Manager"
       name: "Bruce Klinger"
       person_id: "13200"
-    - role: "Assistant Stage Manager"
-      name: "Christopher C Wigle"
-      person_id: "18032"
+    - role: "Production Associate"
+      name: "Sue Frost"
+      person_id: "101922"
   orchestra:
     - instrument: "music adaptation (duo piano)"
       performer: "Robert Page"
@@ -1173,7 +1173,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Michael Rafter |
+| Assistant Conductor/Pianist | Michael Rafter |
 | Composer | Frank Loesser |
 | Conductor | Tim Stella |
 | Lyricist | Frank Loesser |
@@ -1185,7 +1185,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Ramon Galindo |
+| Assistant to the Choreographer | Ramon Galindo |
 | Casting Director | Warren Pincus |
 | Center Theatre Group / Ahmanson Theatre Artistic/Producing Director | Gordon Davidson |
 | Choreographer | Liza Gennaro |
@@ -1227,11 +1227,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
-| Assistant Stage Manager | Christopher C Wigle |
 | Company Manager | Bruce Klinger, Rheba Flegelman |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Production Associate | Sue Frost |
 | Production Stage Manager | Michael Brunner |
 | Second Assistant Stage Manager | Christopher C Wigle |
 | Stage Manager | Kate Riddle |

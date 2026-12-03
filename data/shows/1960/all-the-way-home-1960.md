@@ -408,6 +408,12 @@ people:
     - role: "Press Assistant"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Assistant to Mr. Sovey"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "Production Assistant to Mr. Hays"
+      name: "Marshall Spiller"
+      person_id: "75001"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -697,12 +703,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Gerald, Richard Mulligan |
+| Assistant to Mr. Sovey | Domingo Rodriguez |
 | Company Manager | Mitchell Brower |
 | Creative Consultant | Emma Agee Liss |
 | General Manager | Joseph Harris |
 | General Press Representative | Arthur Cantor |
 | Press Assistant | Violet Welles |
 | Press Representative | Gertrude Kirschner, Tony Geiss |
+| Production Assistant to Mr. Hays | Marshall Spiller |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | William Armitage |
 | assistant stage manager | Richard Mulligan |

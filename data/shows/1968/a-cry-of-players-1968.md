@@ -511,6 +511,12 @@ people:
     - role: "Vocal Coach"
       name: "Herbert Kaplan"
       person_id: "46643"
+    - role: "Assistant to Mr. Hays"
+      name: "Doug Schmidt"
+      person_id: "25609"
+    - role: "Assistant to Mr. Gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
     - role: "Properties"
       name: "Fred Nihda"
       person_id: "ibdbp-frednihda"
@@ -732,6 +738,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Barnett Epstein, Martin Herzer |
+| Assistant to Mr. Gleason | Spencer Mosse |
+| Assistant to Mr. Hays | Doug Schmidt |
 | Production Stage Manager | Ronald Schaeffer |
 | Properties | Fred Nihda |
 | Stage Manager | Frank Bayer |

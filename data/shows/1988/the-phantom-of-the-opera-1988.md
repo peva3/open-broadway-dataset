@@ -1375,13 +1375,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marksman"
-      performer: "Paul A. Schaefer"
-      person_id: "ibdbp-paulaschaefer"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Ballet Swing"
       performer: "Denny Berry"
@@ -1486,144 +1479,6 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Polly Baird"
-      person_id: "pbp-pollybaird"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Scott Mikita"
-      person_id: "pbp-scottmikita"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Greg Mills"
-      person_id: "41895"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
-      performer: "Janet Saia"
-      person_id: "pbp-janetsaia"
-      covers: null
-      start: null
-      end: null
-    - character: "Carlotta Guidicelli"
-      performer: "Janinah Burnett"
-      person_id: "53018"
-      covers: null
-      start: null
-      end: null
-    - character: "Raoul"
-      performer: "Jason Forbach"
-      person_id: "53120"
-      covers: null
-      start: null
-      end: null
-    - character: "Meg Giry"
-      performer: "Joelle Gates"
-      person_id: "pbp-joellegates"
-      covers: null
-      start: null
-      end: null
-    - character: "Ubaldo Piangi"
-      performer: "Chris Georgetti"
-      person_id: "pbp-chrisgeorgetti"
-      covers: null
-      start: null
-      end: null
-    - character: "Madame Giry"
-      performer: "Katharine Heaton"
-      person_id: "pbp-katharineheaton"
-      covers: null
-      start: null
-      end: null
-    - character: "Carlotta Guidicelli, Madame Giry"
-      performer: "Satomi Hofmann"
-      person_id: "98859"
-      covers: null
-      start: null
-      end: null
-    - character: "Monsieur Firmin"
-      performer: "Kenneth Kantor"
-      person_id: "63371"
-      covers: null
-      start: null
-      end: null
-    - character: "Phantom of the Opera, Ubaldo Piangi"
-      performer: "Ted Keegan"
-      person_id: "103228"
-      covers: null
-      start: null
-      end: null
-    - character: "Phantom of the Opera"
-      performer: "Laird Mackintosh"
-      person_id: "64519"
-      covers: null
-      start: null
-      end: null
-    - character: "Carlotta Guidicelli"
-      performer: "Rachel Anne Moore"
-      person_id: "pbp-rachelannemoore"
-      covers: null
-      start: null
-      end: null
-    - character: "Carlotta Guidicelli"
-      performer: "Patricia Phillips"
-      person_id: "87085"
-      covers: null
-      start: null
-      end: null
-    - character: "Monsieur André"
-      performer: "Richard Poole"
-      person_id: "93047"
-      covers: null
-      start: null
-      end: null
-    - character: "Raoul, Phantom of the Opera"
-      performer: "Paul A. Schaefer"
-      person_id: "ibdbp-paulaschaefer"
-      covers: null
-      start: null
-      end: null
-    - character: "Meg Giry"
-      performer: "Carly Blake Sebouhian"
-      person_id: "pbp-carlyblakesebouhian"
-      covers: null
-      start: null
-      end: null
-    - character: "Raoul, Phantom of the Opera, Ubaldo Piangi"
-      performer: "Jeremy Stolle"
-      person_id: "pbp-jeremystolle"
-      covers: null
-      start: null
-      end: null
-    - character: "Monsieur Firmin"
-      performer: "Carrington Vilmont"
-      person_id: "pbp-carringtonvilmont"
-      covers: null
-      start: null
-      end: null
-    - character: "Monsieur André"
-      performer: "Jim Weitzer"
-      person_id: "55590"
-      covers: null
-      start: null
-      end: null
-    - character: "Christine Daaé"
-      performer: "Elizabeth Welch"
-      person_id: "pbp-elizabethwelch"
-      covers: null
-      start: null
-      end: null
-    - character: "Meg Giry"
-      performer: "Erica Wong"
-      person_id: "31314"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
       performer: "DC Anderson"
       person_id: "20388"
       covers: null
@@ -1632,6 +1487,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Michael Babin"
       person_id: "78434"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Polly Baird"
+      person_id: "pbp-pollybaird"
       covers: null
       start: null
       end: null
@@ -1702,8 +1563,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jason Forbach"
+      person_id: "53120"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Ray Gabbard"
       person_id: "pbp-raygabbard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joelle Gates"
+      person_id: "pbp-joellegates"
       covers: null
       start: null
       end: null
@@ -1722,6 +1595,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Kelly Jeanne Grant"
       person_id: "63089"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Katharine Heaton"
+      person_id: "pbp-katharineheaton"
       covers: null
       start: null
       end: null
@@ -1752,6 +1631,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Amy Justman"
       person_id: "4384"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ted Keegan"
+      person_id: "103228"
       covers: null
       start: null
       end: null
@@ -1798,6 +1683,18 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Scott Mikita"
+      person_id: "pbp-scottmikita"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Greg Mills"
+      person_id: "41895"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Brian Noonan"
       person_id: "pbp-briannoonan"
       covers: null
@@ -1812,6 +1709,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Bronson Norris Murphy"
       person_id: "pbp-bronsonnorrismurphy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patricia Phillips"
+      person_id: "87085"
       covers: null
       start: null
       end: null
@@ -1834,6 +1737,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Lindsay Roberts"
+      person_id: "pbp-lindsayroberts"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "James Romick"
       person_id: "pbp-jamesromick"
       covers: null
@@ -1848,6 +1757,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Susan Russell"
       person_id: "pbp-susanrussell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Janet Saia"
+      person_id: "pbp-janetsaia"
       covers: null
       start: null
       end: null
@@ -1876,6 +1791,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Jim Weitzer"
+      person_id: "55590"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Sharon Wheatley"
       person_id: "99558"
       covers: null
@@ -1884,6 +1805,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Sally Williams"
       person_id: "98003"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Daaé"
+      performer: "Julia Udine"
+      person_id: "pbp-juliaudine"
       covers: null
       start: null
       end: null
@@ -1953,6 +1880,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Carlotta Guidicelli, Carlotta Guidicelli"
+      performer: "Janinah Burnett"
+      person_id: "53018"
+      covers: null
+      start: null
+      end: null
     - character: "Ubaldo Piangi"
       performer: "Maurizio Corbino"
       person_id: "pbp-mauriziocorbino"
@@ -2007,6 +1940,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Christine Daaé"
+      performer: "Kanisha Marie Feliciano"
+      person_id: "pbp-kanishamariefeliciano"
+      covers: null
+      start: null
+      end: null
     - character: "Christine Daaé, Christine Daaé, Madame Firmin"
       performer: "Sara Jean Ford"
       person_id: "98632"
@@ -2019,9 +1958,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Monsieur Firmin"
+      performer: "David Michael Garry"
+      person_id: "22063"
+      covers: null
+      start: null
+      end: null
     - character: "Ubaldo Piangi, Phantom of the Opera"
       performer: "David Gaschen"
       person_id: "pbp-davidgaschen"
+      covers: null
+      start: null
+      end: null
+    - character: "Ubaldo Piangi"
+      performer: "Chris Georgetti"
+      person_id: "pbp-chrisgeorgetti"
       covers: null
       start: null
       end: null
@@ -2061,6 +2012,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Carlotta Guidicelli, Madame Giry"
+      performer: "Satomi Hofmann"
+      person_id: "98859"
+      covers: null
+      start: null
+      end: null
     - character: "Madame Giry"
       performer: "Mary Illes"
       person_id: "75895"
@@ -2088,6 +2045,12 @@ people:
     - character: "Meg Giry"
       performer: "Cherylyn Jones"
       person_id: "pbp-cherylynjones"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur Firmin, Monsieur Firmin"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
       covers: null
       start: null
       end: null
@@ -2170,6 +2133,18 @@ people:
       start: null
       end: null
     - character: "Meg Giry"
+      performer: "Kelly Loughran"
+      person_id: "pbp-kellyloughran"
+      covers: null
+      start: null
+      end: null
+    - character: "Phantom of the Opera, Phantom of the Opera"
+      performer: "Laird Mackintosh"
+      person_id: "64519"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Giry"
       performer: "Lori MacPherson"
       person_id: "68649"
       covers: null
@@ -2190,6 +2165,18 @@ people:
     - character: "Phantom of the Opera, Raoul"
       performer: "Jason Mills"
       person_id: "pbp-jasonmills"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Guidicelli"
+      performer: "Trista Moldovan"
+      person_id: "pbp-tristamoldovan"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlotta Guidicelli"
+      performer: "Rachel Anne Moore"
+      person_id: "pbp-rachelannemoore"
       covers: null
       start: null
       end: null
@@ -2241,6 +2228,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Monsieur André"
+      performer: "Richard Poole"
+      person_id: "93047"
+      covers: null
+      start: null
+      end: null
     - character: "Monsieur Firmin"
       performer: "Gregory Emanuel Rahming"
       person_id: "41963"
@@ -2271,9 +2264,27 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Phantom of the Opera, Raoul"
+      performer: "Paul A. Schaefer"
+      person_id: "ibdbp-paulaschaefer"
+      covers: null
+      start: null
+      end: null
+    - character: "Phantom of the Opera"
+      performer: "Paul Adam Schaefer"
+      person_id: "pbp-pauladamschaefer"
+      covers: null
+      start: null
+      end: null
     - character: "Raoul"
       performer: "John Schroeder"
       person_id: "pbp-johnschroeder"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Giry"
+      performer: "Carly Blake Sebouhian"
+      person_id: "pbp-carlyblakesebouhian"
       covers: null
       start: null
       end: null
@@ -2295,6 +2306,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Phantom of the Opera, Raoul, Ubaldo Piangi"
+      performer: "Jeremy Stolle"
+      person_id: "pbp-jeremystolle"
+      covers: null
+      start: null
+      end: null
     - character: "Carlotta Guidicelli"
       performer: "Dawn Leigh Stone"
       person_id: "pbp-dawnleighstone"
@@ -2313,6 +2330,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Raoul, Monsieur Firmin"
+      performer: "Carrington Vilmont"
+      person_id: "pbp-carringtonvilmont"
+      covers: null
+      start: null
+      end: null
     - character: "Christine Daaé, Christine Daaé"
       performer: "Kaley Ann Voorhees"
       person_id: "61715"
@@ -2322,6 +2345,18 @@ people:
     - character: "Ubaldo Piangi"
       performer: "John Wasiniak"
       person_id: "58793"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Daaé, Christine Daaé"
+      performer: "Elizabeth Welch"
+      person_id: "pbp-elizabethwelch"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Giry"
+      performer: "Erica Wong"
+      person_id: "31314"
       covers: null
       start: null
       end: null
@@ -2483,11 +2518,11 @@ people:
       name: "Charles Hart"
       person_id: "16450"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "music"
@@ -2695,6 +2730,14 @@ people:
       name: "Joan Curcio"
       person_id: "55878"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Maria Björnson"
+      person_id: "pbp-mariabjornson"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maria Björnson"
+      person_id: "pbp-mariabjornson"
+    - department: "design"
       role: "Lighting Designer"
       name: "Andrew Bridge"
       person_id: "4655"
@@ -2707,19 +2750,19 @@ people:
       name: "Christopher Tucker"
       person_id: "18165"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Dana Kenn"
       person_id: "20795"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Cynthia Hamilton"
       person_id: "20203"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Debra Dumas"
       person_id: "22729"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Larry Spurgeon"
       person_id: "64805"
   producers:
@@ -3081,15 +3124,18 @@ people:
     - role: "Promotions"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
-    - role: "General Manager"
-      name: "Alan Wasser"
-      person_id: "1953"
     - role: "House Manager"
       name: "Spofford Beadle"
       person_id: "100704"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Music Contractor"
+      name: "Mel Rodnon Music Management, Inc."
+      person_id: "pbp-melrodnonmusicmanagementinc"
+    - role: "Synthesizer Programmer"
+      name: "Andrew Barrett"
+      person_id: "4643"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
@@ -13727,7 +13773,6 @@ No pre-Broadway engagement recorded.
 | Madame Firmin | Beth McVey |
 | Madame Giry | Leila Martin |
 | Marksman | Jeff Keller |
-| Marksman | Paul A. Schaefer |
 | Marksman; Porter | Jeff Keller |
 | Meg Giry | Elisa Heinsohn |
 | Meg Giry | Kara Klein |
@@ -13910,8 +13955,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Carlotta Guidicelli | Beth McVey | Understudy/Swing |
 | Carlotta Guidicelli | Heather Hill | Understudy/Swing |
 | Carlotta Guidicelli | Jan Horvath | Understudy/Swing |
-| Carlotta Guidicelli | Janinah Burnett | Understudy/Swing |
-| Carlotta Guidicelli | Patricia Phillips | Understudy/Swing |
 | Carlotta Guidicelli | Rebecca Eichenberger | Understudy/Swing |
 | Carlotta Guidicelli | Marcy De Gonge-Manfredi | Understudy/Swing |
 | Carlotta Guidicelli | Dawn Leigh Stone | Understudy/Swing |
@@ -13923,24 +13966,27 @@ Roles are alphabetical; the source does not preserve billing order.
 | Carlotta Guidicelli | Michele McConnell | Understudy/Swing |
 | Carlotta Guidicelli | Rachel Anne Moore | Understudy/Swing |
 | Carlotta Guidicelli | Teresa Eldh | Understudy/Swing |
+| Carlotta Guidicelli | Trista Moldovan | Understudy/Swing |
 | Carlotta Guidicelli | Wren Marie Harrington | Understudy/Swing |
+| Carlotta Guidicelli, Carlotta Guidicelli | Janinah Burnett | Understudy/Swing |
 | Carlotta Guidicelli, Christine Daaé, Madame Giry | Kimilee Bryant | Understudy/Swing |
 | Carlotta Guidicelli, Madame Giry | Satomi Hofmann | Understudy/Swing |
 | Christine Daaé | Rebecca Luker | Understudy/Swing |
 | Christine Daaé | Rebecca Pitcher | Understudy/Swing |
 | Christine Daaé | Raissa Katona | Understudy/Swing |
-| Christine Daaé | Elizabeth Welch | Understudy/Swing |
+| Christine Daaé | Julia Udine | Understudy/Swing |
+| Christine Daaé | Kanisha Marie Feliciano | Understudy/Swing |
 | Christine Daaé | Rachel Eskenazi-Gold | Understudy/Swing |
 | Christine Daaé | Sarah Bakker | Understudy/Swing |
 | Christine Daaé | Susan Owen | Understudy/Swing |
 | Christine Daaé, Carlotta Guidicelli, Madame Giry | Kris Koop | Understudy/Swing |
 | Christine Daaé, Christine Daaé | Kaley Ann Voorhees | Understudy/Swing |
+| Christine Daaé, Christine Daaé | Elizabeth Welch | Understudy/Swing |
 | Christine Daaé, Christine Daaé, Madame Firmin | Sara Jean Ford | Understudy/Swing |
 | Madame Giry | Mary Illes | Understudy/Swing |
 | Madame Giry | Mary Leigh Stahl | Understudy/Swing |
 | Madame Giry | Olga Talyn | Understudy/Swing |
 | Madame Giry | Patrice Pickering | Understudy/Swing |
-| Madame Giry | Katharine Heaton | Understudy/Swing |
 | Meg Giry | Catherine Ulissey | Understudy/Swing |
 | Meg Giry | Dodie Pettit | Understudy/Swing |
 | Meg Giry | Erica Wong | Understudy/Swing |
@@ -13953,42 +13999,41 @@ Roles are alphabetical; the source does not preserve billing order.
 | Meg Giry | Courtney Kristen Liu | Understudy/Swing |
 | Meg Giry | Diana Gonzalez | Understudy/Swing |
 | Meg Giry | Jessica Bishop | Understudy/Swing |
-| Meg Giry | Joelle Gates | Understudy/Swing |
 | Meg Giry | Kate Solmssen | Understudy/Swing |
+| Meg Giry | Kelly Loughran | Understudy/Swing |
 | Meg Giry | Sabra Lewis | Understudy/Swing |
 | Meg Giry | Tener Brown | Understudy/Swing |
 | Meg Giry | Teresa DeRose | Understudy/Swing |
 | Meg Giry, Meg Giry | Amanda Edge | Understudy/Swing |
-| Monsieur André | Jim Weitzer | Understudy/Swing |
 | Monsieur André | Richard Poole | Understudy/Swing |
 | Monsieur André | Thomas James O'Leary | Understudy/Swing |
 | Monsieur André; Monsieur Firmin | George Lee Andrews | Understudy/Swing |
 | Monsieur André; Monsieur Firmin | Peter Kevoian | Understudy/Swing |
 | Monsieur Firmin | Timothy Jerome | Understudy/Swing |
+| Monsieur Firmin | David Michael Garry | Understudy/Swing |
 | Monsieur Firmin | Gregory Emanuel Rahming | Understudy/Swing |
 | Monsieur Firmin | Justin Lee Miller | Understudy/Swing |
-| Monsieur Firmin | Kenneth Kantor | Understudy/Swing |
-| Monsieur Firmin | Carrington Vilmont | Understudy/Swing |
 | Monsieur Firmin | John Kuether | Understudy/Swing |
 | Monsieur Firmin | Peter Atherton | Understudy/Swing |
-| Phantom of the Opera | Laird Mackintosh | Understudy/Swing |
+| Monsieur Firmin, Monsieur Firmin | Kenneth Kantor | Understudy/Swing |
 | Phantom of the Opera | John Cudia | Understudy/Swing |
+| Phantom of the Opera | Paul Adam Schaefer | Understudy/Swing |
 | Phantom of the Opera | Tim Martin Gleason | Understudy/Swing |
 | Phantom of the Opera, Monsieur André | Gary Barker | Understudy/Swing |
+| Phantom of the Opera, Phantom of the Opera | Laird Mackintosh | Understudy/Swing |
+| Phantom of the Opera, Raoul | Paul A. Schaefer | Understudy/Swing |
 | Phantom of the Opera, Raoul | Jason Mills | Understudy/Swing |
 | Phantom of the Opera, Raoul, Monsieur André, Ubaldo Piangi | Peter Lockyer | Understudy/Swing |
-| Phantom of the Opera, Ubaldo Piangi | Ted Keegan | Understudy/Swing |
+| Phantom of the Opera, Raoul, Ubaldo Piangi | Jeremy Stolle | Understudy/Swing |
 | Phantom of the Opera, Ubaldo Piangi | Stephen Tewksbury | Understudy/Swing |
 | Raoul | Cris Groenendaal | Understudy/Swing |
 | Raoul | Eric Otte | Understudy/Swing |
 | Raoul | Geoff Packard | Understudy/Swing |
 | Raoul | Aaron Lazar | Understudy/Swing |
-| Raoul | Jason Forbach | Understudy/Swing |
 | Raoul | Gary Lindemann | Understudy/Swing |
 | Raoul | John Schroeder | Understudy/Swing |
 | Raoul | Michael Shawn Lewis | Understudy/Swing |
-| Raoul, Phantom of the Opera | Paul A. Schaefer | Understudy/Swing |
-| Raoul, Phantom of the Opera, Ubaldo Piangi | Jeremy Stolle | Understudy/Swing |
+| Raoul, Monsieur Firmin | Carrington Vilmont | Understudy/Swing |
 | Slave Master | Dustin Layton | Understudy/Swing |
 | Slave Master | Nicholas Cunningham | Understudy/Swing |
 | Slave Master | Anton Harrison LaMon | Understudy/Swing |
@@ -14017,6 +14062,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ubaldo Piangi, Phantom of the Opera | David Gaschen | Understudy/Swing |
 | Understudy/Swing | Stephen R Buntrock | Understudy/Swing |
 | Understudy/Swing | Suzanne Ishee | Understudy/Swing |
+| Understudy/Swing | Ted Keegan | Understudy/Swing |
 | Understudy/Swing | Brad Little | Understudy/Swing |
 | Understudy/Swing | DB Bonds | Understudy/Swing |
 | Understudy/Swing | DC Anderson | Understudy/Swing |
@@ -14025,6 +14071,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Gina Lamparella | Understudy/Swing |
 | Understudy/Swing | Greg Mills | Understudy/Swing |
 | Understudy/Swing | Amy Justman | Understudy/Swing |
+| Understudy/Swing | Jason Forbach | Understudy/Swing |
+| Understudy/Swing | Jim Weitzer | Understudy/Swing |
 | Understudy/Swing | John Dewar | Understudy/Swing |
 | Understudy/Swing | Keith Buterbaugh | Understudy/Swing |
 | Understudy/Swing | Kelly Jeanne Grant | Understudy/Swing |
@@ -14035,6 +14083,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Michael Babin | Understudy/Swing |
 | Understudy/Swing | Michael Gerhart | Understudy/Swing |
 | Understudy/Swing | Michael McCoy | Understudy/Swing |
+| Understudy/Swing | Patricia Phillips | Understudy/Swing |
 | Understudy/Swing | Paul Laureano | Understudy/Swing |
 | Understudy/Swing | Rebecca Robbins | Understudy/Swing |
 | Understudy/Swing | Sally Williams | Understudy/Swing |
@@ -14049,10 +14098,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy/Swing | Grant Norman | Understudy/Swing |
 | Understudy/Swing | James Romick | Understudy/Swing |
 | Understudy/Swing | Janet Saia | Understudy/Swing |
+| Understudy/Swing | Joelle Gates | Understudy/Swing |
 | Understudy/Swing | Julie Schmidt | Understudy/Swing |
+| Understudy/Swing | Katharine Heaton | Understudy/Swing |
 | Understudy/Swing | Katie Travis | Understudy/Swing |
 | Understudy/Swing | Kyle Barisich | Understudy/Swing |
 | Understudy/Swing | Leslie Giammanco | Understudy/Swing |
+| Understudy/Swing | Lindsay Roberts | Understudy/Swing |
 | Understudy/Swing | Marie Danvers | Understudy/Swing |
 | Understudy/Swing | Marni Raab | Understudy/Swing |
 | Understudy/Swing | Matthew R. Jones | Understudy/Swing |
@@ -14324,10 +14376,10 @@ No guest appearances recorded.
 | Composer | Andrew Lloyd+Webber |
 | Conductor | Dale Rieling, David Caddick, David Lai, Gregory J Dlugos, Kristen Allen Blodgette, Lawrence Goldberg, Norman Weiss, Paul Schwartz, Richard Carsey, Tim Stella, William Waldrop |
 | Lyricist | Charles Hart |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | David Caddick, David Lai, Kristen Allen Blodgette |
 | Musical Supervisor | David Caddick |
 | Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | associate conductor | Jeffrey Huard |
 | associate musical supervisor | Kristen Blodgette |
 | conductor | Norman Weiss |
@@ -14362,17 +14414,19 @@ No guest appearances recorded.
 | Assistant to the Lighting Designer | Vivien Leone, Wendy Bodzin |
 | Assistant to the Scenic Designer | Paul Kelly, Paul Weimer, Steve Saklad |
 | Assistant to the Sound Designer | James M. Bay, Joan Curcio, Jon Weston |
-| Associate Costume Design | Cynthia Hamilton |
+| Associate Costume Design by | Cynthia Hamilton |
 | Associate Costume Designer | Cynthia Hamilton, Sam Fleming |
-| Associate Lighting Design | Debra Dumas |
+| Associate Lighting Design by | Debra Dumas |
 | Associate Lighting Designer | Debra Dumas, Vivien Leone |
-| Associate Scenic Design | Dana Kenn |
+| Associate Scenic Design by | Dana Kenn |
 | Associate Scenic Designer | Dana Kenn |
-| Associate Sound Design | Larry Spurgeon |
+| Associate Sound Design by | Larry Spurgeon |
 | Associate Sound Designer | Nic Gray, Paul Gatehouse |
+| Costume Designer | Maria Björnson |
 | Lighting Design | Andrew Bridge |
 | Lighting Designer | Andrew Bridge |
 | Mr. Crawford's Make-Up created and designed by | Christopher Tucker |
+| Scenic Designer | Maria Björnson |
 | Sound Design | Martin Levan, Mick Potter |
 | Sound Designer | Martin Levan |
 | assistant costume designer | David Robinson |
@@ -14411,7 +14465,7 @@ No guest appearances recorded.
 | Associate Company Manager | Christopher D'Angelo, Katherine McNamee, Matthew Aibel, Thomas Schlenk |
 | Associate General Manager | Allan Williams |
 | Associate Technical Production Manager | Marie Barrett |
-| Casting | Eric Woodall, Johnson Liff  Zerman, Johnson Liff Associates, Kaitlin Shaw, Peter Van Dam, The TRC Company, Xavier Rubiano |
+| Casting | Eric Woodall, Johnson Liff Associates, Kaitlin Shaw, Peter Van Dam, The TRC Company, Xavier Rubiano |
 | Casting Associate | Tara Rubin, The TRC Company |
 | Company Manager | Lane Marsh, Mark Andrews, Michael Gill, Robert Nolan, Steve Greer, Susan Bell |
 | Dance Captain | Dara Adler, Denny Berry, Harriet Clark, Joelle Gates, Justin Peck, Laurie V Langdon, Polly Baird |
@@ -14420,6 +14474,7 @@ No guest appearances recorded.
 | House Manager | Spofford Beadle |
 | Marketing | DJ Martin |
 | Marketing Direction | Type A Marketing |
+| Music Contractor | Mel Rodnon Music Management, Inc. |
 | Music Preparation | Chelsea Music Services, Inc., David Sawicki, Mathilde Pincus, Victor Jaroway |
 | Original Production Photographer | Clive Barda |
 | Press Assistant | Dennis Crowley |
@@ -14429,7 +14484,7 @@ No guest appearances recorded.
 | Production Supervisor | Peter von+Mayrhauser, Seth Sklar Heyn |
 | Promotions | HHC Marketing, The Walton Group |
 | Stage Manager | Andrew Glant-Linden, Barbara Mae Phillips, Bethe Ward, Brendan Smith, Fred Hanson, Gregory T. Livoti, Jillian M Oliver, Jim Athens, Libby Unsworth, Shaun Colledge, Sheryl Polancos |
-| Synthesizer Programmer | Stuart Andrews |
+| Synthesizer Programmer | Andrew Barrett, Stuart Andrews |
 | Technical Production Manager | Jake Bell, John H. Paull, III |
 | advertising | Limited Dewynters |
 | assistant company manager | Judi Wilfore |

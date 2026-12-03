@@ -402,6 +402,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Carol Pennyfeather"
+      person_id: "14796"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leona Johnson"
+      person_id: "66305"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Edwetta Little"
+      person_id: "28414"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Billy Newton Davis"
+      person_id: "11591"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Martial Roumain"
+      person_id: "75201"
+      covers: null
+      start: null
+      end: null
+    - character: "John Sage"
+      performer: "Clebert Ford"
+      person_id: "18946"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony, Charlie, Dutch, Waiter, Count"
+      performer: "William Bremer"
+      person_id: "ibdbp-williambremer"
+      covers: null
+      start: null
+      end: null
+    - character: "John Sage, Checkers, Bill, Time Man, Bumpy, Emcee"
+      performer: "James Cross"
+      person_id: "ibdbp-jamescross"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Sophisticated Lady\" Dancer"
+      performer: "Prudence Darby"
+      person_id: "90460"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Paige"
+      performer: "Lorrie Davis"
+      person_id: "68775"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim, Male Nightclub Singer"
+      performer: "Ira Hawkins"
+      person_id: "48356"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Paige, Gospel Lady, Female Nightclub Singer"
+      performer: "Sandi Hewitt"
+      person_id: "ibdbp-sandihewitt"
+      covers: null
+      start: null
+      end: null
+    - character: "Gospel Lady, Female Nightclub Singer"
+      performer: "Marilyn Johnson"
+      person_id: "pbp-marilynjohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella"
+      performer: "Boncellia Lewis"
+      person_id: "12372"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim, Male Nightclub Singer"
+      performer: "Burt Rodriguez"
+      person_id: "13561"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -441,10 +531,22 @@ people:
       role: "Choral Arrangements"
       name: "Chapman Roberts"
       person_id: "15817"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Conductor"
+      name: "Neal Tate"
+      person_id: "84021"
     - department: "writing"
       role: "source material (based on concept)"
       name: "Rosetta LeNoire"
       person_id: "96322"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Loften Mitchell"
+      person_id: "pbp-loftenmitchell"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Dyann Robinson"
@@ -465,6 +567,10 @@ people:
       role: "Choreographer"
       name: "Billy Wilson"
       person_id: "11637"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Dyann Robinson"
+      person_id: "25995"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -511,6 +617,38 @@ people:
       person_id: "38036"
     - department: "design"
       role: "Hair Design"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Lucie D Grosvenor"
+      person_id: "69782"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Joel S Fichman"
+      person_id: "56608"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Gene Sheppard"
+      person_id: "38036"
+    - department: "design"
+      role: "Hair Designer"
       name: "Stanley James"
       person_id: "100899"
   producers:
@@ -608,12 +746,27 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Company Manager"
+      name: "Carolyne A Jones"
+      person_id: "15073"
   orchestra:
     - instrument: "guitar and flute"
       performer: "Rudy Stevenson"
       person_id: "96827"
       chair: null
     - instrument: "Guitar and Flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+    - instrument: "Piano"
+      performer: "Neal Tate"
+      person_id: "84021"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joseph Marshall"
+      person_id: "ibdbp-josephmarshall"
+      chair: null
+    - instrument: "Guitar, flute"
       performer: "Rudy Stevenson"
       person_id: "96827"
       chair: null
@@ -923,20 +1076,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| "Sophisticated Lady" Dancer | Prudence Darby | Understudy/Swing |
 | "Sophisticated Lady" Dancer; Helen | Charlise Harris | Understudy/Swing |
 | Bill; Bumpy; Checkers; Dusty; Emcee; Time Man | David Bryant | Understudy/Swing |
 | Bill; Bumpy; Checkers; Emcee; Time Man | Jack Hammer | Understudy/Swing |
 | Carolyn; Female Nightclub Singer; Gospel Lady; Irene Paige | Emme Kemp | Understudy/Swing |
 | Charlie; Count; Dutch; Tony; Waiter | E Lynn Nickerson | Understudy/Swing |
 | Dutch's Girl; Judy | Murphy Cross | Understudy/Swing |
+| Ella | Boncellia Lewis | Understudy/Swing |
 | Ella | Nedra Dixon | Understudy/Swing |
 | Gene; Gospel Lady's Son | Millard Hurley | Understudy/Swing |
+| Gospel Lady, Female Nightclub Singer | Marilyn Johnson | Understudy/Swing |
+| Irene Paige | Lorrie Davis | Understudy/Swing |
+| Irene Paige, Gospel Lady, Female Nightclub Singer | Sandi Hewitt | Understudy/Swing |
+| Jim, Male Nightclub Singer | Burt Rodriguez | Understudy/Swing |
+| Jim, Male Nightclub Singer | Ira Hawkins | Understudy/Swing |
 | Jim; Male Nightclub Singer | Stanley Ramsey | Understudy/Swing |
+| John Sage | Clebert Ford | Understudy/Swing |
+| John Sage, Checkers, Bill, Time Man, Bumpy, Emcee | James Cross | Understudy/Swing |
 | John Sage; Rusty | Vernon Washington | Understudy/Swing |
 | Judy | Susan Edwards | Understudy/Swing |
 | Marsha; Singer of "God Bless The Child"; Young Irene | Cecelia Norfleet | Understudy/Swing |
 | Marsha; Young Irene | Carolyn Byrd | Understudy/Swing |
 | Marsha; Young Irene | Karen Grannum | Understudy/Swing |
+| Tony, Charlie, Dutch, Waiter, Count | William Bremer | Understudy/Swing |
+| Understudy/Swing | Billy Newton Davis | Understudy/Swing |
+| Understudy/Swing | Carol Pennyfeather | Understudy/Swing |
+| Understudy/Swing | Edwetta Little | Understudy/Swing |
+| Understudy/Swing | Leona Johnson | Understudy/Swing |
+| Understudy/Swing | Martial Roumain | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -956,7 +1124,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Chapman Roberts |
+| Choral arrangements by | Chapman Roberts |
 | Composer | Will E. Skidmore |
+| Conductor | Neal Tate |
 | Musical Director | Danny Holgate |
 | composer (additional music) | Lillian Lopez |
 | composer (additional) | Lillian Lopez |
@@ -969,6 +1139,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Dyann Robinson |
 | Choreographer | Billy Wilson |
 | Director | Robert M Cooper |
 | Originally presented by AMAS Repertory Theatre (Rosetta Le Noire, Founder and Artistic Director) | Rosetta LeNoire |
@@ -980,11 +1151,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Johnson |
+| Costume Designer | Bernard Johnson |
 | Hair Design | Gene Sheppard, Stanley James |
+| Hair Designer | Gene Sheppard, Stanley James |
 | Lighting Design | Barry Arnold |
+| Lighting Designer | Barry Arnold |
 | Projection Design | Clarke Dunham, Lucie D Grosvenor |
+| Projection Designer | Clarke Dunham, Lucie D Grosvenor |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | Sound Design | Joel S Fichman |
+| Sound Designer | Joel S Fichman |
 | hair designer | Gene Sheppard |
 | lighting designer | Barry Arnold |
 | projection designer | Lucie D Grosvenor |
@@ -1006,6 +1183,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant General Manager | Susan Chase |
 | Assistant Stage Manager | Anthony Whitehouse, E Lynn Nickerson |
+| Company Manager | Carolyne A Jones |
 | General Manager | Ashton Springer |
 | General Press Representative | Max Eisen |
 | Music Contractor | Rudy Stevenson |
@@ -1029,7 +1207,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Joseph Marshall |
 | Guitar and Flute | Rudy Stevenson |
+| Guitar, flute | Rudy Stevenson |
+| Piano | Neal Tate |
 | guitar and flute | Rudy Stevenson |
 
 ## Other Credits
@@ -1102,5 +1283,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bubbling Brown Sugar](https://en.wikipedia.org/wiki/Bubbling_Brown_Sugar) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bubbling-brown-sugar-3977): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

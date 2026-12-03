@@ -248,6 +248,10 @@ people:
       role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "presenter"
       name: "Howard Lindsay"
@@ -477,6 +481,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ruth Morley |
+| Assistant Scenic Design by | Ruth Morley |
 | Lighting Design | Jean Rosenthal |
 | Lighting Designer | Jean Rosenthal |
 | Scenic Design | Raymond Sovey |

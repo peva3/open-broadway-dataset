@@ -558,6 +558,9 @@ people:
     - role: "Press Representative"
       name: "Willard Keefe"
       person_id: "110103"
+    - role: "Assistant to Miles White"
+      name: "Sylvia Saal"
+      person_id: "102714"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -784,6 +787,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Clarence Geiger |
+| Assistant to Miles White | Sylvia Saal |
 | Casting | Richard La Marr |
 | General Manager | C Edwin Knill |
 | General Stage Manager | Ward Bishop |

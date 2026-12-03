@@ -653,6 +653,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Ann Williams"
+      person_id: "5465"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -781,6 +788,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Morty Halpern"
       person_id: "81961"
+    - role: "Assistant to Lucinda Ballard"
+      name: "Johnnie Johnson"
+      person_id: "58896"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -886,6 +896,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Harriet Roeder |
 | Dancer | Jack Claus |
 | Dancer | Ann S Halprin |
+| Dancer | Ann Williams |
 | Dancer | Joe Landis |
 | Dancer | Joseph Gifford |
 | Dancer | Joseph Precker |
@@ -1010,6 +1021,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Jules Racine, Mortimer V Halpern, Morty Halpern |
+| Assistant to Lucinda Ballard | Johnnie Johnson |
 | Company Manager | Harry Essex |
 | Music Contractor | Sol Gusikoff |
 | Press Representative | Alfred H Tamarin, Dick Weaver |

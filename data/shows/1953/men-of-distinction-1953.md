@@ -254,6 +254,12 @@ people:
     - role: "Production Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
+    - role: "Assistant to Mr. Gabel"
+      name: "Ann Noyes"
+      person_id: "5377"
+    - role: "Assistant to Mr. Ffolkes"
+      name: "Roger P Myers"
+      person_id: "95440"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,6 +410,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ffolkes | Roger P Myers |
+| Assistant to Mr. Gabel | Ann Noyes |
 | General Manager | Philip Adler |
 | Press Representative | Ben Kornzweig, Frank Goodman, Richard Maney |
 | Production Stage Manager | Peter Zeisler |

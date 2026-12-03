@@ -246,7 +246,7 @@ people:
       name: "Gordon Lowry Harrell"
       person_id: "41310"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
@@ -434,6 +434,18 @@ people:
     - role: "Press Representative"
       name: "William Schelble"
       person_id: "111459"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
+    - role: "Assistant to Mr. Fosse"
+      name: "Kathryn Doby"
+      person_id: "62608"
+    - role: "Assistant to Mr. Fosse"
+      name: "Christopher Chadman"
+      person_id: "18039"
   orchestra:
     - instrument: "drums"
       performer: "Allen Herman"
@@ -1024,7 +1036,7 @@ No guest appearances recorded.
 | Conductor | Gordon Lowry Harrell |
 | Music Arrangements | Gordon Lowry Harrell |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | associate conductor | Nicholas Archer |
 | composer | Harry Warren |
 | composer/lyricist | Cynthia Weil |
@@ -1079,10 +1091,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Don Josephson |
 | Assistant Stage Manager | Richard Korthaze |
+| Assistant to Mr. Fosse | Christopher Chadman, Kathryn Doby |
 | Company Manager | G Warren McClane |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Merle Debuskey |
 | Music Contractor | John Monaco |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
 | Press Representative | Susan L Schulman, William Schelble |
 | Production Assistant to Mr. Fisher | Robin Ullman |
 | Production Stage Manager | Phil Friedman |

@@ -410,6 +410,9 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Associate Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
     - role: "Stage Manager"
       name: "Bob Borod"
       person_id: "11940"
@@ -652,6 +655,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | David John O'Brien, David O'Brien, Glen Gardali |
+| Associate Company Manager | Brig Berney |
 | Casting | Georgianne Walken, Sheila Jaffe |
 | General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |

@@ -132,6 +132,10 @@ people:
       role: "Scenic Design"
       name: "Joseph Wickes"
       person_id: "60102"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Wickes"
+      person_id: "60102"
   producers:
     - role: "Producer"
       name: "David Belasco"
@@ -264,6 +268,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Joseph Wickes |
+| Scenic Designer | Joseph Wickes |
 | scenic designer | Joseph Wickes |
 
 ## Producing and Management
@@ -317,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/its-a-wise-child-10915): opening-night credits, orchestra and understudies.

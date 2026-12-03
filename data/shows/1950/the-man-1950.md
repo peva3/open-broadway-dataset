@@ -187,6 +187,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -378,6 +381,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Press Representative | Anne Sloper |
 | Assistant Stage Manager | Richard Boone |
+| Assistant to Mr. Mielziner | John Harvey |
 | Company Manager | Jack Schlissel |
 | General Manager | Max Allentuck |
 | Press Representative | Ben Kornzweig, James D Proctor |

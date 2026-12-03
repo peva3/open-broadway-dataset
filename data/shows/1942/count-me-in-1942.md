@@ -913,9 +913,6 @@ people:
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
-    - role: "Producer"
-      name: "Olsen  Johnson"
-      person_id: "86048"
   crew:
     - role: "assistant to mr. kaufman"
       name: "Archie Thomson"
@@ -962,6 +959,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Saint Subber"
       person_id: "ibdbp-saintsubber"
+    - role: "Assistant to Mr. Kaufman"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Assistant to Mr. Alton"
+      name: "Lauretta Jefferson"
+      person_id: "65158"
     - role: "General Press Representative"
       name: "CP Greneker"
       person_id: "13932"
@@ -1213,7 +1216,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Chic Johnson, Messrs Shubert, Messrs. Shubert (Lee and J. J.), Ole Olsen, Olsen  Johnson, Richard W Krakauer, W Horace Schmidlapp |
+| Producer | Chic Johnson, Messrs Shubert, Messrs. Shubert (Lee and J. J.), Ole Olsen, Richard W Krakauer, W Horace Schmidlapp |
 | producer | W Horace Schmidlapp |
 
 ## Stage Crew
@@ -1221,6 +1224,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arnold Saint Subber, Dave Weinstein, Saint Subber |
+| Assistant to Mr. Alton | Lauretta Jefferson |
+| Assistant to Mr. Kaufman | Archie Thomson |
 | Associate Press Representative | Howard Newman |
 | Company Manager | Frank L Smith |
 | General Press Representative | CP Greneker, Claude Greneker |

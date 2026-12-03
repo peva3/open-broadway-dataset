@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Townsperson"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Paul Carr"
       performer: "Robert Crawley"
@@ -213,6 +220,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Morales"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -252,6 +265,10 @@ people:
       role: "Scenic Designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
     - department: "design"
       role: "Lighting Designer"
       name: "Howard Bay"
@@ -401,6 +418,7 @@ No pre-Broadway engagement recorded.
 | Rollie Evans | Thomas Mitchell |
 | Roy Slater | Charles Carlson |
 | Townsperson | Ernesto Gonzales |
+| Townsperson | Ernesto Gonzalez |
 | Townsperson | Herbert Voss |
 | Townsperson | James Carville |
 | Townsperson | Joseph Hardy |
@@ -418,6 +436,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | John Brown; Roy Slater | John Thomas | Understudy/Swing |
 | Martha Evans | Judith Hunter | Understudy/Swing |
 | Morales | Ernesto Gonzales | Understudy/Swing |
+| Morales | Ernesto Gonzalez | Understudy/Swing |
 | Paul Carr | Robert Crawley | Understudy/Swing |
 
 ## Cast Replacements
@@ -444,6 +463,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | Howard Bay |
 | Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |

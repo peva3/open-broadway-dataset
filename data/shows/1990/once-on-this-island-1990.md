@@ -170,7 +170,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Asaka Mother of the Earth"
+    - character: "Asaka (Mother of the Earth)"
       performer: "Kecia Lewis-Evans"
       person_id: "ibdbp-kecialewisevans"
       billing: null
@@ -205,6 +205,24 @@ people:
     - character: "Andrea; Ti Moune"
       performer: "PaSean Wilson"
       person_id: "86529"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Ti Moune"
+      performer: "Ibijoke Akinola"
+      person_id: "47974"
+      covers: null
+      start: null
+      end: null
+    - character: "Mama Euralie"
+      performer: "Harriett D Foy"
+      person_id: "43612"
+      covers: null
+      start: null
+      end: null
+    - character: "Ti Moune, Erzulie"
+      performer: "Vanita Harbour"
+      person_id: "ibdbp-vanitaharbour"
       covers: null
       start: null
       end: null
@@ -248,7 +266,7 @@ people:
       name: "Stephen Flaherty"
       person_id: "101263"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "music"
@@ -285,6 +303,10 @@ people:
       person_id: "41747"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Willie Rosario"
+      person_id: "111775"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Willie Rosario"
       person_id: "111775"
     - department: "design"
@@ -1015,7 +1037,7 @@ No pre-Broadway engagement recorded.
 | Andrea | Nikki Rene |
 | Armand | Gerry McIntyre |
 | Asaka | Kecia Lewis |
-| Asaka Mother of the Earth | Kecia Lewis-Evans |
+| Asaka (Mother of the Earth) | Kecia Lewis-Evans |
 | Daniel | Jerry Dixon |
 | Erzulie | Andrea Frierson |
 | Little Ti Moune | Afi Bijou |
@@ -1043,7 +1065,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Andrea; Ti Moune | PaSean Wilson | Understudy/Swing |
 | Asaka; Erzulie; Mama Euralie | Fuschia Walker | Understudy/Swing |
 | Little Ti Moune | Desiree Scott | Understudy/Swing |
+| Little Ti Moune | Ibijoke Akinola | Understudy/Swing |
+| Mama Euralie | Harriett D Foy | Understudy/Swing |
 | Papa Ge | Gerry McIntyre | Understudy/Swing |
+| Ti Moune, Erzulie | Vanita Harbour | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1063,8 +1088,8 @@ No guest appearances recorded.
 | Conductor | Steve Marzullo |
 | Lyricist | Lynn Ahrens |
 | Music Orchestrations | Michael Starobin |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Steve Marzullo |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | Stephen Flaherty |
 | Vocal arrangements by | Stephen Flaherty |
 | musical director | Steve Marzullo |
@@ -1075,6 +1100,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Willie Rosario |
 | Associate Choreographer | Willie Rosario |
 | Choreographer | Graciela Daniele |
 | Director | Graciela Daniele |

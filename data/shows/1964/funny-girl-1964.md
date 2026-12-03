@@ -695,6 +695,90 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Strakosh"
+      performer: "Lydia S Fredericks"
+      person_id: "70316"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanny Brice"
+      performer: "Linda Gerard"
+      person_id: "ibdbp-lindagerard"
+      covers: null
+      start: null
+      end: null
+    - character: "Snub Taylor"
+      performer: "Robert Avian"
+      person_id: "93709"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Strakosh"
+      performer: "Sheila Dowling"
+      person_id: "pbp-sheiladowling"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanny Brice"
+      performer: "Barbara Minkus"
+      person_id: "8328"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanny Brice"
+      performer: "Terry O'Mara"
+      person_id: "ibdbp-terryomara"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Phyllis Bash"
+      person_id: "90006"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Strakosh"
+      performer: "Karen Ford"
+      person_id: "61779"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brice"
+      performer: "Beulah Garrick"
+      person_id: "10896"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Ryan"
+      performer: "Jim Ray-James"
+      person_id: "pbp-jimrayjames"
+      covers: null
+      start: null
+      end: null
+    - character: "Ziegfeld Lead Dancer"
+      performer: "Jimmy Smock"
+      person_id: "ibdbp-jimmysmock"
+      covers: null
+      start: null
+      end: null
+    - character: "Snub Taylor"
+      performer: "Bud Spencer"
+      person_id: "13389"
+      covers: null
+      start: null
+      end: null
+    - character: "Ziegfeld Lead Dancer"
+      performer: "Ted Sprague"
+      person_id: "103287"
+      covers: null
+      start: null
+      end: null
+    - character: "Florenz Ziegfeld Jr."
+      performer: "Albert Zimmerman"
+      person_id: "2295"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -754,12 +838,36 @@ people:
       role: "Assistant Vocal Arrangements"
       name: "Marvin Hamlisch"
       person_id: "75467"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Assistant Vocal arrangements by"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
     - department: "writing"
       role: "source material (based on story)"
       name: "Isobel Lennart"
       person_id: "49047"
     - department: "writing"
       role: "Based on an Original Story by"
+      name: "Isobel Lennart"
+      person_id: "49047"
+    - department: "writing"
+      role: "Book Writer"
       name: "Isobel Lennart"
       person_id: "49047"
     - department: "direction"
@@ -790,6 +898,10 @@ people:
       role: "Associate Director"
       name: "Lawrence Kasha"
       person_id: "65327"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Bud Spencer"
+      person_id: "13389"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -818,6 +930,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronnie De Mann"
+      person_id: "95855"
   producers:
     - role: "producer"
       name: "Ray Stark"
@@ -946,6 +1074,12 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Advertising / Publicity Consultant"
+      name: "Edward S. Feldman"
+      person_id: "pbp-edwardsfeldman"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "Trumpet Soloist"
       performer: "Dick Perry"
@@ -1433,14 +1567,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Eddie Ryan | Bud Fleming | Understudy/Swing |
+| Eddie Ryan | Jim Ray-James | Understudy/Swing |
 | Emma | Mary Louise | Understudy/Swing |
+| Emma | Phyllis Bash | Understudy/Swing |
 | Fanny Brice | Lainie Kazan | Understudy/Swing |
+| Fanny Brice | Barbara Minkus | Understudy/Swing |
+| Fanny Brice | Linda Gerard | Understudy/Swing |
+| Fanny Brice | Terry O'Mara | Understudy/Swing |
+| Florenz Ziegfeld Jr. | Albert Zimmerman | Understudy/Swing |
 | Florenz Ziegfeld Jr. | Marc Jordan | Understudy/Swing |
+| Mrs. Brice | Beulah Garrick | Understudy/Swing |
+| Mrs. Strakosh | Karen Ford | Understudy/Swing |
 | Mrs. Strakosh | Lydia Fredericks | Understudy/Swing |
+| Mrs. Strakosh | Lydia S Fredericks | Understudy/Swing |
+| Mrs. Strakosh | Sheila Dowling | Understudy/Swing |
 | Nick Arnstein | George Reeder | Understudy/Swing |
+| Snub Taylor | Bud Spencer | Understudy/Swing |
 | Snub Taylor | Jose Ahumada | Understudy/Swing |
+| Snub Taylor | Robert Avian | Understudy/Swing |
 | Tom Keeney | Robert Howard | Understudy/Swing |
+| Ziegfeld Lead Dancer | Ted Sprague | Understudy/Swing |
 | Ziegfeld Lead Dancer | Blair Hammond | Understudy/Swing |
+| Ziegfeld Lead Dancer | Jimmy Smock | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1501,10 +1649,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Peter Daniels |
 | Assistant Vocal Arrangements | Marvin Hamlisch |
+| Assistant Vocal arrangements by | Marvin Hamlisch |
+| Composer | Jule Styne |
 | Dance Orchestrations | Luther Henderson |
+| Lyricist | Bob Merrill |
 | Musical Director | Milton Rosenstock, Paul Cianci |
 | Orchestrations | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | assistant conductor | Peter Daniels |
 | composer | Jule Styne |
 | dance music arranger | Luther Henderson |
@@ -1517,6 +1670,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Bud Spencer |
 | Associate Director | Lawrence Kasha |
 | Director | Garson Kanin |
 | Musical Staging | Carol Haney |
@@ -1530,9 +1684,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronnie De Mann |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Irene Sharaff |
 | hair and wig designer | Ronnie De Mann |
 | scenic designer | Robert Randolph |
@@ -1550,6 +1708,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Advertising / Publicity Consultant | Edward S. Feldman |
 | Advertising Representative | Fred Golden |
 | Advertising/Publicity Consultant | Edward S. Feldman |
 | Assistant Stage Manager | Bill Letters, Joseph Dooley, Robert Howard |
@@ -1640,4 +1800,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Funny Girl (musical)](https://en.wikipedia.org/wiki/Funny_Girl_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/funny-girl-winter-garden-theatre-vault-0000011552): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/funny-girl-3054): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

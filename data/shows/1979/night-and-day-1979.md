@@ -297,15 +297,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "General Press Representative"
-      name: "Joshua Ellis"
-      person_id: "60351"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,11 +512,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Leslie Lyles |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
-| General Press Representative | Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc., Tom Trenkle |
+| General Press Representative | Solters &amp; Roskin, Inc., Tom Trenkle |
 | Production Stage Manager | William Dodds |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | Jay Adler |

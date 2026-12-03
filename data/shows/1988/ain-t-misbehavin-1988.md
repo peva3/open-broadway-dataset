@@ -193,6 +193,10 @@ people:
       name: "William Elliott"
       person_id: "110566"
     - department: "music"
+      role: "Composer"
+      name: "Thomas \"Fats\" Waller"
+      person_id: "pbp-thomasfatswaller"
+    - department: "music"
       role: "Vocal arrangements by"
       name: "William Elliott"
       person_id: "110566"
@@ -204,10 +208,6 @@ people:
       role: "Conductor and Pianist"
       name: "Luther Henderson"
       person_id: "70250"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Leonard Oxley"
-      person_id: "66430"
     - department: "writing"
       role: "conceiver"
       name: "Richard Maltby Jr."
@@ -374,12 +374,6 @@ people:
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -645,7 +639,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | J Leonard Oxley, Leonard Oxley, William Foster McDaniel |
+| Associate Conductor | J Leonard Oxley, William Foster McDaniel |
+| Composer | Thomas "Fats" Waller |
 | Conductor | Luther Henderson |
 | Conductor and Pianist | Luther Henderson |
 | Music Arrangements | Luther Henderson |
@@ -702,9 +697,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | General Manager | Berg  Birkenhead |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
 | Musical Coordinator | Seymour Red Press |
 | Press Representative | Jim Randolph, Sandra Manley, Sandy Manley |
 | Production Stage Manager | Scott Glenn |

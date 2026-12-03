@@ -294,6 +294,9 @@ people:
     - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
+    - role: "Assistant to Mr. Mielziner"
+      name: "Walter Jagemann"
+      person_id: "109134"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,6 +463,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Alan Anderson |
+| Assistant to Mr. Mielziner | Walter Jagemann |
 | Company Manager | William G Tisdale |
 | General Manager | Stanley Gilkey |
 | Press Representative | Richard Maney |

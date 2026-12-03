@@ -531,10 +531,6 @@ people:
       role: "Vocal arrangements by"
       name: "Jay Blackton"
       person_id: "53245"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Frederick Vogelgesang"
-      person_id: "37079"
     - department: "writing"
       role: "bookwriter"
       name: "Sidney Sheldon"
@@ -580,7 +576,7 @@ people:
       name: "Bob Fosse"
       person_id: "11992"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Donald McKayle"
       person_id: "24327"
     - department: "design"
@@ -686,6 +682,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Walter Rinner"
       person_id: "109282"
+    - role: "Production Assistant"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Assistant to Mr. Ter-Arutunian"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "Assistant to Mr. Ter-Arutunian"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - role: "Assistant to Mr. Ter-Arutunian"
+      name: "Patton Campbell"
+      person_id: "87378"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1069,7 +1077,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Frederick Vogelgesang |
 | Composer | Albert Hague |
 | Lyricist | Dorothy Fields |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
@@ -1086,7 +1093,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Donald McKayle |
+| Associate Choreographed by | Donald McKayle |
 | Director of Entire Production | Bob Fosse |
 | Entire Production Choreographed | Bob Fosse |
 | Entire Production Choreographed by | Bob Fosse |
@@ -1119,10 +1126,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Walter Rinner |
+| Assistant to Mr. Ter-Arutunian | Klaus Holm, Patton Campbell, Peter Harvey |
 | Company Manager | David Lawlor, David Lawlor Jr. |
 | General Manager | Ben F Stein |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Arthur Cantor, Gertrude Kirschner, Tony Geiss |
+| Production Assistant | Marian Kinsella |
 | Production Manager | Robert Linden |
 | Stage Manager | Ross Bowman |
 | advertising representative | Fred Golden |

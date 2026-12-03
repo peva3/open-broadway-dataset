@@ -357,11 +357,11 @@ people:
       name: "Herbert Grossman"
       person_id: "46616"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Clare Grundman"
       person_id: "18568"
     - department: "music"
@@ -669,8 +669,8 @@ No guest appearances recorded.
 | Dance music by | Genevieve Pitot |
 | Lyricist | Ira Levin |
 | Music Orchestrations | Clare Grundman, Hershy Kay |
-| Music orchestrated by | Clare Grundman, Hershy Kay |
 | Musical Director | Herbert Grossman |
+| Orchestrator | Clare Grundman, Hershy Kay |
 | Vocal Arrangements | Herbert Grossman |
 | Vocal arrangements by | Herbert Grossman |
 | composer | Milton Schafer |

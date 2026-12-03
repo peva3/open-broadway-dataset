@@ -740,7 +740,7 @@ people:
       name: "Miles White"
       person_id: "79944"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "John Birchenall"
       person_id: "56910"
   producers:
@@ -1048,7 +1048,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | John Birchenall |
+| Assistant Costume Design by | John Birchenall |
 | Assistant Costume Designer | John Birchenall |
 | Costume Design | Miles White |
 | Costume Designer | Miles White |

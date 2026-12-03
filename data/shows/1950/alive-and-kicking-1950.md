@@ -801,6 +801,14 @@ people:
       name: "Mason Arvold"
       person_id: "76426"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Mason Arvold"
       person_id: "76426"
@@ -1044,9 +1052,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Mason Arvold |
 | Lighting Designer | Mason Arvold |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | lighting designer | Mason Arvold |
 | scenic designer | Raoul Pène+Du+Bois |
 

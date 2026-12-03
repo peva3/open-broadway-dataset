@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Signora Sirelli"
+      performer: "Elisabeth Risdon"
+      person_id: "ibdbp-elisabethrisdon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -155,6 +162,10 @@ people:
       role: "Staging"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Director"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
@@ -162,7 +173,10 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -206,7 +220,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -261,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Signora Nenni | Dorothy Fletcher |
 | Signora Ponza | Armina Marshall |
 | Signora Sirelli | Elizabeth Risdon |
+| Signora Sirelli | Elisabeth Risdon |
 | Sirelli | Henry Travers |
 | The Prefect | J W Austin |
 
@@ -286,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Philip Moeller |
 | Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
@@ -302,7 +317,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Cheryl Crawford |
 
 ## Orchestra
 
@@ -333,7 +350,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -345,3 +361,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/right-you-are-if-you-think-you-are-10245): opening-night credits, orchestra and understudies.

@@ -184,12 +184,6 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Faith Bigelow, Holly Dancer, Ariel Took"
-      performer: "Mary Gordon Murray"
-      person_id: "75813"
-      covers: null
-      start: null
-      end: null
     - character: "M. J. Adams"
       performer: "Elizabeth Perry"
       person_id: "29716"
@@ -363,9 +357,6 @@ people:
     - role: "Production Manager"
       name: "Michael F Ritchie"
       person_id: "78646"
-    - role: "Original Casting by"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -855,7 +846,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Andre Sor; Dr. Hamilton Adams | David Cryer | Understudy/Swing |
 | Ariel Took; Faith Bigelow; Holly Dancer | Susan Wands | Understudy/Swing |
 | Dr. Hamilton Adams, Andre Sor | David Gale | Understudy/Swing |
-| Faith Bigelow, Holly Dancer, Ariel Took | Mary Gordon Murray | Understudy/Swing |
 | Holly Dancer, Ariel Took, Faith Bigelow | Keliher Walsh | Understudy/Swing |
 | Leo Hart | Don Fischer | Understudy/Swing |
 | Leo Hart | Donald E Fischer | Understudy/Swing |
@@ -927,7 +917,6 @@ No guest appearances recorded.
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
-| Original Casting by | Simon & Kumin Casting, Inc. |
 | Production Manager | Michael F Ritchie, Michael Ritchie |
 | Production Stage Manager | Pamela Edington |
 | advertising | Don Josephson |

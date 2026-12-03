@@ -507,7 +507,7 @@ people:
       name: "Charlie Smalls"
       person_id: "17239"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "music"
@@ -615,7 +615,7 @@ people:
       name: "Paul Sullivan"
       person_id: "88034"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Ray Iagnocco"
       person_id: "91545"
     - department: "design"
@@ -700,6 +700,9 @@ people:
     - role: "Press Representative"
       name: "Maria Somma"
       person_id: "73151"
+    - role: "Dance Captain"
+      name: "Sharon Brooks"
+      person_id: "99515"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -876,8 +879,8 @@ No guest appearances recorded.
 | Composer | Charlie Smalls |
 | Lyricist | Charlie Smalls |
 | Music Orchestrations | Harold Wheeler |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Charles H Coleman |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | Charles H Coleman |
 | Vocal arrangements by | Charles H Coleman |
 | assistant musical director | John Simmons |
@@ -907,7 +910,7 @@ No guest appearances recorded.
 | Costume Design | Geoffrey Holder |
 | Costume Designer | Geoffrey Holder |
 | Hair and Wig Design | Ray Iagnocco |
-| Hair and Wig Design by | Ray Iagnocco |
+| Hair and Wig Designer | Ray Iagnocco |
 | Lighting Design | Paul Sullivan |
 | Lighting Designer | Paul Sullivan |
 | Make-Up Design | Joseph McDevitt |
@@ -934,7 +937,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Nate Barnett |
 | Company Manager | Daryl T Dodson |
-| Dance Captain | Sharon K Brooks |
+| Dance Captain | Sharon Brooks, Sharon K Brooks |
 | General Manager | American Theatre Productions, Inc. |
 | General Press Representative | Max Eisen |
 | Music Contractor | Jack Jeffers |

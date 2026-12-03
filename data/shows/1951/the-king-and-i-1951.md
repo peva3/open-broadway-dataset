@@ -850,7 +850,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Royal Dancer \"Small House of Uncle Thomas\" Ballet"
+    - character: "Royal Dancer (\"Small House of Uncle Thomas\" Ballet)"
       performer: "Lee Becker"
       person_id: "ibdbp-leebecker"
       billing: null
@@ -1094,9 +1094,6 @@ people:
     - role: "Producer"
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
-    - role: "Producer"
-      name: "Rodgers  Hammerstein"
-      person_id: "95297"
   crew:
     - role: "assistant to miss sharaff"
       name: "Florence Klotz"
@@ -1182,6 +1179,9 @@ people:
     - role: "Casting"
       name: "John Fearnley"
       person_id: "57436"
+    - role: "Assistant to Miss Sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1990,7 +1990,7 @@ No pre-Broadway engagement recorded.
 | Royal Dancer | Mary Burr |
 | Royal Dancer | Nancy Lynch |
 | Royal Dancer | Prue Ward |
-| Royal Dancer "Small House of Uncle Thomas" Ballet | Lee Becker |
+| Royal Dancer ("Small House of Uncle Thomas" Ballet) | Lee Becker |
 | Royal Dancer (ballet) | Evelyn Giles |
 | Royal Dancer (ballet) | Helen Murrielle |
 | Royal Dancer (ballet) | Lee Theodore |
@@ -2160,7 +2160,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Rodgers  Hammerstein, Rodgers &amp; Hammerstein |
+| Producer | Rodgers &amp; Hammerstein |
 | producer | Richard Rodgers |
 
 ## Stage Crew
@@ -2169,6 +2169,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Edward Preston |
+| Assistant to Miss Sharaff | Florence Klotz |
 | Assistant to Mr. Hammerstein | Mary Steele |
 | Assistant to Mr. Robbins | June Graham |
 | Assistant to Mr. Rodgers | Margot Hopkins |

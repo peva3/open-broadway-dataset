@@ -288,6 +288,9 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Associate General Manager"
+      name: "Gary Gunas"
+      person_id: "37708"
     - role: "General Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
@@ -529,6 +532,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant General Manager | Gary Gunas |
 | Assistant Stage Manager | Mimi Turque |
+| Associate General Manager | Gary Gunas |
 | Casting | Peter Cereghetti |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |

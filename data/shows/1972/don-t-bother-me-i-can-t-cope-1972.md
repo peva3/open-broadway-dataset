@@ -279,9 +279,6 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman"
       person_id: "46248"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "Donald Tirabassi"
       person_id: "24390"
@@ -306,6 +303,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Costume Supervisor"
+      name: "Sara Brook"
+      person_id: "98610"
   orchestra:
     - instrument: "drums"
       performer: "Herb Lovell"
@@ -620,7 +620,7 @@ No guest appearances recorded.
 | Assistant Press Representative | Maria Cristina Pucci |
 | Assistant Stage Manager | Marie Thomas |
 | Company Manager | Donald Tirabassi |
-| General Manager | Gatchell & Neufeld, Ltd. |
+| Costume Supervisor | Sara Brook |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Press Associate | Harriett Trachtenberg, Henry Luhrman |
 | Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |

@@ -176,12 +176,20 @@ people:
       role: "Staging"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "direction"
+      role: "Director"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "design"
       role: "scenic designer"
       name: "Gladys E Calthrop"
       person_id: "40763"
     - department: "design"
       role: "Scenic Designer"
+      name: "Gladys E Calthrop"
+      person_id: "40763"
+    - department: "design"
+      role: "Settings Designed and Supervised by"
       name: "Gladys E Calthrop"
       person_id: "40763"
   producers:
@@ -364,6 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
 | Staging | Noel Coward |
 | director (staging) | Noel Coward |
 
@@ -372,6 +381,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Designer | Gladys E Calthrop |
+| Settings Designed and Supervised by | Gladys E Calthrop |
 | scenic designer | Gladys E Calthrop |
 
 ## Producing and Management

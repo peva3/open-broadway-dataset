@@ -359,12 +359,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Kingwill & Goossen, Inc."
-      person_id: "ibdbp-kingwillgoosseninc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Assistant General Manager"
+      name: "Lora Wiley"
+      person_id: "68511"
+    - role: "Assistant Company Manager"
+      name: "Paul Matwiow"
+      person_id: "87822"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -667,10 +670,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Assistant Company Manager | Paul Matwiow |
+| Assistant General Manager | Lora Wiley, Susan Sampliner |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Leonard A Mulhern |
-| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill &amp; Goossen, Inc. |
 | General Press Representative | Marilynn LeVine, Meg Gordean, Merle Frimark, PR Partners |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Wm. Hare |

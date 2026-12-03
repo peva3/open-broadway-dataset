@@ -249,11 +249,11 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Juliet Polcsa"
       person_id: "61284"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Scott Zelinski"
       person_id: "ibdbp-scottzelinski"
   producers:
@@ -318,15 +318,9 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Production Stage Manager"
       name: "Bob Borod"
       person_id: "11940"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
     - role: "General Press Representative"
       name: "Springer Associates, Inc."
       person_id: "ibdbp-springerassociatesinc"
@@ -698,8 +692,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Juliet Polcsa |
-| Assistant Lighting Design | Scott Zelinski |
+| Assistant Costume Design by | Juliet Polcsa |
+| Assistant Lighting Design by | Scott Zelinski |
 | Costume Design | Richard Hudson |
 | Costume Designer | Richard Hudson |
 | Lighting Design | Jennifer Tipton |
@@ -724,9 +718,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Wendy Orshan |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Glen Gardali |

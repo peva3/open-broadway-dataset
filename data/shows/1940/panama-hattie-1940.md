@@ -513,7 +513,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Florrie"
+      performer: "June Allyson"
+      person_id: "61375"
+      covers: null
+      start: null
+      end: null
+    - character: "Geraldine Bullett"
+      performer: "Lorna Lynn"
+      person_id: "68692"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -598,6 +610,14 @@ people:
       name: "Albert Alloy"
       person_id: "1997"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Al Alloy"
       person_id: "1532"
@@ -648,6 +668,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Willie Torpey"
       person_id: "111782"
+    - role: "Assistant to Robert Alton"
+      name: "Charles Millang"
+      person_id: "16751"
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
@@ -707,11 +730,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -837,7 +858,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Florrie | June Allyson | Understudy/Swing |
+| Geraldine Bullett | Lorna Lynn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -881,9 +905,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Albert Alloy |
 | Lighting Designer | Al Alloy |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 | settings/costumes | Raoul Pène+Du+Bois |
 
 ## Producing and Management
@@ -898,6 +924,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Willie Torpery, Willie Torpey |
+| Assistant to Robert Alton | Charles Millang |
 | Company Manager | Warren O'Hara |
 | General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Representative | Jack Charash |
@@ -949,14 +976,13 @@ The sailors from the S. S. Idaho uncover a spy plot involving saboteurs.  Hattie
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

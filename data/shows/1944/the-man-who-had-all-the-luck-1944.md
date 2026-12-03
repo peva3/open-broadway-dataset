@@ -130,12 +130,20 @@ people:
       role: "Staging"
       name: "Joseph A Fields"
       person_id: "59363"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
     - department: "design"
       role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -152,6 +160,18 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "General Manager"
+      name: "Ben A Boyar"
+      person_id: "9125"
+    - role: "Company Manager"
+      name: "Michael Goldreyer"
+      person_id: "78708"
+    - role: "Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,6 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Fields |
 | Staging | Joseph A Fields |
 | director (staging) | Joseph Fields |
 
@@ -288,6 +309,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -302,6 +324,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden |
+| Company Manager | Michael Goldreyer |
+| General Manager | Ben A Boyar |
+| Press Representative | James D Proctor |
+| Stage Manager | Joseph Olney |
 | advertising | Fred Golden |
 
 ## Orchestra
@@ -347,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Had All the Luck](https://en.wikipedia.org/wiki/The_Man_Who_Had_All_the_Luck) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-who-had-all-the-luck-1601): opening-night credits, orchestra and understudies.

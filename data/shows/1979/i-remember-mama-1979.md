@@ -375,7 +375,7 @@ people:
       name: "Martin Charnin"
       person_id: "75230"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip J Lang"
       person_id: "89751"
     - department: "music"
@@ -484,9 +484,6 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
-      name: "Roy A Somlyo"
-      person_id: "96474"
-    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -718,8 +715,8 @@ No guest appearances recorded.
 | Composer | Richard Rodgers |
 | Lyricist | Martin Charnin |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip J Lang |
 | Musical Director | Jay Blackton |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Jay Blackton |
 | Vocal arrangements by | Jay Blackton |
 | assistant conductor | Robert Stanley |
@@ -761,7 +758,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Roy A Somlyo |
-| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
+| Producer | Alexander H Cohen, Hildy Parks |
 | producer | Hildy Parks |
 | producer (co-producer) | Roy A Somlyo |
 

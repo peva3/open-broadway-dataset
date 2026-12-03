@@ -562,7 +562,7 @@ people:
       name: "John Morris"
       person_id: "58197"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "writing"
@@ -618,10 +618,6 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Ming Cho Lee"
-      person_id: "80250"
-    - department: "design"
       role: "Costume Designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
@@ -670,9 +666,39 @@ people:
     - role: "General Press Representative"
       name: "Robert Larkin"
       person_id: "94390"
-    - role: "General Press Representative"
+    - role: "Music Copyist Supervisor"
+      name: "Harry Wuest"
+      person_id: "ibdbp-harrywuest"
+    - role: "Assistant to Mr. Freedman"
+      name: "Michael Abrams"
+      person_id: "ibdbp-michaelabrams"
+    - role: "Assistant to Mr. McKayle"
+      name: "William Louther"
+      person_id: "111094"
+    - role: "Press Representative"
       name: "Robert W Larkin"
       person_id: "94944"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Assistant to Mr. Lee"
+      name: "Betty Matia"
+      person_id: "ibdbp-bettymatia"
+    - role: "Assistant to Mr. Lee"
+      name: "Holly Haas"
+      person_id: "ibdbp-hollyhaas"
+    - role: "Production Assistant to Mr. Lee"
+      name: "David Mitchell"
+      person_id: "22071"
+    - role: "Assistant to Miss Aldredge"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -862,8 +888,8 @@ No guest appearances recorded.
 | Composer | John Morris |
 | Lyricist | Gerald Freedman, John Morris |
 | Music Orchestrator | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Jay Blackton |
+| Orchestrator | Don Walker |
 | musical director | Jay Blackton |
 | orchestrator | Don Walker |
 
@@ -885,7 +911,6 @@ No guest appearances recorded.
 | Lighting Design | Jean Rosenthal |
 | Lighting Designer | Jean Rosenthal |
 | Scenic Design | Ming Cho Lee |
-| Scenic Designer | Ming Cho Lee |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ming Cho Lee |
@@ -902,8 +927,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant to Miss Aldredge | Bill Hargate |
+| Assistant to Mr. Freedman | Michael Abrams |
+| Assistant to Mr. Lee | Betty Matia, Holly Haas |
+| Assistant to Mr. McKayle | William Louther |
 | General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor, Robert Larkin, Robert W Larkin |
+| General Press Representative | James D Proctor, Robert Larkin |
+| Music Copyist Supervisor | Harry Wuest |
+| Press Representative | Robert W Larkin |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
+| Production Assistant to Mr. Lee | David Mitchell |
+| Production Associate | Hildy Parks |
 | Production Stage Manager | George Thorn, Jake Hamilton |
 | Production Supervisor | Jerry Adler |
 | general manager | Roy A Somlyo |

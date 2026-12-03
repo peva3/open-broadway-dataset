@@ -273,7 +273,7 @@ people:
       name: "Paul Green"
       person_id: "87647"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
     - department: "writing"
@@ -504,8 +504,8 @@ No guest appearances recorded.
 | Composer | Kurt Weill |
 | Lyricist | Paul Green |
 | Music Orchestrations | Kurt Weill |
-| Music orchestrated by | Kurt Weill |
 | Musical Director | Joseph Klein |
+| Orchestrator | Kurt Weill |
 | bookwriter/lyricist | "i" Paul Green |
 | musical director | Joseph Klein |
 | orchestrator | Kurt Weill |

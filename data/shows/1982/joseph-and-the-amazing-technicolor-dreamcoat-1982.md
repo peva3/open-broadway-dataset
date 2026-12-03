@@ -377,12 +377,6 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
-      performer: "Stephen Bourneuf"
-      person_id: "101208"
-      covers: null
-      start: null
-      end: null
-    - character: "Understudy/Swing"
       performer: "Michael Howell Deane"
       person_id: "pbp-michaelhowelldeane"
       covers: null
@@ -391,6 +385,12 @@ people:
     - character: "Understudy/Swing"
       performer: "Terri Homberg"
       person_id: "103503"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
       covers: null
       start: null
       end: null
@@ -466,11 +466,11 @@ people:
       name: "Tim Rice"
       person_id: "104990"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Martin Silvestri"
       person_id: "75365"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jeremy Stone"
       person_id: "54757"
     - department: "writing"
@@ -510,13 +510,13 @@ people:
       name: "Wayne Cilento"
       person_id: "109592"
     - department: "direction"
-      role: "Originally choreographed at Ford's Theatre in the United States by"
-      name: "Wayne Cilento"
-      person_id: "109592"
-    - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Joni Masella"
       person_id: "59231"
+    - department: "direction"
+      role: "Originally choreographed at Ford's Theatre in the United States by"
+      name: "Wayne Cilento"
+      person_id: "109592"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -707,9 +707,12 @@ people:
     - role: "Dance Captain"
       name: "Stephen Hope"
       person_id: "101294"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
+    - role: "Assistant to Ms. Dolan"
+      name: "Danajean Cicerchi"
+      person_id: "20826"
+    - role: "Assistant to Mr. Eigsti"
+      name: "Tom Cariello"
+      person_id: "105323"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1106,9 +1109,9 @@ No guest appearances recorded.
 | Lyricist | Tim Rice |
 | Music Arrangements | Jeremy Stone, Martin Silvestri |
 | Music Orchestrator | Jeremy Stone, Martin Silvestri |
-| Music orchestrated by | Jeremy Stone, Martin Silvestri |
 | Musical Director | David Friedman |
 | Musical Supervisor | Jeremy Stone, Martin Silvestri |
+| Orchestrator | Jeremy Stone, Martin Silvestri |
 | assistant conductor | Allen Cohen |
 | composer | Andrew Lloyd+Webber |
 | orchestrator | Jeremy Stone |
@@ -1164,11 +1167,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | John Ganzer |
+| Assistant to Mr. Eigsti | Tom Cariello |
+| Assistant to Ms. Dolan | Danajean Cicerchi |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Helen V Meier |
 | Dance Captain | Joni Masella, Stephen Hope |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Music Copyist | Music Services Int'l, Ltd. |
 | Orchestra Personnel Manager | Earl Shendell |
 | Production Stage Manager | Michael Martorella |

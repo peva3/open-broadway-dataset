@@ -166,9 +166,6 @@ people:
     - role: "Producer"
       name: "K. G. Prods Ltd."
       person_id: "pbp-kgprodsltd"
-    - role: "Associate Producer"
-      name: "Fred Walker"
-      person_id: "36696"
   crew:
     - role: "press representative"
       name: "Max Eisen"
@@ -333,7 +330,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Fred Walker |
 | Producer | K. G. Prods Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mark Segal |

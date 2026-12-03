@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Zubriski"
+      performer: "Kasia Orzazewski"
+      person_id: "61969"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -309,12 +316,20 @@ people:
       role: "Staging"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "direction"
+      role: "Director"
+      name: "Sidney Kingsley"
+      person_id: "100116"
     - department: "design"
       role: "scenic designer"
       name: "Harry Horner"
       person_id: "44060"
     - department: "design"
       role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Harry Horner"
       person_id: "99427"
   producers:
@@ -434,6 +449,7 @@ No pre-Broadway engagement recorded.
 | Mr. Zubriski | Harold Stone |
 | Mrs. McKay | Zolya Talma |
 | Mrs. Zubriski | Kasia Orzaweski |
+| Mrs. Zubriski | Kasia Orzazewski |
 | Neighbor | Randolph Preston |
 | Pearl | Katherine Murphy |
 | Renting Agent | Lee Harrett |
@@ -467,6 +483,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Kingsley |
 | Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
@@ -475,6 +492,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Harry Horner |
+| Scenic Designer | Harry Horner |
 | scenic designer | Harry Horner |
 
 ## Producing and Management
@@ -530,3 +548,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-world-we-make-13206): opening-night credits, orchestra and understudies.

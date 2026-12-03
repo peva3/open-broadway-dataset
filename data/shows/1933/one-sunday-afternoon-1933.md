@@ -216,9 +216,6 @@ people:
     - role: "Producer"
       name: "Leslie J Spiller"
       person_id: "66705"
-    - role: "Producer"
-      name: "Leslie Spiller"
-      person_id: "66768"
   crew: []
   orchestra: []
   replacements: []
@@ -375,7 +372,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Leo Peters, Leslie J Spiller, Leslie Spiller |
+| Producer | Leo Peters, Leslie J Spiller |
 | producer | Leslie Spiller |
 
 ## Stage Crew

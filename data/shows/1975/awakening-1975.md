@@ -44,6 +44,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Claudius (in Hamlet Connotations)"
+      performer: "Erik Bruhn"
+      person_id: "ibdbp-erikbruhn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ghost of Hamlet's Father (in Hamlet Connotations)"
+      performer: "William Carter"
+      person_id: "110368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gertrude (in Hamlet Connotations)"
+      performer: "Marcia Haydée"
+      person_id: "ibdbp-marciahaydee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Girl (in Le Spectre de la Rose)"
+      performer: "Marianna Tcherkassky"
+      person_id: "73270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'Push Comes to Shove' Performer"
+      performer: "Clark Tippet"
+      person_id: "18732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'Push Comes to Shove' Performer"
+      performer: "Martine van Hamel"
+      person_id: "75401"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -53,9 +95,9 @@ people:
       name: "Craig Steven Shuler"
       person_id: "19998"
     - department: "music"
-      role: "Composer"
-      name: "Craig Steven Shuler"
-      person_id: "19998"
+      role: "Conductor"
+      name: "Akira Endo"
+      person_id: "ibdbp-akiraendo"
     - department: "direction"
       role: "choreographer"
       name: "Robert Weiss"
@@ -64,6 +106,22 @@ people:
       role: "Choreographer"
       name: "Robert Weiss"
       person_id: "94982"
+    - department: "direction"
+      role: "'Awakening' choreographed by"
+      name: "Robert Weiss"
+      person_id: "94982"
+    - department: "direction"
+      role: "'Push Comes to Shove' choreographed by"
+      name: "Twyla Tharp"
+      person_id: "106328"
+    - department: "direction"
+      role: "'Le Spectre de la Rose' choreographed by"
+      name: "Michel Fokine"
+      person_id: "79342"
+    - department: "direction"
+      role: "'Hamlet Connotations' choreographed by"
+      name: "John Neumeier"
+      person_id: "ibdbp-johnneumeier"
     - department: "design"
       role: "lighting designer"
       name: "Nananne Porcher"
@@ -78,14 +136,6 @@ people:
       person_id: "102205"
     - department: "design"
       role: "Lighting Design"
-      name: "Nananne Porcher"
-      person_id: "83394"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Susan Tammany"
-      person_id: "102205"
-    - department: "design"
-      role: "Lighting Designer"
       name: "Nananne Porcher"
       person_id: "83394"
   producers:
@@ -178,8 +228,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Push Comes to Shove' Performer | Clark Tippet |
+| 'Push Comes to Shove' Performer | Martine van Hamel |
+| Claudius (in Hamlet Connotations) | Erik Bruhn |
+| Gertrude (in Hamlet Connotations) | Marcia Haydée |
+| Ghost of Hamlet's Father (in Hamlet Connotations) | William Carter |
 | Performer | Gelsey Kirkland |
 | Performer | Mikhail Baryshnikov |
+| The Young Girl (in Le Spectre de la Rose) | Marianna Tcherkassky |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -199,13 +255,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Craig Steven Shuler |
+| Conductor | Akira Endo |
 | composer | Craig Steven Shuler |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| 'Awakening' choreographed by | Robert Weiss |
+| 'Hamlet Connotations' choreographed by | John Neumeier |
+| 'Le Spectre de la Rose' choreographed by | Michel Fokine |
+| 'Push Comes to Shove' choreographed by | Twyla Tharp |
 | Choreographer | Robert Weiss |
 | choreographer | Robert Weiss |
 
@@ -214,9 +274,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Tammany |
-| Costume Designer | Susan Tammany |
 | Lighting Design | Nananne Porcher |
-| Lighting Designer | Nananne Porcher |
 | costume designer | Susan Tammany |
 | lighting designer | Nananne Porcher |
 

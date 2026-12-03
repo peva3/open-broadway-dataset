@@ -483,10 +483,6 @@ people:
       role: "Costume Designer"
       name: "Martha Norden"
       person_id: "75140"
-    - department: "design"
-      role: "Costume Designer"
-      name: "Hilarie Mahieu & Co."
-      person_id: "ibdbp-hilariemahieuco"
   producers:
     - role: "Producer"
       name: "William B Friedlander"
@@ -669,7 +665,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Faye Graham, Hilarie Mahieu &amp; Co., Martha Norden |
-| Costume Designer | Faye Graham, Hilarie Mahieu & Co., Martha Norden |
+| Costume Designer | Faye Graham, Martha Norden |
 | Scenic Design | William Hawley |
 | Scenic Designer | William Hawley |
 | costume designer | Martha Norden |

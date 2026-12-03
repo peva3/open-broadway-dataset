@@ -161,6 +161,9 @@ people:
     - role: "Press Representative"
       name: "Maurice Turet"
       person_id: "77242"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Cecil Holm"
+      person_id: "15590"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,6 +329,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Roger Boxill |
+| Assistant to Mr. Oenslager | Cecil Holm |
 | General Manager | Joseph Moss |
 | Press Representative | Maurice Turet |
 | Production Assistant | Marvin Mar |

@@ -148,6 +148,10 @@ people:
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
+      role: "Costume Designer"
+      name: "Audré"
+      person_id: "pbp-audre"
+    - department: "design"
       role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
@@ -180,6 +184,12 @@ people:
     - role: "General Press Representative"
       name: "Peggy Phillips"
       person_id: "88661"
+    - role: "Assistant to Mr. Dowling"
+      name: "Elizabeth Kerr"
+      person_id: "29643"
+    - role: "Production Assistant"
+      name: "Janet O'Morrison"
+      person_id: "52922"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -305,6 +315,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audré |
+| Costume Designer | Audré |
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Watson Barratt |
@@ -322,8 +333,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Dowling | Elizabeth Kerr |
 | Company Manager | Clarence Gray |
 | General Press Representative | Peggy Phillips, Richard Maney |
+| Production Assistant | Janet O'Morrison |
 | Stage Manager | Charles Durand, Kevin O'Morrison, Robert Paschall |
 | assistant to mr. dowling | Elizabeth Kerr |
 | stage manager | Charles Durand |

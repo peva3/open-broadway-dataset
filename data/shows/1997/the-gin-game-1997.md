@@ -149,7 +149,7 @@ people:
     - department: "design"
       role: "Assistant to Lighting Designer"
       name: "Judith Daitsman"
-      person_id: "pbp-judithdaitsman"
+      person_id: "ibdbp-judithdaitsman"
     - department: "design"
       role: "Scenic Designer"
       name: "James Noone"

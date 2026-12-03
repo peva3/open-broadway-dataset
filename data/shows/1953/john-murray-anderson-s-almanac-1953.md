@@ -569,7 +569,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pierrette Ensemble Prologue: Harlequinade"
+    - character: "Pierrette Ensemble (Prologue: Harlequinade)"
       performer: "Lee Becker"
       person_id: "ibdbp-leebecker"
       billing: null
@@ -761,6 +761,10 @@ people:
       name: "Thomas Becher"
       person_id: "104357"
     - department: "design"
+      role: "Scenic Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Costume Designer"
       name: "Thomas Becher"
       person_id: "104357"
@@ -844,6 +848,27 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to Mr. Davis"
+      name: "David Sackson"
+      person_id: "22244"
+    - role: "Assistant to Mr. Grace"
+      name: "Sheila Devlin"
+      person_id: "99625"
+    - role: "Assistant to Mr. Gilkey"
+      name: "Gertrude Appelbaum"
+      person_id: "40158"
+    - role: "Assistant to Mr. Rigby"
+      name: "Herbert Jacoby"
+      person_id: "46636"
+    - role: "Production Assistant"
+      name: "Frank Bradley"
+      person_id: "35241"
+    - role: "Assistant to Mr. Saddler"
+      name: "Albia Kavan"
+      person_id: "2341"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Mason Arvold"
+      person_id: "76426"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1124,7 +1149,7 @@ No pre-Broadway engagement recorded.
 | Performer | Monique Van+Vooren |
 | Performer | Ronald Cecill |
 | Pierrette Ensemble | Greb Lober |
-| Pierrette Ensemble Prologue: Harlequinade | Lee Becker |
+| Pierrette Ensemble (Prologue: Harlequinade) | Lee Becker |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; The Coquette | Margot Myers |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Imelda De Martin |
 | Pierrette Ensemble; Singer in "Tin Pan Alley"; Train Bearer | Lee Theodore |
@@ -1227,6 +1252,7 @@ No guest appearances recorded.
 | Costume Design | Thomas Becher |
 | Costume Designer | Thomas Becher |
 | Scenic Design | Raoul Pène+Du+Bois |
+| Scenic Designer | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
@@ -1240,9 +1266,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Wayne Brown |
+| Assistant to Mr. Davis | David Sackson |
+| Assistant to Mr. Du Bois | Mason Arvold |
+| Assistant to Mr. Gilkey | Gertrude Appelbaum |
+| Assistant to Mr. Grace | Sheila Devlin |
+| Assistant to Mr. Rigby | Herbert Jacoby |
+| Assistant to Mr. Saddler | Albia Kavan |
 | Company Manager | Manning Gurian |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Lewis Harmon, Sol Jacobson |
+| Production Assistant | Frank Bradley |
 | Production Stage Manager | Arthur Barkow |
 | Stage Manager | Dennis Murray, Perry Bruskin |
 | advertising | Fred Golden |

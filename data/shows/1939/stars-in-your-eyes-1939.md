@@ -692,6 +692,9 @@ people:
     - role: "Business Manager"
       name: "JH Del Bondio"
       person_id: "49908"
+    - role: "Assistant to Carl Randall"
+      name: "Edward Brinkman"
+      person_id: "27723"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -914,6 +917,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Howard Newman |
+| Assistant to Carl Randall | Edward Brinkman |
 | Assistant to Jo Mielziner | George Jenkins |
 | Assistant to John Hambleton | Rose Bogdanoff |
 | Associate Stage Manager | Ambrose Costello, Dave Weinstein, Robert Bentzen |

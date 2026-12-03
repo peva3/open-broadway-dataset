@@ -662,11 +662,11 @@ people:
       name: "Christopher Hampton"
       person_id: "18087"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "David Cullen"
       person_id: "21650"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
     - department: "writing"
@@ -703,6 +703,10 @@ people:
       person_id: "11920"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Jodi Moccia"
       person_id: "56192"
     - department: "design"
@@ -838,6 +842,18 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
     - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
       role: "Assistant to the Scenic Designer"
       name: "Jeffrey Higgenbottom"
       person_id: "ibdbp-jeffreyhiggenbottom"
@@ -969,12 +985,30 @@ people:
     - role: "Assistant Company Manager"
       name: "Kristen Coury"
       person_id: "pbp-kristencoury"
+    - role: "General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Technical Supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Music Preparation"
+      name: "Joanne Kane Music Service"
+      person_id: "ibdbp-joannekanemusicservice"
+    - role: "Music Preparation"
+      name: "Chelsea Music Services, Inc."
+      person_id: "pbp-chelseamusicservicesinc"
     - role: "General Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to the Sound Deisgner"
+      name: "Carole McLane"
+      person_id: "14872"
   orchestra:
     - instrument: "alto sax, clarinet, bass clarinet"
       performer: "Andrew Sterman"
@@ -1136,9 +1170,57 @@ people:
       performer: "Sanford Allen"
       person_id: "98568"
       chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Myra Segal"
+      person_id: "pbp-myrasegal"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Avril Brown"
+      person_id: "pbp-avrilbrown"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kurt Briggs"
+      person_id: "pbp-kurtbriggs"
+      chair: null
     - instrument: "Viola"
       performer: "Richard Brice"
       person_id: "92553"
+      chair: null
+    - instrument: "Viola"
+      performer: "Henry Kao"
+      person_id: "46212"
+      chair: null
+    - instrument: "Cello"
+      performer: "Francesca Vanasco"
+      person_id: "34920"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Theresa MacDonnell-Hardison"
+      person_id: "ibdbp-theresamacdonnellhardison"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Steve Zimmerman"
+      person_id: "101612"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Robert Gustafson"
+      person_id: "pbp-robertgustafson"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Maggie Torre"
+      person_id: "71657"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "James May"
+      person_id: "51880"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2359,9 +2441,9 @@ No guest appearances recorded.
 | Conductor | Gregory J Dlugos, Kevin Stites, Paul Bogaev |
 | Lyricist | Christopher Hampton, Don Black |
 | Music Orchestrator | Andrew Lloyd+Webber, David Cullen |
-| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | David Caddick, Paul Bogaev |
 | Musical Supervisor | David Caddick |
+| Orchestrator | Andrew Lloyd+Webber, David Cullen |
 | composer | Andrew Lloyd+Webber |
 | conductor | Kevin Stites |
 | lyricist | Christopher Hampton |
@@ -2372,6 +2454,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Jodi Moccia |
 | Associate Choreographer | Jodi Moccia |
 | Director | Trevor Nunn |
 | Musical Staging | Bob Avian |
@@ -2384,11 +2467,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Scott Traugott |
+| Assistant Costume Design by | Scott Traugott |
 | Assistant Sound Design | Richard Ryan |
+| Assistant Sound Design by | Richard Ryan |
 | Assistant to the Costume Designer | Mitchell Bloom |
 | Assistant to the Lighting Designer | Doreen Tighe, Paul Palazzo |
 | Assistant to the Scenic Designer | Dana Kenn, Dennis Moyes, Jeffrey Higgenbottom, Keith Gonzales, Randall K Richards, Sarah Lambert |
 | Associate Lighting Design | Vivien Leone |
+| Associate Lighting Design by | Vivien Leone |
 | Associate Vari*Lite Designer | Richard Knight |
 | Costume Design | Anthony Powell |
 | Costume Designer | Anthony Powell |
@@ -2426,18 +2512,19 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kristen Coury, Robert Marlin, Sean Free |
+| Assistant to the Sound Deisgner | Carole McLane |
 | Casting | Johnson Liff Associates |
 | Company Manager | Abbie M Strassler, Devin Keudell |
 | Dance Captain | Darlene Wilson, Peter Kapetan |
-| General Manager | Nina Lannan Associates |
+| General Manager | Nina Lannan, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
-| Music Preparation | JoAnn Kane Music Service |
+| Music Preparation | Chelsea Music Services, Inc., JoAnn Kane Music Service, Joanne Kane Music Service |
 | Music Preparation (NY) | Chelsea Music Services, Inc. |
 | Press Associate | John Barlow |
 | Production Stage Manager | John Brigleb, Peter Lawrence |
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Jim Woolley, John Brigleb, Lynda J. Fox, Pamela Singer, Scott Klier, Tracy Crum |
-| Technical Supervisor | Arthur P Siccardi, Pete Feller |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Pete Feller, Peter Feller Sr. |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Robert Marlin |
 | assistant to the sound deisgner | Carole McLane |
@@ -2459,17 +2546,21 @@ No guest appearances recorded.
 | Alto Sax, Clarinet, Bass Clarinet | Andrew Sterman |
 | Bass Trombone | Jeffrey Nelson |
 | Bass, Electric Bass | Douglas Romoff |
+| Cello | Francesca Vanasco |
 | Cello (1) | Francesca Vanasco |
 | Concert Master | Sanford Allen |
 | Drums, Percussion | James Saporito |
 | Flute, Piccolo, Alto Flute | M Bernard Phillips |
+| French Horn | Steve Zimmerman, Theresa MacDonnell-Hardison |
 | French Horn (2) | Steve Zimmerman, Theresa MacDonnell |
 | Guitar | David Boguslaw |
+| Keyboards | James May, Maggie Torre, Robert Gustafson |
 | Keyboards (3) | Gregory J Dlugos, James May, Maggie Torre, Robert Gustafson |
 | Tenor Sax, Flute, Clarinet | Edward Salkin |
 | Trumpet, Piccolo Trumpet | Christian Jaudes |
-| Viola | Richard Brice |
+| Viola | Henry Kao, Richard Brice |
 | Viola (2) | Henry Kao, John Dexter, Richard Brice |
+| Violin | Avril Brown, Kurt Briggs, Myra Segal, Paul Woodiel, Sylvia D'Avanzo |
 | Violin (7) | Aaron Stolow, Avril Brown, Kurt Briggs, Kurt Coble, Myra Segal, Paul Woodiel, Sanford Allen, Sylvia D'Avanzo |
 | alto sax, clarinet, bass clarinet | Andrew Sterman |
 | bass trombone | Jeffrey Nelson |

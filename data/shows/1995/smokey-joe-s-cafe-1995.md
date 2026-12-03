@@ -388,7 +388,7 @@ people:
       name: "Mike Stoller"
       person_id: "79646"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
     - department: "writing"
@@ -435,6 +435,10 @@ people:
       role: "Artistic Director"
       name: "Gordon Davidson"
       person_id: "41263"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Lori Werner"
+      person_id: "68658"
     - department: "direction"
       role: "Additional musical staging by"
       name: "Otis Sallid"
@@ -540,25 +544,41 @@ people:
       name: "Heidi Landesman"
       person_id: "44929"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "David C Paulin"
+      person_id: "21583"
+    - department: "design"
       role: "Costume Designer"
       name: "William Ivey Long"
       person_id: "110901"
     - department: "design"
-      role: "Assistant to the Designer"
-      name: "Kandra Jahoda"
-      person_id: "61734"
+      role: "Associate Scenic Design by"
+      name: "Mariah Hale"
+      person_id: "73172"
     - department: "design"
       role: "Lighting Designer"
       name: "Timothy Hunter"
       person_id: "105066"
     - department: "design"
-      role: "Assistant Lighting Design"
-      name: "Olivier Ilisca"
-      person_id: "pbp-olivierilisca"
+      role: "Assistant Lighting Design by"
+      name: "Laura Manteuffel"
+      person_id: "64964"
     - department: "design"
       role: "Sound Designer"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jason Kruegar"
+      person_id: "53146"
     - department: "design"
       role: "Hair Designer"
       name: "Randy Houston Mercer"
@@ -567,6 +587,10 @@ people:
       role: "Make-up Designer"
       name: "Randy Houston Mercer"
       person_id: "91372"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Kandra Jahoda"
+      person_id: "61734"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -719,9 +743,6 @@ people:
     - role: "Press Representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
-    - role: "Casting"
-      name: "Peter Wise & Associates"
-      person_id: "ibdbp-peterwiseassociates"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -769,10 +790,6 @@ people:
     - instrument: "Saxophones"
       performer: "Chris Eminizer"
       person_id: "17700"
-      chair: null
-    - instrument: "Piano by"
-      performer: "Steinway & Sons"
-      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2414,7 +2431,7 @@ No guest appearances recorded.
 | Lyricist | Jerry Leiber, Mike Stoller |
 | Music Arrangements | Louis St Louis |
 | Music Orchestrator | Steve Margoshes |
-| Music orchestrated by | Steve Margoshes |
+| Orchestrator | Steve Margoshes |
 | conductor | Louis St Louis |
 | lyricist | Mike Stoller |
 | orchestrator | Steve Margoshes |
@@ -2426,6 +2443,7 @@ No guest appearances recorded.
 | Additional Musical Staging | Otis Sallid |
 | Additional musical staging by | Otis Sallid |
 | Artistic Director | Gordon Davidson |
+| Assistant Choreographed by | Lori Werner |
 | Assistant Choreographer | Lori Werner |
 | Assistant Director | Lori Steinberg |
 | Director | Jerry Zaks |
@@ -2439,13 +2457,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Laura Manteuffel, Olivier Ilisca |
+| Assistant Lighting Design | Laura Manteuffel |
 | Assistant Lighting Design / Moving Lights | Olivier Ilisca |
+| Assistant Lighting Design by | Laura Manteuffel |
 | Assistant Scenic Design | David C Paulin, Joel Reynolds |
+| Assistant Scenic Design by | David C Paulin, Joel Reynolds |
 | Assistant Sound Design | Jason Kruegar |
+| Assistant Sound Design by | Jason Kruegar |
 | Assistant to the Designer | Kandra Jahoda |
 | Associate Scenic Design | Mariah Hale |
+| Associate Scenic Design by | Mariah Hale |
 | Associate Sound Design | Brian Ronan |
+| Associate Sound Design by | Brian Ronan |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Randy Houston Mercer |
@@ -2486,7 +2509,7 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Marisha Ploski, Mary Macleod |
 | Associate Company Manager | Nina Essman |
-| Casting | Peter Wise, Peter Wise & Associates |
+| Casting | Peter Wise |
 | Company Manager | Laura Green |
 | Dance Captain | Lisa Dawn Cave, Marisha Ploski, Mary Macleod |
 | General Manager | Richard Frankel Productions |
@@ -2523,7 +2546,6 @@ No guest appearances recorded.
 | Guitars | Drew Zingg |
 | Percussion | Frank Pagano |
 | Piano | Louis St Louis |
-| Piano by | Steinway & Sons |
 | Saxophones | Chris Eminizer |
 | bass | Frank Canino |
 | drums | Brian Brake |

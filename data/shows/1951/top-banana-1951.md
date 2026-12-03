@@ -611,6 +611,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ted (Sport) Morgan"
+      performer: "Ted (Sport) Morgan"
+      person_id: "ibdbp-tedsportmorgan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Danny"
       performer: "Dan Brennan"
@@ -684,6 +691,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Danny"
+      performer: "Danny Brennan"
+      person_id: "21150"
+      covers: null
+      start: null
+      end: null
+    - character: "A Man"
+      performer: "Bill Joyce"
+      person_id: "11172"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Dillon"
+      performer: "Laurel Shelby"
+      person_id: "65056"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -711,10 +736,34 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Hugh Martin"
       person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "Vocal arrangements and direction by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "\"Sans Souci\" and \"I Fought Every Step of the Way\" orchestrated by"
+      name: "Bill Finnigan"
+      person_id: "pbp-billfinnigan"
     - department: "writing"
       role: "bookwriter"
       name: "Hy S Kraft"
       person_id: "47831"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hy Kraft"
+      person_id: "47830"
     - department: "direction"
       role: "Director"
       name: "Jack Donohue"
@@ -723,6 +772,10 @@ people:
       role: "Choreographer"
       name: "Ron Feitcher"
       person_id: "pbp-ronfeitcher"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Fletcher"
+      person_id: "ibdbp-ronfletcher"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -739,6 +792,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
   producers:
     - role: "Producer"
       name: "Paula Stone"
@@ -746,6 +811,9 @@ people:
     - role: "Producer"
       name: "Michael Sloane"
       person_id: "pbp-michaelsloane"
+    - role: "Producer"
+      name: "Mike Sloane"
+      person_id: "ibdbp-mikesloane"
   crew:
     - role: "general press representative"
       name: "Bill Doll"
@@ -789,6 +857,9 @@ people:
     - role: "General Press Representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "Production Associate"
+      name: "Harry Zevin"
+      person_id: "44531"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1079,6 +1150,7 @@ No pre-Broadway engagement recorded.
 | Singer; The Widow | Judy Sinclair |
 | Stagehand | Don Covert |
 | Ted (Sport) Morgan | "Sport" Ted Morgan |
+| Ted (Sport) Morgan | Ted (Sport) Morgan |
 | Ted (Sport) Morgan | Ted |
 | Tommy | Bob Scheerer |
 | Vic Davis | Jack Albertson |
@@ -1091,9 +1163,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| A Man | Bill Joyce | Understudy/Swing |
 | Betty Dillon | Hope Zee | Understudy/Swing |
+| Betty Dillon | Laurel Shelby | Understudy/Swing |
 | Cliff Lane | Dean Campbell | Understudy/Swing |
 | Danny | Dan Brennan | Understudy/Swing |
+| Danny | Danny Brennan | Understudy/Swing |
 | Featured Dancer | George Marci | Understudy/Swing |
 | Featured Dancer | Gloria Smith | Understudy/Swing |
 | Jerry Biffle | Jack Albertson | Understudy/Swing |
@@ -1116,9 +1191,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Sans Souci" and "I Fought Every Step of the Way" orchestrated by | Bill Finnigan |
+| Composer | Johnny Mercer |
+| Lyricist | Johnny Mercer |
 | Musical Director | Harold Hastings |
 | Orchestrations | Don Walker |
+| Orchestrator | Don Walker |
 | Vocal Arrangements and Direction | Hugh Martin |
+| Vocal arrangements and direction by | Hugh Martin |
 | dance music arranger | Lee Pockriss |
 | lyricist | Johnny Mercer |
 | musical director | Hugh Martin |
@@ -1127,7 +1207,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Ron Feitcher |
+| Choreographer | Ron Feitcher, Ron Fletcher |
 | Director | Jack Donohue |
 
 ## Design
@@ -1135,15 +1215,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Michael Sloane, Paula Stone |
+| Producer | Michael Sloane, Mike Sloane, Paula Stone |
 
 ## Stage Crew
 
@@ -1154,6 +1237,7 @@ No guest appearances recorded.
 | General Manager | Harry Zevin |
 | General Press Representative | Bill Doll |
 | Orchestra Personnel Manager | Meyer Davis |
+| Production Associate | Harry Zevin |
 | Production Stage Manager | Fred Hebert |
 | Stage Manager | Danny Brennan |
 | assistant stage manager | Louis De+Mangus |
@@ -1226,5 +1310,6 @@ When it seems that his whole world will cave in, Jerry's sponsor comes up with a
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Top Banana (musical)](https://en.wikipedia.org/wiki/Top_Banana_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/top-banana-1972): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -166,6 +166,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Max Prince, Ira"
+      performer: "Robert Ari"
+      person_id: "ibdbp-robertari"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas, Val, Kenny"
+      performer: "Matthew Arkin"
+      person_id: "76656"
+      covers: null
+      start: null
+      end: null
+    - character: "Milt, Brian"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas"
+      performer: "Peter Birkenhead"
+      person_id: "89029"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -225,6 +249,50 @@ people:
       role: "Sound Design"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Men's Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "John H Brown"
+      person_id: "57613"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Mariah Anzaldo Hale"
+      person_id: "ibdbp-mariahanzaldohale"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "John Senter"
+      person_id: "ibdbp-johnsenter"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Maury Cupitt"
+      person_id: "ibdbp-maurycupitt"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -299,6 +367,9 @@ people:
     - role: "Stage Manager"
       name: "Frank Marino"
       person_id: "35723"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -638,6 +709,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ira; Max Prince | Alan Blumenfeld | Understudy/Swing |
 | Kenny; Val | Mitchell Greenberg | Understudy/Swing |
 | Lucas | Allan Heinberg | Understudy/Swing |
+| Lucas | Peter Birkenhead | Understudy/Swing |
+| Lucas, Val, Kenny | Matthew Arkin | Understudy/Swing |
+| Max Prince, Ira | Robert Ari | Understudy/Swing |
+| Milt, Brian | Stephen Berger | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -667,10 +742,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Mariah Anzaldo Hale |
+| Assistant Lighting Design by | David Lander |
+| Assistant Scenic Design by | John H Brown |
+| Assistant Sound Design by | John Senter, Maury Cupitt |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
+| Men's Hair Design | Antonio Soddu |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
+| Wig Designer | Paul Huntley |
 | costume designer | William Ivey Long |
 | lighting designer | Tharon Musser |
 | scenic designer | Tony Walton |
@@ -689,7 +774,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Amy Schecter, Jay Binder, Stuart Howard |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Leonard Soloway |
@@ -760,4 +845,5 @@ In the writers’ room of The Max Prince Show, zingers are the name of the game;
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Laughter on the 23rd Floor](https://en.wikipedia.org/wiki/Laughter_on_the_23rd_Floor) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/laughter-on-the-23rd-floor-richard-rodgers-theatre-vault-0000003079): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/laughter-on-the-23rd-floor-4586): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

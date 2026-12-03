@@ -447,10 +447,6 @@ people:
       role: "Director"
       name: "Robert B Sinclair"
       person_id: "93721"
-    - department: "direction"
-      role: "Assistant Staging"
-      name: "Michael Blankfort"
-      person_id: "78473"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
@@ -661,7 +657,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Michael Blankfort |
-| Assistant Staging | Michael Blankfort |
 | Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |

@@ -335,10 +335,6 @@ people:
       role: "Scenic Design"
       name: "Continer &amp; Golding"
       person_id: "pbp-continerampgolding"
-    - department: "design"
-      role: "Scenic Designer"
-      name: "Continer  Golding"
-      person_id: "19649"
   producers:
     - role: "producer"
       name: "Shillwood Productions"
@@ -506,7 +502,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Continer &amp; Golding |
-| Scenic Designer | Continer  Golding |
 | scenic designer | Continer  Golding |
 
 ## Producing and Management

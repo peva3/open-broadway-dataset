@@ -195,6 +195,9 @@ people:
     - role: "General Press Representative"
       name: "David Shearer"
       person_id: "pbp-davidshearer"
+    - role: "Production Associate"
+      name: "Theodore Mann"
+      person_id: "104166"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -344,6 +347,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Clifford Hayman |
 | General Press Representative | David Shearer |
+| Production Associate | Theodore Mann |
 | Stage Manager | Elliot Martin, Ray Boyle |
 | production associate | Theodore Mann |
 | stage manager | Elliot Martin |

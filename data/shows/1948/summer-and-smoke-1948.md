@@ -264,6 +264,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Dan Levin"
       person_id: "20683"
+    - role: "Production Assistant"
+      name: "Jonathan Seymour"
+      person_id: "59195"
+    - role: "Production Assistant"
+      name: "Ethel Winant"
+      person_id: "32237"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,6 +501,7 @@ No guest appearances recorded.
 | Company Manager | Morry Efron |
 | General Manager | Manning Gurian |
 | Press Representative | Sol Jacobson |
+| Production Assistant | Ethel Winant, Jonathan Seymour |
 | Stage Manager | Henri Caubisens |
 | assistant stage manager | Dan Levin |
 | assistant to mr. mielziner | John Harvey |

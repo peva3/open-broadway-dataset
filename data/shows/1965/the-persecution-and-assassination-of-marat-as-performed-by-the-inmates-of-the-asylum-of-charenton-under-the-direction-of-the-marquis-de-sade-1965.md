@@ -374,10 +374,6 @@ people:
       name: "Malcolm Goddard"
       person_id: "71762"
     - department: "direction"
-      role: "Assistant Director"
-      name: "Ian Richardson"
-      person_id: "47953"
-    - department: "direction"
       role: "Assistant to the Director"
       name: "Ian Richardson"
       person_id: "47953"
@@ -462,6 +458,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Lynne Holmes"
       person_id: "70501"
+    - role: "Production Supervisor"
+      name: "Samuel Liff"
+      person_id: "98381"
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
@@ -664,7 +663,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Ian Richardson |
 | Assistant to the Director | Ian Richardson |
 | Choreographer | Malcolm Goddard |
 | Director | Peter Brook |
@@ -704,6 +702,7 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers |
 | Production Stage Manager | Christine Staley |
+| Production Supervisor | Samuel Liff |
 | advertising | Fred Golden |
 | assistant stage manager | Lynne Holmes |
 | company manager | Hal Rogers |

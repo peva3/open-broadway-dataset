@@ -240,11 +240,11 @@ people:
       name: "John Lewin"
       person_id: "57983"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Julian Stein"
       person_id: "61109"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Abba Bogin"
       person_id: "513"
     - department: "writing"
@@ -398,6 +398,12 @@ people:
     - role: "General Press Representative"
       name: "Abby Hirsch"
       person_id: "535"
+    - role: "Assistant to Mr. Wittstein"
+      name: "Joel Cook"
+      person_id: "56569"
+    - role: "Assistant to Miss Musser"
+      name: "Ken Billington"
+      person_id: "63139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,8 +534,8 @@ No guest appearances recorded.
 | Composer | Michael Valenti |
 | Lyricist | John Lewin |
 | Music Orchestrations | Abba Bogin, Julian Stein |
-| Music orchestrated by | Abba Bogin, Julian Stein |
 | Musical Director | Milton Setzer |
+| Orchestrator | Abba Bogin, Julian Stein |
 | composer | Michael Valenti |
 | lyricist | John Lewin |
 | musical director | Milton Setzer |
@@ -578,6 +584,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Mike Mones |
 | Assistant Stage Manager | Louis Pulvino |
+| Assistant to Miss Musser | Ken Billington |
+| Assistant to Mr. Wittstein | Joel Cook |
 | Company Manager | Paul Groll |
 | General Manager | Diana Shumlin |
 | General Press Representative | Abby Hirsch, Abby Quinn Hirsch |

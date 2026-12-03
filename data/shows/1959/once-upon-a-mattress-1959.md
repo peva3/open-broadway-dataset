@@ -416,7 +416,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince Prologue"
+    - character: "Prince (Prologue)"
       performer: "Jim Maher"
       person_id: "55510"
       billing: null
@@ -603,18 +603,6 @@ people:
       role: "Musical Director"
       name: "Hal Hastings"
       person_id: "42898"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Hershy Kay"
-      person_id: "46901"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Arthur Beck"
-      person_id: "pbp-arthurbeck"
-    - department: "music"
-      role: "Music orchestrated by"
-      name: "Carroll Huxley"
-      person_id: "pbp-carrollhuxley"
     - department: "writing"
       role: "source material (based on story)"
       name: "Hans Christian Andersen"
@@ -810,6 +798,15 @@ people:
     - role: "Assistant Press Representative"
       name: "Lawrence Witchel"
       person_id: "65410"
+    - role: "Assistant to the Manager"
+      name: "Paul B Berkowsky"
+      person_id: "87439"
+    - role: "Assistant to the Eckarts"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - role: "Assistant to the Eckarts"
+      name: "Hazel Roy"
+      person_id: "44804"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1077,9 +1074,9 @@ No pre-Broadway engagement recorded.
 | Lord Patrick | Julian Patrick |
 | Minstrel | Harry Snow |
 | Prince | James Maher |
+| Prince (Prologue) | Jim Maher |
 | Prince Dauntless | Joe Bova |
 | Prince Dauntless | Joseph Bova |
-| Prince Prologue | Jim Maher |
 | Princess | Chris Karner |
 | Princess Number Twelve | Mary Stanton |
 | Princess Winnifred | Carol Burnett |
@@ -1179,7 +1176,6 @@ No guest appearances recorded.
 | Composer | Mary Rodgers |
 | Conductor | Don Plumby |
 | Lyricist | Marshall Barer |
-| Music orchestrated by | Arthur Beck, Carroll Huxley, Hershy Kay |
 | Musical Director | Arthur Wagner, Hal Hastings, Harold Hastings |
 | Orchestrator | Arthur Beck, Carroll Huxley, Hershy Kay |
 | assistant conductor | Jacques Rabiroff |
@@ -1231,6 +1227,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Press Representative | Eugene Secunda, Lawrence Witchel |
+| Assistant to the Eckarts | Hazel Roy, Peter Harvey |
+| Assistant to the Manager | Paul B Berkowsky |
 | Casting | Judith Abbott |
 | Company Manager | Harry Essex, Nathan Parnes |
 | Dance Captain | David Neuman, Gloria Stevens |

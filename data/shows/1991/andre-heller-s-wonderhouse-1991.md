@@ -225,6 +225,10 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
     - department: "design"
+      role: "Scenic Designer"
+      name: "André Heller"
+      person_id: "4841"
+    - department: "design"
       role: "Costume Designer"
       name: "Susanne Schmoegner"
       person_id: "102253"
@@ -313,15 +317,21 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
-    - role: "General Manager"
-      name: "Norman Rothstein & Associates, Inc."
-      person_id: "ibdbp-normanrothsteinassociatesinc"
-    - role: "General Press Representative"
-      name: "Susan Bloch & Company"
-      person_id: "ibdbp-susanblochcompany"
+    - role: "Technical Supervisor"
+      name: "Val Medina"
+      person_id: "106534"
     - role: "Casting Consultant"
       name: "Hughes / Moss Casting"
       person_id: "pbp-hughesmosscasting"
+    - role: "Production Assistant"
+      name: "Crystal Scott"
+      person_id: "ibdbp-crystalscott"
+    - role: "Production Assistant"
+      name: "Rachel Songer"
+      person_id: "ibdbp-rachelsonger"
+    - role: "Production Assistant"
+      name: "Don Tango"
+      person_id: "24119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,6 +490,7 @@ No guest appearances recorded.
 | Lighting Design | Pluesch |
 | Lighting Designer | Pluesch |
 | Scenic Design | André Heller |
+| Scenic Designer | André Heller |
 | Sound Design | T Richard Fitzgerald |
 | Sound Designer | T Richard Fitzgerald |
 | costume designer | Susanne Schmoegner |
@@ -505,11 +516,13 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting Consultant | Hughes / Moss Casting |
 | Company Manager | Julie Crosby |
-| General Manager | Norman Rothstein & Associates, Inc., Norman Rothstein &amp; Associates, Inc. |
-| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch & Company, Susan Bloch &amp; Company |
+| General Manager | Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch &amp; Company |
 | Musical Coordinator | Seymour Red Press |
+| Production Assistant | Crystal Scott, Don Tango, Rachel Songer |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
+| Technical Supervisor | Val Medina |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |

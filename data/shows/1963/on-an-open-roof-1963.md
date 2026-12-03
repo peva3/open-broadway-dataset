@@ -214,6 +214,15 @@ people:
     - role: "General Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Assistant to Miss Rosenthal"
+      name: "William Strom"
+      person_id: "111550"
+    - role: "Assistant to Miss Rosenthal"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Production Assistant to Miss Rosenthal"
+      name: "Marian Kinsella"
+      person_id: "73216"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,7 +373,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Rosenthal | Richard Burns, William Strom |
 | General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Production Assistant to Miss Rosenthal | Marian Kinsella |
 | Production Stage Manager | Lo Hardin |
 | Stage Manager | Robert Keegan |
 | production stage manager | Lo Hardin |

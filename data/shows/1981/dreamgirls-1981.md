@@ -809,7 +809,7 @@ people:
       name: "Tom Eyen"
       person_id: "105381"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
     - department: "music"
@@ -853,7 +853,7 @@ people:
       name: "Karen Burke"
       person_id: "61762"
     - department: "direction"
-      role: "Choreographer"
+      role: "Co-Choreographed by"
       name: "Michael Peters"
       person_id: "79062"
     - department: "direction"
@@ -995,7 +995,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation Supervisor"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Music Preparation Supervisor"
       name: "Bob Holloway"
       person_id: "pbp-bobholloway"
@@ -1044,9 +1044,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jacqueline Yancey"
       person_id: "ibdbp-jacquelineyancey"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Assistant"
+      name: "Charles Suisman"
+      person_id: "17022"
+    - role: "Assistant to Mr. Wagner"
+      name: "Linda Hacker"
+      person_id: "67756"
+    - role: "Assistant to Mr. Wagner"
+      name: "Raymond Huessy"
+      person_id: "91724"
+    - role: "Assistant to Ms. Musser"
+      name: "Gregg Marriner"
+      person_id: "41937"
+    - role: "Assistant to Mr. Munderloh"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - role: "Special Assistant to Ms. Aldredge"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - role: "Special Assistant to Ms. Aldredge"
+      name: "Woody Lane"
+      person_id: "ibdbp-woodylane"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -1830,9 +1848,9 @@ No guest appearances recorded.
 | Composer | Henry Krieger |
 | Lyricist | Tom Eyen |
 | Music Orchestrations | Harold Wheeler |
-| Music orchestrated by | Harold Wheeler |
 | Musical Director | Yolanda Segovia |
 | Musical Supervisor | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | Cleavant Derricks |
 | Vocal arrangements by | Cleavant Derricks |
 | assistant conductor | Nicholas Cerrato |
@@ -1847,7 +1865,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Choreographers | Karen Burke |
 | Assistant. to the Choreographers | Geneva Burke |
-| Choreographer | Michael Bennett, Michael Peters |
+| Choreographer | Michael Bennett |
+| Co-Choreographed by | Michael Peters |
 | Co-Choreographer | Michael Peters |
 | Director | Michael Bennett |
 | assistant to the choreographers | Geneva Burke |
@@ -1886,8 +1905,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Jacqueline Yancey |
+| Assistant to Mr. Munderloh | Cynthia J Hawkins |
+| Assistant to Mr. Wagner | Linda Hacker, Raymond Huessy |
+| Assistant to Ms. Musser | Gregg Marriner |
 | Casting | OLAIYA |
 | Casting Consultant | Johnson Liff Associates |
 | Dance Captain | Brenda Braxton |
@@ -1896,7 +1918,9 @@ No guest appearances recorded.
 | Music Contractor | Seymour Red Press |
 | Music Preparation Supervisor | Al Miller, Bob Holloway, Mathilde Pincus |
 | Press Representative | Diane Judge |
+| Production Assistant | Charles Suisman |
 | Production Stage Manager | Jeff Hamlin |
+| Special Assistant to Ms. Aldredge | Suzy Benzinger, Woody Lane |
 | Stage Manager | Frank di Filia, Zane Weiner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. munderloh | Cynthia J Hawkins |

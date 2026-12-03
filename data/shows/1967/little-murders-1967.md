@@ -170,6 +170,9 @@ people:
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Production Associate"
+      name: "Hildy Parks"
+      person_id: "47057"
     - role: "Press Representative"
       name: "James D Proctor"
       person_id: "51383"
@@ -331,6 +334,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Roy A Somlyo |
 | Press Representative | James D Proctor, Lawrence Belling, Tom Trenkle |
+| Production Associate | Hildy Parks |
 | Production Stage Manager | Jake Hamilton |
 | Production Supervisor | Jerry Adler |
 | general manager | Roy A Somlyo |

@@ -574,6 +574,10 @@ people:
       role: "Director"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Baayork Lee"
+      person_id: "8018"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -779,9 +783,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1369,6 +1373,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Baayork Lee |
 | Associate Choreographer | Baayork Lee |
 | Associate Director | Phillip Oesterman |
 | Choreographer | Thommie Walsh, Tommy Tune |
@@ -1421,7 +1426,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Dance Captain | Patti D'Beck |
 | Assistant Stage Manager | Betty Lynd |
 | Casting | Hughes / Moss Casting |
@@ -1432,7 +1437,7 @@ No guest appearances recorded.
 | Music Preparation | Katharine Edmonds, Mathilde Pincus |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Kellogg |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant dance captain | Patti D'Beck |
 | assistant stage manager | Betty Lynd |

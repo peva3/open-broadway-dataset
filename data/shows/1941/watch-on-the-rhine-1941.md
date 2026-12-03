@@ -223,6 +223,9 @@ people:
     - role: "Press Representative"
       name: "Sol Jacobson"
       person_id: "100469"
+    - role: "Assistant to Jo Mielziner"
+      name: "George Jenkins"
+      person_id: "38939"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,6 +400,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Jo Mielziner | George Jenkins |
 | General Manager | Kermit Bloomgarden |
 | Press Representative | Richard Maney, Sol Jacobson |
 | Stage Manager | Felix Jacoves |

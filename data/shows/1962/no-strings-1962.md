@@ -370,6 +370,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Barbara Woodruff"
+      performer: "Norma Donaldson"
+      person_id: "85285"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike Robinson, David Jordan"
+      performer: "Robert Goss"
+      person_id: "94165"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara Woodruff"
+      performer: "Beverly Todd"
+      person_id: "10969"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -439,6 +457,10 @@ people:
       person_id: "56380"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Buddy Schwab"
       person_id: "13440"
     - department: "design"
@@ -573,6 +595,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Prod. Assistant to Mr. Hays"
+      name: "Marvin March"
+      person_id: "ibdbp-marvinmarch"
+    - role: "Assistant to Fred Voelpel"
+      name: "E Oliver Olsen"
+      person_id: "26189"
   orchestra:
     - instrument: "clarinet"
       performer: "Aaron Sachs"
@@ -948,6 +976,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Barbara Woodruff | Vi Valesco | Understudy/Swing |
 | Barbara Woodruff | Vi Velasco | Understudy/Swing |
+| Barbara Woodruff | Beverly Todd | Understudy/Swing |
+| Barbara Woodruff | Norma Donaldson | Understudy/Swing |
 | Comfort O'Connell; Mollie Plummer | Ann Hodges | Understudy/Swing |
 | David Jordan; Mike Robinson | John Carter | Understudy/Swing |
 | Gabrielle Bertin | Diana Hrubetz | Understudy/Swing |
@@ -957,6 +987,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Luc Delbert | Alan Johnson | Understudy/Swing |
 | Marcello Agnolotti | Calvin von Reinhold | Understudy/Swing |
 | Marcello Agnolotti | Gene GeBauer | Understudy/Swing |
+| Mike Robinson, David Jordan | Robert Goss | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -993,6 +1024,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Buddy Schwab |
 | Associate Choreographer | Buddy Schwab |
 | Choreographer | Joe Layton |
 | Director | Joe Layton |
@@ -1028,12 +1060,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Harry Clark |
+| Assistant to Fred Voelpel | E Oliver Olsen |
 | Casting | Edward Blum |
 | Company Manager | Maurice Winters |
 | Dance Captain | Wakefield Poole |
 | General Manager | Morris Jacobs |
 | Orchestra Personnel Manager | Sol Gusikoff |
 | Press Representative | Arlene Wolf, Ben Washer, Frank Goodman |
+| Prod. Assistant to Mr. Hays | Marvin March |
 | Production Stage Manager | Charles Atkin |
 | Production Supervisor | Jerome Whyte |
 | Stage Manager | Fred Smith |

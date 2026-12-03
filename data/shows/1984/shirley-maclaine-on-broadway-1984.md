@@ -162,6 +162,10 @@ people:
       role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Jeffrey Schissler"
+      person_id: "54346"
   producers:
     - role: "executive producer"
       name: "Irving Squires"
@@ -405,6 +409,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Jeffrey Schissler |
+| Associate Lighting Design by | Jeffrey Schissler |
 | Costume Design | Pete Menefee |
 | Costume Designer | Pete Menefee |
 | Lighting Design | Ken Billington |

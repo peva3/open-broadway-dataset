@@ -144,9 +144,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Assistant Company Manager"
+      name: "Wendy Orshan"
+      person_id: "109704"
+    - role: "Technical Supervisor"
+      name: "Theatrical Services, Inc."
+      person_id: "pbp-theatricalservicesinc"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -615,11 +618,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Assistant Company Manager | Wendy Orshan |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Associate | Dennis Crowley |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | Michael McEowen |
+| Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Philip+Rinaldi+Publicity |

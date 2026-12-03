@@ -111,6 +111,9 @@ people:
     - role: "Producer"
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
+    - role: "Producer"
+      name: "The Abbey Theatre Irish Players"
+      person_id: "ibdbp-theabbeytheatreirishplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -245,7 +248,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Presenter | Elbert A Wickes |
-| Producer | The Abbey Theatre of Dublin |
+| Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
 | presenter | Elbert A Wickes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -295,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Well of the Saints](https://en.wikipedia.org/wiki/The_Well_of_the_Saints) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-well-of-the-saints-10429): opening-night credits, orchestra and understudies.

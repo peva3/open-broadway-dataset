@@ -297,6 +297,12 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Mr. Fisher"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - role: "Assistant to Mr. Taylor"
+      name: "Charles Gelatt"
+      person_id: "16340"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,6 +515,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
+| Assistant to Mr. Fisher | Marc B Weiss |
+| Assistant to Mr. Taylor | Charles Gelatt |
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |

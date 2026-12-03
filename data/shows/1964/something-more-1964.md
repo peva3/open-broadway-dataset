@@ -503,10 +503,6 @@ people:
       role: "Choreographer"
       name: "Robert Herget"
       person_id: "pbp-robertherget"
-    - department: "direction"
-      role: "Choreographer"
-      name: "Bob Herget"
-      person_id: "12026"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -539,6 +535,10 @@ people:
       role: "Lighting Designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "Producer"
       name: "Lester Osterman Jr."
@@ -565,6 +565,54 @@ people:
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Company Manager"
+      name: "Nicholas A. B. Gray"
+      person_id: "ibdbp-nicholasabgray"
+    - role: "Production Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant Stage Manager"
+      name: "Richard Lyle"
+      person_id: "92934"
+    - role: "Orchestra Personnel Manager"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - role: "Music Copyist Supervisor"
+      name: "Emile Charlap"
+      person_id: "30606"
+    - role: "Assistant to Mr. Monaster"
+      name: "Charlotte Dicker"
+      person_id: "17296"
+    - role: "Assistant to Mr. Herget"
+      name: "Tad Tadlock"
+      person_id: "ibdbp-tadtadlock"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising Representative"
+      name: "Hy Jacobs"
+      person_id: "47829"
+    - role: "Advertising Representative"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Production Assistant"
+      name: "Joe Regan"
+      person_id: "56481"
+    - role: "Dance Captain"
+      name: "Bill Starr"
+      person_id: "11289"
+    - role: "Assistant to Mr. Randolph"
+      name: "Jerry Livingood"
+      person_id: "ibdbp-jerrylivingood"
+    - role: "Assistant to Mr. Colt"
+      name: "Stanley Simmons"
+      person_id: "100957"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -750,7 +798,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Bob Herget, Robert Herget |
+| Choreographer | Robert Herget |
 | Director | Jule Styne |
 | choreographer | Bob Herget |
 | director | Jule Styne |
@@ -761,6 +809,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Alvin Colt |
 | Costume Designer | Alvin Colt |
+| Hair Styles by | Ronald Demann |
 | Lighting Design | Robert Randolph |
 | Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
@@ -778,7 +827,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Hy Jacobs, Lawrence Weiner And Associates |
+| Assistant Stage Manager | Richard Lyle |
+| Assistant to Mr. Colt | Stanley Simmons |
+| Assistant to Mr. Herget | Tad Tadlock |
+| Assistant to Mr. Monaster | Charlotte Dicker |
+| Assistant to Mr. Randolph | Jerry Livingood |
+| Company Manager | Nicholas A. B. Gray |
+| Dance Captain | Bill Starr |
+| General Manager | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Music Copyist Supervisor | Emile Charlap |
+| Orchestra Personnel Manager | Morris Stonzek |
 | Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
+| Production Assistant | Joe Regan |
+| Production Manager | Jose Véga |
 | Production Stage Manager | Jose Véga |
 | Stage Manager | Max Evans |
 | press representative | Leo Stern |

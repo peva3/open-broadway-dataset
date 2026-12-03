@@ -666,7 +666,7 @@ people:
       name: "Onna White"
       person_id: "86080"
     - department: "direction"
-      role: "Assistant Choreographer"
+      role: "Assistant Choreographed by"
       name: "Tom Panko"
       person_id: "105550"
     - department: "design"
@@ -791,9 +791,6 @@ people:
     - role: "Production Stage Manager"
       name: "Terence Little"
       person_id: "103420"
-    - role: "General Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1395,7 +1392,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Tom Panko |
+| Assistant Choreographed by | Tom Panko |
 | Choreographer | Onna White |
 | Director | Gene Saks |
 | assistant choreographer | Tom Panko |
@@ -1432,7 +1429,7 @@ No guest appearances recorded.
 | Costume Supervisor | Jane Greenwood |
 | Dance Captain | Eleonore Treiber |
 | General Manager | Victor Samrock |
-| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
 | Orchestra Personnel Manager | Morris Stonzek |
 | Press Representative | Bob Ullman, Midori Tsuji, Richard Spittel, Robert Ganshaw |
 | Production Stage Manager | Terence J. Little, Terence Little |

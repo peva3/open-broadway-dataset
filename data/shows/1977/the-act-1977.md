@@ -217,7 +217,7 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "music"
@@ -254,6 +254,10 @@ people:
       person_id: "95643"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Betsy Haug"
+      person_id: "10389"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Betsy Haug"
       person_id: "10389"
     - department: "design"
@@ -318,9 +322,6 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "advertising representative"
       name: "Don Josephson"
@@ -610,8 +611,8 @@ No guest appearances recorded.
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Stanley Lebowsky |
+| Orchestrator | Ralph Burns |
 | Vocal and Choral Arrangements | Earl Brown |
 | Vocal and Choral arrangements by | Earl Brown |
 | composer | John Kander |
@@ -625,6 +626,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Betsy Haug |
 | Assistant Choreographer | Betsy Haug |
 | Choreographer | Ron Lewis |
 | Director | Martin Scorsese |
@@ -654,7 +656,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer  Martin, Feuer &amp; Martin |
+| Producer | Feuer &amp; Martin |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 

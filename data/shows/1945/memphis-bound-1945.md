@@ -373,6 +373,209 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Girl"
+      performer: "Eleanor Brown"
+      person_id: "28990"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Morton Brown"
+      person_id: "81927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Laure Catherell"
+      person_id: "ibdbp-laurecatherell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "William Chapman"
+      person_id: "110381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mitzi Coleman"
+      person_id: "81225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Clarice Cook"
+      person_id: "ibdbp-claricecook"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Joan Cooper"
+      person_id: "ibdbp-joancooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Andre Drew"
+      person_id: "4529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "June Fussell"
+      person_id: "ibdbp-junefussell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Prince Hall"
+      person_id: "ibdbp-princehall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Lula Hill"
+      person_id: "ibdbp-lulahill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Charles Keith"
+      person_id: "ibdbp-charleskeith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Neils LeRoy"
+      person_id: "ibdbp-neilsleroy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jackie Lewis"
+      person_id: "50816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Calliboga Social Drama Center"
+      performer: "Maithe Marshall"
+      person_id: "71717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Sophia Miller"
+      person_id: "ibdbp-sophiamiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Abe Moore"
+      person_id: "ibdbp-abemoore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Libby Parker"
+      person_id: "ibdbp-libbyparker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Louise Patterson"
+      person_id: "ibdbp-louisepatterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jeanne Petti"
+      person_id: "ibdbp-jeannepetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Jacqueline Petty"
+      person_id: "ibdbp-jacquelinepetty"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Charlotte Saunders"
+      person_id: "ibdbp-charlottesaunders"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "John Smith"
+      person_id: "58571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Calliboga Social Drama Center"
+      performer: "Bettie Vorages"
+      person_id: "ibdbp-bettievorages"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Mimi Williams"
+      person_id: "ibdbp-mimiwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Girl"
+      performer: "Bethesta Williamson"
+      person_id: "ibdbp-bethestawilliamson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "James Worden"
+      person_id: "ibdbp-jamesworden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Calliboga Social Drama Center"
+      performer: "Frederick Yard"
+      person_id: "ibdbp-frederickyard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Wilson Young"
+      person_id: "ibdbp-wilsonyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,7 +637,7 @@ people:
       name: "Clay Warnick"
       person_id: "18917"
     - department: "music"
-      role: "Orchestrations to dances by"
+      role: "Orchestrations to Mr. Robinson's dances by"
       name: "Ted Royal"
       person_id: "103270"
     - department: "music"
@@ -447,8 +650,8 @@ people:
       person_id: "97890"
     - department: "writing"
       role: "Book Writer"
-      name: "Albert Wineman Barker"
-      person_id: "2290"
+      name: "Albert Barker"
+      person_id: "ibdbp-albertbarker"
     - department: "writing"
       role: "Book Writer"
       name: "Sally Benson"
@@ -471,14 +674,6 @@ people:
       person_id: "1709"
     - department: "direction"
       role: "Staging Assistant"
-      name: "Eva Jessye"
-      person_id: "32612"
-    - department: "direction"
-      role: "Director"
-      name: "Robert Ross"
-      person_id: "94755"
-    - department: "direction"
-      role: "Staging assisted by"
       name: "Eva Jessye"
       person_id: "32612"
     - department: "design"
@@ -506,13 +701,13 @@ people:
       name: "George Jenkins"
       person_id: "38939"
     - department: "design"
-      role: "Lighting Designer"
-      name: "George Jenkins"
-      person_id: "38939"
-    - department: "design"
       role: "Costume Designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "John J Wildberg"
@@ -520,6 +715,9 @@ people:
     - role: "Producer"
       name: "John J Wildberg"
       person_id: "57825"
+    - role: "Producer"
+      name: "John Wildberg"
+      person_id: "58832"
   crew:
     - role: "Production Supervisor"
       name: "Vinton Freedley"
@@ -531,9 +729,18 @@ people:
       name: "Clarence Jacobson"
       person_id: "18624"
     - role: "Stage Manager"
-      name: "Paul Porter"
-      person_id: "87919"
-    - role: "Press Representative"
+      name: "Paul E. Porter"
+      person_id: "ibdbp-pauleporter"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
+    - role: "Orchestra Personnel Manager"
+      name: "Sol Gusikoff"
+      person_id: "100468"
+    - role: "Associate Press Representative"
+      name: "Martha Dreiblatt"
+      person_id: "75065"
+    - role: "General Press Representative"
       name: "Karl N Bernstein"
       person_id: "61920"
   orchestra: []
@@ -632,7 +839,33 @@ No pre-Broadway engagement recorded.
 | Cherub | Georgia Ann Timmons |
 | Cherub; Ensemble | Georgia Ann Timmons |
 | Cherub; Ensemble | Marliene Strong |
+| Child | James Worden |
+| Child | Jeanne Petti |
+| Child | June Fussell |
+| Child | Neils LeRoy |
 | Chloe | Ann Robinson |
+| Dancing Boy | William Chapman |
+| Dancing Boy | Andre Drew |
+| Dancing Boy | John Smith |
+| Dancing Boy | Morton Brown |
+| Dancing Boy | Abe Moore |
+| Dancing Boy | Charles Keith |
+| Dancing Boy | Prince Hall |
+| Dancing Boy | Wilson Young |
+| Dancing Girl | Eleanor Brown |
+| Dancing Girl | Jackie Lewis |
+| Dancing Girl | Mitzi Coleman |
+| Dancing Girl | Bethesta Williamson |
+| Dancing Girl | Charlotte Saunders |
+| Dancing Girl | Clarice Cook |
+| Dancing Girl | Jacqueline Petty |
+| Dancing Girl | Joan Cooper |
+| Dancing Girl | Laure Catherell |
+| Dancing Girl | Libby Parker |
+| Dancing Girl | Louise Patterson |
+| Dancing Girl | Lula Hill |
+| Dancing Girl | Mimi Williams |
+| Dancing Girl | Sophia Miller |
 | Delta Rhythm Boy | Traverse Crawford |
 | Delta Rhythm Boy | Carl Jones |
 | Delta Rhythm Boy | Kelsey Pharr |
@@ -669,6 +902,9 @@ No pre-Broadway engagement recorded.
 | Henny Paradise | Thelma Carpenter |
 | Lily Valentine | Sheila Guyse |
 | Melissa Carter | Edith Wilson |
+| Member of the Calliboga Social Drama Center | Maithe Marshall |
+| Member of the Calliboga Social Drama Center | Bettie Vorages |
+| Member of the Calliboga Social Drama Center | Frederick Yard |
 | Mr. Finch | Frank Wilson |
 | Mrs. Paradise | Ada Brown |
 | Penny Paradise | Ida James |
@@ -701,7 +937,7 @@ No guest appearances recorded.
 | Conductor | Charles Sanford |
 | Lyricist | Clay Warnick, Don Walker |
 | Music Orchestrator | Don Walker |
-| Orchestrations to dances by | Ted Royal |
+| Orchestrations to Mr. Robinson's dances by | Ted Royal |
 | Orchestrator | Don Walker |
 | Vocal Arrangements | H Clay Warnick |
 | Vocal arrangements by | Clay Warnick |
@@ -715,10 +951,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Al White Jr. |
-| Director | Robert Ross |
 | Staging | Robert Ross |
 | Staging Assistant | Eva Jessye |
-| Staging assisted by | Eva Jessye |
 | choreographer | Al White Jr. |
 | director (staging) | Robert Ross |
 
@@ -739,18 +973,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | John J Wildberg |
+| Producer | John J Wildberg, John Wildberg |
 | producer | John J Wildberg |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Torpey |
+| Associate Press Representative | Martha Dreiblatt |
 | Company Manager | Clarence Jacobson |
 | General Manager | Nick Holde |
-| Press Representative | Karl N Bernstein |
+| General Press Representative | Karl N Bernstein |
+| Orchestra Personnel Manager | Sol Gusikoff |
 | Production Supervisor | Vinton Freedley |
-| Stage Manager | Paul Porter |
+| Stage Manager | Paul E. Porter |
 
 ## Orchestra
 

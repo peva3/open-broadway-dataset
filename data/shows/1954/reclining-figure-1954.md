@@ -217,6 +217,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Frances Robinson"
       person_id: "34801"
+    - role: "Assistant to Mr. Fox"
+      name: "Margery Quitzau"
+      person_id: "72793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -381,6 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Frances Robinson |
+| Assistant to Mr. Fox | Margery Quitzau |
 | Company Manager | Joseph M Grossman |
 | General Manager | Phil Adler |
 | Press Assistant | Seymour Krawitz |

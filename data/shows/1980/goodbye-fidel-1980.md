@@ -463,15 +463,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Production Stage Manager"
       name: "Steve Zweigbaum"
       person_id: "101613"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Associate"
+      name: "Joel Brykman"
+      person_id: "56566"
     - role: "Press Representative"
       name: "Robert W Larkin"
       person_id: "94944"
@@ -678,12 +675,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | Faye Bergman, Mervyn Nelson |
 | Company Manager | Leo K Cohen |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Hunt / Pucci Associates |
 | Press Representative | James Sapp, Jim Sapp, Robert Larkin, Robert W Larkin |
+| Production Associate | Joel Brykman |
 | Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Jonathan Penzner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

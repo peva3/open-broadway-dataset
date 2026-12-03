@@ -510,7 +510,7 @@ people:
       name: "Herbert Grossman"
       person_id: "46616"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
     - department: "music"
@@ -590,9 +590,6 @@ people:
     - role: "Producer"
       name: "Ernest H Martin"
       person_id: "31506"
-    - role: "Producer"
-      name: "Feuer  Martin"
-      person_id: "33736"
   crew:
     - role: "stage manager"
       name: "Jack Leigh"
@@ -618,6 +615,9 @@ people:
     - role: "Press Representative"
       name: "Lawrence Belling"
       person_id: "pbp-lawrencebelling"
+    - role: "Assistant to Mr. Randolph"
+      name: "Jay Moore"
+      person_id: "53326"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -886,8 +886,8 @@ No guest appearances recorded.
 | Dance music arranged by | Edward Scott |
 | Lyricist | Sammy Cahn |
 | Music Orchestrations | Larry Wilcox |
-| Music orchestrated by | Larry Wilcox |
 | Musical Director | Herbert Grossman, Julian Stein |
+| Orchestrator | Larry Wilcox |
 | Vocal Arrangements | Herbert Grossman |
 | Vocal arrangements by | Herbert Grossman |
 | composer | James Van+Heusen |
@@ -920,7 +920,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cy Feuer, Ernest H Martin, Feuer  Martin |
+| Producer | Cy Feuer, Ernest H Martin |
 | producer | Ernest H Martin |
 | producer (by arrangement with) | Lester Linsk |
 
@@ -928,6 +928,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Randolph | Jay Moore |
 | Press Representative | Lawrence Belling, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Jack Leigh |

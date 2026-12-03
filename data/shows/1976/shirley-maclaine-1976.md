@@ -75,9 +75,9 @@ people:
       name: "Cy Coleman"
       person_id: "20159"
     - department: "music"
-      role: "Lyricist"
-      name: "Dorothy Fields"
-      person_id: "25071"
+      role: "Musical Director"
+      name: "Donn Trenner"
+      person_id: "ibdbp-donntrenner"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Ebb"
@@ -90,6 +90,14 @@ people:
       role: "Additional Material"
       name: "Bob Wells"
       person_id: "pbp-bobwells"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Bob Wells"
+      person_id: "pbp-bobwells"
     - department: "direction"
       role: "choreographer"
       name: "Alan Johnson"
@@ -100,6 +108,10 @@ people:
       person_id: "105861"
     - department: "direction"
       role: "Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Special choreography by"
       name: "Alan Johnson"
       person_id: "1852"
     - department: "design"
@@ -115,9 +127,13 @@ people:
       name: "Richard Winkler"
       person_id: "93268"
     - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
       role: "Lighting Designer"
-      name: "Richard Winkler"
-      person_id: "93268"
+      name: "Graham Large"
+      person_id: "ibdbp-grahamlarge"
   producers:
     - role: "Producer"
       name: "HMT Associates"
@@ -126,10 +142,20 @@ people:
     - role: "Stage Manager"
       name: "Earl Hughes"
       person_id: "ibdbp-earlhughes"
-    - role: "General Press Representative"
-      name: "Michael Alpert Public Relations"
-      person_id: "pbp-michaelalpertpublicrelations"
-  orchestra: []
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Tom Duckworth"
+      person_id: "ibdbp-tomduckworth"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -171,7 +197,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -237,8 +262,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Cy Coleman |
-| Lyricist | Dorothy Fields |
 | Music Arrangements | Cy Coleman |
+| Musical Director | Donn Trenner |
 | composer | Cy Coleman |
 
 ## Direction and Choreography
@@ -247,14 +272,16 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Alan Johnson |
 | Director | Tony Charmoli |
+| Special choreography by | Alan Johnson |
 | choreographer | Alan Johnson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Richard Winkler |
-| Lighting Designer | Richard Winkler |
+| Lighting Designer | Graham Large |
 | costume designer | Stanley Simmons |
 | lighting designer | Richard Winkler |
 
@@ -268,12 +295,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Michael Alpert Public Relations |
+| Press Representative | Marilynn LeVine, Michael Alpert, Warren Knowlton |
 | Stage Manager | Earl Hughes |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Tom Duckworth |
 
 ## Other Credits
 
@@ -302,7 +331,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -314,4 +342,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-maclaine-3985): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-maclaine-3849): opening-night credits, orchestra and understudies.

@@ -198,8 +198,26 @@ people:
       start: null
       end: null
     - character: "Trina"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "Trina"
       performer: "Susan Goodman"
       person_id: "102096"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Jordan Leeds"
+      person_id: "59259"
+      covers: null
+      start: null
+      end: null
+    - character: "Whizzer, Marvin"
+      performer: "Jay Montgomery"
+      person_id: "ibdbp-jaymontgomery"
       covers: null
       start: null
       end: null
@@ -381,7 +399,7 @@ people:
       name: "Denise Spatarella"
       person_id: "22981"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Paul Palazzo"
       person_id: "87894"
   producers:
@@ -403,9 +421,6 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
-    - role: "Producer"
-      name: "Barry & Fran Weissler"
-      person_id: "ibdbp-barryfranweissler"
     - role: "Assistant to the Producer"
       name: "Nancy Wilson"
       person_id: "83621"
@@ -521,6 +536,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant to Mr. Stein"
+      name: "E. David Cosier, Jr."
+      person_id: "pbp-edavidcosierjr"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "Claudia Stephens"
+      person_id: "18863"
   orchestra:
     - instrument: "percussion"
       performer: "Greg Landis"
@@ -1168,9 +1192,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Marvin; Mendel | Philip Hoffman | Understudy/Swing |
+| Mendel | Jordan Leeds | Understudy/Swing |
 | Trina | Susan Goodman | Understudy/Swing |
+| Trina | Maureen Moore | Understudy/Swing |
 | Whizzer | John Ruess | Understudy/Swing |
 | Whizzer, Marvin | Sal Viviano | Understudy/Swing |
+| Whizzer, Marvin | Jay Montgomery | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1213,7 +1240,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Paul Palazzo |
+| Assistant Lighting Design by | Paul Palazzo |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair Design | Phyllis Della |
@@ -1239,7 +1266,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Producer | Arianna Alberghini, Nancy Wilson |
 | Associate Producer | Alecia Parker |
-| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
+| Producer | Barry &amp; Fran Weissler |
 | assistant to the producer | Nancy Wilson |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -1250,6 +1277,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., LeDonne, Wilner &amp; Weiner, Inc. |
+| Assistant to Mr. Stein | E. David Cosier, Jr. |
+| Assistant to Ms. Hould-Ward | Claudia Stephens |
 | Casting | Amy Schecter, Stuart Howard, Wendy Ettinger |
 | Company Manager | Kim Sellon, Robb Lady |
 | General Manager | Barbara Darwall, Lynn Landis |
@@ -1260,7 +1289,7 @@ No guest appearances recorded.
 | Production Stage Manager | Beverley Randolph, Maureen F Gibson |
 | Production Supervisor | Craig Jacobs |
 | Stage Manager | Karen Armstrong, Kate Riddle, Rick Steiger |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Grey Entertainment & Media |
 | assistant to mr. stein | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. hould-ward | Claudia Stephens |

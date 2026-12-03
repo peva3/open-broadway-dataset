@@ -142,7 +142,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Escamillo \"Carmen\""
+    - character: "Escamillo (\"Carmen\")"
       performer: "Desire Defrere"
       person_id: "ibdbp-desiredefrere"
       billing: null
@@ -156,14 +156,21 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carmen \"Carmen\""
+    - character: "Carmen (\"Carmen\")"
       performer: "Coe Glade"
       person_id: "19256"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Don Jose \"Carmen\""
+    - character: "Oriental Risley Act"
+      performer: "The Kikutas"
+      person_id: "ibdbp-thekikutas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Jose (\"Carmen\")"
       performer: "Aroldo Lindi"
       person_id: "ibdbp-aroldolindi"
       billing: null
@@ -187,13 +194,6 @@ people:
     - character: "First appearance in America"
       performer: "Fraulein Vera Schwarz"
       person_id: "ibdbp-frauleinveraschwarz"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Oriental Risley Act"
-      performer: "The Kikutas"
-      person_id: "ibdbp-thekikutas"
       billing: null
       start: null
       end: null
@@ -227,50 +227,18 @@ people:
       role: "Musical Director"
       name: "Erno Rapee"
       person_id: "31662"
-    - department: "music"
-      role: "Composer"
-      name: "Jimmy McHugh"
-      person_id: "55682"
-    - department: "music"
-      role: "Lyricist"
-      name: "Dorothy Fields"
-      person_id: "25071"
-    - department: "music"
-      role: "Arranger"
-      name: "Ferde Grofe"
-      person_id: "pbp-ferdegrofe"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Charles Previn"
-      person_id: "16852"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Joseph Littau"
-      person_id: "59774"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Macklin Morrow"
-      person_id: "71210"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Leonid Leonardi"
-      person_id: "ibdbp-leonidleonardi"
     - department: "direction"
       role: "Production Director"
       name: "Leon Leonidoff"
       person_id: "66236"
     - department: "direction"
-      role: "choreography by"
+      role: "\"The Angel of Fate\" choreography by"
       name: "Harald Kreutzberg"
       person_id: "43154"
     - department: "direction"
-      role: "Choreographer"
+      role: "The Radio City Music Hall Ballet and Excerpts From \"Carmen\" choreographed by"
       name: "Florence Rogge"
       person_id: "34235"
-    - department: "direction"
-      role: "Director"
-      name: "Desire Defrere"
-      person_id: "ibdbp-desiredefrere"
     - department: "direction"
       role: "Art Director"
       name: "Robert Edmond Jones"
@@ -374,11 +342,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Carmen "Carmen" | Coe Glade |
+| Carmen ("Carmen") | Coe Glade |
 | Continental Aerialists | The Wallendas |
 | Dancers | Berry Brothers |
-| Don Jose "Carmen" | Aroldo Lindi |
-| Escamillo "Carmen" | Desire Defrere |
+| Don Jose ("Carmen") | Aroldo Lindi |
+| Escamillo ("Carmen") | Desire Defrere |
 | First appearance in America | Fraulein Vera Schwarz |
 | Night Club Revels | Dorothy Fields |
 | Night Club Revels | Gertrude Niesen |
@@ -420,22 +388,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Arranger | Ferde Grofe |
-| Associate Conductor | Charles Previn, Joseph Littau, Leonid Leonardi, Macklin Morrow |
-| Composer | Jimmy McHugh |
-| Lyricist | Dorothy Fields |
 | Musical Director | Erno Rapee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| "The Angel of Fate" choreography by | Harald Kreutzberg |
 | Art Director | Robert Edmond Jones |
 | Associate Art Director | James Reynolds |
-| Choreographer | Florence Rogge |
-| Director | Desire Defrere |
 | Production Director | Leon Leonidoff |
-| choreography by | Harald Kreutzberg |
+| The Radio City Music Hall Ballet and Excerpts From "Carmen" choreographed by | Florence Rogge |
 
 ## Design
 

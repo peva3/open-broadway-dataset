@@ -411,6 +411,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Cory English"
+      person_id: "19854"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Laurie Crochet"
+      person_id: "65178"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "George Smyros"
+      person_id: "pbp-georgesmyros"
+      covers: null
+      start: null
+      end: null
+    - character: "Pop, Cigar, Pastey, Bougeron-Cochon"
+      performer: "Victor Raider Wexler"
+      person_id: "107223"
+      covers: null
+      start: null
+      end: null
+    - character: "Weber, Phil"
+      performer: "Stan Rubin"
+      person_id: "100807"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "Craig Waletzko"
+      person_id: "20004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -454,6 +490,22 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -462,6 +514,10 @@ people:
       role: "source material (suggested by memoirs)"
       name: "Gypsy Rose Lee"
       person_id: "42489"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -490,6 +546,14 @@ people:
       role: "Mr. Robbins' Choreography Reproduced by"
       name: "Bonnie Walker"
       person_id: "12453"
+    - department: "direction"
+      role: "Original production choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Richard Sabellico"
+      person_id: "93114"
     - department: "design"
       role: "hair designer"
       name: "Alan E Schubert"
@@ -548,6 +612,46 @@ people:
       person_id: "1804"
     - department: "design"
       role: "Assistant Scenic Design"
+      name: "Norbert U Kolb"
+      person_id: "85247"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Alan E Schubert"
+      person_id: "1804"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Alan E Schubert"
+      person_id: "1804"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Robert Beimers"
+      person_id: "ibdbp-robertbeimers"
+    - department: "design"
+      role: "Assistant to Set Designer"
       name: "Norbert U Kolb"
       person_id: "85247"
   producers:
@@ -654,6 +758,36 @@ people:
     - role: "Company Manager"
       name: "Barbara Darwall"
       person_id: "8195"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant to Ms. Walker"
+      name: "Laurie Crochet"
+      person_id: "65178"
+    - role: "Assistant to General Manager"
+      name: "BJ Holt"
+      person_id: "8000"
+    - role: "General Press Representative"
+      name: "Robert Larkin"
+      person_id: "94390"
+    - role: "Press Assistant"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Michael Anderson"
+      person_id: "pbp-michaelanderson"
+    - role: "Assistant to Ms. Aldredge"
+      name: "Alina Panova"
+      person_id: "ibdbp-alinapanova"
+    - role: "Assistant to Ms. Katz"
+      name: "Ted Mather"
+      person_id: "103246"
+    - role: "Assistant to Ms. Katz"
+      name: "Gary Marder"
+      person_id: "ibdbp-garymarder"
   orchestra:
     - instrument: "1st trumpet"
       performer: "Anthony Gorruso"
@@ -810,6 +944,22 @@ people:
     - instrument: "Woodwinds"
       performer: "Edward Joffe"
       person_id: "28024"
+      chair: null
+    - instrument: "Concertmaster / Piano"
+      performer: "Joyce Hammann"
+      person_id: "60515"
+      chair: null
+    - instrument: "Violin"
+      performer: "Byung Kook Kwak"
+      person_id: "ibdbp-byungkookkwak"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dennis Elliot"
+      person_id: "ibdbp-denniselliot"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1640,10 +1790,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | George; Mr. Goldstone | Jim Bracchitta | Understudy/Swing |
 | Herbie | Mace Barrett | Understudy/Swing |
 | Louise | Michele Pigliavento | Understudy/Swing |
+| Pop, Cigar, Pastey, Bougeron-Cochon | Victor Raider Wexler | Understudy/Swing |
 | Rose | Jana Robbins | Understudy/Swing |
 | Swing | Eric H Kaufman | Understudy/Swing |
 | Swing | Julie Graves | Understudy/Swing |
+| Tulsa | Craig Waletzko | Understudy/Swing |
 | Tulsa | Alec Timerman | Understudy/Swing |
+| Understudy/Swing | Cory English | Understudy/Swing |
+| Understudy/Swing | Laurie Crochet | Understudy/Swing |
+| Understudy/Swing | George Smyros | Understudy/Swing |
+| Weber, Phil | Stan Rubin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1678,8 +1834,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Michael Rafter |
+| Composer | Jule Styne |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
 | Musical Director | Eric Stern |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | assistant conductor | Michael Rafter |
 | composer | Jule Styne |
 | dance music arranger | John Kander |
@@ -1691,10 +1850,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Richard Sabellico |
 | Director | Arthur Laurents |
 | Mr. Robbins' Choreography Reproduced by | Bonnie Walker |
 | Original Production Choreographer | Jerome Robbins |
 | Original Production Director | Jerome Robbins |
+| Original production choreographed by | Jerome Robbins |
 | assistant to the director | Richard Sabellico |
 | choreographer | Jerome Robbins |
 | director | Arthur Laurents |
@@ -1704,12 +1865,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Norbert U Kolb |
+| Assistant Sound Design by | Robert Beimers |
+| Assistant to Set Designer | Norbert U Kolb |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Alan E Schubert, Robert DiNiro |
+| Hair Designer | Alan E Schubert, Robert DiNiro |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Alan E Schubert, Robert DiNiro |
+| Make-up Designer | Alan E Schubert, Robert DiNiro |
 | Scenic Design | Kenneth Foy |
+| Scenic Designer | Kenneth Foy |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant scenic designer | Norbert U Kolb |
 | costume designer | Theoni V Aldredge |
 | hair designer | Alan E Schubert |
@@ -1729,19 +1898,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Michael Anderson, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | James Bernardi |
+| Assistant to General Manager | BJ Holt |
+| Assistant to Ms. Aldredge | Alina Panova |
+| Assistant to Ms. Katz | Gary Marder, Ted Mather |
+| Assistant to Ms. Walker | Laurie Crochet |
 | Automation & Showdeck | Feller Precision |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Barbara Darwall, Jim Brandeberry, Nancy Nagel Gibbs |
 | Dance Captain | Bonnie Walker |
 | General Manager | Alecia Parker |
-| General Press Representative | Shirley+Herz+Associates |
+| General Press Representative | Robert Larkin, Shirley+Herz+Associates |
 | Musical Coordinator | John Monaco |
+| Press Assistant | Miller Wright |
 | Production Stage Manager | Craig Jacobs |
 | Production Supervisor | James Pentecost |
 | Stage Manager | Tom Capps |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | James Bernardi |
 | assistant to ms. katz | Ted Mather |
@@ -1766,15 +1940,16 @@ No guest appearances recorded.
 | Bass Trombone | George Moran |
 | Cello | Bruce Wang, Gregorio Follari |
 | Concertmaster | Joyce Hammann |
+| Concertmaster / Piano | Joyce Hammann |
 | Drums | Glenn Rhian |
-| French Horn | Kate Dennis |
+| French Horn | Kate Dennis, Katie Dennis |
 | Harp | Pattee Cohen |
 | Percussion | Bruce Doctor |
 | Piano | Joyce Hammann, Michael Rafter |
-| Trombone | Dennis Elliott, Morty Bullman |
+| Trombone | Dennis Elliot, Dennis Elliott, Morty Bullman |
 | Trumpet | Mike Ponella, Phil Granger |
 | Viola | Susan Follari |
-| Violin | Byong Kwak, Frank Wang, Martha Mott-Gale |
+| Violin | Byong Kwak, Byung Kook Kwak, Frank Wang, Martha Mott-Gale |
 | Woodwinds | Andy Drelles, Edward Joffe, Ken Berger, Peter Angelo, William Kerr |
 | bass | Bill Ellison |
 | bass trombone | George Moran |
@@ -1867,6 +2042,7 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gypsy-4256): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

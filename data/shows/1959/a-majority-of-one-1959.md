@@ -246,9 +246,6 @@ people:
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
-    - role: "Associate Producer"
-      name: "Philip Langner"
-      person_id: "89766"
   crew:
     - role: "assistant stage manager"
       name: "Arsenio Trinidad"
@@ -310,6 +307,12 @@ people:
     - role: "General Press Representative"
       name: "Nat Dorfman"
       person_id: "83717"
+    - role: "Assistant to Mr. Schary"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Klaus Holm"
+      person_id: "64071"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -560,7 +563,6 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Philip Langner |
 | Producer | Dore Schary, The Theatre Guild |
 | associate producer | Philip Langner |
 | producer | Dore Schary |
@@ -570,6 +572,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arsenio Trinidad |
+| Assistant to Mr. Oenslager | Klaus Holm |
+| Assistant to Mr. Schary | Jean Barrere |
 | Associate Business Manager | Sara Greenspan |
 | Company Manager | Marshall Young |
 | General Manager | Peter Davis |

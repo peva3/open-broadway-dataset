@@ -181,6 +181,9 @@ people:
     - role: "General Manager"
       name: "Marvin A. Krauss Associates, Inc."
       person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Music Contractor"
+      name: "Gene Orloff"
+      person_id: "38005"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -327,6 +330,7 @@ No music credits recorded.
 | Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| Music Contractor | Gene Orloff |
 | Production Stage Manager | Robert V Straus |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

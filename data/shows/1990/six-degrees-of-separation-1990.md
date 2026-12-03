@@ -509,6 +509,26 @@ people:
       role: "Hair Designer"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Stephan Olson"
+      person_id: "101110"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patricia White"
+      person_id: "87126"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Douglas C Petitjean"
+      person_id: "25642"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Michael Lincoln"
+      person_id: "78902"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1266,9 +1286,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Douglas C Petitjean, Patricia White |
+| Assistant Costume Design by | Douglas C Petitjean, Patricia White |
 | Assistant Scenic Design | Sharon Sprague |
+| Assistant Scenic Design by | Sharon Sprague |
 | Associate Lighting Design | Michael Lincoln |
+| Associate Lighting Design by | Michael Lincoln |
 | Associate Scenic Design | Stephan Olson |
+| Associate Scenic Design by | Stephan Olson |
 | Costume Design | William Ivey Long |
 | Costume Designer | William Ivey Long |
 | Hair Design | Angela Gari |

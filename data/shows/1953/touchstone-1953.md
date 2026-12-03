@@ -154,12 +154,6 @@ people:
     - role: "Stage Manager"
       name: "Carl Low"
       person_id: "14330"
-    - role: "Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
-    - role: "Press Representative"
-      name: "Robert Ullman"
-      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,7 +296,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Clarence Taylor |
-| Press Representative | Bill Doll & Company, Inc., Robert Ullman |
 | Stage Manager | Carl Low, Lucia Victor |
 
 ## Orchestra

@@ -336,7 +336,7 @@ people:
       name: "Irene Rosenberg"
       person_id: "48542"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "music"
@@ -480,9 +480,21 @@ people:
       name: "Paul Huntley Productions, Inc."
       person_id: "ibdbp-paulhuntleyproductionsinc"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Marty Pakledinaz"
       person_id: "75429"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jeremy Johnson"
+      person_id: "54736"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tom Schwinn"
+      person_id: "105603"
   producers:
     - role: "producer (in association with)"
       name: "Hugh J Hubbard"
@@ -581,6 +593,9 @@ people:
     - role: "Production Stage Manager"
       name: "Ed Aldridge"
       person_id: "26521"
+    - role: "Assistant to Messrs. Harris / Bernstein"
+      name: "Nancy Simmons"
+      person_id: "83590"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -746,8 +761,8 @@ No guest appearances recorded.
 | Composer | Keith Herrmann |
 | Lyricist | Charlotte Anker, Irene Rosenberg |
 | Music Orchestrations | Michael Gibson |
-| Music orchestrated by | Michael Gibson |
 | Musical Director | Larry Blank |
+| Orchestrator | Michael Gibson |
 | Vocal Arrangements | Keith Herrmann, Larry Blank |
 | Vocal arrangements by | Keith Herrmann, Larry Blank |
 | assistant conductor | Donald Rebic |
@@ -773,9 +788,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Lindsay W Davis, Martin Pakledinaz, Marty Pakledinaz |
+| Assistant Costume Design | Lindsay W Davis, Martin Pakledinaz |
+| Assistant Costume Design by | Lindsay W Davis, Marty Pakledinaz |
 | Assistant Lighting Design | Jeremy Johnson |
+| Assistant Lighting Design by | Jeremy Johnson |
 | Assistant Scenic Design | Tom Schwinn |
+| Assistant Scenic Design by | Tom Schwinn |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Hair Design | Robert DiNiro |
@@ -813,6 +831,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Renee F Lutz |
+| Assistant to Messrs. Harris / Bernstein | Nancy Simmons |
 | Associate General Manager | Peter T Kulok |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | General Manager | Ira Bernstein, Joseph Harris |

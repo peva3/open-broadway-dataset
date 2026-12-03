@@ -219,9 +219,18 @@ people:
     - role: "Production Stage Manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Assistant to Mr. Redgrave"
+      name: "Fred Sadoff"
+      person_id: "36624"
     - role: "Press Representative"
       name: "Lila Glaser"
       person_id: "67196"
+    - role: "Assistant to Mr. Houghton"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - role: "Assistant to Mr. Colt"
+      name: "Stanley Simmons"
+      person_id: "100957"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -395,6 +404,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Colt | Stanley Simmons |
+| Assistant to Mr. Houghton | Klaus Holm |
+| Assistant to Mr. Redgrave | Fred Sadoff |
 | Company Manager | Morton Gottlieb |
 | Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Richard Maney |
 | Production Stage Manager | James Gelb, James S Gelb |

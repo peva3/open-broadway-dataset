@@ -499,7 +499,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mr. Shears"
+      performer: "Cris Alexander"
+      person_id: "20036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susan Mahoney"
+      performer: "Carmen Gutierrez"
+      person_id: "14621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Judson Morgan"
+      person_id: "ibdbp-judsonmorgan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Deputy"
+      performer: "Don Grilley"
+      person_id: "23980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Passion Pilgrim Gospeleer"
+      performer: "Colonel Tiger Haynes"
+      person_id: "ibdbp-coloneltigerhaynes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Paul Olson"
+      person_id: "87885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alice Shanahan"
+      person_id: "3460"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sharon McLonergan"
+      performer: "Nan Courtney"
+      person_id: "83353"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard"
+      performer: "Robert Guillaume"
+      person_id: "94181"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Passion Pilgrim Gospeleer, 2nd Passion Pilgrim Gospeleer, 3rd Passion Pilgrim Gospeleer"
+      performer: "John McCurry"
+      person_id: "58106"
+      covers: null
+      start: null
+      end: null
+    - character: "Woody Mahoney"
+      performer: "Larry Mitchell"
+      person_id: "64755"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Robust"
+      performer: "Knute Sullivan"
+      person_id: "64089"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -523,10 +602,34 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "adaptation"
       name: "\"US\" Charlotte Moore"
       person_id: "17353"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -551,6 +654,10 @@ people:
       role: "Co-Choreographer"
       name: "Peter Conlow"
       person_id: "89075"
+    - department: "direction"
+      role: "Co-Choreographed by"
+      name: "Peter Conlow"
+      person_id: "89075"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
@@ -571,6 +678,18 @@ people:
       role: "Costume Design"
       name: "Stanley Simmons"
       person_id: "100957"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "John F Herman"
@@ -578,6 +697,18 @@ people:
     - role: "Producer"
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Producer"
+      name: "John F Herman"
+      person_id: "57414"
+    - role: "Producer"
+      name: "Theatrical Interests Plan, Inc."
+      person_id: "pbp-theatricalinterestsplaninc"
   crew:
     - role: "stage manager"
       name: "Chet O'Brien"
@@ -595,6 +726,12 @@ people:
       name: "Chet O'Brien"
       person_id: "17575"
     - role: "Press"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Production Associate"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Press Representative"
       name: "Tom Trenkle"
       person_id: "105650"
   orchestra: []
@@ -633,11 +770,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -690,6 +825,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Deputy | Don Grey |
+| 1st Deputy | Don Grilley |
 | 1st Deputy; Singer | Don Grey |
 | 1st Geologist; Singer | Barney Johnston |
 | 1st Passion Pilgrim Gospeleer; Singer | Jerry Laws |
@@ -697,12 +833,14 @@ No pre-Broadway engagement recorded.
 | 2nd Deputy; Singer | Larry Mitchell |
 | 2nd Geologist; Singer | Robert Guillaume |
 | 2nd Sharecropper; Singer | Knute Sullivan |
+| 3rd Passion Pilgrim Gospeleer | Colonel Tiger Haynes |
 | 3rd Passion Pilgrim Gospeleer; Singer | Tiger Haynes |
 | Buzz Collins | Eddie Bruce |
 | Dancer | Wakefield Poole |
 | Dancer | Carmen Morales |
 | Dancer | Diane McDaniel |
 | Dancer | Ellen Halpin |
+| Dancer | Alice Shanahan |
 | Dancer | Gene Gavin |
 | Dancer | Jacqueline Walcott |
 | Dancer | Jaime Juan Rogers |
@@ -714,6 +852,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Myrna White |
 | Dancer | Nat Horne |
 | Dancer | Paul Olsen |
+| Dancer | Paul Olson |
 | Dancer | Ron Schwinn |
 | Dancer | Ronald Lee |
 | Dancer | Ronald S Lee |
@@ -727,6 +866,7 @@ No pre-Broadway engagement recorded.
 | Howard | Jim McMillan |
 | Maude | Carol Brice |
 | Mr. Robust | Edgar Daniels |
+| Mr. Shears | Cris Alexander |
 | Mr. Shears | Joe Ross |
 | Og | Howard Morris |
 | Og (A Leprechaun) | Howard Morris |
@@ -737,6 +877,7 @@ No pre-Broadway engagement recorded.
 | Sharon McLonergan | Jeannie Carson |
 | Sheriff | Thomas McElhany |
 | Sheriff | Tom McElhany |
+| Sheriff | Judson Morgan |
 | Singer | Stephanie Reynolds |
 | Singer | Beverly Jane Welch |
 | Singer | Alyce Elizabeth Webb |
@@ -752,6 +893,7 @@ No pre-Broadway engagement recorded.
 | Singer | Nan Courtney |
 | Singer | Barney Johnston |
 | Singer | Robert Guillaume |
+| Susan Mahoney | Carmen Gutierrez |
 | Susan Mahoney | Anita Alvarez |
 | Third Passion Pilgrim Gospeller | Tiger Haynes |
 | Woody Mahoney | Biff McGuire |
@@ -761,7 +903,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Passion Pilgrim Gospeleer, 2nd Passion Pilgrim Gospeleer, 3rd Passion Pilgrim Gospeleer | John McCurry | Understudy/Swing |
+| Howard | Robert Guillaume | Understudy/Swing |
+| Mr. Robust | Knute Sullivan | Understudy/Swing |
+| Sharon McLonergan | Nan Courtney | Understudy/Swing |
+| Woody Mahoney | Larry Mitchell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -775,8 +923,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Burton Lane |
+| Lyricist | EY Harburg |
 | Music Orchestrations | Don Walker, Robert Russell Bennett |
 | Musical Director | Max Meth |
+| Orchestrator | Don Walker, Robert Russell Bennett |
 | musical director | Max Meth |
 | orchestrator | Don Walker |
 
@@ -785,6 +936,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Herbert Ross |
+| Co-Choreographed by | Peter Conlow |
 | Co-Choreographer | Peter Conlow |
 | Director | Herbert Ross |
 | choreographer | Herbert Ross |
@@ -796,8 +948,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Stanley Simmons |
 | lighting designer | Howard Bay |
 
@@ -805,7 +960,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | New York City Center Light Opera Company |
+| Producer | John F Herman, Lawrence Carr, New York City Center Light Opera Company, Robert Fryer, Theatrical Interests Plan, Inc. |
 | producer | John F Herman |
 
 ## Stage Crew
@@ -813,6 +968,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press | Tom Trenkle |
+| Press Representative | Tom Trenkle |
+| Production Associate | Robert Linden |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | Chet O'Brien |
 | press representative | Tom Trenkle |
@@ -858,17 +1015,17 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/finians-rainbow-46th-street-theatre-vault-0000003111): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/finians-rainbow-2243): opening-night credits, orchestra and understudies.

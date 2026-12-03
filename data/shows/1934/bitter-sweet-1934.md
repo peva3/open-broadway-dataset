@@ -581,8 +581,20 @@ people:
       role: "Musical Director"
       name: "Pierre Dereeder"
       person_id: "90164"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "writing"
       role: "bookwriter"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Book Writer"
       name: "Noel Coward"
       person_id: "85087"
     - department: "direction"
@@ -813,6 +825,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Musical Director | Pierre Dereeder |
 | musical director | Pierre Dereeder |
 

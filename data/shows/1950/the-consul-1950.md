@@ -433,6 +433,9 @@ people:
     - role: "Press Assistant"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Assistant to Mr. Menotti"
+      name: "Bill Butler"
+      person_id: "11062"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -793,6 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Menotti | Bill Butler |
 | General Manager | Chandos Sweet |
 | General Stage Manager | David Kanter |
 | Musical Coordinator | Thomas Schippers |

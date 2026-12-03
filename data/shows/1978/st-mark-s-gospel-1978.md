@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Greer Garson"
@@ -96,6 +100,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Assistant to Mr. Cantor"
+      name: "Harvey Elliott"
+      person_id: "44561"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -226,6 +233,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | lighting designer | Leo B Meyer |
 
 ## Producing and Management
@@ -240,6 +248,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
+| Assistant to Mr. Cantor | Harvey Elliott |
 | Company Manager | Arthur Cantor |
 | House Manager | Daniel Melnick |
 | Press Representative | C George Willard |
@@ -296,4 +305,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/st-marks-gospel-3793): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -943,6 +943,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Beau Tilden"
       person_id: "8943"
+    - role: "Assistant to Mr. Rome"
+      name: "Gerald Alters"
+      person_id: "39846"
+    - role: "Assistant to Mr. Rome"
+      name: "John Childs"
+      person_id: "57117"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "Assistant to Miss Tamaris"
+      name: "Dorothy Etheridge"
+      person_id: "25067"
+    - role: "Assistant to Mr. Colt"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
+    - role: "Assistant to Mr. Colt"
+      name: "Frank Spencer"
+      person_id: "35974"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1356,6 +1374,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fred Golden, John Golden |
 | Assistant Stage Manager | Beau Tilden, Kevin Scott |
+| Assistant to Miss Tamaris | Dorothy Etheridge |
+| Assistant to Mr. Colt | Frank Spencer, Joseph Fretwell III |
+| Assistant to Mr. Logan | Joseph Curtis |
+| Assistant to Mr. Rome | Gerald Alters, John Childs |
 | Casting Consultant | Abe Newborn, Martin Baum |
 | General Manager | Jack Schlissel |
 | Music Contractor | Morris Stonzek |

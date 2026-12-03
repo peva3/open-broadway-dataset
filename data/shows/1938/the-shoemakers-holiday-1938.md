@@ -297,10 +297,6 @@ people:
       role: "Director"
       name: "Orson Welles"
       person_id: "86176"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Hiram Sherman"
-      person_id: "47087"
     - department: "design"
       role: "costume designer"
       name: "Millia Davenport"
@@ -519,7 +515,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Hiram Sherman |
 | Director | Orson Welles |
 | assistant director | Hiram Sherman |
 | director | Orson Welles |

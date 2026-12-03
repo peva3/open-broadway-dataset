@@ -254,6 +254,9 @@ people:
     - role: "Press Representative"
       name: "David P Rothenberg"
       person_id: "22119"
+    - role: "Production Assistant"
+      name: "James Prideaux"
+      person_id: "52035"
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
@@ -419,6 +422,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Press Representative | David P Rothenberg, Dorothy Ross |
+| Production Assistant | James Prideaux |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Joseph Cali |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

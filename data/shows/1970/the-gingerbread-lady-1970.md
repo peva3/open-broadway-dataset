@@ -275,6 +275,15 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Assistant to Mr. Hays"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - role: "Assistant to Mr. Thompson"
+      name: "Connie Wexler"
+      person_id: "19480"
+    - role: "Assistant to Mr. Aronstein"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -485,6 +494,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant to Mr. Aronstein | Lawrence Metzler |
+| Assistant to Mr. Hays | Marsha L Eck |
+| Assistant to Mr. Thompson | Connie Wexler |
 | Casting | Linda Otto |
 | Company Manager | James Turner |
 | General Manager | C Edwin Knill |

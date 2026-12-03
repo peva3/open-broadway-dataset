@@ -340,6 +340,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Joe Crowell, Si Crowell, Wally Webb"
+      performer: "Devin Doherty"
+      person_id: "ibdbp-devindoherty"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebecca Gibbs"
+      performer: "Lydia Kelly"
+      person_id: "70296"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Willard, Constable Warren, Farmer McCarty"
+      performer: "Thomas Kopache"
+      person_id: "104592"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Webb, Mrs. Soames"
+      performer: "Joan MacIntosh"
+      person_id: "55965"
+      covers: null
+      start: null
+      end: null
+    - character: "Stage Manager"
+      performer: "Ron Parady"
+      person_id: "95669"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -403,6 +433,10 @@ people:
       role: "Lighting Designer"
       name: "Kevin Rigdon"
       person_id: "63705"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "David Charles"
+      person_id: "21614"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -444,6 +478,18 @@ people:
     - role: "Production Stage Manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Associate Press Agent"
+      name: "William Schelble"
+      person_id: "111459"
+    - role: "Advertising"
+      name: "Russek Advertising"
+      person_id: "96911"
+    - role: "Sound Consultant"
+      name: "Tony Meola"
+      person_id: "105935"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -840,13 +886,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | George Gibbs | Todd Weeks | Understudy/Swing |
 | Howie Newsome | Steven E Goldstein | Understudy/Swing |
 | Joe Crowell | Christopher Cunningham Jr. | Understudy/Swing |
+| Joe Crowell, Si Crowell, Wally Webb | Devin Doherty | Understudy/Swing |
 | Joe Stoddard | Bill Alton | Understudy/Swing |
 | Man in The Auditorium, Sam Craig, Farmer McCarty | Jordan Lage | Understudy/Swing |
 | Mrs. Gibbs | Marilyn Hamlin | Understudy/Swing |
+| Mrs. Webb, Mrs. Soames | Joan MacIntosh | Understudy/Swing |
 | Mrs. Webb, Mrs. Soames | Katharine Houghton | Understudy/Swing |
+| Professor Willard, Constable Warren, Farmer McCarty | Thomas Kopache | Understudy/Swing |
+| Rebecca Gibbs | Lydia Kelly | Understudy/Swing |
 | Rebecca Gibbs | Amanda Weeden | Understudy/Swing |
 | Simon Stimson | Roderick McLachlan | Understudy/Swing |
 | Stage Manager | Patrick Tovatt | Understudy/Swing |
+| Stage Manager | Ron Parady | Understudy/Swing |
 | Wally Webb, Si Crowell | Joey Shea | Understudy/Swing |
 
 ## Cast Replacements
@@ -875,6 +926,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | David Charles |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Kevin Rigdon |
@@ -897,11 +949,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Associate Press Agent | William Schelble |
 | Company Manager | Sally Campbell |
+| General Press Representative | Merle Debuskey |
 | LCT General Manager | Steven C Callahan |
 | LCT Production Manager | Jeff Hamlin |
 | Press Representative | Merle Debuskey, William Schelble |
 | Production Stage Manager | Michael F Ritchie, Michael Ritchie |
+| Sound Consultant | Tony Meola |
 | Stage Manager | Gary Natoli |
 | production stage manager | Michael F Ritchie |
 | stage manager | Gary Natoli |

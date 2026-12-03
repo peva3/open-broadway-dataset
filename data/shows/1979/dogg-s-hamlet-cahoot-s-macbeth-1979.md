@@ -208,6 +208,10 @@ people:
       role: "BARC Artistic & Executive Director"
       name: "Ed Berman"
       person_id: "pbp-edberman"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Ed Berman"
+      person_id: "pbp-edberman"
     - department: "design"
       role: "lighting designer"
       name: "Howard Eaton"
@@ -434,6 +438,7 @@ No music credits recorded.
 | --- | --- |
 | BARC Artistic & Executive Director | Ed Berman |
 | Director | Ed Berman |
+| Executive Director | Ed Berman |
 | director | "i" Ed Berman |
 
 ## Design

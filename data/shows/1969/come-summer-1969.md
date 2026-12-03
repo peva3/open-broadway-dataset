@@ -477,21 +477,29 @@ people:
       name: "Trude Rittman"
       person_id: "106238"
     - department: "music"
-      role: "Composer"
-      name: "David Baker"
-      person_id: "21516"
-    - department: "music"
       role: "Lyricist"
       name: "Will Holt"
       person_id: "109980"
     - department: "music"
-      role: "Vocal arrangements by"
+      role: "Composer"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Carlyle Hall"
+      person_id: "14588"
+    - department: "music"
+      role: "Vocal Arrangements and Musical Continuity"
       name: "Trude Rittman"
       person_id: "106238"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Carlyle Hall"
-      person_id: "14588"
+      role: "Dance Music by"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Dance Music by"
+      name: "John Berkman"
+      person_id: "56897"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Esther Forbes"
@@ -517,7 +525,11 @@ people:
       name: "Agnes de+Mille"
       person_id: "1397"
     - department: "direction"
-      role: "Assistant. to the Choreographer"
+      role: "Directorial Assistant"
+      name: "James Mitchell"
+      person_id: "51925"
+    - department: "direction"
+      role: "Choreographic Assistant"
       name: "Vernon Lusby"
       person_id: "107011"
     - department: "design"
@@ -541,9 +553,9 @@ people:
       name: "Thomas R Skelton"
       person_id: "104719"
     - department: "design"
-      role: "Scenic Designer"
-      name: "Oliver Smith"
-      person_id: "85993"
+      role: "Hair Styles by"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
     - department: "design"
       role: "Costume Designer"
       name: "Stanley Simmons"
@@ -590,6 +602,45 @@ people:
     - role: "Press Representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "Lunt-Fontanne Theatre General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Assistant Stage Manager"
+      name: "James Albright"
+      person_id: "51151"
+    - role: "Assistant Stage Manager"
+      name: "Doug Hunt"
+      person_id: "pbp-doughunt"
+    - role: "Music Contractor"
+      name: "Martin Grupp"
+      person_id: "75266"
+    - role: "Assistant to Miss De Mille"
+      name: "Evelyn Taylor"
+      person_id: "33016"
+    - role: "Casting"
+      name: "Wendy Mackenzie"
+      person_id: "109700"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Dance Captain"
+      name: "Dennis Cole"
+      person_id: "23016"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Production Assistant to Mr. Smith"
+      name: "David Guthrie"
+      person_id: "21804"
+    - role: "Assistant to Mr. Simmons"
+      name: "Joseph E Miller"
+      person_id: "59563"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -782,20 +833,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | David Baker |
+| Dance Music by | David Baker, John Berkman |
 | Lyricist | Will Holt |
 | Music Orchestrations | Carlyle Hall |
-| Music orchestrated by | Carlyle Hall |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Carlyle Hall |
 | Vocal Arrangements | Trude Rittman |
-| Vocal arrangements by | Trude Rittman |
+| Vocal Arrangements and Musical Continuity | Trude Rittman |
 | vocal music arranger | Trude Rittman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant. to the Choreographer | Vernon Lusby |
+| Choreographic Assistant | Vernon Lusby |
 | Director | Agnes de+Mille |
+| Directorial Assistant | James Mitchell |
 | assistant to the choreographer | Vernon Lusby |
 | director | Agnes De Mille |
 
@@ -805,10 +858,10 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Stanley Simmons |
 | Costume Designer | Stanley Simmons |
+| Hair Styles by | D Rusty Bonaccorso |
 | Lighting Design | Thomas R Skelton |
 | Lighting Designer | Thomas Skelton |
 | Scenic Design | Oliver Smith |
-| Scenic Designer | Oliver Smith |
 | costume designer | Stanley Simmons |
 | lighting designer | Thomas Skelton |
 
@@ -823,7 +876,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Doug Hunt, James Albright |
+| Assistant to Miss De Mille | Evelyn Taylor |
+| Assistant to Mr. Simmons | Joseph E Miller |
+| Assistant to Mr. Smith | Jack Brown |
+| Casting | Wendy Mackenzie |
+| Company Manager | G Warren McClane |
+| Dance Captain | Dennis Cole |
+| General Manager | Walter Fried |
+| General Press Representative | Merle Debuskey |
+| Lunt-Fontanne Theatre General Manager | Leonard Soloway |
+| Music Contractor | Martin Grupp |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Production Assistant to Mr. Smith | David Guthrie |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Frank Hamilton |
 | press representative | Violet Welles |

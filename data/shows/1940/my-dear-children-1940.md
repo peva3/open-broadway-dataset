@@ -223,6 +223,9 @@ people:
     - role: "Associate Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Assistant to Mr. Oenslager"
+      name: "Isaac Benesch"
+      person_id: "48851"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,6 +373,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | George Reynolds |
+| Assistant to Mr. Oenslager | Isaac Benesch |
 | Associate Press Representative | Frank Goodman |
 | Company Manager | Pierce Power Waters |
 | Press Representative | Charles Washburn |

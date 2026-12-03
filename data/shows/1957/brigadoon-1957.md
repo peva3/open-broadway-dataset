@@ -695,6 +695,9 @@ people:
     - role: "Press Assistant"
       name: "Tom Trenkle"
       person_id: "105650"
+    - role: "Assistant to Miss Dalrymple"
+      name: "Alan Green"
+      person_id: "1828"
     - role: "Press Assistant to Miss Dalrymple"
       name: "Tom Trenkle"
       person_id: "105650"
@@ -957,6 +960,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Dalrymple | Alan Green |
 | Press Assistant | Tom Trenkle |
 | Press Assistant to Miss Dalrymple | Tom Trenkle |
 | Production Stage Manager | Bernard Gersten |

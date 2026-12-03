@@ -638,6 +638,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Van Beuren, Mike"
+      performer: "Art Carroll"
+      person_id: "6781"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie Hopkins"
+      performer: "Peggy Kincard"
+      person_id: "pbp-peggykincard"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -793,6 +805,12 @@ people:
     - role: "General Manager"
       name: "JH Del Bondio"
       person_id: "49908"
+    - role: "Assistant to Miles White"
+      name: "Elinor Robbins"
+      person_id: "29358"
+    - role: "Assistant to Eldon Elder"
+      name: "Warwick Brown"
+      person_id: "109562"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -984,12 +1002,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Emile; Fire Chief | John Stamford | Understudy/Swing |
 | Gypsy Violinist | Robert Driscoll | Understudy/Swing |
 | Hattie Hopkins | Marni Nixon | Understudy/Swing |
+| Hattie Hopkins | Peggy Kincard | Understudy/Swing |
 | Hollister | James Schlader | Understudy/Swing |
 | Lisette Gervais | Dania Krupska | Understudy/Swing |
 | Lotta Leslie | Michelle Reiner | Understudy/Swing |
 | Maestro Gallo | Ted Thurston | Understudy/Swing |
 | Mike; Van Beuren | Thomas Reider | Understudy/Swing |
 | Van Beuren, Mike | Tom Rieder | Understudy/Swing |
+| Van Beuren, Mike | Art Carroll | Understudy/Swing |
 | Volodya Kuzentsov | William Weslow | Understudy/Swing |
 
 ## Cast Replacements
@@ -1048,6 +1068,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Eldon Elder | Warwick Brown |
+| Assistant to Miles White | Elinor Robbins |
 | General Manager | JH Del Bondio, John H. Del Bondio |
 | Music Preparation | Mathilde Pincus |
 | Orchestra Personnel Manager | Sol Gusikoff |

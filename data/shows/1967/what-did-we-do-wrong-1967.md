@@ -234,9 +234,6 @@ people:
     - role: "Press Representative"
       name: "Bill Doll &amp; Company, Inc."
       person_id: "pbp-billdollampcompanyinc"
-    - role: "Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,7 +398,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Herman Magidson |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Herman Magidson |

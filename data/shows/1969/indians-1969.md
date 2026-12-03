@@ -665,6 +665,15 @@ people:
     - role: "General Manager"
       name: "Oscar Olsen"
       person_id: "86253"
+    - role: "Production Assistant"
+      name: "Binti Hoskins"
+      person_id: "11647"
+    - role: "Production Associate to Mr. Smith"
+      name: "Marian Kinsella"
+      person_id: "73216"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -969,10 +978,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Moose Peting |
+| Assistant to Mr. Smith | Jack Brown |
 | Casting | Terry Fay |
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen, Oscar Olsen |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
+| Production Assistant | Binti Hoskins |
+| Production Associate to Mr. Smith | Marian Kinsella |
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Fritz Holt |
 | assistant stage manager | Moose Peting |

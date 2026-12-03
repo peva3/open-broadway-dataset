@@ -395,6 +395,18 @@ people:
       role: "Music Orchestrator"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
@@ -403,6 +415,10 @@ people:
       role: "source material (based on novel)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
     - department: "direction"
       role: "director (staging)"
       name: "Alexander Leftwich"
@@ -413,6 +429,10 @@ people:
       person_id: "46750"
     - department: "direction"
       role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Director"
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "design"
@@ -433,6 +453,14 @@ people:
       person_id: "pbp-johnfhawkinsjr"
     - department: "design"
       role: "Costume Design"
+      name: "John F. Hawkins, Jr."
+      person_id: "pbp-johnfhawkinsjr"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John F. Hawkins, Jr."
+      person_id: "pbp-johnfhawkinsjr"
+    - department: "design"
+      role: "Costume Designer"
       name: "John F. Hawkins, Jr."
       person_id: "pbp-johnfhawkinsjr"
   producers:
@@ -629,8 +657,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Music Orchestrator | Roy Webb |
 | Musical Director | Paul Parnell |
+| Orchestrator | Roy Webb |
 | composer | Richard Rodgers |
 | lyricist | Lorenz Hart |
 | musical director | Paul Parnell |
@@ -640,6 +671,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alexander Leftwich |
 | Staging | Alexander Leftwich |
 | art director | Herbert Ward |
 | director (staging) | Alexander Leftwich |
@@ -649,7 +681,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John F. Hawkins, Jr. |
+| Costume Designer | John F. Hawkins, Jr. |
 | Scenic Design | John F. Hawkins, Jr., John Hawkins |
+| Scenic Designer | John F. Hawkins, Jr. |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Hawkins |
 
@@ -720,3 +754,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Connecticut Yankee (musical)](https://en.wikipedia.org/wiki/A_Connecticut_Yankee_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-connecticut-yankee-10480): opening-night credits, orchestra and understudies.

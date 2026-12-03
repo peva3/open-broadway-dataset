@@ -216,6 +216,9 @@ people:
     - role: "Press Representative"
       name: "Ben Morse"
       person_id: "9261"
+    - role: "Assistant to Oliver Smith"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,6 +365,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
+| Assistant to Oliver Smith | Rosaria Sinisi |
 | General Manager | Victor Samrock |
 | General Press Representative | Helen Stern, Jeffrey Richards Associates, Robert Ganshaw |
 | Press Representative | Ben Morse, C George Willard |

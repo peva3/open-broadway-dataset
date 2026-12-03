@@ -327,7 +327,7 @@ people:
       name: "Richard Ney"
       person_id: "pbp-richardney"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Philip Lang"
       person_id: "89765"
     - department: "music"
@@ -409,6 +409,9 @@ people:
     - role: "Press Representative"
       name: "David Lipsky"
       person_id: "21997"
+    - role: "Assistant to Mr. Ney"
+      name: "Teresa Calabrese"
+      person_id: "103436"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,8 +567,8 @@ No guest appearances recorded.
 | Composer | Louis Bellson, Will Irwin |
 | Lyricist | Richard Ney |
 | Music Orchestrations | Philip J Lang |
-| Music orchestrated by | Philip Lang |
 | Musical Director | Will Irwin |
+| Orchestrator | Philip Lang |
 | Vocal Arrangements | Joe Moon |
 | Vocal arrangements by | Joe Moon |
 | lyricist (additional) | Sheldon Harnick |
@@ -598,6 +601,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Ney | Teresa Calabrese |
 | Company Manager | Lee Martinec |
 | General Manager | Paul Vroom |
 | Press Representative | David Lipsky |

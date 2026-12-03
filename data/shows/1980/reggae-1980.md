@@ -304,6 +304,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Brenda Braxton"
+      person_id: "12704"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andy Torres"
+      person_id: "4911"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -353,16 +365,16 @@ people:
       person_id: "77396"
     - department: "music"
       role: "Composer"
-      name: "Stafford Harrison"
-      person_id: "pbp-staffordharrison"
-    - department: "music"
-      role: "Composer"
       name: "Randy Bishop"
       person_id: "pbp-randybishop"
     - department: "music"
       role: "Composer"
       name: "Jackie Mittoo"
       person_id: "50823"
+    - department: "music"
+      role: "Composer"
+      name: "Stafford Harrison"
+      person_id: "pbp-staffordharrison"
     - department: "music"
       role: "Lyricist"
       name: "Ras Karbi"
@@ -381,10 +393,6 @@ people:
       person_id: "77396"
     - department: "music"
       role: "Lyricist"
-      name: "Stafford Harrison"
-      person_id: "pbp-staffordharrison"
-    - department: "music"
-      role: "Lyricist"
       name: "Randy Bishop"
       person_id: "pbp-randybishop"
     - department: "music"
@@ -392,9 +400,13 @@ people:
       name: "Jackie Mittoo"
       person_id: "50823"
     - department: "music"
+      role: "Lyricist"
+      name: "Stafford Harrison"
+      person_id: "pbp-staffordharrison"
+    - department: "music"
       role: "Conductor"
-      name: "Jackie Mittoo"
-      person_id: "50823"
+      name: "Michael Tschudin"
+      person_id: "79242"
     - department: "writing"
       role: "bookwriter"
       name: "Melvin Van Peebles"
@@ -407,6 +419,10 @@ people:
       role: "Book Writer"
       name: "Melvin Van Peebles"
       person_id: "78184"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kendrew Lascelles"
+      person_id: "63263"
     - department: "writing"
       role: "Book Writer"
       name: "Stafford Harrison"
@@ -472,6 +488,10 @@ people:
       name: "Edward Burbridge"
       person_id: "27734"
     - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
       role: "Lighting Designer"
       name: "Beverly Emmons"
       person_id: "10931"
@@ -480,7 +500,7 @@ people:
       name: "Lou Gonzalez"
       person_id: "68890"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Eric Turner"
       person_id: "31272"
   producers:
@@ -584,9 +604,51 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Music Contractor"
+      name: "Joe Wilder"
+      person_id: "56545"
+    - role: "Assistant to Mr. Andrisano"
+      name: "Meachie Jones"
+      person_id: "ibdbp-meachiejones"
+    - role: "Assistant to Mr. Andrisano"
+      name: "Lewis Whitlock"
+      person_id: "67071"
+    - role: "General Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "General Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Assistant"
+      name: "Marguerite Wolfe"
+      person_id: "73031"
     - role: "Advertising"
       name: "J. Walter Thompson Co."
       person_id: "ibdbp-jwalterthompsonco"
+    - role: "Production Assistant"
+      name: "Julio Mario Santo Domingo"
+      person_id: "ibdbp-juliomariosantodomingo"
+    - role: "Production Assistant"
+      name: "Michael Goodman"
+      person_id: "ibdbp-michaelgoodman"
+    - role: "Production Assistant"
+      name: "Mark Fitzgibbons"
+      person_id: "ibdbp-markfitzgibbons"
+    - role: "Production Assistant"
+      name: "Bob Phillips"
+      person_id: "ibdbp-bobphillips"
+    - role: "Assistant to Mr. Burbridge"
+      name: "Vaughan Edwards"
+      person_id: "ibdbp-vaughanedwards"
+    - role: "Assistant to Mr. DuBois"
+      name: "John Helgerson"
+      person_id: "ibdbp-johnhelgerson"
+    - role: "Assistant to Ms. Emmons"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - role: "Assistant to Ms. Emmons"
+      name: "Robby Monk"
+      person_id: "93655"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jackie Mittoo"
@@ -596,9 +658,37 @@ people:
       performer: "Bryan Montiro"
       person_id: "pbp-bryanmontiro"
       chair: null
-    - instrument: "Rhythm guitar"
+    - instrument: "Bass"
+      performer: "Norbert Slowly"
+      person_id: "ibdbp-norbertslowly"
+      chair: null
+    - instrument: "Rhythm Guitar"
+      performer: "Vision"
+      person_id: "ibdbp-vision"
+      chair: null
+    - instrument: "Lead Guitar"
       performer: "Bryant Montiro"
       person_id: "ibdbp-bryantmontiro"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Larry McDonald"
+      person_id: "ibdbp-larrymcdonald"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bradley Simmons"
+      person_id: "ibdbp-bradleysimmons"
+      chair: null
+    - instrument: "Flute"
+      performer: "Art Baron"
+      person_id: "6775"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Wilder"
+      person_id: "56545"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ronald Murphy"
+      person_id: "ibdbp-ronaldmurphy"
       chair: null
   replacements: []
   guest_appearances: []
@@ -726,6 +816,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Brown | Louise Robinson | Understudy/Swing |
 | Natty | Ras jawara Tesfa | Understudy/Swing |
 | Ras Joseph | Thomas Pinnock | Understudy/Swing |
+| Understudy/Swing | Brenda Braxton | Understudy/Swing |
+| Understudy/Swing | Andy Torres | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -741,7 +833,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Musical Director | Michael Tschudin |
 | Composer | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
-| Conductor | Jackie Mittoo |
+| Conductor | Michael Tschudin |
 | Lyricist | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
 | Music Arrangements | Michael Kamen |
 | Musical Director | Michael Kamen |
@@ -765,8 +857,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Hair and Wig Design | Eric Turner |
-| Hair and Wig Design by | Eric Turner |
+| Hair and Wig Designer | Eric Turner |
 | Lighting Design | Beverly Emmons |
 | Lighting Designer | Beverly Emmons |
 | Scenic Design | Edward Burbridge |
@@ -793,13 +886,20 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | J. Walter Thompson Co., The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Breeha Clarke |
+| Assistant to Mr. Andrisano | Lewis Whitlock, Meachie Jones |
+| Assistant to Mr. Burbridge | Vaughan Edwards |
+| Assistant to Mr. DuBois | John Helgerson |
+| Assistant to Ms. Emmons | Robby Monk, Shirley Prendergast |
 | Casting | Mae Washington |
 | Company Manager | Dennis Purcell |
 | Dance Captain | Lewis Whitlock |
 | General Manager | Ken Myers |
-| General Press Representative | The Merlin Group, Ltd. |
+| General Press Representative | Cheryl Sue Dolby, Sandra Manley, The Merlin Group, Ltd. |
+| Music Contractor | Joe Wilder |
 | Musical Coordinator | Dennis Lopez |
+| Press Assistant | Marguerite Wolfe |
 | Press Representative | Cheryl Sue Dolby, Marguerite Wolfe, Sandra Manley |
+| Production Assistant | Bob Phillips, Julio Mario Santo Domingo, Mark Fitzgibbons, Michael Goodman |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Lee Murray |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -820,9 +920,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Norbert Slowly |
+| Drums | Ronald Murphy |
+| Flute | Art Baron |
 | Keyboards | Jackie Mittoo |
-| Rhythm Guitar | Bryan Montiro |
-| Rhythm guitar | Bryant Montiro |
+| Lead Guitar | Bryant Montiro |
+| Percussion | Bradley Simmons, Larry McDonald |
+| Rhythm Guitar | Bryan Montiro, Vision |
+| Trumpet | Joe Wilder |
 
 ## Other Credits
 

@@ -722,6 +722,9 @@ people:
     - role: "General Manager"
       name: "William Court Cohen"
       person_id: "ibdbp-williamcourtcohen"
+    - role: "Assistant to Miss de Mille"
+      name: "David Evans"
+      person_id: "21713"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1018,6 +1021,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | David Rosenberg |
+| Assistant to Miss de Mille | David Evans |
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Hans Hortig |

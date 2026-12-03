@@ -220,6 +220,9 @@ people:
     - role: "Production Stage Manager"
       name: "Paul A Foley"
       person_id: "87405"
+    - role: "Assistant to Ben Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,6 +375,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Ben Edwards | Richard Burns |
 | Casting | Terry Fay |
 | Company Manager | Harold Kusell |
 | General Manager | Oscar E Olesen, Oscar Olesen |

@@ -129,6 +129,22 @@ people:
       role: "Sound Design"
       name: "John Gromada"
       person_id: "57599"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -185,6 +201,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,9 +430,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas R Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas R Skelton |
 | scenic designer | Ben Edwards |
@@ -431,7 +457,7 @@ No music credits recorded.
 | Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Company Manager | Bruce Klinger |
 | General Manager | Stuart Thompson |
-| Press Representative | Shirley Herz |
+| Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Jay Adler |
 | Stage Manager | Dianne Trulock |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -499,5 +525,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/park-your-car-in-harvard-yard-4650): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

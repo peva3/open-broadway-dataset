@@ -262,6 +262,10 @@ people:
       role: "Executive Director"
       name: "Jean Dalrymple"
       person_id: "53503"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "William Pierce"
+      person_id: "111316"
     - department: "design"
       role: "lighting designer"
       name: "Keith Michael"
@@ -469,6 +473,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | William Pierce |
 | Assistant Choreographer | William Pierce |
 | Associate Director | Raymond Bussey |
 | Choreographer | Raymond Bussey |

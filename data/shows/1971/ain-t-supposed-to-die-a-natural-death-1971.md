@@ -164,12 +164,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Performer"
+      performer: "Phylicia Ayers Allen"
+      person_id: "89990"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Ted Lange"
+      person_id: "pbp-tedlange"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Joan Pryor"
+      person_id: "ibdbp-joanpryor"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Roger Robinson"
+      person_id: "95456"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "lyricist"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "music"
+      role: "Composer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "music"
+      role: "Lyricist"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "writing"
+      role: "Book Writer"
       name: "Melvin Van Peebles"
       person_id: "78184"
     - department: "direction"
@@ -206,6 +242,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Shearing"
       person_id: "50650"
   producers:
@@ -500,10 +552,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -584,7 +634,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Phylicia Ayers Allen | Understudy/Swing |
+| Performer | Roger Robinson | Understudy/Swing |
+| Performer | Joan Pryor | Understudy/Swing |
+| Performer | Ted Lange | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -602,6 +657,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Melvin Van Peebles |
+| Lyricist | Melvin Van Peebles |
 | lyricist | Melvin Van Peebles |
 
 ## Direction and Choreography
@@ -616,9 +673,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Johnson |
+| Costume Designer | Bernard Johnson |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert F Lundell |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kert F Lundell |
 | sound designer | Jack Shearing |
@@ -694,16 +755,16 @@ In a poor Black neighborhood, nameless characters rail against a general malaise
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Supposed to Die a Natural Death](https://en.wikipedia.org/wiki/Ain%27t_Supposed_to_Die_a_Natural_Death) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aint-supposed-to-die-a-natural-death-3616): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

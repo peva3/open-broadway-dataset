@@ -246,7 +246,7 @@ people:
       name: "Alaric Jans"
       person_id: "pbp-alaricjans"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Jerome Jay Dryer"
       person_id: "54808"
     - department: "music"
@@ -283,6 +283,10 @@ people:
       person_id: "104833"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Ronna Kaye"
+      person_id: "95846"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Ronna Kaye"
       person_id: "95846"
     - department: "design"
@@ -422,13 +426,18 @@ people:
     - role: "Production Stage Manager"
       name: "Mortimer Halpern"
       person_id: "81912"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
     - role: "Advertising"
       name: "Scott Mauro"
       person_id: "99021"
-  orchestra: []
+  orchestra:
+    - instrument: "Trumpet"
+      performer: "Ross Konikoff"
+      person_id: "ibdbp-rosskonikoff"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ron Tooley"
+      person_id: "95702"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -466,7 +475,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -564,9 +572,9 @@ No guest appearances recorded.
 | Composer | Alaric Jans, James Quinn |
 | Lyricist | Alaric Jans, James Quinn |
 | Music Orchestrations | Jerome Jay Dryer |
-| Music orchestrated by | Jerome Jay Dryer |
 | Musical Director | Larry Hochman |
 | Musical Supervisor | Jerome Jay Dryer |
+| Orchestrator | Jerome Jay Dryer |
 | Vocal Arrangements | Larry Hochman |
 | Vocal arrangements by | Larry Hochman |
 | dance music arranger | Peter Larson |
@@ -578,6 +586,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Ronna Kaye |
 | Associate Choreographer | Ronna Kaye |
 | Director | Mike Nussbaum |
 | Musical Staging | Thommie Walsh |
@@ -619,7 +628,7 @@ No guest appearances recorded.
 | Company Manager | Bruce Birkenhead |
 | Dance Captain | Carol Estey |
 | General Manager | Richard Horner Associates, Ltd. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Music Contractor | John Monaco |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Production Supervisor | William Gardner |
@@ -638,7 +647,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Trumpet | Ron Tooley, Ross Konikoff |
 
 ## Other Credits
 
@@ -670,7 +681,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

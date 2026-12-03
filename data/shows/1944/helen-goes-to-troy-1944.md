@@ -583,6 +583,10 @@ people:
       role: "Choreography"
       name: "Léonide Massine"
       person_id: "70543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Léonide Massine"
+      person_id: "70543"
     - department: "design"
       role: "costume designer"
       name: "Ladislas Czettel"
@@ -809,6 +813,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Léonide Massine |
 | Choreography | Léonide Massine |
 | Dialogue Director | Melville Cooper |
 | Director | Herbert Graf |

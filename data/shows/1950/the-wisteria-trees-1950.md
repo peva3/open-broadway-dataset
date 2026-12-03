@@ -345,6 +345,15 @@ people:
     - role: "General Manager for the Martin Beck Theatre"
       name: "Louis A Lotito"
       person_id: "68977"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Miss Ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -555,6 +564,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Ballard | Ellen Freeman |
+| Assistant to Mr. Logan | Joseph Curtis |
+| Assistant to Mr. Mielziner | John Harvey |
 | Company Manager | Harry Kline |
 | General Manager | Herman Bernstein |
 | General Manager for the Martin Beck Theatre | Louis A Lotito |

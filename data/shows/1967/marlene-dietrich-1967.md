@@ -161,6 +161,9 @@ people:
     - role: "Production Stage Manager"
       name: "Tony Chardet"
       person_id: "105860"
+    - role: "Music Contractor"
+      name: "Julius Held"
+      person_id: "61343"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,6 +305,7 @@ No direction and choreography credits recorded.
 | House Manager | Leonard Soloway |
 | Lunt-Fontanne Theatre General Manager | Arthur Rubin |
 | Mark Hellinger Theatre General Manager | Arthur Rubin |
+| Music Contractor | Julius Held |
 | Press Representative | Louise Weiner |
 | Production Stage Manager | Anthony Chardet, Bennett Thomson, Tony Chardet |
 | Production Supervisor | Jerry Adler |

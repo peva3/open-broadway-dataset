@@ -462,6 +462,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mona Stangley"
+      performer: "Becky Gelke"
+      person_id: "8980"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -485,8 +491,28 @@ people:
       role: "Music Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Composer"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Conductor"
+      name: "Pete Blue"
+      person_id: "88964"
     - department: "writing"
       role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry L King"
+      person_id: "64735"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Masterson"
       person_id: "89323"
     - department: "direction"
@@ -511,6 +537,10 @@ people:
       person_id: "105772"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Thommie Walsh"
       person_id: "104833"
     - department: "design"
@@ -539,6 +569,22 @@ people:
       person_id: "23065"
     - department: "design"
       role: "Hair Design"
+      name: "Michael Gottfried"
+      person_id: "78716"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michael Gottfried"
       person_id: "78716"
   producers:
@@ -612,6 +658,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Assistant to the General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Assistant to the General Manager"
+      name: "John Traub"
+      person_id: "58690"
   orchestra:
     - instrument: "Rio Grande Band - Piano"
       performer: "Pete Blue"
@@ -787,6 +839,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ginger | Ruth Gottschall | Understudy/Swing |
 | Jewel | Marilyn J Johnson | Understudy/Swing |
 | Mona Stangley | Becky Ann Baker | Understudy/Swing |
+| Mona Stangley | Becky Gelke | Understudy/Swing |
 | Narrator | Andy Parker | Understudy/Swing |
 | Shy | Clare Fields | Understudy/Swing |
 
@@ -802,6 +855,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carol Hall |
+| Conductor | Pete Blue |
+| Lyricist | Carol Hall |
 | Music Arrangements | Robert Billig |
 | Musical Supervisor | Robert Billig |
 | conductor | Pete Blue |
@@ -812,6 +868,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | Thommie Walsh |
 | Associate Choreographer | Thommie Walsh |
 | Director | Peter Masterson, Tommy Tune |
 | Musical Staging | Tommy Tune |
@@ -823,9 +880,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Michael Gottfried |
+| Hair Designer | Michael Gottfried |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | hair designer | Michael Gottfried |
 | lighting designer | Dennis Parichy |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -846,6 +907,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Louise Quick |
+| Assistant to the General Manager | John Traub, Susan Sampliner |
 | Company Manager | Leonard A Mulhern |
 | Dance Captain | Patti D'Beck |
 | General Manager | Schlissel &amp; Kingwill, Inc. |
@@ -915,3 +977,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-little-whorehouse-in-texas-eugene-oneill-theatre-vault-0000004712): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-best-little-whorehouse-in-texas-4175): opening-night credits, orchestra and understudies.

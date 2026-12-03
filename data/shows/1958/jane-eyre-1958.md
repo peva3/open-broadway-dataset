@@ -312,6 +312,12 @@ people:
     - role: "Press Representative"
       name: "Madi Blitzstein"
       person_id: "71472"
+    - role: "Assistant to Mr. Edwards"
+      name: "Richard Burns"
+      person_id: "92565"
+    - role: "Assistant to Mr. Edwards"
+      name: "Richard Mason"
+      person_id: "92963"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,6 +496,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Edwards | Richard Burns, Richard Mason |
 | Business Manager | Richard E French |
 | Company Manager | Edward Choate |
 | Press Representative | George Ross, Madelin Blitzstein, Madi Blitzstein |

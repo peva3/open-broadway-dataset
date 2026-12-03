@@ -709,6 +709,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Helen Marcy"
+      performer: "Helene Bliss"
+      person_id: "ibdbp-helenebliss"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Maggie Watson"
       performer: "Carol Channing"
@@ -856,12 +863,6 @@ people:
       name: "Richard W Krakauer"
       person_id: "93230"
     - role: "Producer"
-      name: "W Horace Schmidlapp"
-      person_id: "108480"
-    - role: "Associate Producer"
-      name: "Richard Krakeur"
-      person_id: "ibdbp-richardkrakeur"
-    - role: "Associate Producer"
       name: "W Horace Schmidlapp"
       person_id: "108480"
   crew:
@@ -1109,6 +1110,7 @@ No pre-Broadway engagement recorded.
 | Guest | Peggy Carroll |
 | Guest | Peggy Littlejohn |
 | Guest | Renee Russell |
+| Helen Marcy | Helene Bliss |
 | Helen Marcy; Vocalist | Helen Bliss |
 | Jean Blanchard | Nanette Fabray |
 | Jerry Walker | Danny Kaye |
@@ -1233,7 +1235,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Richard Krakeur, W Horace Schmidlapp |
 | Producer | Richard W Krakauer, Vinton Freedley, W Horace Schmidlapp |
 | associate producer | W Horace Schmidlapp |
 

@@ -107,7 +107,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Hal Carter"
+      performer: "Paul Newman"
+      person_id: "87872"
+      covers: null
+      start: null
+      end: null
+    - character: "Madge Owens, Millie Owens"
+      performer: "Joanne Woodward"
+      person_id: "56145"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,6 +241,12 @@ people:
     - role: "Company Manager"
       name: "James Miller"
       person_id: "51920"
+    - role: "Assistant to Mr. Logan"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -356,11 +374,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -434,7 +450,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hal Carter | Paul Newman | Understudy/Swing |
+| Madge Owens, Millie Owens | Joanne Woodward | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -485,6 +504,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Logan | Joseph Curtis |
+| Assistant to Mr. Mielziner | John Harvey |
 | Company Manager | James Miller, James S Miller, Peter Davis |
 | Master Electrician | John Davis |
 | Press Assistant | Betty Lee Hunt |
@@ -543,13 +564,12 @@ A sexy drifter shakes up a Kansas town, particularly its female inhabitants, inc
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -566,6 +566,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Gypsy"
+      performer: "Raquela Burt"
+      person_id: "ibdbp-raquelaburt"
+      covers: null
+      start: null
+      end: null
     - character: "Cousin Kevin"
       performer: "Aaron Ellis"
       person_id: "pbp-aaronellis"
@@ -674,13 +680,9 @@ people:
       name: "Pete Townshend"
       person_id: "88988"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Steve Margoshes"
       person_id: "101546"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Jeanine Levenson"
-      person_id: "53917"
     - department: "writing"
       role: "Book Writer"
       name: "Pete Townshend"
@@ -689,6 +691,10 @@ people:
       role: "Book Writer"
       name: "Des McAnuff"
       person_id: "23162"
+    - department: "writing"
+      role: "Dramaturgical Consultant"
+      name: "Chad Sylvain"
+      person_id: "15779"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -882,13 +888,25 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Jeffrey M Whitsett"
       person_id: "54327"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Katy Orrick"
+      person_id: "62796"
     - department: "design"
       role: "2nd Assistant Lighting Designer"
       name: "Tim Becker"
       person_id: "104921"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Associate Projection Design by"
+      name: "Bo G Eriksson"
+      person_id: "11910"
     - department: "design"
       role: "Projection Production Coordinator"
       name: "Sage Carter"
@@ -940,9 +958,6 @@ people:
     - role: "Producer"
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
-    - role: "Associate Producer"
-      name: "The John F. Kennedy Center for the Performing Arts"
-      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1124,6 +1139,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
+    - role: "Assistant to Mr. Woolard"
+      name: "Christine Smith-McNamara"
+      person_id: "ibdbp-christinesmithmcnamara"
+    - role: "Assistant to Mr. Woolard"
+      name: "Kim Sorenson"
+      person_id: "63822"
   orchestra:
     - instrument: "viola"
       performer: "Crystal Garner"
@@ -2464,6 +2485,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; The Gypsy | Tracey Langran | Understudy/Swing |
 | The Gypsy | Tracy Nicole Chapman | Understudy/Swing |
 | The Gypsy | April Nixon | Understudy/Swing |
+| The Gypsy | Raquela Burt | Understudy/Swing |
 | Tommy | Matt Zarley | Understudy/Swing |
 | Tommy, Age 10 | Ari Vernon | Understudy/Swing |
 | Tommy, Age 10 | Travis Jordan Greisler | Understudy/Swing |
@@ -2509,14 +2531,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Henry Aronson, Jan Rosenberg, Jeanine Levenson, Jeanine Tesori, Mick Rossi |
+| Associate Conductor | Henry Aronson, Jan Rosenberg, Jeanine Tesori, Mick Rossi |
 | Composer | Pete Townshend |
 | Conductor | Joseph Church |
 | Lyricist | Pete Townshend |
 | Music Orchestrator | Steve Margoshes |
-| Music orchestrated by | Steve Margoshes |
 | Musical Director | Joseph Church |
 | Musical Supervisor | Joseph Church |
+| Orchestrator | Steve Margoshes |
 | composer/lyricist (additional) | Keith Moon |
 | lyricist | Pete Townshend |
 | musical supervisor | Joseph Church |
@@ -2544,9 +2566,12 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd Assistant Lighting Designer | Tim Becker |
 | 2nd assistant lighting designer | Tim Becker |
-| Assistant Lighting Design | Jeffrey M Whitsett, Jeffrey Whitsett, Katy Orrick |
+| Assistant Lighting Design | Jeffrey Whitsett, Katy Orrick |
+| Assistant Lighting Design by | Jeffrey M Whitsett, Katy Orrick |
 | Associate Projection Design | Bo G Eriksson |
+| Associate Projection Design by | Bo G Eriksson |
 | Associate Sound Design | Jon Weston |
+| Associate Sound Design by | Jon Weston |
 | Costume Design | David C Woolard |
 | Costume Designer | David C Woolard |
 | Hair Design | David H Lawrence |
@@ -2583,7 +2608,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | The John F. Kennedy Center for the Performing Arts |
 | Executive Producer | David, Strong, Warner, Inc., Gary Gunas, Scott Zeiger |
 | Original Producer | LaJolla Playhouse |
 | Producer | Dodger Productions, Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
@@ -2603,7 +2627,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale, Kelly Martindale |
 | Assistant to Mr. Arnone | David Gallo, Paul Kelly |
 | Assistant to Mr. Lawrence | Linda Rice |
-| Assistant to Mr. Woolard | Daniele Hollywood, Kim Krumm Sorenson |
+| Assistant to Mr. Woolard | Christine Smith-McNamara, Daniele Hollywood, Kim Krumm Sorenson, Kim Sorenson |
 | Casting | Brian Chavanne, Hughes / Moss Casting, Mary Margiotta |
 | Casting (L.A.) | Brian Chavanne, Mary Margiotta |
 | Casting (NY) | Hughes / Moss Casting |

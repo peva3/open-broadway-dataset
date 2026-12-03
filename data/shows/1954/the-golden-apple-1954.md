@@ -373,7 +373,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patroclus Hero"
+    - character: "Patroclus (Hero)"
       performer: "Martin Keane"
       person_id: "ibdbp-martinkeane"
       billing: null
@@ -430,7 +430,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Agamemnon"
+    - character: "Hector Charybdis"
       performer: "Crandall Diehl"
       person_id: "20013"
       covers: null
@@ -638,6 +638,21 @@ people:
     - role: "Company Stage Manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "Assistant to Mr. Ross"
+      name: "Freda Miller"
+      person_id: "ibdbp-fredamiller"
+    - role: "Assistant to Mr. Ross"
+      name: "Marion Coben"
+      person_id: "ibdbp-marioncoben"
+    - role: "Assistant to Mr. Lloyd"
+      name: "Peter Nelson"
+      person_id: "89352"
+    - role: "Assistant to Miss Holm"
+      name: "Dorothy Jarnac"
+      person_id: "25167"
+    - role: "Assistant to Mr. Colt"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -875,7 +890,7 @@ No pre-Broadway engagement recorded.
 | Nestor | Maurice Edwards |
 | Paris | Jonathan Lucas |
 | Patroclus | Larry Chelsi |
-| Patroclus Hero | Martin Keane |
+| Patroclus (Hero) | Martin Keane |
 | Penelope | Priscilla Gillette |
 | Silas | Peter De+Mayo |
 | Theron | David Hooks |
@@ -888,7 +903,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
-| Agamemnon | Crandall Diehl | Understudy/Swing |
+| Hector Charybdis | Crandall Diehl | Understudy/Swing |
 | Helen, Lovey Mars, Mrs. Juniper | Geraldine Viti | Understudy/Swing |
 | Local Girl | Tao Strong | Understudy/Swing |
 | Menelaus | Arthur Schoep | Understudy/Swing |
@@ -978,6 +993,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Dan Brennan, David Hooks, Ed Grace |
+| Assistant to Miss Holm | Dorothy Jarnac |
+| Assistant to Mr. Colt | Joseph Fretwell III |
+| Assistant to Mr. Lloyd | Peter Nelson |
+| Assistant to Mr. Ross | Freda Miller, Marion Coben |
 | Company Manager | Thelma Chandler |
 | Company Stage Manager | Thelma Chandler |
 | General Manager | C Edwin Knill |

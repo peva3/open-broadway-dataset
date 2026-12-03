@@ -149,6 +149,14 @@ people:
       role: "Scenic Design"
       name: "William Warren"
       person_id: "111682"
+    - department: "design"
+      role: "Settings designed by"
+      name: "William Warren"
+      person_id: "111682"
+    - department: "design"
+      role: "Settings painted by"
+      name: "Joseph Teichner Studios"
+      person_id: "60053"
   producers:
     - role: "Producer"
       name: "Theodore Hammerstein"
@@ -290,6 +298,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | William Warren |
+| Settings designed by | William Warren |
+| Settings painted by | Joseph Teichner Studios |
 
 ## Producing and Management
 

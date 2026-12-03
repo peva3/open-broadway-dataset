@@ -488,7 +488,7 @@ people:
       name: "Buster Davis"
       person_id: "13598"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
     - department: "writing"
@@ -555,6 +555,10 @@ people:
       role: "Scenic Designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
     - department: "design"
       role: "Lighting Designer"
       name: "Peggy Clark"
@@ -627,6 +631,12 @@ people:
     - role: "Casting Consultant"
       name: "Ruth Kramer"
       person_id: "97259"
+    - role: "Assistant to Mr. Smith"
+      name: "Jack Brown"
+      person_id: "50103"
+    - role: "Assistant to Mr. Du Bois"
+      name: "Waldo Angelo"
+      person_id: "108780"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -832,8 +842,8 @@ No guest appearances recorded.
 | Lyricist | EY Harburg |
 | Music Orchestrations | Ralph Burns |
 | Music Supervisor | Lilette Hindin |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Buster Davis |
+| Orchestrator | Ralph Burns |
 | Vocal Arrangements | Buster Davis |
 | Vocal arrangements by | Buster Davis |
 | assistant conductor | Joyce Brown |
@@ -861,6 +871,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
+| Costume Designer | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
@@ -878,6 +889,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Du Bois | Waldo Angelo |
+| Assistant to Mr. Smith | Jack Brown |
 | Casting Consultant | Ruth Kramer |
 | Company Manager | Ralph Roseman |
 | General Manager | Victor Samrock |

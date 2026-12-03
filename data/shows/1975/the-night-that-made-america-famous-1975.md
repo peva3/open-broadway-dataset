@@ -247,6 +247,9 @@ people:
     - role: "Producer"
       name: "Joseph Beruh"
       person_id: "59423"
+    - role: "Assistant to the Producers"
+      name: "Darrell Jonas"
+      person_id: "ibdbp-darrelljonas"
   crew:
     - role: "general press representative"
       name: "Inc. Gifford / Wallace"
@@ -551,6 +554,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Darrell Jonas |
 | Producer | Edgar Lansbury, Joseph Beruh |
 | producer | Edgar Lansbury |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

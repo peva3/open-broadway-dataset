@@ -149,7 +149,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tamar The King's Daughter"
+    - character: "Tamar (The King's Daughter)"
       performer: "Hanna Rovina"
       person_id: "ibdbp-hannarovina"
       billing: null
@@ -356,7 +356,7 @@ No pre-Broadway engagement recorded.
 | Simei | Zvi Ben Haim |
 | Solomon | Raphael Klatzkin |
 | Tamar | Hannah Rovina |
-| Tamar The King's Daughter | Hanna Rovina |
+| Tamar (The King's Daughter) | Hanna Rovina |
 
 Roles are alphabetical; the source does not preserve billing order.
 

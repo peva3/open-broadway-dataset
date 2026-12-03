@@ -204,9 +204,6 @@ people:
     - role: "Producer"
       name: "Bonfils &amp; Somnes, Inc."
       person_id: "pbp-bonfilsampsomnesinc"
-    - role: "Producer"
-      name: "Bonfils & Somnes, Inc."
-      person_id: "ibdbp-bonfilssomnesinc"
   crew: []
   orchestra: []
   replacements: []
@@ -351,7 +348,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bonfils & Somnes, Inc., Bonfils &amp; Somnes, Inc. |
+| Producer | Bonfils &amp; Somnes, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

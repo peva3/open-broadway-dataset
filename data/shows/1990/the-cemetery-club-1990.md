@@ -273,9 +273,18 @@ people:
     - role: "General Manager"
       name: "Charlotte Wilcox"
       person_id: "ibdbp-charlottewilcox"
+    - role: "Technical Supervisor"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - role: "Production Supervisor"
+      name: "Mortimer Halpern"
+      person_id: "81912"
     - role: "Press Representative"
       name: "Jackie Green"
       person_id: "50800"
+    - role: "Production Photographer"
+      name: "Joan Marcus"
+      person_id: "55972"
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
@@ -462,10 +471,11 @@ No guest appearances recorded.
 | Company Manager | Robb Lady |
 | General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | Press Representative | Jackie Green, The Joshua Ellis Office |
+| Production Photographer | Joan Marcus |
 | Production Stage Manager | Barbara Mae Phillips |
-| Production Supervisor | Mortimer V Halpern |
+| Production Supervisor | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Charles Kindl |
-| Technical Supervisor | Jeremiah Harris Associates |
+| Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | advertising | Inc. Serino Coyne |
 | company manager | Robb Lady |
 | general manager | Charlotte W Wilcox |

@@ -578,7 +578,7 @@ people:
       name: "Sheldon Harnick"
       person_id: "99680"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Don Walker"
       person_id: "24133"
     - department: "music"
@@ -674,6 +674,14 @@ people:
       name: "Richard Pilbrow"
       person_id: "93041"
     - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Ann Curtis"
+      person_id: "5232"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Molly Friedel"
+      person_id: "81534"
+    - department: "design"
       role: "Wigs and Make-up styled by"
       name: "Bob Kelly"
       person_id: "12050"
@@ -741,10 +749,10 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Assistant"
       name: "Ted Chapin"
-      person_id: "pbp-tedchapin"
+      person_id: "ibdbp-tedchapin"
     - role: "Scenery and Costume Supervisor"
       name: "Fred Voelpel"
       person_id: "36679"
@@ -771,7 +779,7 @@ people:
       person_id: "30525"
     - role: "Company Manager"
       name: "Edmonstone F. Thompson, Jr."
-      person_id: "pbp-edmonstonefthompsonjr"
+      person_id: "ibdbp-edmonstonefthompsonjr"
     - role: "Press Representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
@@ -802,6 +810,12 @@ people:
     - role: "Company Manager"
       name: "Edmonstone Thompson Jr."
       person_id: "27270"
+    - role: "Production Assistant"
+      name: "Theodore S Chapin"
+      person_id: "104188"
+    - role: "Assistant to Mr. Kidd"
+      name: "Patrick Cummings"
+      person_id: "87165"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -917,7 +931,7 @@ people:
       character: "Young Jacob Rothschild"
     - role: "Replacement Performer"
       name: "Paris Themmen"
-      person_id: "pbp-paristhemmen"
+      person_id: "ibdbp-paristhemmen"
       character: "Young Jacob Rothschild"
     - role: "Replacement Performer"
       name: "Jason Howard"
@@ -1293,8 +1307,8 @@ No guest appearances recorded.
 | Composer | Jerry Bock |
 | Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
-| Music orchestrated by | Don Walker |
 | Musical Director | Milton Greene |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Milton Greene |
 | Vocal arrangements by | Milton Greene |
 | assistant conductor | Frederick Vogelgesang |
@@ -1318,7 +1332,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Ann Curtis |
+| Assistant Costume Design by | Ann Curtis |
 | Assistant Lighting Design | Molly Friedel |
+| Assistant Lighting Design by | Molly Friedel |
 | Costume Design | John Bury |
 | Costume Designer | John Bury |
 | Lighting Design | Richard Pilbrow |
@@ -1345,6 +1361,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant to Mr. Kidd | Patrick Cummings |
 | Casting Consultant | Linda Otto |
 | Company Manager | Edmonstone F. Thompson, Jr., Edmonstone Thompson Jr. |
 | Dance Captain | Patrick Cummings |
@@ -1353,7 +1370,7 @@ No guest appearances recorded.
 | Music Preparation | Al Miller, Mathilde Pincus |
 | Press Assistant | Rod Jacobsen |
 | Press Representative | Louise Weiner Ment, Shirley Herz |
-| Production Assistant | Nicholas Gill, Ted Chapin |
+| Production Assistant | Nicholas Gill, Ted Chapin, Theodore S Chapin |
 | Production Stage Manager | Charles Gray, John Actman |
 | Production Supervisor | Michael Thoma |
 | Scenery and Costume Supervisor | Fred Voelpel |

@@ -575,6 +575,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Margo Channing"
+      performer: "Gretchen Wyler"
+      person_id: "42091"
+      covers: null
+      start: null
+      end: null
+    - character: "Eve Harrington"
+      performer: "Patti Davis"
+      person_id: "87344"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen Richards"
+      performer: "Peggy Hagan"
+      person_id: "pbp-peggyhagan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -622,6 +640,26 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Mel Marvin"
+      person_id: "78018"
     - department: "writing"
       role: "bookwriter"
       name: "Adolph Green"
@@ -632,6 +670,18 @@ people:
       person_id: "76157"
     - department: "writing"
       role: "Based on the film \"All About Eve\" and the original story"
+      name: "Mary Orr"
+      person_id: "76157"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "writing"
+      role: "Based on the film 'All About Eve' and the original story by"
       name: "Mary Orr"
       person_id: "76157"
     - department: "direction"
@@ -680,6 +730,22 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
       name: "Joe Tubens"
       person_id: "56528"
   producers:
@@ -795,6 +861,30 @@ people:
     - role: "Company Manager"
       name: "Milton Pollack"
       person_id: "80119"
+    - role: "Company Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Music Preparation"
+      name: "Thomas P Brown"
+      person_id: "104686"
+    - role: "Production Associate"
+      name: "Phyllis Dukore"
+      person_id: "90036"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Randolph"
+      name: "Tom Scott"
+      person_id: "105604"
+    - role: "Assistant to Miss Musser"
+      name: "Ken Billington"
+      person_id: "63139"
+    - role: "Assistant to Mr. Aghayan"
+      name: "Harry Curtis"
+      person_id: "43876"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1291,9 +1381,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bonnie | Patti D'Beck | Understudy/Swing |
 | Buzz Richards | Ray Becker | Understudy/Swing |
 | Duane Fox | Gene Foote | Understudy/Swing |
+| Eve Harrington | Patti Davis | Understudy/Swing |
 | Eve Harrington | Sheilah Rae | Understudy/Swing |
 | Howard Benedict | John Anania | Understudy/Swing |
 | Karen Richards | Laurie Franks | Understudy/Swing |
+| Karen Richards | Peggy Hagan | Understudy/Swing |
+| Margo Channing | Gretchen Wyler | Understudy/Swing |
 | Peter; Tony Announcer | Lanier Davis | Understudy/Swing |
 
 ## Cast Replacements
@@ -1326,10 +1419,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Skip Redwine |
+| Composer | Charles Strouse |
 | Incidental Music Arrangements | Mel Marvin |
+| Incidental music arranged by | Mel Marvin |
+| Lyricist | Lee Adams |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | Donald Pippin |
+| Orchestrator | Philip J Lang |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | assistant conductor | Skip Redwine |
 | composer | Charles Strouse |
 | dance/incidental music | Mel Marvin |
@@ -1352,9 +1450,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Aghayan |
+| Costume Designer | Ray Aghayan |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Ray Aghayan |
 | hair designer | Joe Tubens |
 | lighting designer | Tharon Musser |
@@ -1371,14 +1473,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Howard Kahl, John Herbert, Lanier Davis |
-| Company Manager | Milton Pollack, Sam Handelsman |
+| Assistant to Miss Musser | Ken Billington |
+| Assistant to Mr. Aghayan | Harry Curtis |
+| Assistant to Mr. Randolph | Tom Scott |
+| Company Manager | Milton Pollack, SM Handelsman, Sam Handelsman |
 | Dance Captain | Bonnie Walker, Ed Nolfi |
 | General Manager | Philip Adler |
-| Music Preparation | Thomas Brown |
+| Music Preparation | Thomas Brown, Thomas P Brown |
 | Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Midori Lederer, Susan L Schulman, Virginia Holden |
-| Production Stage Manager | Donald Christy, Robert L Borod, Terence J. Little |
+| Production Associate | Phyllis Dukore |
+| Production Stage Manager | Donald Christy, Robert L Borod, Terence J. Little, Terence Little |
 | Stage Manager | Donald Christy, Lanier Davis |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Howard Kahl |
@@ -1469,5 +1575,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Applause (musical)](https://en.wikipedia.org/wiki/Applause_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/applause-palace-theatre-vault-0000009177): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/applause-3519): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

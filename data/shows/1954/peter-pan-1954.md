@@ -464,6 +464,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter Pan"
+      performer: "Billie Worth"
+      person_id: "11441"
+      covers: null
+      start: null
+      end: null
     - character: "Liza"
       performer: "Suzanne Luckey"
       person_id: "102359"
@@ -696,6 +702,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant to Motley"
+      name: "Riley Thorne"
+      person_id: "ibdbp-rileythorne"
+    - role: "Assistant to Motley"
+      name: "Terrie Youngerman"
+      person_id: "103511"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -949,6 +961,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lost Boy | John Smith | Understudy/Swing |
 | Mr. Smee | Robert Piper | Understudy/Swing |
 | Mrs. Darling | Ann Connolly | Understudy/Swing |
+| Peter Pan | Billie Worth | Understudy/Swing |
 | Pirate | Robert Tucker | Understudy/Swing |
 | Tinkerbell | John Morris | Understudy/Swing |
 | Understudy/Swing | Ronnie Lee | Understudy/Swing |
@@ -1035,6 +1048,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Frank Roberts |
+| Assistant to Motley | Riley Thorne, Terrie Youngerman |
 | General Manager | Herman Bernstein |
 | Music Contractor | Sol Gusikoff |
 | Press Representative | Michel Mok |

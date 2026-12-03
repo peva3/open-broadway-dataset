@@ -737,6 +737,12 @@ people:
     - role: "Stage Manager"
       name: "Terence Little"
       person_id: "103420"
+    - role: "Assistant to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - role: "Assistant to Miss Sharaff"
+      name: "Florence Klotz"
+      person_id: "34110"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1037,6 +1043,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Mooney, Kenneth Utt |
+| Assistant to Miss Sharaff | Florence Klotz |
+| Assistant to Mr. Mielziner | John Harvey |
 | Casting | Judith Abbott |
 | Company Manager | Joseph Harris |
 | General Manager | Charles Harris |

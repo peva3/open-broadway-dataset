@@ -307,6 +307,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Tietjens"
+      person_id: "ibdbp-paultietjens"
     - department: "writing"
       role: "playwright"
       name: "James M Barrie"
@@ -525,7 +529,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | Paul Tietjens |
 
 ## Direction and Choreography
 

@@ -273,7 +273,7 @@ people:
       name: "Stephen Sondheim"
       person_id: "101404"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
     - department: "writing"
@@ -479,8 +479,8 @@ No guest appearances recorded.
 | Composer | Stephen Sondheim |
 | Lyricist | Stephen Sondheim |
 | Music Orchestrator | Michael Starobin |
-| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Michael Starobin |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Michael Starobin |

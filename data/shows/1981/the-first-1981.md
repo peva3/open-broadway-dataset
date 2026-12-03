@@ -492,7 +492,7 @@ people:
       name: "Martin Charnin"
       person_id: "75230"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Luther Henderson"
       person_id: "70250"
     - department: "music"
@@ -675,21 +675,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "James G Mennen"
       person_id: "51535"
     - role: "Assistant Stage Manager"
       name: "Sarah Whitham"
       person_id: "98824"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
   orchestra:
     - instrument: "cello"
       performer: "Anne Callahan"
@@ -1067,9 +1058,9 @@ No guest appearances recorded.
 | Conductor | Joyce Brown |
 | Lyricist | Martin Charnin |
 | Music Orchestrations | Luther Henderson |
-| Music orchestrated by | Luther Henderson |
 | Musical Conductor | Mark Hummel |
 | Musical Supervisor | Luther Henderson |
+| Orchestrator | Luther Henderson |
 | Vocal Arrangements | Joyce Brown |
 | Vocal arrangements by | Joyce Brown |
 | assistant conductor | Mark Hummel |
@@ -1119,11 +1110,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | David Blackwell, Sarah Whitham, Sarah Whitman |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | James G Mennen, James Mennen |
 | Dance Captain | Steven Boockvor |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
 | Music Contractor | Martin Grupp, Ted Sommer |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |

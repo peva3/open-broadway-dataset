@@ -1089,6 +1089,12 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Eric Chan"
+      person_id: "31127"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Karl Christian"
       person_id: "61885"
       covers: null
@@ -1131,8 +1137,20 @@ people:
       start: null
       end: null
     - character: "Understudy/Swing"
+      performer: "Zoie Lam"
+      person_id: "112625"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
       performer: "Frank Maio"
       person_id: "35714"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kevin Neil McCready"
+      person_id: "63685"
       covers: null
       start: null
       end: null
@@ -1160,9 +1178,33 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Corey Smith"
+      person_id: "ibdbp-coreysmith"
+      covers: null
+      start: null
+      end: null
     - character: "John"
       performer: "Donnell Aarone"
       person_id: "pbp-donnellaarone"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Denis Akiyama"
+      person_id: "ibdbp-denisakiyama"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Yancey Arias"
+      person_id: "112223"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Reed Armstrong"
+      person_id: "ibdbp-reedarmstrong"
       covers: null
       start: null
       end: null
@@ -1220,7 +1262,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Ellen"
+    - character: "Ellen, Gigi"
       performer: "Margaret Gates"
       person_id: "pbp-margaretgates"
       covers: null
@@ -1268,6 +1310,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John"
+      performer: "Michael McElroy"
+      person_id: "78963"
+      covers: null
+      start: null
+      end: null
     - character: "Ellen"
       performer: "Heidi Meyer"
       person_id: "ibdbp-heidimeyer"
@@ -1277,6 +1325,12 @@ people:
     - character: "Kim"
       performer: "Michelle Nigalan"
       person_id: "79440"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Grant Norman"
+      person_id: "pbp-grantnorman"
       covers: null
       start: null
       end: null
@@ -1355,6 +1409,12 @@ people:
     - character: "Chris"
       performer: "Stephen Tewksbury"
       person_id: "pbp-stephentewksbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Anne Torsiglieri"
+      person_id: "5934"
       covers: null
       start: null
       end: null
@@ -1450,6 +1510,10 @@ people:
       name: "Robert Billig"
       person_id: "93771"
     - department: "music"
+      role: "Composer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "music"
       role: "Lyricist"
       name: "Alain Boublil"
       person_id: "1729"
@@ -1473,6 +1537,14 @@ people:
       role: "Book Writer"
       name: "Alain Boublil"
       person_id: "1729"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Claude Michel Schönberg"
+      person_id: "18817"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -1522,7 +1594,7 @@ people:
       name: "Fred Hanson"
       person_id: "36433"
     - department: "direction"
-      role: "Associate Choreographer"
+      role: "Associate Choreographed by"
       name: "Jodi Moccia"
       person_id: "56192"
     - department: "direction"
@@ -1661,6 +1733,26 @@ people:
       role: "Sound Designer"
       name: "Andrew Bruce"
       person_id: "4658"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Peter David Gould"
+      person_id: "pbp-peterdavidgould"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Benedict Hilliard"
+      person_id: "9359"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "John Glaser"
+      person_id: "57560"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Mark Menard"
+      person_id: "74729"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -1801,9 +1893,9 @@ people:
     - role: "Assistant to General Manager"
       name: "Bill Klemm"
       person_id: "11179"
-    - role: "Casting"
-      name: "Johnson Liff  Zerman"
-      person_id: "58989"
+    - role: "Assistant to Richard Maltby"
+      name: "David Stern"
+      person_id: "ibdbp-davidstern"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
@@ -5504,25 +5596,29 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chris | Jay Douglas | Understudy/Swing |
 | Chris | Sean McDermott | Understudy/Swing |
 | Chris | Cliffton Hall | Understudy/Swing |
+| Chris | Reed Armstrong | Understudy/Swing |
 | Chris | Brad Sharp | Understudy/Swing |
 | Chris | Erik Bates | Understudy/Swing |
 | Chris | Frank Baiocchi | Understudy/Swing |
+| Chris | Grant Norman | Understudy/Swing |
 | Chris | Robert Bartley | Understudy/Swing |
 | Chris | Stephen Tewksbury | Understudy/Swing |
 | Ellen | Jade Kaiwalani Stice | Understudy/Swing |
 | Ellen | Jane Bodle | Understudy/Swing |
+| Ellen | Anne Torsiglieri | Understudy/Swing |
 | Ellen | Heidi Meyer | Understudy/Swing |
 | Ellen | Ai Goeku | Understudy/Swing |
 | Ellen | Andrea Rivette | Understudy/Swing |
 | Ellen | Charlene Carabeo | Understudy/Swing |
 | Ellen | Lucy Vance | Understudy/Swing |
-| Ellen | Margaret Gates | Understudy/Swing |
 | Ellen | Sekiya Billman | Understudy/Swing |
 | Ellen | Stephanie Douglas | Understudy/Swing |
+| Ellen, Gigi | Margaret Gates | Understudy/Swing |
 | John | Frank Wright II | Understudy/Swing |
 | John | Alton F White | Understudy/Swing |
 | John | Alton Fitzgerald White | Understudy/Swing |
 | John | Leonard Joseph | Understudy/Swing |
+| John | Michael McElroy | Understudy/Swing |
 | John | Raymond Patterson | Understudy/Swing |
 | John | C.C. Brown | Understudy/Swing |
 | John | Curtiss I' Cook | Understudy/Swing |
@@ -5546,6 +5642,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Engineer | Norman Wendall Kauahi | Understudy/Swing |
 | The Engineer | Paul Matsumoto | Understudy/Swing |
 | The Engineer | Ray Santos | Understudy/Swing |
+| The Engineer | Denis Akiyama | Understudy/Swing |
+| Thuy | Yancey Arias | Understudy/Swing |
 | Thuy | Zar Acayan | Understudy/Swing |
 | Thuy | Devanand N Janki | Understudy/Swing |
 | Thuy | Jim Harrison | Understudy/Swing |
@@ -5554,14 +5652,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Thuy | Thomas C. Kouo | Understudy/Swing |
 | Understudy/Swing | Tina Horii | Understudy/Swing |
 | Understudy/Swing | Tony Capone | Understudy/Swing |
+| Understudy/Swing | Zoie Lam | Understudy/Swing |
+| Understudy/Swing | Eric Chan | Understudy/Swing |
 | Understudy/Swing | Frank Maio | Understudy/Swing |
 | Understudy/Swing | Howard Kaye | Understudy/Swing |
 | Understudy/Swing | Jeff Siebert | Understudy/Swing |
 | Understudy/Swing | Karl Christian | Understudy/Swing |
+| Understudy/Swing | Kevin Neil McCready | Understudy/Swing |
 | Understudy/Swing | Paul Dobie | Understudy/Swing |
 | Understudy/Swing | Sala Iwamatsu | Understudy/Swing |
 | Understudy/Swing | Shawn Ku | Understudy/Swing |
 | Understudy/Swing | Charles Munn | Understudy/Swing |
+| Understudy/Swing | Corey Smith | Understudy/Swing |
 | Understudy/Swing | Frankie Braxton | Understudy/Swing |
 | Understudy/Swing | Robert Orosco | Understudy/Swing |
 | Understudy/Swing | Blake Riley | Understudy/Swing |
@@ -5674,6 +5776,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Braden Toan, Charles duChateau, Deborah Hurwitz, Matthew Sklar |
 | Associate Conductor | Braden Toan, Jay Alger, Joshua Rosenblum |
+| Composer | Claude Michel Schönberg |
 | Conductor | Edward G Robinson, Jay Alger, Robert Billig |
 | Lyricist | Alain Boublil, Richard Maltby Jr. |
 | Musical Director | Edward G Robinson |
@@ -5690,7 +5793,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Jodi Moccia, Maggie Goodwin |
+| Associate Choreographed by | Jodi Moccia |
+| Associate Choreographer | Maggie Goodwin |
 | Associate Choreographer (U.K.) | Maggie Goodwin |
 | Associate Choreographer (U.S.) | Jodi Moccia |
 | Associate Director | Fred Hanson, Mitchell Lemsky, Peter Lawrence |
@@ -5711,9 +5815,13 @@ No guest appearances recorded.
 | Assistant to the Lighting Designer | Gregory Cohen, Jeffrey Whitsett |
 | Assistant to the Scenic Designer | Dana Kenn, Keith Gonzales, Raymond Huessy, Stephen McCabe |
 | Associate Costume Design | John Glaser |
+| Associate Costume Design by | John Glaser |
 | Associate Lighting Design | Ted Mather |
+| Associate Lighting Design by | Ted Mather |
 | Associate Scenic Design | Benedict Hilliard, Peter David Gould |
+| Associate Scenic Design by | Benedict Hilliard, Peter David Gould |
 | Associate Sound Design | Mark Menard |
+| Associate Sound Design by | Mark Menard |
 | Costume Design | Andreane Neofitou, Suzy Benzinger |
 | Costume Designer | Andreane Neofitou, Suzy Benzinger |
 | Lighting Design | David Hersey |
@@ -5749,9 +5857,10 @@ No guest appearances recorded.
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Dave Ehle |
 | Assistant to General Manager | Bill Klemm |
+| Assistant to Richard Maltby | David Stern |
 | Associate Company Manager | Thomas Schlenk |
 | Associate General Manager | Allan Williams |
-| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Casting | Johnson Liff Associates |
 | Company Manager | Martin Cohen, Susan Bell |
 | Dance Captain | Howard Kaye, Jeff Siebert |
 | General Manager | Alan Wasser |

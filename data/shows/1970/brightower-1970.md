@@ -235,9 +235,6 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
-    - role: "General Press Representative"
-      name: "Bill Doll & Company, Inc."
-      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,7 +403,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | General Manager | Richard Seader |
-| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Lederer |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Andy M Rasbury |

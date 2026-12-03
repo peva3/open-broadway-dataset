@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Toto"
+      performer: "Pfc. Donald Hanmer"
+      person_id: "ibdbp-pfcdonaldhanmer"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -113,6 +120,10 @@ people:
       role: "Staging"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +142,18 @@ people:
       person_id: "pbp-valentina"
     - department: "design"
       role: "Costume Design"
+      name: "Castillo"
+      person_id: "ibdbp-castillo"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+    - department: "design"
+      role: "Costume Designer"
       name: "Castillo"
       person_id: "ibdbp-castillo"
   producers:
@@ -234,6 +257,7 @@ No pre-Broadway engagement recorded.
 | Pierre Renault | Jean Pierre Aumont |
 | Rondet | Richard Hepburn |
 | Toto | Don Hanmer |
+| Toto | Pfc. Donald Hanmer |
 | Victor Benoit-Benoit | Lawrence Fletcher |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -258,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
@@ -266,7 +291,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Castillo, Valentina |
+| Costume Designer | Castillo, Valentina |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Stewart Chaney |
 
@@ -324,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-name-is-aquilon-2110): opening-night credits, orchestra and understudies.

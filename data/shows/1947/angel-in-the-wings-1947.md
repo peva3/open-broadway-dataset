@@ -227,6 +227,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "'Holler Blue Murder' Singer"
+      performer: "Eileen Barton"
+      person_id: "28721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'Breezy' Singer"
+      performer: "Patricia Jones"
+      person_id: "87018"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -419,6 +433,15 @@ people:
     - role: "General Manager"
       name: "William Herz Jr."
       person_id: "110849"
+    - role: "Assistant Stage Manager"
+      name: "Alan Green"
+      person_id: "1828"
+    - role: "Orchestra Personnel Manager"
+      name: "Murray Shusterman"
+      person_id: "83063"
+    - role: "Company Press Representative"
+      name: "Dick Williams"
+      person_id: "23544"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -644,6 +667,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Breezy' Singer | Patricia Jones |
+| 'Holler Blue Murder' Singer | Eileen Barton |
 | Charlie | Johnny Barnes |
 | Charlie; Dancer; The Kid; Waiter | Johnny Barnes |
 | Dancer | Peter Hamilton |
@@ -734,10 +759,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Ralph Douglas |
+| Assistant Stage Manager | Alan Green, Ralph Douglas |
 | Company Manager | Warren P. Munsell, Jr. |
+| Company Press Representative | Dick Williams |
 | General Manager | William Herz, William Herz Jr. |
 | General Press Representative | Bill Doll |
+| Orchestra Personnel Manager | Murray Shusterman |
 | Press Representative | Dick Williams, Michael O'Shea |
 | Stage Manager | Herman Glazer |
 | assistant stage manager | Ralph Douglas |

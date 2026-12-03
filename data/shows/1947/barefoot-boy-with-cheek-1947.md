@@ -534,6 +534,10 @@ people:
       role: "Orchestrator"
       name: "Philip Lang"
       person_id: "89765"
+    - department: "music"
+      role: "Assistant Vocal arrangements by"
+      name: "Bus Davis"
+      person_id: "13590"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Max Shulman"
@@ -842,6 +846,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Vocal Arrangements | Buster Davis |
+| Assistant Vocal arrangements by | Bus Davis |
 | Composer | Sidney Lippman |
 | Lyricist | Sylvia Dee |
 | Musical Director | Milton Rosenstock |

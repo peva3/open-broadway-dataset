@@ -222,6 +222,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Speech Coach"
+      name: "Timothy Monich"
+      person_id: "105085"
     - role: "Press Assistant"
       name: "Scott Mauro"
       person_id: "99021"
@@ -455,7 +458,7 @@ No music credits recorded.
 | Press Assistant | Scott H. Mauro, Scott Mauro |
 | Press Representative | Patricia Krawitz |
 | Production Stage Manager | Marnel Sumner |
-| Speech Coach | Tim Monich |
+| Speech Coach | Tim Monich, Timothy Monich |
 | Stage Manager | Ian Thomson |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |

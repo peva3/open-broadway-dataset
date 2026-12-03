@@ -625,7 +625,7 @@ awards:
     result: "nominated"
     recipient: "Jesse Williams"
     recipient_type: "person"
-    person_id: "55139"
+    person_id: "55140"
     productions:
       - "Take Me Out"
     production_ids:

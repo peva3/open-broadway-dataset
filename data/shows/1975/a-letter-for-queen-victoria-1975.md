@@ -209,6 +209,10 @@ people:
       role: "Lighting Designer"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Carol Mullins"
+      person_id: "14786"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -437,6 +441,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Carol Mullins |
+| Assistant Lighting Design by | Carol Mullins |
 | Costume Design | Peter Harvey |
 | Costume Designer | Peter Harvey |
 | Lighting Design | Beverly Emmons |

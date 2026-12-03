@@ -836,6 +836,192 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Patty Simcox"
+      performer: "Melissa Bell"
+      person_id: "78088"
+      covers: null
+      start: null
+      end: null
+    - character: "Cha-Cha Di Gregorio"
+      performer: "Lorna Shane"
+      person_id: "68700"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Laurie Crochet"
+      person_id: "65178"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Loeffler"
+      person_id: "12896"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Erin Leigh Peck"
+      person_id: "31381"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeanna Schweppe"
+      person_id: "pbp-jeannaschweppe"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Timothy Edward Smith"
+      person_id: "105050"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lynch, Jan"
+      performer: "Farah Alvin"
+      person_id: "33473"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Latierri, Roger"
+      performer: "Brad Aspel"
+      person_id: "12557"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchy, Miss Lynch"
+      performer: "Carrie Ellen Austin"
+      person_id: "15101"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchy"
+      performer: "Jennifer Cody"
+      person_id: "54509"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Kenickie, Sonny Latierri"
+      performer: "Gregory Cunneen"
+      person_id: "pbp-gregorycunneen"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Vince Fontaine, Kenickie"
+      performer: "Vincent D'Elia"
+      person_id: "pbp-vincentdelia"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Florczyk, Doody"
+      performer: "Jeff Edgerton"
+      person_id: "54168"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Zuko, Kenickie, Teen Angel"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine"
+      performer: "Steve Geyer"
+      person_id: "pbp-stevegeyer"
+      covers: null
+      start: null
+      end: null
+    - character: "Frenchy, Patty Simcox, Cha-Cha Di Gregorio"
+      performer: "Lesley Jennings"
+      person_id: "pbp-lesleyjennings"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenickie, Danny Zuko"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty, Patty Simcox, Sandy Dumbrowski"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Roger"
+      performer: "Mark Lanyon"
+      person_id: "pbp-marklanyon"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine"
+      performer: "Scott Mohon"
+      person_id: "pbp-scottmohon"
+      covers: null
+      start: null
+      end: null
+    - character: "Doody, Teen Angel"
+      performer: "Bruce Moore"
+      person_id: "13222"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo"
+      performer: "Megan Mullally"
+      person_id: "77967"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy Dumbrowski, Patty Simcox"
+      performer: "Connie Ogden"
+      person_id: "pbp-connieogden"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine"
+      performer: "Jason Opsahl"
+      person_id: "53167"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lynch"
+      performer: "Mary Ruvolo"
+      person_id: "pbp-maryruvolo"
+      covers: null
+      start: null
+      end: null
+    - character: "Vince Fontaine, Doody, Roger"
+      performer: "Dale Sandish"
+      person_id: "pbp-dalesandish"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty, Patty Simcox"
+      performer: "Spring"
+      person_id: "ibdbp-spring"
+      covers: null
+      start: null
+      end: null
+    - character: "Patty Simcox"
+      performer: "Wendy Springer"
+      person_id: "pbp-wendyspringer"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Rizzo, Marty, Jan"
+      performer: "Joanna Young"
+      person_id: "pbp-joannayoung"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -875,10 +1061,46 @@ people:
       role: "Vocal Arrangements"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Composer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "music"
+      role: "Composer"
+      name: "Warren Casey"
+      person_id: "109481"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "music"
+      role: "Lyricist"
+      name: "Warren Casey"
+      person_id: "109481"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Conductor"
+      name: "Steve Marzullo"
+      person_id: "101550"
     - department: "writing"
       role: "additional material (additional songs - 2007 broadway revival)"
       name: "Scott J Simon"
       person_id: "98997"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jim Jacobs"
+      person_id: "55499"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Warren Casey"
+      person_id: "109481"
     - department: "direction"
       role: "director/choreographer"
       name: "Jeff Calhoun"
@@ -905,6 +1127,14 @@ people:
       person_id: "54992"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Patti D'Beck"
+      person_id: "87343"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Choreographic Assistant"
       name: "Patti D'Beck"
       person_id: "87343"
     - department: "design"
@@ -945,6 +1175,26 @@ people:
       person_id: "104668"
     - department: "design"
       role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair Designer"
       name: "Patrik D Moreton"
       person_id: "87283"
   producers:
@@ -1105,6 +1355,24 @@ people:
     - role: "Company Manager"
       name: "Diana L Fairbanks"
       person_id: "23290"
+    - role: "Associate Company Manager"
+      name: "Jonathan Broder"
+      person_id: "ibdbp-jonathanbroder"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Stage Manager"
+      name: "Tom Bartlett"
+      person_id: "105289"
+    - role: "Synthesizer Programmer"
+      name: "Ted Baker"
+      person_id: "103173"
+    - role: "Casting"
+      name: "Amy Schecter C.S.A"
+      person_id: "ibdbp-amyschectercsa"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "guitar"
       performer: "Alan Cohen"
@@ -1177,6 +1445,10 @@ people:
     - instrument: "Trumpet"
       performer: "Don Downs"
       person_id: "23949"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Timothy Ries"
+      person_id: "ibdbp-timothyries"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2513,20 +2785,51 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Betty Rizzo | Megan Mullally | Understudy/Swing |
 | Betty Rizzo | Sandra Purpuro | Understudy/Swing |
+| Betty Rizzo, Marty, Jan | Joanna Young | Understudy/Swing |
+| Cha-Cha Di Gregorio | Lorna Shane | Understudy/Swing |
 | Cha-Cha Di Gregorio | Lorna Ventura | Understudy/Swing |
+| Danny Zuko, Kenickie, Sonny Latierri | Gregory Cunneen | Understudy/Swing |
+| Danny Zuko, Kenickie, Teen Angel | Hunter Foster | Understudy/Swing |
+| Danny Zuko, Vince Fontaine, Kenickie | Vincent D'Elia | Understudy/Swing |
 | Danny Zuko; Kenickie; Vince Fontaine | H. Hylan Scott, II | Understudy/Swing |
+| Doody, Teen Angel | Bruce Moore | Understudy/Swing |
 | Doody; Teen Angel | Clay Adkins | Understudy/Swing |
 | Eugene Florczyk | Ned Hannah | Understudy/Swing |
+| Eugene Florczyk, Doody | Jeff Edgerton | Understudy/Swing |
 | Frenchy | Janice Lorraine Holt | Understudy/Swing |
+| Frenchy | Jennifer Cody | Understudy/Swing |
+| Frenchy, Miss Lynch | Carrie Ellen Austin | Understudy/Swing |
+| Frenchy, Patty Simcox, Cha-Cha Di Gregorio | Lesley Jennings | Understudy/Swing |
 | Jan | Katy Grenfell | Understudy/Swing |
+| Kenickie, Danny Zuko | David Josefsberg | Understudy/Swing |
 | Marty | Allison Metcalf | Understudy/Swing |
+| Marty, Patty Simcox | Spring | Understudy/Swing |
+| Marty, Patty Simcox, Sandy Dumbrowski | Michelle Kittrell | Understudy/Swing |
+| Miss Lynch | Mary Ruvolo | Understudy/Swing |
+| Miss Lynch, Jan | Farah Alvin | Understudy/Swing |
+| Patty Simcox | Melissa Bell | Understudy/Swing |
 | Patty Simcox | Melissa Bell Chait | Understudy/Swing |
+| Patty Simcox | Wendy Springer | Understudy/Swing |
 | Roger | Patrick Boyd | Understudy/Swing |
+| Roger | Paul Castree | Understudy/Swing |
+| Roger | Mark Lanyon | Understudy/Swing |
 | Sandy Dumbrowski | Michelle Blakely | Understudy/Swing |
+| Sandy Dumbrowski, Patty Simcox | Connie Ogden | Understudy/Swing |
 | Sonny Latierri | Denis Jones | Understudy/Swing |
+| Sonny Latierri, Roger | Brad Aspel | Understudy/Swing |
 | Swing | Brian Paul Mendoza | Understudy/Swing |
 | Swing; Miss Lynch | Patti D'Beck | Understudy/Swing |
+| Understudy/Swing | Timothy Edward Smith | Understudy/Swing |
+| Understudy/Swing | Brian Loeffler | Understudy/Swing |
+| Understudy/Swing | Erin Leigh Peck | Understudy/Swing |
+| Understudy/Swing | Laurie Crochet | Understudy/Swing |
+| Understudy/Swing | Jeanna Schweppe | Understudy/Swing |
+| Vince Fontaine | Jason Opsahl | Understudy/Swing |
+| Vince Fontaine | Scott Mohon | Understudy/Swing |
+| Vince Fontaine | Steve Geyer | Understudy/Swing |
+| Vince Fontaine, Doody, Roger | Dale Sandish | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2577,10 +2880,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Steve Marzullo |
-| Conductor | John McDaniel, Vincent Fanuele |
+| Composer | Jim Jacobs, Warren Casey |
+| Conductor | John McDaniel, Steve Marzullo, Vincent Fanuele |
+| Lyricist | Jim Jacobs, Warren Casey |
 | Music Orchestrator | Steve Margoshes |
 | Musical Director | John McDaniel, Vincent Fanuele |
+| Orchestrator | Steve Margoshes |
 | Vocal Arrangements | John McDaniel |
+| Vocal arrangements by | John McDaniel |
 | composer | Jim Jacobs |
 | orchestrator | Steve Margoshes |
 
@@ -2589,8 +2896,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Patti D'Beck |
+| Associate Choreographed by | Jerry Mitchell |
 | Associate Choreographer | Jerry Mitchell |
 | Choreographer | Jeff Calhoun |
+| Choreographic Assistant | Patti D'Beck |
 | Director | Jeff Calhoun |
 | assistant choreographer | Patti D'Beck |
 | associate choreographer | Jerry Mitchell |
@@ -2601,10 +2910,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Willa Kim |
 | hair designer | Patrik D Moreton |
 | lighting designer | Howell Binkley |
@@ -2626,10 +2940,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Matthew Aaron Stern, Scott Mohon, Terrence J Witter |
+| Associate Company Manager | Jonathan Broder |
 | Associate General Manager | Susan Sampliner |
-| Casting | Amy Schecter, Stuart Howard |
+| Casting | Amy Schecter, Amy Schecter C.S.A, Stuart Howard |
 | Company Manager | Diana L Fairbanks, Scott A Moore |
 | Dance Captain | Brian Loeffler, Patti D'Beck |
 | General Manager | Charlotte W Wilcox |
@@ -2640,8 +2955,9 @@ No guest appearances recorded.
 | Press Representative | Pete Sanders |
 | Production Stage Manager | Craig Jacobs, Paul J Smith |
 | Production Supervisor | Scott Faris, Tommy Tune |
-| Stage Manager | Clifford Schwartz, Dale Kaufman, David Hyslop, Peter Wolf, Rick Steiger, Thomas A Bartlett, Valerie Lau Kee |
-| Technical Supervisor | Arthur P Siccardi |
+| Stage Manager | Clifford Schwartz, Dale Kaufman, David Hyslop, Peter Wolf, Rick Steiger, Thomas A Bartlett, Tom Bartlett, Valerie Lau Kee |
+| Synthesizer Programmer | Ted Baker |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Terrence J Witter |
 | associate general manager | Susan Sampliner |
@@ -2668,7 +2984,7 @@ No guest appearances recorded.
 | Keyboard | Steve Marzullo |
 | Keyboard 2 | Steven Freeman |
 | Percussion | Beth Ravin |
-| Saxophone | Tim Ries |
+| Saxophone | Tim Ries, Timothy Ries |
 | Trombone | Charles Gordon |
 | Trumpet | Don Downs |
 | bass | Vince Fay |
@@ -2744,6 +3060,7 @@ Because of changes to the musical that have been made since the 1978 film adapta
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grease-eugene-oneill-theatre-vault-0000004699): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/grease-4610): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

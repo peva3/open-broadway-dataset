@@ -327,8 +327,8 @@ people:
       start: null
       end: null
     - character: "Mary Sunshine"
-      performer: "Peter Marinos"
-      person_id: "89315"
+      performer: "P.J. Marinos"
+      person_id: "ibdbp-pjmarinos"
       covers: null
       start: null
       end: null
@@ -382,13 +382,9 @@ people:
       name: "Fred Ebb"
       person_id: "36386"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Art Wagner"
-      person_id: "6798"
     - department: "writing"
       role: "bookwriter"
       name: "Bob Fosse"
@@ -430,9 +426,9 @@ people:
       name: "Tony Stevens"
       person_id: "105971"
     - department: "direction"
-      role: "Assistant to the Director"
-      name: "Kathryn Doby"
-      person_id: "62608"
+      role: "Assistant Choreographed by"
+      name: "Tony Stevens"
+      person_id: "105971"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -502,9 +498,9 @@ people:
       name: "Romaine Green"
       person_id: "95573"
     - department: "design"
-      role: "Assistant Scenic Design"
-      name: "John Kasarda"
-      person_id: "57861"
+      role: "Miss Rivera's Hairstyles by"
+      name: "Rocco Morabito"
+      person_id: "ibdbp-roccomorabito"
   producers:
     - role: "producer (in association with)"
       name: "Martin Richards"
@@ -560,7 +556,7 @@ people:
       person_id: "76532"
     - role: "Music Preparation"
       name: "Al Miller"
-      person_id: "pbp-almiller"
+      person_id: "ibdbp-almiller"
     - role: "Production Stage Manager"
       name: "Phil Friedman"
       person_id: "89573"
@@ -597,9 +593,48 @@ people:
     - role: "Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
-    - role: "Advertising"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Al Miller"
+      person_id: "ibdbp-almiller"
+    - role: "Assistant to Mr. Fosse"
+      name: "Kathryn Doby"
+      person_id: "62608"
+    - role: "Assistant to Messrs. Fryer and Cresson"
+      name: "Paul Nesbitt"
+      person_id: "pbp-paulnesbitt"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Assistant"
+      name: "Harold Lubin"
+      person_id: "43354"
+    - role: "Advertising Representative"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising Representative"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Assistant to Mr. Walton"
+      name: "John Kasarda"
+      person_id: "57861"
+    - role: "Assistant to Ms. Zipprodt"
+      name: "Ben Benson"
+      person_id: "9138"
+    - role: "Assistant to Mr. Fisher"
+      name: "Maxine Flouros"
+      person_id: "ibdbp-maxineflouros"
+    - role: "Assistant to Mr. Jacob"
+      name: "O.B. Lewis"
+      person_id: "ibdbp-oblewis"
+    - role: "Assistant to Ms. Greene"
+      name: "Werner Sherer"
+      person_id: "109731"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -981,7 +1016,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Amos Hart | Richard Korthaze | Understudy/Swing |
 | Billy Flynn | Steve Elmore | Understudy/Swing |
-| Mary Sunshine | Peter Marinos | Understudy/Swing |
+| Mary Sunshine | P.J. Marinos | Understudy/Swing |
 | Mary Sunshine; Matron | Marsha Bagwell | Understudy/Swing |
 | Roxie Hart | Candace Tovar | Understudy/Swing |
 | Roxie Hart | Lenora Nemetz | Understudy/Swing |
@@ -1012,12 +1047,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Art Wagner |
 | Composer | John Kander |
 | Lyricist | Fred Ebb |
 | Music Orchestrations | Ralph Burns |
-| Music orchestrated by | Ralph Burns |
 | Musical Director | Stanley Lebowsky |
+| Orchestrator | Ralph Burns |
 | assistant conductor | Art Wagner |
 | composer | John Kander |
 | dance music arranger | Peter Howard |
@@ -1029,8 +1063,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Tony Stevens |
 | Assistant Choreographer | Tony Stevens |
-| Assistant to the Director | Kathryn Doby |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
 | assistant choreographer | Tony Stevens |
@@ -1041,7 +1075,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | John Kasarda |
 | Assistant Scenic Designer | John Kasarda |
 | Costume Design | Patricia Zipprodt |
 | Costume Designer | Patricia Zipprodt |
@@ -1049,6 +1082,7 @@ No guest appearances recorded.
 | Hair Designer | Romaine Green |
 | Lighting Design | Jules Fisher |
 | Lighting Designer | Jules Fisher |
+| Miss Rivera's Hairstyles by | Rocco Morabito |
 | Scenic Design | Tony Walton |
 | Scenic Designer | Tony Walton |
 | Sound Design | Abe Jacob |
@@ -1072,8 +1106,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Advertising | The Blaine Thompson Agency |
+| Advertising Representative | Matthew Serino, The Blaine Thompson Company |
 | Assistant Stage Manager | Nick Malekos |
+| Assistant to Messrs. Fryer and Cresson | Paul Nesbitt |
+| Assistant to Mr. Fisher | Maxine Flouros |
+| Assistant to Mr. Fosse | Kathryn Doby |
+| Assistant to Mr. Jacob | O.B. Lewis |
+| Assistant to Mr. Walton | John Kasarda |
+| Assistant to Ms. Greene | Werner Sherer |
+| Assistant to Ms. Zipprodt | Ben Benson |
 | Associate to General Managers | Nancy Simmons |
 | Casting Consultant | Michael Shurtleff |
 | Dance Captain | Graciela Daniele |
@@ -1081,6 +1123,9 @@ No guest appearances recorded.
 | General Press Representative | The Merlin Group, Ltd. |
 | Music Contractor | Mel Rodnon |
 | Music Preparation | Al Miller, Mathilde Pincus |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Press Assistant | Harold Lubin |
+| Press Representative | Cheryl Sue Dolby, Harriett Trachtenberg |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Craig Jacobs, Paul Phillips, Robert Corpora |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

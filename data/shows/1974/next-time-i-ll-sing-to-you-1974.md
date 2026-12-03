@@ -142,7 +142,7 @@ people:
       person_id: "pbp-citycenter"
     - role: "Producer"
       name: "City Center Acting Company"
-      person_id: "pbp-citycenteractingcompany"
+      person_id: "ibdbp-citycenteractingcompany"
     - role: "Producer"
       name: "Margot Harley"
       person_id: "72877"

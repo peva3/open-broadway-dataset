@@ -490,6 +490,18 @@ people:
       role: "Musical Director"
       name: "Herbert P Stothart"
       person_id: "46684"
+    - department: "music"
+      role: "Composer"
+      name: "Herbert P Stothart"
+      person_id: "46684"
+    - department: "music"
+      role: "Composer"
+      name: "Philip Charig"
+      person_id: "89687"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
     - department: "writing"
       role: "bookwriter"
       name: "George Middleton"
@@ -498,6 +510,18 @@ people:
       role: "Source Material (\"Polly with a Past\")"
       name: "David Belasco"
       person_id: "21533"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Middleton"
+      person_id: "39132"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Isabel Leighton"
+      person_id: "48915"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Jack Haskell"
@@ -514,6 +538,10 @@ people:
       role: "Musical Staging"
       name: "Jack Haskell"
       person_id: "50316"
+    - department: "direction"
+      role: "Director"
+      name: "John Harwood"
+      person_id: "57668"
     - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
@@ -528,6 +556,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Mark Mooring"
+      person_id: "74735"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mark Mooring"
       person_id: "74735"
   producers:
@@ -704,6 +740,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Herbert P Stothart, Philip Charig |
+| Lyricist | Irving Caesar |
 | Musical Director | Herbert P Stothart |
 | composer | Herbert P Stothart |
 | lyricist | Irving Caesar |
@@ -713,6 +751,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Harwood |
 | Musical Staging | Jack Haskell |
 | Staging | John Harwood |
 | choreographer (musical staging) | Jack Haskell |
@@ -723,7 +762,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mark Mooring |
+| Costume Designer | Mark Mooring |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Mark Mooring |
 | scenic designer | Joseph Urban |
 
@@ -784,3 +825,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/polly-10823): opening-night credits, orchestra and understudies.

@@ -357,7 +357,7 @@ people:
       name: "Marguerite Monnot"
       person_id: "72989"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Andre Popp"
       person_id: "4549"
     - department: "music"
@@ -376,10 +376,6 @@ people:
       role: "Vocal arrangements by"
       name: "Stanley Lebowsky"
       person_id: "100910"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Don Pippin"
-      person_id: "24069"
     - department: "writing"
       role: "bookwriter (original french version)"
       name: "Alexandre Breffort"
@@ -537,6 +533,9 @@ people:
     - role: "Stage Manager"
       name: "Harold Stone"
       person_id: "43444"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
     - role: "Advertising"
       name: "The Blaine Thompson Company"
       person_id: "ibdbp-theblainethompsoncompany"
@@ -803,13 +802,13 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Robert Ginzler |
 | Additional orchestrations by | Robert Ginzler |
-| Assistant Conductor | Don Pippin, Donald Pippin |
+| Assistant Conductor | Donald Pippin |
 | Composer | Marguerite Monnot |
 | Dance Music | John Kander |
 | Dance music by | John Kander |
-| Music orchestrated by | Andre Popp |
 | Musical Director | Stanley Lebowsky |
 | Orchestrations | Andre Popp |
+| Orchestrator | Andre Popp |
 | Vocal Arrangements | Bert Waller, Stanley Lebowsky |
 | Vocal arrangements by | Bert Waller, Stanley Lebowsky |
 | assistant conductor | Don Pippin |
@@ -868,7 +867,7 @@ No guest appearances recorded.
 | General Stage Manager | Ben Janney |
 | Music Contractor | Morris Stonzek |
 | Press Representative | Ben Washer, Frank Goodman |
-| Production Supervisor | Neil C Hartley |
+| Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | David Clive, Harold Stone |
 | advertising | Fred Golden |
 | assistant stage manager | John Ray |

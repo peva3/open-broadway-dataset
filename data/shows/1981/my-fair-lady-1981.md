@@ -737,19 +737,19 @@ people:
       name: "Cecil Beaton"
       person_id: "15567"
     - department: "design"
-      role: "Costume Designer"
-      name: "John David Ridge"
-      person_id: "57233"
-    - department: "design"
       role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Co-Costume Design by"
+      name: "John David Ridge"
+      person_id: "57233"
     - department: "design"
       role: "Sound Designer"
       name: "John McClure"
       person_id: "58098"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -771,9 +771,6 @@ people:
     - role: "Associate Producer"
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
-    - role: "Associate Producer"
-      name: "Dome  Cutler Herman"
-      person_id: "23860"
     - role: "Assistant to the Producer"
       name: "Ruthann M Barshop"
       person_id: "97502"
@@ -853,9 +850,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - role: "Press Representative"
       name: "Patricia McLean Krawitz"
       person_id: "87053"
+    - role: "Assistant to Mr. Smith"
+      name: "Rosaria Sinisi"
+      person_id: "96022"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1094,10 +1097,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Costume Design | John David Ridge |
+| Co-Costume Design by | John David Ridge |
 | Costume Design | Cecil Beaton |
-| Costume Designer | Cecil Beaton, John David Ridge |
+| Costume Designer | Cecil Beaton |
 | Hair and Wig Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Ken Billington |
 | Lighting Designer | Ken Billington |
 | Scenic Design | Oliver Smith |
@@ -1114,7 +1118,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Producer | Ruthann M Barshop |
-| Associate Producer | Dome  Cutler Herman, Dome Productions |
+| Associate Producer | Dome Productions |
 | Producer | Don Gregory, Mike Merrick |
 | assistant to the producer | Ruthann M Barshop |
 | associate producer | Dome  Cutler Herman |
@@ -1127,6 +1131,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Company Manager | Kathryn Frawley |
 | Assistant Stage Manager | Paul Schneeberger, Scott Harris |
+| Assistant to Mr. Smith | Rosaria Sinisi |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Martin Cohen |
 | Dance Captain | Scott Harris |
@@ -1134,7 +1139,7 @@ No guest appearances recorded.
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Stage Manager | Jack Welles, William Weaver |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Kathryn Frawley |
 | assistant stage manager | Paul Schneeberger |

@@ -332,12 +332,20 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director (staging)"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "direction"
       role: "Staging"
+      name: "Margaret Webster"
+      person_id: "72713"
+    - department: "direction"
+      role: "Director"
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
@@ -370,6 +378,26 @@ people:
       person_id: "2867"
     - department: "design"
       role: "Wig Design"
+      name: "David Lerch"
+      person_id: "21984"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Wig Designer"
       name: "David Lerch"
       person_id: "21984"
   producers:
@@ -419,6 +447,9 @@ people:
     - role: "Company Manager"
       name: "Richard Skinner"
       person_id: "93155"
+    - role: "Production Assistant"
+      name: "Roy Somlyo"
+      person_id: "96634"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -621,6 +652,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -629,9 +661,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | Lighting Design | Peter Wolf |
+| Lighting Designer | Peter Wolf |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | Wig Design | Alfred Barris, David Lerch |
+| Wig Designer | Alfred Barris, David Lerch |
 | costume designer | Emeline Roche |
 | lighting designer | Peter Wolf |
 | wig designer | David Lerch |
@@ -649,6 +685,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Jack Schlissel, Richard Skinner |
 | Press Representative | Lewis Harmon, Sol Jacobson |
+| Production Assistant | Roy Somlyo |
 | Stage Manager | Billy Matthews, Hugh Rennie, Ralph Edington |
 | company manager | Jack Schlissel |
 | press representative | Sol Jacobson |
@@ -710,4 +747,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Devil's Disciple (play)](https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-devils-disciple-1859): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

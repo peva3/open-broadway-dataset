@@ -227,7 +227,7 @@ people:
     - department: "design"
       role: "Associate Scenic Design"
       name: "Duke Durfee"
-      person_id: "pbp-dukedurfee"
+      person_id: "ibdbp-dukedurfee"
     - department: "design"
       role: "Associate Costume Design"
       name: "Bruce Harrow"
@@ -244,6 +244,14 @@ people:
       role: "Sound Designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Duke Durfee"
+      person_id: "ibdbp-dukedurfee"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Bruce Harrow"
+      person_id: "13181"
     - department: "design"
       role: "Hair Designer"
       name: "Steve Atha"
@@ -331,12 +339,6 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "Casting"
-      name: "Simon & Kumin Casting, Inc."
-      person_id: "ibdbp-simonkumincastinginc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -471,7 +473,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Bruce Harrow |
+| Associate Costume Design by | Bruce Harrow |
 | Associate Scenic Design | Duke Durfee |
+| Associate Scenic Design by | Duke Durfee |
 | Costume Design | Lawrence Miller |
 | Costume Designer | Lawrence Miller |
 | Hair Design | Steve Atha |
@@ -500,9 +504,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Associate General Manager | Charlotte W Wilcox |
-| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Robb Lady |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jacksina and Freedman |

@@ -274,6 +274,9 @@ people:
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "Assistant to Mr. Burlingame"
+      name: "Betty Williams"
+      person_id: "10862"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,6 +431,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hugh Alexander |
+| Assistant to Mr. Burlingame | Betty Williams |
 | Casting | Terry Fay |
 | Company Manager | Ralph Roseman |
 | General Press Representative | Harvey B Sabinson, Lee Solters |

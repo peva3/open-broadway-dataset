@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Susan Van Tuyl"
+      performer: "Hazel Dawn, Jr."
+      person_id: "ibdbp-hazeldawnjr"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Tosatti"
       performer: "Andy Aprea"
@@ -579,6 +586,7 @@ No pre-Broadway engagement recorded.
 | Rupert Chandler | Melton Moore |
 | Sir Frederick Putman | Rex Evans |
 | Susan Van Tuyl | Hazel Dawn |
+| Susan Van Tuyl | Hazel Dawn, Jr. |
 | Suzette Armstrong | Joan Shepard |
 | Thyra Winslow | Lou Maddox |
 | Tosatti | Tito Coral |

@@ -493,6 +493,10 @@ people:
       role: "Book Writer"
       name: "John Weidman"
       person_id: "58806"
+    - department: "writing"
+      role: "Additional material by"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "assistant to the director"
       name: "Annette Brafman Meyers"
@@ -674,10 +678,20 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Assistant to Miss Klotz"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - role: "Assistant to Miss Musser"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
   orchestra:
     - instrument: "Musician - Percussion"
       performer: "Genji Ito"
       person_id: "pbp-genjiito"
+      chair: null
+    - instrument: "Musician - Shamisen"
+      performer: "Fusako Yoshida"
+      person_id: "37243"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1219,6 +1233,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Carlos Gorbea |
+| Assistant to Miss Klotz | Domingo Rodriguez |
+| Assistant to Miss Musser | Marilyn Rennagel |
 | Casting | Joanna Merlin |
 | Company Manager | Leo K Cohen |
 | Dance Captain | Haruki Fujimoto |
@@ -1245,6 +1261,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musician - Percussion | Genji Ito |
+| Musician - Shamisen | Fusako Yoshida |
 
 ## Other Credits
 

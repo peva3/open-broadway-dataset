@@ -321,6 +321,10 @@ people:
       role: "Costume Designer"
       name: "James Cochran"
       person_id: "51340"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Byron Webb"
+      person_id: "ibdbp-byronwebb"
   producers:
     - role: "producer"
       name: "James R Ullman"
@@ -487,6 +491,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | James Cochran |
 | Costume Designer | James Cochran |
+| Lighting Designer | Byron Webb |
 | Scenic Design | Perry Watkins |
 | Scenic Designer | Perry Watkins |
 | costume designer | James Cochran |

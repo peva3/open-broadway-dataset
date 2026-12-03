@@ -78,6 +78,18 @@ people:
       role: "Musical Director"
       name: "Anthony Bowles"
       person_id: "6131"
+    - department: "music"
+      role: "Composer"
+      name: "John Addison"
+      person_id: "56740"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Cranko"
+      person_id: "57181"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Cranko"
+      person_id: "57181"
     - department: "direction"
       role: "director"
       name: "John Cranko"
@@ -96,6 +108,14 @@ people:
       person_id: "58351"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -136,6 +156,12 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Company Manager"
+      name: "Joseph C. Cohne"
+      person_id: "ibdbp-josephccohne"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra:
     - instrument: "harp"
       performer: "Asunta Dell'Aquila"
@@ -290,6 +316,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Addison |
+| Lyricist | John Cranko |
 | Musical Director | Anthony Bowles |
 | composer | John Addison |
 | lyricist | John Cranko |
@@ -307,7 +335,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | John Piper |
+| Scenic Designer | John Piper |
 | lighting designer | Paul Morrison |
 
 ## Producing and Management
@@ -321,9 +351,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Cohne |
+| Company Manager | Joseph C. Cohne, Joseph Cohne |
 | General Manager | Richard Horner |
-| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
+| Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
 | Stage Manager | Jack Woods |
 | press representative | Michel Mok |
 | stage manager | Jack Woods |
@@ -383,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cranks-2589): opening-night credits, orchestra and understudies.

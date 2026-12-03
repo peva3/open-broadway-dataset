@@ -438,13 +438,9 @@ people:
       name: "Fred Tobias"
       person_id: "36670"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Joe Rago"
-      person_id: "ibdbp-joerago"
     - department: "writing"
       role: "bookwriter"
       name: "Jerome Weidman"
@@ -568,9 +564,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Hal Norman"
       person_id: "42921"
-    - role: "General Press Representative"
-      name: "Bill Doll & Co."
-      person_id: "ibdbp-billdollco"
+    - role: "Music Contractor"
+      name: "Joseph Benjamin"
+      person_id: "ibdbp-josephbenjamin"
     - role: "Press Representative"
       name: "Bob Ganshaw"
       person_id: "ibdbp-bobganshaw"
@@ -732,12 +728,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Joe Rago |
 | Composer | Duke Ellington |
 | Lyricist | Fred Tobias, Marshall Barer |
 | Music Orchestrator | Larry Wilcox |
-| Music orchestrated by | Larry Wilcox |
 | Musical Director | Sherman Frank |
+| Orchestrator | Larry Wilcox |
 | composer | Ellington |
 | lyricist | Fred Tobias |
 | musical director | Sherman Frank |
@@ -784,7 +779,7 @@ No guest appearances recorded.
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Hal Norman |
 | General Manager | Monty Shaff |
-| General Press Representative | Bill Doll & Co. |
+| Music Contractor | Joseph Benjamin |
 | Press Representative | Bill Doll, Bob Ganshaw, Dick Spittel, Midori Tsuji, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |

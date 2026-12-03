@@ -512,6 +512,10 @@ people:
       name: "John Gleason"
       person_id: "57561"
     - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Lee Rand Jenkins"
+      person_id: "65709"
+    - department: "design"
       role: "Make-Up Consultant"
       name: "Frederick Nihda"
       person_id: "37005"
@@ -559,6 +563,15 @@ people:
     - role: "Press Representative"
       name: "Susan Bloch"
       person_id: "102039"
+    - role: "Assistant to Mr. Lee"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - role: "Assistant to Ms. Aldredge"
+      name: "Donald Foote"
+      person_id: "24240"
+    - role: "Assistant to Mr. Gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -746,6 +759,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Lee Rand Jenkins |
+| Assistant Scenic Design by | Lee Rand Jenkins |
 | Costume Design | Theoni V Aldredge |
 | Costume Designer | Theoni V Aldredge |
 | Lighting Design | John Gleason |
@@ -771,6 +785,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Patrick Horrigan |
+| Assistant to Mr. Gleason | Spencer Mosse |
+| Assistant to Mr. Lee | Marjorie Kellogg |
+| Assistant to Ms. Aldredge | Donald Foote |
 | Press Representative | Susan Bloch |
 | Production Stage Manager | Tim Ward |
 | Stage Manager | Barbara Mae Phillips |

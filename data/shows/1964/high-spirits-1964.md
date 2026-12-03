@@ -509,10 +509,6 @@ people:
       name: "Timothy Gray"
       person_id: "105059"
     - department: "music"
-      role: "Music orchestrated by"
-      name: "Harry Zimmerman"
-      person_id: "44532"
-    - department: "music"
       role: "Dance music by"
       name: "William Goldenberg"
       person_id: "110690"
@@ -729,6 +725,15 @@ people:
     - role: "General Manager of Alvin Theatre"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "Assistant to Mr. Fletcher"
+      name: "William Bellin"
+      person_id: "ibdbp-williambellin"
+    - role: "Assistant to Mr. Fletcher"
+      name: "Henry Heymann"
+      person_id: "ibdbp-henryheymann"
+    - role: "Assistant to Mr. Fletcher"
+      name: "Irving Miller"
+      person_id: "48784"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1059,7 +1064,6 @@ No guest appearances recorded.
 | Dance Music | Billy Goldenberg |
 | Dance music by | William Goldenberg |
 | Lyricist | Hugh Martin, Timothy Gray |
-| Music orchestrated by | Harry Zimmerman |
 | Musical Director | Fred Werner |
 | Orchestrator | Harry Zimmerman |
 | assistant conductor | Rudolph Bennett |
@@ -1111,6 +1115,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | George Spelvin |
+| Assistant to Mr. Fletcher | Henry Heymann, Irving Miller, William Bellin |
 | Associate Stage Manager | Bruce Laffey |
 | Casting | Nicholas Gray |
 | Dance Captain | Anne Wallace |

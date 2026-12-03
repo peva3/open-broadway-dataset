@@ -795,6 +795,9 @@ people:
     - role: "Advertising"
       name: "Blaine Thompson"
       person_id: "11690"
+    - role: "Assistant to Theoni V. Aldredge"
+      name: "Nancy Adzima"
+      person_id: "83409"
   orchestra:
     - instrument: "cello"
       performer: "Avron Coleman"
@@ -1519,6 +1522,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Anthony Neely |
+| Assistant to Theoni V. Aldredge | Nancy Adzima |
 | Chorus Captain | Kenneth Lowry |
 | Company Manager | Michael Brandman |
 | Dance Captain | Edward Henkel |

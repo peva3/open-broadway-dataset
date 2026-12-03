@@ -305,9 +305,18 @@ people:
     - role: "Advertising"
       name: "Spier  BBDO"
       person_id: "100699"
+    - role: "Assistant General Manager"
+      name: "Brian Dunbar"
+      person_id: "12843"
+    - role: "Assistant Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
     - role: "Production Stage Manager"
       name: "Bob Borod"
       person_id: "11940"
+    - role: "Technical Supervisor"
+      name: "Theatre Services, Inc."
+      person_id: "ibdbp-theatreservicesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -491,12 +500,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Spier  BBDO |
+| Assistant Company Manager | Sammy Ledbetter |
+| Assistant General Manager | Brian Dunbar |
 | Casting | Jimmy Bohr |
 | General Manager | Leonard Soloway |
 | General Press Representative | Jim Baldassare |
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Glen Gardali |
-| Technical Supervisor | Theatrical Services, Inc. |
+| Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Spier  BBDO |
 | assistant company manager | Sammy Ledbetter |
 | assistant general manager | Brian Dunbar |

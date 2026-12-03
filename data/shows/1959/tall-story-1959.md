@@ -349,6 +349,10 @@ people:
       role: "Staging"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
@@ -369,6 +373,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Robert Weiner"
@@ -431,6 +447,24 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant Stage Manager"
+      name: "Edmund Williams"
+      person_id: "27359"
+    - role: "Assistant Stage Manager"
+      name: "Charles K. Robinson, Jr."
+      person_id: "pbp-charleskrobinsonjr"
+    - role: "Assistant Stage Manager"
+      name: "Donald Dawson"
+      person_id: "24220"
+    - role: "Assistant Stage Manager"
+      name: "Wayne Tippit"
+      person_id: "109624"
+    - role: "Assistant to Mr. Jenkins"
+      name: "William Wallace Bellin"
+      person_id: "111671"
+    - role: "Assistant to Mr. Taylor"
+      name: "George Sullivan"
+      person_id: "39451"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -607,6 +641,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | Staging | Herman Shumlin |
 | director (staging) | Herman Shumlin |
 
@@ -615,8 +650,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Noel Taylor |
 | lighting designer | George Jenkins |
 
@@ -632,6 +670,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fred Golden, Ingram Ash |
+| Assistant Stage Manager | Charles K. Robinson, Jr., Donald Dawson, Edmund Williams, Wayne Tippit |
+| Assistant to Mr. Jenkins | William Wallace Bellin |
+| Assistant to Mr. Taylor | George Sullivan |
 | General Manager | Herman Bernstein |
 | Press Representative | Abner D Klipstein, Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Michael Thoma |
@@ -695,4 +736,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tall Story](https://en.wikipedia.org/wiki/Tall_Story) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tall-story-2069): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

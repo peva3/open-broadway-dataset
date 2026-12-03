@@ -267,6 +267,10 @@ people:
       role: "composer"
       name: "Franz Lehár"
       person_id: "36252"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Lehár"
+      person_id: "36252"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Stein"
@@ -440,6 +444,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Lehár |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
 

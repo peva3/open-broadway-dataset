@@ -296,18 +296,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-    - role: "General Manager"
-      name: "Gatchell & Neufeld, Ltd."
-      person_id: "ibdbp-gatchellneufeldltd"
     - role: "Company Manager"
       name: "James G Mennen"
       person_id: "51535"
-    - role: "General Press Representative"
-      name: "Solters & Roskin, Inc."
-      person_id: "ibdbp-soltersroskininc"
-    - role: "Casting"
-      name: "Feuer  Ritzer"
-      person_id: "33737"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,10 +457,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Casting | Feuer &amp; Ritzer |
 | Company Manager | James G Mennen, James Mennen |
-| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Solters &amp; Roskin, Inc. |
 | Production Associate | Claire Nichtern |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Fred Chalfy, Jim Woolley |

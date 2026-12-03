@@ -926,7 +926,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Manon La Crevette"
+    - character: "Manon (La Crevette)"
       performer: "Mireille"
       person_id: "ibdbp-mireille"
       billing: null
@@ -945,8 +945,20 @@ people:
       role: "Musical Director"
       name: "Frank Tours"
       person_id: "36025"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
     - department: "writing"
       role: "bookwriter"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "writing"
+      role: "Book Writer"
       name: "Noel Coward"
       person_id: "85087"
     - department: "direction"
@@ -955,6 +967,10 @@ people:
       person_id: "85087"
     - department: "direction"
       role: "Staging"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "direction"
+      role: "Director"
       name: "Noel Coward"
       person_id: "85087"
     - department: "design"
@@ -1181,7 +1197,7 @@ No pre-Broadway engagement recorded.
 | Lord Edgar James | Richard Thorpe |
 | Lotte | Zoe Gordon |
 | Manon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Manon La Crevette | Mireille |
+| Manon (La Crevette) | Mireille |
 | Mr. Vale | Leslie Bannister |
 | Mrs. Millick; Chorus | Isabel Ohmead |
 | Musician | Sydney Perlstone |
@@ -1224,6 +1240,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Musical Director | Frank Tours |
 | musical director | Frank Tours |
 
@@ -1231,6 +1249,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Coward |
 | Staging | Noel Coward |
 | director (staging) | Noel Coward |
 

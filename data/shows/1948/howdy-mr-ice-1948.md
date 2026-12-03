@@ -1170,6 +1170,10 @@ people:
       role: "Director"
       name: "Catherine Littlefield"
       person_id: "15412"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -1651,6 +1655,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dorothie Littlefield |
 | Assistant Choreographer | Dorothie Littlefield |
 | Choreographer | Catherine Littlefield |
 | Director | Catherine Littlefield |

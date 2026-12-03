@@ -292,6 +292,12 @@ people:
     - role: "Associate Producer"
       name: "Michael Gifford"
       person_id: "78696"
+    - role: "Assistant to the Producers"
+      name: "Darrell Jonas"
+      person_id: "ibdbp-darrelljonas"
+    - role: "Assistant to the Producers"
+      name: "Ron Bunker"
+      person_id: "ibdbp-ronbunker"
   crew:
     - role: "production stage manager"
       name: "Gail Galvani Bell"
@@ -301,7 +307,7 @@ people:
       person_id: "80027"
     - role: "Production Stage Manager"
       name: "Gail Bell"
-      person_id: "pbp-gailbell"
+      person_id: "ibdbp-gailbell"
     - role: "Press Representative"
       name: "Max Eisen"
       person_id: "77319"
@@ -496,6 +502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Darrell Jonas, Ron Bunker |
 | Associate Producer | Edwin Gifford, Michael Gifford |
 | Producer | Edgar Lansbury, Joseph Beruh, Stuart Duncan |
 | associate producer | Edwin Gifford |

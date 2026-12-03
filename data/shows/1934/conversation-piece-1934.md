@@ -520,6 +520,14 @@ people:
       name: "Charles Prentice"
       person_id: "16850"
     - department: "music"
+      role: "Composer"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noel Coward"
+      person_id: "85087"
+    - department: "music"
       role: "Orchestrator"
       name: "Charles Prentice"
       person_id: "16850"
@@ -750,6 +758,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Noel Coward |
+| Lyricist | Noel Coward |
 | Music Orchestrations | Charles Prentice |
 | Musical Director | Victor Baravalle, Victor Baravelle |
 | Orchestrator | Charles Prentice |

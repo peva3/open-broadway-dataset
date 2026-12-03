@@ -309,6 +309,14 @@ people:
       role: "Music Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Sebastian Bach"
+      person_id: "56683"
+    - department: "music"
+      role: "Conductor"
+      name: "Morris Gedzel"
+      person_id: "81855"
     - department: "writing"
       role: "playwright"
       name: "Michael Myerberg"
@@ -353,6 +361,18 @@ people:
       role: "Costume Design"
       name: "Mary Percy Schenck"
       person_id: "76173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "Producer"
       name: "Michael Myerberg"
@@ -499,6 +519,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Sebastian Bach |
+| Conductor | Morris Gedzel |
 | Music Arrangements | Lehman Engel |
 | composer | Johann Sebastian Bach |
 | conductor | Morris Gedzel |
@@ -518,8 +540,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Percy Schenck |
+| Costume Designer | Mary Percy Schenck |
 | Lighting Design | Albert R Johnson |
+| Lighting Designer | Albert R Johnson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Mary Percy Schenck |
 | lighting designer | Albert R Johnson |
 
@@ -578,3 +603,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dear-judas-1571): opening-night credits, orchestra and understudies.

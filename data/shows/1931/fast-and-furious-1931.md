@@ -215,6 +215,42 @@ people:
       role: "Sketches"
       name: "John Wells"
       person_id: "58809"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Forbes Randolph"
+      person_id: "34409"
+    - department: "writing"
+      role: "Sketches by"
+      name: "John Wells"
+      person_id: "58809"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Zora Neale Hurston"
+      person_id: "112636"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Lottie Meaney"
+      person_id: "68843"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Tim Moore"
+      person_id: "104976"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Clinton \"Dusty\" Fletcher"
+      person_id: "ibdbp-clintondustyfletcher"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jackie Mabley"
+      person_id: "50819"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Leighton K Brill"
+      person_id: "65821"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Sigmund Herzig"
+      person_id: "pbp-sigmundherzig"
     - department: "direction"
       role: "director"
       name: "Forbes Randolph"
@@ -229,6 +265,10 @@ people:
       person_id: "34409"
     - department: "direction"
       role: "Choreography"
+      name: "Jack Donohue"
+      person_id: "50203"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jack Donohue"
       person_id: "50203"
   producers:
@@ -366,6 +406,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Donohue |
 | Choreography | Jack Donohue |
 | Director | Forbes Randolph |
 | choreographer | Jack Donohue |
@@ -429,3 +470,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fast-and-furious-11164): opening-night credits, orchestra and understudies.

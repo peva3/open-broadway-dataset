@@ -140,7 +140,11 @@ people:
       name: "Jane Greenwood"
       person_id: "52592"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Lighting Design by"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Associate Scenic Design by"
       name: "Hal Tiné"
       person_id: "42943"
   producers:
@@ -226,6 +230,9 @@ people:
     - role: "Advertising"
       name: "Richard Kagey"
       person_id: "ibdbp-richardkagey"
+    - role: "Assistant to Miss Greenwood"
+      name: "David Charles"
+      person_id: "21614"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -345,7 +352,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Shirley Prendergast |
-| Associate Scenic Design | Hal Tiné, Harold Tine |
+| Associate Lighting Design by | Shirley Prendergast |
+| Associate Scenic Design | Harold Tine |
+| Associate Scenic Design by | Hal Tiné |
 | Costume Design | Jane Greenwood |
 | Costume Designer | Jane Greenwood |
 | Lighting Design | Ben Edwards |
@@ -371,6 +380,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Jeffrey Ash, Richard Kagey |
+| Assistant to Miss Greenwood | David Charles |
 | Company Manager | Milton Moss |
 | General Manager | David Lawlor |
 | General Press Representative | Shirley Herz |

@@ -312,6 +312,12 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "Assistant to Mr. Whitehead"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to Mr. Stevens"
+      name: "Jean Bankier"
+      person_id: "53425"
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
@@ -530,6 +536,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Assistant to Mr. Stevens | Jean Bankier |
+| Assistant to Mr. Whitehead | Doris Blum |
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |

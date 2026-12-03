@@ -114,6 +114,14 @@ people:
       role: "Assistant Director"
       name: "Russell McCaig"
       person_id: "96979"
+    - department: "direction"
+      role: "Choreographic Consultant"
+      name: "Tilda Morse"
+      person_id: "ibdbp-tildamorse"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Michael Shurtleff"
+      person_id: "79177"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -134,6 +142,18 @@ people:
       role: "Costume Design"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -175,6 +195,15 @@ people:
     - role: "Press Representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "Production Supervisor"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Assistant Stage Manager"
+      name: "Wally Strauss"
+      person_id: "108884"
+    - role: "Assistant to Miss Zipprodt"
+      name: "Constance Ross"
+      person_id: "19602"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,6 +363,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Russell McCaig |
+| Casting Director | Michael Shurtleff |
+| Choreographic Consultant | Tilda Morse |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 
@@ -342,8 +373,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Patricia Zipprodt |
 | scenic designer | David Hays |
 
@@ -358,10 +392,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Wally Strauss |
+| Assistant to Miss Zipprodt | Constance Ross |
 | Company Manager | Harold Kusell |
 | General Manager | Jack Schlissel |
 | Press Representative | David Powers, Harvey B Sabinson, Max Eisen |
 | Production Stage Manager | David M Pardoll |
+| Production Supervisor | Neil Hartley |
 | Stage Manager | Richard Roat, Wally Strauss |
 | press representative | Harvey B Sabinson |
 | production stage manager | David M Pardoll |
@@ -412,5 +449,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunday in New York (play)](https://en.wikipedia.org/wiki/Sunday_in_New_York_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunday-in-new-york-2902): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

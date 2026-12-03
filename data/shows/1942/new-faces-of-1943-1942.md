@@ -318,6 +318,10 @@ people:
       role: "Composer"
       name: "Lee Wainer"
       person_id: "65759"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Archie Bleyer"
+      person_id: "ibdbp-archiebleyer"
     - department: "writing"
       role: "sketches"
       name: "JB Rosenberg"
@@ -570,7 +574,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Lee Wainer |
 | Lyricist | John Lund |
-| Orchestrator | Archey Bleyer, Cornell Tamassey, Frank Marks |
+| Orchestrator | Archey Bleyer, Archie Bleyer, Cornell Tamassey, Frank Marks |
 | orchestrator | Cornell Tamassey |
 
 ## Direction and Choreography

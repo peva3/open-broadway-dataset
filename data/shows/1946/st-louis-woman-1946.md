@@ -234,6 +234,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Competing Couple"
+      performer: "Theodore Allen"
+      person_id: "ibdbp-theodoreallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Olive Ball"
+      person_id: "85819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet"
+      performer: "Rhoda Boggs"
+      person_id: "92372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Smalls Boykin"
+      person_id: "100421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Miriam Burton"
+      person_id: "80376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Norman DeJoie"
+      person_id: "85391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "John Diggs"
+      person_id: "57276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Leon Edwards"
+      person_id: "ibdbp-leonedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Rita Garrett"
+      person_id: "ibdbp-ritagarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Dorothea Green"
+      person_id: "ibdbp-dorotheagreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Gwendolyn Hale"
+      person_id: "ibdbp-gwendolynhale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Theodore Hines"
+      person_id: "104147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet"
+      performer: "Rosalie King"
+      person_id: "95949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Arthur Lawson"
+      person_id: "7138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Betty Nichols"
+      person_id: "10751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Quartet"
+      performer: "Robert Pope"
+      person_id: "ibdbp-robertpope"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Lonny Reed"
+      person_id: "ibdbp-lonnyreed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Marguerite Roan"
+      person_id: "ibdbp-margueriteroan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Zelda Shelton"
+      person_id: "112547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arthur Smith"
+      person_id: "ibdbp-arthursmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "George Thomas"
+      person_id: "39474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Royce Wallace"
+      person_id: "96679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Competing Couple"
+      performer: "Enid Williams"
+      person_id: "31048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choral Group"
+      performer: "Lori Wilson"
+      person_id: "ibdbp-loriwilson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -250,6 +425,26 @@ people:
       role: "Lyricist"
       name: "Johnny Mercer"
       person_id: "58958"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Allan Small"
+      person_id: "3715"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Menotti Salta"
+      person_id: "ibdbp-menottisalta"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Walter Paul"
+      person_id: "pbp-walterpaul"
+    - department: "music"
+      role: "Choral Arrangements by"
+      name: "Leon Leonardi"
+      person_id: "66235"
     - department: "writing"
       role: "Book Writer"
       name: "Arna Bontemps"
@@ -290,7 +485,25 @@ people:
     - role: "Producer"
       name: "Edward Gross"
       person_id: "27932"
-  crew: []
+  crew:
+    - role: "Technical Supervisor"
+      name: "Robert Davison"
+      person_id: "93965"
+    - role: "General Stage Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Stage Manager"
+      name: "Edward Brinkman"
+      person_id: "27723"
+    - role: "Press Representative"
+      name: "Phyllis Perlman"
+      person_id: "90091"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,7 +546,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -388,6 +600,28 @@ No pre-Broadway engagement recorded.
 | Biglow Brown | Rex Ingram |
 | Butterfly | Pearl Bailey |
 | Celestine | Yvonne Coleman |
+| Choral Group | Theodore Hines |
+| Choral Group | Zelda Shelton |
+| Choral Group | Jerry Laws |
+| Choral Group | John Diggs |
+| Choral Group | Arthur Lawson |
+| Choral Group | Miriam Burton |
+| Choral Group | Olive Ball |
+| Choral Group | Leon Edwards |
+| Choral Group | Lori Wilson |
+| Competing Couple | Smalls Boykin |
+| Competing Couple | Betty Nichols |
+| Competing Couple | Enid Williams |
+| Competing Couple | George Thomas |
+| Competing Couple | Norman DeJoie |
+| Competing Couple | Royce Wallace |
+| Competing Couple | Dorothea Green |
+| Competing Couple | Gwendolyn Hale |
+| Competing Couple | Lonny Reed |
+| Competing Couple | Rita Garrett |
+| Competing Couple | Theodore Allen |
+| Dancer | Arthur Smith |
+| Dancer | Marguerite Roan |
 | Dandy Dave | Frank Green |
 | Della Green | Ruby Hill |
 | Drum Major | J Mardo Brown |
@@ -408,6 +642,9 @@ No pre-Broadway engagement recorded.
 | Pembroke | Merritt Smith |
 | Piggie | Herbert Coleman |
 | Preacher | Creighton Thompson |
+| Quartet | Rhoda Boggs |
+| Quartet | Rosalie King |
+| Quartet | Robert Pope |
 | Ragsdale | Elwood Smith |
 | Slim | Louis Sharp |
 | The Hostess | Maude Russell |
@@ -431,9 +668,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral Arrangements by | Leon Leonardi |
 | Composer | Harold Arlen |
 | Lyricist | Johnny Mercer |
 | Musical Director | Leon Leonardi |
+| Orchestrator | Allan Small, Menotti Salta, Ted Royal, Walter Paul |
 
 ## Direction and Choreography
 
@@ -460,7 +699,13 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Lawrence Weiner |
+| General Stage Manager | Frank Hall |
+| Press Representative | Phyllis Perlman |
+| Stage Manager | Edward Brinkman, William McFadden |
+| Technical Supervisor | Robert Davison |
 
 ## Orchestra
 
@@ -500,7 +745,6 @@ Augie believes the curse to be so much mumbo-jumbo. He'll win his next race and 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

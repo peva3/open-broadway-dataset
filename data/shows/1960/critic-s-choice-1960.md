@@ -106,9 +106,9 @@ people:
       covers: null
       start: null
       end: null
-    - character: "John Ballantine"
-      performer: "Arthur Norton"
-      person_id: "7207"
+    - character: "Parker Ballantine"
+      performer: "Jeffrey Lynn"
+      person_id: "54324"
       covers: null
       start: null
       end: null
@@ -201,6 +201,12 @@ people:
     - role: "Production Stage Manager"
       name: "David Pardoll"
       person_id: "22121"
+    - role: "Assistant to Mr. Preminger"
+      name: "Max Slater"
+      person_id: "77415"
+    - role: "Production Assistant"
+      name: "Ida Martucci"
+      person_id: "48049"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,8 +316,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dion Kapakos | Fred Baker | Understudy/Swing |
-| John Ballantine | Arthur Norton | Understudy/Swing |
 | John Ballantine | Arthur Norden | Understudy/Swing |
+| Parker Ballantine | Jeffrey Lynn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -353,8 +359,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Monroe Greenthal Co |
+| Assistant to Mr. Preminger | Max Slater |
 | General Manager | Al Goldin |
 | Press Representative | Ben Washer, Diane Judge, Frank Goodman, Leo Stern |
+| Production Assistant | Ida Martucci |
 | Production Stage Manager | David M Pardoll, David Pardoll |
 | Stage Manager | Fred Baker |
 | advertising | Monroe Greenthal Co |

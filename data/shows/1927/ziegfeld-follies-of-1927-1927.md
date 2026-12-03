@@ -1001,6 +1001,46 @@ people:
       role: "Music Orchestrator"
       name: "Roy Webb"
       person_id: "96648"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ferde Grofe"
+      person_id: "pbp-ferdegrofe"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Gutman"
+      person_id: "7037"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Louis Katzman"
+      person_id: "69146"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Paul Lannin"
+      person_id: "87772"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Frank Tours"
+      person_id: "36025"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harold Atteridge"
+      person_id: "43205"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Cantor"
+      person_id: "26702"
     - department: "direction"
       role: "director"
       name: "Sammy Lee"
@@ -1033,6 +1073,10 @@ people:
       role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John W Harkrider"
+      person_id: "58758"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
@@ -1281,9 +1325,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Music Orchestrations | Ferde Grofe |
 | Music Orchestrator | Arthur Gutman, Frank Tours, Louis Katzman, Paul Lannin, Roy Webb |
 | Musical Director | Frank Tours |
+| Orchestrator | Arthur Gutman, Ferde Grofe, Frank Tours, Louis Katzman, Paul Lannin, Roy Webb |
 | lyricist | Irving Berlin |
 | orchestrator | Roy Webb |
 
@@ -1298,7 +1345,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Designer | John Harkrider |
+| Costume Designer | John Harkrider, John W Harkrider |
 | Scenic Designer | Joseph Urban |
 | costume designer | John W Harkrider |
 | scenic designer | Joseph Urban |
@@ -1360,3 +1407,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ziegfeld-follies-of-1927-10347): opening-night credits, orchestra and understudies.

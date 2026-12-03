@@ -310,6 +310,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joleen Rowen (1861) (Jed's mother)"
+      performer: "Jeanne Paulsen"
+      person_id: "ibdbp-jeannepaulsen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Abe Steinman; Calvin Hayes; Deputy Grey; Earl Tod; Ezekiel Rowen (1819); Frank; Jed Rowen (1861); Sam; Sharecropper #1; Steve; Stucky; Tommy Jackson (1890); Tommy Jackson (1920)"
       performer: "Stephen Lee Anderson"
@@ -365,6 +372,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ensemble"
+      performer: "Larry Paulsen"
+      person_id: "ibdbp-larrypaulsen"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -412,10 +425,6 @@ people:
       role: "Fight Director"
       name: "Randy Kovitz"
       person_id: "91377"
-    - department: "direction"
-      role: "Assistant Director"
-      name: "Jerri Lee Young"
-      person_id: "ibdbp-jerrileeyoung"
     - department: "design"
       role: "costume designer"
       name: "Frances Kenny"
@@ -465,19 +474,19 @@ people:
       name: "James Ragland"
       person_id: "52063"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "York Kennedy"
       person_id: "112308"
     - department: "design"
-      role: "Associate Sound Design"
+      role: "Associate Sound Design by"
       name: "Bruce D Cameron"
       person_id: "13148"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Norm Scrivner"
       person_id: "ibdbp-normscrivner"
     - department: "design"
-      role: "Assistant Costume Design"
+      role: "Assistant Costume Design by"
       name: "Holly Poe Durbin"
       person_id: "ibdbp-hollypoedurbin"
   producers:
@@ -581,6 +590,9 @@ people:
     - role: "General Manager"
       name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
       person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Assistant Company Manager"
+      name: "Richard Shulman"
+      person_id: "93146"
     - role: "Assistant Stage Manager"
       name: "John Lovick"
       person_id: "ibdbp-johnlovick"
@@ -654,7 +666,7 @@ awards:
     result: "nominated"
     recipient: "Jeanne Paulsen"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-jeannepaulsen"
     productions:
       - "The Kentucky Cycle"
     production_ids:
@@ -782,6 +794,7 @@ No pre-Broadway engagement recorded.
 | Greg | Michael Hartman |
 | Gun Thug | Patrick Page |
 | Joe Talbert (1792) | John Aylward |
+| Joleen Rowen (1861) (Jed's mother) | Jeanne Paulsen |
 | Joleen Rowen (1861); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920) | Jeanne Paulson |
 | Julia Anne Talbert (1861); Lallie Rowen (1890); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792) | Lillian Garrett Groag |
 | Lallie Rowen (1890) | Lillian Garrett Groag |
@@ -810,6 +823,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Boatman; Cassius Biggs (1920); Franklin Biggs (1954); Franklin Biggs (1975); Jessie Biggs; Taskwan | Lee Simon Jr. | Understudy/Swing |
 | Doctor; Dragging Canoe; Gus Slocum; James Talbert Winston (1954); James Talbert Winston (1975); Joe Talbert (1792); Judge Goddard; Patrick Rowen (1861); Preacher; Union Colonel | Michael Hartman | Understudy/Swing |
 | Ensemble | Larry Paulson | Understudy/Swing |
+| Ensemble | Larry Paulsen | Understudy/Swing |
 | Joleen Rowen (1861); Julia Anne Talbert (1861); Lallie Rowen (1890); Margaret Rowen (1954); Mary Anne Rowen (older) (1890); Mary Anne Rowen Jackson (1920); Morning Star (1776); Mother Jones; Star (1819); Star Rowen (1792) | Susan Pellegrino | Understudy/Swing |
 | Lana Toller; Sallie (1792); Sallie Biggs (1819); Sureta Biggs (1920) | Novel Sholars | Understudy/Swing |
 | Lucy; Mary Anne Rowen (younger) (1890); Rebecca Talbert (1792); Rose Anne Talbert (1861) | Jennifer Rohn | Understudy/Swing |
@@ -834,7 +848,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Jerri Lee Young |
 | Director | Warner Shook |
 | Fight Director | Randy Kovitz |
 | director | Warner Shook |
@@ -844,10 +857,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Holly Poe Durbin |
-| Assistant Scenic Design | Norm Scrivner |
-| Associate Lighting Design | York Kennedy |
-| Associate Sound Design | Bruce D Cameron |
+| Assistant Costume Design by | Holly Poe Durbin |
+| Assistant Scenic Design by | Norm Scrivner |
+| Associate Lighting Design by | York Kennedy |
+| Associate Sound Design by | Bruce D Cameron |
 | Costume Design | Frances Kenny |
 | Costume Designer | Frances Kenny |
 | Lighting Design | Peter Maradudin |
@@ -874,6 +887,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Company Manager | Richard Shulman |
 | Assistant Stage Manager | John Lovick |
 | Casting | Pat McCorkle |
 | Company Manager | Alexander Holt |

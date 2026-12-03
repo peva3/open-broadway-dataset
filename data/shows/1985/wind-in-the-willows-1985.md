@@ -313,7 +313,7 @@ people:
       name: "William Perry"
       person_id: "111306"
     - department: "music"
-      role: "Music orchestrated by"
+      role: "Orchestrator"
       name: "William D Brohn"
       person_id: "110457"
     - department: "music"
@@ -364,6 +364,10 @@ people:
       role: "Director"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Assistant Choreographed by"
+      name: "James Brennan"
+      person_id: "51252"
     - department: "direction"
       role: "Assistant. to the Choreographer"
       name: "Mary C Robare"
@@ -532,12 +536,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Music Contractor"
+      name: "Seymour Red Press"
+      person_id: "99389"
+    - role: "Assistant to Tony Stevens"
+      name: "Scott Taylor"
+      person_id: "99071"
     - role: "General Press Representative"
       name: "The Fred Nathan Company, Inc."
       person_id: "ibdbp-thefrednathancompanyinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
     - role: "Press Assistant"
       name: "Dennis Crowley"
       person_id: "23021"
@@ -745,9 +752,9 @@ No guest appearances recorded.
 | Incidental and Dance Music by | David Krane |
 | Lyricist | Roger McGough, William Perry |
 | Music Orchestrations | William David Brohn |
-| Music orchestrated by | William D Brohn |
 | Musical Director | Robert Rogers |
 | Musical Supervisor | Jonathan Tunick |
+| Orchestrator | William D Brohn |
 | Vocal Arrangements | Robert Rogers |
 | Vocal arrangements by | Robert Rogers |
 | dance/incidental music | David Krane |
@@ -759,6 +766,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | James Brennan |
 | Assistant Choreographer | James Brennan |
 | Assistant. to the Choreographer | Mary C Robare |
 | Choreographer | Margery Beddow |
@@ -808,12 +816,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Waara |
+| Assistant to Tony Stevens | Scott Taylor |
 | Casting | Johnson Liff Associates |
 | Dance Captain | Mary C Robare |
 | General Manager | Weiler / Miller Associates |
 | General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Music Contractor | Seymour Red Press |
 | Press Assistant | Dennis Crowley |
 | Production Stage Manager | Jim Woolley |
 | Production Supervisor | Steven Zweigbaum |

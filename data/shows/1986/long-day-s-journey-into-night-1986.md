@@ -276,12 +276,12 @@ people:
     - role: "General Press Representative"
       name: "Bill Evans &amp; Associates"
       person_id: "pbp-billevansampassociates"
-    - role: "General Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Assistant Company Manager"
+      name: "Sammy Ledbetter"
+      person_id: "98281"
+    - role: "Production Photographer"
+      name: "Martha Swope and Associates"
+      person_id: "pbp-marthaswopeandassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -607,12 +607,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi |
+| Assistant Company Manager | Sammy Ledbetter |
 | Assistant Stage Manager | Laura MacDermott |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Leslie Butler |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| General Press Representative | Bill Evans &amp; Associates |
+| Production Photographer | Martha Swope and Associates |
 | Stage Manager | Barbara Mae Phillips, Martin Herzer |
 | Technical Supervisor | Theatrical Services, Inc. |
 | assistant company manager | Sammy Ledbetter |

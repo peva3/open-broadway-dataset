@@ -301,6 +301,58 @@ people:
       role: "Incidental Music"
       name: "Harold Hastings"
       person_id: "43306"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lyn Duddy"
+      person_id: "70357"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joan Edwards"
+      person_id: "55891"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mel Tolkin"
+      person_id: "78027"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lucille Kallen"
+      person_id: "pbp-lucillekallen"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Composer"
+      name: "Lyn Duddy"
+      person_id: "70357"
+    - department: "music"
+      role: "Composer"
+      name: "Joan Edwards"
+      person_id: "55891"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Tolkin"
+      person_id: "78027"
+    - department: "music"
+      role: "Composer"
+      name: "Lucille Kallen"
+      person_id: "pbp-lucillekallen"
+    - department: "music"
+      role: "Composer"
+      name: "Clay Warnick"
+      person_id: "18917"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Phil Ingalls"
+      person_id: "89583"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "writing"
       role: "sketches"
       name: "Jack Roche"
@@ -319,6 +371,22 @@ people:
       person_id: "50609"
     - department: "writing"
       role: "Sketches"
+      name: "Ted Luce"
+      person_id: "103241"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Harry Herrmann"
+      person_id: "pbp-harryherrmann"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Edmund Rice"
+      person_id: "pbp-edmundrice"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Jack Roche"
+      person_id: "50609"
+    - department: "writing"
+      role: "Sketches by"
       name: "Ted Luce"
       person_id: "103241"
     - department: "direction"
@@ -341,6 +409,10 @@ people:
       role: "Choreographer"
       name: "Joan Mann"
       person_id: "55969"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Bob Scheerer"
+      person_id: "12141"
     - department: "design"
       role: "sound designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -363,6 +435,18 @@ people:
       person_id: "88638"
     - department: "design"
       role: "Sound Design"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peggy Morrison"
+      person_id: "88638"
+    - department: "design"
+      role: "Sound Designer"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
   producers:
@@ -409,6 +493,15 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Assistant Stage Manager"
+      name: "H. Smith Prince"
+      person_id: "ibdbp-hsmithprince"
+    - role: "Orchestra Personnel Manager"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -667,9 +760,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
 | Conductor | Phil Ingalls |
 | Incidental Music | Harold Hastings, Phil Ingalls |
+| Incidental music by | Hal Hastings, Phil Ingalls |
+| Lyricist | Clay Warnick, Joan Edwards, Lucille Kallen, Lyn Duddy, Mel Tolkin |
 | Orchestrations | Ted Royal |
+| Orchestrator | Ted Royal |
 | composer/lyricist | Joan Edwards |
 | conductor | Phil Ingalls |
 | lyricist | Mel Tolkin |
@@ -679,6 +776,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Bob Scheerer |
 | Choreographer | Joan Mann |
 | Director | Mervyn Nelson |
 | assistant to the choreographer | Bob Scheerer |
@@ -690,8 +788,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peggy Morrison |
+| Costume Designer | Peggy Morrison |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -707,10 +808,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Harold Prince |
+| Assistant Stage Manager | H. Smith Prince, Harold Prince |
 | General Manager | Charles Harris |
-| General Press Representative | Karl N Bernstein |
-| Orchestra Personnel Manager | Harold Hastings |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Orchestra Personnel Manager | Hal Hastings, Harold Hastings |
 | Press Representative | Harvey B Sabinson |
 | Stage Manager | Ted Luce |
 | assistant stage manager | Harold Smith Prince |
@@ -779,5 +880,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tickets, Please!](https://en.wikipedia.org/wiki/Tickets%2C_Please%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tickets-please-2145): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

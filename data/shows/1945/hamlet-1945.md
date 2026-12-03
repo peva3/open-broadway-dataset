@@ -437,6 +437,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Music Contractor"
+      name: "Charles Kunen"
+      person_id: "16589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,6 +632,7 @@ No guest appearances recorded.
 | General Manager | James Colligan |
 | General Press Representative | Bill Doll |
 | General Stage Manager | Sammy Lambert |
+| Music Contractor | Charles Kunen |
 | Production Manager | Walter Williams |
 | Production Stage Manager | Robert Downing |
 | Stage Manager | George Cotton |

@@ -444,6 +444,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Witch"
+      performer: "Betsy Joslyn"
+      person_id: "10395"
+      covers: null
+      start: null
+      end: null
     - character: "Wolf, Cinderella's Prince"
       performer: "Dean Butler"
       person_id: "pbp-deanbutler"
@@ -451,18 +457,18 @@ people:
       start: null
       end: null
     - character: "Baker's Wife, Lucinda, Florinda"
-      performer: "Jennifer Chatfield"
-      person_id: "pbp-jenniferchatfield"
+      performer: "Jenifer Chatfield"
+      person_id: "ibdbp-jeniferchatfield"
       covers: null
       start: null
       end: null
-    - character: "Jack, Rapunzel's Prince, Wolf"
+    - character: "Jack, Rapunzel's Prince, Wolf, Cinderella's Prince"
       performer: "Jonathan Dokuchitz"
       person_id: "59120"
       covers: null
       start: null
       end: null
-    - character: "Cinderella's Prince, Wolf"
+    - character: "Cinderella's Prince, Wolf, Jack, Rapunzel's Prince, Steward"
       performer: "Tom Galantich"
       person_id: "105397"
       covers: null
@@ -492,9 +498,15 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Cinderella, Rapunzel, Little Red Riding Hood"
+    - character: "Cinderella, Rapunzel, Little Red Riding Hood, Lucinda, Florinda"
       performer: "Cindy Robinson"
       person_id: "18268"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Red Riding Hood, Rapunzel"
+      performer: "Heather Shulman"
+      person_id: "pbp-heathershulman"
       covers: null
       start: null
       end: null
@@ -589,14 +601,6 @@ people:
       role: "Musical Staging"
       name: "Lar Lubovitch"
       person_id: "64610"
-    - department: "direction"
-      role: "Assistant to the Director"
-      name: "RJ Cutler"
-      person_id: "90813"
-    - department: "direction"
-      role: "Assistant. to the Choreographer"
-      name: "Lila York"
-      person_id: "67210"
     - department: "design"
       role: "sound designer"
       name: "Alan Stieb"
@@ -646,13 +650,13 @@ people:
       name: "Tony Straiges"
       person_id: "105972"
     - department: "design"
-      role: "Lighting Designer"
-      name: "Richard Nelson"
-      person_id: "93005"
-    - department: "design"
       role: "Costume Designer"
       name: "Ann Hould Ward"
       person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
     - department: "design"
       role: "Sound Designer"
       name: "Alan Stieb"
@@ -665,6 +669,26 @@ people:
       role: "Hair Designer"
       name: "Phyllis Della Illien"
       person_id: "90033"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Campayno"
+      person_id: "56264"
+    - department: "design"
+      role: "Wolf and Witch makeup created by"
+      name: "Kevin Haney"
+      person_id: "63644"
+    - department: "design"
+      role: "Additional wigs by"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Richard Jaris"
+      person_id: "92854"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -829,12 +853,57 @@ people:
     - role: "Advertising"
       name: "Peter LeDonne"
       person_id: "pbp-peterledonne"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Supervisor"
+      name: "Peter Feller Sr."
+      person_id: "89138"
+    - role: "Music Contractor"
+      name: "Ron Sell"
+      person_id: "95686"
+    - role: "Assistant to Mr. Lapine"
+      name: "RJ Cutler"
+      person_id: "90813"
+    - role: "Assistant to Mr. Lubovitch"
+      name: "Lila York"
+      person_id: "67210"
     - role: "Advertising Graphics by"
       name: "Heidi Landesman"
       person_id: "44929"
+    - role: "Assistant to Mr. Straiges"
+      name: "Steve Rundle"
+      person_id: "ibdbp-steverundle"
+    - role: "Assistant to Mr. Straiges"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - role: "Assistant to Mr. Straiges"
+      name: "Steve Saklad"
+      person_id: "101585"
+    - role: "Assistant to Mr. Straiges"
+      name: "James Sandefur"
+      person_id: "ibdbp-jamessandefur"
+    - role: "Assistant to Mr. Straiges"
+      name: "Lynda Lee Burks"
+      person_id: "ibdbp-lyndaleeburks"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "John Glaser"
+      person_id: "57560"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "David Paulin"
+      person_id: "ibdbp-davidpaulin"
+    - role: "Assistant to Ms. Hould-Ward"
+      name: "Marilyn Keith"
+      person_id: "ibdbp-marilynkeith"
+    - role: "Assistant to Mr. Nelson"
+      name: "Michael Chybowski"
+      person_id: "78536"
+    - role: "Assistant to Mr. Nelson"
+      name: "Eric Cornell"
+      person_id: "31134"
+    - role: "Assistant to Mr. Nelson"
+      name: "Judith Daitsman"
+      person_id: "ibdbp-judithdaitsman"
+    - role: "Assistant to Mr. Stieb"
+      name: "Marc Salzberg"
+      person_id: "72053"
   orchestra:
     - instrument: "cello"
       performer: "Eileen Folson"
@@ -2060,26 +2129,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Baker's Wife | Kay McClelland | Understudy/Swing |
 | Baker's Wife | Lauren Mitchell | Understudy/Swing |
-| Baker's Wife, Lucinda, Florinda | Jennifer Chatfield | Understudy/Swing |
+| Baker's Wife, Lucinda, Florinda | Jenifer Chatfield | Understudy/Swing |
 | Baker's Wife; Florinda; Lucinda | Colleen Fitzpatrick | Understudy/Swing |
 | Baker, Cinderella's Father | Adam Grupper | Understudy/Swing |
 | Baker; Cinderella's Father | Philip Hoffman | Understudy/Swing |
 | Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother | Carolyn Marlow | Understudy/Swing |
-| Cinderella's Prince, Wolf | Tom Galantich | Understudy/Swing |
+| Cinderella's Prince, Wolf, Jack, Rapunzel's Prince, Steward | Tom Galantich | Understudy/Swing |
 | Cinderella's Prince; Jack; Rapunzel's Prince; Wolf | Michael Piontek | Understudy/Swing |
 | Cinderella's Prince; Wolf | Chuck Wagner | Understudy/Swing |
 | Cinderella's Stepmother, Jack's Mother, Cinderella's Mother, Grandmother, Giant | Judith Moore | Understudy/Swing |
 | Cinderella, Lucinda, Florinda, Witch | Marin Mazzie | Understudy/Swing |
-| Cinderella, Rapunzel, Little Red Riding Hood | Cindy Robinson | Understudy/Swing |
+| Cinderella, Rapunzel, Little Red Riding Hood, Lucinda, Florinda | Cindy Robinson | Understudy/Swing |
 | Cinderella; Florinda; Lucinda | Pamela Winslow | Understudy/Swing |
 | Cinderella; Sleeping Beauty; Witch | Suzzanne Douglas | Understudy/Swing |
-| Jack, Rapunzel's Prince, Wolf | Jonathan Dokuchitz | Understudy/Swing |
+| Jack, Rapunzel's Prince, Wolf, Cinderella's Prince | Jonathan Dokuchitz | Understudy/Swing |
 | Jack; Rapunzel's Prince; Steward | Jeff Blumenkrantz | Understudy/Swing |
+| Little Red Riding Hood, Rapunzel | Heather Shulman | Understudy/Swing |
 | Little Red Riding Hood; Rapunzel | Jean Kelly | Understudy/Swing |
 | Little Red Riding Hood; Rapunzel; Snow White | Maureen Davis | Understudy/Swing |
 | Mysterious Man; Narrator | Edmund Lyndeck | Understudy/Swing |
 | Narrator, Mysterious Man, Baker, Cinderella's Father, Cinderella's Prince, Wolf, Steward | Greg Zerkle | Understudy/Swing |
 | Narrator, Mysterious Man, Baker, Cinderella's Father, Wolf, Steward | James Judy | Understudy/Swing |
+| Witch | Betsy Joslyn | Understudy/Swing |
 | Witch | Joy Franz | Understudy/Swing |
 | Witch | Lauren Velez | Understudy/Swing |
 | Wolf, Cinderella's Prince | Dean Butler | Understudy/Swing |
@@ -2122,8 +2193,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | RJ Cutler |
-| Assistant. to the Choreographer | Lila York |
 | Director | James Lapine |
 | Musical Staging | Lar Lubovitch |
 | assistant to the choreographer | Lila York |
@@ -2135,16 +2204,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional wigs by | Bob Kelly |
+| Associate Scenic Design by | Richard Jaris |
 | Costume Design | Ann Hould Ward |
 | Costume Designer | Ann Hould Ward |
 | Hair Design | Phyllis Della |
 | Hair Designer | Phyllis Della Illien |
 | Lighting Design | Richard Nelson |
 | Lighting Designer | Richard Nelson |
+| Make-up Designer | Joe Campayno |
 | Scenic Design | Tony Straiges |
 | Scenic Designer | Tony Straiges |
 | Sound Design | Alan Stieb, James Brousseau |
 | Sound Designer | Alan Stieb, James Brousseau |
+| Wig Designer | Paul Huntley |
+| Wolf and Witch makeup created by | Kevin Haney |
 | costume designer | Ann Hould Ward |
 | hair designer | Phyllis Della Illien |
 | lighting designer | Richard Nelson |
@@ -2168,18 +2242,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne &amp; Nappi |
 | Advertising Graphics by | Heidi Landesman |
 | Assistant Stage Manager | Donna A Drake, James Dawson, Karen Armstrong, Marianne Cane |
+| Assistant to Mr. Lapine | RJ Cutler |
+| Assistant to Mr. Lubovitch | Lila York |
+| Assistant to Mr. Nelson | Eric Cornell, Judith Daitsman, Michael Chybowski |
+| Assistant to Mr. Stieb | Marc Salzberg |
+| Assistant to Mr. Straiges | James Sandefur, Joel Reynolds, Lynda Lee Burks, Steve Rundle, Steve Saklad |
+| Assistant to Ms. Hould-Ward | David Paulin, John Glaser, Marilyn Keith |
 | Casting | Joanna Merlin |
 | Casting Consultant | Ira Weitzman, John Lyons |
 | Company Manager | Sandra Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | The Joshua Ellis Office |
-| Music Contractor | Ronald Sell |
+| Music Contractor | Ron Sell, Ronald Sell |
 | Music Preparation Supervisor | Chelsea Music Services, Inc., Evan Morris, Mathilde Pincus |
 | Production Stage Manager | Frank Hartenstein |
-| Production Supervisor | Pete Feller |
+| Production Supervisor | Pete Feller, Peter Feller Sr. |
 | Stage Manager | Johnna Murray, Marianne Cane |
 | Vocal Coach | Kristin Linklater |
 | advertising | Jon Wilner |

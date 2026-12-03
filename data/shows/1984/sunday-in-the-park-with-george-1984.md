@@ -425,7 +425,7 @@ people:
       covers: null
       start: null
       end: null
-    - character: "Understudy/Swing"
+    - character: "Celeste #1, Celeste #2, Frieda"
       performer: "Victoria Clark"
       person_id: "107276"
       covers: null
@@ -709,15 +709,15 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Music Preparation Supervisor"
+      name: "Mathilde Pincus"
+      person_id: "76532"
+    - role: "Music Preparation Supervisor"
+      name: "Christine Ambrose"
+      person_id: "ibdbp-christineambrose"
     - role: "Casting"
       name: "John S Lyons"
       person_id: "58484"
-    - role: "General Press Representative"
-      name: "Fred Nathan & Associates"
-      person_id: "ibdbp-frednathanassociates"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "harp"
       performer: "Beth Robinson"
@@ -1534,6 +1534,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Blair Daniels; Harriet Pawling; Mrs.; Naomi Eisen; Nurse; Old Lady; Yvonne | Sara Woods | Understudy/Swing |
 | Boy bathing in the River, Louise | Sherri Lynn Leidy | Understudy/Swing |
 | Boy bathing in the River; Louise | Michele Rigan | Understudy/Swing |
+| Celeste #1, Celeste #2, Frieda | Victoria Clark | Understudy/Swing |
 | Celeste #1; Celeste #2; Dot; Elaine; Marie; Nurse | Joanna Glushak | Understudy/Swing |
 | Dennis; Franz | David Bryant | Understudy/Swing |
 | Dot, Marie | Mary D'Arcy | Understudy/Swing |
@@ -1544,7 +1545,6 @@ Roles are alphabetical; the source does not preserve billing order.
 | Man with bicycle, Louis, Boatman, Charles Redmond, Billy Webster, Mr., Lee Randolph | T J Meyers | Understudy/Swing |
 | Nurse, Mrs., Harriet Pawling | Melanie Vaughan | Understudy/Swing |
 | Nurse, Mrs., Harriet Pawling, Young Man sitting on the bank, Frieda, Betty, Celeste #1, Elaine, Celeste #2, Waitress | Victoria Brasser | Understudy/Swing |
-| Understudy/Swing | Victoria Clark | Understudy/Swing |
 | Yvonne, Naomi Eisen | Nancy Opel | Understudy/Swing |
 
 ## Cast Replacements
@@ -1631,11 +1631,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Casting | John Lyons, John S Lyons |
 | Company Manager | Richard Berg |
 | General Manager | Robert Kamlot |
-| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Music Preparation Supervisor | Christine Ambrose, Mathilde Pincus |
 | Production Stage Manager | Charles Blackwell, Fredric H Orner |
 | Stage Manager | Fredric H Orner, Loretta Robertson, Steven Shaw |
 | Technical Supervisor | Theatrical Services, Inc. |

@@ -131,9 +131,6 @@ people:
     - role: "Producer"
       name: "DuRoy &amp; LeMiastre, Inc."
       person_id: "pbp-duroyamplemiastreinc"
-    - role: "Producer"
-      name: "DuRoy & LeMiastre, Inc."
-      person_id: "ibdbp-duroylemiastreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -265,7 +262,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | DuRoy & LeMiastre, Inc., DuRoy &amp; LeMiastre, Inc. |
+| Producer | DuRoy &amp; LeMiastre, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew

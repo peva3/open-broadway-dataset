@@ -256,6 +256,9 @@ people:
     - role: "Press Representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
+    - role: "Vocal Coach"
+      name: "Timothy Monich"
+      person_id: "105085"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -432,7 +435,7 @@ No music credits recorded.
 | Production Stage Manager | Suzanne Egan |
 | Production Supervisor | Frank C Prince |
 | Stage Manager | Richard Humphrey |
-| Vocal Coach | Tim Monich |
+| Vocal Coach | Tim Monich, Timothy Monich |
 | company manager | David Lawlor |
 | general manager | Helen L Nickerson |
 | general press representative | Shirley Herz |

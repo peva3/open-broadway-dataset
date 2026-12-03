@@ -58,7 +58,10 @@ people:
       name: "David Bines"
       person_id: "21548"
   producers: []
-  crew: []
+  crew:
+    - role: "Production Supervisor"
+      name: "Sidney Luft"
+      person_id: "100124"
   orchestra:
     - instrument: "Piano"
       performer: "Hugh Martin"
@@ -105,7 +108,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,7 +190,9 @@ No producing and management credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Supervisor | Sidney Luft |
 
 ## Orchestra
 
@@ -220,7 +224,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

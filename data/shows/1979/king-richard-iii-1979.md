@@ -313,9 +313,6 @@ people:
     - role: "Producer"
       name: "Moe Septee"
       person_id: "81460"
-    - role: "Associate Producer"
-      name: "Porter Van Zandt"
-      person_id: "90351"
   crew:
     - role: "stage manager"
       name: "Bigelow Green"
@@ -341,6 +338,9 @@ people:
     - role: "Company Manager"
       name: "Mary Ellyn Devery"
       person_id: "75748"
+    - role: "Production Supervisor"
+      name: "Porter Van Zandt"
+      person_id: "90351"
     - role: "Production Stage Manager"
       name: "Nicholas Russiyan"
       person_id: "84610"
@@ -353,6 +353,9 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Diction Coach"
+      name: "Dr. Julia Cummings Wing"
+      person_id: "ibdbp-drjuliacummingswing"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,7 +516,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Porter Van Zandt |
 | Producer | Moe Septee, The Shubert Organization, Victor Potamkin |
 | associate producer | Porter Van Zandt |
 | producer | Moe Septee |
@@ -523,10 +525,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Mary Ellyn Devery |
+| Diction Coach | Dr. Julia Cummings Wing |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Max Eisen |
 | Press Representative | Robert Ganshaw |
 | Production Stage Manager | Nicholas Russiyan |
+| Production Supervisor | Porter Van Zandt |
 | Stage Manager | Bigelow Green |
 | company manager | Mary Ellyn Devery |
 | general manager | Marvin A Krauss |

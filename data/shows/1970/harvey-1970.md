@@ -167,6 +167,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "William R. Chumley, M.D., Judge Omar Gaffney"
+      performer: "Alexander Clark"
+      person_id: "2597"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -218,6 +224,18 @@ people:
       role: "Costume Design"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -231,6 +249,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "production stage manager"
       name: "Don Lamb"
@@ -250,6 +271,9 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
+    - role: "Production Stage Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,6 +425,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Duane Wilson; E. J. Lofgren; Lyman Sanderson, M.D. | Don Lamb | Understudy/Swing |
 | Judge Omar Gaffney; William R. Chumley, M.D. | Alexander Clark Jr. | Understudy/Swing |
 | Veta Louise Simmons | Dorothy Blackburn | Understudy/Swing |
+| William R. Chumley, M.D., Judge Omar Gaffney | Alexander Clark | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -429,8 +454,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -439,7 +467,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
-| Producer | Alfred De Liagre, Jr., The American National Theatre and Academy |
+| Producer | ANTA, Alfred De Liagre, Jr., The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -447,7 +475,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Lewis Harmon, Sol Jacobson |
-| Production Stage Manager | Bruce A Hoover, Don Lamb |
+| Production Stage Manager | Bruce A Hoover, Bruce Hoover, Don Lamb |
 | press representative | Sol Jacobson |
 | production stage manager | Don Lamb |
 
@@ -497,5 +525,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harvey (play)](https://en.wikipedia.org/wiki/Harvey_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/harvey-3509): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

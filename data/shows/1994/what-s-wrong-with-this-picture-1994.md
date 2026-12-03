@@ -269,6 +269,26 @@ people:
       role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Deborah Jensen"
+      person_id: "pbp-deborahjensen"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "David Stein"
+      person_id: "22313"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sue Gandy"
+      person_id: "101923"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Jean Paul Szczepanski"
+      person_id: "53841"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Tom Clark"
+      person_id: "105334"
   producers:
     - role: "producer"
       name: "David Stone"
@@ -533,9 +553,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Sue Gandy |
+| Assistant Costume Design by | Sue Gandy |
 | Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Lighting Design by | Jean Paul Szczepanski |
 | Assistant Scenic Design | David Stein, Deborah Jensen |
+| Assistant Scenic Design by | David Stein, Deborah Jensen |
 | Associate Sound Design | Tom Clark |
+| Associate Sound Design by | Tom Clark |
 | Costume Design | Ann Roth |
 | Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |

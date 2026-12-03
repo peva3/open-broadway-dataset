@@ -528,6 +528,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miller, Pluto, Gervase"
+      performer: "Dick Ensslen"
+      person_id: "23462"
+      covers: null
+      start: null
+      end: null
+    - character: "Nun, Miller's Wife, Duenna"
+      performer: "Eleanor Bergquist"
+      person_id: "28981"
+      covers: null
+      start: null
+      end: null
+    - character: "Knight"
+      performer: "Leon Shaw"
+      person_id: "66274"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -571,6 +589,30 @@ people:
       role: "Vocal Arrangements"
       name: "Oscar Kosarin"
       person_id: "86235"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Hill"
+      person_id: "92821"
+    - department: "music"
+      role: "Composer"
+      name: "John Hawkins"
+      person_id: "57675"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nevill Coghill"
+      person_id: "84468"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Richard Hill"
+      person_id: "92821"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Hawkins"
+      person_id: "57675"
     - department: "writing"
       role: "source material (based on books)"
       name: "Geoffrey Chaucer"
@@ -579,6 +621,14 @@ people:
       role: "bookwriter"
       name: "Martin Starkie"
       person_id: "75372"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Martin Starkie"
+      person_id: "75372"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nevill Coghill"
+      person_id: "84468"
     - department: "direction"
       role: "director"
       name: "Martin Starkie"
@@ -593,6 +643,10 @@ people:
       person_id: "98269"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Bert Michaels"
+      person_id: "9897"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Bert Michaels"
       person_id: "9897"
     - department: "design"
@@ -617,6 +671,18 @@ people:
       person_id: "68960"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek Cousins"
+      person_id: "23112"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -690,6 +756,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Casting Consultant"
+      name: "Esther Feinerman"
+      person_id: "31844"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -947,7 +1019,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gervase; Miller; Pluto | Richard Ensslen | Understudy/Swing |
 | Host | Roger Franklin | Understudy/Swing |
 | January; Steward | Garnett Smith | Understudy/Swing |
+| Knight | Leon Shaw | Understudy/Swing |
 | Merchant | Reid Shelton | Understudy/Swing |
+| Miller, Pluto, Gervase | Dick Ensslen | Understudy/Swing |
+| Nun, Miller's Wife, Duenna | Eleanor Bergquist | Understudy/Swing |
 | Old Woman; Wife of Bath | Evelyn Page | Understudy/Swing |
 | Prioress; Proserpina; Queen | Patricia Michaels | Understudy/Swing |
 | Robin | Tod Miller | Understudy/Swing |
@@ -970,9 +1045,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Gordon Lowry Harrell |
+| Composer | John Hawkins, Richard Hill |
+| Lyricist | Nevill Coghill |
 | Music Orchestrations | John Hawkins, Richard Hill |
 | Musical Director | Oscar Kosarin |
+| Orchestrator | John Hawkins, Richard Hill |
 | Vocal Arrangements | Oscar Kosarin |
+| Vocal arrangements by | Oscar Kosarin |
 | assistant conductor | Gordon Lowry Harrell |
 | composer | Richard Hill |
 | lyricist | Nevill Coghill |
@@ -983,6 +1062,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Bert Michaels |
 | Assistant Choreographer | Bert Michaels |
 | Choreographer | Sammy Bayes |
 | Director | Martin Starkie |
@@ -993,8 +1073,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Loudon Sainthill |
+| Costume Designer | Loudon Sainthill |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Derek Cousins |
+| Scenic Designer | Derek Cousins |
 | costume designer | Loudon Sainthill |
 | lighting designer | Jules Fisher |
 | scenic designer | Derek Cousins |
@@ -1011,8 +1094,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Roger Franklin |
+| Casting Consultant | Esther Feinerman |
 | Dance Captain | Bert Michaels |
 | General Manager | Ralph Roseman |
 | Music Contractor | Morris Stonzek |
@@ -1091,5 +1175,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Canterbury Tales (musical)](https://en.wikipedia.org/wiki/Canterbury_Tales_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/canterbury-tales-3455): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

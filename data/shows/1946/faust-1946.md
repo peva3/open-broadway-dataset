@@ -86,28 +86,35 @@ people:
       start: null
       end: null
       note: null
-    - character: "Faust learned philosopher"
+    - character: "Valentin (Marguerite's brother)"
+      performer: "Stephano Ballarini"
+      person_id: "ibdbp-stephanoballarini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faust (learned philosopher)"
       performer: "Pvt. Eugene Conley"
       person_id: "pbp-pvteugeneconley"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Siebel youth devoted to Marguerite"
+    - character: "Siebel (youth devoted to Marguerite)"
       performer: "Ivy Dale"
       person_id: "49173"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Martha neighbor of Marguerite"
+    - character: "Martha (neighbor of Marguerite)"
       performer: "Lydia Edwards"
       person_id: "70292"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Martha neighbor of Marguerite"
+    - character: "Martha (neighbor of Marguerite)"
       performer: "Philine Falco"
       person_id: "89644"
       billing: null
@@ -121,14 +128,14 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mephistopheles the evil one"
+    - character: "Mephistopheles (the evil one)"
       performer: "Harold Kravitt"
       person_id: "43338"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Valentin Marguerite's brother"
+    - character: "Valentin (Marguerite's brother)"
       performer: "Mostyn Thomas"
       person_id: "81988"
       billing: null
@@ -266,11 +273,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Faust learned philosopher | Pvt. Eugene Conley |
+| Faust (learned philosopher) | Pvt. Eugene Conley |
 | Marguerite | Mary Henderson |
-| Martha neighbor of Marguerite | Lydia Edwards |
-| Martha neighbor of Marguerite | Philine Falco |
-| Mephistopheles the evil one | Harold Kravitt |
+| Martha (neighbor of Marguerite) | Lydia Edwards |
+| Martha (neighbor of Marguerite) | Philine Falco |
+| Mephistopheles (the evil one) | Harold Kravitt |
 | Performer | Stephan Ballarini |
 | Performer | Virginia Blair |
 | Performer | Emily Kalter |
@@ -279,8 +286,9 @@ No pre-Broadway engagement recorded.
 | Performer | John Gurney |
 | Performer | Loraine Calcagno |
 | Performer | Mario Palermo |
-| Siebel youth devoted to Marguerite | Ivy Dale |
-| Valentin Marguerite's brother | Mostyn Thomas |
+| Siebel (youth devoted to Marguerite) | Ivy Dale |
+| Valentin (Marguerite's brother) | Mostyn Thomas |
+| Valentin (Marguerite's brother) | Stephano Ballarini |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -273,6 +273,9 @@ people:
     - role: "Stage Manager"
       name: "Edward R Fitzgerald"
       person_id: "28229"
+    - role: "Production Associate"
+      name: "Harvey Elliott"
+      person_id: "44561"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,6 +437,7 @@ No music credits recorded.
 | Company Manager | Harvey Elliott |
 | General Manager | Alan Wasser |
 | General Press Representative | Arthur Cantor Associates |
+| Production Associate | Harvey Elliott |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Ed Fitzgerald, Edward R Fitzgerald |
 | advertising | Ash  LeDonne |

@@ -207,7 +207,7 @@ people:
       note: null
     - character: "Host"
       performer: "Ted Chapin"
-      person_id: "pbp-tedchapin"
+      person_id: "ibdbp-tedchapin"
       billing: null
       start: null
       end: null

@@ -560,10 +560,6 @@ people:
       name: "Bambi Linn"
       person_id: "8095"
     - department: "direction"
-      role: "Director"
-      name: "John Strasberg"
-      person_id: "58617"
-    - department: "direction"
       role: "Assistant to the Director"
       name: "Peter Arnott"
       person_id: "89001"
@@ -728,12 +724,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-    - role: "General Manager"
-      name: "McCann & Nugent Productions, Inc."
-      person_id: "ibdbp-mccannnugentproductionsinc"
-    - role: "Advertising"
-      name: "Serino, Coyne & Nappi"
-      person_id: "ibdbp-serinocoynenappi"
+    - role: "Production Coordinator"
+      name: "Mary Nealon"
+      person_id: "76141"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -968,7 +961,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Director | Peter Arnott |
 | Co-Director | John Strasberg |
-| Director | Eva LeGallienne, John Strasberg |
+| Director | Eva LeGallienne |
 | Movement Director | Bambi Linn |
 | assistant to the director | Peter Arnott |
 | director | Eva Le Gallienne |
@@ -1009,15 +1002,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Skip Harris |
 | Casting | Johnson Liff Associates |
 | Company Manager | Steven Suskin |
-| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Marketing Assistant | James C. Ezzes |
 | Music Contractor | Seymour Red Press |
-| Production Coordinator | Mary T Nealon |
+| Production Coordinator | Mary Nealon, Mary T Nealon |
 | Production Stage Manager | Alan Hall |
 | Special Casting Consultant | Shirley Rich |
 | Stage Manager | Ruth E Rinklin |
