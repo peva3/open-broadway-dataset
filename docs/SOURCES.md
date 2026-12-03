@@ -424,8 +424,54 @@ carries one open licence.
   (`Nevin- Clarke Cerporation`). Neither path clears 0.9, so nothing was
   ingested.
 - **Limits:** free coverage is one 40-month window and touches 42 of the 519
-  gaps; 1930-05 onward needs a *Times* subscription (NYPL ProQuest). Recorded so
-  the free-Times idea is not re-opened.
+  gaps; 1930-05 onward needs a *Times* subscription (NYPL ProQuest). The window
+  stays **open** rather than closed because the column-aware retry described
+  below did not establish 0.9 precision — the data is there, the extractor is
+  not yet good enough.
+
+### The rest of the periodical shelf — enumerated, and empty
+
+A second enumeration on 2026-12-03 covered the titles the first census did not
+name. None of them is a cast-list source, and three do not exist as runs:
+
+  | Title | Result |
+  | --- | --- |
+  | *Theatre Arts Monthly* (`sim_theatre-arts_*`) | 381 items, **260 dated issues 1916–1939**; 163 gap shows within ±14 days, but a 12-show control (productions that already have ≥5 cast rows) found only **2 of 12** issues mentioning two or more of that show's cast names, and a 12-show gap sample found **0** titles with dotted rows. It is an essay/playtext monthly, not a credit source. |
+  | *The Stage* (`title:("the stage")`) | 4,131 items, every one a book or article about the stage; no New York trade-paper run. |
+  | *Morning Telegraph* | 28 items, all Louella Parsons syndicated film columns (1923) or unrelated Tyler, Texas material. |
+  | *New York Star* | 2 items: an 1882 Oscar Wilde interview and an 1886 book. |
+  | *Billboard* 1939+ | `collection:sim_billboard AND year:[1938 TO 1960]` returns **0**; the run ends in 1938. |
+  | *Playbill* | 789 title hits are college/regional programmes and McGill 19th-century playbills; `identifier:sim_playbill*` → 0 and `collection:pub_playbill` → **1** (a 1982 Playbill). No Broadway magazine run. |
+  | *Who's Who in the Theatre* | 22 editions 1912–1981, but every probe is lending-restricted (`whoswhointheatre1939park` → 401, `whoswhointheatre0000unse_v8l1` → 403) and none of `Dead End`, `The White Eagle`, `Cast of Characters`, `Original New York Production` appears in its searchable text. |
+
+**Verdict:** exhausted at 0 cast rows. The census is now complete for the free
+Internet Archive periodical shelf; the only title on it that prints casts is the
+*Times*, and only for 1927–1930.
+
+### The *Times* page coordinates — measured, and not yet good enough
+
+The plain-text extraction above was retried column-aware on the DjVu XML of the
+1927-12-27 issue (13.75 MB, 153,465 `<WORD>` tags). Coordinates are bottom-up
+(`coords="543,880,777,710"`, so `y0 > y1`) exactly as in Variety's scans, and the
+review page (page 23 of the issue) has the cast block at role-x ≈ 2712–3017 and
+actor-x ≈ 3130–3478, y ≈ 3374–3760.
+
+  - Cropping to that x band and grouping by y reproduces the 28-row *White Eagle*
+    table correctly, including `The Sun Watcher / Ralph Moana`,
+    `The Medicine Man of the Utes / John Mealey`, `Lady Mabel / Blanche Fleming`,
+    `Cash Hawkins / Forrest Huff`.
+  - Whole-page gutter detection fails: only the left margin is empty, so the
+    columns merge. Candidate clustering by `(x, y)` bins fails on the ±10 px OCR
+    jitter. Anchoring on the headline fails because the headline shares its OCR
+    line with adjacent prose.
+  - The working anchor is the **credit-paragraph terminator** (`… Theatre.`),
+    after which the rows begin at a stable role-x; a prototype keyed on it
+    extracted 11 of the 28 rows with correct names but prose prefixes bleeding
+    into the roles (`it was Lieutenant Alex McGrath / Arthur Kellar`).
+  - A control run over 15 productions that already have casts found **0** with a
+    usable block under the current anchor, so name precision for this path is
+    **not established**. The free window is therefore **open, not closed**: the
+    28-row table exists, but the extractor does not yet reach the 0.9 bar.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 

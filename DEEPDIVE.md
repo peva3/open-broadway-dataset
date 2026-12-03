@@ -83,6 +83,26 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-03 — The periodical shelf is enumerated; one window stays open
+
+The first census named four titles. The follow-up enumerated the rest of the
+shelf: *Theatre Arts Monthly* (260 dated issues, 1916–1939) reviews shows but
+prints no cast lists — a control of twelve productions with known casts found
+only two issues mentioning any of their players; *The Stage*, the *Morning
+Telegraph*, the *New York Star*, *Billboard* after 1938 and a *Playbill*
+magazine run do not exist on the Internet Archive; *Who's Who in the Theatre*
+is lending-restricted. That closes the free shelf.
+
+It also found one honest failure worth keeping. The *Times* prints a full
+28-row cast table for *The White Eagle*, and its DjVu XML carries the
+coordinates to isolate it (role-x ≈ 2712, actor-x ≈ 3130, with bottom-up y
+values as in Variety). But the extractor that finds the block by the
+credit-paragraph terminator recovers only 11 of 28 rows, with prose prefixes
+bleeding into the roles, and a control of fifteen cast-known productions found
+no usable block at all. So the free window is open, not closed: unlike Variety,
+where the source was too rare and too noisy, here the source is good and the
+parser is not yet good enough.
+
 ### 2026-12-03 — The New York Times is free for exactly forty months
 
 The periodical census started as a formality — *Billboard*, the *Clipper*, the
