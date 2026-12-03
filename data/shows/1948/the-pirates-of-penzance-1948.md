@@ -116,6 +116,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -136,12 +140,20 @@ people:
       role: "Staging"
       name: "Anna Bethell"
       person_id: "5504"
+    - department: "direction"
+      role: "Director"
+      name: "Anna Bethell"
+      person_id: "5504"
     - department: "design"
       role: "costume designer"
       name: "George Sheringham"
       person_id: "39397"
     - department: "design"
       role: "Costume Design"
+      name: "George Sheringham"
+      person_id: "39397"
+    - department: "design"
+      role: "Costume Designer"
       name: "George Sheringham"
       person_id: "39397"
   producers:
@@ -276,12 +288,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Anna Bethell |
 | Staging | Anna Bethell |
 | director | Anna Bethell |
 
@@ -290,6 +304,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Sheringham |
+| Costume Designer | George Sheringham |
 | costume designer | George Sheringham |
 
 ## Producing and Management
@@ -355,3 +370,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-new-century-theatre-vault-0000006195): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-1632): opening-night credits, orchestra and understudies.

@@ -317,19 +317,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-09-14"
+  last_week: "1980-11-23"
+  weeks: 11
+  total_gross: 435708
+  total_attendance: 40838
+  total_performances: 61
+  average_ticket: 10.67
+  average_capacity_pct: 69.0
+  best_week: "1980-09-28"
+  best_week_gross: 58915
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-09-14"
+      gross: 7824
+      attendance: 678
+      capacity_pct: 97.0
+      performances: 0
+    - week: "1980-09-21"
+      gross: 50683
+      attendance: 4250
+      capacity_pct: 76.0
+      performances: 0
+    - week: "1980-09-28"
+      gross: 58915
+      attendance: 4920
+      capacity_pct: 88.0
+      performances: 0
+    - week: "1980-10-05"
+      gross: 53822
+      attendance: 4818
+      capacity_pct: 77.0
+      performances: 5
+    - week: "1980-10-12"
+      gross: 51237
+      attendance: 4044
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 47349
+      attendance: 3799
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 47885
+      attendance: 4052
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 34157
+      attendance: 3354
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 33034
+      attendance: 3895
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 25204
+      attendance: 3381
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 25598
+      attendance: 3647
+      capacity_pct: 59.0
+      performances: 8
 wikipedia:
   title: "The Bacchae"
   url: "https://en.wikipedia.org/wiki/The_Bacchae"
@@ -348,11 +403,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -369,6 +422,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Bacchae
@@ -510,7 +566,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1980-09-14 |
+| Last report | 1980-11-23 |
+| Total gross | $435,708 |
+| Paid attendance | 40,838 |
+| Reported performances | 61 |
+| Average ticket | $10.67 |
+| Average capacity | 69.0% |
+| Best week | 1980-09-28 · $58,915 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -535,15 +603,13 @@ After the messenger has relayed this news, Agave arrives, carrying her son's blo
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bacchae](https://en.wikipedia.org/wiki/The_Bacchae) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bacchae-3967): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

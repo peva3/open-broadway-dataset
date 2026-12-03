@@ -506,6 +506,10 @@ people:
       role: "Musical Director"
       name: "Joseph Tushinsky"
       person_id: "60072"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Lehár"
+      person_id: "36252"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Stein"
@@ -516,6 +520,14 @@ people:
       person_id: "pbp-victorleon"
     - department: "writing"
       role: "Original Viennese Libretto"
+      name: "Leo Stein"
+      person_id: "66143"
+    - department: "writing"
+      role: "Original Viennese Libretto by"
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "writing"
+      role: "Original Viennese Libretto by"
       name: "Leo Stein"
       person_id: "66143"
     - department: "direction"
@@ -538,12 +550,24 @@ people:
       role: "Artistic Director"
       name: "Richard Eichberg"
       person_id: "92688"
+    - department: "direction"
+      role: "Director"
+      name: "John Pierce"
+      person_id: "58346"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
     - department: "design"
       role: "costume designer"
       name: "Eaves Costume Company"
       person_id: "26502"
     - department: "design"
       role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
+    - department: "design"
+      role: "Costume Designer"
       name: "Eaves Costume Company"
       person_id: "26502"
   producers:
@@ -556,6 +580,10 @@ people:
   crew: []
   orchestra:
     - instrument: "Based on \"L'Attache d'Ambassade\""
+      performer: "Henri Meilhac"
+      person_id: "45914"
+      chair: null
+    - instrument: "Based on \"L'Attache d'Ambassade\" by"
       performer: "Henri Meilhac"
       person_id: "45914"
       chair: null
@@ -734,6 +762,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Lehár |
 | Musical Director | Joseph Tushinsky |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
@@ -744,6 +773,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Richard Eichberg |
+| Director | Felix Brentano, John Pierce |
 | Staging | Felix Brentano, John Pierce |
 | artistic director | Richard Eichberg |
 | director (staging) | John Pierce |
@@ -753,6 +783,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company |
+| Costume Designer | Eaves Costume Company |
 | costume designer | Eaves Costume Company |
 
 ## Producing and Management
@@ -770,6 +801,7 @@ No stage crew credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "L'Attache d'Ambassade" | Henri Meilhac |
+| Based on "L'Attache d'Ambassade" by | Henri Meilhac |
 
 ## Other Credits
 
@@ -810,3 +842,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merry Widow](https://en.wikipedia.org/wiki/The_Merry_Widow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merry-widow-470604): opening-night credits, orchestra and understudies.

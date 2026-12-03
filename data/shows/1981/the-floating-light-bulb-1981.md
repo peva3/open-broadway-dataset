@@ -271,19 +271,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-04-19"
+  last_week: "1981-06-21"
+  weeks: 10
+  total_gross: 1260486
+  total_attendance: 76101
+  total_performances: 65
+  average_ticket: 16.56
+  average_capacity_pct: 81.4
+  best_week: "1981-04-26"
+  best_week_gross: 148282
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-04-19"
+      gross: 130816
+      attendance: 8231
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1981-04-26"
+      gross: 148282
+      attendance: 8670
+      capacity_pct: 94.0
+      performances: 0
+    - week: "1981-05-03"
+      gross: 146964
+      attendance: 8709
+      capacity_pct: 84.0
+      performances: 9
+    - week: "1981-05-10"
+      gross: 142491
+      attendance: 8797
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 120413
+      attendance: 8278
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 130212
+      attendance: 8673
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 130982
+      attendance: 7037
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 114800
+      attendance: 6390
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 114408
+      attendance: 6611
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 81118
+      attendance: 4705
+      capacity_pct: 51.0
+      performances: 8
 wikipedia:
   title: "The Floating Light Bulb"
   url: "https://en.wikipedia.org/wiki/The_Floating_Light_Bulb"
@@ -377,11 +427,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -397,6 +445,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -539,7 +590,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1981-04-19 |
+| Last report | 1981-06-21 |
+| Total gross | $1,260,486 |
+| Paid attendance | 76,101 |
+| Reported performances | 65 |
+| Average ticket | $16.56 |
+| Average capacity | 81.4% |
+| Best week | 1981-04-26 · $148,282 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -567,16 +630,14 @@ When talent agent Jerry Wexler arrives at the house, seemingly to audition Paul,
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Floating Light Bulb](https://en.wikipedia.org/wiki/The_Floating_Light_Bulb) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-floating-light-bulb-4112): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

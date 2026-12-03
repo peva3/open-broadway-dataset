@@ -643,19 +643,444 @@ people:
       character: "Roy Cohn"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1993-04-18"
+  last_week: "1994-12-04"
+  weeks: 85
+  total_gross: 22244054
+  total_attendance: 477469
+  total_performances: 584
+  average_ticket: 46.59
+  average_capacity_pct: 82.5
+  best_week: "1994-01-02"
+  best_week_gross: 400930
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1993-04-18"
+      gross: 183824
+      attendance: 4615
+      capacity_pct: 83.0
+      performances: 0
+    - week: "1993-04-25"
+      gross: 218965
+      attendance: 6041
+      capacity_pct: 93.0
+      performances: 0
+    - week: "1993-05-02"
+      gross: 230845
+      attendance: 6073
+      capacity_pct: 93.0
+      performances: 0
+    - week: "1993-05-09"
+      gross: 239911
+      attendance: 7156
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1993-05-16"
+      gross: 290117
+      attendance: 6894
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1993-05-23"
+      gross: 334209
+      attendance: 6761
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1993-05-30"
+      gross: 338817
+      attendance: 7063
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1993-06-06"
+      gross: 326121
+      attendance: 6711
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1993-06-13"
+      gross: 351448
+      attendance: 7257
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1993-06-20"
+      gross: 353712
+      attendance: 7280
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1993-06-27"
+      gross: 353572
+      attendance: 7269
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1993-07-04"
+      gross: 341630
+      attendance: 6996
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1993-07-11"
+      gross: 308375
+      attendance: 6313
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1993-07-18"
+      gross: 339697
+      attendance: 6920
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1993-07-25"
+      gross: 347161
+      attendance: 7020
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1993-08-01"
+      gross: 349977
+      attendance: 7085
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1993-08-08"
+      gross: 331492
+      attendance: 6604
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1993-08-15"
+      gross: 347598
+      attendance: 6979
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1993-08-22"
+      gross: 191422
+      attendance: 3753
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-08-29"
+      gross: 193325
+      attendance: 3773
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-09-05"
+      gross: 214280
+      attendance: 3769
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-09-12"
+      gross: 192899
+      attendance: 3765
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-09-19"
+      gross: 194117
+      attendance: 3759
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-09-26"
+      gross: 192961
+      attendance: 3766
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-10-03"
+      gross: 188358
+      attendance: 3773
+      capacity_pct: 101.0
+      performances: 4
+    - week: "1993-10-10"
+      gross: 94197
+      attendance: 1880
+      capacity_pct: 101.0
+      performances: 2
+    - week: "1993-10-24"
+      gross: 40563
+      attendance: 884
+      capacity_pct: 95.0
+      performances: 0
+    - week: "1993-10-31"
+      gross: 260999
+      attendance: 5508
+      capacity_pct: 84.0
+      performances: 2
+    - week: "1993-11-07"
+      gross: 206966
+      attendance: 4587
+      capacity_pct: 82.0
+      performances: 1
+    - week: "1993-11-14"
+      gross: 230221
+      attendance: 5219
+      capacity_pct: 80.0
+      performances: 1
+    - week: "1993-11-21"
+      gross: 153125
+      attendance: 3594
+      capacity_pct: 48.0
+      performances: 0
+    - week: "1993-11-28"
+      gross: 253029
+      attendance: 5140
+      capacity_pct: 79.0
+      performances: 6
+    - week: "1993-12-05"
+      gross: 347936
+      attendance: 7163
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1993-12-12"
+      gross: 351083
+      attendance: 7349
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1993-12-19"
+      gross: 330518
+      attendance: 6746
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1993-12-26"
+      gross: 379176
+      attendance: 7273
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1994-01-02"
+      gross: 400930
+      attendance: 7554
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1994-01-09"
+      gross: 377837
+      attendance: 7213
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1994-01-16"
+      gross: 394655
+      attendance: 7376
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1994-01-23"
+      gross: 332298
+      attendance: 6225
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1994-01-30"
+      gross: 335230
+      attendance: 6290
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1994-02-06"
+      gross: 311498
+      attendance: 5942
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1994-02-13"
+      gross: 301545
+      attendance: 5797
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1994-02-20"
+      gross: 319095
+      attendance: 6021
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1994-02-27"
+      gross: 302497
+      attendance: 5857
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1994-03-06"
+      gross: 281720
+      attendance: 5488
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1994-03-13"
+      gross: 278559
+      attendance: 5472
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1994-03-20"
+      gross: 277910
+      attendance: 5557
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1994-03-27"
+      gross: 278106
+      attendance: 5685
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1994-04-03"
+      gross: 322519
+      attendance: 6284
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1994-04-10"
+      gross: 270165
+      attendance: 5389
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1994-04-17"
+      gross: 260552
+      attendance: 5196
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1994-04-24"
+      gross: 273899
+      attendance: 5456
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1994-05-01"
+      gross: 258367
+      attendance: 5168
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1994-05-08"
+      gross: 207905
+      attendance: 4502
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1994-05-15"
+      gross: 217887
+      attendance: 4741
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1994-05-22"
+      gross: 237269
+      attendance: 5069
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1994-05-29"
+      gross: 220314
+      attendance: 4982
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1994-06-05"
+      gross: 187645
+      attendance: 4200
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1994-06-12"
+      gross: 208542
+      attendance: 5059
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1994-06-19"
+      gross: 248578
+      attendance: 5412
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1994-06-26"
+      gross: 385073
+      attendance: 7400
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1994-07-03"
+      gross: 275495
+      attendance: 5765
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1994-07-10"
+      gross: 196451
+      attendance: 4685
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1994-07-17"
+      gross: 239192
+      attendance: 5696
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1994-07-24"
+      gross: 244102
+      attendance: 6061
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1994-07-31"
+      gross: 258410
+      attendance: 6433
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1994-08-07"
+      gross: 234104
+      attendance: 5872
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1994-08-14"
+      gross: 261896
+      attendance: 6499
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1994-08-21"
+      gross: 256581
+      attendance: 6526
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1994-08-28"
+      gross: 233037
+      attendance: 5999
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1994-09-04"
+      gross: 264098
+      attendance: 6379
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1994-09-11"
+      gross: 162344
+      attendance: 4262
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1994-09-18"
+      gross: 176627
+      attendance: 4526
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1994-09-25"
+      gross: 202410
+      attendance: 5105
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1994-10-02"
+      gross: 186707
+      attendance: 4760
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1994-10-09"
+      gross: 233408
+      attendance: 5653
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1994-10-16"
+      gross: 206061
+      attendance: 5256
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1994-10-23"
+      gross: 174931
+      attendance: 4420
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1994-10-30"
+      gross: 154480
+      attendance: 3865
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1994-11-06"
+      gross: 154774
+      attendance: 3914
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1994-11-13"
+      gross: 192972
+      attendance: 4849
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1994-11-20"
+      gross: 206753
+      attendance: 5269
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1994-11-27"
+      gross: 297222
+      attendance: 6442
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1994-12-04"
+      gross: 338758
+      attendance: 7160
+      capacity_pct: 96.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -1035,11 +1460,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1050,6 +1473,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1248,7 +1674,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 85 |
+| First report | 1993-04-18 |
+| Last report | 1994-12-04 |
+| Total gross | $22,244,054 |
+| Paid attendance | 477,469 |
+| Reported performances | 584 |
+| Average ticket | $46.59 |
+| Average capacity | 82.5% |
+| Best week | 1994-01-02 · $400,930 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1296,16 +1734,16 @@ In Tony Kushner's Pulitzer Prize-winning play, set in 1980s New York City, a gay
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angels-in-america-millennium-approaches-4569): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -820,19 +820,79 @@ people:
       character: "Laurey's Friend; Singing Ensemble"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-08-24"
+  weeks: 12
+  total_gross: 1438872
+  total_attendance: 92592
+  total_performances: 96
+  average_ticket: 15.54
+  average_capacity_pct: 69.6
+  best_week: "1980-06-29"
+  best_week_gross: 146993
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 123784
+      attendance: 7167
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 125470
+      attendance: 7658
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 142681
+      attendance: 8470
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 146993
+      attendance: 9277
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 106438
+      attendance: 7083
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 110276
+      attendance: 7477
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 105474
+      attendance: 7011
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 109258
+      attendance: 7311
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 109699
+      attendance: 7415
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 111317
+      attendance: 7507
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 104061
+      attendance: 6976
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 143421
+      attendance: 9240
+      capacity_pct: 83.0
+      performances: 8
 wikipedia:
   title: "Oklahoma!"
   url: "https://en.wikipedia.org/wiki/Oklahoma%21"
@@ -926,11 +986,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -946,6 +1004,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1188,7 +1249,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1980-06-08 |
+| Last report | 1980-08-24 |
+| Total gross | $1,438,872 |
+| Paid attendance | 92,592 |
+| Reported performances | 96 |
+| Average ticket | $15.54 |
+| Average capacity | 69.6% |
+| Best week | 1980-06-29 · $146,993 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1220,11 +1293,8 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1232,5 +1302,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-palace-theatre-vault-0000009151): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oklahoma-3825): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

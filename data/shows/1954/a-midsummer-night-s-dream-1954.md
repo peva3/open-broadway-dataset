@@ -581,6 +581,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -615,6 +619,14 @@ people:
       person_id: "pbp-christopherironside"
     - department: "design"
       role: "Costume Design"
+      name: "Robin Ironside"
+      person_id: "95142"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Ironside"
+      person_id: "pbp-christopherironside"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robin Ironside"
       person_id: "95142"
   producers:
@@ -670,6 +682,9 @@ people:
     - role: "Publicity Manager for Old Vic"
       name: "Patrick Ide"
       person_id: "pbp-patrickide"
+    - role: "Company Manager"
+      name: "Edward Haas"
+      person_id: "27946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -876,6 +891,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Christopher Ironside, Robin Ironside |
+| Costume Designer | Christopher Ironside, Robin Ironside |
 | costume designer | Robin Ironside |
 
 ## Producing and Management
@@ -894,7 +910,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Michael Bell |
 | Business Manager | Douglas Morris |
-| Company Manager | Edward A Haas |
+| Company Manager | Edward A Haas, Edward Haas |
 | General Press Representative | Martin Feinstein |
 | Production Manager for The Old Vic, London | J.A. Titcombe |
 | Publicity Manager for Old Vic | Patrick Ide |
@@ -956,3 +972,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-midsummer-nights-dream-metropolitan-opera-house-vault-0000012870): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-midsummer-nights-dream-13339): opening-night credits, orchestra and understudies.

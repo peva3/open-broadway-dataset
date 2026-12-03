@@ -286,17 +286,17 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1995-03-19"
-  last_week: "1995-11-26"
-  weeks: 37
-  total_gross: 4589010
-  total_attendance: 155631
-  total_performances: 277
-  average_ticket: 29.49
-  average_capacity_pct: 67.1
-  best_week: "1995-05-21"
-  best_week_gross: 171435
+  last_week: "1995-12-31"
+  weeks: 42
+  total_gross: 5342140
+  total_attendance: 179225
+  total_performances: 317
+  average_ticket: 29.81
+  average_capacity_pct: 68.1
+  best_week: "1995-12-31"
+  best_week_gross: 239033
   coverage_end: "2026-11-22"
   weekly:
     - week: "1995-03-19"
@@ -484,6 +484,31 @@ box_office:
       attendance: 3970
       capacity_pct: 64.0
       performances: 8
+    - week: "1995-12-03"
+      gross: 137313
+      attendance: 4664
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1995-12-10"
+      gross: 134476
+      attendance: 4646
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1995-12-17"
+      gross: 126642
+      attendance: 4142
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1995-12-24"
+      gross: 115666
+      attendance: 3826
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1995-12-31"
+      gross: 239033
+      attendance: 6316
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
   title: "Having Our Say: The Delany Sisters' First 100 Years"
   url: "https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years"
@@ -595,7 +620,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -750,15 +775,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 37 |
+| Reported weeks | 42 |
 | First report | 1995-03-19 |
-| Last report | 1995-11-26 |
-| Total gross | $4,589,010 |
-| Paid attendance | 155,631 |
-| Reported performances | 277 |
-| Average ticket | $29.49 |
-| Average capacity | 67.1% |
-| Best week | 1995-05-21 · $171,435 |
+| Last report | 1995-12-31 |
+| Total gross | $5,342,140 |
+| Paid attendance | 179,225 |
+| Reported performances | 317 |
+| Average ticket | $29.81 |
+| Average capacity | 68.1% |
+| Best week | 1995-12-31 · $239,033 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -799,6 +824,6 @@ Adapted for the stage by Emily Mann, Having Our Say is an enthralling full-lengt
 - `wikipedia` — [Having Our Say: The Delany Sisters' First 100 Years](https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/having-our-say-booth-theatre-vault-0000001675): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/having-our-say-4293): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

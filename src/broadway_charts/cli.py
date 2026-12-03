@@ -45,6 +45,8 @@ from .playbill_shows import apply as apply_playbill
 from .playbill_shows import cached_credits, choose as choose_playbill
 from .playbill_shows import fetch_credits, fill as fill_playbill, person_index, person_key
 from .playbill_shows import load_entries, save_entries, search, title_key
+from .ibdb_grosses import load_cache as load_ibdb_grosses
+from .ibdb_grosses import merge as merge_ibdb_grosses
 from .ibdb_wayback import fill as fill_ibdb
 from .ibdb_wayback import load_pages as load_ibdb_pages
 from .render import file_slug, render_show
@@ -128,6 +130,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--ibdb-wayback", type=Path, default=Path("data/cache/ibdb_wayback/pages"),
         help="Parsed archived IBDB pages written by scripts/fetch_ibdb_wayback.py",
+    )
+    gen.add_argument(
+        "--ibdb-grosses", type=Path, default=Path("data/cache/ibdb_grosses"),
+        help="Weekly grosses parsed from IBDB pages by scripts/build_ibdb_grosses.py",
     )
     gen.add_argument(
         "--ibdb-live", type=Path, default=Path("data/cache/ibdb_live/pages"),
@@ -327,6 +333,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     scan_sources: dict[str, str] = {}
     ibdb_sources: dict[str, str] = {}
     ibdb_pages = load_ibdb_pages(args.ibdb_wayback) if args.ibdb_wayback.is_dir() else {}
+    ibdb_grosses = load_ibdb_grosses(args.ibdb_grosses) if args.ibdb_grosses.is_dir() else {}
     # Live pages win over archived ones: the 2023+ site prints rows the 2019
     # snapshot never had, and the harvester only writes shows it verified.
     if args.ibdb_live.is_dir():
@@ -483,6 +490,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     matched_vault = 0
     matched_scans = 0
     matched_ibdb = 0
+    matched_ibdb_grosses = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
@@ -496,6 +504,12 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
             ]
             if labels:
                 box_office = replace(box_office, source="+".join(labels))
+        weeks = ibdb_grosses.get(show.id)
+        if weeks:
+            merged_grosses = merge_ibdb_grosses(box_office, weeks)
+            if merged_grosses is not box_office:
+                box_office = merged_grosses
+                matched_ibdb_grosses += 1
         awards = awards_by_show.get(show.id, [])
         synopsis = cached_synopsis(args.synopsis, synopsis_ids.get(show.id, show.id))
         matched_wiki += bool(wiki)
@@ -541,7 +555,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
         f"synopsis {matched_synopsis}, variety {matched_variety}, "
         f"bestplays {matched_bestplays}, vault {matched_vault}, scans {matched_scans}, "
-        f"ibdb {matched_ibdb})"
+        f"ibdb {matched_ibdb}, ibdb-grosses {matched_ibdb_grosses})"
     )
     return 0
 

@@ -252,19 +252,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2019-09-15"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "2019-09-08"
   last_week: "2020-01-05"
-  weeks: 17
-  total_gross: 7064955
-  total_attendance: 84834
+  weeks: 18
+  total_gross: 7258064
+  total_attendance: 88119
   total_performances: 113
-  average_ticket: 83.28
-  average_capacity_pct: 70.1
+  average_ticket: 82.37
+  average_capacity_pct: 70.6
   best_week: "2019-12-29"
   best_week_gross: 714997
   coverage_end: "2026-11-22"
   weekly:
+    - week: "2019-09-08"
+      gross: 193109
+      attendance: 3285
+      capacity_pct: 80.0
+      performances: 0
     - week: "2019-09-15"
       gross: 258348
       attendance: 6725
@@ -385,7 +390,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -510,14 +515,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 17 |
-| First report | 2019-09-15 |
+| Reported weeks | 18 |
+| First report | 2019-09-08 |
 | Last report | 2020-01-05 |
-| Total gross | $7,064,955 |
-| Paid attendance | 84,834 |
+| Total gross | $7,258,064 |
+| Paid attendance | 88,119 |
 | Reported performances | 113 |
-| Average ticket | $83.28 |
-| Average capacity | 70.1% |
+| Average ticket | $82.37 |
+| Average capacity | 70.6% |
 | Best week | 2019-12-29 · $714,997 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -552,4 +557,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/derren-brown-secretcort-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/derren-brown-secret-522958): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

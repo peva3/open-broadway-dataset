@@ -609,19 +609,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-04-17"
+  last_week: "1983-05-15"
+  weeks: 5
+  total_gross: 591314
+  total_attendance: 35888
+  total_performances: 42
+  average_ticket: 16.48
+  average_capacity_pct: 46.6
+  best_week: "1983-05-01"
+  best_week_gross: 156387
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-04-17"
+      gross: 23930
+      attendance: 1658
+      capacity_pct: 51.0
+      performances: 0
+    - week: "1983-04-24"
+      gross: 137345
+      attendance: 8834
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1983-05-01"
+      gross: 156387
+      attendance: 9719
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 131394
+      attendance: 7909
+      capacity_pct: 45.0
+      performances: 9
+    - week: "1983-05-15"
+      gross: 142258
+      attendance: 7768
+      capacity_pct: 46.0
+      performances: 17
 wikipedia:
   title: "Dance a Little Closer"
   url: "https://en.wikipedia.org/wiki/Dance_a_Little_Closer"
@@ -640,12 +665,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -663,6 +686,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Dance a Little Closer
@@ -863,7 +889,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1983-04-17 |
+| Last report | 1983-05-15 |
+| Total gross | $591,314 |
+| Paid attendance | 35,888 |
+| Reported performances | 42 |
+| Average ticket | $16.48 |
+| Average capacity | 46.6% |
+| Best week | 1983-05-01 · $156,387 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -881,16 +919,14 @@ No plot summary recorded.
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dance a Little Closer](https://en.wikipedia.org/wiki/Dance_a_Little_Closer) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-a-little-closer-4227): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

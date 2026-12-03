@@ -620,19 +620,99 @@ people:
       character: "Sexton"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-10-07"
+  last_week: "1985-01-20"
+  weeks: 16
+  total_gross: 4668586
+  total_attendance: 181064
+  total_performances: 112
+  average_ticket: 25.78
+  average_capacity_pct: 81.0
+  best_week: "1984-12-09"
+  best_week_gross: 361211
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-10-07"
+      gross: 54805
+      attendance: 3532
+      capacity_pct: 91.0
+      performances: 0
+    - week: "1984-10-14"
+      gross: 167235
+      attendance: 8352
+      capacity_pct: 54.0
+      performances: 1
+    - week: "1984-10-21"
+      gross: 281013
+      attendance: 11046
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1984-10-28"
+      gross: 339241
+      attendance: 12782
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1984-11-04"
+      gross: 325856
+      attendance: 12604
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 351233
+      attendance: 12964
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 342890
+      attendance: 13134
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 358017
+      attendance: 13064
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 272510
+      attendance: 11547
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 361211
+      attendance: 14760
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 348466
+      attendance: 12674
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 190734
+      attendance: 7610
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 312352
+      attendance: 11364
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 295507
+      attendance: 11303
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1985-01-13"
+      gross: 330743
+      attendance: 12276
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 336773
+      attendance: 12052
+      capacity_pct: 93.0
+      performances: 7
 wikipedia:
   title: "Much Ado About Nothing"
   url: "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing"
@@ -816,10 +896,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -835,6 +913,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1045,7 +1126,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1984-10-07 |
+| Last report | 1985-01-20 |
+| Total gross | $4,668,586 |
+| Paid attendance | 181,064 |
+| Reported performances | 112 |
+| Average ticket | $25.78 |
+| Average capacity | 81.0% |
+| Best week | 1984-12-09 · $361,211 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1079,11 +1172,8 @@ A celebration of true love, friendship, and wit, Much Ado About Nothing features
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1091,5 +1181,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-george-gershwin-theatre-vault-0000011047): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/much-ado-about-nothing-4347): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -2115,19 +2115,119 @@ people:
       character: "Trainer; Ensemble; Kraven the Hunter; Meeks; Electro; Kraven the Hunter; Kong; Meeks"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2011-04-17"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "2010-11-28"
   last_week: "2014-01-05"
-  weeks: 140
-  total_gross: 187132427
-  total_attendance: 1820155
+  weeks: 160
+  total_gross: 212406040
+  total_attendance: 2067661
   total_performances: 1066
-  average_ticket: 102.81
-  average_capacity_pct: 86.5
+  average_ticket: 102.73
+  average_capacity_pct: 87.6
   best_week: "2012-01-01"
   best_week_gross: 2941794
   coverage_end: "2026-11-22"
   weekly:
+    - week: "2010-11-28"
+      gross: 200605
+      attendance: 1923
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2010-12-05"
+      gross: 919457
+      attendance: 9468
+      capacity_pct: 98.0
+      performances: 0
+    - week: "2010-12-12"
+      gross: 911682
+      attendance: 9595
+      capacity_pct: 99.0
+      performances: 0
+    - week: "2010-12-19"
+      gross: 1036133
+      attendance: 11455
+      capacity_pct: 99.0
+      performances: 0
+    - week: "2010-12-26"
+      gross: 944138
+      attendance: 7720
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2011-01-02"
+      gross: 1880833
+      attendance: 15443
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2011-01-09"
+      gross: 1588514
+      attendance: 15443
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2011-01-16"
+      gross: 1258330
+      attendance: 11590
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2011-01-23"
+      gross: 1338162
+      attendance: 12849
+      capacity_pct: 95.0
+      performances: 0
+    - week: "2011-01-30"
+      gross: 1293098
+      attendance: 12455
+      capacity_pct: 92.0
+      performances: 0
+    - week: "2011-02-06"
+      gross: 1297283
+      attendance: 13097
+      capacity_pct: 85.0
+      performances: 0
+    - week: "2011-02-13"
+      gross: 1330014
+      attendance: 14449
+      capacity_pct: 94.0
+      performances: 0
+    - week: "2011-02-20"
+      gross: 1476828
+      attendance: 14115
+      capacity_pct: 91.0
+      performances: 0
+    - week: "2011-02-27"
+      gross: 1559341
+      attendance: 15452
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2011-03-06"
+      gross: 1281776
+      attendance: 13043
+      capacity_pct: 84.0
+      performances: 0
+    - week: "2011-03-13"
+      gross: 1360683
+      attendance: 14916
+      capacity_pct: 97.0
+      performances: 0
+    - week: "2011-03-20"
+      gross: 1405868
+      attendance: 13097
+      capacity_pct: 97.0
+      performances: 0
+    - week: "2011-03-27"
+      gross: 1517600
+      attendance: 14670
+      capacity_pct: 95.0
+      performances: 0
+    - week: "2011-04-03"
+      gross: 1387356
+      attendance: 13595
+      capacity_pct: 88.0
+      performances: 0
+    - week: "2011-04-10"
+      gross: 1285912
+      attendance: 13131
+      capacity_pct: 85.0
+      performances: 0
     - week: "2011-04-17"
       gross: 1381937
       attendance: 13724
@@ -2984,7 +3084,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -3447,14 +3547,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 140 |
-| First report | 2011-04-17 |
+| Reported weeks | 160 |
+| First report | 2010-11-28 |
 | Last report | 2014-01-05 |
-| Total gross | $187,132,427 |
-| Paid attendance | 1,820,155 |
+| Total gross | $212,406,040 |
+| Paid attendance | 2,067,661 |
 | Reported performances | 1,066 |
-| Average ticket | $102.81 |
-| Average capacity | 86.5% |
+| Average ticket | $102.73 |
+| Average capacity | 87.6% |
 | Best week | 2012-01-01 · $2,941,794 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -3503,6 +3603,6 @@ Peter wants to spend more time with Mary Jane after missing the opening night of
 - `wikipedia` — [Spider-Man: Turn Off the Dark](https://en.wikipedia.org/wiki/Spider-Man%3A_Turn_Off_the_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spider-man-turn-off-the-dark-488485): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

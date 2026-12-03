@@ -138,6 +138,10 @@ people:
       role: "Assistant Director"
       name: "Jess Kimmel"
       person_id: "55080"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -150,6 +154,10 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -299,6 +307,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Jess Kimmel |
+| Director | José Ferrer |
 | Staging | José Ferrer |
 | director (staging) | José Ferrer |
 
@@ -307,6 +316,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | costume designer | Emeline Roche |
 | production designer | Raoul Pène+Du+Bois |
 
@@ -376,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charley's Aunt](https://en.wikipedia.org/wiki/Charley%27s_Aunt) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charleys-aunt-477929): opening-night credits, orchestra and understudies.

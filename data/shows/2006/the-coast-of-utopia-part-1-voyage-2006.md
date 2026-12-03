@@ -869,19 +869,164 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2006-10-22"
+  last_week: "2007-05-13"
+  weeks: 29
+  total_gross: 11762335
+  total_attendance: 170533
+  total_performances: 121
+  average_ticket: 68.97
+  average_capacity_pct: 91.0
+  best_week: "2006-12-31"
+  best_week_gross: 619198
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2006-10-22"
+      gross: 280898
+      attendance: 5671
+      capacity_pct: 90.0
+      performances: 0
+    - week: "2006-10-29"
+      gross: 348165
+      attendance: 6945
+      capacity_pct: 95.0
+      performances: 0
+    - week: "2006-11-05"
+      gross: 378797
+      attendance: 7888
+      capacity_pct: 94.0
+      performances: 0
+    - week: "2006-11-12"
+      gross: 201078
+      attendance: 3090
+      capacity_pct: 98.0
+      performances: 0
+    - week: "2006-11-19"
+      gross: 181448
+      attendance: 2906
+      capacity_pct: 93.0
+      performances: 0
+    - week: "2006-11-26"
+      gross: 254425
+      attendance: 3885
+      capacity_pct: 93.0
+      performances: 0
+    - week: "2006-12-03"
+      gross: 31766
+      attendance: 453
+      capacity_pct: 43.0
+      performances: 1
+    - week: "2006-12-10"
+      gross: 232330
+      attendance: 4898
+      capacity_pct: 94.0
+      performances: 1
+    - week: "2006-12-17"
+      gross: 348314
+      attendance: 6733
+      capacity_pct: 92.0
+      performances: 2
+    - week: "2006-12-24"
+      gross: 363712
+      attendance: 6263
+      capacity_pct: 85.0
+      performances: 4
+    - week: "2006-12-31"
+      gross: 619198
+      attendance: 8099
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2007-01-07"
+      gross: 279148
+      attendance: 4043
+      capacity_pct: 97.0
+      performances: 4
+    - week: "2007-01-14"
+      gross: 287282
+      attendance: 4051
+      capacity_pct: 97.0
+      performances: 4
+    - week: "2007-01-21"
+      gross: 299449
+      attendance: 4107
+      capacity_pct: 98.0
+      performances: 4
+    - week: "2007-02-04"
+      gross: 255524
+      attendance: 4923
+      capacity_pct: 94.0
+      performances: 1
+    - week: "2007-02-11"
+      gross: 369977
+      attendance: 6725
+      capacity_pct: 92.0
+      performances: 2
+    - week: "2007-02-18"
+      gross: 398896
+      attendance: 6420
+      capacity_pct: 88.0
+      performances: 3
+    - week: "2007-02-25"
+      gross: 538932
+      attendance: 7926
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2007-03-04"
+      gross: 516380
+      attendance: 7660
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2007-03-11"
+      gross: 530101
+      attendance: 7756
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2007-03-18"
+      gross: 576164
+      attendance: 6720
+      capacity_pct: 92.0
+      performances: 7
+    - week: "2007-03-25"
+      gross: 569335
+      attendance: 6593
+      capacity_pct: 90.0
+      performances: 7
+    - week: "2007-04-01"
+      gross: 550554
+      attendance: 6530
+      capacity_pct: 89.0
+      performances: 7
+    - week: "2007-04-08"
+      gross: 563793
+      attendance: 6716
+      capacity_pct: 92.0
+      performances: 7
+    - week: "2007-04-15"
+      gross: 565301
+      attendance: 6771
+      capacity_pct: 92.0
+      performances: 7
+    - week: "2007-04-22"
+      gross: 573276
+      attendance: 6680
+      capacity_pct: 91.0
+      performances: 7
+    - week: "2007-04-29"
+      gross: 543619
+      attendance: 6609
+      capacity_pct: 90.0
+      performances: 7
+    - week: "2007-05-06"
+      gross: 564505
+      attendance: 6717
+      capacity_pct: 92.0
+      performances: 7
+    - week: "2007-05-13"
+      gross: 539968
+      attendance: 6755
+      capacity_pct: 92.0
+      performances: 7
 wikipedia:
   title: null
   url: null
@@ -901,10 +1046,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -917,6 +1060,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Coast of Utopia: Part 1 - Voyage
@@ -1162,7 +1308,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 29 |
+| First report | 2006-10-22 |
+| Last report | 2007-05-13 |
+| Total gross | $11,762,335 |
+| Paid attendance | 170,533 |
+| Reported performances | 121 |
+| Average ticket | $68.97 |
+| Average capacity | 91.0% |
+| Best week | 2006-12-31 · $619,198 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1178,15 +1336,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-coast-of-utopia-part-1-voyage-442570): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

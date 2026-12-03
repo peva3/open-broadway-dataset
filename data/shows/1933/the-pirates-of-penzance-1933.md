@@ -343,6 +343,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -355,12 +359,20 @@ people:
       role: "Libretto"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
@@ -371,6 +383,10 @@ people:
       role: "Costume Design"
       name: "Brooks Costume Company"
       person_id: "13092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "Producer"
       name: "Milton Aborn"
@@ -531,12 +547,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -545,6 +564,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -609,3 +629,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-majestic-theatre-vault-0000013298): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-7916): opening-night credits, orchestra and understudies.

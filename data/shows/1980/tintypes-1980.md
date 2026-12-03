@@ -389,19 +389,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-10-19"
+  last_week: "1981-01-11"
+  weeks: 13
+  total_gross: 562816
+  total_attendance: 38771
+  total_performances: 93
+  average_ticket: 14.52
+  average_capacity_pct: 46.4
+  best_week: "1980-11-30"
+  best_week_gross: 56197
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-10-19"
+      gross: 31282
+      attendance: 3267
+      capacity_pct: 51.0
+      performances: 0
+    - week: "1980-10-26"
+      gross: 42810
+      attendance: 3852
+      capacity_pct: 60.0
+      performances: 5
+    - week: "1980-11-02"
+      gross: 38574
+      attendance: 2725
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 50538
+      attendance: 3222
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 46498
+      attendance: 2559
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 36130
+      attendance: 2193
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 56197
+      attendance: 3491
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 46220
+      attendance: 2752
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 39241
+      attendance: 2631
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 33881
+      attendance: 2794
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 45469
+      attendance: 2869
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 52230
+      attendance: 3333
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 43746
+      attendance: 3083
+      capacity_pct: 48.0
+      performances: 8
 wikipedia:
   title: "Tintypes"
   url: "https://en.wikipedia.org/wiki/Tintypes"
@@ -555,10 +620,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -575,6 +638,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -755,7 +821,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1980-10-19 |
+| Last report | 1981-01-11 |
+| Total gross | $562,816 |
+| Paid attendance | 38,771 |
+| Reported performances | 93 |
+| Average ticket | $14.52 |
+| Average capacity | 46.4% |
+| Best week | 1980-11-30 · $56,197 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -785,17 +863,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tintypes](https://en.wikipedia.org/wiki/Tintypes) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tintypes-3973): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

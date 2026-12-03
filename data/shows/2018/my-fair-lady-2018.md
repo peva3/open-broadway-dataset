@@ -1276,14 +1276,14 @@ people:
       character: "Swing; Ms. Clara Eynsford-Hill; Eliza Doolittle; Flower Girl; Higgins' Maid; Hostess; Lady Boxington; Mrs. Eynsford-Hill; Queen of Transylvania"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2018-03-18"
   last_week: "2019-07-07"
-  weeks: 68
-  total_gross: 68849093
-  total_attendance: 528089
+  weeks: 69
+  total_gross: 69783810
+  total_attendance: 535886
   total_performances: 509
-  average_ticket: 130.37
+  average_ticket: 130.22
   average_capacity_pct: 91.5
   best_week: "2018-12-30"
   best_week_gross: 1549407
@@ -1293,6 +1293,11 @@ box_office:
       gross: 526130
       attendance: 4276
       capacity_pct: 100.0
+      performances: 0
+    - week: "2018-03-25"
+      gross: 934717
+      attendance: 7797
+      capacity_pct: 91.0
       performances: 0
     - week: "2018-04-01"
       gross: 1060532
@@ -2115,7 +2120,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2440,13 +2445,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 68 |
+| Reported weeks | 69 |
 | First report | 2018-03-18 |
 | Last report | 2019-07-07 |
-| Total gross | $68,849,093 |
-| Paid attendance | 528,089 |
+| Total gross | $69,783,810 |
+| Paid attendance | 535,886 |
 | Reported performances | 509 |
-| Average ticket | $130.37 |
+| Average ticket | $130.22 |
 | Average capacity | 91.5% |
 | Best week | 2018-12-30 · $1,549,407 |
 
@@ -2521,6 +2526,6 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-lady-513966): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

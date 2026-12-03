@@ -268,15 +268,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2017-10-22"
   last_week: "2018-02-25"
-  weeks: 18
-  total_gross: 9009507
-  total_attendance: 95622
-  total_performances: 97
-  average_ticket: 94.22
-  average_capacity_pct: 81.6
+  weeks: 19
+  total_gross: 9504505
+  total_attendance: 101009
+  total_performances: 104
+  average_ticket: 94.1
+  average_capacity_pct: 81.3
   best_week: "2018-02-25"
   best_week_gross: 750581
   coverage_end: "2026-11-22"
@@ -361,6 +361,11 @@ box_office:
       attendance: 5874
       capacity_pct: 83.58
       performances: 7
+    - week: "2018-02-11"
+      gross: 494998
+      attendance: 5387
+      capacity_pct: 77.0
+      performances: 7
     - week: "2018-02-18"
       gross: 665850
       attendance: 6466
@@ -420,7 +425,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -553,14 +558,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 18 |
+| Reported weeks | 19 |
 | First report | 2017-10-22 |
 | Last report | 2018-02-25 |
-| Total gross | $9,009,507 |
-| Paid attendance | 95,622 |
-| Reported performances | 97 |
-| Average ticket | $94.22 |
-| Average capacity | 81.6% |
+| Total gross | $9,504,505 |
+| Paid attendance | 101,009 |
+| Reported performances | 104 |
+| Average ticket | $94.10 |
+| Average capacity | 81.3% |
 | Best week | 2018-02-25 · $750,581 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -600,5 +605,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/latin-history-for-morons-studio-54-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/latin-history-for-morons-515722): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

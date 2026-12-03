@@ -441,19 +441,219 @@ people:
       character: "Mrs. Kirby"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-04-03"
+  last_week: "1984-01-01"
+  weeks: 40
+  total_gross: 6322820
+  total_attendance: 272037
+  total_performances: 368
+  average_ticket: 23.24
+  average_capacity_pct: 64.5
+  best_week: "1983-05-01"
+  best_week_gross: 587422
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-04-03"
+      gross: 77999
+      attendance: 4833
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1983-04-10"
+      gross: 153441
+      attendance: 6450
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 218335
+      attendance: 9671
+      capacity_pct: 58.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 302025
+      attendance: 11735
+      capacity_pct: 62.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 587422
+      attendance: 18273
+      capacity_pct: 90.0
+      performances: 16
+    - week: "1983-05-08"
+      gross: 535086
+      attendance: 17712
+      capacity_pct: 89.0
+      performances: 16
+    - week: "1983-05-15"
+      gross: 466564
+      attendance: 16398
+      capacity_pct: 76.0
+      performances: 16
+    - week: "1983-05-22"
+      gross: 210107
+      attendance: 9936
+      capacity_pct: 74.0
+      performances: 16
+    - week: "1983-05-29"
+      gross: 347304
+      attendance: 14514
+      capacity_pct: 84.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 132304
+      attendance: 5981
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 128950
+      attendance: 5577
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 126435
+      attendance: 5322
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 137781
+      attendance: 5990
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 138574
+      attendance: 6283
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1983-07-10"
+      gross: 118574
+      attendance: 5403
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1983-07-17"
+      gross: 118511
+      attendance: 5453
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1983-07-24"
+      gross: 114316
+      attendance: 4936
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1983-07-31"
+      gross: 125791
+      attendance: 5782
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-08-07"
+      gross: 126465
+      attendance: 6207
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1983-08-14"
+      gross: 144355
+      attendance: 6706
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1983-08-21"
+      gross: 159530
+      attendance: 7337
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-08-28"
+      gross: 86176
+      attendance: 4943
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1983-09-04"
+      gross: 95805
+      attendance: 5076
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1983-09-11"
+      gross: 71134
+      attendance: 3991
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1983-09-18"
+      gross: 81007
+      attendance: 4069
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1983-09-25"
+      gross: 106597
+      attendance: 5020
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1983-10-02"
+      gross: 106265
+      attendance: 5305
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1983-10-09"
+      gross: 141406
+      attendance: 6288
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1983-10-16"
+      gross: 143959
+      attendance: 6056
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1983-10-23"
+      gross: 131573
+      attendance: 5771
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-10-30"
+      gross: 114074
+      attendance: 5334
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1983-11-06"
+      gross: 114380
+      attendance: 5304
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1983-11-13"
+      gross: 136039
+      attendance: 5811
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-11-20"
+      gross: 105898
+      attendance: 4809
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1983-11-27"
+      gross: 147744
+      attendance: 5706
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 97325
+      attendance: 4473
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-12-11"
+      gross: 87428
+      attendance: 3909
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 43362
+      attendance: 2030
+      capacity_pct: 24.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 29608
+      attendance: 1746
+      capacity_pct: 21.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 13171
+      attendance: 5897
+      capacity_pct: 70.0
+      performances: 8
 wikipedia:
   title: "You Can't Take It with You (play)"
   url: "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29"
@@ -502,11 +702,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -522,6 +720,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -686,7 +887,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 40 |
+| First report | 1983-04-03 |
+| Last report | 1984-01-01 |
+| Total gross | $6,322,820 |
+| Paid attendance | 272,037 |
+| Reported performances | 368 |
+| Average ticket | $23.24 |
+| Average capacity | 64.5% |
+| Best week | 1983-05-01 · $587,422 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -720,15 +933,13 @@ To break the tension, Penny suggests they play a free association game and instr
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-cant-take-it-with-you-4215): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

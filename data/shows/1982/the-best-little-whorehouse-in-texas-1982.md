@@ -688,19 +688,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-01-17"
+  last_week: "1982-07-25"
+  weeks: 13
+  total_gross: 967305
+  total_attendance: 59636
+  total_performances: 64
+  average_ticket: 16.22
+  average_capacity_pct: 54.2
+  best_week: "1982-06-27"
+  best_week_gross: 117276
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-01-17"
+      gross: 11573
+      attendance: 668
+      capacity_pct: 22.0
+      performances: 0
+    - week: "1982-01-24"
+      gross: 32153
+      attendance: 2239
+      capacity_pct: 28.0
+      performances: 0
+    - week: "1982-01-31"
+      gross: 41891
+      attendance: 2980
+      capacity_pct: 42.0
+      performances: 0
+    - week: "1982-02-07"
+      gross: 40605
+      attendance: 2066
+      capacity_pct: 26.0
+      performances: 1
+    - week: "1982-05-30"
+      gross: 73282
+      attendance: 5560
+      capacity_pct: 63.0
+      performances: 0
+    - week: "1982-06-06"
+      gross: 77187
+      attendance: 4388
+      capacity_pct: 50.0
+      performances: 7
+    - week: "1982-06-13"
+      gross: 98933
+      attendance: 5712
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1982-06-20"
+      gross: 111341
+      attendance: 6696
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1982-06-27"
+      gross: 117276
+      attendance: 6835
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1982-07-04"
+      gross: 88246
+      attendance: 5460
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-07-11"
+      gross: 84860
+      attendance: 5127
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1982-07-18"
+      gross: 96314
+      attendance: 5995
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1982-07-25"
+      gross: 93644
+      attendance: 5910
+      capacity_pct: 67.0
+      performances: 8
 wikipedia:
   title: "The Best Little Whorehouse in Texas"
   url: "https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas"
@@ -719,10 +784,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -739,6 +802,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Best Little Whorehouse in Texas
@@ -949,7 +1015,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1982-01-17 |
+| Last report | 1982-07-25 |
+| Total gross | $967,305 |
+| Paid attendance | 59,636 |
+| Reported performances | 64 |
+| Average ticket | $16.22 |
+| Average capacity | 54.2% |
+| Best week | 1982-06-27 · $117,276 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -965,12 +1043,9 @@ It is the late 1970s, and a brothel has been operating outside of fictional Gilb
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -978,3 +1053,4 @@ Flags: `no-box-office`
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-little-whorehouse-in-texas-eugene-oneill-theatre-vault-0000004712): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-best-little-whorehouse-in-texas-4175): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

@@ -1099,58 +1099,648 @@ people:
       character: "Flaemmchen"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1989-11-19"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1989-10-22"
   last_week: "1992-04-26"
-  weeks: 13
-  total_gross: 3605114
-  total_attendance: 111677
-  total_performances: 104
-  average_ticket: 32.28
-  average_capacity_pct: 68.8
-  best_week: "1989-11-19"
-  best_week_gross: 335686
+  weeks: 131
+  total_gross: 43084265
+  total_attendance: 1120499
+  total_performances: 1017
+  average_ticket: 38.45
+  average_capacity_pct: 79.6
+  best_week: "1990-12-30"
+  best_week_gross: 474298
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1989-10-22"
+      gross: 258516
+      attendance: 9658
+      capacity_pct: 93.0
+      performances: 0
+    - week: "1989-10-29"
+      gross: 278061
+      attendance: 8428
+      capacity_pct: 82.0
+      performances: 0
+    - week: "1989-11-05"
+      gross: 248926
+      attendance: 7067
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1989-11-12"
+      gross: 283617
+      attendance: 7467
+      capacity_pct: 72.0
+      performances: 1
     - week: "1989-11-19"
       gross: 335686
       attendance: 8280
       capacity_pct: 80.11
+      performances: 8
+    - week: "1989-11-26"
+      gross: 327044
+      attendance: 7630
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1989-12-03"
+      gross: 360448
+      attendance: 8661
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1989-12-10"
+      gross: 386628
+      attendance: 9057
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1989-12-17"
+      gross: 323638
+      attendance: 7869
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1989-12-24"
+      gross: 260702
+      attendance: 6279
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1989-12-31"
+      gross: 466969
+      attendance: 10266
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1990-01-07"
+      gross: 279836
+      attendance: 6857
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1990-01-14"
+      gross: 285030
+      attendance: 7185
+      capacity_pct: 70.0
       performances: 8
     - week: "1990-01-21"
       gross: 294164
       attendance: 7477
       capacity_pct: 72.34
       performances: 8
+    - week: "1990-01-28"
+      gross: 281075
+      attendance: 7364
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1990-02-04"
+      gross: 278692
+      attendance: 7250
+      capacity_pct: 70.0
+      performances: 8
     - week: "1990-02-11"
       gross: 286100
       attendance: 7234
       capacity_pct: 69.99
+      performances: 8
+    - week: "1990-02-18"
+      gross: 294960
+      attendance: 7569
+      capacity_pct: 73.0
       performances: 8
     - week: "1990-02-25"
       gross: 312856
       attendance: 8237
       capacity_pct: 79.69
       performances: 8
+    - week: "1990-03-04"
+      gross: 259606
+      attendance: 6839
+      capacity_pct: 66.0
+      performances: 8
     - week: "1990-03-11"
       gross: 295803
       attendance: 7481
       capacity_pct: 72.38
+      performances: 8
+    - week: "1990-03-18"
+      gross: 281698
+      attendance: 7343
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1990-03-25"
+      gross: 320652
+      attendance: 7664
+      capacity_pct: 74.0
       performances: 8
     - week: "1990-04-01"
       gross: 307843
       attendance: 8079
       capacity_pct: 78.16
       performances: 8
+    - week: "1990-04-08"
+      gross: 275004
+      attendance: 7069
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1990-04-15"
+      gross: 288182
+      attendance: 8085
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1990-04-22"
+      gross: 289706
+      attendance: 7674
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1990-04-29"
+      gross: 319109
+      attendance: 8230
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-05-06"
+      gross: 325905
+      attendance: 8232
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-05-13"
+      gross: 321046
+      attendance: 8550
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1990-05-20"
+      gross: 374403
+      attendance: 9435
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1990-05-27"
+      gross: 375866
+      attendance: 9621
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1990-06-03"
+      gross: 330445
+      attendance: 9454
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1990-06-10"
+      gross: 420648
+      attendance: 10130
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1990-06-17"
+      gross: 431449
+      attendance: 10328
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1990-06-24"
+      gross: 445391
+      attendance: 10324
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1990-07-01"
+      gross: 433395
+      attendance: 10334
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1990-07-08"
+      gross: 376865
+      attendance: 9461
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1990-07-15"
+      gross: 424414
+      attendance: 9282
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1990-07-22"
+      gross: 417901
+      attendance: 10277
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1990-07-29"
+      gross: 412659
+      attendance: 10246
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1990-08-05"
+      gross: 387963
+      attendance: 9829
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1990-08-12"
+      gross: 429430
+      attendance: 10271
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1990-08-19"
+      gross: 425287
+      attendance: 10325
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1990-08-26"
+      gross: 398866
+      attendance: 10074
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1990-09-02"
+      gross: 391422
+      attendance: 9947
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1990-09-09"
+      gross: 378893
+      attendance: 9270
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1990-09-16"
+      gross: 328542
+      attendance: 8890
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-09-23"
+      gross: 331568
+      attendance: 8919
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-09-30"
+      gross: 402724
+      attendance: 9645
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1990-10-07"
+      gross: 435870
+      attendance: 10012
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1990-10-14"
+      gross: 462634
+      attendance: 10347
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1990-10-21"
+      gross: 459627
+      attendance: 10323
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1990-10-28"
+      gross: 454015
+      attendance: 10154
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1990-11-04"
+      gross: 386995
+      attendance: 8887
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-11-11"
+      gross: 412078
+      attendance: 9419
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1990-11-18"
+      gross: 404062
+      attendance: 9206
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1990-11-25"
+      gross: 412994
+      attendance: 9345
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1990-12-02"
+      gross: 392042
+      attendance: 8877
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-12-09"
+      gross: 439296
+      attendance: 9614
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1990-12-16"
+      gross: 384591
+      attendance: 8693
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1990-12-23"
+      gross: 271565
+      attendance: 6514
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1990-12-30"
+      gross: 474298
+      attendance: 10169
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1991-01-06"
+      gross: 366788
+      attendance: 8518
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1991-01-13"
+      gross: 302360
+      attendance: 7190
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1991-01-20"
+      gross: 299096
+      attendance: 7066
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1991-01-27"
+      gross: 284438
+      attendance: 6799
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1991-02-03"
+      gross: 243977
+      attendance: 6028
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1991-02-10"
+      gross: 255349
+      attendance: 6234
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1991-02-17"
+      gross: 321310
+      attendance: 7967
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1991-02-24"
+      gross: 314106
+      attendance: 8138
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1991-03-03"
+      gross: 276231
+      attendance: 6913
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1991-03-10"
+      gross: 304474
+      attendance: 7596
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1991-03-17"
+      gross: 339154
+      attendance: 8385
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1991-03-24"
+      gross: 350551
+      attendance: 8980
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1991-03-31"
+      gross: 391772
+      attendance: 9861
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1991-04-07"
+      gross: 376540
+      attendance: 9040
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1991-04-14"
+      gross: 317597
+      attendance: 7538
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1991-04-21"
+      gross: 378357
+      attendance: 9134
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1991-04-28"
+      gross: 366551
+      attendance: 8625
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1991-05-05"
+      gross: 354282
+      attendance: 8444
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1991-05-12"
+      gross: 321184
+      attendance: 7861
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1991-05-19"
+      gross: 369287
+      attendance: 8526
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1991-05-26"
+      gross: 357795
+      attendance: 8942
+      capacity_pct: 87.0
+      performances: 8
     - week: "1991-06-02"
       gross: 264741
       attendance: 7050
       capacity_pct: 68.21
       performances: 8
+    - week: "1991-06-09"
+      gross: 304319
+      attendance: 7571
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1991-06-16"
+      gross: 317118
+      attendance: 8266
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1991-06-23"
+      gross: 314311
+      attendance: 8053
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1991-06-30"
+      gross: 305799
+      attendance: 7760
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1991-07-07"
+      gross: 245739
+      attendance: 6700
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1991-07-14"
+      gross: 261616
+      attendance: 7050
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1991-07-21"
+      gross: 245448
+      attendance: 6810
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1991-07-28"
+      gross: 259206
+      attendance: 7009
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1991-08-04"
+      gross: 287537
+      attendance: 7978
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1991-08-11"
+      gross: 334119
+      attendance: 9322
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1991-08-18"
+      gross: 336387
+      attendance: 9119
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1991-08-25"
+      gross: 326961
+      attendance: 9230
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1991-09-01"
+      gross: 300020
+      attendance: 8724
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1991-09-08"
+      gross: 225112
+      attendance: 6504
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1991-09-15"
+      gross: 289793
+      attendance: 8151
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1991-09-22"
+      gross: 320502
+      attendance: 8652
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1991-09-29"
+      gross: 322157
+      attendance: 8606
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1991-10-06"
+      gross: 311143
+      attendance: 7973
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1991-10-13"
+      gross: 350905
+      attendance: 8940
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1991-10-20"
+      gross: 340961
+      attendance: 8780
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1991-10-27"
+      gross: 336982
+      attendance: 9060
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1991-11-03"
+      gross: 294857
+      attendance: 7936
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1991-11-10"
+      gross: 315651
+      attendance: 8473
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1991-11-17"
+      gross: 282287
+      attendance: 7656
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1991-11-24"
+      gross: 248233
+      attendance: 6959
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1991-12-01"
+      gross: 323845
+      attendance: 7563
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1991-12-08"
+      gross: 342030
+      attendance: 8258
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1991-12-15"
+      gross: 313615
+      attendance: 7856
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1991-12-22"
+      gross: 191414
+      attendance: 5031
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1991-12-29"
+      gross: 417220
+      attendance: 9805
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1992-01-05"
+      gross: 342497
+      attendance: 8167
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1992-01-12"
+      gross: 249129
+      attendance: 6360
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1992-01-19"
+      gross: 236456
+      attendance: 5418
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1992-01-26"
+      gross: 227483
+      attendance: 6193
+      capacity_pct: 60.0
+      performances: 8
     - week: "1992-02-09"
       gross: 240326
       attendance: 8901
       capacity_pct: 57.56
+      performances: 8
+    - week: "1992-02-16"
+      gross: 350643
+      attendance: 9720
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1992-02-23"
+      gross: 333722
+      attendance: 12715
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1992-03-01"
+      gross: 280133
+      attendance: 11743
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1992-03-08"
+      gross: 304347
+      attendance: 12070
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1992-03-15"
+      gross: 288697
+      attendance: 10615
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1992-03-22"
+      gross: 306310
+      attendance: 12326
+      capacity_pct: 80.0
       performances: 8
     - week: "1992-03-29"
       gross: 288088
@@ -1392,7 +1982,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95017"
+    person_id: "95018"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1467,7 +2057,7 @@ awards:
     result: "nominated"
     recipient: "Robert Wright"
     recipient_type: "person"
-    person_id: "95017"
+    person_id: "95018"
     productions:
       - "Grand Hotel"
     production_ids:
@@ -1678,7 +2268,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1972,15 +2562,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 13 |
-| First report | 1989-11-19 |
+| Reported weeks | 131 |
+| First report | 1989-10-22 |
 | Last report | 1992-04-26 |
-| Total gross | $3,605,114 |
-| Paid attendance | 111,677 |
-| Reported performances | 104 |
-| Average ticket | $32.28 |
-| Average capacity | 68.8% |
-| Best week | 1989-11-19 · $335,686 |
+| Total gross | $43,084,265 |
+| Paid attendance | 1,120,499 |
+| Reported performances | 1,017 |
+| Average ticket | $38.45 |
+| Average capacity | 79.6% |
+| Best week | 1990-12-30 · $474,298 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -2048,6 +2638,6 @@ Otto offers to take Flaemmchen to Paris; he has plenty of money now, so they can
 - `wikipedia` — [Grand Hotel (musical)](https://en.wikipedia.org/wiki/Grand_Hotel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grand-hotel-4254): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -359,19 +359,119 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-01-30"
+  last_week: "1983-06-12"
+  weeks: 20
+  total_gross: 4567372
+  total_attendance: 212819
+  total_performances: 262
+  average_ticket: 21.46
+  average_capacity_pct: 61.2
+  best_week: "1983-04-24"
+  best_week_gross: 510965
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-01-30"
+      gross: 124825
+      attendance: 5994
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1983-02-06"
+      gross: 213525
+      attendance: 16991
+      capacity_pct: 75.0
+      performances: 12
+    - week: "1983-02-13"
+      gross: 437502
+      attendance: 15954
+      capacity_pct: 78.0
+      performances: 16
+    - week: "1983-02-20"
+      gross: 272410
+      attendance: 14139
+      capacity_pct: 81.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 89763
+      attendance: 5198
+      capacity_pct: 51.0
+      performances: 9
+    - week: "1983-03-06"
+      gross: 130527
+      attendance: 7657
+      capacity_pct: 53.0
+      performances: 16
+    - week: "1983-03-13"
+      gross: 255960
+      attendance: 12379
+      capacity_pct: 63.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 105613
+      attendance: 6156
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1983-03-27"
+      gross: 343504
+      attendance: 15993
+      capacity_pct: 77.0
+      performances: 16
+    - week: "1983-04-03"
+      gross: 366360
+      attendance: 16771
+      capacity_pct: 81.0
+      performances: 16
+    - week: "1983-04-10"
+      gross: 176994
+      attendance: 9269
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 289471
+      attendance: 12865
+      capacity_pct: 65.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 510965
+      attendance: 16511
+      capacity_pct: 80.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 303042
+      attendance: 12932
+      capacity_pct: 56.0
+      performances: 16
+    - week: "1983-05-08"
+      gross: 185647
+      attendance: 8712
+      capacity_pct: 50.0
+      performances: 16
+    - week: "1983-05-15"
+      gross: 105817
+      attendance: 6835
+      capacity_pct: 51.0
+      performances: 17
+    - week: "1983-05-22"
+      gross: 69567
+      attendance: 4284
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1983-05-29"
+      gross: 467890
+      attendance: 16536
+      capacity_pct: 75.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 57582
+      attendance: 3776
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 60408
+      attendance: 3867
+      capacity_pct: 43.0
+      performances: 8
 wikipedia:
   title: "A View from the Bridge"
   url: "https://en.wikipedia.org/wiki/A_View_from_the_Bridge"
@@ -450,11 +550,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -470,6 +568,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -630,7 +731,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 1983-01-30 |
+| Last report | 1983-06-12 |
+| Total gross | $4,567,372 |
+| Paid attendance | 212,819 |
+| Reported performances | 262 |
+| Average ticket | $21.46 |
+| Average capacity | 61.2% |
+| Best week | 1983-04-24 · $510,965 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -656,11 +769,8 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -668,5 +778,6 @@ Flags: `no-box-office`
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-view-from-the-bridge-ambassador-theatre-vault-0000000986): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-view-from-the-bridge-4205): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

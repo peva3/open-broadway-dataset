@@ -291,6 +291,10 @@ people:
       role: "Incidental Music"
       name: "Virgil Thomson"
       person_id: "107771"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Virgil Thomson"
+      person_id: "107771"
     - department: "writing"
       role: "Writer"
       name: "William Shakespeare"
@@ -317,6 +321,14 @@ people:
       person_id: "55771"
     - department: "design"
       role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -476,6 +488,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Virgil Thomson |
+| Incidental music by | Virgil Thomson |
 | composer | Mark Bennett |
 | composer (incidental music) | Virgil Thomson |
 
@@ -491,7 +504,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jo Mielziner |
+| Costume Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
@@ -556,3 +571,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Antony and Cleopatra](https://en.wikipedia.org/wiki/Antony_and_Cleopatra) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/antony-and-cleopatra-12309): opening-night credits, orchestra and understudies.

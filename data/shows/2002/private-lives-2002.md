@@ -194,15 +194,15 @@ people:
       name: "John Leonard"
       person_id: "57972"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Michael Brown"
       person_id: "78494"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Emma Williams"
       person_id: "pbp-emmawilliams"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Bobby Harrell"
       person_id: "12287"
   producers:
@@ -327,9 +327,6 @@ people:
     - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
-    - role: "Press Representative"
-      name: "Bill Evans +Associates"
-      person_id: "11121"
     - role: "Casting"
       name: "Binder Casting"
       person_id: "ibdbp-bindercasting"
@@ -341,15 +338,15 @@ people:
       character: "Elyot Chase"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2002-04-21"
   last_week: "2002-09-01"
-  weeks: 18
-  total_gross: 6400302
-  total_attendance: 119659
-  total_performances: 113
-  average_ticket: 53.49
-  average_capacity_pct: 73.6
+  weeks: 20
+  total_gross: 7083941
+  total_attendance: 132104
+  total_performances: 127
+  average_ticket: 53.62
+  average_capacity_pct: 72.9
   best_week: "2002-05-19"
   best_week_gross: 468614
   coverage_end: "2026-11-22"
@@ -364,6 +361,11 @@ box_office:
       attendance: 7363
       capacity_pct: 78.85
       performances: 1
+    - week: "2002-05-05"
+      gross: 409423
+      attendance: 7379
+      capacity_pct: 79.0
+      performances: 7
     - week: "2002-05-12"
       gross: 433890
       attendance: 6651
@@ -403,6 +405,11 @@ box_office:
       gross: 378319
       attendance: 6626
       capacity_pct: 70.96
+      performances: 7
+    - week: "2002-07-07"
+      gross: 274216
+      attendance: 5066
+      capacity_pct: 54.0
       performances: 7
     - week: "2002-07-14"
       gross: 313010
@@ -720,7 +727,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -810,11 +817,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Emma Williams |
+| Associate Costume Design by | Emma Williams |
 | Associate Costume Designer | Emma Williams |
-| Associate Lighting Design | Bobby Harrell |
+| Associate Lighting Design by | Bobby Harrell |
 | Associate Lighting Designer | Bobby Harrell |
-| Associate Scenic Design | Michael Brown |
+| Associate Scenic Design by | Michael Brown |
 | Associate Scenic Designer | Michael Brown |
 | Costume Design | Jenny Beavan |
 | Costume Designer | Jenny Beavan |
@@ -848,7 +855,7 @@ No guest appearances recorded.
 | Company Manager | Jim Brandeberry |
 | General Manager | Abbie M Strassler, Jim Brandeberry |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Press Representative | Jim Randolph |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Fredric H Orner |
 | Technical Supervisor | Brian Lynch, Neil A Mazzella |
@@ -879,14 +886,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 18 |
+| Reported weeks | 20 |
 | First report | 2002-04-21 |
 | Last report | 2002-09-01 |
-| Total gross | $6,400,302 |
-| Paid attendance | 119,659 |
-| Reported performances | 113 |
-| Average ticket | $53.49 |
-| Average capacity | 73.6% |
+| Total gross | $7,083,941 |
+| Paid attendance | 132,104 |
+| Reported performances | 127 |
+| Average ticket | $53.62 |
+| Average capacity | 72.9% |
 | Best week | 2002-05-19 · $468,614 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -944,7 +951,7 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068): production synopsis.
-- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/private-lives-13372): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/private-lives-13372): opening-night credits, orchestra and understudies.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

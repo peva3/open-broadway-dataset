@@ -702,15 +702,15 @@ people:
       character: "Robert"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2006-11-05"
   last_week: "2007-07-01"
-  weeks: 34
-  total_gross: 11789171
-  total_attendance: 172450
-  total_performances: 238
-  average_ticket: 68.36
-  average_capacity_pct: 60.5
+  weeks: 35
+  total_gross: 12312349
+  total_attendance: 179752
+  total_performances: 246
+  average_ticket: 68.5
+  average_capacity_pct: 61.2
   best_week: "2006-12-31"
   best_week_gross: 613894
   coverage_end: "2026-11-22"
@@ -740,6 +740,11 @@ box_office:
       attendance: 6001
       capacity_pct: 70.9
       performances: 6
+    - week: "2006-12-10"
+      gross: 523178
+      attendance: 7302
+      capacity_pct: 86.0
+      performances: 8
     - week: "2006-12-17"
       gross: 536434
       attendance: 7180
@@ -1102,7 +1107,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1331,14 +1336,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 34 |
+| Reported weeks | 35 |
 | First report | 2006-11-05 |
 | Last report | 2007-07-01 |
-| Total gross | $11,789,171 |
-| Paid attendance | 172,450 |
-| Reported performances | 238 |
-| Average ticket | $68.36 |
-| Average capacity | 60.5% |
+| Total gross | $12,312,349 |
+| Paid attendance | 179,752 |
+| Reported performances | 246 |
+| Average ticket | $68.50 |
+| Average capacity | 61.2% |
 | Best week | 2006-12-31 · $613,894 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1386,6 +1391,6 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/company-423555): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

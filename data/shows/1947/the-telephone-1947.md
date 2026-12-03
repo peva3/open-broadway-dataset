@@ -56,8 +56,72 @@ people:
       role: "lyricist"
       name: "Gian Carlo Menotti"
       person_id: "40410"
-  producers: []
-  crew: []
+    - department: "music"
+      role: "Lyricist"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Musical Director"
+      name: "Emanuel Balaban"
+      person_id: "30526"
+    - department: "music"
+      role: "Conductor"
+      name: "Jascha Zayde"
+      person_id: "ibdbp-jaschazayde"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "direction"
+      role: "Director"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Arshansky"
+      person_id: "78426"
+  producers:
+    - role: "Producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+    - role: "Producer"
+      name: "Efrem Zimbalist Jr."
+      person_id: "28702"
+  crew:
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Company Manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "Technical Supervisor"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "Stage Manager"
+      name: "Serge Sokoloff"
+      person_id: "ibdbp-sergesokoloff"
+    - role: "Music Contractor"
+      name: "Hugo Fiorato"
+      person_id: "ibdbp-hugofiorato"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -100,7 +164,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -177,24 +240,44 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gian Carlo Menotti |
+| Conductor | Jascha Zayde |
+| Lyricist | Gian Carlo Menotti |
+| Musical Director | Emanuel Balaban |
 | lyricist | Gian Carlo Menotti |
 | musical director | Emanuel Balaban |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Gian Carlo Menotti |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Horace Armistead |
+| Lighting Designer | Jean Rosenthal |
+| Make-up Designer | Michael Arshansky |
+| Scenic Designer | Horace Armistead |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Chandler Cowles, Efrem Zimbalist Jr. |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Manager | Phil Adler |
+| Music Contractor | Hugo Fiorato |
+| Press Representative | Dorothy Ross |
+| Stage Manager | Serge Sokoloff |
+| Technical Supervisor | Jean Rosenthal |
 
 ## Orchestra
 
@@ -225,7 +308,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -238,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Telephone](https://en.wikipedia.org/wiki/The_Telephone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-telephone-1549): opening-night credits, orchestra and understudies.

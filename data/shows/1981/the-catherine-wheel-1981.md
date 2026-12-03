@@ -182,19 +182,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-09-27"
+  last_week: "1981-10-18"
+  weeks: 4
+  total_gross: 525000
+  total_attendance: 25100
+  total_performances: 28
+  average_ticket: 20.92
+  average_capacity_pct: 60.0
+  best_week: "1981-09-27"
+  best_week_gross: 131250
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-09-27"
+      gross: 131250
+      attendance: 6275
+      capacity_pct: 60.0
+      performances: 7
+    - week: "1981-10-04"
+      gross: 131250
+      attendance: 6275
+      capacity_pct: 60.0
+      performances: 7
+    - week: "1981-10-11"
+      gross: 131250
+      attendance: 6275
+      capacity_pct: 60.0
+      performances: 7
+    - week: "1981-10-18"
+      gross: 131250
+      attendance: 6275
+      capacity_pct: 60.0
+      performances: 7
 wikipedia:
   title: null
   url: null
@@ -215,14 +235,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -235,6 +253,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Catherine Wheel
@@ -339,7 +360,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1981-09-27 |
+| Last report | 1981-10-18 |
+| Total gross | $525,000 |
+| Paid attendance | 25,100 |
+| Reported performances | 28 |
+| Average ticket | $20.92 |
+| Average capacity | 60.0% |
+| Best week | 1981-09-27 · $131,250 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -359,15 +392,15 @@ No plot summary recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-catherine-wheel-4132): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

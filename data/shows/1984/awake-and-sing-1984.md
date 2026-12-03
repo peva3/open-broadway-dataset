@@ -286,19 +286,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-02-19"
+  last_week: "1984-04-29"
+  weeks: 11
+  total_gross: 440042
+  total_attendance: 31239
+  total_performances: 61
+  average_ticket: 14.09
+  average_capacity_pct: 60.6
+  best_week: "1984-03-18"
+  best_week_gross: 62074
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-02-19"
+      gross: 11625
+      attendance: 884
+      capacity_pct: 37.0
+      performances: 0
+    - week: "1984-02-26"
+      gross: 39806
+      attendance: 3269
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1984-03-04"
+      gross: 41792
+      attendance: 3272
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1984-03-11"
+      gross: 49090
+      attendance: 3279
+      capacity_pct: 68.0
+      performances: 5
+    - week: "1984-03-18"
+      gross: 62074
+      attendance: 4097
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1984-03-25"
+      gross: 59269
+      attendance: 3885
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1984-04-01"
+      gross: 54719
+      attendance: 3535
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1984-04-08"
+      gross: 51382
+      attendance: 3285
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1984-04-15"
+      gross: 36202
+      attendance: 2826
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1984-04-22"
+      gross: 20918
+      attendance: 1539
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1984-04-29"
+      gross: 13165
+      attendance: 1368
+      capacity_pct: 28.0
+      performances: 8
 wikipedia:
   title: "Awake and Sing!"
   url: "https://en.wikipedia.org/wiki/Awake_and_Sing%21"
@@ -317,11 +372,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -338,6 +391,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Awake and Sing!
@@ -474,7 +530,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1984-02-19 |
+| Last report | 1984-04-29 |
+| Total gross | $440,042 |
+| Paid attendance | 31,239 |
+| Reported performances | 61 |
+| Average ticket | $14.09 |
+| Average capacity | 60.6% |
+| Best week | 1984-03-18 · $62,074 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -493,12 +561,9 @@ It’s the 1930s, and the Bronx is a furnace. New ideas clash with the old amids
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -506,3 +571,4 @@ Flags: `no-box-office`
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/awake-and-sing-circle-in-the-square-theatre-vault-0000003265): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/awake-and-sing-4334): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

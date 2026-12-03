@@ -398,13 +398,29 @@ people:
       name: "Scott Stauffer"
       person_id: "99066"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Eric Renschler"
       person_id: "31232"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
       name: "Yoshi Tanokura"
       person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Anne Kenney"
+      person_id: "5848"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Associate Sound Design by"
+      name: "Josh Bender Dubiel"
+      person_id: "60286"
     - department: "design"
       role: "Wig Designer"
       name: "Charles LaPointe"
@@ -490,7 +506,13 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-    - role: "LCT General Press Agent"
+    - role: "Music Contractor"
+      name: "John Miller"
+      person_id: "58164"
+    - role: "Dialect Coach"
+      name: "Elizabeth A Smith"
+      person_id: "29475"
+    - role: "Advertising"
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
   orchestra:
@@ -763,11 +785,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Anne Kenney |
+| Assistant Costume Design by | Anne Kenney |
 | Assistant Lighting Design | Chris Akins |
-| Assistant Scenic Design | Yoshi Tanokura |
+| Assistant Lighting Design by | Chris Akins |
+| Assistant Scenic Design by | Yoshi Tanokura |
 | Associate Lighting Design | Mick Smith |
-| Associate Scenic Design | Eric Renschler |
+| Associate Lighting Design by | Mick Smith |
+| Associate Scenic Design by | Eric Renschler |
 | Associate Sound Design | Josh Bender Dubiel |
+| Associate Sound Design by | Josh Bender Dubiel |
 | Costume Design | Jess Goldstein |
 | Costume Designer | Jess Goldstein |
 | Lighting Design | Peter Kaczorowski |
@@ -801,17 +827,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Claudia Lynch |
 | Associate Company Manager | Josh Lowenthal |
 | Company Manager | Matthew Markoff |
 | Dance Captain | Sarah Zimmerman |
-| Dialect Coach | Elizabeth Smith |
+| Dialect Coach | Elizabeth A Smith, Elizabeth Smith |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi, Serino Coyne, Inc. |
+| LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Music Contractor | John Miller |
 | Period Movement Coach | Thomas Baird |
 | Stage Manager | Michael McGoff |
 | assistant stage manager | Claudia Lynch |

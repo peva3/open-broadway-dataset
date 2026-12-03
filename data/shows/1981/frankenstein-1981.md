@@ -429,19 +429,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-12-14"
+  last_week: "1981-01-04"
+  weeks: 4
+  total_gross: 244692
+  total_attendance: 14264
+  total_performances: 1
+  average_ticket: 17.15
+  average_capacity_pct: 36.2
+  best_week: "1981-01-04"
+  best_week_gross: 105088
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-12-14"
+      gross: 39480
+      attendance: 2823
+      capacity_pct: 35.0
+      performances: 0
+    - week: "1980-12-21"
+      gross: 35705
+      attendance: 2439
+      capacity_pct: 26.0
+      performances: 0
+    - week: "1980-12-28"
+      gross: 64419
+      attendance: 3534
+      capacity_pct: 33.0
+      performances: 0
+    - week: "1981-01-04"
+      gross: 105088
+      attendance: 5468
+      capacity_pct: 51.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -506,11 +526,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -522,6 +540,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -690,7 +711,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1980-12-14 |
+| Last report | 1981-01-04 |
+| Total gross | $244,692 |
+| Paid attendance | 14,264 |
+| Reported performances | 1 |
+| Average ticket | $17.15 |
+| Average capacity | 36.2% |
+| Best week | 1981-01-04 · $105,088 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -715,15 +748,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frankenstein-4087): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

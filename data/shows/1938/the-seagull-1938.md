@@ -163,6 +163,14 @@ people:
       role: "Costume Design"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
   producers:
     - role: "producer"
       name: "Guild"
@@ -328,7 +336,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Edmond Jones |
+| Costume Designer | Robert Edmond Jones |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 | scenic designer | Robert Edmond Jones |
 
 ## Producing and Management
@@ -404,3 +414,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seagull](https://en.wikipedia.org/wiki/The_Seagull) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-seagull-shubert-theatre-vault-0000010547): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-seagull-7945): opening-night credits, orchestra and understudies.

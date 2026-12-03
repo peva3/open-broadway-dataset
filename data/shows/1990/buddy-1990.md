@@ -671,19 +671,169 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1990-10-28"
+  last_week: "1991-05-19"
+  weeks: 30
+  total_gross: 7085959
+  total_attendance: 206332
+  total_performances: 225
+  average_ticket: 34.34
+  average_capacity_pct: 58.9
+  best_week: "1990-12-30"
+  best_week_gross: 377312
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1990-10-28"
+      gross: 271098
+      attendance: 9873
+      capacity_pct: 84.0
+      performances: 0
+    - week: "1990-11-04"
+      gross: 246296
+      attendance: 8138
+      capacity_pct: 70.0
+      performances: 1
+    - week: "1990-11-11"
+      gross: 314742
+      attendance: 11310
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1990-11-18"
+      gross: 295614
+      attendance: 9306
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-11-25"
+      gross: 340184
+      attendance: 8525
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1990-12-02"
+      gross: 280308
+      attendance: 7240
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1990-12-09"
+      gross: 291479
+      attendance: 7377
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1990-12-16"
+      gross: 227936
+      attendance: 5639
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1990-12-23"
+      gross: 253090
+      attendance: 6271
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-12-30"
+      gross: 377312
+      attendance: 9828
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1991-01-06"
+      gross: 259893
+      attendance: 6612
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1991-01-13"
+      gross: 238154
+      attendance: 6502
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1991-01-20"
+      gross: 228993
+      attendance: 6714
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1991-01-27"
+      gross: 188311
+      attendance: 4537
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1991-02-03"
+      gross: 219798
+      attendance: 6854
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1991-02-10"
+      gross: 222866
+      attendance: 7001
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1991-02-17"
+      gross: 267875
+      attendance: 7768
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1991-02-24"
+      gross: 210048
+      attendance: 6031
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1991-03-03"
+      gross: 167092
+      attendance: 4629
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1991-03-10"
+      gross: 216790
+      attendance: 7524
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1991-03-17"
+      gross: 192416
+      attendance: 5937
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1991-03-24"
+      gross: 233841
+      attendance: 6761
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1991-03-31"
+      gross: 205824
+      attendance: 5665
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1991-04-07"
+      gross: 199475
+      attendance: 5342
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1991-04-14"
+      gross: 203198
+      attendance: 6523
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1991-04-21"
+      gross: 202979
+      attendance: 5463
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1991-04-28"
+      gross: 199055
+      attendance: 5391
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1991-05-05"
+      gross: 140566
+      attendance: 4143
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1991-05-12"
+      gross: 159977
+      attendance: 5576
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1991-05-19"
+      gross: 230749
+      attendance: 7852
+      capacity_pct: 67.0
+      performances: 8
 wikipedia:
   title: "Buddy: The Buddy Holly Story"
   url: "https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story"
@@ -777,11 +927,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -797,6 +945,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1007,7 +1158,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 1990-10-28 |
+| Last report | 1991-05-19 |
+| Total gross | $7,085,959 |
+| Paid attendance | 206,332 |
+| Reported performances | 225 |
+| Average ticket | $34.34 |
+| Average capacity | 58.9% |
+| Best week | 1990-12-30 · $377,312 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1039,11 +1202,8 @@ The story ends on February 3, 1959, after a rocking concert with the "Big Bopper
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1051,5 +1211,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Buddy: The Buddy Holly Story](https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/buddy-shubert-theatre-vault-0000010468): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/buddy-4619): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

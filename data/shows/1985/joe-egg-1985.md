@@ -304,19 +304,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-03-24"
+  last_week: "1985-06-16"
+  weeks: 13
+  total_gross: 916650
+  total_attendance: 50929
+  total_performances: 93
+  average_ticket: 18.0
+  average_capacity_pct: 47.3
+  best_week: "1985-04-14"
+  best_week_gross: 105919
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-03-24"
+      gross: 35397
+      attendance: 3340
+      capacity_pct: 62.0
+      performances: 0
+    - week: "1985-03-31"
+      gross: 39723
+      attendance: 3195
+      capacity_pct: 37.0
+      performances: 5
+    - week: "1985-04-07"
+      gross: 59068
+      attendance: 3089
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 105919
+      attendance: 5759
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 93319
+      attendance: 4740
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 84253
+      attendance: 4198
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 73244
+      attendance: 3758
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 65969
+      attendance: 3615
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 71889
+      attendance: 3822
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 75218
+      attendance: 4128
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 52285
+      attendance: 2738
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1985-06-09"
+      gross: 75442
+      attendance: 4184
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1985-06-16"
+      gross: 84924
+      attendance: 4363
+      capacity_pct: 51.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -486,10 +551,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -500,6 +563,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -644,7 +710,19 @@ No music credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1985-03-24 |
+| Last report | 1985-06-16 |
+| Total gross | $916,650 |
+| Paid attendance | 50,929 |
+| Reported performances | 93 |
+| Average ticket | $18.00 |
+| Average capacity | 47.3% |
+| Best week | 1985-04-14 · $105,919 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -677,16 +755,16 @@ A married couple struggle to deal with their disabled daughter, inventing conver
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joe-egg-4365): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

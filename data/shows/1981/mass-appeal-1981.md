@@ -266,19 +266,164 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-11-01"
+  last_week: "1982-05-16"
+  weeks: 29
+  total_gross: 1840207
+  total_attendance: 107035
+  total_performances: 213
+  average_ticket: 17.19
+  average_capacity_pct: 61.1
+  best_week: "1982-01-03"
+  best_week_gross: 112967
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-11-01"
+      gross: 11735
+      attendance: 882
+      capacity_pct: 28.0
+      performances: 0
+    - week: "1981-11-08"
+      gross: 43178
+      attendance: 3101
+      capacity_pct: 99.0
+      performances: 0
+    - week: "1981-11-15"
+      gross: 74917
+      attendance: 3148
+      capacity_pct: 50.0
+      performances: 5
+    - week: "1981-11-22"
+      gross: 81214
+      attendance: 5098
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 83152
+      attendance: 5328
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 82885
+      attendance: 5119
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 70909
+      attendance: 4565
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1981-12-20"
+      gross: 55725
+      attendance: 3873
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 59909
+      attendance: 3334
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1982-01-03"
+      gross: 112967
+      attendance: 5598
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1982-01-10"
+      gross: 83597
+      attendance: 4832
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1982-01-17"
+      gross: 73176
+      attendance: 4404
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1982-01-24"
+      gross: 59838
+      attendance: 3202
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1982-01-31"
+      gross: 61698
+      attendance: 3337
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1982-02-07"
+      gross: 53691
+      attendance: 2938
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1982-02-14"
+      gross: 65698
+      attendance: 3897
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 64603
+      attendance: 3962
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1982-02-28"
+      gross: 55825
+      attendance: 3385
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1982-03-07"
+      gross: 44051
+      attendance: 2468
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1982-03-14"
+      gross: 52416
+      attendance: 3059
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1982-03-21"
+      gross: 57641
+      attendance: 3368
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1982-03-28"
+      gross: 77369
+      attendance: 4674
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1982-04-04"
+      gross: 74053
+      attendance: 4571
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1982-04-11"
+      gross: 52027
+      attendance: 3101
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-04-18"
+      gross: 65723
+      attendance: 3866
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-04-25"
+      gross: 52456
+      attendance: 3117
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-05-02"
+      gross: 58854
+      attendance: 2284
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1982-05-09"
+      gross: 44860
+      attendance: 2630
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1982-05-16"
+      gross: 66040
+      attendance: 3894
+      capacity_pct: 62.0
+      performances: 8
 wikipedia:
   title: "Mass Appeal (play)"
   url: "https://en.wikipedia.org/wiki/Mass_Appeal_%28play%29"
@@ -432,10 +577,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -451,6 +594,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -596,7 +742,19 @@ No music credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 29 |
+| First report | 1981-11-01 |
+| Last report | 1982-05-16 |
+| Total gross | $1,840,207 |
+| Paid attendance | 107,035 |
+| Reported performances | 213 |
+| Average ticket | $17.19 |
+| Average capacity | 61.1% |
+| Best week | 1982-01-03 · $112,967 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -627,16 +785,14 @@ Dolson is a firebrand eager to change the Church. He enjoys attacking Farley's "
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mass Appeal (play)](https://en.wikipedia.org/wiki/Mass_Appeal_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mass-appeal-4142): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -496,15 +496,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2007-02-18"
   last_week: "2007-04-29"
-  weeks: 10
-  total_gross: 1616390
-  total_attendance: 37382
-  total_performances: 53
-  average_ticket: 43.24
-  average_capacity_pct: 66.6
+  weeks: 11
+  total_gross: 1786550
+  total_attendance: 41211
+  total_performances: 61
+  average_ticket: 43.35
+  average_capacity_pct: 66.5
   best_week: "2007-03-25"
   best_week_gross: 198534
   coverage_end: "2026-11-22"
@@ -553,6 +553,11 @@ box_office:
       gross: 180950
       attendance: 4049
       capacity_pct: 68.4
+      performances: 8
+    - week: "2007-04-22"
+      gross: 170160
+      attendance: 3829
+      capacity_pct: 65.0
       performances: 8
     - week: "2007-04-29"
       gross: 138354
@@ -611,7 +616,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -801,14 +806,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 10 |
+| Reported weeks | 11 |
 | First report | 2007-02-18 |
 | Last report | 2007-04-29 |
-| Total gross | $1,616,390 |
-| Paid attendance | 37,382 |
-| Reported performances | 53 |
-| Average ticket | $43.24 |
-| Average capacity | 66.6% |
+| Total gross | $1,786,550 |
+| Paid attendance | 41,211 |
+| Reported performances | 61 |
+| Average ticket | $43.35 |
+| Average capacity | 66.5% |
 | Best week | 2007-03-25 · $198,534 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -844,5 +849,5 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/prelude-to-a-kiss-455728): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

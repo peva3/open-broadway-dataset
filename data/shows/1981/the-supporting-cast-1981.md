@@ -225,19 +225,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-08-02"
+  last_week: "1981-09-06"
+  weeks: 6
+  total_gross: 279421
+  total_attendance: 24199
+  total_performances: 36
+  average_ticket: 11.55
+  average_capacity_pct: 59.3
+  best_week: "1981-08-16"
+  best_week_gross: 56549
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-08-02"
+      gross: 28114
+      attendance: 2806
+      capacity_pct: 74.0
+      performances: 0
+    - week: "1981-08-09"
+      gross: 53231
+      attendance: 4953
+      capacity_pct: 65.0
+      performances: 4
+    - week: "1981-08-16"
+      gross: 56549
+      attendance: 5354
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1981-08-23"
+      gross: 52949
+      attendance: 4435
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-08-30"
+      gross: 49338
+      attendance: 3455
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1981-09-06"
+      gross: 39240
+      attendance: 3196
+      capacity_pct: 42.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -257,11 +287,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -273,6 +301,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Supporting Cast
@@ -393,7 +424,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1981-08-02 |
+| Last report | 1981-09-06 |
+| Total gross | $279,421 |
+| Paid attendance | 24,199 |
+| Reported performances | 36 |
+| Average ticket | $11.55 |
+| Average capacity | 59.3% |
+| Best week | 1981-08-16 · $56,549 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -412,15 +455,15 @@ A famous author's wife invites her friends, who are all related to accomplished 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-supporting-cast-biltmore-theatre-vault-0000001534): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-supporting-cast-4127): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

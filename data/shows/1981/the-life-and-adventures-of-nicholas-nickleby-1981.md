@@ -890,19 +890,94 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-09-27"
+  last_week: "1982-01-03"
+  weeks: 15
+  total_gross: 4498640
+  total_attendance: 100605
+  total_performances: 98
+  average_ticket: 44.72
+  average_capacity_pct: 91.3
+  best_week: "1981-11-22"
+  best_week_gross: 380723
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-09-27"
+      gross: 116403
+      attendance: 3748
+      capacity_pct: 54.0
+      performances: 0
+    - week: "1981-10-04"
+      gross: 118301
+      attendance: 3068
+      capacity_pct: 39.0
+      performances: 2
+    - week: "1981-10-11"
+      gross: 248146
+      attendance: 5475
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-10-18"
+      gross: 207852
+      attendance: 5081
+      capacity_pct: 85.0
+      performances: 6
+    - week: "1981-10-25"
+      gross: 351601
+      attendance: 7885
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1981-11-01"
+      gross: 360650
+      attendance: 8096
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1981-11-08"
+      gross: 353612
+      attendance: 8136
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1981-11-15"
+      gross: 377099
+      attendance: 8132
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 380723
+      attendance: 8131
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 189460
+      attendance: 4068
+      capacity_pct: 102.0
+      performances: 4
+    - week: "1981-12-06"
+      gross: 376469
+      attendance: 8176
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 377045
+      attendance: 8165
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1981-12-20"
+      gross: 378834
+      attendance: 8168
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 286844
+      attendance: 6142
+      capacity_pct: 103.0
+      performances: 6
+    - week: "1982-01-03"
+      gross: 375601
+      attendance: 8134
+      capacity_pct: 102.0
+      performances: 8
 wikipedia:
   title: "The Life and Adventures of Nicholas Nickleby (play)"
   url: "https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29"
@@ -1086,10 +1161,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1105,6 +1178,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1354,7 +1430,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1981-09-27 |
+| Last report | 1982-01-03 |
+| Total gross | $4,498,640 |
+| Paid attendance | 100,605 |
+| Reported performances | 98 |
+| Average ticket | $44.72 |
+| Average capacity | 91.3% |
+| Best week | 1981-11-22 · $380,723 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1388,11 +1476,8 @@ An epic, two-part adaptation from Charles Dickens' classic novel about a boy pro
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1400,5 +1485,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-life-and-adventures-of-nicholas-nickleby-4134): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -349,19 +349,64 @@ people:
       character: "Child"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-05-02"
+  last_week: "1982-06-27"
+  weeks: 9
+  total_gross: 883405
+  total_attendance: 51239
+  total_performances: 65
+  average_ticket: 17.24
+  average_capacity_pct: 64.7
+  best_week: "1982-06-27"
+  best_week_gross: 153785
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-05-02"
+      gross: 45940
+      attendance: 3495
+      capacity_pct: 40.0
+      performances: 1
+    - week: "1982-05-09"
+      gross: 78260
+      attendance: 5117
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1982-05-16"
+      gross: 105629
+      attendance: 7121
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1982-05-23"
+      gross: 92860
+      attendance: 5049
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1982-05-30"
+      gross: 86784
+      attendance: 4479
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1982-06-06"
+      gross: 85098
+      attendance: 4663
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1982-06-13"
+      gross: 113980
+      attendance: 6449
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1982-06-20"
+      gross: 121069
+      attendance: 6495
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1982-06-27"
+      gross: 153785
+      attendance: 8371
+      capacity_pct: 95.0
+      performances: 8
 wikipedia:
   title: "Medea (play)"
   url: "https://en.wikipedia.org/wiki/Medea_%28play%29"
@@ -500,11 +545,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -520,6 +563,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -681,7 +727,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1982-05-02 |
+| Last report | 1982-06-27 |
+| Total gross | $883,405 |
+| Paid attendance | 51,239 |
+| Reported performances | 65 |
+| Average ticket | $17.24 |
+| Average capacity | 64.7% |
+| Best week | 1982-06-27 · $153,785 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -718,16 +776,14 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/medea-4168): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

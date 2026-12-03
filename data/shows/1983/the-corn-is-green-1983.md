@@ -467,19 +467,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-08-07"
+  last_week: "1983-09-18"
+  weeks: 7
+  total_gross: 502407
+  total_attendance: 31969
+  total_performances: 32
+  average_ticket: 15.72
+  average_capacity_pct: 41.7
+  best_week: "1983-08-14"
+  best_week_gross: 91375
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-08-07"
+      gross: 60392
+      attendance: 4442
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1983-08-14"
+      gross: 91375
+      attendance: 7151
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1983-08-21"
+      gross: 79255
+      attendance: 6615
+      capacity_pct: 56.0
+      performances: 0
+    - week: "1983-08-28"
+      gross: 72216
+      attendance: 4949
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1983-09-04"
+      gross: 69918
+      attendance: 3001
+      capacity_pct: 25.0
+      performances: 8
+    - week: "1983-09-11"
+      gross: 61544
+      attendance: 2915
+      capacity_pct: 25.0
+      performances: 8
+    - week: "1983-09-18"
+      gross: 67707
+      attendance: 2896
+      capacity_pct: 24.0
+      performances: 8
 wikipedia:
   title: "The Corn Is Green"
   url: "https://en.wikipedia.org/wiki/The_Corn_Is_Green"
@@ -498,11 +533,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -519,6 +552,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Corn Is Green
@@ -693,7 +729,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1983-08-07 |
+| Last report | 1983-09-18 |
+| Total gross | $502,407 |
+| Paid attendance | 31,969 |
+| Reported performances | 32 |
+| Average ticket | $15.72 |
+| Average capacity | 41.7% |
+| Best week | 1983-08-14 · $91,375 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -710,15 +758,13 @@ L.C. Moffat is a strong-willed English school teacher working in a poverty-stric
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Corn Is Green](https://en.wikipedia.org/wiki/The_Corn_Is_Green) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-corn-is-green-4232): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

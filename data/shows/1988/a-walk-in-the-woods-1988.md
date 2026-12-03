@@ -265,19 +265,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1988-02-21"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1988-02-14"
   last_week: "1988-06-26"
-  weeks: 19
-  total_gross: 1518484
-  total_attendance: 69295
+  weeks: 20
+  total_gross: 1606502
+  total_attendance: 75743
   total_performances: 137
-  average_ticket: 21.91
-  average_capacity_pct: 59.4
+  average_ticket: 21.21
+  average_capacity_pct: 59.9
   best_week: "1988-06-26"
   best_week_gross: 110163
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1988-02-14"
+      gross: 88018
+      attendance: 6448
+      capacity_pct: 70.0
+      performances: 0
     - week: "1988-02-21"
       gross: 57049
       attendance: 4294
@@ -469,7 +474,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -618,14 +623,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 19 |
-| First report | 1988-02-21 |
+| Reported weeks | 20 |
+| First report | 1988-02-14 |
 | Last report | 1988-06-26 |
-| Total gross | $1,518,484 |
-| Paid attendance | 69,295 |
+| Total gross | $1,606,502 |
+| Paid attendance | 75,743 |
 | Reported performances | 137 |
-| Average ticket | $21.91 |
-| Average capacity | 59.4% |
+| Average ticket | $21.21 |
+| Average capacity | 59.9% |
 | Best week | 1988-06-26 · $110,163 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -664,6 +669,6 @@ Note: the play is suggested by a real-life incident, which occurred in 1982. "Ne
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Walk in the Woods (play)](https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-walk-in-the-woods-4495): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -254,19 +254,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-09-27"
+  last_week: "1981-12-06"
+  weeks: 11
+  total_gross: 901985
+  total_attendance: 43757
+  total_performances: 77
+  average_ticket: 20.61
+  average_capacity_pct: 52.4
+  best_week: "1981-09-27"
+  best_week_gross: 106567
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-09-27"
+      gross: 106567
+      attendance: 5090
+      capacity_pct: 65.0
+      performances: 0
+    - week: "1981-10-04"
+      gross: 97885
+      attendance: 4619
+      capacity_pct: 61.0
+      performances: 5
+    - week: "1981-10-11"
+      gross: 94071
+      attendance: 4609
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1981-10-18"
+      gross: 93978
+      attendance: 5294
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1981-10-25"
+      gross: 94254
+      attendance: 4278
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-11-01"
+      gross: 81090
+      attendance: 3608
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1981-11-08"
+      gross: 65355
+      attendance: 3085
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1981-11-15"
+      gross: 77915
+      attendance: 3734
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 55357
+      attendance: 2711
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 71198
+      attendance: 3635
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 64315
+      attendance: 3094
+      capacity_pct: 41.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -286,11 +341,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -303,6 +356,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # A Talent for Murder
@@ -428,7 +484,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1981-09-27 |
+| Last report | 1981-12-06 |
+| Total gross | $901,985 |
+| Paid attendance | 43,757 |
+| Reported performances | 77 |
+| Average ticket | $20.61 |
+| Average capacity | 52.4% |
+| Best week | 1981-09-27 · $106,567 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -445,15 +513,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-talent-for-murder-4133): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

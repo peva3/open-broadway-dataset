@@ -448,6 +448,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Edmond Rostand"
@@ -476,6 +480,10 @@ people:
       role: "Technical Scenic Director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -492,6 +500,14 @@ people:
       role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Whorf"
+      person_id: "93261"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -683,6 +699,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
@@ -690,6 +707,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Jess Kimmel |
+| Director | José Ferrer |
 | Staging | José Ferrer |
 | Technical Scenic Director | Paul Morrison |
 | director (staging) | José Ferrer |
@@ -699,7 +717,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline Roche |
 | Scenic Design | Richard Whorf |
+| Scenic Designer | Richard Whorf |
 | costume designer | Emeline Roche |
 | scenic designer | Richard Whorf |
 
@@ -762,3 +782,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-city-center-vault-0000013702): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-477821): opening-night credits, orchestra and understudies.

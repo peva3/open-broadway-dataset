@@ -830,19 +830,24 @@ people:
       character: "Swing"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-06-02"
   last_week: "1986-05-18"
-  weeks: 50
-  total_gross: 13123571
-  total_attendance: 433260
+  weeks: 51
+  total_gross: 13303713
+  total_attendance: 441579
   total_performances: 367
-  average_ticket: 30.29
-  average_capacity_pct: 56.2
+  average_ticket: 30.13
+  average_capacity_pct: 56.3
   best_week: "1985-12-29"
   best_week_gross: 413666
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-06-02"
+      gross: 180142
+      attendance: 8319
+      capacity_pct: 61.0
+      performances: 0
     - week: "1985-06-09"
       gross: 243424
       attendance: 10120
@@ -1248,7 +1253,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1506,14 +1511,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 50 |
-| First report | 1985-06-09 |
+| Reported weeks | 51 |
+| First report | 1985-06-02 |
 | Last report | 1986-05-18 |
-| Total gross | $13,123,571 |
-| Paid attendance | 433,260 |
+| Total gross | $13,303,713 |
+| Paid attendance | 441,579 |
 | Reported performances | 367 |
-| Average ticket | $30.29 |
-| Average capacity | 56.2% |
+| Average ticket | $30.13 |
+| Average capacity | 56.3% |
 | Best week | 1985-12-29 · $413,666 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1559,6 +1564,6 @@ Don and Lina take diction courses in order to perfect their speech for their upc
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Singin' in the Rain (musical)](https://en.wikipedia.org/wiki/Singin%27_in_the_Rain_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/singin-in-the-rain-4376): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

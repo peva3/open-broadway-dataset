@@ -240,19 +240,89 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-09"
+  last_week: "1981-02-08"
+  weeks: 14
+  total_gross: 488141
+  total_attendance: 36012
+  total_performances: 96
+  average_ticket: 13.55
+  average_capacity_pct: 65.7
+  best_week: "1981-01-04"
+  best_week_gross: 47014
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-09"
+      gross: 19649
+      attendance: 2195
+      capacity_pct: 73.0
+      performances: 0
+    - week: "1980-11-16"
+      gross: 35895
+      attendance: 3392
+      capacity_pct: 85.0
+      performances: 0
+    - week: "1980-11-23"
+      gross: 32985
+      attendance: 2998
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 45661
+      attendance: 3433
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 39475
+      attendance: 2839
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 34386
+      attendance: 2286
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 33904
+      attendance: 1996
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 44309
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 47014
+      attendance: 3694
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 29367
+      attendance: 1593
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 30773
+      attendance: 1683
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 31969
+      attendance: 1486
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 28994
+      attendance: 2480
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 33760
+      attendance: 2943
+      capacity_pct: 74.0
+      performances: 8
 wikipedia:
   title: "A Lesson from Aloes"
   url: "https://en.wikipedia.org/wiki/A_Lesson_from_Aloes"
@@ -301,11 +371,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -322,6 +390,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -459,7 +530,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1980-11-09 |
+| Last report | 1981-02-08 |
+| Total gross | $488,141 |
+| Paid attendance | 36,012 |
+| Reported performances | 96 |
+| Average ticket | $13.55 |
+| Average capacity | 65.7% |
+| Best week | 1981-01-04 · $47,014 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -483,17 +566,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Lesson from Aloes](https://en.wikipedia.org/wiki/A_Lesson_from_Aloes) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-lesson-from-aloes-4078): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

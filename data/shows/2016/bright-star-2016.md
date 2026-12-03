@@ -1102,7 +1102,7 @@ awards:
     result: "nominated"
     recipient: "Patrick Cummings"
     recipient_type: "person"
-    person_id: "87164"
+    person_id: "87165"
     productions:
       - "Bright Star"
     production_ids:

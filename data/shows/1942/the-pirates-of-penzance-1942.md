@@ -110,7 +110,7 @@ people:
       note: null
     - character: "Enemble"
       performer: "Boston Opera Company Ensemble"
-      person_id: "pbp-bostonoperacompanyensemble"
+      person_id: "ibdbp-bostonoperacompanyensemble"
       billing: null
       start: null
       end: null
@@ -127,6 +127,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -154,6 +158,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -280,6 +287,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
@@ -298,7 +306,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -357,3 +365,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-st-james-theatre-vault-0000004225): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-1172): opening-night credits, orchestra and understudies.

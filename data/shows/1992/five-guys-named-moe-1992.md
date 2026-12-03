@@ -493,17 +493,17 @@ people:
       character: "Big Moe; Little Moe; No Moe"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1992-03-22"
-  last_week: "1992-12-20"
-  weeks: 39
-  total_gross: 5611471
-  total_attendance: 242636
-  total_performances: 285
-  average_ticket: 23.13
-  average_capacity_pct: 75.5
-  best_week: "1992-11-29"
-  best_week_gross: 189076
+  last_week: "1993-05-02"
+  weeks: 59
+  total_gross: 8274399
+  total_attendance: 354854
+  total_performances: 445
+  average_ticket: 23.32
+  average_capacity_pct: 72.2
+  best_week: "1993-01-03"
+  best_week_gross: 282277
   coverage_end: "2026-11-22"
   weekly:
     - week: "1992-03-22"
@@ -656,6 +656,11 @@ box_office:
       attendance: 7150
       capacity_pct: 83.92
       performances: 8
+    - week: "1992-10-18"
+      gross: 172520
+      attendance: 7086
+      capacity_pct: 83.0
+      performances: 8
     - week: "1992-10-25"
       gross: 173304
       attendance: 6976
@@ -700,6 +705,101 @@ box_office:
       gross: 109729
       attendance: 4562
       capacity_pct: 53.54
+      performances: 8
+    - week: "1992-12-27"
+      gross: 151982
+      attendance: 5133
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1993-01-03"
+      gross: 282277
+      attendance: 8026
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1993-01-10"
+      gross: 140246
+      attendance: 5741
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1993-01-17"
+      gross: 152289
+      attendance: 6300
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1993-01-24"
+      gross: 120293
+      attendance: 5185
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1993-01-31"
+      gross: 108216
+      attendance: 4576
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1993-02-07"
+      gross: 108724
+      attendance: 5353
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1993-02-14"
+      gross: 146929
+      attendance: 7067
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1993-02-21"
+      gross: 136038
+      attendance: 5953
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1993-02-28"
+      gross: 99453
+      attendance: 5136
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1993-03-07"
+      gross: 101317
+      attendance: 4393
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1993-03-14"
+      gross: 85141
+      attendance: 4471
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1993-03-21"
+      gross: 106591
+      attendance: 5341
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1993-03-28"
+      gross: 133637
+      attendance: 6133
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1993-04-04"
+      gross: 106186
+      attendance: 5067
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1993-04-11"
+      gross: 138829
+      attendance: 5941
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1993-04-18"
+      gross: 138234
+      attendance: 5846
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1993-04-25"
+      gross: 113576
+      attendance: 4570
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1993-05-02"
+      gross: 120450
+      attendance: 4900
+      capacity_pct: 58.0
       performances: 8
 wikipedia:
   title: "Five Guys Named Moe"
@@ -782,7 +882,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1027,15 +1127,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 39 |
+| Reported weeks | 59 |
 | First report | 1992-03-22 |
-| Last report | 1992-12-20 |
-| Total gross | $5,611,471 |
-| Paid attendance | 242,636 |
-| Reported performances | 285 |
-| Average ticket | $23.13 |
-| Average capacity | 75.5% |
-| Best week | 1992-11-29 · $189,076 |
+| Last report | 1993-05-02 |
+| Total gross | $8,274,399 |
+| Paid attendance | 354,854 |
+| Reported performances | 445 |
+| Average ticket | $23.32 |
+| Average capacity | 72.2% |
+| Best week | 1993-01-03 · $282,277 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1072,6 +1172,6 @@ Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Fo
 - `wikipedia` — [Five Guys Named Moe](https://en.wikipedia.org/wiki/Five_Guys_Named_Moe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/five-guys-named-moe-eugene-oneill-theatre-vault-0000004700): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/five-guys-named-moe-4671): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

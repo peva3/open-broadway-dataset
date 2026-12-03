@@ -296,19 +296,284 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-06-06"
+  last_week: "1983-06-19"
+  weeks: 53
+  total_gross: 3223696
+  total_attendance: 152692
+  total_performances: 411
+  average_ticket: 21.11
+  average_capacity_pct: 40.5
+  best_week: "1983-04-03"
+  best_week_gross: 542182
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-06-06"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-06-13"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-06-20"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-06-27"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-07-04"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-07-11"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-07-18"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-07-25"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-08-01"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-08-08"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-08-15"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-08-22"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-08-29"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-09-05"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-09-12"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-09-19"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-09-26"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-10-03"
+      gross: 22000
+      attendance: 1200
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-10-10"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-10-17"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-10-24"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-10-31"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-11-07"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-11-14"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-11-21"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-11-28"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-12-05"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-12-12"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-12-19"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1982-12-26"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1983-01-02"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1983-01-09"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1983-01-16"
+      gross: 22000
+      attendance: 1300
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 65834
+      attendance: 4245
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-01-30"
+      gross: 60460
+      attendance: 3504
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1983-02-13"
+      gross: 330952
+      attendance: 9931
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1983-02-20"
+      gross: 191810
+      attendance: 8170
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-02-27"
+      gross: 88565
+      attendance: 4366
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1983-03-06"
+      gross: 187012
+      attendance: 6937
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-03-13"
+      gross: 84997
+      attendance: 4051
+      capacity_pct: 55.0
+      performances: 7
+    - week: "1983-03-20"
+      gross: 37117
+      attendance: 2784
+      capacity_pct: 62.0
+      performances: 9
+    - week: "1983-03-27"
+      gross: 39324
+      attendance: 2946
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1983-04-03"
+      gross: 542182
+      attendance: 28934
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1983-04-10"
+      gross: 70931
+      attendance: 4399
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 46724
+      attendance: 3252
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-05-01"
+      gross: 401653
+      attendance: 12192
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 179637
+      attendance: 7522
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1983-05-15"
+      gross: 32005
+      attendance: 1120
+      capacity_pct: 35.0
+      performances: 1
+    - week: "1983-05-22"
+      gross: 38368
+      attendance: 2878
+      capacity_pct: 58.0
+      performances: 10
+    - week: "1983-05-29"
+      gross: 100125
+      attendance: 4361
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1983-06-05"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 0
+      attendance: 0
+      capacity_pct: 0.0
+      performances: 8
 wikipedia:
   title: "Pump Boys and Dinettes"
   url: "https://en.wikipedia.org/wiki/Pump_Boys_and_Dinettes"
@@ -402,12 +667,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -423,6 +686,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -565,7 +831,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 53 |
+| First report | 1982-06-06 |
+| Last report | 1983-06-19 |
+| Total gross | $3,223,696 |
+| Paid attendance | 152,692 |
+| Reported performances | 411 |
+| Average ticket | $21.11 |
+| Average capacity | 40.5% |
+| Best week | 1983-04-03 · $542,182 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -597,16 +875,14 @@ At the Double Cupp, Rhetta and Prudie sing about wanting tips from their custome
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pump Boys and Dinettes](https://en.wikipedia.org/wiki/Pump_Boys_and_Dinettes) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pump-boys-and-dinettes-4161): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

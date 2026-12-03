@@ -79,12 +79,237 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Walter Bartholomew"
+      person_id: "108929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Bast"
+      person_id: "ibdbp-johnbast"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Benedict"
+      person_id: "35218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lauretta Brislin"
+      person_id: "65154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Caroline Cantlin"
+      person_id: "14903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jean Chase"
+      person_id: "53476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sidney Duany"
+      person_id: "100088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Eaton"
+      person_id: "57365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lloyd Ericson"
+      person_id: "68226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Hebe"
+      performer: "Laura Ferguson"
+      person_id: "64905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Thomas Green"
+      person_id: "104493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Henzel"
+      person_id: "72460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Barbara Martsin"
+      person_id: "8310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Geraldine Olive"
+      person_id: "40001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Beatrice Pons"
+      person_id: "8863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman)"
+      performer: "Vera Ross"
+      person_id: "106927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Celia Schiffrin"
+      person_id: "15734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Doris Snyder"
+      person_id: "24754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Walker"
+      person_id: "72705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Bobstay (Boatswain)"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Willard"
+      person_id: "58836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "J Albert Hurley"
+      person_id: "49240"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
       name: "J Albert Hurley"
       person_id: "49240"
     - department: "writing"
@@ -95,12 +320,23 @@ people:
       role: "bookwriter"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Lee Daly"
       person_id: "65593"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Daly"
+      person_id: "65593"
   producers:
     - role: "producer"
+      name: "SM Chartock"
+      person_id: "97708"
+    - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
   crew: []
@@ -189,9 +425,40 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Bobstay (Boatswain) | Herbert Waterous |
+| Chorus | Sidney Duany |
+| Chorus | Siegfried Langer |
+| Chorus | Thomas Green |
+| Chorus | Walter Bartholomew |
+| Chorus | Caroline Cantlin |
+| Chorus | Celia Schiffrin |
+| Chorus | Charlotte LaRose |
+| Chorus | Doris Snyder |
+| Chorus | Eleanor Gilmore |
+| Chorus | Elizabeth Kerr |
+| Chorus | Frances Baviello |
+| Chorus | Francis Clark |
+| Chorus | Frank Benedict |
+| Chorus | Allan Ware |
+| Chorus | Geraldine Olive |
+| Chorus | Hobson Young |
+| Chorus | Jean Chase |
+| Chorus | John Cardini |
+| Chorus | John Eaton |
+| Chorus | John Willard |
+| Chorus | Lauretta Brislin |
+| Chorus | Lloyd Ericson |
+| Chorus | Margaret Henzel |
+| Chorus | Margaret Walker |
+| Chorus | Barbara Martsin |
+| Chorus | Olga Schumacher |
+| Chorus | Beatrice Pons |
+| Chorus | John Bast |
 | Counsel for the Plaintiff | Allen Waterous |
+| Cousin Hebe | Laura Ferguson |
 | Foreman of the Jury | Herbert Waterous |
 | Juror | Harrison Fuller |
+| Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman) | Vera Ross |
 | Plaintiff | Vivian Hart |
 | The Defendant | Roy Cropper |
 | The Learned Judge | John Cherry |
@@ -215,12 +482,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | J Albert Hurley |
 | musical director | J Albert Hurley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Daly |
 | director | Lee Daly |
 
 ## Design
@@ -231,6 +501,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -278,3 +549,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/trial-by-jury-11861): opening-night credits, orchestra and understudies.

@@ -235,19 +235,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-05-23"
+  last_week: "1982-06-13"
+  weeks: 4
+  total_gross: 182864
+  total_attendance: 16676
+  total_performances: 21
+  average_ticket: 10.97
+  average_capacity_pct: 47.8
+  best_week: "1982-05-30"
+  best_week_gross: 48108
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-05-23"
+      gross: 45872
+      attendance: 5668
+      capacity_pct: 65.0
+      performances: 0
+    - week: "1982-05-30"
+      gross: 48108
+      attendance: 4435
+      capacity_pct: 51.0
+      performances: 5
+    - week: "1982-06-06"
+      gross: 47221
+      attendance: 3775
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1982-06-13"
+      gross: 41663
+      attendance: 2798
+      capacity_pct: 32.0
+      performances: 8
 wikipedia:
   title: "Beyond Therapy"
   url: "https://en.wikipedia.org/wiki/Beyond_Therapy"
@@ -281,11 +301,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -301,6 +319,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -432,7 +453,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1982-05-23 |
+| Last report | 1982-06-13 |
+| Total gross | $182,864 |
+| Paid attendance | 16,676 |
+| Reported performances | 21 |
+| Average ticket | $10.97 |
+| Average capacity | 47.8% |
+| Best week | 1982-05-30 · $48,108 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -455,15 +488,13 @@ This farcical comedy focuses on Prudence and Bruce, two Manhattanites who are se
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beyond Therapy](https://en.wikipedia.org/wiki/Beyond_Therapy) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beyond-therapy-4173): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

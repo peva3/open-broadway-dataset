@@ -236,19 +236,189 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-09"
+  last_week: "1981-06-28"
+  weeks: 34
+  total_gross: 3149256
+  total_attendance: 202438
+  total_performances: 262
+  average_ticket: 15.56
+  average_capacity_pct: 68.6
+  best_week: "1981-01-04"
+  best_week_gross: 141213
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-09"
+      gross: 100684
+      attendance: 6456
+      capacity_pct: 98.0
+      performances: 0
+    - week: "1980-11-16"
+      gross: 122277
+      attendance: 7223
+      capacity_pct: 83.0
+      performances: 6
+    - week: "1980-11-23"
+      gross: 125734
+      attendance: 7825
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 138264
+      attendance: 8028
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 134497
+      attendance: 8181
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 128141
+      attendance: 7785
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 113625
+      attendance: 6866
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 128560
+      attendance: 7301
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 141213
+      attendance: 8263
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 109055
+      attendance: 6645
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 107030
+      attendance: 6514
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 103118
+      attendance: 6475
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 92476
+      attendance: 5717
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 84685
+      attendance: 5194
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 101129
+      attendance: 5989
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 104496
+      attendance: 6464
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 76253
+      attendance: 4830
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 68299
+      attendance: 5445
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-03-15"
+      gross: 83761
+      attendance: 5626
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1981-03-22"
+      gross: 89784
+      attendance: 6152
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1981-03-29"
+      gross: 92197
+      attendance: 6602
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1981-04-05"
+      gross: 71400
+      attendance: 5019
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1981-04-12"
+      gross: 68844
+      attendance: 4870
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 59215
+      attendance: 4268
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 88165
+      attendance: 6104
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 69318
+      attendance: 4778
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 72942
+      attendance: 5126
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 83036
+      attendance: 5755
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 82210
+      attendance: 5651
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 74612
+      attendance: 5540
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 55938
+      attendance: 3554
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 55334
+      attendance: 3762
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 51866
+      attendance: 3327
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 71098
+      attendance: 5103
+      capacity_pct: 58.0
+      performances: 8
 wikipedia:
   title: "Lunch Hour"
   url: "https://en.wikipedia.org/wiki/Lunch_Hour"
@@ -282,11 +452,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -302,6 +470,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -434,7 +605,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 34 |
+| First report | 1980-11-09 |
+| Last report | 1981-06-28 |
+| Total gross | $3,149,256 |
+| Paid attendance | 202,438 |
+| Reported performances | 262 |
+| Average ticket | $15.56 |
+| Average capacity | 68.6% |
+| Best week | 1981-01-04 · $141,213 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -459,15 +642,13 @@ The still-suspicious hotel manageress continually interrupts the couple and, as 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lunch Hour](https://en.wikipedia.org/wiki/Lunch_Hour) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lunch-hour-4076): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1665,14 +1665,14 @@ people:
       character: "Workers Chorus; Swing; Persephone; Eurydice; Fates"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2019-03-24"
-  last_week: "2026-11-22"
-  weeks: 323
-  total_gross: 292599501
-  total_attendance: 2315011
-  total_performances: 2537
-  average_ticket: 126.39
+  last_week: "2026-11-29"
+  weeks: 324
+  total_gross: 293865499
+  total_attendance: 2322262
+  total_performances: 2545
+  average_ticket: 126.54
   average_capacity_pct: 98.4
   best_week: "2019-12-29"
   best_week_gross: 1693118
@@ -3293,6 +3293,11 @@ box_office:
       attendance: 6909
       capacity_pct: 94.08
       performances: 8
+    - week: "2026-11-29"
+      gross: 1265998
+      attendance: 7251
+      capacity_pct: 99.0
+      performances: 8
 wikipedia:
   title: "Hadestown"
   url: "https://en.wikipedia.org/wiki/Hadestown"
@@ -3960,7 +3965,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -4312,13 +4317,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 323 |
+| Reported weeks | 324 |
 | First report | 2019-03-24 |
-| Last report | 2026-11-22 |
-| Total gross | $292,599,501 |
-| Paid attendance | 2,315,011 |
-| Reported performances | 2,537 |
-| Average ticket | $126.39 |
+| Last report | 2026-11-29 |
+| Total gross | $293,865,499 |
+| Paid attendance | 2,322,262 |
+| Reported performances | 2,545 |
+| Average ticket | $126.54 |
 | Average capacity | 98.4% |
 | Best week | 2019-12-29 · $1,693,118 |
 
@@ -4401,6 +4406,6 @@ Persephone is inspired by Orpheus's determination and pleads with Hades to let E
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hadestown](https://en.wikipedia.org/wiki/Hadestown) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hadestown-520711): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

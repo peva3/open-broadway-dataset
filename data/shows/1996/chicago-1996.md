@@ -4332,14 +4332,14 @@ people:
       character: "Velma Kelly"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1996-10-27"
-  last_week: "2026-11-22"
-  weeks: 1491
-  total_gross: 875630529
-  total_attendance: 11348424
-  total_performances: 11838
-  average_ticket: 77.16
+  last_week: "2026-11-29"
+  weeks: 1492
+  total_gross: 876748011
+  total_attendance: 11357172
+  total_performances: 11846
+  average_ticket: 77.2
   average_capacity_pct: 82.3
   best_week: "2026-05-03"
   best_week_gross: 1688129
@@ -11800,6 +11800,11 @@ box_office:
       attendance: 7709
       capacity_pct: 89.22
       performances: 8
+    - week: "2026-11-29"
+      gross: 1117482
+      attendance: 8748
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
   title: "Chicago (musical)"
   url: "https://en.wikipedia.org/wiki/Chicago_%28musical%29"
@@ -12227,7 +12232,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -13042,13 +13047,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1491 |
+| Reported weeks | 1492 |
 | First report | 1996-10-27 |
-| Last report | 2026-11-22 |
-| Total gross | $875,630,529 |
-| Paid attendance | 11,348,424 |
-| Reported performances | 11,838 |
-| Average ticket | $77.16 |
+| Last report | 2026-11-29 |
+| Total gross | $876,748,011 |
+| Paid attendance | 11,357,172 |
+| Reported performances | 11,846 |
+| Average ticket | $77.20 |
 | Average capacity | 82.3% |
 | Best week | 2026-05-03 · $1,688,129 |
 
@@ -13115,6 +13120,6 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chicago-4804): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

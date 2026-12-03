@@ -368,15 +368,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2005-02-27"
   last_week: "2005-07-03"
-  weeks: 18
-  total_gross: 4409076
-  total_attendance: 76813
-  total_performances: 112
-  average_ticket: 57.4
-  average_capacity_pct: 52.2
+  weeks: 19
+  total_gross: 4573842
+  total_attendance: 80428
+  total_performances: 120
+  average_ticket: 56.87
+  average_capacity_pct: 51.8
   best_week: "2005-03-27"
   best_week_gross: 338146
   coverage_end: "2026-11-22"
@@ -461,6 +461,11 @@ box_office:
       attendance: 3668
       capacity_pct: 43.58
       performances: 8
+    - week: "2005-06-19"
+      gross: 164766
+      attendance: 3615
+      capacity_pct: 43.0
+      performances: 8
     - week: "2005-06-26"
       gross: 186578
       attendance: 3790
@@ -508,7 +513,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -676,14 +681,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 18 |
+| Reported weeks | 19 |
 | First report | 2005-02-27 |
 | Last report | 2005-07-03 |
-| Total gross | $4,409,076 |
-| Paid attendance | 76,813 |
-| Reported performances | 112 |
-| Average ticket | $57.40 |
-| Average capacity | 52.2% |
+| Total gross | $4,573,842 |
+| Paid attendance | 80,428 |
+| Reported performances | 120 |
+| Average ticket | $56.87 |
+| Average capacity | 51.8% |
 | Best week | 2005-03-27 · $338,146 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -719,4 +724,4 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-ethel-barrymore-theatre-vault-0000004294): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-glass-menagerie-390256): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

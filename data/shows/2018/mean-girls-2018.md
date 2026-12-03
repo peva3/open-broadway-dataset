@@ -1236,14 +1236,14 @@ people:
       character: "Swing; Kevin Gnapoor"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2018-03-18"
   last_week: "2020-03-08"
-  weeks: 103
-  total_gross: 122933907
-  total_attendance: 971855
+  weeks: 104
+  total_gross: 124199553
+  total_attendance: 980469
   total_performances: 801
-  average_ticket: 126.49
+  average_ticket: 126.67
   average_capacity_pct: 96.4
   best_week: "2018-12-30"
   best_week_gross: 1994386
@@ -1252,6 +1252,11 @@ box_office:
     - week: "2018-03-18"
       gross: 1320145
       attendance: 8575
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2018-03-25"
+      gross: 1265646
+      attendance: 8614
       capacity_pct: 100.0
       performances: 0
     - week: "2018-04-01"
@@ -2430,7 +2435,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2756,13 +2761,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 103 |
+| Reported weeks | 104 |
 | First report | 2018-03-18 |
 | Last report | 2020-03-08 |
-| Total gross | $122,933,907 |
-| Paid attendance | 971,855 |
+| Total gross | $124,199,553 |
+| Paid attendance | 980,469 |
 | Reported performances | 801 |
-| Average ticket | $126.49 |
+| Average ticket | $126.67 |
 | Average capacity | 96.4% |
 | Best week | 2018-12-30 · $1,994,386 |
 
@@ -2844,6 +2849,6 @@ After the winter break, Cady is the new "Queen Bee", leading Karen and Gretchen 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mean Girls (musical)](https://en.wikipedia.org/wiki/Mean_Girls_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mean-girls-515822): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -339,6 +339,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mabel (General Stanley's Daughter)"
+      performer: "Ruth Altman"
+      person_id: "97036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kenneth Brown"
+      person_id: "63297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Madeline de Souter"
+      person_id: "71374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rudolph Glaisek"
+      person_id: "96797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frederick Grieve"
+      person_id: "36927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Hennessy"
+      person_id: "75862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kaye Janice"
+      person_id: "62908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gus Loring"
+      person_id: "42195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Eleanor Manning"
+      person_id: "29108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angela Marsh"
+      person_id: "4969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith (General Stanley's Daughter)"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major General Stanley"
+      performer: "Frank Moulan"
+      person_id: "35793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Muller"
+      person_id: "106909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Basil Prock"
+      person_id: "8675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Rittenhouse"
+      person_id: "40349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adele Story"
+      person_id: "1048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate (General Stanley's Daughter)"
+      performer: "Mabel Thompson"
+      person_id: "71117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Norman Van Emburgh"
+      person_id: "85514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Donald Walters"
+      person_id: "24397"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -351,6 +498,10 @@ people:
       role: "Musical Director"
       name: "J Albert Hurley"
       person_id: "49240"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -363,10 +514,18 @@ people:
       role: "Libretto"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "Director"
       name: "Lee Daly"
       person_id: "65593"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "scenic designer"
       name: "Franklyn Ambrose"
@@ -375,6 +534,10 @@ people:
       role: "Scenic Design"
       name: "Franklyn Ambrose"
       person_id: "36210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
       name: "SM Chartock"
@@ -382,6 +545,9 @@ people:
     - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
+    - role: "Producer"
+      name: "Milton Aborn"
+      person_id: "80047"
   crew: []
   orchestra: []
   replacements: []
@@ -478,17 +644,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Edith | Laura Ferguson |
+| Edith (General Stanley's Daughter) | Frances Moore |
 | Edward | William Danforth |
 | Ensemble | Sidney Duany |
 | Ensemble | Siegfried Langer |
 | Ensemble | Thomas Green |
+| Ensemble | Adele Story |
+| Ensemble | Vera Muller |
 | Ensemble | Walter Bartholomew |
 | Ensemble | Caroline Cantlin |
 | Ensemble | Celia Schiffrin |
 | Ensemble | Charlotte La Rose |
 | Ensemble | Charlotte LaRose |
+| Ensemble | Donald Walters |
 | Ensemble | Doris Reed |
 | Ensemble | Doris Snyder |
+| Ensemble | Eleanor Manning |
 | Ensemble | Elinor Gilmore |
 | Ensemble | Elizabeth Kerr |
 | Ensemble | Elizabeth Kerr |
@@ -496,25 +667,41 @@ No pre-Broadway engagement recorded.
 | Ensemble | Frank Benedict |
 | Ensemble | Frank Clarke |
 | Ensemble | Frank Murray |
+| Ensemble | Frederick Grieve |
 | Ensemble | Allan Ware |
 | Ensemble | Geraldine Olive |
+| Ensemble | Gertrude Rittenhouse |
+| Ensemble | Gertrude Waldon |
+| Ensemble | Gus Loring |
 | Ensemble | Harrison Fuller |
 | Ensemble | Hobson Young |
+| Ensemble | Angela Marsh |
 | Ensemble | Jean Chase |
 | Ensemble | John Best |
 | Ensemble | John Cardini |
 | Ensemble | John Eaton |
 | Ensemble | John Willard |
+| Ensemble | Kaye Janice |
+| Ensemble | Kenneth Brown |
 | Ensemble | Lauretta Brislin |
 | Ensemble | Lloyd Ericson |
+| Ensemble | Madeline de Souter |
 | Ensemble | Margaret Henzel |
 | Ensemble | Margaret Walker |
+| Ensemble | Mary Hennessy |
 | Ensemble | Barbara Martsin |
+| Ensemble | Norman Van Emburgh |
+| Ensemble | Basil Prock |
 | Ensemble | Beatrice Pons |
+| Ensemble | Rudolph Glaisek |
+| Ensemble | Bert Melrose |
 | Frederic | Roy Cropper |
 | Isabel | Olga Schumacher |
 | Kate | Frances Baviello |
+| Kate (General Stanley's Daughter) | Mabel Thompson |
 | Mabel | Vivian Hart |
+| Mabel (General Stanley's Daughter) | Ruth Altman |
+| Major General Stanley | Frank Moulan |
 | Major General Stanley | John Cherry |
 | Major-General Stanley | John Cherry |
 | Richard | Herbert Waterous |
@@ -540,6 +727,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | J Albert Hurley |
 | musical director | J Albert Hurley |
 
@@ -547,12 +735,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Lee Daly |
+| Director | Lee Daly, Milton Aborn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Brooks |
 | Scenic Design | Franklyn Ambrose |
 | scenic designer | Franklyn Ambrose |
 
@@ -560,7 +749,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | SM Chartock |
+| Producer | Milton Aborn, SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -619,3 +808,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-majestic-theatre-vault-0000013299): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-7916): opening-night credits, orchestra and understudies.

@@ -561,19 +561,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-04-03"
+  last_week: "1983-05-15"
+  weeks: 7
+  total_gross: 1801151
+  total_attendance: 68574
+  total_performances: 79
+  average_ticket: 26.27
+  average_capacity_pct: 56.7
+  best_week: "1983-04-24"
+  best_week_gross: 528277
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-04-03"
+      gross: 16806
+      attendance: 903
+      capacity_pct: 71.0
+      performances: 0
+    - week: "1983-04-10"
+      gross: 315580
+      attendance: 14138
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 127672
+      attendance: 6044
+      capacity_pct: 45.0
+      performances: 6
+    - week: "1983-04-24"
+      gross: 528277
+      attendance: 16401
+      capacity_pct: 76.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 310396
+      attendance: 11708
+      capacity_pct: 63.0
+      performances: 16
+    - week: "1983-05-08"
+      gross: 352258
+      attendance: 13453
+      capacity_pct: 44.0
+      performances: 24
+    - week: "1983-05-15"
+      gross: 150162
+      attendance: 5927
+      capacity_pct: 31.0
+      performances: 9
 wikipedia:
   title: "All's Well That Ends Well"
   url: "https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well"
@@ -757,11 +792,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -777,6 +810,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -969,7 +1005,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1983-04-03 |
+| Last report | 1983-05-15 |
+| Total gross | $1,801,151 |
+| Paid attendance | 68,574 |
+| Reported performances | 79 |
+| Average ticket | $26.27 |
+| Average capacity | 56.7% |
+| Best week | 1983-04-24 · $528,277 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1005,11 +1053,8 @@ Helena fakes her own death. Bertram, thinking he is free of her, comes home. He 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1017,5 +1062,6 @@ Flags: `no-box-office`
 - `wikipedia` — [All's Well That Ends Well](https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alls-well-that-ends-well-4217): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

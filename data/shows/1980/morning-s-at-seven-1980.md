@@ -374,19 +374,334 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1981-08-16"
+  weeks: 63
+  total_gross: 5296574
+  total_attendance: 355304
+  total_performances: 504
+  average_ticket: 14.91
+  average_capacity_pct: 76.0
+  best_week: "1980-10-26"
+  best_week_gross: 112956
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 92127
+      attendance: 5929
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 103235
+      attendance: 5884
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 109722
+      attendance: 6985
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 110823
+      attendance: 7045
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 93118
+      attendance: 6344
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 99597
+      attendance: 5444
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 87820
+      attendance: 5800
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 82874
+      attendance: 5619
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 91058
+      attendance: 6092
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 97099
+      attendance: 6442
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 90475
+      attendance: 6643
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 109046
+      attendance: 6931
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 109786
+      attendance: 7023
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 89344
+      attendance: 5706
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 100393
+      attendance: 6246
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 99220
+      attendance: 6383
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 104386
+      attendance: 6713
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 102539
+      attendance: 6339
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 111748
+      attendance: 6739
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 111485
+      attendance: 6744
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 112956
+      attendance: 6825
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 106156
+      attendance: 6569
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 93365
+      attendance: 5703
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 106562
+      attendance: 6531
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 90063
+      attendance: 5465
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 97713
+      attendance: 5891
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 91295
+      attendance: 5417
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 84834
+      attendance: 5125
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 64138
+      attendance: 3971
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 90145
+      attendance: 5566
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 97803
+      attendance: 5868
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 97804
+      attendance: 4573
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 80175
+      attendance: 4995
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 71395
+      attendance: 4681
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 65676
+      attendance: 4162
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 56272
+      attendance: 3589
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 76843
+      attendance: 4559
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 78068
+      attendance: 5391
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 67862
+      attendance: 4860
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 68975
+      attendance: 4826
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-03-15"
+      gross: 84846
+      attendance: 6342
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-03-22"
+      gross: 89784
+      attendance: 6152
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-03-29"
+      gross: 94496
+      attendance: 7104
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1981-04-05"
+      gross: 76916
+      attendance: 5880
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-04-12"
+      gross: 76088
+      attendance: 5926
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 69251
+      attendance: 5340
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 76253
+      attendance: 5086
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 77889
+      attendance: 5992
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 76994
+      attendance: 5807
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 78083
+      attendance: 6027
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 79409
+      attendance: 6163
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 64909
+      attendance: 5201
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 66240
+      attendance: 5278
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 70701
+      attendance: 5703
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 50964
+      attendance: 3896
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 64852
+      attendance: 4943
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1981-07-05"
+      gross: 56591
+      attendance: 4594
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-07-12"
+      gross: 52495
+      attendance: 4223
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1981-07-19"
+      gross: 58092
+      attendance: 4854
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1981-07-26"
+      gross: 65967
+      attendance: 5315
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1981-08-02"
+      gross: 63118
+      attendance: 5272
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1981-08-09"
+      gross: 48645
+      attendance: 3915
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1981-08-16"
+      gross: 59996
+      attendance: 4673
+      capacity_pct: 63.0
+      performances: 8
 wikipedia:
   title: "Morning's at Seven"
   url: "https://en.wikipedia.org/wiki/Morning%27s_at_Seven"
@@ -645,11 +960,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -666,6 +979,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -822,7 +1138,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 63 |
+| First report | 1980-06-08 |
+| Last report | 1981-08-16 |
+| Total gross | $5,296,574 |
+| Paid attendance | 355,304 |
+| Reported performances | 504 |
+| Average ticket | $14.91 |
+| Average capacity | 76.0% |
+| Best week | 1980-10-26 · $112,956 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -860,17 +1188,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mornings-at-seven-3697): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

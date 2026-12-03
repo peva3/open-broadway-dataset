@@ -231,19 +231,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-01-23"
+  last_week: "1983-03-20"
+  weeks: 9
+  total_gross: 1829428
+  total_attendance: 79855
+  total_performances: 110
+  average_ticket: 22.91
+  average_capacity_pct: 52.1
+  best_week: "1983-01-30"
+  best_week_gross: 468043
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-01-23"
+      gross: 70884
+      attendance: 6520
+      capacity_pct: 37.0
+      performances: 6
+    - week: "1983-01-30"
+      gross: 468043
+      attendance: 15305
+      capacity_pct: 75.0
+      performances: 16
+    - week: "1983-02-06"
+      gross: 379828
+      attendance: 13863
+      capacity_pct: 69.0
+      performances: 16
+    - week: "1983-02-13"
+      gross: 147740
+      attendance: 6934
+      capacity_pct: 40.0
+      performances: 16
+    - week: "1983-02-20"
+      gross: 64078
+      attendance: 4779
+      capacity_pct: 27.0
+      performances: 8
+    - week: "1983-02-27"
+      gross: 186930
+      attendance: 10018
+      capacity_pct: 58.0
+      performances: 16
+    - week: "1983-03-06"
+      gross: 37438
+      attendance: 2881
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1983-03-13"
+      gross: 368874
+      attendance: 13399
+      capacity_pct: 62.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 105613
+      attendance: 6156
+      capacity_pct: 68.0
+      performances: 8
 wikipedia:
   title: "Angels Fall"
   url: "https://en.wikipedia.org/wiki/Angels_Fall"
@@ -307,11 +352,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -327,6 +370,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -454,7 +500,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1983-01-23 |
+| Last report | 1983-03-20 |
+| Total gross | $1,829,428 |
+| Paid attendance | 79,855 |
+| Reported performances | 110 |
+| Average ticket | $22.91 |
+| Average capacity | 52.1% |
+| Best week | 1983-01-30 · $468,043 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -482,16 +540,14 @@ All characters' future plans are put on hold, while they wait to learn whether t
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angels Fall](https://en.wikipedia.org/wiki/Angels_Fall) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angels-fall-4203): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

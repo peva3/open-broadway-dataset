@@ -201,6 +201,10 @@ people:
       role: "Book Adaptation"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Dumas, fils"
+      person_id: "ibdbp-alexandredumasfils"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Edmond Jones"
@@ -209,8 +213,16 @@ people:
       role: "Staging"
       name: "Robert Edmond Jones"
       person_id: "94044"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
     - department: "design"
       role: "Scenic Design"
+      name: "Robert Edmond Jones"
+      person_id: "94044"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
@@ -220,6 +232,9 @@ people:
     - role: "Producer"
       name: "Delos Chappell"
       person_id: "22894"
+    - role: "Producer"
+      name: "Delos Chappell, Inc."
+      person_id: "ibdbp-deloschappellinc"
   crew: []
   orchestra: []
   replacements: []
@@ -350,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Edmond Jones |
 | Staging | Robert Edmond Jones |
 | director (staging) | Robert Edmond Jones |
 
@@ -358,12 +374,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Edmond Jones |
+| Scenic Designer | Robert Edmond Jones |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Delos Chappell |
+| Producer | Delos Chappell, Delos Chappell, Inc. |
 | producer | Inc. Delos Chappell |
 
 ## Stage Crew
@@ -411,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/camille-11665): opening-night credits, orchestra and understudies.

@@ -249,6 +249,10 @@ people:
       role: "Writer"
       name: "Henriette Metcalf"
       person_id: "pbp-henriettemetcalf"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Dumas, fils"
+      person_id: "ibdbp-alexandredumasfils"
     - department: "direction"
       role: "director"
       name: "Constance Collier"
@@ -461,3 +465,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/camille-11309): opening-night credits, orchestra and understudies.

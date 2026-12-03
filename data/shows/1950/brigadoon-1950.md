@@ -395,8 +395,20 @@ people:
       role: "composer"
       name: "Frederick Loewe"
       person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Writer"
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "direction"
@@ -415,6 +427,10 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
       name: "David Ffolkes"
@@ -429,6 +445,14 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -623,6 +647,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | composer | Frederick Loewe |
 
 ## Direction and Choreography
@@ -630,6 +656,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Agnes de+Mille |
+| Director | Robert Lewis |
 | Staging | Robert Lewis |
 | choreographer | Agnes De Mille |
 | director (staging) | Robert Lewis |
@@ -639,7 +666,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | David Ffolkes |
 | scenic designer | Oliver Smith |
 
@@ -718,4 +747,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brigadoon-city-center-vault-0000013158): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brigadoon-476399): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

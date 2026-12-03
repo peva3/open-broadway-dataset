@@ -352,19 +352,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-09"
+  last_week: "1981-01-04"
+  weeks: 9
+  total_gross: 915971
+  total_attendance: 60466
+  total_performances: 60
+  average_ticket: 15.15
+  average_capacity_pct: 76.6
+  best_week: "1980-12-14"
+  best_week_gross: 130639
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-09"
+      gross: 86163
+      attendance: 6606
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1980-11-16"
+      gross: 108888
+      attendance: 7571
+      capacity_pct: 86.0
+      performances: 4
+    - week: "1980-11-23"
+      gross: 114920
+      attendance: 8660
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 120643
+      attendance: 8320
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 124423
+      attendance: 8583
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 130639
+      attendance: 7723
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 82666
+      attendance: 5023
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 58372
+      attendance: 3121
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 89257
+      attendance: 4859
+      capacity_pct: 51.0
+      performances: 8
 wikipedia:
   title: "The Philadelphia Story (play)"
   url: "https://en.wikipedia.org/wiki/The_Philadelphia_Story_%28play%29"
@@ -398,11 +443,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -419,6 +462,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -570,7 +616,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1980-11-09 |
+| Last report | 1981-01-04 |
+| Total gross | $915,971 |
+| Paid attendance | 60,466 |
+| Reported performances | 60 |
+| Average ticket | $15.15 |
+| Average capacity | 76.6% |
+| Best week | 1980-12-14 · $130,639 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -593,16 +651,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philadelphia Story (play)](https://en.wikipedia.org/wiki/The_Philadelphia_Story_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-philadelphia-story-4077): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

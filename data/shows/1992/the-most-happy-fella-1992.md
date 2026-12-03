@@ -686,19 +686,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-04-05"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1992-01-26"
   last_week: "1992-08-30"
-  weeks: 15
-  total_gross: 2351927
-  total_attendance: 73021
-  total_performances: 120
-  average_ticket: 32.21
-  average_capacity_pct: 80.8
-  best_week: "1992-08-30"
-  best_week_gross: 187116
+  weeks: 32
+  total_gross: 4754838
+  total_attendance: 156146
+  total_performances: 229
+  average_ticket: 30.45
+  average_capacity_pct: 82.5
+  best_week: "1992-04-26"
+  best_week_gross: 198955
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1992-01-26"
+      gross: 51503
+      attendance: 2772
+      capacity_pct: 92.0
+      performances: 0
+    - week: "1992-02-02"
+      gross: 101536
+      attendance: 4898
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1992-02-09"
+      gross: 97410
+      attendance: 4734
+      capacity_pct: 79.0
+      performances: 0
+    - week: "1992-02-16"
+      gross: 101695
+      attendance: 4410
+      capacity_pct: 73.0
+      performances: 5
+    - week: "1992-02-23"
+      gross: 132476
+      attendance: 5996
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1992-03-01"
+      gross: 123339
+      attendance: 5634
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1992-03-08"
+      gross: 134130
+      attendance: 5525
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1992-03-15"
+      gross: 150800
+      attendance: 5397
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1992-03-22"
+      gross: 148897
+      attendance: 5134
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1992-03-29"
+      gross: 163243
+      attendance: 5270
+      capacity_pct: 87.0
+      performances: 8
     - week: "1992-04-05"
       gross: 145458
       attendance: 4622
@@ -713,6 +763,41 @@ box_office:
       gross: 158791
       attendance: 4435
       capacity_pct: 73.62
+      performances: 8
+    - week: "1992-04-26"
+      gross: 198955
+      attendance: 5574
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1992-05-03"
+      gross: 165039
+      attendance: 4430
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1992-05-10"
+      gross: 169348
+      attendance: 4392
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1992-05-17"
+      gross: 195441
+      attendance: 5052
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1992-05-24"
+      gross: 168687
+      attendance: 4593
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1992-05-31"
+      gross: 125712
+      attendance: 3917
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1992-06-07"
+      gross: 174700
+      attendance: 5397
+      capacity_pct: 90.0
       performances: 8
     - week: "1992-06-14"
       gross: 177714
@@ -1050,7 +1135,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1270,15 +1355,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 15 |
-| First report | 1992-04-05 |
+| Reported weeks | 32 |
+| First report | 1992-01-26 |
 | Last report | 1992-08-30 |
-| Total gross | $2,351,927 |
-| Paid attendance | 73,021 |
-| Reported performances | 120 |
-| Average ticket | $32.21 |
-| Average capacity | 80.8% |
-| Best week | 1992-08-30 · $187,116 |
+| Total gross | $4,754,838 |
+| Paid attendance | 156,146 |
+| Reported performances | 229 |
+| Average ticket | $30.45 |
+| Average capacity | 82.5% |
+| Best week | 1992-04-26 · $198,955 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1336,6 +1421,6 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-most-happy-fella-4661): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

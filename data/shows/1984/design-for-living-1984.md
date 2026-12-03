@@ -347,19 +347,189 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-06-03"
+  last_week: "1985-01-20"
+  weeks: 34
+  total_gross: 2167148
+  total_attendance: 109245
+  total_performances: 245
+  average_ticket: 19.84
+  average_capacity_pct: 60.9
+  best_week: "1984-07-22"
+  best_week_gross: 131865
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-06-03"
+      gross: 24354
+      attendance: 1364
+      capacity_pct: 99.0
+      performances: 0
+    - week: "1984-06-10"
+      gross: 96302
+      attendance: 5429
+      capacity_pct: 98.0
+      performances: 0
+    - week: "1984-06-17"
+      gross: 98531
+      attendance: 5486
+      capacity_pct: 99.0
+      performances: 0
+    - week: "1984-06-24"
+      gross: 90998
+      attendance: 4199
+      capacity_pct: 87.0
+      performances: 6
+    - week: "1984-07-01"
+      gross: 127924
+      attendance: 5574
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1984-07-08"
+      gross: 125663
+      attendance: 5416
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1984-07-15"
+      gross: 125154
+      attendance: 5576
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1984-07-22"
+      gross: 131865
+      attendance: 5583
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1984-07-29"
+      gross: 131420
+      attendance: 5613
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1984-08-05"
+      gross: 120699
+      attendance: 5017
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1984-08-12"
+      gross: 109296
+      attendance: 4849
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1984-08-19"
+      gross: 83911
+      attendance: 3956
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1984-08-26"
+      gross: 63854
+      attendance: 3084
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1984-09-02"
+      gross: 63800
+      attendance: 3261
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1984-09-09"
+      gross: 46235
+      attendance: 2304
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1984-09-16"
+      gross: 43304
+      attendance: 2064
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1984-09-23"
+      gross: 48578
+      attendance: 2731
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1984-09-30"
+      gross: 42539
+      attendance: 2385
+      capacity_pct: 49.0
+      performances: 7
+    - week: "1984-10-07"
+      gross: 38698
+      attendance: 2033
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1984-10-14"
+      gross: 39743
+      attendance: 1849
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1984-10-21"
+      gross: 51896
+      attendance: 2753
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-10-28"
+      gross: 49238
+      attendance: 2563
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1984-11-04"
+      gross: 37756
+      attendance: 1888
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 48066
+      attendance: 2751
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 56956
+      attendance: 3067
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 51229
+      attendance: 2856
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 34079
+      attendance: 2149
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 37498
+      attendance: 2304
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 24786
+      attendance: 1905
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 21669
+      attendance: 1675
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 46440
+      attendance: 3209
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 19208
+      attendance: 1155
+      capacity_pct: 21.0
+      performances: 8
+    - week: "1985-01-13"
+      gross: 18403
+      attendance: 1594
+      capacity_pct: 29.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 17056
+      attendance: 1603
+      capacity_pct: 29.0
+      performances: 8
 wikipedia:
   title: "Design for Living"
   url: "https://en.wikipedia.org/wiki/Design_for_Living"
@@ -393,10 +563,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -412,6 +580,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -564,7 +735,19 @@ No music credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 34 |
+| First report | 1984-06-03 |
+| Last report | 1985-01-20 |
+| Total gross | $2,167,148 |
+| Paid attendance | 109,245 |
+| Reported performances | 245 |
+| Average ticket | $19.84 |
+| Average capacity | 60.9% |
+| Best week | 1984-07-22 · $131,865 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -603,15 +786,13 @@ Ernest returns the next morning to find Otto and Leo in his apartment, wearing h
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Design for Living](https://en.wikipedia.org/wiki/Design_for_Living) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/design-for-living-4340): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

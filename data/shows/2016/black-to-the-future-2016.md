@@ -100,19 +100,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2016-09-18"
+  last_week: "2016-10-30"
+  weeks: 6
+  total_gross: 905893
+  total_attendance: 9301
+  total_performances: 6
+  average_ticket: 97.4
+  average_capacity_pct: 95.5
+  best_week: "2016-10-16"
+  best_week_gross: 171884
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2016-09-18"
+      gross: 154181
+      attendance: 1589
+      capacity_pct: 98.0
+      performances: 1
+    - week: "2016-09-25"
+      gross: 157184
+      attendance: 1573
+      capacity_pct: 97.0
+      performances: 1
+    - week: "2016-10-02"
+      gross: 152025
+      attendance: 1603
+      capacity_pct: 99.0
+      performances: 1
+    - week: "2016-10-16"
+      gross: 171884
+      attendance: 1626
+      capacity_pct: 100.0
+      performances: 1
+    - week: "2016-10-23"
+      gross: 132942
+      attendance: 1401
+      capacity_pct: 86.0
+      performances: 1
+    - week: "2016-10-30"
+      gross: 137677
+      attendance: 1509
+      capacity_pct: 93.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -133,13 +163,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -151,6 +179,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Black to the Future
@@ -245,7 +276,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 2016-09-18 |
+| Last report | 2016-10-30 |
+| Total gross | $905,893 |
+| Paid attendance | 9,301 |
+| Reported performances | 6 |
+| Average ticket | $97.40 |
+| Average capacity | 95.5% |
+| Best week | 2016-10-16 · $171,884 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -266,15 +309,15 @@ Known as the king of the rant, Lewis Black uses his trademark style of comedic y
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/lewis-black-black-to-the-future-marquis-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-to-the-future-508588): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

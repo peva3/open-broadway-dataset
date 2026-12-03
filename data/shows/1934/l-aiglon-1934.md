@@ -366,6 +366,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"L'Aiglon\" (Franz, Duke of Reichstadt, Napoleon's son)"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -374,22 +381,48 @@ people:
       role: "composer (incidental music)"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Addinsell"
+      person_id: "92459"
     - department: "writing"
       role: "playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
       name: "Edmond Rostand"
       person_id: "27264"
     - department: "direction"
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
     - role: "producer"
       name: "Arch Selwyn"
       person_id: "6442"
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Harold B. Franklin"
+      person_id: "pbp-haroldbfranklin"
   crew:
     - role: "general manager"
       name: "Ben F Stein"
@@ -409,6 +442,27 @@ people:
     - role: "stage manager"
       name: "Thelma Chandler"
       person_id: "104016"
+    - role: "General Manager"
+      name: "Ben Stein"
+      person_id: "ibdbp-benstein"
+    - role: "Company Manager"
+      name: "J R Williams"
+      person_id: "49718"
+    - role: "Stage Manager"
+      name: "Thelma Chandler"
+      person_id: "104016"
+    - role: "Assistant Stage Manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Assistant Stage Manager"
+      name: "David Turk"
+      person_id: "22364"
+    - role: "General Press Representative"
+      name: "Nat N Dorfman"
+      person_id: "83740"
+    - role: "Press Representative"
+      name: "Carolyn Darling"
+      person_id: "14997"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,6 +558,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "L'Aiglon" | Eva Le Gallienne |
+| "L'Aiglon" (Franz, Duke of Reichstadt, Napoleon's son) | Eva LeGallienne |
 | A Doctor | Sam Pearce |
 | A Farmer | David Turk |
 | A Fop | Theodore Tenley |
@@ -570,30 +625,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Richard Addinsell |
 | composer (incidental music) | Richard Addinsell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arch Selwyn, Harold B. Franklin |
 | producer | Arch Selwyn |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Turk, Edward McHugh |
+| Company Manager | J R Williams |
+| General Manager | Ben Stein |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Carolyn Darling |
+| Stage Manager | Thelma Chandler |
 | assistant stage manager | David Turk |
 | company manager | J R Williams |
 | general manager | Ben F Stein |
@@ -644,3 +710,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [L'Aiglon](https://en.wikipedia.org/wiki/L%27Aiglon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/laiglon-11933): opening-night credits, orchestra and understudies.

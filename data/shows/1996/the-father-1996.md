@@ -352,17 +352,17 @@ people:
       character: "Doctor Ã–stermark; Nöjd; The Doctor"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1995-12-17"
-  last_week: "1996-02-18"
-  weeks: 10
-  total_gross: 1164032
-  total_attendance: 35478
-  total_performances: 44
-  average_ticket: 32.81
-  average_capacity_pct: 94.8
-  best_week: "1996-02-04"
-  best_week_gross: 139066
+  last_week: "1996-02-25"
+  weeks: 11
+  total_gross: 1320017
+  total_attendance: 39470
+  total_performances: 52
+  average_ticket: 33.44
+  average_capacity_pct: 95.3
+  best_week: "1996-02-25"
+  best_week_gross: 155985
   coverage_end: "2026-11-22"
   weekly:
     - week: "1995-12-17"
@@ -415,6 +415,11 @@ box_office:
       attendance: 3992
       capacity_pct: 100.0
       performances: 8
+    - week: "1996-02-25"
+      gross: 155985
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -463,7 +468,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -619,15 +624,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 10 |
+| Reported weeks | 11 |
 | First report | 1995-12-17 |
-| Last report | 1996-02-18 |
-| Total gross | $1,164,032 |
-| Paid attendance | 35,478 |
-| Reported performances | 44 |
-| Average ticket | $32.81 |
-| Average capacity | 94.8% |
-| Best week | 1996-02-04 · $139,066 |
+| Last report | 1996-02-25 |
+| Total gross | $1,320,017 |
+| Paid attendance | 39,470 |
+| Reported performances | 52 |
+| Average ticket | $33.44 |
+| Average capacity | 95.3% |
+| Best week | 1996-02-25 · $155,985 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -666,5 +671,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-criterion-center-stage-right-vault-0000003813): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-4320): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -686,19 +686,154 @@ people:
       character: "Mitch Graham; Frank Pearson; Hotel Staff; Mitch Graham"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2012-03-11"
+  last_week: "2012-09-09"
+  weeks: 27
+  total_gross: 18329754
+  total_attendance: 185919
+  total_performances: 185
+  average_ticket: 98.59
+  average_capacity_pct: 81.0
+  best_week: "2012-04-29"
+  best_week_gross: 892877
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2012-03-11"
+      gross: 614511
+      attendance: 6785
+      capacity_pct: 80.0
+      performances: 0
+    - week: "2012-03-18"
+      gross: 663411
+      attendance: 7448
+      capacity_pct: 88.0
+      performances: 0
+    - week: "2012-03-25"
+      gross: 723315
+      attendance: 7542
+      capacity_pct: 89.0
+      performances: 0
+    - week: "2012-04-01"
+      gross: 621920
+      attendance: 7738
+      capacity_pct: 91.0
+      performances: 1
+    - week: "2012-04-08"
+      gross: 654031
+      attendance: 6894
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2012-04-15"
+      gross: 836504
+      attendance: 8160
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2012-04-22"
+      gross: 860132
+      attendance: 8082
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2012-04-29"
+      gross: 892877
+      attendance: 8374
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2012-05-06"
+      gross: 682019
+      attendance: 6328
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2012-05-13"
+      gross: 737996
+      attendance: 6901
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2012-05-20"
+      gross: 794200
+      attendance: 7442
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2012-05-27"
+      gross: 738917
+      attendance: 7204
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2012-06-03"
+      gross: 603681
+      attendance: 5867
+      capacity_pct: 69.0
+      performances: 8
+    - week: "2012-06-10"
+      gross: 758637
+      attendance: 7185
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2012-06-17"
+      gross: 750312
+      attendance: 7169
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2012-06-24"
+      gross: 720259
+      attendance: 6645
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2012-07-01"
+      gross: 716782
+      attendance: 6861
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2012-07-08"
+      gross: 636961
+      attendance: 6624
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2012-07-15"
+      gross: 547947
+      attendance: 5587
+      capacity_pct: 66.0
+      performances: 8
+    - week: "2012-07-22"
+      gross: 621505
+      attendance: 6379
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2012-07-29"
+      gross: 540523
+      attendance: 5883
+      capacity_pct: 69.0
+      performances: 8
+    - week: "2012-08-05"
+      gross: 544590
+      attendance: 6358
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2012-08-12"
+      gross: 599878
+      attendance: 6258
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2012-08-19"
+      gross: 557268
+      attendance: 5942
+      capacity_pct: 70.0
+      performances: 8
+    - week: "2012-08-26"
+      gross: 575811
+      attendance: 6453
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2012-09-02"
+      gross: 649776
+      attendance: 6911
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2012-09-09"
+      gross: 685991
+      attendance: 6899
+      capacity_pct: 81.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -853,11 +988,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -868,6 +1001,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1060,7 +1196,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 27 |
+| First report | 2012-03-11 |
+| Last report | 2012-09-09 |
+| Total gross | $18,329,754 |
+| Paid attendance | 185,919 |
+| Reported performances | 185 |
+| Average ticket | $98.59 |
+| Average capacity | 81.0% |
+| Best week | 2012-04-29 · $892,877 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1093,16 +1241,16 @@ A well-born, womanizing idealist and an ambitious member of the working class co
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gore-vidals-the-best-man-491515): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

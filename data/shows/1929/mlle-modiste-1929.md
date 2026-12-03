@@ -603,6 +603,18 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Blossom"
+      person_id: "46019"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Henry Blossom"
+      person_id: "46019"
     - department: "direction"
       role: "choreographer"
       name: "Albertina Rasch"
@@ -619,6 +631,10 @@ people:
       role: "Choreographer"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Rose Mandel"
@@ -629,6 +645,14 @@ people:
       person_id: "pbp-tams"
     - department: "design"
       role: "Costume Design"
+      name: "Rose Mandel"
+      person_id: "96171"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tams"
+      person_id: "pbp-tams"
+    - department: "design"
+      role: "Costume Designer"
       name: "Rose Mandel"
       person_id: "96171"
   producers:
@@ -827,6 +851,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | Henry Blossom |
 | Musical Director | Louis Kroll |
 | bookwriter/lyricist | Henry Blossom |
 | composer | Victor Herbert |
@@ -837,6 +863,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Albertina Rasch |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | choreographer | Albertina Rasch |
 | director (staging) | Milton Aborn |
@@ -846,6 +873,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Mandel, Tams |
+| Costume Designer | Rose Mandel, Tams |
 | costume designer | Rose Mandel |
 
 ## Producing and Management
@@ -908,3 +936,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mlle. Modiste](https://en.wikipedia.org/wiki/Mlle._Modiste) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mlle-modiste-10949): opening-night credits, orchestra and understudies.

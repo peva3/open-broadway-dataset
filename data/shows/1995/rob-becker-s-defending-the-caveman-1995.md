@@ -109,14 +109,14 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1995-03-05"
   last_week: "1997-06-22"
-  weeks: 115
-  total_gross: 11632380
-  total_attendance: 317971
-  total_performances: 668
-  average_ticket: 36.58
+  weeks: 116
+  total_gross: 11720395
+  total_attendance: 320334
+  total_performances: 674
+  average_ticket: 36.59
   average_capacity_pct: 73.8
   best_week: "1997-01-05"
   best_week_gross: 218869
@@ -437,6 +437,11 @@ box_office:
       attendance: 3100
       capacity_pct: 86.54
       performances: 6
+    - week: "1996-05-26"
+      gross: 88015
+      attendance: 2363
+      capacity_pct: 66.0
+      performances: 6
     - week: "1996-06-02"
       gross: 85971
       attendance: 2366
@@ -733,7 +738,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -834,13 +839,13 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 115 |
+| Reported weeks | 116 |
 | First report | 1995-03-05 |
 | Last report | 1997-06-22 |
-| Total gross | $11,632,380 |
-| Paid attendance | 317,971 |
-| Reported performances | 668 |
-| Average ticket | $36.58 |
+| Total gross | $11,720,395 |
+| Paid attendance | 320,334 |
+| Reported performances | 674 |
+| Average ticket | $36.59 |
 | Average capacity | 73.8% |
 | Best week | 1997-01-05 · $218,869 |
 
@@ -874,4 +879,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rob-beckers-defending-the-caveman-4290): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

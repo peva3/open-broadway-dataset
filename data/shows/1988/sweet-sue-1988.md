@@ -228,19 +228,134 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1986-12-28"
+  last_week: "1987-05-31"
+  weeks: 23
+  total_gross: 2466416
+  total_attendance: 103903
+  total_performances: 164
+  average_ticket: 23.74
+  average_capacity_pct: 56.7
+  best_week: "1987-01-04"
+  best_week_gross: 164474
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1986-12-28"
+      gross: 90060
+      attendance: 3442
+      capacity_pct: 85.0
+      performances: 0
+    - week: "1987-01-04"
+      gross: 164474
+      attendance: 6550
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1987-01-11"
+      gross: 137517
+      attendance: 5333
+      capacity_pct: 66.0
+      performances: 4
+    - week: "1987-01-18"
+      gross: 128725
+      attendance: 4957
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1987-01-25"
+      gross: 103936
+      attendance: 3944
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1987-02-01"
+      gross: 89928
+      attendance: 3359
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1987-02-08"
+      gross: 96003
+      attendance: 3668
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1987-02-15"
+      gross: 111654
+      attendance: 4398
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1987-02-22"
+      gross: 118636
+      attendance: 5388
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1987-03-01"
+      gross: 97043
+      attendance: 3947
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1987-03-08"
+      gross: 81991
+      attendance: 3503
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1987-03-15"
+      gross: 97404
+      attendance: 4015
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1987-03-22"
+      gross: 112721
+      attendance: 4727
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1987-03-29"
+      gross: 113585
+      attendance: 5146
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1987-04-05"
+      gross: 88788
+      attendance: 3963
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1987-04-12"
+      gross: 91255
+      attendance: 3863
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1987-04-19"
+      gross: 101703
+      attendance: 4747
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1987-04-26"
+      gross: 124309
+      attendance: 5712
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1987-05-03"
+      gross: 114998
+      attendance: 5001
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1987-05-10"
+      gross: 96380
+      attendance: 4409
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1987-05-17"
+      gross: 121056
+      attendance: 5201
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1987-05-24"
+      gross: 109792
+      attendance: 5166
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1987-05-31"
+      gross: 74458
+      attendance: 3464
+      capacity_pct: 41.0
+      performances: 8
 wikipedia:
   title: "Sweet Sue (play)"
   url: "https://en.wikipedia.org/wiki/Sweet_Sue_%28play%29"
@@ -259,11 +374,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -281,6 +394,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Sweet Sue
@@ -408,7 +524,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 1986-12-28 |
+| Last report | 1987-05-31 |
+| Total gross | $2,466,416 |
+| Paid attendance | 103,903 |
+| Reported performances | 164 |
+| Average ticket | $23.74 |
+| Average capacity | 56.7% |
+| Best week | 1987-01-04 · $164,474 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -425,16 +553,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Sue (play)](https://en.wikipedia.org/wiki/Sweet_Sue_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweet-sue-4438): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

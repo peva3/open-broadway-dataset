@@ -774,15 +774,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1989-01-01"
-  last_week: "1990-01-21"
-  weeks: 56
-  total_gross: 18752396
-  total_attendance: 515536
-  total_performances: 413
-  average_ticket: 36.37
-  average_capacity_pct: 72.6
+  last_week: "1991-01-20"
+  weeks: 108
+  total_gross: 33601122
+  total_attendance: 934331
+  total_performances: 829
+  average_ticket: 35.96
+  average_capacity_pct: 68.2
   best_week: "1989-12-31"
   best_week_gross: 532872
   coverage_end: "2026-11-22"
@@ -1067,6 +1067,266 @@ box_office:
       attendance: 6596
       capacity_pct: 51.99
       performances: 8
+    - week: "1990-01-28"
+      gross: 265534
+      attendance: 6933
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1990-02-04"
+      gross: 235418
+      attendance: 8220
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1990-02-11"
+      gross: 255705
+      attendance: 8627
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1990-02-18"
+      gross: 342328
+      attendance: 9473
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1990-02-25"
+      gross: 318087
+      attendance: 10447
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1990-03-04"
+      gross: 259049
+      attendance: 8747
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1990-03-11"
+      gross: 266269
+      attendance: 8091
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1990-03-18"
+      gross: 265661
+      attendance: 8742
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1990-03-25"
+      gross: 319229
+      attendance: 9727
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1990-04-01"
+      gross: 305416
+      attendance: 9098
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1990-04-08"
+      gross: 264625
+      attendance: 8015
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1990-04-15"
+      gross: 349810
+      attendance: 10314
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1990-04-22"
+      gross: 307951
+      attendance: 8250
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1990-04-29"
+      gross: 332406
+      attendance: 8555
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1990-05-06"
+      gross: 304868
+      attendance: 7813
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1990-05-13"
+      gross: 294079
+      attendance: 7991
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1990-05-20"
+      gross: 323504
+      attendance: 8530
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1990-05-27"
+      gross: 322915
+      attendance: 8857
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1990-06-03"
+      gross: 225270
+      attendance: 6484
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1990-06-10"
+      gross: 242890
+      attendance: 6847
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-06-17"
+      gross: 279737
+      attendance: 7801
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1990-06-24"
+      gross: 301675
+      attendance: 8071
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1990-07-01"
+      gross: 221560
+      attendance: 6843
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-07-08"
+      gross: 205793
+      attendance: 6195
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1990-07-15"
+      gross: 265890
+      attendance: 7220
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1990-07-22"
+      gross: 248220
+      attendance: 6553
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1990-07-29"
+      gross: 277140
+      attendance: 7651
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1990-08-05"
+      gross: 262280
+      attendance: 7126
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1990-08-12"
+      gross: 302257
+      attendance: 8508
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1990-08-19"
+      gross: 315753
+      attendance: 8559
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1990-08-26"
+      gross: 277666
+      attendance: 8055
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1990-09-02"
+      gross: 310140
+      attendance: 9614
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1990-09-09"
+      gross: 273151
+      attendance: 9000
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1990-09-16"
+      gross: 331142
+      attendance: 10429
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1990-09-23"
+      gross: 348101
+      attendance: 10318
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1990-09-30"
+      gross: 305785
+      attendance: 9545
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1990-10-07"
+      gross: 375957
+      attendance: 9511
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1990-10-14"
+      gross: 402090
+      attendance: 10177
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-10-21"
+      gross: 384886
+      attendance: 9346
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1990-10-28"
+      gross: 332885
+      attendance: 8337
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1990-11-04"
+      gross: 319767
+      attendance: 7668
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1990-11-11"
+      gross: 291081
+      attendance: 7336
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-11-18"
+      gross: 243038
+      attendance: 5814
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1990-11-25"
+      gross: 304548
+      attendance: 7237
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1990-12-02"
+      gross: 227767
+      attendance: 5486
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1990-12-09"
+      gross: 297194
+      attendance: 7322
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-12-16"
+      gross: 183014
+      attendance: 5122
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1990-12-23"
+      gross: 190779
+      attendance: 6551
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1990-12-30"
+      gross: 379946
+      attendance: 8844
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1991-01-06"
+      gross: 254397
+      attendance: 7148
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1991-01-13"
+      gross: 160917
+      attendance: 5630
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1991-01-20"
+      gross: 173156
+      attendance: 6017
+      capacity_pct: 47.0
+      performances: 8
 wikipedia:
   title: "Black and Blue (musical)"
   url: "https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29"
@@ -1313,7 +1573,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1554,14 +1814,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 56 |
+| Reported weeks | 108 |
 | First report | 1989-01-01 |
-| Last report | 1990-01-21 |
-| Total gross | $18,752,396 |
-| Paid attendance | 515,536 |
-| Reported performances | 413 |
-| Average ticket | $36.37 |
-| Average capacity | 72.6% |
+| Last report | 1991-01-20 |
+| Total gross | $33,601,122 |
+| Paid attendance | 934,331 |
+| Reported performances | 829 |
+| Average ticket | $35.96 |
+| Average capacity | 68.2% |
 | Best week | 1989-12-31 · $532,872 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1609,6 +1869,6 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black and Blue (musical)](https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-and-blue-4528): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

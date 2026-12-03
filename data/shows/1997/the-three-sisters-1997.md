@@ -281,6 +281,10 @@ people:
       role: "Playwright"
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "director of marketing"
       name: "David Steffen"
@@ -337,6 +341,14 @@ people:
       role: "Hartford Stage Company Artistic Director"
       name: "Mark Lamos"
       person_id: "74697"
+    - department: "direction"
+      role: "Roundabout Artistic Associate and Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "David Steffen"
+      person_id: "22312"
     - department: "design"
       role: "scenic designer"
       name: "Derek McLane"
@@ -381,6 +393,26 @@ people:
       role: "Associate Costume Designer"
       name: "Wallace G. Lane, Jr."
       person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -388,6 +420,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -443,8 +478,22 @@ people:
     - role: "Production Photographer"
       name: "Joan Marcus"
       person_id: "55972"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "musician"
+      performer: "Gab Hegedus"
+      person_id: "37420"
+      chair: null
+    - instrument: "Musician"
+      performer: "Gennady Gutkin"
+      person_id: "pbp-gennadygutkin"
+      chair: null
+    - instrument: "Musician"
       performer: "Gab Hegedus"
       person_id: "37420"
       chair: null
@@ -661,7 +710,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Marie Masters |
 | Director | Scott Elliott |
+| Director of Marketing | David Steffen |
 | Hartford Stage Company Artistic Director | Mark Lamos |
+| Roundabout Artistic Associate and Director of Casting | Jim Carnahan |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
@@ -680,10 +731,15 @@ No music credits recorded.
 | --- | --- |
 | Associate Costume Designer | Wallace G. Lane, Jr. |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Raymond Schilke |
+| Sound Designer | Raymond D Schilke |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -694,7 +750,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -705,7 +761,8 @@ No music credits recorded.
 | Assistant to Mr. Kaczorowski | Amy Appleyard |
 | Assistant to Mr. McLane | Antje Ellermann |
 | Company Manager | Denys Baker |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Erin Dunn, Paula Mallino |
+| General Manager | Ellen Richard |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Erin Dunn, Paula Mallino |
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout General Manager | Ellen Richard |
@@ -721,6 +778,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Gab Hegedus, Gennady Gutkin |
 | musician | Gab Hegedus |
 
 ## Other Credits
@@ -780,5 +838,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-criterion-center-stage-right-vault-0000003808): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-5144): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

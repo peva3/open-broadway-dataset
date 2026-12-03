@@ -863,19 +863,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-08-16"
+  last_week: "1981-11-29"
+  weeks: 16
+  total_gross: 4506768
+  total_attendance: 193756
+  total_performances: 119
+  average_ticket: 23.26
+  average_capacity_pct: 80.9
+  best_week: "1981-08-30"
+  best_week_gross: 345385
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-08-16"
+      gross: 112472
+      attendance: 6126
+      capacity_pct: 80.0
+      performances: 0
+    - week: "1981-08-23"
+      gross: 289923
+      attendance: 13672
+      capacity_pct: 90.0
+      performances: 7
+    - week: "1981-08-30"
+      gross: 345385
+      attendance: 14695
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1981-09-06"
+      gross: 344619
+      attendance: 14883
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1981-09-13"
+      gross: 313775
+      attendance: 13284
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-09-20"
+      gross: 345115
+      attendance: 14431
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-09-27"
+      gross: 326083
+      attendance: 13771
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1981-10-04"
+      gross: 310114
+      attendance: 13025
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-10-11"
+      gross: 314935
+      attendance: 12812
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-10-18"
+      gross: 307168
+      attendance: 12930
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-10-25"
+      gross: 293888
+      attendance: 12511
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1981-11-01"
+      gross: 219575
+      attendance: 9397
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1981-11-08"
+      gross: 219575
+      attendance: 9397
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1981-11-15"
+      gross: 231647
+      attendance: 10244
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 214048
+      attendance: 9311
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 318446
+      attendance: 13267
+      capacity_pct: 86.0
+      performances: 8
 wikipedia:
   title: "My Fair Lady"
   url: "https://en.wikipedia.org/wiki/My_Fair_Lady"
@@ -909,11 +989,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -929,6 +1007,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1170,7 +1251,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1981-08-16 |
+| Last report | 1981-11-29 |
+| Total gross | $4,506,768 |
+| Paid attendance | 193,756 |
+| Reported performances | 119 |
+| Average ticket | $23.26 |
+| Average capacity | 80.9% |
+| Best week | 1981-08-30 · $345,385 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1203,11 +1296,8 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1215,4 +1305,5 @@ Flags: `no-box-office`
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-fair-lady-uris-theatre-vault-0000011053): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-lady-4129): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -74,6 +74,14 @@ people:
       role: "Incidental Music"
       name: "Sergei Rachmaninov"
       person_id: "99302"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Joseph Carl Breil"
+      person_id: "59474"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sergei Rachmaninov"
+      person_id: "99302"
     - department: "writing"
       role: "playwright"
       name: "Edward Locke"
@@ -88,6 +96,10 @@ people:
       person_id: "95817"
     - department: "direction"
       role: "Staging"
+      name: "Ronald T Hammond"
+      person_id: "95817"
+    - department: "direction"
+      role: "Director"
       name: "Ronald T Hammond"
       person_id: "95817"
   producers:
@@ -207,12 +219,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Joseph Carl Breil, Sergei Rachmaninov |
+| Incidental music by | Joseph Carl Breil, Sergei Rachmaninov |
 | composer (incidental music) | Sergei Rachmaninov |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ronald T Hammond |
 | Staging | Ronald T Hammond |
 | director (staging) | Ronald T Hammond |
 
@@ -272,3 +286,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-climax-9711): opening-night credits, orchestra and understudies.

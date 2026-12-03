@@ -211,19 +211,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-05-03"
+  last_week: "1981-06-21"
+  weeks: 8
+  total_gross: 205895
+  total_attendance: 16918
+  total_performances: 49
+  average_ticket: 12.17
+  average_capacity_pct: 32.8
+  best_week: "1981-05-24"
+  best_week_gross: 35679
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-05-03"
+      gross: 20997
+      attendance: 1893
+      capacity_pct: 29.0
+      performances: 0
+    - week: "1981-05-10"
+      gross: 23824
+      attendance: 1801
+      capacity_pct: 28.0
+      performances: 1
+    - week: "1981-05-17"
+      gross: 32870
+      attendance: 2793
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 35679
+      attendance: 2801
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 30986
+      attendance: 3194
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 23417
+      attendance: 1718
+      capacity_pct: 27.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 21650
+      attendance: 1463
+      capacity_pct: 23.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 16472
+      attendance: 1255
+      capacity_pct: 19.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -244,12 +284,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -262,6 +300,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # It Had to Be You
@@ -381,7 +422,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1981-05-03 |
+| Last report | 1981-06-21 |
+| Total gross | $205,895 |
+| Paid attendance | 16,918 |
+| Reported performances | 49 |
+| Average ticket | $12.17 |
+| Average capacity | 32.8% |
+| Best week | 1981-05-24 · $35,679 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -399,15 +452,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/it-had-to-be-you-4118): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

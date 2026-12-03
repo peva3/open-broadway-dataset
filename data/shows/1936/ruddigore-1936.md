@@ -108,6 +108,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Zorah"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Hannah"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Maybud"
+      performer: "Eileen Moody"
+      person_id: "28780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Elizabeth Nickell Lean"
+      person_id: "29695"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,6 +144,14 @@ people:
       role: "bookwriter/lyricist"
       name: "William S Gilbert"
       person_id: "111432"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -124,6 +160,18 @@ people:
       role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Percy Anderson"
+      person_id: "88834"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -217,17 +265,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dame Hannah | Dorothy Gill |
 | Dame Hannah | Evelyn Gardiner |
 | Dame Hannah | Ann Drummond Grant |
 | Mad Margaret | Marjorie Eyre |
 | Old Adam Goodheart | Radley Flynn |
 | Richard Dauntless | John Dean |
 | Rose Maybud | Brenda Bennett |
+| Rose Maybud | Eileen Moody |
+| Ruth | Elizabeth Nickell Lean |
 | Ruth | Kathleen Naylor |
 | Sir Despard Murgatroyd | Sydney Granville |
 | Sir Roderic Murgatroyd | Darrell Fancourt |
 | Sir Ruthven Murgatroyd | Martyn Green |
 | Zorah | Ann Drummond Grant |
+| Zorah | Kathleen Frances |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -247,15 +299,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | Isidore Godfrey |
 | bookwriter/lyricist | William S Gilbert |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James McRobbie Gordon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Percy Anderson |
 
 ## Producing and Management
 
@@ -311,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ruddigore-11901): opening-night credits, orchestra and understudies.

@@ -200,12 +200,24 @@ people:
       role: "Musical Director"
       name: "Jean Morel"
       person_id: "53677"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
     - department: "writing"
       role: "Libretto"
       name: "Henri Meilhac"
       person_id: "45914"
     - department: "writing"
       role: "Libretto"
+      name: "Ludovic Halévy"
+      person_id: "70083"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Henri Meilhac"
+      person_id: "45914"
+    - department: "writing"
+      role: "Libretto by"
       name: "Ludovic Halévy"
       person_id: "70083"
     - department: "direction"
@@ -238,6 +250,14 @@ people:
       person_id: "93107"
     - department: "design"
       role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Rychtarik"
+      person_id: "93107"
+    - department: "design"
+      role: "Scenic Designer"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -368,6 +388,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Georges Bizet |
 | Musical Director | Jean Morel |
 | composer | Georges Bizet |
 | musical director | Jean Morel |
@@ -386,6 +407,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | HA Condell, Richard Rychtarik |
+| Scenic Designer | HA Condell, Richard Rychtarik |
 | scenic designer | Richard Rychtarik |
 
 ## Producing and Management
@@ -439,3 +461,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carmen-472362): opening-night credits, orchestra and understudies.

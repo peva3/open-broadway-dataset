@@ -341,19 +341,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1987-06-28"
+  last_week: "1987-06-28"
+  weeks: 1
+  total_gross: 43747
+  total_attendance: 3071
+  total_performances: 4
+  average_ticket: 14.25
+  average_capacity_pct: 41.0
+  best_week: "1987-06-28"
+  best_week_gross: 43747
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1987-06-28"
+      gross: 43747
+      attendance: 3071
+      capacity_pct: 41.0
+      performances: 4
 wikipedia:
   title: "Broadway (play)"
   url: "https://en.wikipedia.org/wiki/Broadway_%28play%29"
@@ -432,11 +437,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -453,6 +456,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -597,7 +603,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 1 |
+| First report | 1987-06-28 |
+| Last report | 1987-06-28 |
+| Total gross | $43,747 |
+| Paid attendance | 3,071 |
+| Reported performances | 4 |
+| Average ticket | $14.25 |
+| Average capacity | 41.0% |
+| Best week | 1987-06-28 · $43,747 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -623,16 +641,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway (play)](https://en.wikipedia.org/wiki/Broadway_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/broadway-4473): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -473,24 +473,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1991-12-01"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1991-11-24"
   last_week: "1992-01-05"
-  weeks: 4
-  total_gross: 731393
-  total_attendance: 29972
-  total_performances: 24
-  average_ticket: 24.4
-  average_capacity_pct: 92.7
+  weeks: 7
+  total_gross: 1185344
+  total_attendance: 50154
+  total_performances: 31
+  average_ticket: 23.63
+  average_capacity_pct: 91.8
   best_week: "1992-01-05"
   best_week_gross: 191644
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1991-11-24"
+      gross: 117915
+      attendance: 5513
+      capacity_pct: 78.0
+      performances: 0
     - week: "1991-12-01"
       gross: 165316
       attendance: 7153
       capacity_pct: 88.53
       performances: 0
+    - week: "1991-12-08"
+      gross: 173749
+      attendance: 7730
+      capacity_pct: 96.0
+      performances: 0
+    - week: "1991-12-15"
+      gross: 162287
+      attendance: 6939
+      capacity_pct: 98.0
+      performances: 7
     - week: "1991-12-22"
       gross: 183033
       attendance: 7874
@@ -557,7 +572,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -735,14 +750,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 4 |
-| First report | 1991-12-01 |
+| Reported weeks | 7 |
+| First report | 1991-11-24 |
 | Last report | 1992-01-05 |
-| Total gross | $731,393 |
-| Paid attendance | 29,972 |
-| Reported performances | 24 |
-| Average ticket | $24.40 |
-| Average capacity | 92.7% |
+| Total gross | $1,185,344 |
+| Paid attendance | 50,154 |
+| Reported performances | 31 |
+| Average ticket | $23.63 |
+| Average capacity | 91.8% |
 | Best week | 1992-01-05 · $191,644 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -783,5 +798,5 @@ Hale arrives at the …
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-crucible-belasco-theatre-vault-0000010773): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-crucible-4654): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -434,17 +434,17 @@ people:
       character: "Mandy Bloom; Sarah Goodwin"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2010-01-10"
-  last_week: "2010-03-28"
-  weeks: 12
-  total_gross: 3374918
-  total_attendance: 56821
-  total_performances: 67
-  average_ticket: 59.4
-  average_capacity_pct: 92.0
-  best_week: "2010-03-14"
-  best_week_gross: 337039
+  last_week: "2011-01-30"
+  weeks: 31
+  total_gross: 10428041
+  total_attendance: 154459
+  total_performances: 193
+  average_ticket: 67.51
+  average_capacity_pct: 75.1
+  best_week: "2010-10-24"
+  best_week_gross: 459807
   coverage_end: "2026-11-22"
   weekly:
     - week: "2010-01-10"
@@ -507,6 +507,101 @@ box_office:
       attendance: 4256
       capacity_pct: 93.54
       performances: 7
+    - week: "2010-09-26"
+      gross: 221769
+      attendance: 3392
+      capacity_pct: 79.0
+      performances: 0
+    - week: "2010-10-03"
+      gross: 395233
+      attendance: 7013
+      capacity_pct: 81.0
+      performances: 0
+    - week: "2010-10-10"
+      gross: 371883
+      attendance: 6902
+      capacity_pct: 80.0
+      performances: 4
+    - week: "2010-10-17"
+      gross: 444807
+      attendance: 6002
+      capacity_pct: 70.0
+      performances: 8
+    - week: "2010-10-24"
+      gross: 459807
+      attendance: 5602
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2010-10-31"
+      gross: 389784
+      attendance: 4730
+      capacity_pct: 55.0
+      performances: 8
+    - week: "2010-11-07"
+      gross: 408257
+      attendance: 4838
+      capacity_pct: 56.0
+      performances: 8
+    - week: "2010-11-14"
+      gross: 414792
+      attendance: 5194
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2010-11-21"
+      gross: 424119
+      attendance: 5024
+      capacity_pct: 58.0
+      performances: 8
+    - week: "2010-11-28"
+      gross: 352855
+      attendance: 4174
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2010-12-05"
+      gross: 339572
+      attendance: 4298
+      capacity_pct: 50.0
+      performances: 8
+    - week: "2010-12-12"
+      gross: 339551
+      attendance: 4248
+      capacity_pct: 49.0
+      performances: 8
+    - week: "2010-12-19"
+      gross: 325677
+      attendance: 4447
+      capacity_pct: 52.0
+      performances: 8
+    - week: "2010-12-26"
+      gross: 117962
+      attendance: 1585
+      capacity_pct: 73.0
+      performances: 2
+    - week: "2011-01-02"
+      gross: 456335
+      attendance: 6566
+      capacity_pct: 68.0
+      performances: 9
+    - week: "2011-01-09"
+      gross: 344036
+      attendance: 4909
+      capacity_pct: 65.0
+      performances: 7
+    - week: "2011-01-16"
+      gross: 363619
+      attendance: 5129
+      capacity_pct: 59.0
+      performances: 8
+    - week: "2011-01-23"
+      gross: 425058
+      attendance: 6430
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2011-01-30"
+      gross: 458007
+      attendance: 7155
+      capacity_pct: 83.0
+      performances: 8
 wikipedia:
   title: "Time Stands Still (play)"
   url: "https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29"
@@ -603,7 +698,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -789,15 +884,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 12 |
+| Reported weeks | 31 |
 | First report | 2010-01-10 |
-| Last report | 2010-03-28 |
-| Total gross | $3,374,918 |
-| Paid attendance | 56,821 |
-| Reported performances | 67 |
-| Average ticket | $59.40 |
-| Average capacity | 92.0% |
-| Best week | 2010-03-14 · $337,039 |
+| Last report | 2011-01-30 |
+| Total gross | $10,428,041 |
+| Paid attendance | 154,459 |
+| Reported performances | 193 |
+| Average ticket | $67.51 |
+| Average capacity | 75.1% |
+| Best week | 2010-10-24 · $459,807 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -835,5 +930,5 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 - `wikipedia` — [Time Stands Still (play)](https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/time-stands-still-484342): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

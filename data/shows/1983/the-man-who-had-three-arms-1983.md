@@ -205,19 +205,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-03-20"
+  last_week: "1983-05-01"
+  weeks: 7
+  total_gross: 1099289
+  total_attendance: 40983
+  total_performances: 56
+  average_ticket: 26.82
+  average_capacity_pct: 42.0
+  best_week: "1983-04-17"
+  best_week_gross: 370552
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-03-20"
+      gross: 8366
+      attendance: 399
+      capacity_pct: 11.0
+      performances: 0
+    - week: "1983-03-27"
+      gross: 218508
+      attendance: 8862
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1983-04-03"
+      gross: 101970
+      attendance: 5832
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1983-04-10"
+      gross: 10084
+      attendance: 472
+      capacity_pct: 6.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 370552
+      attendance: 11309
+      capacity_pct: 55.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 224375
+      attendance: 8261
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1983-05-01"
+      gross: 165434
+      attendance: 5848
+      capacity_pct: 57.0
+      performances: 8
 wikipedia:
   title: "The Man Who Had Three Arms"
   url: "https://en.wikipedia.org/wiki/The_Man_Who_Had_Three_Arms"
@@ -236,11 +271,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -258,6 +291,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Man Who Had Three Arms
@@ -384,7 +420,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1983-03-20 |
+| Last report | 1983-05-01 |
+| Total gross | $1,099,289 |
+| Paid attendance | 40,983 |
+| Reported performances | 56 |
+| Average ticket | $26.82 |
+| Average capacity | 42.0% |
+| Best week | 1983-04-17 · $370,552 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -401,16 +449,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Had Three Arms](https://en.wikipedia.org/wiki/The_Man_Who_Had_Three_Arms) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-who-had-three-arms-4216): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

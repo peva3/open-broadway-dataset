@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Horrid"
+      performer: "Bob"
+      person_id: "ibdbp-bob"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Lynn Keeton"
@@ -572,10 +579,34 @@ people:
       role: "Incidental Music"
       name: "Robert Kreis"
       person_id: "94359"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Kreis"
+      person_id: "94359"
     - department: "writing"
       role: "source material (based on novel)"
       name: "T H White"
       person_id: "102789"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -602,6 +633,10 @@ people:
       person_id: "13440"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Dee Erickson"
+      person_id: "22764"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Dee Erickson"
       person_id: "22764"
     - department: "design"
@@ -640,6 +675,26 @@ people:
       role: "Hair Design"
       name: "Vincent Prestia"
       person_id: "107458"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vincenzo Prestia"
+      person_id: "107497"
   producers:
     - role: "associate producer"
       name: "Dome  Cutler Herman"
@@ -738,23 +793,69 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "Technical Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-07-06"
+  last_week: "1980-08-24"
+  weeks: 8
+  total_gross: 3311112
+  total_attendance: 167843
+  total_performances: 56
+  average_ticket: 19.73
+  average_capacity_pct: 97.4
+  best_week: "1980-08-24"
+  best_week_gross: 438282
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-07-06"
+      gross: 323487
+      attendance: 15774
+      capacity_pct: 96.0
+      performances: 0
+    - week: "1980-07-13"
+      gross: 406352
+      attendance: 21192
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 413639
+      attendance: 21183
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 428978
+      attendance: 21881
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 427658
+      attendance: 21820
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 435168
+      attendance: 22035
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 437548
+      attendance: 21960
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 438282
+      attendance: 21998
+      capacity_pct: 99.0
+      performances: 8
 wikipedia:
   title: "Camelot (musical)"
   url: "https://en.wikipedia.org/wiki/Camelot_%28musical%29"
@@ -773,11 +874,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -794,6 +893,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Camelot
@@ -876,6 +978,7 @@ No pre-Broadway engagement recorded.
 | Friar | James Valentine |
 | Friar; King Pellinore; Merlyn | James Valentine |
 | Guenevere | Christine Ebersole |
+| Horrid | Bob |
 | King Pellinore | Paxton Whitehead |
 | Knight of the Investiture | Gary Jaketic |
 | Knight of the Investiture | Ronald Bennett Stratton |
@@ -922,10 +1025,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
 | Conductor | James Martin |
 | Incidental Music | Robert Kreis |
+| Incidental music by | Robert Kreis |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Franz Allers |
+| Orchestrator | Phil Lang, Robert Russell Bennett |
 | composer | Frederick Loewe |
 | conductor | James Martin |
 | lyricist | Alan Jay Lerner |
@@ -936,6 +1043,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Dee Erickson |
 | Assistant Choreographer | Dee Erickson |
 | Choreographer | Buddy Schwab |
 | Director | Frank Dunlop |
@@ -949,10 +1057,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Hair Design | Vincent Prestia |
+| Hair Designer | Vincenzo Prestia |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Desmond Heeley |
+| Scenic Designer | Desmond Heeley |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | hair designer | Vincenzo Prestia |
 | lighting designer | Thomas Skelton |
 | settings/costumes | Desmond Heeley |
@@ -980,10 +1093,10 @@ No guest appearances recorded.
 | General Press Representative | Seymour Krawitz |
 | Music Contractor | Fred Manzella |
 | Musical Coordinator | Robert Kreis |
-| Press Representative | Patricia Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Production Supervisor | Jerry Adler |
 | Stage Manager | Jonathan Weiss |
-| Technical Supervisor | Arthur P Siccardi |
+| Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Norman Weiner |
 | assistant stage manager | Cathy Rice |
 | casting | Barry Moss |
@@ -1018,7 +1131,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1980-07-06 |
+| Last report | 1980-08-24 |
+| Total gross | $3,311,112 |
+| Paid attendance | 167,843 |
+| Reported performances | 56 |
+| Average ticket | $19.73 |
+| Average capacity | 97.4% |
+| Best week | 1980-08-24 · $438,282 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1035,15 +1160,14 @@ In the 1981 revision of the stage musical, the action starts at the end of the p
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/camelot-new-york-state-theatre-vault-0000012978): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/camelot-13313): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

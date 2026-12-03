@@ -643,15 +643,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1991-01-20"
   last_week: "1991-04-14"
-  weeks: 12
-  total_gross: 834678
-  total_attendance: 58576
+  weeks: 13
+  total_gross: 907603
+  total_attendance: 65135
   total_performances: 68
-  average_ticket: 14.25
-  average_capacity_pct: 63.6
+  average_ticket: 13.93
+  average_capacity_pct: 64.7
   best_week: "1991-02-24"
   best_week_gross: 95660
   coverage_end: "2026-11-22"
@@ -665,6 +665,11 @@ box_office:
       gross: 43533
       attendance: 5085
       capacity_pct: 68.92
+      performances: 0
+    - week: "1991-02-03"
+      gross: 72925
+      attendance: 6559
+      capacity_pct: 78.0
       performances: 0
     - week: "1991-02-10"
       gross: 75229
@@ -768,7 +773,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -977,14 +982,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 12 |
+| Reported weeks | 13 |
 | First report | 1991-01-20 |
 | Last report | 1991-04-14 |
-| Total gross | $834,678 |
-| Paid attendance | 58,576 |
+| Total gross | $907,603 |
+| Paid attendance | 65,135 |
 | Reported performances | 68 |
-| Average ticket | $14.25 |
-| Average capacity | 63.6% |
+| Average ticket | $13.93 |
+| Average capacity | 64.7% |
 | Best week | 1991-02-24 · $95,660 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1020,5 +1025,5 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mule Bone](https://en.wikipedia.org/wiki/Mule_Bone) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mule-bone-4630): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -226,6 +226,30 @@ people:
       role: "Projection Design"
       name: "John Boesche"
       person_id: "56920"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Projection Designer"
+      name: "John Boesche"
+      person_id: "56920"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Rita Ann Kogler"
+      person_id: "ibdbp-ritaannkogler"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -233,6 +257,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,19 +312,31 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Production Supervisor"
+      name: "Jay Adler"
+      person_id: "53230"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "Casting"
+      name: "Richard Cole"
+      person_id: "ibdbp-richardcole"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1994-10-30"
   last_week: "1995-01-01"
-  weeks: 8
-  total_gross: 1028090
-  total_attendance: 29404
-  total_performances: 41
-  average_ticket: 34.96
-  average_capacity_pct: 97.9
+  weeks: 10
+  total_gross: 1302177
+  total_attendance: 37380
+  total_performances: 57
+  average_ticket: 34.84
+  average_capacity_pct: 98.3
   best_week: "1995-01-01"
   best_week_gross: 184914
   coverage_end: "2026-11-22"
@@ -327,8 +366,18 @@ box_office:
       attendance: 3825
       capacity_pct: 95.82
       performances: 8
+    - week: "1994-12-04"
+      gross: 138205
+      attendance: 3984
+      capacity_pct: 100.0
+      performances: 8
     - week: "1994-12-11"
       gross: 134099
+      attendance: 3992
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1994-12-18"
+      gross: 135882
       attendance: 3992
       capacity_pct: 100.0
       performances: 8
@@ -423,7 +472,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -518,11 +567,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design by | Rita Ann Kogler |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Mimi Jordan Sherin |
+| Lighting Designer | Mimi Jordan Sherin |
 | Projection Design | John Boesche |
+| Projection Designer | John Boesche |
 | Scenic Design | Loy Arcenas |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | Richard Dunning |
+| Sound Designer | Richard Dunning |
 | lighting designer | Mimi Jordan Sherin |
 | projection designer | John Boesche |
 | scenic designer | Loy Arcenas |
@@ -532,7 +587,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
@@ -540,11 +595,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
-| Casting | McCorkleCole Casting |
+| Casting | McCorkleCole Casting, Pat McCorkle, Richard Cole |
 | Company Manager | Denys Baker |
 | Dialect Coach | Deborah Hecht |
+| General Press Representative | Boneau  Bryan Brown |
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Jay Adler |
+| Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Charles Kindl |
 | Technical Supervisor | Larry Morley |
@@ -571,14 +628,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 8 |
+| Reported weeks | 10 |
 | First report | 1994-10-30 |
 | Last report | 1995-01-01 |
-| Total gross | $1,028,090 |
-| Paid attendance | 29,404 |
-| Reported performances | 41 |
-| Average ticket | $34.96 |
-| Average capacity | 97.9% |
+| Total gross | $1,302,177 |
+| Paid attendance | 37,380 |
+| Reported performances | 57 |
+| Average ticket | $34.84 |
+| Average capacity | 98.3% |
 | Best week | 1995-01-01 · $184,914 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -620,5 +677,6 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-criterion-center-stage-right-vault-0000003820): production synopsis.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-glass-menagerie-4273): opening-night credits, orchestra and understudies.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -362,8 +362,16 @@ people:
       role: "lyricist"
       name: "Reginald De Koven"
       person_id: "92032"
+    - department: "music"
+      role: "Composer"
+      name: "Reginald De Koven"
+      person_id: "92032"
     - department: "writing"
       role: "Libretto"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "writing"
+      role: "Libretto by"
       name: "Harry B Smith"
       person_id: "43738"
     - department: "direction"
@@ -374,8 +382,16 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+    - department: "design"
+      role: "Costume Designer"
       name: "Tams"
       person_id: "pbp-tams"
   producers:
@@ -532,6 +548,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Reginald De Koven |
 | bookwriter/lyricist | Harry B Smith |
 | composer (additional music) | Louis Kroll |
 | lyricist | Reginald De Koven |
@@ -540,6 +557,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -548,6 +566,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tams |
+| Costume Designer | Tams |
 
 ## Producing and Management
 
@@ -604,3 +623,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/robin-hood-10983): opening-night credits, orchestra and understudies.

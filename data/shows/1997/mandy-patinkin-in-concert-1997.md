@@ -126,15 +126,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1997-03-02"
-  last_week: "1997-03-23"
-  weeks: 4
+  last_week: "2001-09-16"
+  weeks: 5
   total_gross: 563627
   total_attendance: 12229
-  total_performances: 16
+  total_performances: 17
   average_ticket: 46.09
-  average_capacity_pct: 84.6
+  average_capacity_pct: 429496797.3
   best_week: "1997-03-09"
   best_week_gross: 169567
   coverage_end: "2026-11-22"
@@ -159,6 +159,11 @@ box_office:
       attendance: 3557
       capacity_pct: 76.99
       performances: 5
+    - week: "2001-09-16"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -195,7 +200,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -300,14 +305,14 @@ No design credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 4 |
+| Reported weeks | 5 |
 | First report | 1997-03-02 |
-| Last report | 1997-03-23 |
+| Last report | 2001-09-16 |
 | Total gross | $563,627 |
 | Paid attendance | 12,229 |
-| Reported performances | 16 |
+| Reported performances | 17 |
 | Average ticket | $46.09 |
-| Average capacity | 84.6% |
+| Average capacity | 429496797.3% |
 | Best week | 1997-03-09 · $169,567 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -340,4 +345,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mandy-patinkin-in-concert-4737): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

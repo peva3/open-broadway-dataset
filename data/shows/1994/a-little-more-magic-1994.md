@@ -328,15 +328,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1994-03-20"
-  last_week: "1994-04-03"
-  weeks: 3
-  total_gross: 160000
-  total_attendance: 7896
-  total_performances: 19
-  average_ticket: 20.26
-  average_capacity_pct: 35.3
+  last_week: "1994-04-10"
+  weeks: 4
+  total_gross: 218000
+  total_attendance: 10561
+  total_performances: 27
+  average_ticket: 20.64
+  average_capacity_pct: 34.7
   best_week: "1994-04-03"
   best_week_gross: 60000
   coverage_end: "2026-11-22"
@@ -355,6 +355,11 @@ box_office:
       gross: 60000
       attendance: 3232
       capacity_pct: 40.0
+      performances: 8
+    - week: "1994-04-10"
+      gross: 58000
+      attendance: 2665
+      capacity_pct: 33.0
       performances: 8
 wikipedia:
   title: null
@@ -390,7 +395,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -531,14 +536,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 3 |
+| Reported weeks | 4 |
 | First report | 1994-03-20 |
-| Last report | 1994-04-03 |
-| Total gross | $160,000 |
-| Paid attendance | 7,896 |
-| Reported performances | 19 |
-| Average ticket | $20.26 |
-| Average capacity | 35.3% |
+| Last report | 1994-04-10 |
+| Total gross | $218,000 |
+| Paid attendance | 10,561 |
+| Reported performances | 27 |
+| Average ticket | $20.64 |
+| Average capacity | 34.7% |
 | Best week | 1994-04-03 · $60,000 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -570,4 +575,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-little-more-magic-4596): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

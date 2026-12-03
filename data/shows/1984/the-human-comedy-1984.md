@@ -575,19 +575,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-03-25"
+  last_week: "1984-04-15"
+  weeks: 4
+  total_gross: 291811
+  total_attendance: 17483
+  total_performances: 12
+  average_ticket: 16.69
+  average_capacity_pct: 50.5
+  best_week: "1984-03-25"
+  best_week_gross: 80549
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-03-25"
+      gross: 80549
+      attendance: 4610
+      capacity_pct: 53.0
+      performances: 0
+    - week: "1984-04-01"
+      gross: 77168
+      attendance: 5017
+      capacity_pct: 58.0
+      performances: 0
+    - week: "1984-04-08"
+      gross: 73262
+      attendance: 4502
+      capacity_pct: 52.0
+      performances: 4
+    - week: "1984-04-15"
+      gross: 60832
+      attendance: 3354
+      capacity_pct: 39.0
+      performances: 8
 wikipedia:
   title: "The Human Comedy (musical)"
   url: "https://en.wikipedia.org/wiki/The_Human_Comedy_%28musical%29"
@@ -681,12 +701,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -703,6 +721,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -904,7 +925,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1984-03-25 |
+| Last report | 1984-04-15 |
+| Total gross | $291,811 |
+| Paid attendance | 17,483 |
+| Reported performances | 12 |
+| Average ticket | $16.69 |
+| Average capacity | 50.5% |
+| Best week | 1984-03-25 · $80,549 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -932,17 +965,15 @@ No plot summary recorded.
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Human Comedy (musical)](https://en.wikipedia.org/wiki/The_Human_Comedy_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-human-comedy-4460): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

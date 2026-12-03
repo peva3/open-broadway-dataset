@@ -768,19 +768,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-03-29"
+  last_week: "1981-04-26"
+  weeks: 5
+  total_gross: 344844
+  total_attendance: 22459
+  total_performances: 13
+  average_ticket: 15.35
+  average_capacity_pct: 47.6
+  best_week: "1981-04-12"
+  best_week_gross: 74160
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-03-29"
+      gross: 65122
+      attendance: 1820
+      capacity_pct: 25.0
+      performances: 0
+    - week: "1981-04-05"
+      gross: 72598
+      attendance: 6795
+      capacity_pct: 70.0
+      performances: 0
+    - week: "1981-04-12"
+      gross: 74160
+      attendance: 5564
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1981-04-19"
+      gross: 63738
+      attendance: 4524
+      capacity_pct: 47.0
+      performances: 5
+    - week: "1981-04-26"
+      gross: 69226
+      attendance: 3756
+      capacity_pct: 39.0
+      performances: 8
 wikipedia:
   title: "Copperfield (musical)"
   url: "https://en.wikipedia.org/wiki/Copperfield_%28musical%29"
@@ -814,11 +839,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -835,6 +858,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1059,7 +1085,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1981-03-29 |
+| Last report | 1981-04-26 |
+| Total gross | $344,844 |
+| Paid attendance | 22,459 |
+| Reported performances | 13 |
+| Average ticket | $15.35 |
+| Average capacity | 47.6% |
+| Best week | 1981-04-12 · $74,160 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1082,16 +1120,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Copperfield (musical)](https://en.wikipedia.org/wiki/Copperfield_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/copperfield-4109): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

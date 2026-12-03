@@ -241,8 +241,16 @@ people:
       role: "composer (incidental music)"
       name: "Moisey Vainberg"
       person_id: "81479"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Moisey Vainberg"
+      person_id: "81479"
     - department: "writing"
       role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Writer"
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
     - department: "direction"
@@ -305,6 +313,14 @@ people:
       role: "Sound Design"
       name: "Sergei Platonov"
       person_id: "99301"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vyacheslav Zaitsev"
+      person_id: "108304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sergei Platonov"
+      person_id: "99301"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -356,19 +372,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "ibdb-grosses"
+  first_week: "1996-11-10"
+  last_week: "1996-11-17"
+  weeks: 2
+  total_gross: 0
   total_attendance: null
-  total_performances: null
+  total_performances: 8
   average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  average_capacity_pct: 2147483648.0
+  best_week: "1996-11-10"
+  best_week_gross: 0
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1996-11-10"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 2
+    - week: "1996-11-17"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 6
 wikipedia:
   title: null
   url: null
@@ -389,13 +415,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -407,6 +431,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Three Sisters
@@ -483,6 +510,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Moisey Vainberg |
 | composer (incidental music) | Moisey Vainberg |
 
 ## Direction and Choreography
@@ -502,8 +530,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vyacheslav Zaitsev |
+| Costume Designer | Vyacheslav Zaitsev |
 | Lighting Design | Alexander Zeygerman, Vladimir Ishkov, Vladimir Korneev, Vladimir Urazbahtin |
 | Sound Design | Sergei Platonov |
+| Sound Designer | Sergei Platonov |
 | production designer | Vyacheslav Zaitsev |
 | sound designer | Sergei Platonov |
 
@@ -544,7 +574,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1996-11-10 |
+| Last report | 1996-11-17 |
+| Total gross | $0 |
+| Paid attendance | unknown |
+| Reported performances | 8 |
+| Average ticket | unknown |
+| Average capacity | 2147483648.0% |
+| Best week | 1996-11-10 · $0 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -565,14 +607,15 @@ Sisters Olga, Masha and Irina long to leave their provincial military town for M
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-three-sisters-lunt-fontanne-theatre-vault-0000005015): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-4801): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

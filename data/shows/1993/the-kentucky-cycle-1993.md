@@ -603,19 +603,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-11-21"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1993-11-07"
   last_week: "1993-12-12"
-  weeks: 3
-  total_gross: 491932
-  total_attendance: 15388
-  total_performances: 24
-  average_ticket: 31.97
-  average_capacity_pct: 61.4
+  weeks: 6
+  total_gross: 863562
+  total_attendance: 28251
+  total_performances: 33
+  average_ticket: 30.57
+  average_capacity_pct: 56.4
   best_week: "1993-12-12"
   best_week_gross: 175235
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1993-11-07"
+      gross: 99788
+      attendance: 4568
+      capacity_pct: 55.0
+      performances: 0
+    - week: "1993-11-14"
+      gross: 100891
+      attendance: 4210
+      capacity_pct: 50.0
+      performances: 1
     - week: "1993-11-21"
       gross: 158761
       attendance: 6265
@@ -625,6 +635,11 @@ box_office:
       gross: 157936
       attendance: 5668
       capacity_pct: 67.86
+      performances: 8
+    - week: "1993-12-05"
+      gross: 170951
+      attendance: 4085
+      capacity_pct: 49.0
       performances: 8
     - week: "1993-12-12"
       gross: 175235
@@ -728,7 +743,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -924,14 +939,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 3 |
-| First report | 1993-11-21 |
+| Reported weeks | 6 |
+| First report | 1993-11-07 |
 | Last report | 1993-12-12 |
-| Total gross | $491,932 |
-| Paid attendance | 15,388 |
-| Reported performances | 24 |
-| Average ticket | $31.97 |
-| Average capacity | 61.4% |
+| Total gross | $863,562 |
+| Paid attendance | 28,251 |
+| Reported performances | 33 |
+| Average ticket | $30.57 |
+| Average capacity | 56.4% |
 | Best week | 1993-12-12 · $175,235 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -970,6 +985,6 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Kentucky Cycle](https://en.wikipedia.org/wiki/The_Kentucky_Cycle) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-kentucky-cycle-4582): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

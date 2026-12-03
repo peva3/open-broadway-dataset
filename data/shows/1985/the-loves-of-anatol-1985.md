@@ -375,19 +375,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-02-24"
+  last_week: "1985-04-14"
+  weeks: 8
+  total_gross: 405843
+  total_attendance: 23388
+  total_performances: 46
+  average_ticket: 17.35
+  average_capacity_pct: 63.1
+  best_week: "1985-04-14"
+  best_week_gross: 62347
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-02-24"
+      gross: 28119
+      attendance: 1764
+      capacity_pct: 58.0
+      performances: 0
+    - week: "1985-03-03"
+      gross: 47139
+      attendance: 2965
+      capacity_pct: 61.0
+      performances: 0
+    - week: "1985-03-10"
+      gross: 48108
+      attendance: 2178
+      capacity_pct: 45.0
+      performances: 6
+    - week: "1985-03-17"
+      gross: 56213
+      attendance: 3168
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 58420
+      attendance: 3531
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1985-03-31"
+      gross: 60249
+      attendance: 3648
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1985-04-07"
+      gross: 45248
+      attendance: 2702
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 62347
+      attendance: 3432
+      capacity_pct: 71.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -422,10 +462,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -437,6 +475,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -587,7 +628,19 @@ No music credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1985-02-24 |
+| Last report | 1985-04-14 |
+| Total gross | $405,843 |
+| Paid attendance | 23,388 |
+| Reported performances | 46 |
+| Average ticket | $17.35 |
+| Average capacity | 63.1% |
+| Best week | 1985-04-14 · $62,347 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -609,15 +662,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-loves-of-anatol-4363): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

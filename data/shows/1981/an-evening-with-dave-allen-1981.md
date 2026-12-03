@@ -128,19 +128,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-09-20"
+  last_week: "1981-10-18"
+  weeks: 5
+  total_gross: 191115
+  total_attendance: 10923
+  total_performances: 29
+  average_ticket: 17.5
+  average_capacity_pct: 40.6
+  best_week: "1981-10-18"
+  best_week_gross: 48564
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-09-20"
+      gross: 18316
+      attendance: 1160
+      capacity_pct: 25.0
+      performances: 1
+    - week: "1981-09-27"
+      gross: 40152
+      attendance: 2288
+      capacity_pct: 42.0
+      performances: 7
+    - week: "1981-10-04"
+      gross: 39913
+      attendance: 2264
+      capacity_pct: 41.0
+      performances: 7
+    - week: "1981-10-11"
+      gross: 44170
+      attendance: 2477
+      capacity_pct: 45.0
+      performances: 7
+    - week: "1981-10-18"
+      gross: 48564
+      attendance: 2734
+      capacity_pct: 50.0
+      performances: 7
 wikipedia:
   title: null
   url: null
@@ -161,12 +186,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -179,6 +202,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # An Evening With Dave Allen
@@ -279,7 +305,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1981-09-20 |
+| Last report | 1981-10-18 |
+| Total gross | $191,115 |
+| Paid attendance | 10,923 |
+| Reported performances | 29 |
+| Average ticket | $17.50 |
+| Average capacity | 40.6% |
+| Best week | 1981-10-18 · $48,564 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -297,15 +335,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-dave-allen-4131): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

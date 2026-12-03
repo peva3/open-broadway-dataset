@@ -135,6 +135,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Petra"
+      performer: "Marie Adels"
+      person_id: "73305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billing"
+      performer: "Stanley Howlett"
+      person_id: "100897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Vik"
+      performer: "Hart Jenks"
+      person_id: "44535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Drunk"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten"
+      performer: "George Offerman Jr."
+      person_id: "39199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morten Kiil"
+      performer: "W H Sams"
+      person_id: "108463"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -254,20 +296,26 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aslaksen | Cecil Yapp |
+| Billing | Stanley Howlett |
 | Billing | Gordon Hart |
 | Captain Horster | Ernest Rowan |
 | Dr. Thomas Stockmann | Walter Hampden |
 | Ejlif | LeRoy Wade |
 | Hovstad | Dallas Anderson |
+| Morten | George Offerman Jr. |
 | Morten | Omar Le Gant |
+| Morten Kiil | W H Sams |
 | Morten Kiil | William Sauter |
 | Mr. Vik | Thomas Gomez |
+| Mr. Vik | Hart Jenks |
 | Mr. Vik | Lou Polan |
 | Mr. Vik | Louis Polan |
 | Mr. Vik | S Thomas Gomez |
 | Mrs. Stockmann | Mabel Moore |
 | Peter Stockmann | C Norman Hammond |
 | Petra | Evelyn Goodrich |
+| Petra | Marie Adels |
+| The Drunk | PJ Kelly |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -352,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-hampdens-theatre-vault-0000011916): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-enemy-of-the-people-10458): opening-night credits, orchestra and understudies.

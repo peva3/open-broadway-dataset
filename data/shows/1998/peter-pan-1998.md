@@ -495,14 +495,6 @@ people:
       role: "Conductor"
       name: "Craig Barna"
       person_id: "19951"
-    - department: "music"
-      role: "Associate Conductor"
-      name: "Bruce Barnes"
-      person_id: "13123"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Michael Rice"
-      person_id: "79108"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -547,6 +539,10 @@ people:
       role: "Originally conceived, directed, and choreographed by"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "John Charron"
+      person_id: "57114"
     - department: "design"
       role: "sound designer"
       name: "Francois Bergeron"
@@ -640,9 +636,45 @@ people:
       name: "Robert Cybula"
       person_id: "93948"
     - department: "design"
-      role: "Assistant Scenic Design"
+      role: "Assistant Scenic Design by"
+      name: "Jeremiah Small"
+      person_id: "pbp-jeremiahsmall"
+    - department: "design"
+      role: "Assistant Scenic Design by"
       name: "Jennifer Vogt"
       person_id: "54619"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Kis Knect"
+      person_id: "pbp-kisknect"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Amy Shock"
+      person_id: "pbp-amyshock"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Tim Earls"
+      person_id: "pbp-timearls"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Kevin Morrissey"
+      person_id: "pbp-kevinmorrissey"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "Assistant Hair Design by"
+      name: "Joaquin Romaguera"
+      person_id: "56151"
+    - department: "design"
+      role: "Web Site Designer"
+      name: "BuyBroadway"
+      person_id: "ibdbp-buybroadway"
+    - department: "design"
+      role: "Web Site Designer"
+      name: "Toby Simkin"
+      person_id: "105198"
   producers:
     - role: "producer (in association with)"
       name: "J Lynn Singleton"
@@ -774,18 +806,15 @@ people:
     - role: "Boston Advertising"
       name: "Stevens Advertising"
       person_id: "pbp-stevensadvertising"
-    - role: "National Press Representative"
-      name: "David Balsom & Associates"
-      person_id: "ibdbp-davidbalsomassociates"
+    - role: "Technical Supervisor"
+      name: "David Benken"
+      person_id: "21536"
     - role: "NY Press Representative"
       name: "The Pete Sanders Group"
       person_id: "pbp-thepetesandersgroup"
     - role: "Marketing"
       name: "FourFront, Inc."
       person_id: "pbp-fourfrontinc"
-    - role: "NY Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
     - role: "Casting"
       name: "Julia Flores"
       person_id: "60944"
@@ -951,8 +980,8 @@ people:
       person_id: "95462"
       chair: null
     - instrument: "Cello"
-      performer: "Deborah Assael Migliore"
-      person_id: "22663"
+      performer: "Deborah Assael"
+      person_id: "22662"
       chair: null
     - instrument: "Trumpet"
       performer: "Larry Pyatt"
@@ -1001,15 +1030,15 @@ people:
       character: "Michael Darling"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1998-11-22"
-  last_week: "1999-01-03"
-  weeks: 7
-  total_gross: 4376576
-  total_attendance: 75248
-  total_performances: 48
-  average_ticket: 58.16
-  average_capacity_pct: 88.3
+  last_week: "1999-08-29"
+  weeks: 28
+  total_gross: 13806567
+  total_attendance: 310277
+  total_performances: 214
+  average_ticket: 44.5
+  average_capacity_pct: 76.8
   best_week: "1999-01-03"
   best_week_gross: 788907
   coverage_end: "2026-11-22"
@@ -1048,6 +1077,111 @@ box_office:
       gross: 788907
       attendance: 12814
       capacity_pct: 100.42
+      performances: 8
+    - week: "1999-04-11"
+      gross: 600260
+      attendance: 12248
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1999-04-18"
+      gross: 398152
+      attendance: 10326
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1999-04-25"
+      gross: 452042
+      attendance: 10811
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1999-05-02"
+      gross: 430785
+      attendance: 10690
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1999-05-09"
+      gross: 418955
+      attendance: 10496
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1999-05-16"
+      gross: 364918
+      attendance: 10431
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1999-05-23"
+      gross: 353102
+      attendance: 10845
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1999-05-30"
+      gross: 332137
+      attendance: 11930
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1999-06-06"
+      gross: 165634
+      attendance: 6428
+      capacity_pct: 55.0
+      performances: 6
+    - week: "1999-06-13"
+      gross: 391498
+      attendance: 9836
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1999-06-20"
+      gross: 441267
+      attendance: 11094
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1999-06-27"
+      gross: 542850
+      attendance: 11817
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1999-07-04"
+      gross: 433579
+      attendance: 12139
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1999-07-11"
+      gross: 475645
+      attendance: 11664
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1999-07-18"
+      gross: 473441
+      attendance: 11192
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1999-07-25"
+      gross: 501642
+      attendance: 11694
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1999-08-01"
+      gross: 497592
+      attendance: 11603
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1999-08-08"
+      gross: 536870
+      attendance: 12923
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1999-08-15"
+      gross: 520354
+      attendance: 11893
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1999-08-22"
+      gross: 526954
+      attendance: 12325
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1999-08-29"
+      gross: 572314
+      attendance: 12644
+      capacity_pct: 82.0
       performances: 8
 wikipedia:
   title: "Peter Pan"
@@ -1099,7 +1233,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -1222,9 +1356,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Ugg-a-Wugg" Orchestrations | Steve Bartosik |
-| Assistant Conductor | Michael Rice |
 | Assistant Conductor (Touring Orchestra) | Michael Rice |
-| Associate Conductor | Bruce Barnes |
 | Associate Conductor (Touring Orchestra) | Bruce Barnes |
 | Composer | Moose Charlap |
 | Conductor | Craig Barna |
@@ -1250,6 +1382,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | John Charron |
 | Associate Choreographer | John Charron |
 | Casting Director | Julia Flores |
 | Choreographer | Patti Colombo |
@@ -1266,8 +1399,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair Design | Joaquin Romaguera |
+| Assistant Hair Design by | Joaquin Romaguera |
 | Assistant Lighting Design | Lawrence Metzler |
-| Assistant Scenic Design | Amy Shock, Jen Vogt, Jennifer Vogt, Jeremiah Small, Kevin Morrissey, Kis Knect, Tim Earls |
+| Assistant Lighting Design by | Lawrence Metzler |
+| Assistant Scenic Design | Amy Shock, Jen Vogt, Jeremiah Small, Kevin Morrissey, Kis Knect, Tim Earls |
+| Assistant Scenic Design by | Amy Shock, Jennifer Vogt, Jeremiah Small, Kevin Morrissey, Kis Knect, Tim Earls |
 | Costume Design | Shigeru Yaji |
 | Costume Designer | Shigeru Yaji |
 | Lighting Design | Martin Aronstein |
@@ -1276,6 +1412,7 @@ No guest appearances recorded.
 | Scenic Designer | John Iacovelli |
 | Sound Design | Francois Bergeron |
 | Sound Designer | Francois Bergeron |
+| Web Site Designer | BuyBroadway, Toby Simkin |
 | Wig Design | Robert Cybula |
 | Wig Designer | Robert Cybula |
 | costume designer | Shigeru Yaji |
@@ -1310,15 +1447,16 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd., Frank Scardino |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | FourFront, Inc. |
-| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | NY Marketing | FourFront, Inc. |
 | NY Press Representative | The Pete Sanders Group |
-| National Press Representative | David Balsom & Associates, David Balsom &amp; Associates |
+| National Press Representative | David Balsom &amp; Associates |
 | Press Associate | Glenna Freedman |
 | Press Representative | Clint Bond Jr., Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Production Manager | David Benken |
 | Production Stage Manager | Michael McEowen |
 | Stage Manager | Nevin Hedley |
+| Technical Supervisor | David Benken |
 | assistant company manager | Matthew Lambert |
 | assistant stage manager | Gina Farina |
 | associate general manager | David Auster |
@@ -1337,7 +1475,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Tom Mendel |
-| Cello | Deborah Assael Migliore, Roger Shell |
+| Cello | Deborah Assael, Roger Shell |
 | Cellos | Deborah Assael Migliore, Roger Shell |
 | Drums | Steve Bartosik, Tod Barnard |
 | Drums (Touring Orchestra) | Tod Barnard |
@@ -1389,14 +1527,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 7 |
+| Reported weeks | 28 |
 | First report | 1998-11-22 |
-| Last report | 1999-01-03 |
-| Total gross | $4,376,576 |
-| Paid attendance | 75,248 |
-| Reported performances | 48 |
-| Average ticket | $58.16 |
-| Average capacity | 88.3% |
+| Last report | 1999-08-29 |
+| Total gross | $13,806,567 |
+| Paid attendance | 310,277 |
+| Reported performances | 214 |
+| Average ticket | $44.50 |
+| Average capacity | 76.8% |
 | Best week | 1999-01-03 · $788,907 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1433,5 +1571,5 @@ The boy who would not grow up visits the Darling children and takes them on a ma
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-marquis-theatre-vault-0000008186): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-12557): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

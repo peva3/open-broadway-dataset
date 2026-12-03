@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Alexander Vladimirovich Serebryakov"
+      performer: "Herbert Druce"
+      person_id: "ibdbp-herbertdruce"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,6 +217,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alexander Vladimirovich Serebryakov | Hubert Druce |
+| Alexander Vladimirovich Serebryakov | Herbert Druce |
 | Ilya Ilyich Telegin | Jules Artfield |
 | Ivan Petrovich Voinitsky | Morris Carnovsky |
 | Maria Vasilyevna Voinitskaya | Marjorie Dalton |
@@ -308,3 +316,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-morosco-theatre-vault-0000002517): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/uncle-vanya-9403): opening-night credits, orchestra and understudies.

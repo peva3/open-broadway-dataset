@@ -430,10 +430,6 @@ people:
       role: "Conductor"
       name: "Brian Tidwell"
       person_id: "12964"
-    - department: "music"
-      role: "Assistant Conductor"
-      name: "Mark Mitchell"
-      person_id: "74734"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -610,9 +606,6 @@ people:
     - role: "General Press Representative"
       name: "Shirley+Herz+Associates"
       person_id: "99919"
-    - role: "Advertising"
-      name: "LeDonne, Wilner, & Weiner, Inc."
-      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -857,7 +850,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Mark Mitchell |
 | Composer | Moose Charlap |
 | Conductor | Brian Tidwell |
 | Lyricist | Carolyn Leigh |
@@ -916,7 +908,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
 | Assistant Stage Manager | Jim Dawson |
 | Company Manager | David Jannone |
 | Dance Captain | Bill Bateman |

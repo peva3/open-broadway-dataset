@@ -289,19 +289,59 @@ people:
       character: "The Boy"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-09-19"
+  last_week: "1982-11-07"
+  weeks: 8
+  total_gross: 334714
+  total_attendance: 22575
+  total_performances: 45
+  average_ticket: 14.83
+  average_capacity_pct: 33.0
+  best_week: "1982-10-10"
+  best_week_gross: 75585
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-09-19"
+      gross: 20182
+      attendance: 1428
+      capacity_pct: 17.0
+      performances: 0
+    - week: "1982-09-26"
+      gross: 44657
+      attendance: 3592
+      capacity_pct: 42.0
+      performances: 0
+    - week: "1982-10-03"
+      gross: 50220
+      attendance: 3849
+      capacity_pct: 45.0
+      performances: 5
+    - week: "1982-10-10"
+      gross: 75585
+      attendance: 5519
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1982-10-17"
+      gross: 55456
+      attendance: 3253
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1982-10-24"
+      gross: 31873
+      attendance: 1717
+      capacity_pct: 20.0
+      performances: 8
+    - week: "1982-10-31"
+      gross: 27982
+      attendance: 1618
+      capacity_pct: 19.0
+      performances: 8
+    - week: "1982-11-07"
+      gross: 28759
+      attendance: 1599
+      capacity_pct: 19.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -337,12 +377,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -354,6 +392,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -494,7 +535,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1982-09-19 |
+| Last report | 1982-11-07 |
+| Total gross | $334,714 |
+| Paid attendance | 22,575 |
+| Reported performances | 45 |
+| Average ticket | $14.83 |
+| Average capacity | 33.0% |
+| Best week | 1982-10-10 · $75,585 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -518,15 +571,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-queen-and-the-rebels-4185): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

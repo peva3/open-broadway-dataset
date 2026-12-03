@@ -2528,14 +2528,14 @@ people:
       character: "Universal Swing"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2015-07-19"
-  last_week: "2026-11-22"
-  weeks: 513
-  total_gross: 1232201308
-  total_attendance: 5429460
-  total_performances: 4066
-  average_ticket: 226.95
+  last_week: "2026-11-29"
+  weeks: 514
+  total_gross: 1236160865
+  total_attendance: 5440120
+  total_performances: 4074
+  average_ticket: 227.23
   average_capacity_pct: 100.3
   best_week: "2025-11-30"
   best_week_gross: 4877800
@@ -5106,6 +5106,11 @@ box_office:
       attendance: 10695
       capacity_pct: 100.97
       performances: 8
+    - week: "2026-11-29"
+      gross: 3959557
+      attendance: 10660
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
   title: "Hamilton (musical)"
   url: "https://en.wikipedia.org/wiki/Hamilton_%28musical%29"
@@ -5983,7 +5988,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -6523,13 +6528,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 513 |
+| Reported weeks | 514 |
 | First report | 2015-07-19 |
-| Last report | 2026-11-22 |
-| Total gross | $1,232,201,308 |
-| Paid attendance | 5,429,460 |
-| Reported performances | 4,066 |
-| Average ticket | $226.95 |
+| Last report | 2026-11-29 |
+| Total gross | $1,236,160,865 |
+| Paid attendance | 5,440,120 |
+| Reported performances | 4,074 |
+| Average ticket | $227.23 |
 | Average capacity | 100.3% |
 | Best week | 2025-11-30 · $4,877,800 |
 
@@ -6621,6 +6626,6 @@ Hamilton narrates Alexander Hamilton's life in two acts, and details among other
 - `wikipedia` — [Hamilton (musical)](https://en.wikipedia.org/wiki/Hamilton_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hamilton-499521): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

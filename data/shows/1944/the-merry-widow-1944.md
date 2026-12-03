@@ -457,6 +457,18 @@ people:
       role: "Conductor"
       name: "Fritz Zweig"
       person_id: "37222"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Lehár"
+      person_id: "36252"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adrian Ross"
+      person_id: "1173"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Stein"
@@ -475,6 +487,14 @@ people:
       person_id: "pbp-victorleon"
     - department: "writing"
       role: "Original Viennese Libretto to \"Die Lustige Witwe\""
+      name: "Leo Stein"
+      person_id: "66143"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Die Lustige Witwe\" by"
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "writing"
+      role: "Original Viennese Libretto to \"Die Lustige Witwe\" by"
       name: "Leo Stein"
       person_id: "66143"
     - department: "direction"
@@ -509,6 +529,14 @@ people:
       role: "Costume Design"
       name: "Walter Florell"
       person_id: "109058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walter Florell"
+      person_id: "109058"
   producers:
     - role: "producer"
       name: "Yolanda Mero Irian"
@@ -522,6 +550,10 @@ people:
   crew: []
   orchestra:
     - instrument: "Original Viennese Libretto based on \"L'Attache d'Ambassade\""
+      performer: "Henri Meilhac"
+      person_id: "45914"
+      chair: null
+    - instrument: "Original Viennese Libretto based on \"L'Attache d'Amabassade\" by"
       performer: "Henri Meilhac"
       person_id: "45914"
       chair: null
@@ -693,7 +725,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Lehár, Robert Stolz |
 | Conductor | Fritz Zweig |
+| Lyricist | Adrian Ross |
 | composer | Franz Lehár |
 | conductor | Fritz Zweig |
 | lyricist | Adrian Ross |
@@ -712,7 +746,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Walter Florell |
+| Costume Designer | Walter Florell |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Walter Florell |
 | scenic designer | Howard Bay |
 
@@ -731,6 +767,7 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Viennese Libretto based on "L'Attache d'Amabassade" by | Henri Meilhac |
 | Original Viennese Libretto based on "L'Attache d'Ambassade" | Henri Meilhac |
 
 ## Other Credits
@@ -773,3 +810,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merry Widow](https://en.wikipedia.org/wiki/The_Merry_Widow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merry-widow-472074): opening-night credits, orchestra and understudies.

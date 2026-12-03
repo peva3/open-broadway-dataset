@@ -333,19 +333,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-01-30"
+  last_week: "1983-03-06"
+  weeks: 6
+  total_gross: 645276
+  total_attendance: 27663
+  total_performances: 42
+  average_ticket: 23.33
+  average_capacity_pct: 45.0
+  best_week: "1983-02-27"
+  best_week_gross: 370435
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-01-30"
+      gross: 35728
+      attendance: 2860
+      capacity_pct: 51.0
+      performances: 9
+    - week: "1983-02-06"
+      gross: 56149
+      attendance: 3777
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1983-02-13"
+      gross: 48513
+      attendance: 2573
+      capacity_pct: 24.0
+      performances: 8
+    - week: "1983-02-20"
+      gross: 5495
+      attendance: 415
+      capacity_pct: 5.0
+      performances: 0
+    - week: "1983-02-27"
+      gross: 370435
+      attendance: 11923
+      capacity_pct: 85.0
+      performances: 9
+    - week: "1983-03-06"
+      gross: 128956
+      attendance: 6115
+      capacity_pct: 67.0
+      performances: 8
 wikipedia:
   title: "Moose Murders"
   url: "https://en.wikipedia.org/wiki/Moose_Murders"
@@ -364,11 +394,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -385,6 +413,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Moose Murders
@@ -531,7 +562,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1983-01-30 |
+| Last report | 1983-03-06 |
+| Total gross | $645,276 |
+| Paid attendance | 27,663 |
+| Reported performances | 42 |
+| Average ticket | $23.33 |
+| Average capacity | 45.0% |
+| Best week | 1983-02-27 · $370,435 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -548,15 +591,13 @@ The Holloway family arrives at the "Wild Moose Lodge", which they have recently 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moose Murders](https://en.wikipedia.org/wiki/Moose_Murders) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/moose-murders-4207): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

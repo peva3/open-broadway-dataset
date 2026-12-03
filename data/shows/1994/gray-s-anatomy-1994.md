@@ -125,19 +125,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1993-11-07"
+  last_week: "1994-01-09"
+  weeks: 10
+  total_gross: 303049
+  total_attendance: 18369
+  total_performances: 12
+  average_ticket: 16.5
+  average_capacity_pct: 94.2
+  best_week: "1994-01-02"
+  best_week_gross: 39046
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1993-11-07"
+      gross: 15847
+      attendance: 1043
+      capacity_pct: 96.0
+      performances: 0
+    - week: "1993-11-14"
+      gross: 29692
+      attendance: 1935
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1993-11-21"
+      gross: 30573
+      attendance: 1978
+      capacity_pct: 91.0
+      performances: 0
+    - week: "1993-11-28"
+      gross: 33527
+      attendance: 1717
+      capacity_pct: 79.0
+      performances: 1
+    - week: "1993-12-05"
+      gross: 33062
+      attendance: 2128
+      capacity_pct: 98.0
+      performances: 2
+    - week: "1993-12-12"
+      gross: 31219
+      attendance: 2126
+      capacity_pct: 98.0
+      performances: 2
+    - week: "1993-12-19"
+      gross: 32164
+      attendance: 2118
+      capacity_pct: 97.0
+      performances: 2
+    - week: "1993-12-26"
+      gross: 38289
+      attendance: 2142
+      capacity_pct: 99.0
+      performances: 2
+    - week: "1994-01-02"
+      gross: 39046
+      attendance: 2128
+      capacity_pct: 98.0
+      performances: 2
+    - week: "1994-01-09"
+      gross: 19630
+      attendance: 1054
+      capacity_pct: 97.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -173,13 +223,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -191,6 +239,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -292,7 +343,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1993-11-07 |
+| Last report | 1994-01-09 |
+| Total gross | $303,049 |
+| Paid attendance | 18,369 |
+| Reported performances | 12 |
+| Average ticket | $16.50 |
+| Average capacity | 94.2% |
+| Best week | 1994-01-02 · $39,046 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -317,15 +380,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grays-anatomy-4588): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

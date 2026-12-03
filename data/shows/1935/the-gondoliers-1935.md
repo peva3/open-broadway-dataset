@@ -428,6 +428,10 @@ people:
       role: "Conductor"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -444,12 +448,24 @@ people:
       role: "Costume Sketches"
       name: "Billi Livingston"
       person_id: "11334"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Costumes from sketches by"
+      name: "Billie Livingston"
+      person_id: "ibdbp-billielivingston"
     - department: "direction"
       role: "director (staging)"
       name: "RH Burnside"
       person_id: "90787"
     - department: "direction"
       role: "Staging"
+      name: "RH Burnside"
+      person_id: "90787"
+    - department: "direction"
+      role: "Director"
       name: "RH Burnside"
       person_id: "90787"
     - department: "design"
@@ -466,6 +482,14 @@ people:
       person_id: "32307"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks Costume Company"
       person_id: "13092"
   producers:
@@ -647,6 +671,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Conductor | Louis Kroll |
 | conductor | Louis Kroll |
 
@@ -654,6 +679,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | RH Burnside |
 | Staging | RH Burnside |
 | director (staging) | RH Burnside |
 
@@ -662,7 +688,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks Costume Company |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | costume designer | Brooks Costume Company |
 | scenic designer | Eugene B Dunkel |
 
@@ -724,3 +752,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gondoliers](https://en.wikipedia.org/wiki/The_Gondoliers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gondoliers-11973): opening-night credits, orchestra and understudies.

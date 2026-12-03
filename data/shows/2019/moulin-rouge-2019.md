@@ -1916,19 +1916,1494 @@ people:
       character: "Swing; Santiago"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2019-06-30"
+  last_week: "2026-08-30"
+  weeks: 295
+  total_gross: 383859328
+  total_attendance: 2900172
+  total_performances: 2295
+  average_ticket: 132.36
+  average_capacity_pct: 96.2
+  best_week: "2019-12-29"
+  best_week_gross: 2716892
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2019-06-30"
+      gross: 618889
+      attendance: 2608
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2019-07-07"
+      gross: 1331046
+      attendance: 6518
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2019-07-14"
+      gross: 1489076
+      attendance: 7825
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2019-07-21"
+      gross: 1724492
+      attendance: 9128
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2019-07-28"
+      gross: 1747336
+      attendance: 10431
+      capacity_pct: 100.0
+      performances: 4
+    - week: "2019-08-04"
+      gross: 1987914
+      attendance: 10429
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-08-11"
+      gross: 2130934
+      attendance: 10482
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-08-18"
+      gross: 2099833
+      attendance: 10484
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-08-25"
+      gross: 2102935
+      attendance: 10491
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-09-01"
+      gross: 2136925
+      attendance: 10504
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-09-08"
+      gross: 2095697
+      attendance: 10490
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-09-15"
+      gross: 2184142
+      attendance: 10495
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-09-22"
+      gross: 2157447
+      attendance: 10499
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-09-29"
+      gross: 2159241
+      attendance: 10497
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-10-06"
+      gross: 2176910
+      attendance: 10494
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-10-13"
+      gross: 2203609
+      attendance: 10500
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-10-20"
+      gross: 2238888
+      attendance: 10502
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-10-27"
+      gross: 2197947
+      attendance: 10494
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-11-03"
+      gross: 2180900
+      attendance: 10498
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-11-10"
+      gross: 2218314
+      attendance: 10501
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-11-17"
+      gross: 2155182
+      attendance: 10464
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-11-24"
+      gross: 2058469
+      attendance: 10465
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-12-01"
+      gross: 2354190
+      attendance: 10487
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-12-08"
+      gross: 2335550
+      attendance: 10482
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-12-15"
+      gross: 2317656
+      attendance: 10477
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2019-12-22"
+      gross: 1850983
+      attendance: 9114
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2019-12-29"
+      gross: 2716892
+      attendance: 11744
+      capacity_pct: 100.0
+      performances: 9
+    - week: "2020-01-05"
+      gross: 2085754
+      attendance: 10469
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2020-01-12"
+      gross: 1859181
+      attendance: 10451
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-01-19"
+      gross: 1780176
+      attendance: 10419
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-01-26"
+      gross: 1652702
+      attendance: 10449
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-02-02"
+      gross: 1610319
+      attendance: 10426
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-02-09"
+      gross: 1630284
+      attendance: 10416
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-02-16"
+      gross: 1911378
+      attendance: 10469
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2020-02-23"
+      gross: 1673382
+      attendance: 10427
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-03-01"
+      gross: 1571114
+      attendance: 10416
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2020-03-08"
+      gross: 1514717
+      attendance: 10240
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2021-09-26"
+      gross: 524754
+      attendance: 2604
+      capacity_pct: 100.0
+      performances: 2
+    - week: "2021-10-03"
+      gross: 1470410
+      attendance: 9108
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2021-10-10"
+      gross: 1511519
+      attendance: 9100
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2021-10-17"
+      gross: 1606332
+      attendance: 10400
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2021-10-24"
+      gross: 1555182
+      attendance: 9100
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2021-10-31"
+      gross: 1287622
+      attendance: 8950
+      capacity_pct: 98.0
+      performances: 7
+    - week: "2021-11-07"
+      gross: 1454343
+      attendance: 9081
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2021-11-14"
+      gross: 1606301
+      attendance: 10377
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2021-11-21"
+      gross: 1540072
+      attendance: 10197
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2021-11-28"
+      gross: 1738711
+      attendance: 10373
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2021-12-05"
+      gross: 1686304
+      attendance: 10386
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2021-12-12"
+      gross: 1735313
+      attendance: 10373
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2021-12-19"
+      gross: 374595
+      attendance: 2599
+      capacity_pct: 100.0
+      performances: 2
+    - week: "2021-12-26"
+      gross: 975194
+      attendance: 6119
+      capacity_pct: 94.0
+      performances: 5
+    - week: "2022-01-02"
+      gross: 677742
+      attendance: 3731
+      capacity_pct: 96.0
+      performances: 3
+    - week: "2022-01-09"
+      gross: 987098
+      attendance: 7477
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2022-01-16"
+      gross: 1043360
+      attendance: 8134
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2022-01-23"
+      gross: 980487
+      attendance: 8824
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2022-01-30"
+      gross: 906928
+      attendance: 8766
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2022-02-06"
+      gross: 1015999
+      attendance: 9428
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2022-02-13"
+      gross: 1165376
+      attendance: 10092
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-02-20"
+      gross: 1306828
+      attendance: 10313
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-02-27"
+      gross: 1279778
+      attendance: 10294
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-03-06"
+      gross: 1097844
+      attendance: 8935
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2022-03-13"
+      gross: 1241671
+      attendance: 9552
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2022-03-20"
+      gross: 1381323
+      attendance: 9705
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2022-03-27"
+      gross: 1406498
+      attendance: 9908
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2022-04-03"
+      gross: 1336959
+      attendance: 9519
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2022-04-10"
+      gross: 1418525
+      attendance: 9631
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2022-04-17"
+      gross: 1468217
+      attendance: 10119
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-04-24"
+      gross: 1469432
+      attendance: 10098
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-05-01"
+      gross: 1419845
+      attendance: 9904
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2022-05-08"
+      gross: 1592498
+      attendance: 10323
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-05-15"
+      gross: 537705
+      attendance: 4750
+      capacity_pct: 91.0
+      performances: 4
+    - week: "2022-05-22"
+      gross: 1369262
+      attendance: 9896
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2022-05-29"
+      gross: 1310157
+      attendance: 9682
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2022-06-05"
+      gross: 1196719
+      attendance: 9583
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2022-06-12"
+      gross: 1235274
+      attendance: 10111
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-06-19"
+      gross: 1274172
+      attendance: 10249
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-06-26"
+      gross: 1208357
+      attendance: 10247
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-07-03"
+      gross: 1106691
+      attendance: 9877
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2022-07-10"
+      gross: 1073383
+      attendance: 9820
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2022-07-17"
+      gross: 1177392
+      attendance: 10093
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-07-24"
+      gross: 1234889
+      attendance: 10129
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-07-31"
+      gross: 1153343
+      attendance: 10105
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-08-07"
+      gross: 1170809
+      attendance: 9992
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2022-08-14"
+      gross: 1157450
+      attendance: 9740
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2022-08-21"
+      gross: 1165627
+      attendance: 10142
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2022-08-28"
+      gross: 1149889
+      attendance: 10051
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-09-04"
+      gross: 1219995
+      attendance: 10158
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2022-09-11"
+      gross: 1277956
+      attendance: 10337
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-09-18"
+      gross: 1305438
+      attendance: 10356
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2022-09-25"
+      gross: 1281898
+      attendance: 10333
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-10-02"
+      gross: 1214235
+      attendance: 10139
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-10-09"
+      gross: 1330506
+      attendance: 10385
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2022-10-16"
+      gross: 1325175
+      attendance: 10376
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2022-10-23"
+      gross: 1269930
+      attendance: 10358
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2022-10-30"
+      gross: 1167728
+      attendance: 9978
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2022-11-06"
+      gross: 1219050
+      attendance: 10092
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-11-13"
+      gross: 1279623
+      attendance: 10185
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2022-11-20"
+      gross: 1194270
+      attendance: 10108
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-11-27"
+      gross: 1373861
+      attendance: 10295
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-12-04"
+      gross: 1399728
+      attendance: 10262
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2022-12-11"
+      gross: 1453652
+      attendance: 10363
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2022-12-18"
+      gross: 1400025
+      attendance: 10105
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2022-12-25"
+      gross: 1159957
+      attendance: 8756
+      capacity_pct: 96.0
+      performances: 7
+    - week: "2023-01-01"
+      gross: 1975132
+      attendance: 11691
+      capacity_pct: 100.0
+      performances: 9
+    - week: "2023-01-08"
+      gross: 1343674
+      attendance: 10359
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-01-15"
+      gross: 1335063
+      attendance: 10316
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-01-22"
+      gross: 1437416
+      attendance: 10189
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-01-29"
+      gross: 1376298
+      attendance: 10275
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-02-05"
+      gross: 1296706
+      attendance: 10004
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2023-02-12"
+      gross: 1352806
+      attendance: 10291
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-02-19"
+      gross: 1590808
+      attendance: 10430
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-02-26"
+      gross: 1445682
+      attendance: 10420
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-03-05"
+      gross: 1300053
+      attendance: 10075
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-03-12"
+      gross: 1400057
+      attendance: 10314
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-03-19"
+      gross: 1567260
+      attendance: 10438
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-03-26"
+      gross: 1482285
+      attendance: 10363
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-04-02"
+      gross: 1561624
+      attendance: 10427
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-04-09"
+      gross: 1801019
+      attendance: 10439
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-04-16"
+      gross: 1469860
+      attendance: 10343
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-04-23"
+      gross: 1348728
+      attendance: 10071
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-04-30"
+      gross: 1374578
+      attendance: 10195
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-05-07"
+      gross: 1250852
+      attendance: 10166
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-05-14"
+      gross: 1262452
+      attendance: 10053
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-05-21"
+      gross: 1405219
+      attendance: 10289
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-05-28"
+      gross: 1355398
+      attendance: 10109
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-06-04"
+      gross: 1202139
+      attendance: 10016
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2023-06-11"
+      gross: 1249097
+      attendance: 10007
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2023-06-18"
+      gross: 1213114
+      attendance: 10054
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-06-25"
+      gross: 1225446
+      attendance: 10119
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-07-02"
+      gross: 1183746
+      attendance: 10197
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-07-09"
+      gross: 1175469
+      attendance: 9946
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2023-07-16"
+      gross: 1200200
+      attendance: 10046
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-07-23"
+      gross: 1191453
+      attendance: 10334
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-07-30"
+      gross: 1341528
+      attendance: 10396
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-08-06"
+      gross: 1158210
+      attendance: 10219
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-08-13"
+      gross: 1091231
+      attendance: 10143
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-08-20"
+      gross: 1071571
+      attendance: 9864
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2023-08-27"
+      gross: 1097675
+      attendance: 10112
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-09-03"
+      gross: 1262867
+      attendance: 10277
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-09-10"
+      gross: 1204651
+      attendance: 10213
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-09-17"
+      gross: 1211552
+      attendance: 10206
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2023-09-24"
+      gross: 1093012
+      attendance: 10038
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-10-01"
+      gross: 1121919
+      attendance: 9845
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2023-10-08"
+      gross: 1307058
+      attendance: 10359
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-10-15"
+      gross: 1307553
+      attendance: 10286
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-10-22"
+      gross: 1252743
+      attendance: 10119
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-10-29"
+      gross: 1118807
+      attendance: 9799
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2023-11-05"
+      gross: 1230913
+      attendance: 10097
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2023-11-12"
+      gross: 1269624
+      attendance: 10318
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-11-19"
+      gross: 1170000
+      attendance: 10000
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2023-11-26"
+      gross: 1384588
+      attendance: 10345
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-12-03"
+      gross: 1402356
+      attendance: 10323
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-12-10"
+      gross: 1463558
+      attendance: 10353
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-12-17"
+      gross: 1531385
+      attendance: 10358
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2023-12-24"
+      gross: 1446681
+      attendance: 10250
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2023-12-31"
+      gross: 1786154
+      attendance: 10393
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-01-07"
+      gross: 1335524
+      attendance: 10361
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-01-14"
+      gross: 1171431
+      attendance: 10316
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-01-21"
+      gross: 1076750
+      attendance: 9745
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2024-01-28"
+      gross: 1120097
+      attendance: 10054
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2024-02-04"
+      gross: 1119593
+      attendance: 10173
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-02-11"
+      gross: 1205605
+      attendance: 10233
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-02-18"
+      gross: 1494944
+      attendance: 10370
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-02-25"
+      gross: 1350210
+      attendance: 10394
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-03-03"
+      gross: 1214153
+      attendance: 10248
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-03-10"
+      gross: 1304017
+      attendance: 10206
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-03-17"
+      gross: 1427838
+      attendance: 10422
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-03-24"
+      gross: 1364510
+      attendance: 10309
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-03-31"
+      gross: 1500004
+      attendance: 10435
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-04-07"
+      gross: 1428271
+      attendance: 10406
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-04-14"
+      gross: 1388633
+      attendance: 10355
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-04-21"
+      gross: 1400282
+      attendance: 10371
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-04-28"
+      gross: 1433475
+      attendance: 10334
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-05-05"
+      gross: 1405859
+      attendance: 10311
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-05-12"
+      gross: 1528631
+      attendance: 10406
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-05-19"
+      gross: 1172642
+      attendance: 10313
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-05-26"
+      gross: 1112591
+      attendance: 10194
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-06-02"
+      gross: 960492
+      attendance: 9718
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2024-06-09"
+      gross: 989617
+      attendance: 9610
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2024-06-16"
+      gross: 957395
+      attendance: 9679
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2024-06-23"
+      gross: 1020715
+      attendance: 9968
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2024-06-30"
+      gross: 1005141
+      attendance: 10039
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2024-07-07"
+      gross: 951989
+      attendance: 10073
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2024-07-14"
+      gross: 966407
+      attendance: 9754
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2024-07-21"
+      gross: 1058060
+      attendance: 10034
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2024-07-28"
+      gross: 1368068
+      attendance: 10410
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-08-04"
+      gross: 1192835
+      attendance: 10183
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-08-11"
+      gross: 1216293
+      attendance: 10228
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-08-18"
+      gross: 1220778
+      attendance: 10240
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-08-25"
+      gross: 1193304
+      attendance: 10127
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2024-09-01"
+      gross: 1274975
+      attendance: 10199
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-09-08"
+      gross: 1270862
+      attendance: 10256
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-09-15"
+      gross: 1314871
+      attendance: 10344
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-09-22"
+      gross: 1047214
+      attendance: 9916
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2024-09-29"
+      gross: 1083713
+      attendance: 10014
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2024-10-06"
+      gross: 1381461
+      attendance: 10297
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2024-10-13"
+      gross: 1642967
+      attendance: 10424
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2024-10-20"
+      gross: 1183233
+      attendance: 10131
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2024-10-27"
+      gross: 992123
+      attendance: 9636
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2024-11-03"
+      gross: 970387
+      attendance: 9631
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2024-11-10"
+      gross: 1110115
+      attendance: 10167
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2024-11-17"
+      gross: 955554
+      attendance: 9424
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2024-11-24"
+      gross: 932546
+      attendance: 9351
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2024-12-01"
+      gross: 1295746
+      attendance: 9847
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2024-12-08"
+      gross: 1346980
+      attendance: 10004
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2024-12-15"
+      gross: 1336128
+      attendance: 9937
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2024-12-22"
+      gross: 1284599
+      attendance: 9635
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2024-12-29"
+      gross: 1686456
+      attendance: 10396
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2025-01-05"
+      gross: 1361876
+      attendance: 10314
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2025-01-12"
+      gross: 906419
+      attendance: 9703
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2025-01-19"
+      gross: 977200
+      attendance: 9657
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2025-01-26"
+      gross: 914341
+      attendance: 9179
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2025-02-02"
+      gross: 985747
+      attendance: 9844
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2025-02-09"
+      gross: 970079
+      attendance: 9663
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2025-02-16"
+      gross: 1096166
+      attendance: 9908
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2025-02-23"
+      gross: 884135
+      attendance: 9351
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2025-03-02"
+      gross: 745821
+      attendance: 8570
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2025-03-09"
+      gross: 851080
+      attendance: 9596
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2025-03-16"
+      gross: 997759
+      attendance: 9860
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2025-03-23"
+      gross: 1070743
+      attendance: 9921
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2025-03-30"
+      gross: 1190352
+      attendance: 9942
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2025-04-06"
+      gross: 1055306
+      attendance: 9216
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2025-04-13"
+      gross: 1095544
+      attendance: 9748
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2025-04-20"
+      gross: 1374677
+      attendance: 10342
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2025-04-27"
+      gross: 1214024
+      attendance: 10097
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-05-04"
+      gross: 1178862
+      attendance: 10051
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-05-11"
+      gross: 1148184
+      attendance: 10098
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-05-18"
+      gross: 1152473
+      attendance: 10122
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-05-25"
+      gross: 1277854
+      attendance: 10235
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2025-06-01"
+      gross: 945813
+      attendance: 9973
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2025-06-08"
+      gross: 880272
+      attendance: 9502
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2025-06-15"
+      gross: 879631
+      attendance: 9543
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2025-06-22"
+      gross: 1020129
+      attendance: 9997
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2025-06-29"
+      gross: 867802
+      attendance: 9107
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2025-07-06"
+      gross: 848115
+      attendance: 9595
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2025-07-13"
+      gross: 908851
+      attendance: 9697
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2025-07-20"
+      gross: 1084588
+      attendance: 9997
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2025-07-27"
+      gross: 1085976
+      attendance: 10163
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2025-08-03"
+      gross: 986169
+      attendance: 10042
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-08-10"
+      gross: 967214
+      attendance: 9908
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2025-08-17"
+      gross: 919984
+      attendance: 9612
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2025-08-24"
+      gross: 990128
+      attendance: 10117
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-08-31"
+      gross: 994251
+      attendance: 9816
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2025-09-07"
+      gross: 857775
+      attendance: 8998
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2025-09-14"
+      gross: 1041832
+      attendance: 10106
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-09-21"
+      gross: 1112115
+      attendance: 10335
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2025-09-28"
+      gross: 986999
+      attendance: 9875
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2025-10-05"
+      gross: 972428
+      attendance: 9783
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2025-10-12"
+      gross: 1107325
+      attendance: 10215
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2025-10-19"
+      gross: 1062088
+      attendance: 10159
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2025-10-26"
+      gross: 998493
+      attendance: 9713
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2025-11-02"
+      gross: 850194
+      attendance: 9518
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2025-11-09"
+      gross: 1084949
+      attendance: 10135
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-11-16"
+      gross: 922632
+      attendance: 9473
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2025-11-23"
+      gross: 1096627
+      attendance: 9750
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2025-11-30"
+      gross: 1174105
+      attendance: 10228
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2025-12-07"
+      gross: 1162281
+      attendance: 10127
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2025-12-14"
+      gross: 1123709
+      attendance: 9763
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2025-12-21"
+      gross: 1172628
+      attendance: 10033
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2025-12-28"
+      gross: 1419625
+      attendance: 10198
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2026-01-04"
+      gross: 1455021
+      attendance: 10400
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-01-11"
+      gross: 881233
+      attendance: 9319
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2026-01-18"
+      gross: 941221
+      attendance: 9855
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-01-25"
+      gross: 809843
+      attendance: 8985
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2026-02-01"
+      gross: 921690
+      attendance: 9553
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2026-02-08"
+      gross: 944452
+      attendance: 10047
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2026-02-15"
+      gross: 1211496
+      attendance: 10355
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-02-22"
+      gross: 1049867
+      attendance: 10261
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2026-03-01"
+      gross: 872702
+      attendance: 9344
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2026-03-08"
+      gross: 932842
+      attendance: 9604
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2026-03-15"
+      gross: 1001322
+      attendance: 9928
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-03-22"
+      gross: 1150820
+      attendance: 10320
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2026-03-29"
+      gross: 1600037
+      attendance: 10410
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-04-05"
+      gross: 1518164
+      attendance: 9669
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2026-04-12"
+      gross: 1709000
+      attendance: 10355
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-04-19"
+      gross: 1663269
+      attendance: 10241
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2026-04-26"
+      gross: 1638650
+      attendance: 9940
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2026-05-03"
+      gross: 1688433
+      attendance: 10270
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2026-05-10"
+      gross: 1261492
+      attendance: 9898
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-05-17"
+      gross: 1210104
+      attendance: 9629
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2026-05-24"
+      gross: 1095692
+      attendance: 9916
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-05-31"
+      gross: 928347
+      attendance: 8983
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2026-06-07"
+      gross: 787002
+      attendance: 7580
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2026-06-14"
+      gross: 711676
+      attendance: 6762
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2026-06-21"
+      gross: 747675
+      attendance: 7654
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2026-06-28"
+      gross: 716814
+      attendance: 6931
+      capacity_pct: 67.0
+      performances: 8
+    - week: "2026-07-05"
+      gross: 672552
+      attendance: 7358
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2026-07-12"
+      gross: 888212
+      attendance: 8553
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2026-07-19"
+      gross: 820522
+      attendance: 8036
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2026-07-26"
+      gross: 1069438
+      attendance: 9323
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2026-08-02"
+      gross: 1011637
+      attendance: 9931
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2026-08-09"
+      gross: 973932
+      attendance: 9399
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2026-08-16"
+      gross: 1084659
+      attendance: 9796
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2026-08-23"
+      gross: 2196205
+      attendance: 10439
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2026-08-30"
+      gross: 2336973
+      attendance: 10458
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
   title: "Moulin Rouge! (musical)"
   url: "https://en.wikipedia.org/wiki/Moulin_Rouge%21_%28musical%29"
@@ -2307,11 +3782,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2327,6 +3800,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -2746,7 +4222,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 295 |
+| First report | 2019-06-30 |
+| Last report | 2026-08-30 |
+| Total gross | $383,859,328 |
+| Paid attendance | 2,900,172 |
+| Reported performances | 2,295 |
+| Average ticket | $132.36 |
+| Average capacity | 96.2% |
+| Best week | 2019-12-29 · $2,716,892 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -2798,11 +4286,8 @@ In the Champs-Élysées neighborhood, the Duke tells Satine that he wants every 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -2810,5 +4295,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Moulin Rouge! (musical)](https://en.wikipedia.org/wiki/Moulin_Rouge%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moulin-rouge-520640): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

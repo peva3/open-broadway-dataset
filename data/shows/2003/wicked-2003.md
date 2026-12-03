@@ -5149,14 +5149,14 @@ people:
       character: "Witch's Mother; Swing; Witch's Mother; Midwife"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2003-10-12"
-  last_week: "2026-11-22"
-  weeks: 1127
-  total_gross: 1887941719
-  total_attendance: 16057377
-  total_performances: 8992
-  average_ticket: 117.57
+  last_week: "2026-11-29"
+  weeks: 1129
+  total_gross: 1891395265
+  total_attendance: 16086224
+  total_performances: 9008
+  average_ticket: 117.58
   average_capacity_pct: 97.0
   best_week: "2024-12-29"
   best_week_gross: 5037392
@@ -9312,6 +9312,11 @@ box_office:
       attendance: 13018
       capacity_pct: 90.05
       performances: 8
+    - week: "2019-09-08"
+      gross: 1351233
+      attendance: 14037
+      capacity_pct: 97.0
+      performances: 8
     - week: "2019-09-15"
       gross: 1451091
       attendance: 14549
@@ -10797,6 +10802,11 @@ box_office:
       attendance: 13209
       capacity_pct: 91.37
       performances: 8
+    - week: "2026-11-29"
+      gross: 2102313
+      attendance: 14810
+      capacity_pct: 99.0
+      performances: 8
 wikipedia:
   title: "Wicked (musical)"
   url: "https://en.wikipedia.org/wiki/Wicked_%28musical%29"
@@ -11329,7 +11339,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -12314,13 +12324,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1127 |
+| Reported weeks | 1129 |
 | First report | 2003-10-12 |
-| Last report | 2026-11-22 |
-| Total gross | $1,887,941,719 |
-| Paid attendance | 16,057,377 |
-| Reported performances | 8,992 |
-| Average ticket | $117.57 |
+| Last report | 2026-11-29 |
+| Total gross | $1,891,395,265 |
+| Paid attendance | 16,086,224 |
+| Reported performances | 9,008 |
+| Average ticket | $117.58 |
 | Average capacity | 97.0% |
 | Best week | 2024-12-29 · $5,037,392 |
 
@@ -12396,6 +12406,6 @@ Elphaba returns to the Emerald City to free the Wizard's monkey servants, but th
 - `wikipedia` — [Wicked (musical)](https://en.wikipedia.org/wiki/Wicked_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wicked-broadway-gershwin-theatre-2003): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wicked-13485): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

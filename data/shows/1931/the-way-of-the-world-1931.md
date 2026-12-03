@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "B Iden Payne"
       person_id: "7928"
+    - department: "direction"
+      role: "Director"
+      name: "B Iden Payne"
+      person_id: "7928"
   producers:
     - role: "producer"
       name: "The Players Club"
@@ -342,6 +346,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | B Iden Payne |
 | Staging | B Iden Payne |
 | director (staging) | B Iden Payne |
 
@@ -407,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Way of the World](https://en.wikipedia.org/wiki/The_Way_of_the_World) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-way-of-the-world-11376): opening-night credits, orchestra and understudies.

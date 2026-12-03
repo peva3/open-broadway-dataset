@@ -927,6 +927,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Queenie"
+      performer: "Aunt Jemima"
+      person_id: "ibdbp-auntjemima"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -975,6 +982,22 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravalle"
+      person_id: "107128"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
@@ -983,6 +1006,10 @@ people:
       role: "Source Material (based on \"Show Boat\")"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
@@ -1007,6 +1034,14 @@ people:
       role: "Choreographer"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Zeke Colvan"
+      person_id: "112538"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -1023,6 +1058,14 @@ people:
       role: "Costume Design"
       name: "John Boyt"
       person_id: "56949"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
@@ -1244,6 +1287,7 @@ No pre-Broadway engagement recorded.
 | Pete | Bert Chapman |
 | Queenie | Tess Gardella |
 | Queenie | Jemima |
+| Queenie | Aunt Jemima |
 | Rubber Face | Francis X Mahoney |
 | Sister | Annette Harding |
 | Specialty | Sidell Sisters |
@@ -1273,8 +1317,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Will Vodery |
+| Composer | Jerome Kern |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Robert Russell Bennett |
-| Musical Director | Julius Rudel |
+| Musical Director | Julius Rudel, Victor Baravalle |
+| Orchestrator | Robert Russell Bennett |
 | choral director | Will Vodery |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -1289,6 +1336,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Sammy Lee |
+| Director | Oscar Hammerstein II, Zeke Colvan |
 | Staging | Oscar Hammerstein II, Zeke Colvan |
 | choreographer | Sammy Lee |
 | director | [uncredited] |
@@ -1299,7 +1347,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1367,3 +1417,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/show-boat-ziegfeld-theatre-vault-0000013488): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-boat-10538): opening-night credits, orchestra and understudies.

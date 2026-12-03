@@ -343,19 +343,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-04-10"
+  last_week: "1983-05-08"
+  weeks: 5
+  total_gross: 526471
+  total_attendance: 20220
+  total_performances: 26
+  average_ticket: 26.04
+  average_capacity_pct: 37.0
+  best_week: "1983-04-24"
+  best_week_gross: 406573
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-04-10"
+      gross: 6764
+      attendance: 647
+      capacity_pct: 19.0
+      performances: 0
+    - week: "1983-04-17"
+      gross: 7980
+      attendance: 590
+      capacity_pct: 9.0
+      performances: 0
+    - week: "1983-04-24"
+      gross: 406573
+      attendance: 12247
+      capacity_pct: 79.0
+      performances: 10
+    - week: "1983-05-01"
+      gross: 69622
+      attendance: 4290
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 35532
+      attendance: 2446
+      capacity_pct: 30.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -375,11 +400,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -392,6 +415,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Teaneck Tanzi: The Venus Flytrap
@@ -541,7 +567,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1983-04-10 |
+| Last report | 1983-05-08 |
+| Total gross | $526,471 |
+| Paid attendance | 20,220 |
+| Reported performances | 26 |
+| Average ticket | $26.04 |
+| Average capacity | 37.0% |
+| Best week | 1983-04-24 · $406,573 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -558,15 +596,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/teaneck-tanzi-the-venus-flytrap-4218): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

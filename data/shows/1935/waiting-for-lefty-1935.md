@@ -184,6 +184,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tillie"
+      performer: "Margaret Barker"
+      person_id: "72287"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernst Taussig"
+      performer: "Alexander Kirkland"
+      person_id: "2649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeltner"
+      performer: "David Kortchmar"
+      person_id: "21927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martin (an Orderly)"
+      performer: "Bob Lewis"
+      person_id: "ibdbp-boblewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stieglitz"
+      performer: "Lee Martin"
+      person_id: "65664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Prisoner"
+      performer: "Paul Morrison"
+      person_id: "87854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zelda"
+      performer: "Eunice Stoddard"
+      person_id: "32557"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -208,6 +257,10 @@ people:
       role: "Director"
       name: "Sanford Meisner"
       person_id: "98576"
+    - department: "direction"
+      role: "Director"
+      name: "Cheryl Crawford"
+      person_id: "17495"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Chertoff"
@@ -223,7 +276,16 @@ people:
     - role: "Producer"
       name: "The Group Theatre Company"
       person_id: "pbp-thegrouptheatrecompany"
-  crew: []
+    - role: "Producer"
+      name: "The Group Theatre, Inc."
+      person_id: "ibdbp-thegrouptheatreinc"
+  crew:
+    - role: "Stage Manager"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - role: "Press Representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -266,7 +328,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -324,21 +385,28 @@ No pre-Broadway engagement recorded.
 | Dr. Barnes | Roman Bohnen |
 | Dr. Benjamin | Clifford Odets |
 | Edna | Ruth Nelson |
+| Ernst Taussig | Alexander Kirkland |
 | Fatt | Russell Collins |
 | Fatt; Fayette; Reilly | Russell Collins |
 | Florrie | Paula Miller |
 | Henchman | Abner Biberman |
 | Irv | Walter Coy |
 | Joe | Lewis Leverett |
+| Martin (an Orderly) | Bob Lewis |
 | Miller | Gerrit Kraber |
+| Other Prisoner | Paul Morrison |
 | Secretary | Dorothy Patten |
 | Sid | Herbert Ratner |
+| Stieglitz | Lee Martin |
+| Tillie | Margaret Barker |
 | Voice | Wendell K Phillips |
 | Voice | Dane Clark |
 | Voice | Harry Stone |
 | Voice | Lee J Cobb |
 | Voice | Bernard Zanville |
 | Voice | Samuel Roland |
+| Zelda | Eunice Stoddard |
+| Zeltner | David Kortchmar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -362,7 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Clifford Odets, Sanford Meisner |
+| Director | Cheryl Crawford, Clifford Odets, Sanford Meisner |
 | director | Clifford Odets |
 
 ## Design
@@ -376,12 +444,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Group Theatre Company |
+| Producer | The Group Theatre Company, The Group Theatre, Inc. |
 | producer | Theatre |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Helen Deutsch |
+| Stage Manager | Paul Morrison |
 
 ## Orchestra
 
@@ -418,7 +489,6 @@ A man named Agate talks to the taxi drivers, insulting their weakness and insult
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -431,3 +501,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Lefty](https://en.wikipedia.org/wiki/Waiting_for_Lefty) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-lefty-longacre-theatre-vault-0000006988): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waiting-for-lefty-528848): opening-night credits, orchestra and understudies.

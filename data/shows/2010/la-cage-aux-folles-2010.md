@@ -905,15 +905,15 @@ people:
       character: "Tabarro; Georges; M. Dindon; M. Renaud"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2010-04-11"
   last_week: "2011-05-01"
-  weeks: 55
-  total_gross: 28455661
-  total_attendance: 340983
-  total_performances: 425
-  average_ticket: 83.45
-  average_capacity_pct: 73.3
+  weeks: 56
+  total_gross: 29057813
+  total_attendance: 347661
+  total_performances: 433
+  average_ticket: 83.58
+  average_capacity_pct: 73.4
   best_week: "2010-06-27"
   best_week_gross: 747616
   coverage_end: "2026-11-22"
@@ -1012,6 +1012,11 @@ box_office:
       gross: 632042
       attendance: 6969
       capacity_pct: 82.41
+      performances: 8
+    - week: "2010-08-22"
+      gross: 602152
+      attendance: 6678
+      capacity_pct: 79.0
       performances: 8
     - week: "2010-08-29"
       gross: 581350
@@ -1573,7 +1578,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1844,14 +1849,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 55 |
+| Reported weeks | 56 |
 | First report | 2010-04-11 |
 | Last report | 2011-05-01 |
-| Total gross | $28,455,661 |
-| Paid attendance | 340,983 |
-| Reported performances | 425 |
-| Average ticket | $83.45 |
-| Average capacity | 73.3% |
+| Total gross | $29,057,813 |
+| Paid attendance | 347,661 |
+| Reported performances | 433 |
+| Average ticket | $83.58 |
+| Average capacity | 73.4% |
 | Best week | 2010-06-27 · $747,616 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1913,6 +1918,6 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/la-cage-aux-folles-484929): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

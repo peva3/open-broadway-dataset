@@ -466,19 +466,89 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-09-07"
+  weeks: 14
+  total_gross: 483087
+  total_attendance: 52243
+  total_performances: 85
+  average_ticket: 9.25
+  average_capacity_pct: 72.4
+  best_week: "1980-07-13"
+  best_week_gross: 47487
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 3616
+      attendance: 573
+      capacity_pct: 83.0
+      performances: 0
+    - week: "1980-06-15"
+      gross: 37637
+      attendance: 4342
+      capacity_pct: 78.0
+      performances: 0
+    - week: "1980-06-22"
+      gross: 42236
+      attendance: 4398
+      capacity_pct: 79.0
+      performances: 0
+    - week: "1980-06-29"
+      gross: 45062
+      attendance: 4987
+      capacity_pct: 90.0
+      performances: 5
+    - week: "1980-07-06"
+      gross: 39814
+      attendance: 3612
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 47487
+      attendance: 4545
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 42044
+      attendance: 4035
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 43431
+      attendance: 4272
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 38321
+      attendance: 3626
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 26201
+      attendance: 2674
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 21304
+      attendance: 2723
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 33879
+      attendance: 4710
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 32358
+      attendance: 4509
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 29697
+      attendance: 3237
+      capacity_pct: 58.0
+      performances: 8
 wikipedia:
   title: "The Man Who Came to Dinner"
   url: "https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner"
@@ -527,11 +597,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -547,6 +615,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -713,7 +784,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1980-06-08 |
+| Last report | 1980-09-07 |
+| Total gross | $483,087 |
+| Paid attendance | 52,243 |
+| Reported performances | 85 |
+| Average ticket | $9.25 |
+| Average capacity | 72.4% |
+| Best week | 1980-07-13 · $47,487 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -742,11 +825,8 @@ Whiteside now stands, telling Maggie she is free to marry Bert and prepares to r
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -754,4 +834,5 @@ Flags: `no-box-office`
 - `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-man-who-came-to-dinner-circle-in-the-square-theatre-vault-0000003277): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-man-who-came-to-dinner-3962): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

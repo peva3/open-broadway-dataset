@@ -314,19 +314,159 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-11-07"
+  last_week: "1983-05-15"
+  weeks: 28
+  total_gross: 5164855
+  total_attendance: 239643
+  total_performances: 334
+  average_ticket: 21.55
+  average_capacity_pct: 56.7
+  best_week: "1983-05-08"
+  best_week_gross: 581065
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-11-07"
+      gross: 91160
+      attendance: 7138
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1982-11-14"
+      gross: 120508
+      attendance: 7168
+      capacity_pct: 82.0
+      performances: 5
+    - week: "1982-11-21"
+      gross: 108065
+      attendance: 6071
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1982-11-28"
+      gross: 133635
+      attendance: 5467
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-12-05"
+      gross: 119621
+      attendance: 5733
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1982-12-12"
+      gross: 107152
+      attendance: 5207
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1982-12-19"
+      gross: 75216
+      attendance: 4666
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1982-12-26"
+      gross: 65538
+      attendance: 3386
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1983-01-02"
+      gross: 141783
+      attendance: 6047
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-01-09"
+      gross: 79678
+      attendance: 3813
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-01-16"
+      gross: 82009
+      attendance: 4545
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 148182
+      attendance: 7646
+      capacity_pct: 44.0
+      performances: 16
+    - week: "1983-01-30"
+      gross: 219812
+      attendance: 9261
+      capacity_pct: 54.0
+      performances: 16
+    - week: "1983-02-06"
+      gross: 49007
+      attendance: 2751
+      capacity_pct: 28.0
+      performances: 8
+    - week: "1983-02-13"
+      gross: 74418
+      attendance: 5415
+      capacity_pct: 41.0
+      performances: 17
+    - week: "1983-02-20"
+      gross: 111993
+      attendance: 7141
+      capacity_pct: 50.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 59402
+      attendance: 4079
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1983-03-06"
+      gross: 375476
+      attendance: 13568
+      capacity_pct: 62.0
+      performances: 16
+    - week: "1983-03-13"
+      gross: 188710
+      attendance: 9871
+      capacity_pct: 55.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 502303
+      attendance: 15859
+      capacity_pct: 77.0
+      performances: 16
+    - week: "1983-03-27"
+      gross: 465212
+      attendance: 16188
+      capacity_pct: 81.0
+      performances: 16
+    - week: "1983-04-03"
+      gross: 342819
+      attendance: 14213
+      capacity_pct: 62.0
+      performances: 16
+    - week: "1983-04-10"
+      gross: 103123
+      attendance: 6470
+      capacity_pct: 37.0
+      performances: 16
+    - week: "1983-04-17"
+      gross: 125479
+      attendance: 6651
+      capacity_pct: 39.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 138756
+      attendance: 8159
+      capacity_pct: 54.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 349558
+      attendance: 13399
+      capacity_pct: 72.0
+      performances: 16
+    - week: "1983-05-08"
+      gross: 581065
+      attendance: 29726
+      capacity_pct: 53.0
+      performances: 16
+    - week: "1983-05-15"
+      gross: 205175
+      attendance: 10005
+      capacity_pct: 57.0
+      performances: 16
 wikipedia:
   title: null
   url: null
@@ -451,10 +591,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -466,6 +604,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -621,7 +762,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 28 |
+| First report | 1982-11-07 |
+| Last report | 1983-05-15 |
+| Total gross | $5,164,855 |
+| Paid attendance | 239,643 |
+| Reported performances | 334 |
+| Average ticket | $21.55 |
+| Average capacity | 56.7% |
+| Best week | 1983-05-08 · $581,065 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -649,16 +802,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/foxfire-4192): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

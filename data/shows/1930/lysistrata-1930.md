@@ -619,6 +619,10 @@ people:
       role: "composer/lyricist"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Composer"
+      name: "Leo Ornstein"
+      person_id: "pbp-leoornstein"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -655,6 +659,10 @@ people:
       role: "Choreographer"
       name: "Charles Weidman"
       person_id: "17134"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
     - department: "design"
       role: "Scenic Design"
       name: "Norman Bel Geddes"
@@ -682,6 +690,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Charles Peyton Glockner"
       person_id: "16836"
+    - role: "Stage Manager"
+      name: "William P Adams"
+      person_id: "111276"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -876,6 +887,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leo Ornstein |
 | composer/lyricist | Peter Link |
 
 ## Direction and Choreography
@@ -883,6 +895,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Charles Weidman, Doris Humphrey |
+| Director | Norman Bel Geddes |
 | Staging | Norman Bel Geddes |
 | choreographer | Charles Weidman |
 | director (staging) | Norman Bel Geddes |
@@ -905,7 +918,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Charles Peyton Glockner, Ray Clifford |
-| Stage Manager | William Adams |
+| Stage Manager | William Adams, William P Adams |
 | assistant stage manager | Charles Peyton Glockner |
 | stage manager | William P Adams |
 
@@ -966,3 +979,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lysistrata](https://en.wikipedia.org/wiki/Lysistrata) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lysistrata-11125): opening-night credits, orchestra and understudies.

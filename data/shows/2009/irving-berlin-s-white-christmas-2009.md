@@ -1082,19 +1082,59 @@ people:
       character: "Ensemble; Quintet Member; Tessie; Betty Haynes"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2009-11-15"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "2008-11-16"
   last_week: "2010-01-03"
-  weeks: 8
-  total_gross: 6872694
-  total_attendance: 70716
-  total_performances: 51
-  average_ticket: 97.19
-  average_capacity_pct: 68.2
-  best_week: "2009-12-13"
-  best_week_gross: 1268196
+  weeks: 16
+  total_gross: 16226929
+  total_attendance: 163354
+  total_performances: 104
+  average_ticket: 99.34
+  average_capacity_pct: 78.0
+  best_week: "2008-12-21"
+  best_week_gross: 1588859
   coverage_end: "2026-11-22"
   weekly:
+    - week: "2008-11-16"
+      gross: 565269
+      attendance: 6862
+      capacity_pct: 86.0
+      performances: 0
+    - week: "2008-11-23"
+      gross: 773037
+      attendance: 11274
+      capacity_pct: 87.0
+      performances: 1
+    - week: "2008-11-30"
+      gross: 1260809
+      attendance: 11462
+      capacity_pct: 79.0
+      performances: 9
+    - week: "2008-12-07"
+      gross: 1397885
+      attendance: 13550
+      capacity_pct: 93.0
+      performances: 9
+    - week: "2008-12-14"
+      gross: 1489184
+      attendance: 14229
+      capacity_pct: 98.0
+      performances: 9
+    - week: "2008-12-21"
+      gross: 1588859
+      attendance: 14248
+      capacity_pct: 98.0
+      performances: 9
+    - week: "2008-12-28"
+      gross: 1409256
+      attendance: 12172
+      capacity_pct: 84.0
+      performances: 9
+    - week: "2009-01-04"
+      gross: 869936
+      attendance: 8841
+      capacity_pct: 78.0
+      performances: 7
     - week: "2009-11-15"
       gross: 334409
       attendance: 4779
@@ -1286,7 +1326,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1554,15 +1594,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 8 |
-| First report | 2009-11-15 |
+| Reported weeks | 16 |
+| First report | 2008-11-16 |
 | Last report | 2010-01-03 |
-| Total gross | $6,872,694 |
-| Paid attendance | 70,716 |
-| Reported performances | 51 |
-| Average ticket | $97.19 |
-| Average capacity | 68.2% |
-| Best week | 2009-12-13 · $1,268,196 |
+| Total gross | $16,226,929 |
+| Paid attendance | 163,354 |
+| Reported performances | 104 |
+| Average ticket | $99.34 |
+| Average capacity | 78.0% |
+| Best week | 2008-12-21 · $1,588,859 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1606,6 +1646,6 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irving-berlins-white-christmas-480731): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

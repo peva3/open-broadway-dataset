@@ -326,8 +326,20 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Herbert"
+      person_id: "107173"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rida Johnson Young"
+      person_id: "93393"
     - department: "writing"
       role: "Libretto"
+      name: "Rida Johnson Young"
+      person_id: "93393"
+    - department: "writing"
+      role: "Libretto by"
       name: "Rida Johnson Young"
       person_id: "93393"
     - department: "direction"
@@ -496,6 +508,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Herbert |
+| Lyricist | Rida Johnson Young |
 | Musical Director | Louis Kroll |
 | composer | Victor Herbert |
 | lyricist | Rida Johnson Young |
@@ -572,3 +586,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/naughty-marietta-erlangers-theatre-vault-0000004261): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/naughty-marietta-11443): opening-night credits, orchestra and understudies.

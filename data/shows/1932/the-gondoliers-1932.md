@@ -136,10 +136,224 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Edith Artley"
+      person_id: "26996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Flora Bell"
+      person_id: "33854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Margaret Bickel"
+      person_id: "72298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Patricia Clark"
+      person_id: "86947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Georgina Dieter"
+      person_id: "39821"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Frank Dowling"
+      person_id: "35398"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Charles Froom"
+      person_id: "16317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Helen Hosp"
+      person_id: "45292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Edward J Lambert"
+      person_id: "28002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Martin Lilienfield"
+      person_id: "75304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Florence Little"
+      person_id: "34133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppe Palmieri"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Charles Maduro"
+      person_id: "16681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Mary Joe Matthews"
+      person_id: "75928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Frank Murray"
+      person_id: "35797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Felix Noonan"
+      person_id: "33630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Isabel Norwood"
+      person_id: "48928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Marie Pittman"
+      person_id: "73655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gianetta"
+      performer: "Dorothy Seegar"
+      person_id: "25387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulia"
+      performer: "Rosalind Shaw"
+      person_id: "95991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Rosalyn Shaw"
+      person_id: "96001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Edward Taylor"
+      person_id: "28335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Gertrude Waldon"
+      person_id: "40387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Gondoliers, Contadine, etc."
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -152,12 +366,20 @@ people:
       role: "Libretto"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
   producers:
@@ -264,12 +486,42 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | Bobby Fuller |
 | Casilda | Ruth Altman |
+| Chorus | Olga Schumacher |
+| Chorus of Gondoliers, Contadine, etc. | Charles Froom |
+| Chorus of Gondoliers, Contadine, etc. | Charles Maduro |
+| Chorus of Gondoliers, Contadine, etc. | Edith Artley |
+| Chorus of Gondoliers, Contadine, etc. | Edward J Lambert |
+| Chorus of Gondoliers, Contadine, etc. | Edward Taylor |
+| Chorus of Gondoliers, Contadine, etc. | Eleanor Gilmore |
+| Chorus of Gondoliers, Contadine, etc. | Felix Noonan |
+| Chorus of Gondoliers, Contadine, etc. | Flora Bell |
+| Chorus of Gondoliers, Contadine, etc. | Florence Little |
+| Chorus of Gondoliers, Contadine, etc. | Frances Baviello |
+| Chorus of Gondoliers, Contadine, etc. | Frank Dowling |
+| Chorus of Gondoliers, Contadine, etc. | Frank Murray |
+| Chorus of Gondoliers, Contadine, etc. | Allan Ware |
+| Chorus of Gondoliers, Contadine, etc. | Georgina Dieter |
+| Chorus of Gondoliers, Contadine, etc. | Gertrude Waldon |
+| Chorus of Gondoliers, Contadine, etc. | Harrison Fuller |
+| Chorus of Gondoliers, Contadine, etc. | Helen Hosp |
+| Chorus of Gondoliers, Contadine, etc. | Hobson Young |
+| Chorus of Gondoliers, Contadine, etc. | Isabel Norwood |
+| Chorus of Gondoliers, Contadine, etc. | Margaret Bickel |
+| Chorus of Gondoliers, Contadine, etc. | Marie Pittman |
+| Chorus of Gondoliers, Contadine, etc. | Martin Lilienfield |
+| Chorus of Gondoliers, Contadine, etc. | Mary Joe Matthews |
+| Chorus of Gondoliers, Contadine, etc. | Patricia Clark |
+| Chorus of Gondoliers, Contadine, etc. | Rosalyn Shaw |
+| Chorus of Gondoliers, Contadine, etc. | Bert Melrose |
 | Don Alhambra Del Bolero | William Danforth |
 | Fiametta | Frances Moore |
 | Francesco | Sano Marco |
 | Gianetta | Vivian Hart |
+| Gianetta | Dorothy Seegar |
 | Giulia | Rosa Rubenstein |
+| Giulia | Rosalind Shaw |
 | Giuseppe Palmieri | Allen Waterous |
+| Giuseppe Palmieri | Joseph Macaulay |
 | Inez | Belle Flower |
 | Luiz | Dudsworth Fraser |
 | Marco Palmieri | Howard Marsh |
@@ -294,12 +546,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -365,3 +620,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gondoliers](https://en.wikipedia.org/wiki/The_Gondoliers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gondoliers-11378): opening-night credits, orchestra and understudies.

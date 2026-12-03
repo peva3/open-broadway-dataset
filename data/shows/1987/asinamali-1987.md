@@ -194,15 +194,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1987-04-19"
-  last_week: "1987-05-10"
-  weeks: 4
-  total_gross: 105708
-  total_attendance: 7406
-  total_performances: 20
-  average_ticket: 14.27
-  average_capacity_pct: 48.0
+  last_week: "1987-05-17"
+  weeks: 5
+  total_gross: 132801
+  total_attendance: 9007
+  total_performances: 28
+  average_ticket: 14.74
+  average_capacity_pct: 46.4
   best_week: "1987-05-03"
   best_week_gross: 34490
   coverage_end: "2026-11-22"
@@ -226,6 +226,11 @@ box_office:
       gross: 26660
       attendance: 1667
       capacity_pct: 41.76
+      performances: 8
+    - week: "1987-05-17"
+      gross: 27093
+      attendance: 1601
+      capacity_pct: 40.0
       performances: 8
 wikipedia:
   title: null
@@ -275,7 +280,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -398,14 +403,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 4 |
+| Reported weeks | 5 |
 | First report | 1987-04-19 |
-| Last report | 1987-05-10 |
-| Total gross | $105,708 |
-| Paid attendance | 7,406 |
-| Reported performances | 20 |
-| Average ticket | $14.27 |
-| Average capacity | 48.0% |
+| Last report | 1987-05-17 |
+| Total gross | $132,801 |
+| Paid attendance | 9,007 |
+| Reported performances | 28 |
+| Average ticket | $14.74 |
+| Average capacity | 46.4% |
 | Best week | 1987-05-03 · $34,490 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -442,5 +447,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/asinamali-4467): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

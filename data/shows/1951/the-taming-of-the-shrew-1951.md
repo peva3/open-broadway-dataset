@@ -295,12 +295,20 @@ people:
       role: "Staging"
       name: "Margaret Webster"
       person_id: "72713"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers: []
@@ -468,6 +476,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -476,6 +485,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -550,4 +560,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Taming of the Shrew](https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-taming-of-the-shrew-city-center-vault-0000013132): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-taming-of-the-shrew-476964): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

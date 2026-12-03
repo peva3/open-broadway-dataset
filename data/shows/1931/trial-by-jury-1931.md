@@ -485,6 +485,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cousin Hebe"
+      performer: "Ethel Clark"
+      person_id: "31967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carroll Godwin"
+      person_id: "15166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harold Raymond"
+      person_id: "43407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Midshipmate"
+      performer: "Joseph Ruggiero"
+      person_id: "59980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman)"
+      performer: "Fay Templeton"
+      person_id: "33532"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -497,6 +532,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -509,12 +548,20 @@ people:
       role: "Libretto"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
@@ -525,6 +572,10 @@ people:
       role: "Costume Design"
       name: "Eaves Costume Company"
       person_id: "26502"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eaves"
+      person_id: "ibdbp-eaves"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -619,6 +670,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chorus | Adele Story |
+| Chorus | Carroll Godwin |
 | Chorus | Felix Noonan |
 | Chorus | Frances Baviello |
 | Chorus | Frances Moore |
@@ -627,6 +679,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Frank Murray |
 | Chorus | Allan Ware |
 | Chorus | Gertrude Waldon |
+| Chorus | Harold Raymond |
 | Chorus | Harriet Gottlieb |
 | Chorus | Harrison Fuller |
 | Chorus | Hobson Young |
@@ -678,7 +731,10 @@ No pre-Broadway engagement recorded.
 | Chorus of Jurymen, Bridesmaid and Public | Bernard J. Lane |
 | Counsel | Joseph Macaulay |
 | Counsel | Joseph Macauley |
+| Cousin Hebe | Ethel Clark |
 | Foreman of the Jury | Frederick Persson |
+| Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman) | Fay Templeton |
+| Midshipmate | Joseph Ruggiero |
 | Plaintiff | Theo Pennington |
 | The Defendant | Howard Marsh |
 | The Learned Judge | Frank Moulan |
@@ -702,6 +758,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
@@ -709,6 +766,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director | Milton Aborn |
 
@@ -717,6 +775,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eaves Costume Company |
+| Costume Designer | Eaves |
 | settings | John C Baatz |
 
 ## Producing and Management
@@ -774,3 +833,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/trial-by-jury-11393): opening-night credits, orchestra and understudies.

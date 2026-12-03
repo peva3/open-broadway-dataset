@@ -460,23 +460,73 @@ people:
       character: "Ensemble"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1987-06-28"
-  last_week: "1987-06-28"
-  weeks: 1
-  total_gross: 100030
-  total_attendance: 5405
-  total_performances: 8
-  average_ticket: 18.51
-  average_capacity_pct: 62.2
-  best_week: "1987-06-28"
-  best_week_gross: 100030
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1987-05-17"
+  last_week: "1987-07-26"
+  weeks: 11
+  total_gross: 980176
+  total_attendance: 59348
+  total_performances: 65
+  average_ticket: 16.52
+  average_capacity_pct: 61.9
+  best_week: "1987-06-14"
+  best_week_gross: 123624
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1987-05-17"
+      gross: 84918
+      attendance: 6317
+      capacity_pct: 73.0
+      performances: 0
+    - week: "1987-05-24"
+      gross: 105701
+      attendance: 7154
+      capacity_pct: 82.0
+      performances: 0
+    - week: "1987-05-31"
+      gross: 98046
+      attendance: 6731
+      capacity_pct: 77.0
+      performances: 1
+    - week: "1987-06-07"
+      gross: 111562
+      attendance: 7523
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1987-06-14"
+      gross: 123624
+      attendance: 7503
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1987-06-21"
+      gross: 118767
+      attendance: 6439
+      capacity_pct: 74.0
+      performances: 8
     - week: "1987-06-28"
       gross: 100030
       attendance: 5405
       capacity_pct: 62.16
+      performances: 8
+    - week: "1987-07-05"
+      gross: 44383
+      attendance: 2215
+      capacity_pct: 25.0
+      performances: 8
+    - week: "1987-07-12"
+      gross: 52943
+      attendance: 2731
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1987-07-19"
+      gross: 59526
+      attendance: 3035
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1987-07-26"
+      gross: 80676
+      attendance: 4295
+      capacity_pct: 49.0
       performances: 8
 wikipedia:
   title: "The Comedy of Errors"
@@ -517,7 +567,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -688,15 +738,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1 |
-| First report | 1987-06-28 |
-| Last report | 1987-06-28 |
-| Total gross | $100,030 |
-| Paid attendance | 5,405 |
-| Reported performances | 8 |
-| Average ticket | $18.51 |
-| Average capacity | 62.2% |
-| Best week | 1987-06-28 · $100,030 |
+| Reported weeks | 11 |
+| First report | 1987-05-17 |
+| Last report | 1987-07-26 |
+| Total gross | $980,176 |
+| Paid attendance | 59,348 |
+| Reported performances | 65 |
+| Average ticket | $16.52 |
+| Average capacity | 61.9% |
+| Best week | 1987-06-14 · $123,624 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -737,4 +787,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Comedy of Errors](https://en.wikipedia.org/wiki/The_Comedy_of_Errors) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-comedy-of-errors-4471): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

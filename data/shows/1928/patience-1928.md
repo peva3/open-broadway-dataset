@@ -304,10 +304,326 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Pirkko Ahlquist"
+      person_id: "90236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Dorothy Allen"
+      person_id: "24834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Aida Conkey"
+      person_id: "1416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elizabeth Crandall"
+      person_id: "29530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Vincent Curran"
+      person_id: "107406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Nina Dean"
+      person_id: "84912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edward DeLong"
+      person_id: "27811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Pieter Dominick"
+      person_id: "90201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Saphir"
+      performer: "Elinor Edeson"
+      person_id: "29340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elsie Eyre"
+      person_id: "30333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mildred Gethins"
+      person_id: "79761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sigmund Glukoff"
+      person_id: "100214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bunthorne's Solicitor"
+      performer: "Hartley Gregson"
+      person_id: "44537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edna May Hamilton"
+      person_id: "27498"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. The Duke of Dunstable"
+      performer: "Harold Hansen"
+      person_id: "43301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patience (a dairy maid)"
+      performer: "Vivian Hart"
+      person_id: "108158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jack James"
+      person_id: "pbp-jackjames"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Cyril Joyce"
+      person_id: "20265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Keeta King"
+      person_id: "62945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Angela"
+      performer: "Beatrice Kneale"
+      person_id: "8818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Theodore Kushell"
+      person_id: "104159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Calverley"
+      performer: "William Langan"
+      person_id: "111035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mary Lange"
+      person_id: "75971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Clair Lipton"
+      person_id: "18315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archibald Grosvenor"
+      performer: "Joseph Macaulay"
+      person_id: "59801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "George Macready"
+      person_id: "39077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Murgatroyd"
+      performer: "Dudley Marwick"
+      person_id: "25885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marjorie Melling"
+      person_id: "74453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Jane"
+      performer: "Bernice Mershon"
+      person_id: "9757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Norman Murray"
+      person_id: "85460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Myshkin"
+      person_id: "85779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lester Niles"
+      person_id: "66854"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Mathilde Pasher"
+      person_id: "76531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Wynne Ralph"
+      person_id: "112174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lynn Root"
+      person_id: "70469"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "David Sager"
+      person_id: "22245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Ella"
+      performer: "Margaret Schilling"
+      person_id: "72645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elliott Smith"
+      person_id: "30088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sidney Smith"
+      person_id: "100175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Virginia Stevens"
+      person_id: "108036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Carl Theman"
+      person_id: "14399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Albert Valnor"
+      person_id: "2266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Daniel Wakeley"
+      person_id: "21088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reginald Bunthorne"
+      performer: "James Watts"
+      person_id: "52281"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
+      name: "Perke Hamberg"
+      person_id: "88910"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -320,6 +636,26 @@ people:
       role: "Libretto"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Milton"
+      person_id: "94552"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Antoni Nelle"
+      person_id: "6337"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -327,6 +663,9 @@ people:
     - role: "Producer"
       name: "The Play-Arts Guild, Inc."
       person_id: "pbp-theplayartsguildinc"
+    - role: "Producer"
+      name: "Perke Hamberg Productions, Inc."
+      person_id: "pbp-perkehambergproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -415,6 +754,41 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | An Ecstatic Dancing Maiden | Estelle Dennis |
 | Archibald Grosvenor | Edmund Leonard |
+| Archibald Grosvenor | Joseph Macaulay |
+| Chorus | Sidney Smith |
+| Chorus | Sigmund Glukoff |
+| Chorus | Theodore Kushell |
+| Chorus | Vincent Curran |
+| Chorus | Virginia Stevens |
+| Chorus | Wynne Ralph |
+| Chorus | Aida Conkey |
+| Chorus | Carl Theman |
+| Chorus | Clair Lipton |
+| Chorus | Cyril Joyce |
+| Chorus | Daniel Wakeley |
+| Chorus | David Sager |
+| Chorus | Albert Valnor |
+| Chorus | Dorothy Allen |
+| Chorus | Edna May Hamilton |
+| Chorus | Edward DeLong |
+| Chorus | Elizabeth Crandall |
+| Chorus | Elliott Smith |
+| Chorus | Elsie Eyre |
+| Chorus | George Macready |
+| Chorus | Keeta King |
+| Chorus | Lester Niles |
+| Chorus | Lynn Root |
+| Chorus | Marjorie Melling |
+| Chorus | Mary Lange |
+| Chorus | Mathilde Pasher |
+| Chorus | Mildred Gethins |
+| Chorus | Nina Dean |
+| Chorus | Norman Murray |
+| Chorus | Olga Myshkin |
+| Chorus | Pieter Dominick |
+| Chorus | Pirkko Ahlquist |
+| Chorus | Jack James |
+| Colonel Calverley | William Langan |
 | Colonel Calverley | Burt B Royce |
 | Dragoon Guard | Stanley Mitten |
 | Dragoon Guard | William Randolph |
@@ -429,14 +803,22 @@ No pre-Broadway engagement recorded.
 | Dragoon Guard | Norton Smith |
 | Dragoon Guard | Ralph Hoyt |
 | Lady Angela | Nancy Arnold |
+| Lady Angela | Beatrice Kneale |
 | Lady Celia | Margaret Gilner |
 | Lady Ella | Eunice Schramm |
+| Lady Ella | Margaret Schilling |
 | Lady Jane | Gertrude M Gossman |
+| Lady Jane | Bernice Mershon |
 | Lady Saphir | Wilma Lanyon |
+| Lady Saphir | Elinor Edeson |
 | Lieut. The Duke of Dunstable | William Lester |
+| Lieut. The Duke of Dunstable | Harold Hansen |
 | Major Murgatroyd | Carroll Robinson |
+| Major Murgatroyd | Dudley Marwick |
 | Mr. Bunthorne's Solicitor | Earl Jordan |
+| Mr. Bunthorne's Solicitor | Hartley Gregson |
 | Patience | Mary Bokee |
+| Patience (a dairy maid) | Vivian Hart |
 | Rapturous Maiden | Betty Harriss |
 | Rapturous Maiden | Betty Woodall |
 | Rapturous Maiden | Carolyn Parker |
@@ -449,6 +831,7 @@ No pre-Broadway engagement recorded.
 | Rapturous Maiden | Marjorie Springer |
 | Rapturous Maiden | Beatrice Wilson |
 | Reginald Bunthorne | Donald Kirkley |
+| Reginald Bunthorne | James Watts |
 | Soloist | Emma Baum |
 | Soloist; Dragoon | John Head |
 | Soloist; Rapturous Maiden | Emma Baum |
@@ -469,21 +852,30 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | Perke Hamberg |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Antoni Nelle |
+| Director | Robert Milton |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | The Play-Arts Guild, Inc. |
+| Producer | Perke Hamberg Productions, Inc., The Play-Arts Guild, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -533,3 +925,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/patience-10327): opening-night credits, orchestra and understudies.

@@ -1593,15 +1593,15 @@ people:
       character: "Vince Fontaine"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1994-04-24"
   last_week: "1998-01-25"
-  weeks: 183
-  total_gross: 68826120
-  total_attendance: 1385124
-  total_performances: 1441
-  average_ticket: 49.69
-  average_capacity_pct: 86.4
+  weeks: 191
+  total_gross: 72344100
+  total_attendance: 1450252
+  total_performances: 1505
+  average_ticket: 49.88
+  average_capacity_pct: 86.6
   best_week: "1995-12-31"
   best_week_gross: 596650
   coverage_end: "2026-11-22"
@@ -1631,6 +1631,11 @@ box_office:
       attendance: 7916
       capacity_pct: 90.78
       performances: 8
+    - week: "1994-05-29"
+      gross: 423063
+      attendance: 8077
+      capacity_pct: 93.0
+      performances: 8
     - week: "1994-06-05"
       gross: 408887
       attendance: 7793
@@ -1646,10 +1651,20 @@ box_office:
       attendance: 8904
       capacity_pct: 102.11
       performances: 8
+    - week: "1994-06-26"
+      gross: 476117
+      attendance: 9008
+      capacity_pct: 103.0
+      performances: 8
     - week: "1994-07-03"
       gross: 482148
       attendance: 7859
       capacity_pct: 89.47
+      performances: 8
+    - week: "1994-07-10"
+      gross: 484068
+      attendance: 8964
+      capacity_pct: 102.0
       performances: 8
     - week: "1994-07-17"
       gross: 489095
@@ -1660,6 +1675,11 @@ box_office:
       gross: 479108
       attendance: 9008
       capacity_pct: 102.55
+      performances: 8
+    - week: "1994-07-31"
+      gross: 488384
+      attendance: 9006
+      capacity_pct: 103.0
       performances: 8
     - week: "1994-08-07"
       gross: 500628
@@ -1686,10 +1706,20 @@ box_office:
       attendance: 8166
       capacity_pct: 92.96
       performances: 8
+    - week: "1994-09-11"
+      gross: 378171
+      attendance: 7010
+      capacity_pct: 80.0
+      performances: 8
     - week: "1994-09-18"
       gross: 357443
       attendance: 6533
       capacity_pct: 74.37
+      performances: 8
+    - week: "1994-09-25"
+      gross: 400823
+      attendance: 7331
+      capacity_pct: 83.0
       performances: 8
     - week: "1994-10-02"
       gross: 405738
@@ -1705,6 +1735,11 @@ box_office:
       gross: 388363
       attendance: 7222
       capacity_pct: 82.22
+      performances: 8
+    - week: "1994-10-23"
+      gross: 384343
+      attendance: 6882
+      capacity_pct: 78.0
       performances: 8
     - week: "1994-10-30"
       gross: 360062
@@ -1760,6 +1795,11 @@ box_office:
       gross: 504195
       attendance: 8907
       capacity_pct: 101.4
+      performances: 8
+    - week: "1995-01-15"
+      gross: 483011
+      attendance: 8850
+      capacity_pct: 101.0
       performances: 8
     - week: "1995-01-22"
       gross: 481701
@@ -2632,7 +2672,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -3014,14 +3054,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 183 |
+| Reported weeks | 191 |
 | First report | 1994-04-24 |
 | Last report | 1998-01-25 |
-| Total gross | $68,826,120 |
-| Paid attendance | 1,385,124 |
-| Reported performances | 1,441 |
-| Average ticket | $49.69 |
-| Average capacity | 86.4% |
+| Total gross | $72,344,100 |
+| Paid attendance | 1,450,252 |
+| Reported performances | 1,505 |
+| Average ticket | $49.88 |
+| Average capacity | 86.6% |
 | Best week | 1995-12-31 · $596,650 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -3061,6 +3101,6 @@ Because of changes to the musical that have been made since the 1978 film adapta
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grease-eugene-oneill-theatre-vault-0000004699): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/grease-4610): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

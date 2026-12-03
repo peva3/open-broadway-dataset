@@ -274,19 +274,179 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1981-01-11"
+  weeks: 32
+  total_gross: 2390813
+  total_attendance: 173696
+  total_performances: 256
+  average_ticket: 13.76
+  average_capacity_pct: 62.0
+  best_week: "1980-06-29"
+  best_week_gross: 101790
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 94904
+      attendance: 6313
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 92469
+      attendance: 6531
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 98281
+      attendance: 7236
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 101790
+      attendance: 7520
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 81167
+      attendance: 6527
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 95737
+      attendance: 7436
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 83059
+      attendance: 6414
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 78853
+      attendance: 6161
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 94528
+      attendance: 6430
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 84240
+      attendance: 6615
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 75818
+      attendance: 5925
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 97164
+      attendance: 7682
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 87055
+      attendance: 6740
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 62710
+      attendance: 4379
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 65324
+      attendance: 4589
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 61890
+      attendance: 4394
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 80814
+      attendance: 5751
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 70344
+      attendance: 5051
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 73363
+      attendance: 4963
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 79047
+      attendance: 5260
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 83222
+      attendance: 5391
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 64650
+      attendance: 4362
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 61656
+      attendance: 3998
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 65619
+      attendance: 4569
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 53446
+      attendance: 3767
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 77118
+      attendance: 5177
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 71045
+      attendance: 4813
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 60497
+      attendance: 4445
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 38962
+      attendance: 3702
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 58286
+      attendance: 4525
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 62772
+      attendance: 4662
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 34983
+      attendance: 2368
+      capacity_pct: 27.0
+      performances: 8
 wikipedia:
   title: "I Ought to Be in Pictures"
   url: "https://en.wikipedia.org/wiki/I_Ought_to_Be_in_Pictures"
@@ -350,11 +510,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -371,6 +529,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -511,7 +672,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 32 |
+| First report | 1980-06-08 |
+| Last report | 1981-01-11 |
+| Total gross | $2,390,813 |
+| Paid attendance | 173,696 |
+| Reported performances | 256 |
+| Average ticket | $13.76 |
+| Average capacity | 62.0% |
+| Best week | 1980-06-29 · $101,790 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -536,17 +709,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Ought to Be in Pictures](https://en.wikipedia.org/wiki/I_Ought_to_Be_in_Pictures) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/i-ought-to-be-in-pictures-3696): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

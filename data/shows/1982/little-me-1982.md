@@ -695,19 +695,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-12-27"
+  last_week: "1982-02-21"
+  weeks: 9
+  total_gross: 610989
+  total_attendance: 29671
+  total_performances: 36
+  average_ticket: 20.59
+  average_capacity_pct: 42.1
+  best_week: "1982-01-03"
+  best_week_gross: 121720
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-12-27"
+      gross: 21654
+      attendance: 1000
+      capacity_pct: 46.0
+      performances: 0
+    - week: "1982-01-03"
+      gross: 121720
+      attendance: 5853
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1982-01-10"
+      gross: 49305
+      attendance: 3041
+      capacity_pct: 35.0
+      performances: 0
+    - week: "1982-01-17"
+      gross: 49305
+      attendance: 3041
+      capacity_pct: 35.0
+      performances: 0
+    - week: "1982-01-24"
+      gross: 47478
+      attendance: 2541
+      capacity_pct: 30.0
+      performances: 4
+    - week: "1982-01-31"
+      gross: 62506
+      attendance: 2616
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1982-02-07"
+      gross: 61466
+      attendance: 2649
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1982-02-14"
+      gross: 96647
+      attendance: 4222
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 100908
+      attendance: 4708
+      capacity_pct: 55.0
+      performances: 8
 wikipedia:
   title: "Little Me (musical)"
   url: "https://en.wikipedia.org/wiki/Little_Me_%28musical%29"
@@ -771,10 +816,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -790,6 +833,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1008,7 +1054,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1981-12-27 |
+| Last report | 1982-02-21 |
+| Total gross | $610,989 |
+| Paid attendance | 29,671 |
+| Reported performances | 36 |
+| Average ticket | $20.59 |
+| Average capacity | 42.1% |
+| Best week | 1982-01-03 · $121,720 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1041,15 +1099,13 @@ Five …
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/little-me-4156): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

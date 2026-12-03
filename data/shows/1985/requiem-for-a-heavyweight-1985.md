@@ -448,19 +448,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-03-03"
+  last_week: "1985-03-10"
+  weeks: 2
+  total_gross: 114973
+  total_attendance: 7355
+  total_performances: 3
+  average_ticket: 15.63
+  average_capacity_pct: 49.5
+  best_week: "1985-03-10"
+  best_week_gross: 83005
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-03-03"
+      gross: 31968
+      attendance: 2255
+      capacity_pct: 43.0
+      performances: 0
+    - week: "1985-03-10"
+      gross: 83005
+      attendance: 5100
+      capacity_pct: 56.0
+      performances: 3
 wikipedia:
   title: "Requiem for a Heavyweight"
   url: "https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight"
@@ -554,11 +564,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -574,6 +582,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -749,7 +760,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1985-03-03 |
+| Last report | 1985-03-10 |
+| Total gross | $114,973 |
+| Paid attendance | 7,355 |
+| Reported performances | 3 |
+| Average ticket | $15.63 |
+| Average capacity | 49.5% |
+| Best week | 1985-03-10 · $83,005 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -779,16 +802,14 @@ Army disapproves of Maish's plans and refuses to be a part of them. Just before 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Requiem for a Heavyweight](https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/requiem-for-a-heavyweight-4364): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

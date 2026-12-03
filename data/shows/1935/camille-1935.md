@@ -182,6 +182,10 @@ people:
       role: "Writer"
       name: "Alexandre Dumas"
       person_id: "pbp-alexandredumas"
+    - department: "writing"
+      role: "Writer"
+      name: "Alexandre Dumas, fils"
+      person_id: "ibdbp-alexandredumasfils"
     - department: "direction"
       role: "director (staging)"
       name: "Eva Le Gallienne"
@@ -190,12 +194,20 @@ people:
       role: "Staging"
       name: "Eva LeGallienne"
       person_id: "32624"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
     - department: "design"
       role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
@@ -331,6 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
@@ -339,6 +352,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
@@ -394,3 +408,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/camille-12038): opening-night credits, orchestra and understudies.

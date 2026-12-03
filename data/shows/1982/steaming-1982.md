@@ -286,19 +286,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-12-05"
+  last_week: "1983-02-13"
+  weeks: 11
+  total_gross: 707643
+  total_attendance: 43340
+  total_performances: 81
+  average_ticket: 16.33
+  average_capacity_pct: 41.0
+  best_week: "1983-01-30"
+  best_week_gross: 133089
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-12-05"
+      gross: 25266
+      attendance: 1387
+      capacity_pct: 42.0
+      performances: 0
+    - week: "1982-12-12"
+      gross: 62983
+      attendance: 3254
+      capacity_pct: 37.0
+      performances: 1
+    - week: "1982-12-19"
+      gross: 29640
+      attendance: 1645
+      capacity_pct: 19.0
+      performances: 8
+    - week: "1982-12-26"
+      gross: 31912
+      attendance: 1998
+      capacity_pct: 23.0
+      performances: 8
+    - week: "1983-01-02"
+      gross: 104929
+      attendance: 6014
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-01-09"
+      gross: 64034
+      attendance: 5472
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1983-01-16"
+      gross: 61234
+      attendance: 3711
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 107541
+      attendance: 7306
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-01-30"
+      gross: 133089
+      attendance: 7332
+      capacity_pct: 45.0
+      performances: 16
+    - week: "1983-02-06"
+      gross: 53904
+      attendance: 3243
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1983-02-13"
+      gross: 33111
+      attendance: 1978
+      capacity_pct: 21.0
+      performances: 8
 wikipedia:
   title: "Steaming (play)"
   url: "https://en.wikipedia.org/wiki/Steaming_%28play%29"
@@ -377,11 +432,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -398,6 +451,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -553,7 +609,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1982-12-05 |
+| Last report | 1983-02-13 |
+| Total gross | $707,643 |
+| Paid attendance | 43,340 |
+| Reported performances | 81 |
+| Average ticket | $16.33 |
+| Average capacity | 41.0% |
+| Best week | 1983-01-30 · $133,089 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -579,17 +647,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Steaming (play)](https://en.wikipedia.org/wiki/Steaming_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/steaming-4196): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

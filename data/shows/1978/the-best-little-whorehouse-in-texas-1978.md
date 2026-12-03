@@ -1028,19 +1028,494 @@ people:
       character: "Townsperson"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1982-03-28"
+  weeks: 95
+  total_gross: 13860515
+  total_attendance: 808596
+  total_performances: 760
+  average_ticket: 17.14
+  average_capacity_pct: 79.6
+  best_week: "1981-12-27"
+  best_week_gross: 182677
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 148491
+      attendance: 9678
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 155512
+      attendance: 9594
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 160683
+      attendance: 6960
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 165948
+      attendance: 9829
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 148184
+      attendance: 8739
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 161536
+      attendance: 9141
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 161734
+      attendance: 9136
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 151889
+      attendance: 8762
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 156827
+      attendance: 9010
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 161469
+      attendance: 9271
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 146415
+      attendance: 8240
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 178824
+      attendance: 9819
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 165382
+      attendance: 9269
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 133111
+      attendance: 7783
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 153205
+      attendance: 8745
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 159106
+      attendance: 9062
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 158707
+      attendance: 8996
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 153901
+      attendance: 8553
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 164723
+      attendance: 9058
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 171355
+      attendance: 9378
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 173301
+      attendance: 9549
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 159614
+      attendance: 8972
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 150138
+      attendance: 8262
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 163532
+      attendance: 8893
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 152785
+      attendance: 8462
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 164848
+      attendance: 9603
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 157301
+      attendance: 8618
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 145961
+      attendance: 7956
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 107093
+      attendance: 6581
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 149735
+      attendance: 8036
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 180112
+      attendance: 9465
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 124001
+      attendance: 6966
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 130079
+      attendance: 7341
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 125731
+      attendance: 7388
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 123054
+      attendance: 7421
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 115257
+      attendance: 6853
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 137270
+      attendance: 8295
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 165458
+      attendance: 9931
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 151387
+      attendance: 9735
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 126386
+      attendance: 7485
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1981-03-15"
+      gross: 142240
+      attendance: 8587
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-03-22"
+      gross: 152375
+      attendance: 9103
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-03-29"
+      gross: 161755
+      attendance: 9748
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1981-04-05"
+      gross: 144887
+      attendance: 8995
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-04-12"
+      gross: 153584
+      attendance: 9615
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 151697
+      attendance: 8937
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 171763
+      attendance: 9428
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 145634
+      attendance: 8424
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 153528
+      attendance: 8766
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 160145
+      attendance: 8990
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 167361
+      attendance: 9925
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 146905
+      attendance: 9157
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 144684
+      attendance: 8479
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 149918
+      attendance: 8884
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 149123
+      attendance: 8600
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 163450
+      attendance: 9570
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1981-07-05"
+      gross: 118977
+      attendance: 7714
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1981-07-12"
+      gross: 124626
+      attendance: 7844
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1981-07-19"
+      gross: 138373
+      attendance: 8753
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-07-26"
+      gross: 148383
+      attendance: 9457
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-08-02"
+      gross: 138234
+      attendance: 8515
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-08-09"
+      gross: 142142
+      attendance: 9082
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-08-16"
+      gross: 150512
+      attendance: 9848
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1981-08-23"
+      gross: 152994
+      attendance: 10021
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-08-30"
+      gross: 140986
+      attendance: 9294
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1981-09-06"
+      gross: 125950
+      attendance: 8301
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1981-09-13"
+      gross: 128401
+      attendance: 7904
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1981-09-20"
+      gross: 148720
+      attendance: 8948
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-09-27"
+      gross: 143366
+      attendance: 8399
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1981-10-04"
+      gross: 142853
+      attendance: 8406
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-10-11"
+      gross: 140442
+      attendance: 7970
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1981-10-18"
+      gross: 169091
+      attendance: 9658
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1981-10-25"
+      gross: 152710
+      attendance: 8260
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1981-11-01"
+      gross: 146303
+      attendance: 8419
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-11-08"
+      gross: 149864
+      attendance: 8377
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1981-11-15"
+      gross: 168517
+      attendance: 9233
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 147207
+      attendance: 8551
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 164044
+      attendance: 8872
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 138542
+      attendance: 7956
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 138847
+      attendance: 8016
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1981-12-20"
+      gross: 100177
+      attendance: 6217
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 182677
+      attendance: 9768
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1982-01-03"
+      gross: 182677
+      attendance: 9768
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1982-01-10"
+      gross: 132106
+      attendance: 7832
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1982-01-17"
+      gross: 113359
+      attendance: 7298
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1982-01-24"
+      gross: 101442
+      attendance: 6212
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1982-01-31"
+      gross: 109213
+      attendance: 6744
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1982-02-07"
+      gross: 90492
+      attendance: 5569
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1982-02-14"
+      gross: 113616
+      attendance: 6360
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 140136
+      attendance: 8068
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1982-02-28"
+      gross: 104836
+      attendance: 6681
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-03-07"
+      gross: 119044
+      attendance: 7223
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1982-03-14"
+      gross: 129341
+      attendance: 7934
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1982-03-21"
+      gross: 119301
+      attendance: 6693
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1982-03-28"
+      gross: 142920
+      attendance: 8388
+      capacity_pct: 78.0
+      performances: 8
 wikipedia:
   title: "The Best Little Whorehouse in Texas"
   url: "https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas"
@@ -1314,11 +1789,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1334,6 +1807,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1616,7 +2092,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 95 |
+| First report | 1980-06-08 |
+| Last report | 1982-03-28 |
+| Total gross | $13,860,515 |
+| Paid attendance | 808,596 |
+| Reported performances | 760 |
+| Average ticket | $17.14 |
+| Average capacity | 79.6% |
+| Best week | 1981-12-27 · $182,677 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1655,11 +2143,8 @@ It is the late 1970s, and a brothel has been operating outside of fictional Gilb
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1667,5 +2152,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-best-little-whorehouse-in-texas-4066): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

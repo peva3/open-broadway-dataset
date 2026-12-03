@@ -246,19 +246,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-02-10"
+  last_week: "1985-05-26"
+  weeks: 16
+  total_gross: 1128508
+  total_attendance: 59197
+  total_performances: 120
+  average_ticket: 19.06
+  average_capacity_pct: 44.8
+  best_week: "1985-02-17"
+  best_week_gross: 126483
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-02-10"
+      gross: 62955
+      attendance: 4174
+      capacity_pct: 78.0
+      performances: 0
+    - week: "1985-02-17"
+      gross: 126483
+      attendance: 6887
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1985-02-24"
+      gross: 97180
+      attendance: 5711
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1985-03-03"
+      gross: 84893
+      attendance: 3782
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-03-10"
+      gross: 82910
+      attendance: 3782
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-03-17"
+      gross: 87226
+      attendance: 3947
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 71876
+      attendance: 3796
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-03-31"
+      gross: 72630
+      attendance: 3768
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-04-07"
+      gross: 51044
+      attendance: 2792
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 63121
+      attendance: 3020
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 54790
+      attendance: 2548
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 65389
+      attendance: 3107
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 52690
+      attendance: 2829
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 50767
+      attendance: 2860
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 47517
+      attendance: 2899
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 57037
+      attendance: 3295
+      capacity_pct: 38.0
+      performances: 8
 wikipedia:
   title: "Pack of Lies"
   url: "https://en.wikipedia.org/wiki/Pack_of_Lies"
@@ -337,11 +417,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -358,6 +436,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -494,7 +575,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1985-02-10 |
+| Last report | 1985-05-26 |
+| Total gross | $1,128,508 |
+| Paid attendance | 59,197 |
+| Reported performances | 120 |
+| Average ticket | $19.06 |
+| Average capacity | 44.8% |
+| Best week | 1985-02-17 · $126,483 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -520,17 +613,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pack of Lies](https://en.wikipedia.org/wiki/Pack_of_Lies) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pack-of-lies-4359): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -169,19 +169,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-05-03"
+  last_week: "1981-05-10"
+  weeks: 2
+  total_gross: 14345
+  total_attendance: 2530
+  total_performances: 1
+  average_ticket: 5.67
+  average_capacity_pct: 17.5
+  best_week: "1981-05-10"
+  best_week_gross: 9054
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-05-03"
+      gross: 5291
+      attendance: 745
+      capacity_pct: 16.0
+      performances: 0
+    - week: "1981-05-10"
+      gross: 9054
+      attendance: 1785
+      capacity_pct: 19.0
+      performances: 1
 wikipedia:
   title: "I Won't Dance (play)"
   url: "https://en.wikipedia.org/wiki/I_Won%27t_Dance_%28play%29"
@@ -202,11 +212,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -224,6 +232,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # I Won't Dance
@@ -342,7 +353,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1981-05-03 |
+| Last report | 1981-05-10 |
+| Total gross | $14,345 |
+| Paid attendance | 2,530 |
+| Reported performances | 1 |
+| Average ticket | $5.67 |
+| Average capacity | 17.5% |
+| Best week | 1981-05-10 · $9,054 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -360,16 +383,16 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Won't Dance (play)](https://en.wikipedia.org/wiki/I_Won%27t_Dance_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-wont-dance-4119): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

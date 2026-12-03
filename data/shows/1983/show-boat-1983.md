@@ -912,19 +912,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-04-24"
+  last_week: "1983-06-26"
+  weeks: 10
+  total_gross: 3237584
+  total_attendance: 138708
+  total_performances: 105
+  average_ticket: 23.34
+  average_capacity_pct: 71.4
+  best_week: "1983-05-29"
+  best_week_gross: 665202
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-04-24"
+      gross: 76605
+      attendance: 6649
+      capacity_pct: 57.0
+      performances: 1
+    - week: "1983-05-01"
+      gross: 192218
+      attendance: 11991
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 221523
+      attendance: 10707
+      capacity_pct: 44.0
+      performances: 16
+    - week: "1983-05-15"
+      gross: 602133
+      attendance: 20398
+      capacity_pct: 76.0
+      performances: 16
+    - week: "1983-05-22"
+      gross: 561415
+      attendance: 21011
+      capacity_pct: 83.0
+      performances: 16
+    - week: "1983-05-29"
+      gross: 665202
+      attendance: 22879
+      capacity_pct: 84.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 211909
+      attendance: 11621
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 240957
+      attendance: 11616
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 224641
+      attendance: 10610
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 240981
+      attendance: 11226
+      capacity_pct: 73.0
+      performances: 8
 wikipedia:
   title: "Show Boat"
   url: "https://en.wikipedia.org/wiki/Show_Boat"
@@ -1018,10 +1068,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1037,6 +1085,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1288,7 +1339,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1983-04-24 |
+| Last report | 1983-06-26 |
+| Total gross | $3,237,584 |
+| Paid attendance | 138,708 |
+| Reported performances | 105 |
+| Average ticket | $23.34 |
+| Average capacity | 71.4% |
+| Best week | 1983-05-29 · $665,202 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1318,11 +1381,8 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1330,5 +1390,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/show-boat-uris-theatre-vault-0000011051): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-boat-4219): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

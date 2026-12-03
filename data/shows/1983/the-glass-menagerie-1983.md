@@ -344,19 +344,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-11-27"
+  last_week: "1984-02-19"
+  weeks: 13
+  total_gross: 1296699
+  total_attendance: 58915
+  total_performances: 92
+  average_ticket: 22.01
+  average_capacity_pct: 54.3
+  best_week: "1984-01-01"
+  best_week_gross: 145723
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-11-27"
+      gross: 85214
+      attendance: 4201
+      capacity_pct: 76.0
+      performances: 0
+    - week: "1983-12-04"
+      gross: 104698
+      attendance: 4614
+      capacity_pct: 60.0
+      performances: 4
+    - week: "1983-12-11"
+      gross: 139498
+      attendance: 6210
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 125313
+      attendance: 5724
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 108641
+      attendance: 5274
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 145723
+      attendance: 5562
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 105186
+      attendance: 4458
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 105568
+      attendance: 5396
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1984-01-22"
+      gross: 77851
+      attendance: 3484
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1984-01-29"
+      gross: 73888
+      attendance: 3509
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 62421
+      attendance: 2655
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 63843
+      attendance: 3016
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 98855
+      attendance: 4812
+      capacity_pct: 55.0
+      performances: 8
 wikipedia:
   title: "The Glass Menagerie"
   url: "https://en.wikipedia.org/wiki/The_Glass_Menagerie"
@@ -375,11 +440,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -396,6 +459,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Glass Menagerie
@@ -546,7 +612,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1983-11-27 |
+| Last report | 1984-02-19 |
+| Total gross | $1,296,699 |
+| Paid attendance | 58,915 |
+| Reported performances | 92 |
+| Average ticket | $22.01 |
+| Average capacity | 54.3% |
+| Best week | 1984-01-01 · $145,723 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -568,12 +646,9 @@ The play concludes with Tom saying that he left home soon afterward and never re
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -581,3 +656,4 @@ Flags: `no-box-office`
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-eugene-oneill-theatre-vault-0000004708): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-glass-menagerie-4241): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

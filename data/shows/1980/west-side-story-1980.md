@@ -841,19 +841,149 @@ people:
       character: "Performer"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-11-30"
+  weeks: 26
+  total_gross: 4369657
+  total_attendance: 260179
+  total_performances: 208
+  average_ticket: 16.79
+  average_capacity_pct: 77.2
+  best_week: "1980-11-30"
+  best_week_gross: 219863
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 191507
+      attendance: 11365
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 198862
+      attendance: 11890
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 207049
+      attendance: 10516
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 205459
+      attendance: 12106
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 140197
+      attendance: 8982
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 167158
+      attendance: 10395
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 156103
+      attendance: 9862
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 162035
+      attendance: 10202
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 164260
+      attendance: 10563
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 164802
+      attendance: 10444
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 157432
+      attendance: 10120
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 201885
+      attendance: 11286
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 187828
+      attendance: 11512
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 116407
+      attendance: 6708
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 133198
+      attendance: 7602
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 127368
+      attendance: 7092
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 141672
+      attendance: 7893
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 139033
+      attendance: 7705
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 153371
+      attendance: 8365
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 161991
+      attendance: 9258
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 177642
+      attendance: 10409
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 150777
+      attendance: 9423
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 170186
+      attendance: 10272
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 187926
+      attendance: 11715
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 185646
+      attendance: 11743
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 219863
+      attendance: 12751
+      capacity_pct: 98.0
+      performances: 8
 wikipedia:
   title: "West Side Story"
   url: "https://en.wikipedia.org/wiki/West_Side_Story"
@@ -932,10 +1062,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -951,6 +1079,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1199,7 +1330,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 26 |
+| First report | 1980-06-08 |
+| Last report | 1980-11-30 |
+| Total gross | $4,369,657 |
+| Paid attendance | 260,179 |
+| Reported performances | 208 |
+| Average ticket | $16.79 |
+| Average capacity | 77.2% |
+| Best week | 1980-11-30 · $219,863 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1230,11 +1373,8 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1242,5 +1382,6 @@ Flags: `no-box-office`
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-story-minskoff-theatre-vault-0000002351): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/west-side-story-3684): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

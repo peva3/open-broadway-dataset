@@ -108,6 +108,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady Saphir"
+      performer: "Maisie Baxter"
+      person_id: "71711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patience (a dairy maid)"
+      performer: "Muriel Dickson"
+      person_id: "82923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Ella"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Jane"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bunthorne's Solicitor"
+      performer: "WF Hodgkins"
+      person_id: "108675"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,6 +155,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -132,6 +171,14 @@ people:
       role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -229,12 +276,17 @@ No pre-Broadway engagement recorded.
 | Colonel Calverley | Darrell Fancourt |
 | Lady Angela | Marjorie Eyre |
 | Lady Ella | Brenda Bennett |
+| Lady Ella | Kathleen Frances |
+| Lady Jane | Dorothy Gill |
 | Lady Jane | Evelyn Gardiner |
 | Lady Saphir | Elizabeth Nickell Lean |
+| Lady Saphir | Maisie Baxter |
 | Lieut. The Duke of Dunstable | John Dean |
 | Major Murgatroyd | Frank Steward |
+| Mr. Bunthorne's Solicitor | WF Hodgkins |
 | Mr. Bunthorne's Solicitor | Wynn Dyson |
 | Patience | Sylvia Cecil |
+| Patience (a dairy maid) | Muriel Dickson |
 | Reginald Bunthorne | Martyn Green |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -255,12 +307,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James McRobbie Gordon |
 
 ## Design
 
@@ -320,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/patience-11903): opening-night credits, orchestra and understudies.

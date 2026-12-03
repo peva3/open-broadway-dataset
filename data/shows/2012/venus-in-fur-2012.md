@@ -404,19 +404,59 @@ people:
       character: "Vanda"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2011-12-11"
-  last_week: "2012-03-18"
-  weeks: 8
-  total_gross: 2869730
-  total_attendance: 35448
-  total_performances: 55
-  average_ticket: 80.96
-  average_capacity_pct: 81.2
-  best_week: "2011-12-18"
-  best_week_gross: 439035
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "2011-10-16"
+  last_week: "2012-06-17"
+  weeks: 29
+  total_gross: 9550145
+  total_attendance: 124848
+  total_performances: 191
+  average_ticket: 76.49
+  average_capacity_pct: 74.1
+  best_week: "2012-06-17"
+  best_week_gross: 635622
   coverage_end: "2026-11-22"
   weekly:
+    - week: "2011-10-16"
+      gross: 157454
+      attendance: 2754
+      capacity_pct: 85.0
+      performances: 0
+    - week: "2011-10-23"
+      gross: 236482
+      attendance: 4107
+      capacity_pct: 79.0
+      performances: 0
+    - week: "2011-10-30"
+      gross: 248512
+      attendance: 4091
+      capacity_pct: 79.0
+      performances: 0
+    - week: "2011-11-06"
+      gross: 266414
+      attendance: 4701
+      capacity_pct: 90.0
+      performances: 0
+    - week: "2011-11-13"
+      gross: 298759
+      attendance: 5092
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2011-11-20"
+      gross: 370602
+      attendance: 5059
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2011-11-27"
+      gross: 409782
+      attendance: 5061
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2011-12-04"
+      gross: 389284
+      attendance: 5172
+      capacity_pct: 99.0
+      performances: 8
     - week: "2011-12-11"
       gross: 398501
       attendance: 5192
@@ -457,6 +497,71 @@ box_office:
       attendance: 3161
       capacity_pct: 63.78
       performances: 7
+    - week: "2012-03-25"
+      gross: 325402
+      attendance: 3980
+      capacity_pct: 70.0
+      performances: 8
+    - week: "2012-04-01"
+      gross: 316010
+      attendance: 3814
+      capacity_pct: 67.0
+      performances: 8
+    - week: "2012-04-08"
+      gross: 225267
+      attendance: 2814
+      capacity_pct: 50.0
+      performances: 8
+    - week: "2012-04-15"
+      gross: 280779
+      attendance: 3587
+      capacity_pct: 49.0
+      performances: 8
+    - week: "2012-04-22"
+      gross: 271054
+      attendance: 3482
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2012-04-29"
+      gross: 303913
+      attendance: 4179
+      capacity_pct: 58.0
+      performances: 8
+    - week: "2012-05-06"
+      gross: 282862
+      attendance: 3884
+      capacity_pct: 54.0
+      performances: 8
+    - week: "2012-05-13"
+      gross: 293894
+      attendance: 3830
+      capacity_pct: 53.0
+      performances: 8
+    - week: "2012-05-20"
+      gross: 316005
+      attendance: 4234
+      capacity_pct: 58.0
+      performances: 8
+    - week: "2012-05-27"
+      gross: 324106
+      attendance: 4573
+      capacity_pct: 63.0
+      performances: 8
+    - week: "2012-06-03"
+      gross: 305997
+      attendance: 3851
+      capacity_pct: 53.0
+      performances: 8
+    - week: "2012-06-10"
+      gross: 422215
+      attendance: 5141
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2012-06-17"
+      gross: 635622
+      attendance: 5994
+      capacity_pct: 83.0
+      performances: 8
 wikipedia:
   title: "Venus in Fur"
   url: "https://en.wikipedia.org/wiki/Venus_in_Fur"
@@ -523,7 +628,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -707,15 +812,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 8 |
-| First report | 2011-12-11 |
-| Last report | 2012-03-18 |
-| Total gross | $2,869,730 |
-| Paid attendance | 35,448 |
-| Reported performances | 55 |
-| Average ticket | $80.96 |
-| Average capacity | 81.2% |
-| Best week | 2011-12-18 · $439,035 |
+| Reported weeks | 29 |
+| First report | 2011-10-16 |
+| Last report | 2012-06-17 |
+| Total gross | $9,550,145 |
+| Paid attendance | 124,848 |
+| Reported performances | 191 |
+| Average ticket | $76.49 |
+| Average capacity | 74.1% |
+| Best week | 2012-06-17 · $635,622 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -751,5 +856,5 @@ Thomas Novachek is the writer-director of a new play opening in New York City; t
 - `wikipedia` — [Venus in Fur](https://en.wikipedia.org/wiki/Venus_in_Fur) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/venus-in-fur-samuel-j-friedman-theatre-vault-0000013742): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/venus-in-fur-490533): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Strange Woman"
+      performer: "Angela Jacobs"
+      person_id: "4959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Strange Man"
+      performer: "Arthur Row"
+      person_id: "7270"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -120,6 +134,10 @@ people:
       role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -136,6 +154,30 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Designer to Mr. Mielziner"
+      name: "Arthur H Ross"
+      person_id: "7041"
+    - department: "design"
+      role: "Assistant Designer to Mrs. Ballard"
+      name: "Ellen Freeman"
+      person_id: "29928"
   producers:
     - role: "producer"
       name: "Irene Mayer Selznick"
@@ -143,6 +185,9 @@ people:
     - role: "Producer"
       name: "Irene Mayer Selznick"
       person_id: "48505"
+    - role: "Assistant to the Producer"
+      name: "Irving Schneider"
+      person_id: "48802"
   crew:
     - role: "production stage manager"
       name: "Robert Downing"
@@ -150,6 +195,18 @@ people:
     - role: "Production Stage Manager"
       name: "Robert Downing"
       person_id: "93998"
+    - role: "Company Manager"
+      name: "Max Siegel"
+      person_id: "77412"
+    - role: "Stage Manager"
+      name: "Jose Véga"
+      person_id: "59334"
+    - role: "Assistant Stage Manager"
+      name: "Tyler Winn"
+      person_id: "106353"
+    - role: "Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,6 +308,8 @@ No pre-Broadway engagement recorded.
 | Stanley Kowalski | Anthony Quinn |
 | Stella Kowalski | Jorja Curtright |
 | Steve Hubbell | Harry Kersey |
+| Strange Man | Arthur Row |
+| Strange Woman | Angela Jacobs |
 | Young Collector | Wright King |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -275,6 +334,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | Staging | Elia Kazan |
 | director | Elia Kazan |
 
@@ -282,8 +342,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Mielziner | Arthur H Ross, John Harvey |
+| Assistant Designer to Mrs. Ballard | Ellen Freeman |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Lucinda Ballard |
 | scenic designer | Jo Mielziner |
 
@@ -291,6 +356,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Irving Schneider |
 | Producer | Irene Mayer Selznick |
 | producer | Irene Mayer Selznick |
 
@@ -298,7 +364,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tyler Winn |
+| Company Manager | Max Siegel |
+| Press Representative | Ben Kornzweig |
 | Production Stage Manager | Robert Downing |
+| Stage Manager | Jose Véga |
 | production stage manager | Robert Downing |
 
 ## Orchestra
@@ -348,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-476422): opening-night credits, orchestra and understudies.

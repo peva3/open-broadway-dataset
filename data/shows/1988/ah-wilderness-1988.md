@@ -364,19 +364,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1988-06-12"
+  last_week: "1988-07-24"
+  weeks: 7
+  total_gross: 803598
+  total_attendance: 31422
+  total_performances: 40
+  average_ticket: 25.57
+  average_capacity_pct: 48.3
+  best_week: "1988-07-03"
+  best_week_gross: 161995
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1988-06-12"
+      gross: 24809
+      attendance: 1335
+      capacity_pct: 49.0
+      performances: 0
+    - week: "1988-06-19"
+      gross: 102945
+      attendance: 4525
+      capacity_pct: 47.0
+      performances: 3
+    - week: "1988-06-26"
+      gross: 151362
+      attendance: 5389
+      capacity_pct: 56.0
+      performances: 5
+    - week: "1988-07-03"
+      gross: 161995
+      attendance: 6071
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1988-07-10"
+      gross: 143414
+      attendance: 5102
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1988-07-17"
+      gross: 88455
+      attendance: 3676
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1988-07-24"
+      gross: 130618
+      attendance: 5324
+      capacity_pct: 49.0
+      performances: 8
 wikipedia:
   title: "Ah, Wilderness!"
   url: "https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21"
@@ -425,11 +460,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -446,6 +479,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -601,7 +637,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1988-06-12 |
+| Last report | 1988-07-24 |
+| Total gross | $803,598 |
+| Paid attendance | 31,422 |
+| Reported performances | 40 |
+| Average ticket | $25.57 |
+| Average capacity | 48.3% |
+| Best week | 1988-07-03 · $161,995 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -625,17 +673,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ah-wilderness-4512): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

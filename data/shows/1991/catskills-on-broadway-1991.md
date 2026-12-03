@@ -331,15 +331,15 @@ people:
       character: "Understudy"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1991-11-24"
   last_week: "1993-01-03"
-  weeks: 58
-  total_gross: 10199837
-  total_attendance: 342510
-  total_performances: 445
-  average_ticket: 29.78
-  average_capacity_pct: 49.5
+  weeks: 59
+  total_gross: 10354113
+  total_attendance: 349212
+  total_performances: 453
+  average_ticket: 29.65
+  average_capacity_pct: 49.6
   best_week: "1992-02-16"
   best_week_gross: 252079
   coverage_end: "2026-11-22"
@@ -559,6 +559,11 @@ box_office:
       attendance: 6432
       capacity_pct: 53.89
       performances: 8
+    - week: "1992-09-20"
+      gross: 154276
+      attendance: 6702
+      capacity_pct: 56.0
+      performances: 8
     - week: "1992-09-27"
       gross: 120461
       attendance: 5252
@@ -681,7 +686,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -842,14 +847,14 @@ No direction and choreography credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 58 |
+| Reported weeks | 59 |
 | First report | 1991-11-24 |
 | Last report | 1993-01-03 |
-| Total gross | $10,199,837 |
-| Paid attendance | 342,510 |
-| Reported performances | 445 |
-| Average ticket | $29.78 |
-| Average capacity | 49.5% |
+| Total gross | $10,354,113 |
+| Paid attendance | 349,212 |
+| Reported performances | 453 |
+| Average ticket | $29.65 |
+| Average capacity | 49.6% |
 | Best week | 1992-02-16 · $252,079 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -885,5 +890,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/catskills-on-broadway-4652): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

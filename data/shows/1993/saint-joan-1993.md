@@ -405,6 +405,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bertrand de Poulengey, Dunois"
+      performer: "Richard Holmes"
+      person_id: "92826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -424,6 +430,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Michael Langham"
@@ -484,6 +494,46 @@ people:
       role: "Hair Design"
       name: "Robert Fama"
       person_id: "94086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Fama"
+      person_id: "94086"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Teresa Snider Stein"
+      person_id: "103454"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Markas Henry"
+      person_id: "74854"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Susan Chute"
+      person_id: "102059"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -497,6 +547,12 @@ people:
     - role: "Producer"
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
+    - role: "Producer"
+      name: "National Actors Theatre (Tony Randall, Founder and Artistic Director)"
+      person_id: "ibdbp-nationalactorstheatretonyrandallfounderandartisticdirector"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -540,6 +596,18 @@ people:
     - role: "General Press Representative"
       name: "Springer Associates PR"
       person_id: "pbp-springerassociatespr"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Associate Company Manager"
+      name: "Brig Berney"
+      person_id: "12997"
+    - role: "Assistant to Mr. Kladitis"
+      name: "Jeffrey Chrzczon"
+      person_id: "54282"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -741,6 +809,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Baudricourt's Steward; Captain la Hire; Page to Warwick | David Rainey | Understudy/Swing |
+| Bertrand de Poulengey, Dunois | Richard Holmes | Understudy/Swing |
 | Bertrand de Poulengey; Dunois | Rick Holmes | Understudy/Swing |
 | Brother Martin Ladvenu; Delegate from Rome; Page to Dunois | David Adkins | Understudy/Swing |
 | Canon John D'Estivet; English Soldier; Monseigneur de la Trémouille; Robert de Baudricourt | Charles Geyer | Understudy/Swing |
@@ -780,11 +849,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Markas Henry, Tracy Christensen |
+| Assistant Lighting Design by | Susan Chute |
+| Assistant Scenic Design by | Vicki Davis |
+| Associate Costume Design by | Teresa Snider Stein |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Robert Fama |
+| Hair Designer | Robert Fama |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Ann Hould Ward |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -795,7 +873,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | National Actors Theatre |
+| Executive Producer | Manny Kladitis |
+| Producer | National Actors Theatre, National Actors Theatre (Tony Randall, Founder and Artistic Director) |
 | executive producer | Manny Kladitis |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Duncan C Weldon |
@@ -804,9 +883,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Kladitis | Jeffrey Chrzczon |
+| Associate Company Manager | Brig Berney |
 | Casting | Georgianne Walken, Sheila Jaffe |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Perry Cline |
 | Production Supervisor | Bonnie Panson |
 | Stage Manager | Marjorie Horne |
@@ -885,5 +966,6 @@ Joan accepts …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saint-joan-lyceum-theatre-vault-0000007110): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/saint-joan-4704): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

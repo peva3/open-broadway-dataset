@@ -160,12 +160,20 @@ people:
       role: "Staging"
       name: "Eugene S Bryden"
       person_id: "32433"
+    - department: "direction"
+      role: "Director"
+      name: "Eugene S Bryden"
+      person_id: "32433"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
       person_id: "42755"
     - department: "design"
       role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Designer"
       name: "HA Condell"
       person_id: "42755"
   producers: []
@@ -297,6 +305,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eugene S Bryden |
 | Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
@@ -305,6 +314,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | HA Condell |
+| Scenic Designer | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
@@ -359,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/madame-butterfly-472487): opening-night credits, orchestra and understudies.

@@ -747,19 +747,189 @@ people:
       character: "Swing; Eddie; Mickey"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-12-12"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1993-04-18"
   last_week: "1995-04-30"
-  weeks: 54
-  total_gross: 9571483
-  total_attendance: 268723
-  total_performances: 432
-  average_ticket: 35.62
-  average_capacity_pct: 62.7
+  weeks: 107
+  total_gross: 20752831
+  total_attendance: 555459
+  total_performances: 840
+  average_ticket: 37.36
+  average_capacity_pct: 65.6
   best_week: "1994-01-02"
   best_week_gross: 400045
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1993-04-18"
+      gross: 119235
+      attendance: 4258
+      capacity_pct: 72.0
+      performances: 0
+    - week: "1993-04-25"
+      gross: 175524
+      attendance: 5499
+      capacity_pct: 69.0
+      performances: 1
+    - week: "1993-05-02"
+      gross: 144046
+      attendance: 4334
+      capacity_pct: 62.0
+      performances: 7
+    - week: "1993-05-09"
+      gross: 170317
+      attendance: 4473
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1993-05-16"
+      gross: 204767
+      attendance: 5242
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1993-05-23"
+      gross: 189543
+      attendance: 4437
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1993-05-30"
+      gross: 155818
+      attendance: 4642
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1993-06-06"
+      gross: 154064
+      attendance: 4322
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1993-06-13"
+      gross: 183253
+      attendance: 5475
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1993-06-20"
+      gross: 184323
+      attendance: 5496
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1993-06-27"
+      gross: 173403
+      attendance: 5186
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1993-07-04"
+      gross: 158477
+      attendance: 6021
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1993-07-11"
+      gross: 137228
+      attendance: 5406
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1993-07-18"
+      gross: 151296
+      attendance: 5436
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1993-07-25"
+      gross: 161761
+      attendance: 5705
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1993-08-01"
+      gross: 179916
+      attendance: 6212
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1993-08-08"
+      gross: 204749
+      attendance: 6233
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1993-08-15"
+      gross: 195491
+      attendance: 6108
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1993-08-22"
+      gross: 211170
+      attendance: 5324
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1993-08-29"
+      gross: 208664
+      attendance: 5167
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1993-09-05"
+      gross: 253610
+      attendance: 6030
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1993-09-12"
+      gross: 271933
+      attendance: 6153
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1993-09-19"
+      gross: 264835
+      attendance: 5860
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1993-09-26"
+      gross: 275645
+      attendance: 6387
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1993-10-03"
+      gross: 277833
+      attendance: 6074
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1993-10-10"
+      gross: 322788
+      attendance: 6708
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1993-10-17"
+      gross: 321979
+      attendance: 6794
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1993-10-24"
+      gross: 307632
+      attendance: 6459
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1993-10-31"
+      gross: 267640
+      attendance: 5937
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1993-11-07"
+      gross: 281401
+      attendance: 5888
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1993-11-14"
+      gross: 306588
+      attendance: 6379
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1993-11-21"
+      gross: 283930
+      attendance: 5974
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1993-11-28"
+      gross: 362015
+      attendance: 7248
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1993-12-05"
+      gross: 317994
+      attendance: 6284
+      capacity_pct: 79.0
+      performances: 8
     - week: "1993-12-12"
       gross: 329294
       attendance: 6730
@@ -795,6 +965,61 @@ box_office:
       attendance: 4258
       capacity_pct: 53.65
       performances: 8
+    - week: "1994-01-30"
+      gross: 175737
+      attendance: 3902
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1994-02-06"
+      gross: 169240
+      attendance: 3612
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1994-02-13"
+      gross: 148436
+      attendance: 3118
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1994-02-20"
+      gross: 221946
+      attendance: 4709
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1994-02-27"
+      gross: 170661
+      attendance: 3898
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1994-03-06"
+      gross: 162904
+      attendance: 3650
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1994-03-13"
+      gross: 193268
+      attendance: 4382
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1994-03-20"
+      gross: 177404
+      attendance: 4044
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1994-03-27"
+      gross: 166559
+      attendance: 3768
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1994-04-03"
+      gross: 242316
+      attendance: 5867
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1994-04-10"
+      gross: 218819
+      attendance: 5551
+      capacity_pct: 70.0
+      performances: 8
     - week: "1994-04-17"
       gross: 218756
       attendance: 5434
@@ -810,10 +1035,20 @@ box_office:
       attendance: 4256
       capacity_pct: 53.63
       performances: 8
+    - week: "1994-05-08"
+      gross: 184535
+      attendance: 4843
+      capacity_pct: 61.0
+      performances: 8
     - week: "1994-05-15"
       gross: 217937
       attendance: 5627
       capacity_pct: 70.9
+      performances: 8
+    - week: "1994-05-22"
+      gross: 221815
+      attendance: 5842
+      capacity_pct: 74.0
       performances: 8
     - week: "1994-05-29"
       gross: 220919
@@ -824,6 +1059,11 @@ box_office:
       gross: 235644
       attendance: 6119
       capacity_pct: 77.1
+      performances: 8
+    - week: "1994-06-12"
+      gross: 147477
+      attendance: 4554
+      capacity_pct: 57.0
       performances: 8
     - week: "1994-06-19"
       gross: 116361
@@ -859,6 +1099,31 @@ box_office:
       gross: 194851
       attendance: 6761
       capacity_pct: 85.19
+      performances: 8
+    - week: "1994-08-07"
+      gross: 203023
+      attendance: 6496
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1994-08-14"
+      gross: 208389
+      attendance: 6475
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1994-08-21"
+      gross: 205827
+      attendance: 6621
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1994-08-28"
+      gross: 184966
+      attendance: 5886
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1994-09-04"
+      gross: 199158
+      attendance: 6367
+      capacity_pct: 80.0
       performances: 8
     - week: "1994-09-11"
       gross: 134129
@@ -1215,7 +1480,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1457,14 +1722,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 54 |
-| First report | 1993-12-12 |
+| Reported weeks | 107 |
+| First report | 1993-04-18 |
 | Last report | 1995-04-30 |
-| Total gross | $9,571,483 |
-| Paid attendance | 268,723 |
-| Reported performances | 432 |
-| Average ticket | $35.62 |
-| Average capacity | 62.7% |
+| Total gross | $20,752,831 |
+| Paid attendance | 555,459 |
+| Reported performances | 840 |
+| Average ticket | $37.36 |
+| Average capacity | 65.6% |
 | Best week | 1994-01-02 · $400,045 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1518,6 +1783,6 @@ Act Two rejoins the twins when they are 14 years old, some time in the early-to-
 - `wikipedia` — [Blood Brothers (musical)](https://en.wikipedia.org/wiki/Blood_Brothers_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blood-brothers-4716): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

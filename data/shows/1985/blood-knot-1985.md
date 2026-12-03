@@ -243,15 +243,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1985-12-01"
   last_week: "1986-03-02"
-  weeks: 13
-  total_gross: 779581
-  total_attendance: 44031
-  total_performances: 88
-  average_ticket: 17.71
-  average_capacity_pct: 55.3
+  weeks: 14
+  total_gross: 845464
+  total_attendance: 47366
+  total_performances: 95
+  average_ticket: 17.85
+  average_capacity_pct: 55.1
   best_week: "1985-12-29"
   best_week_gross: 94954
   coverage_end: "2026-11-22"
@@ -266,6 +266,11 @@ box_office:
       attendance: 4162
       capacity_pct: 64.63
       performances: 0
+    - week: "1985-12-15"
+      gross: 65883
+      attendance: 3335
+      capacity_pct: 52.0
+      performances: 7
     - week: "1985-12-22"
       gross: 66492
       attendance: 3587
@@ -372,7 +377,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -512,14 +517,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 13 |
+| Reported weeks | 14 |
 | First report | 1985-12-01 |
 | Last report | 1986-03-02 |
-| Total gross | $779,581 |
-| Paid attendance | 44,031 |
-| Reported performances | 88 |
-| Average ticket | $17.71 |
-| Average capacity | 55.3% |
+| Total gross | $845,464 |
+| Paid attendance | 47,366 |
+| Reported performances | 95 |
+| Average ticket | $17.85 |
+| Average capacity | 55.1% |
 | Best week | 1985-12-29 · $94,954 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -559,5 +564,5 @@ The play ends with no real resolution. Morris and Zachariah will, apparently, re
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blood Knot](https://en.wikipedia.org/wiki/Blood_Knot) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blood-knot-4387): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

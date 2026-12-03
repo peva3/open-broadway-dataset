@@ -712,19 +712,244 @@ people:
       character: "Understudy"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-10-09"
+  last_week: "1984-09-02"
+  weeks: 45
+  total_gross: 13763886
+  total_attendance: 446627
+  total_performances: 344
+  average_ticket: 30.82
+  average_capacity_pct: 70.9
+  best_week: "1983-10-23"
+  best_week_gross: 440719
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-10-09"
+      gross: 321313
+      attendance: 10979
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1983-10-16"
+      gross: 351056
+      attendance: 11797
+      capacity_pct: 84.0
+      performances: 1
+    - week: "1983-10-23"
+      gross: 440719
+      attendance: 13344
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1983-10-30"
+      gross: 436677
+      attendance: 13188
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1983-11-06"
+      gross: 417584
+      attendance: 12516
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1983-11-13"
+      gross: 428161
+      attendance: 13030
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1983-11-20"
+      gross: 410552
+      attendance: 12017
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-11-27"
+      gross: 376136
+      attendance: 10170
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 311681
+      attendance: 9116
+      capacity_pct: 74.0
+      performances: 7
+    - week: "1983-12-11"
+      gross: 337641
+      attendance: 10022
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 281386
+      attendance: 9143
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 178274
+      attendance: 6444
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 383202
+      attendance: 11650
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 334429
+      attendance: 10984
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 332958
+      attendance: 10110
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1984-01-22"
+      gross: 297807
+      attendance: 9070
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1984-01-29"
+      gross: 325817
+      attendance: 9825
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 280704
+      attendance: 8307
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 305051
+      attendance: 9442
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 364096
+      attendance: 11097
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1984-02-26"
+      gross: 345627
+      attendance: 11585
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1984-03-04"
+      gross: 265971
+      attendance: 8299
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1984-03-11"
+      gross: 284787
+      attendance: 9250
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1984-03-18"
+      gross: 310766
+      attendance: 10850
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1984-03-25"
+      gross: 316209
+      attendance: 10490
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1984-04-01"
+      gross: 284094
+      attendance: 8908
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1984-04-08"
+      gross: 257362
+      attendance: 8452
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1984-04-15"
+      gross: 261723
+      attendance: 8999
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1984-04-22"
+      gross: 305021
+      attendance: 10434
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1984-04-29"
+      gross: 297334
+      attendance: 9644
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1984-05-06"
+      gross: 269607
+      attendance: 8137
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1984-05-13"
+      gross: 263600
+      attendance: 9036
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1984-05-20"
+      gross: 334196
+      attendance: 11391
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1984-05-27"
+      gross: 321715
+      attendance: 11393
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1984-06-03"
+      gross: 260107
+      attendance: 9131
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1984-06-10"
+      gross: 267302
+      attendance: 9300
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1984-06-17"
+      gross: 244229
+      attendance: 8614
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1984-06-24"
+      gross: 248170
+      attendance: 8597
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1984-07-01"
+      gross: 227384
+      attendance: 7957
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1984-07-29"
+      gross: 235488
+      attendance: 8661
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1984-08-05"
+      gross: 217687
+      attendance: 8125
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1984-08-12"
+      gross: 237229
+      attendance: 8856
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1984-08-19"
+      gross: 243642
+      attendance: 8937
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1984-08-26"
+      gross: 257856
+      attendance: 8934
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1984-09-02"
+      gross: 291536
+      attendance: 10396
+      capacity_pct: 74.0
+      performances: 8
 wikipedia:
   title: "Zorba (musical)"
   url: "https://en.wikipedia.org/wiki/Zorba_%28musical%29"
@@ -788,10 +1013,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -807,6 +1030,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1037,7 +1263,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 45 |
+| First report | 1983-10-09 |
+| Last report | 1984-09-02 |
+| Total gross | $13,763,886 |
+| Paid attendance | 446,627 |
+| Reported performances | 344 |
+| Average ticket | $30.82 |
+| Average capacity | 70.9% |
+| Best week | 1983-10-23 · $440,719 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1062,11 +1300,8 @@ Their plans and relationships are overtaken by a series of tragedies. The commun
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1074,5 +1309,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/zorba-broadway-theatre-vault-0000012262): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/zorba-4234): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -51,19 +51,87 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ben"
+      performer: "Frank Rogier"
+      person_id: "35904"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Lyricist"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Musical Director"
+      name: "Emanuel Balaban"
+      person_id: "30526"
+    - department: "music"
+      role: "Conductor"
+      name: "Jascha Zayde"
+      person_id: "ibdbp-jaschazayde"
     - department: "writing"
       role: "bookwriter"
       name: "Gian Carlo Menotti"
       person_id: "40410"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "direction"
+      role: "Director"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Arshansky"
+      person_id: "78426"
   producers:
     - role: "Producer"
       name: "Chandler Cowles"
       person_id: "15796"
-  crew: []
+    - role: "Producer"
+      name: "Efrem Zimbalist Jr."
+      person_id: "28702"
+  crew:
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Company Manager"
+      name: "Joseph M Grossman"
+      person_id: "59792"
+    - role: "Technical Supervisor"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - role: "Stage Manager"
+      name: "Serge Sokoloff"
+      person_id: "ibdbp-sergesokoloff"
+    - role: "Music Contractor"
+      name: "Hugo Fiorato"
+      person_id: "ibdbp-hugofiorato"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -106,7 +174,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -158,6 +225,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ben | Frank Rogier |
 | Lucy | Marilyn Cotlow |
 | Madame Flora (Baba) | Marie Powers |
 | Monica | Evelyn Keller |
@@ -178,25 +246,44 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Gian Carlo Menotti |
+| Conductor | Jascha Zayde |
+| Lyricist | Gian Carlo Menotti |
+| Musical Director | Emanuel Balaban |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Gian Carlo Menotti |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Horace Armistead |
+| Lighting Designer | Jean Rosenthal |
+| Make-up Designer | Michael Arshansky |
+| Scenic Designer | Horace Armistead |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Chandler Cowles |
+| Producer | Chandler Cowles, Efrem Zimbalist Jr. |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Joseph M Grossman |
+| General Manager | Phil Adler |
+| Music Contractor | Hugo Fiorato |
+| Press Representative | Dorothy Ross |
+| Stage Manager | Serge Sokoloff |
+| Technical Supervisor | Jean Rosenthal |
 
 ## Orchestra
 
@@ -231,7 +318,6 @@ Toby is giving a puppet show for Monica. Their mutual love becomes more obvious.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -244,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Medium](https://en.wikipedia.org/wiki/The_Medium) (CC BY-SA).
 - `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysyearboo1946unse_q7u2): cast, production credit or director from the season's play list.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-medium-1549): opening-night credits, orchestra and understudies.

@@ -414,19 +414,234 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-08-12"
+  last_week: "1985-06-02"
+  weeks: 43
+  total_gross: 6766948
+  total_attendance: 250730
+  total_performances: 343
+  average_ticket: 26.99
+  average_capacity_pct: 67.5
+  best_week: "1984-09-02"
+  best_week_gross: 260150
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-08-12"
+      gross: 243193
+      attendance: 8516
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1984-08-19"
+      gross: 258883
+      attendance: 8602
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1984-08-26"
+      gross: 258533
+      attendance: 8603
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1984-09-02"
+      gross: 260150
+      attendance: 8608
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1984-09-09"
+      gross: 240610
+      attendance: 8242
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1984-09-16"
+      gross: 240398
+      attendance: 8070
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1984-09-23"
+      gross: 243862
+      attendance: 8334
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1984-09-30"
+      gross: 237951
+      attendance: 7970
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1984-10-07"
+      gross: 242704
+      attendance: 8228
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1984-10-14"
+      gross: 248202
+      attendance: 8246
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1984-10-21"
+      gross: 252840
+      attendance: 8419
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1984-10-28"
+      gross: 256691
+      attendance: 8581
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1984-11-04"
+      gross: 229972
+      attendance: 7753
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 241616
+      attendance: 7969
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 223747
+      attendance: 7590
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 239492
+      attendance: 7970
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 197439
+      attendance: 6685
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 202908
+      attendance: 6846
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 178816
+      attendance: 6143
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 156872
+      attendance: 5490
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 252275
+      attendance: 8399
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 152766
+      attendance: 4795
+      capacity_pct: 63.0
+      performances: 7
+    - week: "1985-01-13"
+      gross: 113971
+      attendance: 4115
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 100102
+      attendance: 3604
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1985-01-27"
+      gross: 97883
+      attendance: 3474
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1985-02-03"
+      gross: 75272
+      attendance: 2820
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1985-02-10"
+      gross: 86239
+      attendance: 4129
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1985-02-17"
+      gross: 119908
+      attendance: 5491
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1985-02-24"
+      gross: 93709
+      attendance: 4636
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1985-03-03"
+      gross: 71494
+      attendance: 3434
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1985-03-10"
+      gross: 82102
+      attendance: 3948
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1985-03-17"
+      gross: 85543
+      attendance: 3631
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 83310
+      attendance: 3296
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1985-03-31"
+      gross: 74946
+      attendance: 3045
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1985-04-07"
+      gross: 57124
+      attendance: 2442
+      capacity_pct: 28.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 88001
+      attendance: 4815
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 81275
+      attendance: 4807
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 75697
+      attendance: 4488
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 62024
+      attendance: 3114
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 50737
+      attendance: 2692
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 78544
+      attendance: 4351
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 72193
+      attendance: 4242
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 56954
+      attendance: 4097
+      capacity_pct: 47.0
+      performances: 8
 wikipedia:
   title: "Hurlyburly"
   url: "https://en.wikipedia.org/wiki/Hurlyburly"
@@ -520,12 +735,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -541,6 +754,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -706,7 +922,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 43 |
+| First report | 1984-08-12 |
+| Last report | 1985-06-02 |
+| Total gross | $6,766,948 |
+| Paid attendance | 250,730 |
+| Reported performances | 343 |
+| Average ticket | $26.99 |
+| Average capacity | 67.5% |
+| Best week | 1984-09-02 · $260,150 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -734,11 +962,8 @@ Hurlyburly depicts the intersecting lives of several low-to-mid-level Hollywood 
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -746,5 +971,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Hurlyburly](https://en.wikipedia.org/wiki/Hurlyburly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hurlyburly-ethel-barrymore-theatre-vault-0000004315): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hurlyburly-4342): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -293,19 +293,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-03-03"
+  last_week: "1985-03-24"
+  weeks: 4
+  total_gross: 159337
+  total_attendance: 12156
+  total_performances: 24
+  average_ticket: 13.11
+  average_capacity_pct: 37.8
+  best_week: "1985-03-17"
+  best_week_gross: 51486
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-03-03"
+      gross: 32933
+      attendance: 2795
+      capacity_pct: 35.0
+      performances: 0
+    - week: "1985-03-10"
+      gross: 37320
+      attendance: 3465
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1985-03-17"
+      gross: 51486
+      attendance: 4069
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 37598
+      attendance: 1827
+      capacity_pct: 23.0
+      performances: 8
 wikipedia:
   title: "The Octette Bridge Club"
   url: "https://en.wikipedia.org/wiki/The_Octette_Bridge_Club"
@@ -384,11 +404,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -405,6 +423,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -550,7 +571,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1985-03-03 |
+| Last report | 1985-03-24 |
+| Total gross | $159,337 |
+| Paid attendance | 12,156 |
+| Reported performances | 24 |
+| Average ticket | $13.11 |
+| Average capacity | 37.8% |
+| Best week | 1985-03-17 · $51,486 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -576,16 +609,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Octette Bridge Club](https://en.wikipedia.org/wiki/The_Octette_Bridge_Club) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-octette-bridge-club-4362): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

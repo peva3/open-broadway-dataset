@@ -707,19 +707,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-05-20"
+  last_week: "1984-06-03"
+  weeks: 3
+  total_gross: 310798
+  total_attendance: 14093
+  total_performances: 13
+  average_ticket: 22.05
+  average_capacity_pct: 52.0
+  best_week: "1984-05-27"
+  best_week_gross: 122466
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-05-20"
+      gross: 86288
+      attendance: 4288
+      capacity_pct: 73.0
+      performances: 0
+    - week: "1984-05-27"
+      gross: 122466
+      attendance: 4890
+      capacity_pct: 41.0
+      performances: 5
+    - week: "1984-06-03"
+      gross: 102044
+      attendance: 4915
+      capacity_pct: 42.0
+      performances: 8
 wikipedia:
   title: "The Wiz"
   url: "https://en.wikipedia.org/wiki/The_Wiz"
@@ -738,11 +753,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -759,6 +772,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Wiz
@@ -977,7 +993,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1984-05-20 |
+| Last report | 1984-06-03 |
+| Total gross | $310,798 |
+| Paid attendance | 14,093 |
+| Reported performances | 13 |
+| Average ticket | $22.05 |
+| Average capacity | 52.0% |
+| Best week | 1984-05-27 · $122,466 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1000,12 +1028,9 @@ Seeing a green glow in the distance, they continue their journey to the Emerald 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1013,3 +1038,4 @@ Flags: `no-box-office`
 - `wikipedia` — [The Wiz](https://en.wikipedia.org/wiki/The_Wiz) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-wiz-lunt-fontanne-theatre-vault-0000005036): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-wiz-4339): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

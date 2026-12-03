@@ -337,19 +337,79 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1991-06-09"
+  last_week: "1991-08-25"
+  weeks: 12
+  total_gross: 794982
+  total_attendance: 49295
+  total_performances: 70
+  average_ticket: 16.13
+  average_capacity_pct: 78.5
+  best_week: "1991-07-14"
+  best_week_gross: 79008
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1991-06-09"
+      gross: 28911
+      attendance: 1983
+      capacity_pct: 73.0
+      performances: 0
+    - week: "1991-06-16"
+      gross: 56613
+      attendance: 3598
+      capacity_pct: 66.0
+      performances: 0
+    - week: "1991-06-23"
+      gross: 70872
+      attendance: 4958
+      capacity_pct: 91.0
+      performances: 0
+    - week: "1991-06-30"
+      gross: 65991
+      attendance: 4059
+      capacity_pct: 75.0
+      performances: 6
+    - week: "1991-07-07"
+      gross: 67256
+      attendance: 3688
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1991-07-14"
+      gross: 79008
+      attendance: 5088
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1991-07-21"
+      gross: 75431
+      attendance: 4475
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1991-07-28"
+      gross: 74923
+      attendance: 4444
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1991-08-04"
+      gross: 73024
+      attendance: 4340
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1991-08-11"
+      gross: 65695
+      attendance: 4044
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1991-08-18"
+      gross: 67094
+      attendance: 4417
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1991-08-25"
+      gross: 70164
+      attendance: 4201
+      capacity_pct: 77.0
+      performances: 8
 wikipedia:
   title: "Getting Married (play)"
   url: "https://en.wikipedia.org/wiki/Getting_Married_%28play%29"
@@ -368,11 +428,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -389,6 +447,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Getting Married
@@ -531,7 +592,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1991-06-09 |
+| Last report | 1991-08-25 |
+| Total gross | $794,982 |
+| Paid attendance | 49,295 |
+| Reported performances | 70 |
+| Average ticket | $16.13 |
+| Average capacity | 78.5% |
+| Best week | 1991-07-14 · $79,008 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -550,15 +623,13 @@ Eventually they give up, agreeing that a standard marriage is easier, at least w
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Getting Married (play)](https://en.wikipedia.org/wiki/Getting_Married_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/getting-married-4644): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

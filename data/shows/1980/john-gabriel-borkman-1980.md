@@ -297,19 +297,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-30"
+  last_week: "1981-02-08"
+  weeks: 11
+  total_gross: 298306
+  total_attendance: 29603
+  total_performances: 61
+  average_ticket: 10.08
+  average_capacity_pct: 45.3
+  best_week: "1980-12-14"
+  best_week_gross: 40724
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-30"
+      gross: 12286
+      attendance: 1502
+      capacity_pct: 48.0
+      performances: 0
+    - week: "1980-12-07"
+      gross: 36386
+      attendance: 3351
+      capacity_pct: 54.0
+      performances: 0
+    - week: "1980-12-14"
+      gross: 40724
+      attendance: 3872
+      capacity_pct: 62.0
+      performances: 0
+    - week: "1980-12-21"
+      gross: 32935
+      attendance: 4113
+      capacity_pct: 66.0
+      performances: 5
+    - week: "1980-12-28"
+      gross: 23132
+      attendance: 1907
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 26312
+      attendance: 2109
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 32723
+      attendance: 2626
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 33417
+      attendance: 2765
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 28802
+      attendance: 2451
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 18152
+      attendance: 2261
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 13437
+      attendance: 2646
+      capacity_pct: 42.0
+      performances: 8
 wikipedia:
   title: "John Gabriel Borkman"
   url: "https://en.wikipedia.org/wiki/John_Gabriel_Borkman"
@@ -328,11 +383,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -349,6 +402,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # John Gabriel Borkman
@@ -491,7 +547,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1980-11-30 |
+| Last report | 1981-02-08 |
+| Total gross | $298,306 |
+| Paid attendance | 29,603 |
+| Reported performances | 61 |
+| Average ticket | $10.08 |
+| Average capacity | 45.3% |
+| Best week | 1980-12-14 · $40,724 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -508,15 +576,13 @@ The Borkman family fortunes have been brought low by the imprisonment of John Ga
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Gabriel Borkman](https://en.wikipedia.org/wiki/John_Gabriel_Borkman) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/john-gabriel-borkman-4084): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

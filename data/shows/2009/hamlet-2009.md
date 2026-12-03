@@ -563,19 +563,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2009-09-13"
+  last_week: "2009-12-06"
+  weeks: 13
+  total_gross: 10010252
+  total_attendance: 99759
+  total_performances: 72
+  average_ticket: 100.34
+  average_capacity_pct: 87.5
+  best_week: "2009-12-06"
+  best_week_gross: 1001280
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2009-09-13"
+      gross: 236145
+      attendance: 2084
+      capacity_pct: 89.0
+      performances: 0
+    - week: "2009-09-20"
+      gross: 575881
+      attendance: 5655
+      capacity_pct: 69.0
+      performances: 0
+    - week: "2009-09-27"
+      gross: 632206
+      attendance: 6693
+      capacity_pct: 71.0
+      performances: 0
+    - week: "2009-10-04"
+      gross: 624358
+      attendance: 7421
+      capacity_pct: 79.0
+      performances: 0
+    - week: "2009-10-11"
+      gross: 710225
+      attendance: 8433
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2009-10-18"
+      gross: 904914
+      attendance: 8469
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2009-10-25"
+      gross: 863934
+      attendance: 8306
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2009-11-01"
+      gross: 751526
+      attendance: 7754
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2009-11-08"
+      gross: 880552
+      attendance: 8683
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2009-11-15"
+      gross: 947180
+      attendance: 9286
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2009-11-22"
+      gross: 934627
+      attendance: 9074
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2009-11-29"
+      gross: 947424
+      attendance: 8849
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2009-12-06"
+      gross: 1001280
+      attendance: 9052
+      capacity_pct: 96.0
+      performances: 8
 wikipedia:
   title: "Hamlet"
   url: "https://en.wikipedia.org/wiki/Hamlet"
@@ -699,11 +764,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -719,6 +782,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -914,7 +980,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2009-09-13 |
+| Last report | 2009-12-06 |
+| Total gross | $10,010,252 |
+| Paid attendance | 99,759 |
+| Reported performances | 72 |
+| Average ticket | $100.34 |
+| Average capacity | 87.5% |
+| Best week | 2009-12-06 · $1,001,280 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -957,11 +1035,8 @@ Hamlet and Horatio happen upon Ophelia's funeral, and Laertes and Hamlet fight. 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -969,5 +1044,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamlet-broadhurst-theatre-vault-0000001987): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hamlet-484340): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

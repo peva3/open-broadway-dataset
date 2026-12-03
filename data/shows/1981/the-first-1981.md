@@ -793,19 +793,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-10-25"
+  last_week: "1981-12-13"
+  weeks: 8
+  total_gross: 427964
+  total_attendance: 24786
+  total_performances: 31
+  average_ticket: 17.27
+  average_capacity_pct: 30.2
+  best_week: "1981-11-22"
+  best_week_gross: 84307
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-10-25"
+      gross: 41314
+      attendance: 3749
+      capacity_pct: 37.0
+      performances: 0
+    - week: "1981-11-01"
+      gross: 50142
+      attendance: 3728
+      capacity_pct: 36.0
+      performances: 0
+    - week: "1981-11-08"
+      gross: 65484
+      attendance: 3834
+      capacity_pct: 37.0
+      performances: 0
+    - week: "1981-11-15"
+      gross: 49854
+      attendance: 3131
+      capacity_pct: 31.0
+      performances: 0
+    - week: "1981-11-22"
+      gross: 84307
+      attendance: 3912
+      capacity_pct: 38.0
+      performances: 7
+    - week: "1981-11-29"
+      gross: 60037
+      attendance: 2592
+      capacity_pct: 25.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 41043
+      attendance: 1914
+      capacity_pct: 19.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 35783
+      attendance: 1926
+      capacity_pct: 19.0
+      performances: 8
 wikipedia:
   title: "The First (musical)"
   url: "https://en.wikipedia.org/wiki/The_First_%28musical%29"
@@ -914,10 +954,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -934,6 +972,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1170,7 +1211,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1981-10-25 |
+| Last report | 1981-12-13 |
+| Total gross | $427,964 |
+| Paid attendance | 24,786 |
+| Reported performances | 31 |
+| Average ticket | $17.27 |
+| Average capacity | 30.2% |
+| Best week | 1981-11-22 · $84,307 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1197,17 +1250,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The First (musical)](https://en.wikipedia.org/wiki/The_First_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-first-4145): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

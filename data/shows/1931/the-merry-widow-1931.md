@@ -443,6 +443,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Lehár"
+      person_id: "36252"
     - department: "writing"
       role: "bookwriter"
       name: "Leo Stein"
@@ -451,12 +455,24 @@ people:
       role: "Source Material"
       name: "Henri Meilhac"
       person_id: "45914"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
@@ -469,6 +485,14 @@ people:
       person_id: "15936"
     - department: "design"
       role: "Scenic Design"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Baatz"
+      person_id: "15936"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Brooks Costume Company"
       person_id: "13092"
   producers:
@@ -644,6 +668,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Lehár |
 | Musical Director | Louis Kroll |
 | composer | Franz Lehár |
 | lyricist | Adrian Ross |
@@ -653,6 +678,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -661,6 +687,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Brooks Costume Company, Charles Baatz |
+| Scenic Designer | Brooks Costume Company, Charles Baatz |
 | scenic designer | Brooks Costume Company |
 
 ## Producing and Management
@@ -718,3 +745,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merry Widow](https://en.wikipedia.org/wiki/The_Merry_Widow) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merry-widow-11403): opening-night credits, orchestra and understudies.

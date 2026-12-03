@@ -226,19 +226,264 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-03-27"
+  last_week: "1984-02-26"
+  weeks: 49
+  total_gross: 4649370
+  total_attendance: 247296
+  total_performances: 431
+  average_ticket: 18.8
+  average_capacity_pct: 65.2
+  best_week: "1983-04-03"
+  best_week_gross: 396266
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-03-27"
+      gross: 14090
+      attendance: 2923
+      capacity_pct: 91.0
+      performances: 0
+    - week: "1983-04-03"
+      gross: 396266
+      attendance: 14063
+      capacity_pct: 73.0
+      performances: 12
+    - week: "1983-04-10"
+      gross: 95466
+      attendance: 7348
+      capacity_pct: 67.0
+      performances: 17
+    - week: "1983-04-17"
+      gross: 347931
+      attendance: 11728
+      capacity_pct: 72.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 82623
+      attendance: 4687
+      capacity_pct: 52.0
+      performances: 10
+    - week: "1983-05-01"
+      gross: 85057
+      attendance: 4882
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 89813
+      attendance: 5037
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1983-05-15"
+      gross: 90941
+      attendance: 5282
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1983-05-22"
+      gross: 390771
+      attendance: 17717
+      capacity_pct: 74.0
+      performances: 24
+    - week: "1983-05-29"
+      gross: 330248
+      attendance: 13487
+      capacity_pct: 70.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 93833
+      attendance: 5577
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 95538
+      attendance: 5510
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 85408
+      attendance: 4652
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 87308
+      attendance: 4590
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 81522
+      attendance: 4499
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1983-07-10"
+      gross: 70166
+      attendance: 3843
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1983-07-17"
+      gross: 77988
+      attendance: 4657
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1983-07-24"
+      gross: 73189
+      attendance: 4317
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-07-31"
+      gross: 71792
+      attendance: 4103
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1983-08-07"
+      gross: 75541
+      attendance: 4475
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-08-14"
+      gross: 81711
+      attendance: 4735
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1983-08-21"
+      gross: 75475
+      attendance: 4344
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-08-28"
+      gross: 72198
+      attendance: 4792
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1983-09-04"
+      gross: 64676
+      attendance: 3773
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1983-09-11"
+      gross: 48414
+      attendance: 3183
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-09-18"
+      gross: 50521
+      attendance: 2987
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1983-09-25"
+      gross: 62673
+      attendance: 3458
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1983-10-02"
+      gross: 71311
+      attendance: 4466
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-10-09"
+      gross: 86936
+      attendance: 4952
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1983-10-16"
+      gross: 87742
+      attendance: 5242
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1983-10-23"
+      gross: 90893
+      attendance: 5237
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1983-10-30"
+      gross: 81217
+      attendance: 4520
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1983-11-06"
+      gross: 78206
+      attendance: 3821
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1983-11-13"
+      gross: 88344
+      attendance: 4948
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1983-11-20"
+      gross: 76902
+      attendance: 4416
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1983-11-27"
+      gross: 84980
+      attendance: 4370
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 58012
+      attendance: 3441
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1983-12-11"
+      gross: 54191
+      attendance: 3178
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 40819
+      attendance: 2886
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 31120
+      attendance: 2380
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 87468
+      attendance: 4677
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 52167
+      attendance: 3255
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 50516
+      attendance: 3326
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-01-22"
+      gross: 42401
+      attendance: 2853
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1984-01-29"
+      gross: 46822
+      attendance: 3138
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 34369
+      attendance: 2583
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 40150
+      attendance: 2653
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 73443
+      attendance: 4551
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1984-02-26"
+      gross: 100202
+      attendance: 5754
+      capacity_pct: 89.0
+      performances: 8
 wikipedia:
   title: "'night, Mother"
   url: "https://en.wikipedia.org/wiki/%27night%2C_Mother"
@@ -377,11 +622,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -397,6 +640,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -531,7 +777,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 49 |
+| First report | 1983-03-27 |
+| Last report | 1984-02-26 |
+| Total gross | $4,649,370 |
+| Paid attendance | 247,296 |
+| Reported performances | 431 |
+| Average ticket | $18.80 |
+| Average capacity | 65.2% |
+| Best week | 1983-04-03 · $396,266 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -563,16 +821,14 @@ By the end of the evening, Thelma concludes that she has never really known her 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — ['night, Mother](https://en.wikipedia.org/wiki/%27night%2C_Mother) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-mother-4214): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

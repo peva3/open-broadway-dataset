@@ -252,6 +252,10 @@ people:
       role: "Incidental Music"
       name: "Herbert Manges"
       person_id: "46666"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Manges"
+      person_id: "46666"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -272,12 +276,20 @@ people:
       role: "Assistant Director"
       name: "Emmett Rogers"
       person_id: "30968"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -434,6 +446,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Herbert Manges |
+| Incidental music by | Herbert Manges |
 | composer (incidental music) | Herbert Manges |
 
 ## Direction and Choreography
@@ -441,6 +454,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Emmett Rogers |
+| Director | Margaret Webster |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
 
@@ -449,6 +463,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -507,3 +522,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-richard-ii-476664): opening-night credits, orchestra and understudies.

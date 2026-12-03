@@ -228,6 +228,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Happy, Bernard, Stanley"
+      performer: "Patrick Boll"
+      person_id: "87149"
+      covers: null
+      start: null
+      end: null
+    - character: "The Woman, Jenny, Letta"
+      performer: "Kathryn Layng"
+      person_id: "62649"
+      covers: null
+      start: null
+      end: null
+    - character: "Charley, Uncle Ben"
+      performer: "Edwin C Owens"
+      person_id: "28450"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,6 +255,10 @@ people:
       person_id: "93270"
     - department: "music"
       role: "Composer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "music"
+      role: "Incidental music by"
       name: "Richard Woodbury"
       person_id: "93270"
     - department: "writing"
@@ -255,6 +277,10 @@ people:
       role: "Dramaturg"
       name: "Tom Creamer"
       person_id: "105341"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Robert Falls"
@@ -343,6 +369,38 @@ people:
       role: "Jujamcyn Theaters Chairman"
       name: "James H. Binger"
       person_id: "pbp-jameshbinger"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Birgit Rattenborg Wise"
+      person_id: "11659"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael S Philippi"
+      person_id: "79138"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Jane Mancini"
+      person_id: "52672"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Paula Sjoblom"
+      person_id: "pbp-paulasjoblom"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Elea Crowther"
+      person_id: "pbp-eleacrowther"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Peter West"
+      person_id: "89473"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -471,6 +529,18 @@ people:
     - role: "Stage Manager"
       name: "Philip Cusack"
       person_id: "89695"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Internet Marketing"
+      name: "BuyBroadway"
+      person_id: "ibdbp-buybroadway"
+    - role: "Internet Marketing"
+      name: "Toby J. Simkin"
+      person_id: "ibdbp-tobyjsimkin"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1102,10 +1172,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bernard; Happy; Stanley | Steve Cell | Understudy/Swing |
 | Biff; Happy | David Mogentale | Understudy/Swing |
+| Charley, Uncle Ben | Edwin C Owens | Understudy/Swing |
 | Charley; Uncle Ben | Philip LeStrange | Understudy/Swing |
+| Happy, Bernard, Stanley | Patrick Boll | Understudy/Swing |
 | Howard Wagner | Kent Klineman | Understudy/Swing |
 | Jenny; Letta; Miss Forsythe; The Woman | Nina Landey | Understudy/Swing |
 | Linda | Barbara Eda Young | Understudy/Swing |
+| The Woman, Jenny, Letta | Kathryn Layng | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1126,6 +1199,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Richard Woodbury |
+| Incidental music by | Richard Woodbury |
 | composer (incidental music) | Richard Woodbury |
 
 ## Direction and Choreography
@@ -1148,13 +1222,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Elea Crowther |
+| Assistant Costume Design by | Elea Crowther |
 | Assistant Lighting Design | Peter West |
+| Assistant Lighting Design by | Peter West |
 | Assistant Scenic Design | Jane Mancini, Paula Sjoblom |
+| Assistant Scenic Design by | Jane Mancini, Paula Sjoblom |
 | Costume Design | Birgit Rattenborg Wise |
+| Costume Designer | Birgit Rattenborg Wise |
 | Jujamcyn Theaters Chairman | James H. Binger |
 | Lighting Design | Michael S Philippi |
+| Lighting Designer | Michael S Philippi |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | costume designer | Birgit Rattenborg Wise |
 | lighting designer | Michael Philippi |
 | scenic designer | Mark Wendland |
@@ -1175,12 +1256,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Chicago Casting | Tara Lonzo |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole, Steven Chaikelson |
 | General Press Representative | Richard Kornberg &amp; Associates |
+| Internet Marketing | BuyBroadway, Toby J. Simkin |
 | Marketing | Scott Walton Communications |
 | Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
 | Production Stage Manager | Jane Grey-Jones, Joseph Drummond |
@@ -1274,6 +1356,7 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-of-a-salesman-6286): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -348,14 +348,14 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1987-04-19"
   last_week: "1987-08-02"
-  weeks: 15
-  total_gross: 2332943
-  total_attendance: 77115
-  total_performances: 105
-  average_ticket: 30.25
+  weeks: 16
+  total_gross: 2492885
+  total_attendance: 82271
+  total_performances: 113
+  average_ticket: 30.3
   average_capacity_pct: 58.3
   best_week: "1987-05-10"
   best_week_gross: 226835
@@ -390,6 +390,11 @@ box_office:
       gross: 198347
       attendance: 6761
       capacity_pct: 76.69
+      performances: 8
+    - week: "1987-05-31"
+      gross: 159942
+      attendance: 5156
+      capacity_pct: 58.0
       performances: 8
     - week: "1987-06-07"
       gross: 157333
@@ -502,7 +507,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -653,13 +658,13 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 15 |
+| Reported weeks | 16 |
 | First report | 1987-04-19 |
 | Last report | 1987-08-02 |
-| Total gross | $2,332,943 |
-| Paid attendance | 77,115 |
-| Reported performances | 105 |
-| Average ticket | $30.25 |
+| Total gross | $2,492,885 |
+| Paid attendance | 82,271 |
+| Reported performances | 113 |
+| Average ticket | $30.30 |
 | Average capacity | 58.3% |
 | Best week | 1987-05-10 · $226,835 |
 
@@ -704,5 +709,5 @@ Alfred Doolittle, Eliza's father and a dustman, then arrives. He first appears t
 - `wikipedia` — [Pygmalion (play)](https://en.wikipedia.org/wiki/Pygmalion_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/pygmalion-plymouth-theatre-vault-0000009563): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pygmalion-4468): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

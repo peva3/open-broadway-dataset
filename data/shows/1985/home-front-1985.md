@@ -264,19 +264,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-12-30"
+  last_week: "1985-01-13"
+  weeks: 3
+  total_gross: 156133
+  total_attendance: 9180
+  total_performances: 13
+  average_ticket: 17.01
+  average_capacity_pct: 34.7
+  best_week: "1985-01-13"
+  best_week_gross: 63281
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-12-30"
+      gross: 40036
+      attendance: 1919
+      capacity_pct: 22.0
+      performances: 0
+    - week: "1985-01-06"
+      gross: 52816
+      attendance: 3175
+      capacity_pct: 36.0
+      performances: 5
+    - week: "1985-01-13"
+      gross: 63281
+      attendance: 4086
+      capacity_pct: 46.0
+      performances: 8
 wikipedia:
   title: "Home Front (play)"
   url: "https://en.wikipedia.org/wiki/Home_Front_%28play%29"
@@ -295,11 +310,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -317,6 +330,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Home Front
@@ -448,7 +464,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1984-12-30 |
+| Last report | 1985-01-13 |
+| Total gross | $156,133 |
+| Paid attendance | 9,180 |
+| Reported performances | 13 |
+| Average ticket | $17.01 |
+| Average capacity | 34.7% |
+| Best week | 1985-01-13 · $63,281 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -465,16 +493,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Home Front (play)](https://en.wikipedia.org/wiki/Home_Front_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/home-front-4355): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

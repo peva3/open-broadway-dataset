@@ -1034,19 +1034,354 @@ people:
       character: "Swing; Melvin Franklin; Otis Williams"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2019-03-03"
+  last_week: "2022-01-16"
+  weeks: 67
+  total_gross: 84225731
+  total_attendance: 663794
+  total_performances: 485
+  average_ticket: 126.89
+  average_capacity_pct: 91.6
+  best_week: "2019-12-29"
+  best_week_gross: 1865017
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2019-03-03"
+      gross: 472627
+      attendance: 4164
+      capacity_pct: 97.0
+      performances: 0
+    - week: "2019-03-10"
+      gross: 872597
+      attendance: 9233
+      capacity_pct: 93.0
+      performances: 0
+    - week: "2019-03-17"
+      gross: 949781
+      attendance: 9810
+      capacity_pct: 98.0
+      performances: 0
+    - week: "2019-03-24"
+      gross: 1102218
+      attendance: 11378
+      capacity_pct: 100.0
+      performances: 4
+    - week: "2019-03-31"
+      gross: 1330046
+      attendance: 11176
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2019-04-07"
+      gross: 1337083
+      attendance: 10943
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2019-04-14"
+      gross: 1342738
+      attendance: 11009
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-04-21"
+      gross: 1396582
+      attendance: 11282
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2019-04-28"
+      gross: 1445892
+      attendance: 11365
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-05-05"
+      gross: 1445734
+      attendance: 11242
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2019-05-12"
+      gross: 1494459
+      attendance: 11365
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-05-19"
+      gross: 1463394
+      attendance: 11373
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-05-26"
+      gross: 1576625
+      attendance: 11378
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-06-02"
+      gross: 1513346
+      attendance: 11357
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-06-09"
+      gross: 1548022
+      attendance: 11392
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-06-16"
+      gross: 1604639
+      attendance: 11392
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-06-23"
+      gross: 1590238
+      attendance: 11392
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-06-30"
+      gross: 1565260
+      attendance: 11352
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-07-07"
+      gross: 1494677
+      attendance: 11292
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2019-07-14"
+      gross: 1306280
+      attendance: 9887
+      capacity_pct: 99.0
+      performances: 7
+    - week: "2019-07-21"
+      gross: 1559925
+      attendance: 11376
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-07-28"
+      gross: 1526427
+      attendance: 11366
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-08-04"
+      gross: 1482201
+      attendance: 11300
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2019-08-11"
+      gross: 1466394
+      attendance: 11098
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-08-18"
+      gross: 1429585
+      attendance: 11097
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-08-25"
+      gross: 1444757
+      attendance: 11188
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2019-09-01"
+      gross: 1571126
+      attendance: 11381
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-09-08"
+      gross: 1421018
+      attendance: 11188
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2019-09-15"
+      gross: 1512149
+      attendance: 11273
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2019-09-22"
+      gross: 1529416
+      attendance: 11214
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2019-09-29"
+      gross: 1486705
+      attendance: 11005
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-10-06"
+      gross: 1498491
+      attendance: 10926
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2019-10-13"
+      gross: 1585819
+      attendance: 11365
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2019-10-20"
+      gross: 1547413
+      attendance: 11004
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-10-27"
+      gross: 1530810
+      attendance: 11082
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-11-03"
+      gross: 1372643
+      attendance: 11036
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-11-10"
+      gross: 1519668
+      attendance: 10822
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2019-11-17"
+      gross: 1440028
+      attendance: 10572
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2019-11-24"
+      gross: 1416921
+      attendance: 10642
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2019-12-01"
+      gross: 1596418
+      attendance: 10870
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2019-12-08"
+      gross: 1710068
+      attendance: 11089
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2019-12-15"
+      gross: 1671951
+      attendance: 11200
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2019-12-22"
+      gross: 1532603
+      attendance: 10842
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2019-12-29"
+      gross: 1865017
+      attendance: 11305
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2020-01-05"
+      gross: 1507514
+      attendance: 11022
+      capacity_pct: 86.0
+      performances: 9
+    - week: "2020-01-12"
+      gross: 1266884
+      attendance: 10168
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2020-01-19"
+      gross: 1359169
+      attendance: 10780
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2020-01-26"
+      gross: 1254912
+      attendance: 10180
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2020-02-02"
+      gross: 1153957
+      attendance: 10195
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2020-02-09"
+      gross: 1199875
+      attendance: 10279
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2020-02-16"
+      gross: 1339322
+      attendance: 10797
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2020-02-23"
+      gross: 1187875
+      attendance: 10461
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2020-03-01"
+      gross: 1015750
+      attendance: 9364
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2020-03-08"
+      gross: 920904
+      attendance: 9160
+      capacity_pct: 80.0
+      performances: 8
+    - week: "2021-10-17"
+      gross: 297917
+      attendance: 2708
+      capacity_pct: 95.0
+      performances: 2
+    - week: "2021-10-24"
+      gross: 983533
+      attendance: 8019
+      capacity_pct: 80.0
+      performances: 7
+    - week: "2021-10-31"
+      gross: 714224
+      attendance: 6738
+      capacity_pct: 68.0
+      performances: 7
+    - week: "2021-11-07"
+      gross: 768628
+      attendance: 7206
+      capacity_pct: 72.0
+      performances: 7
+    - week: "2021-11-14"
+      gross: 822104
+      attendance: 8046
+      capacity_pct: 81.0
+      performances: 7
+    - week: "2021-11-21"
+      gross: 670164
+      attendance: 6790
+      capacity_pct: 68.0
+      performances: 7
+    - week: "2021-11-28"
+      gross: 780520
+      attendance: 6986
+      capacity_pct: 70.0
+      performances: 7
+    - week: "2021-12-05"
+      gross: 684685
+      attendance: 6512
+      capacity_pct: 76.0
+      performances: 6
+    - week: "2021-12-12"
+      gross: 899781
+      attendance: 8062
+      capacity_pct: 81.0
+      performances: 7
+    - week: "2021-12-19"
+      gross: 101947
+      attendance: 1001
+      capacity_pct: 70.0
+      performances: 1
+    - week: "2022-01-02"
+      gross: 481651
+      attendance: 4981
+      capacity_pct: 50.0
+      performances: 7
+    - week: "2022-01-09"
+      gross: 469646
+      attendance: 5452
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2022-01-16"
+      gross: 774978
+      attendance: 8864
+      capacity_pct: 78.0
+      performances: 8
 wikipedia:
   title: "Ain't Too Proud"
   url: "https://en.wikipedia.org/wiki/Ain%27t_Too_Proud"
@@ -1410,11 +1745,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1430,6 +1763,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1699,7 +2035,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 67 |
+| First report | 2019-03-03 |
+| Last report | 2022-01-16 |
+| Total gross | $84,225,731 |
+| Paid attendance | 663,794 |
+| Reported performances | 485 |
+| Average ticket | $126.89 |
+| Average capacity | 91.6% |
+| Best week | 2019-12-29 · $1,865,017 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1746,11 +2094,8 @@ Follow The Temptations’ extraordinary journey from the streets of Detroit to t
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1758,5 +2103,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Ain't Too Proud](https://en.wikipedia.org/wiki/Ain%27t_Too_Proud) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aint-too-proud-520004): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

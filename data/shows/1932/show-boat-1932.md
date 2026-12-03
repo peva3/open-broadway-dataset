@@ -854,6 +854,14 @@ people:
       role: "Musical Director"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
@@ -862,6 +870,10 @@ people:
       role: "Source Material (from the novel)"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer"
       name: "Sammy Lee"
@@ -882,6 +894,10 @@ people:
       role: "Technical Director"
       name: "T Bernard McDonald"
       person_id: "102755"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -896,6 +912,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -928,6 +952,9 @@ people:
       name: "Nick Holde"
       person_id: "84668"
     - role: "Press Representative"
+      name: "Arthur J Levy"
+      person_id: "7089"
+    - role: "General Press Representative"
       name: "Arthur J Levy"
       person_id: "7089"
   orchestra: []
@@ -1161,6 +1188,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Oscar Bradley, Sammy Lee |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -1172,6 +1201,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
 | Choreography | Sammy Lee |
 | Director | Oscar Hammerstein II |
 | Technical Director | T Bernard McDonald |
@@ -1183,7 +1213,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1200,6 +1232,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Murry Cohn |
 | General Manager | Nick Holde |
+| General Press Representative | Arthur J Levy |
 | Press Representative | Arthur J Levy |
 | Stage Manager | Herbert Burns |
 | assistant stage manager | Murry Cohn |
@@ -1260,3 +1293,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/show-boat-casino-theatre-vault-0000003846): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-boat-11593): opening-night credits, orchestra and understudies.

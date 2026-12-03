@@ -276,19 +276,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-02"
+  last_week: "1981-01-04"
+  weeks: 10
+  total_gross: 469306
+  total_attendance: 37509
+  total_performances: 72
+  average_ticket: 12.51
+  average_capacity_pct: 46.9
+  best_week: "1981-01-04"
+  best_week_gross: 63278
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-02"
+      gross: 49821
+      attendance: 5793
+      capacity_pct: 72.0
+      performances: 1
+    - week: "1980-11-09"
+      gross: 40457
+      attendance: 2441
+      capacity_pct: 35.0
+      performances: 7
+    - week: "1980-11-16"
+      gross: 59309
+      attendance: 5809
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 52645
+      attendance: 5111
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 51580
+      attendance: 3411
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 39593
+      attendance: 2706
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 31138
+      attendance: 2266
+      capacity_pct: 28.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 32773
+      attendance: 2270
+      capacity_pct: 28.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 48712
+      attendance: 3231
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 63278
+      attendance: 4471
+      capacity_pct: 55.0
+      performances: 8
 wikipedia:
   title: "A Life (play)"
   url: "https://en.wikipedia.org/wiki/A_Life_%28play%29"
@@ -382,11 +432,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -403,6 +451,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -541,7 +592,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1980-11-02 |
+| Last report | 1981-01-04 |
+| Total gross | $469,306 |
+| Paid attendance | 37,509 |
+| Reported performances | 72 |
+| Average ticket | $12.51 |
+| Average capacity | 46.9% |
+| Best week | 1981-01-04 · $63,278 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -568,17 +631,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Life (play)](https://en.wikipedia.org/wiki/A_Life_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-life-4071): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -542,19 +542,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-11-06"
+  last_week: "1983-12-04"
+  weeks: 5
+  total_gross: 176998
+  total_attendance: 11059
+  total_performances: 28
+  average_ticket: 16.0
+  average_capacity_pct: 23.6
+  best_week: "1983-11-13"
+  best_week_gross: 48679
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-11-06"
+      gross: 34765
+      attendance: 2737
+      capacity_pct: 29.0
+      performances: 0
+    - week: "1983-11-13"
+      gross: 48679
+      attendance: 2960
+      capacity_pct: 32.0
+      performances: 4
+    - week: "1983-11-20"
+      gross: 33965
+      attendance: 2364
+      capacity_pct: 25.0
+      performances: 8
+    - week: "1983-11-27"
+      gross: 36951
+      attendance: 1837
+      capacity_pct: 20.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 22638
+      attendance: 1161
+      capacity_pct: 12.0
+      performances: 8
 wikipedia:
   title: "Amen Corner (musical)"
   url: "https://en.wikipedia.org/wiki/Amen_Corner_%28musical%29"
@@ -588,11 +613,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -608,6 +631,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -799,7 +825,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1983-11-06 |
+| Last report | 1983-12-04 |
+| Total gross | $176,998 |
+| Paid attendance | 11,059 |
+| Reported performances | 28 |
+| Average ticket | $16.00 |
+| Average capacity | 23.6% |
+| Best week | 1983-11-13 · $48,679 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -823,15 +861,13 @@ Margaret struggles with her feelings for her husband, who says he still loves he
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amen Corner (musical)](https://en.wikipedia.org/wiki/Amen_Corner_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amen-corner-4237): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

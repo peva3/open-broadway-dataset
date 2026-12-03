@@ -227,28 +227,43 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1991-10-20"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1991-10-13"
   last_week: "1991-12-08"
-  weeks: 5
-  total_gross: 373748
-  total_attendance: 17043
-  total_performances: 32
-  average_ticket: 21.93
-  average_capacity_pct: 85.4
+  weeks: 9
+  total_gross: 635768
+  total_attendance: 29202
+  total_performances: 49
+  average_ticket: 21.77
+  average_capacity_pct: 81.3
   best_week: "1991-11-17"
   best_week_gross: 89912
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1991-10-13"
+      gross: 63413
+      attendance: 2651
+      capacity_pct: 76.0
+      performances: 0
     - week: "1991-10-20"
       gross: 80446
       attendance: 3336
       capacity_pct: 83.57
       performances: 0
+    - week: "1991-10-27"
+      gross: 78489
+      attendance: 3494
+      capacity_pct: 78.0
+      performances: 1
     - week: "1991-11-03"
       gross: 80669
       attendance: 3518
       capacity_pct: 88.13
+      performances: 8
+    - week: "1991-11-10"
+      gross: 83018
+      attendance: 3575
+      capacity_pct: 90.0
       performances: 8
     - week: "1991-11-17"
       gross: 89912
@@ -259,6 +274,11 @@ box_office:
       gross: 80761
       attendance: 3732
       capacity_pct: 93.49
+      performances: 8
+    - week: "1991-12-01"
+      gross: 37100
+      attendance: 2439
+      capacity_pct: 61.0
       performances: 8
     - week: "1991-12-08"
       gross: 41960
@@ -318,7 +338,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -454,14 +474,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 5 |
-| First report | 1991-10-20 |
+| Reported weeks | 9 |
+| First report | 1991-10-13 |
 | Last report | 1991-12-08 |
-| Total gross | $373,748 |
-| Paid attendance | 17,043 |
-| Reported performances | 32 |
-| Average ticket | $21.93 |
-| Average capacity | 85.4% |
+| Total gross | $635,768 |
+| Paid attendance | 29,202 |
+| Reported performances | 49 |
+| Average ticket | $21.77 |
+| Average capacity | 81.3% |
 | Best week | 1991-11-17 · $89,912 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -501,5 +521,5 @@ Flags: `no-understudies`
 - `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-homecoming-criterion-center-stage-right-vault-0000003840): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-homecoming-4648): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

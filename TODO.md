@@ -133,7 +133,7 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
-| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 101,388 people, 462,123 credits, 15,843 award lines, 55,430 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
+| M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 101,388 people, 463,229 credits, 15,843 award lines, 63,721 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
 | M2 Entity resolution | 8 | ✅ 674 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 101,388, credits 462,123 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
 | M3 Read API and search | 8 | ✅ Folded `search_key` + `LIKE` search ranked by prefix match, Pydantic response models, generated `web/lib/api-types.ts`, and `export-web` JSON dump (7,360 productions, 91,066 people, 223 venues) | Contract tests pass; pagination, filters and 404 behaviour covered; `test_client_types` fails if the client is stale |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |

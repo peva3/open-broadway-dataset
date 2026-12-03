@@ -194,24 +194,79 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-10-29"
-  last_week: "1995-10-29"
-  weeks: 1
-  total_gross: 102792
-  total_attendance: 3763
-  total_performances: 1
-  average_ticket: 27.32
-  average_capacity_pct: 42.8
-  best_week: "1995-10-29"
-  best_week_gross: 102792
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1995-10-22"
+  last_week: "1996-01-07"
+  weeks: 12
+  total_gross: 2483746
+  total_attendance: 69351
+  total_performances: 81
+  average_ticket: 35.81
+  average_capacity_pct: 68.2
+  best_week: "1995-12-31"
+  best_week_gross: 395249
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1995-10-22"
+      gross: 50938
+      attendance: 1447
+      capacity_pct: 44.0
+      performances: 0
     - week: "1995-10-29"
       gross: 102792
       attendance: 3763
       capacity_pct: 42.84
       performances: 1
+    - week: "1995-11-05"
+      gross: 179827
+      attendance: 5512
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1995-11-12"
+      gross: 195763
+      attendance: 6058
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1995-11-19"
+      gross: 193730
+      attendance: 6199
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-11-26"
+      gross: 266364
+      attendance: 7026
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1995-12-03"
+      gross: 184526
+      attendance: 5581
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1995-12-10"
+      gross: 214642
+      attendance: 6210
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-12-17"
+      gross: 181682
+      attendance: 5640
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1995-12-24"
+      gross: 215914
+      attendance: 5575
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1995-12-31"
+      gross: 395249
+      attendance: 8566
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1996-01-07"
+      gross: 302319
+      attendance: 7774
+      capacity_pct: 89.0
+      performances: 8
 wikipedia:
   title: "Fool Moon"
   url: "https://en.wikipedia.org/wiki/Fool_Moon"
@@ -251,7 +306,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -383,15 +438,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1 |
-| First report | 1995-10-29 |
-| Last report | 1995-10-29 |
-| Total gross | $102,792 |
-| Paid attendance | 3,763 |
-| Reported performances | 1 |
-| Average ticket | $27.32 |
-| Average capacity | 42.8% |
-| Best week | 1995-10-29 · $102,792 |
+| Reported weeks | 12 |
+| First report | 1995-10-22 |
+| Last report | 1996-01-07 |
+| Total gross | $2,483,746 |
+| Paid attendance | 69,351 |
+| Reported performances | 81 |
+| Average ticket | $35.81 |
+| Average capacity | 68.2% |
+| Best week | 1995-12-31 · $395,249 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -426,4 +481,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fool-moon-ambassador-theatre-vault-0000000978): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fool-moon-4311): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

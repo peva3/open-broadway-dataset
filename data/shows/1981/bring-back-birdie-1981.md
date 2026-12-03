@@ -687,19 +687,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-02-01"
+  last_week: "1981-03-08"
+  weeks: 6
+  total_gross: 428030
+  total_attendance: 27822
+  total_performances: 4
+  average_ticket: 15.38
+  average_capacity_pct: 45.2
+  best_week: "1981-02-15"
+  best_week_gross: 93030
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-02-01"
+      gross: 88017
+      attendance: 6982
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1981-02-08"
+      gross: 64417
+      attendance: 4599
+      capacity_pct: 45.0
+      performances: 0
+    - week: "1981-02-15"
+      gross: 93030
+      attendance: 5763
+      capacity_pct: 56.0
+      performances: 0
+    - week: "1981-02-22"
+      gross: 81689
+      attendance: 5038
+      capacity_pct: 49.0
+      performances: 0
+    - week: "1981-03-01"
+      gross: 42738
+      attendance: 2570
+      capacity_pct: 25.0
+      performances: 0
+    - week: "1981-03-08"
+      gross: 58139
+      attendance: 2870
+      capacity_pct: 28.0
+      performances: 4
 wikipedia:
   title: "Bring Back Birdie"
   url: "https://en.wikipedia.org/wiki/Bring_Back_Birdie"
@@ -748,12 +778,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -769,6 +797,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -988,7 +1019,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1981-02-01 |
+| Last report | 1981-03-08 |
+| Total gross | $428,030 |
+| Paid attendance | 27,822 |
+| Reported performances | 4 |
+| Average ticket | $15.38 |
+| Average capacity | 45.2% |
+| Best week | 1981-02-15 · $93,030 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1021,16 +1064,14 @@ Albert manages to convince Conrad to try a comeback. They book him to appear at 
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring Back Birdie](https://en.wikipedia.org/wiki/Bring_Back_Birdie) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bring-back-birdie-4100): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

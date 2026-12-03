@@ -434,6 +434,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -452,6 +456,10 @@ people:
       person_id: "32307"
     - department: "design"
       role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
   producers:
@@ -624,7 +632,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
 
 ## Direction and Choreography
 
@@ -635,6 +645,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eugene B Dunkel |
+| Scenic Designer | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
@@ -691,3 +702,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-yeomen-of-the-guard-11972): opening-night credits, orchestra and understudies.

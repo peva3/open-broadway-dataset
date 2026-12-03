@@ -519,19 +519,74 @@ people:
       character: "Sgt. Merwin J. Toomey"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-03-24"
   last_week: "1986-06-29"
-  weeks: 56
-  total_gross: 10760653
-  total_attendance: 410573
-  total_performances: 448
-  average_ticket: 26.21
-  average_capacity_pct: 68.6
+  weeks: 67
+  total_gross: 13751235
+  total_attendance: 519664
+  total_performances: 524
+  average_ticket: 26.46
+  average_capacity_pct: 72.6
   best_week: "1985-06-23"
   best_week_gross: 311884
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-03-24"
+      gross: 194015
+      attendance: 8521
+      capacity_pct: 80.0
+      performances: 0
+    - week: "1985-03-31"
+      gross: 170062
+      attendance: 6518
+      capacity_pct: 61.0
+      performances: 4
+    - week: "1985-04-07"
+      gross: 257135
+      attendance: 10146
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 290350
+      attendance: 9916
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 291817
+      attendance: 10408
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 301116
+      attendance: 10709
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 301358
+      attendance: 10730
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 300210
+      attendance: 10736
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 304797
+      attendance: 10859
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 306186
+      attendance: 10679
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 273536
+      attendance: 9869
+      capacity_pct: 92.0
+      performances: 8
     - week: "1985-06-09"
       gross: 306839
       attendance: 10831
@@ -1014,7 +1069,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1204,14 +1259,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 56 |
-| First report | 1985-06-09 |
+| Reported weeks | 67 |
+| First report | 1985-03-24 |
 | Last report | 1986-06-29 |
-| Total gross | $10,760,653 |
-| Paid attendance | 410,573 |
-| Reported performances | 448 |
-| Average ticket | $26.21 |
-| Average capacity | 68.6% |
+| Total gross | $13,751,235 |
+| Paid attendance | 519,664 |
+| Reported performances | 524 |
+| Average ticket | $26.46 |
+| Average capacity | 72.6% |
 | Best week | 1985-06-23 · $311,884 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1257,6 +1312,6 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Biloxi Blues](https://en.wikipedia.org/wiki/Biloxi_Blues) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/biloxi-blues-4366): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

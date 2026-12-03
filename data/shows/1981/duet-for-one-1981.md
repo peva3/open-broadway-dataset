@@ -233,19 +233,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-12-13"
+  last_week: "1982-01-03"
+  weeks: 4
+  total_gross: 230059
+  total_attendance: 12300
+  total_performances: 20
+  average_ticket: 18.7
+  average_capacity_pct: 37.8
+  best_week: "1982-01-03"
+  best_week_gross: 79805
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-12-13"
+      gross: 63376
+      attendance: 3343
+      capacity_pct: 45.0
+      performances: 0
+    - week: "1981-12-20"
+      gross: 51674
+      attendance: 2761
+      capacity_pct: 33.0
+      performances: 4
+    - week: "1981-12-27"
+      gross: 35204
+      attendance: 1726
+      capacity_pct: 20.0
+      performances: 8
+    - week: "1982-01-03"
+      gross: 79805
+      attendance: 4470
+      capacity_pct: 53.0
+      performances: 8
 wikipedia:
   title: "Duet for One"
   url: "https://en.wikipedia.org/wiki/Duet_for_One"
@@ -264,11 +284,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -285,6 +303,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Duet for One
@@ -410,7 +431,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1981-12-13 |
+| Last report | 1982-01-03 |
+| Total gross | $230,059 |
+| Paid attendance | 12,300 |
+| Reported performances | 20 |
+| Average ticket | $18.70 |
+| Average capacity | 37.8% |
+| Best week | 1982-01-03 · $79,805 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -427,15 +460,13 @@ Stephanie Anderson, a world-famous violinist, becomes unable to play because of 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Duet for One](https://en.wikipedia.org/wiki/Duet_for_One) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/duet-for-one-4151): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

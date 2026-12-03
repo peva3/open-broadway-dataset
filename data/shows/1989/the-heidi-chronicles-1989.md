@@ -493,19 +493,414 @@ people:
       character: "Heidi Holland"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1989-03-05"
+  last_week: "1990-09-02"
+  weeks: 79
+  total_gross: 13166025
+  total_attendance: 492788
+  total_performances: 622
+  average_ticket: 26.72
+  average_capacity_pct: 72.5
+  best_week: "1989-12-31"
+  best_week_gross: 267253
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1989-03-05"
+      gross: 125274
+      attendance: 5217
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1989-03-12"
+      gross: 165495
+      attendance: 6347
+      capacity_pct: 74.0
+      performances: 6
+    - week: "1989-03-19"
+      gross: 204346
+      attendance: 7753
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1989-03-26"
+      gross: 192802
+      attendance: 7223
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1989-04-02"
+      gross: 205922
+      attendance: 7429
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1989-04-09"
+      gross: 209527
+      attendance: 7433
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1989-04-16"
+      gross: 215186
+      attendance: 7644
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1989-04-23"
+      gross: 217212
+      attendance: 8034
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1989-04-30"
+      gross: 207764
+      attendance: 7360
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1989-05-07"
+      gross: 200590
+      attendance: 7139
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1989-05-14"
+      gross: 218785
+      attendance: 7723
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1989-05-21"
+      gross: 238633
+      attendance: 8207
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1989-05-28"
+      gross: 224354
+      attendance: 8081
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1989-06-04"
+      gross: 185713
+      attendance: 6804
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1989-06-11"
+      gross: 233884
+      attendance: 8308
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1989-06-18"
+      gross: 235036
+      attendance: 8390
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1989-06-25"
+      gross: 242827
+      attendance: 8456
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1989-07-02"
+      gross: 232020
+      attendance: 8349
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1989-07-09"
+      gross: 182337
+      attendance: 7043
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1989-07-16"
+      gross: 219168
+      attendance: 8002
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1989-07-23"
+      gross: 218354
+      attendance: 7964
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1989-07-30"
+      gross: 202277
+      attendance: 7481
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1989-08-06"
+      gross: 207929
+      attendance: 7668
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1989-08-13"
+      gross: 220975
+      attendance: 7944
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1989-08-20"
+      gross: 217090
+      attendance: 7753
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1989-08-27"
+      gross: 177546
+      attendance: 6556
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1989-09-03"
+      gross: 191776
+      attendance: 7119
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1989-09-10"
+      gross: 181313
+      attendance: 6828
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1989-09-17"
+      gross: 213743
+      attendance: 8063
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1989-09-24"
+      gross: 221955
+      attendance: 8390
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1989-10-01"
+      gross: 197415
+      attendance: 7883
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1989-10-08"
+      gross: 203856
+      attendance: 7056
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1989-10-15"
+      gross: 208877
+      attendance: 7204
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1989-10-22"
+      gross: 221016
+      attendance: 7470
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1989-10-29"
+      gross: 206680
+      attendance: 6911
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1989-11-05"
+      gross: 181943
+      attendance: 6097
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1989-11-12"
+      gross: 201219
+      attendance: 6776
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1989-11-19"
+      gross: 193557
+      attendance: 6452
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1989-11-26"
+      gross: 198596
+      attendance: 6324
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1989-12-03"
+      gross: 188682
+      attendance: 6179
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1989-12-10"
+      gross: 195852
+      attendance: 6572
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1989-12-17"
+      gross: 163009
+      attendance: 5790
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1989-12-24"
+      gross: 153388
+      attendance: 5497
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1989-12-31"
+      gross: 267253
+      attendance: 8088
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1990-01-07"
+      gross: 134022
+      attendance: 5281
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1990-01-14"
+      gross: 155759
+      attendance: 5641
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1990-01-21"
+      gross: 144709
+      attendance: 5306
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1990-01-28"
+      gross: 146007
+      attendance: 5371
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1990-02-04"
+      gross: 136379
+      attendance: 5138
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1990-02-11"
+      gross: 136600
+      attendance: 4996
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-02-18"
+      gross: 156090
+      attendance: 5391
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1990-02-25"
+      gross: 131351
+      attendance: 4936
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1990-03-04"
+      gross: 117680
+      attendance: 4325
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1990-03-11"
+      gross: 133481
+      attendance: 4996
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-03-18"
+      gross: 121214
+      attendance: 5136
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1990-03-25"
+      gross: 143027
+      attendance: 5523
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1990-04-01"
+      gross: 126250
+      attendance: 4627
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-04-08"
+      gross: 115847
+      attendance: 4373
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1990-04-15"
+      gross: 132043
+      attendance: 5215
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1990-04-22"
+      gross: 120944
+      attendance: 4654
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-04-29"
+      gross: 130517
+      attendance: 4907
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1990-05-06"
+      gross: 123415
+      attendance: 4653
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-05-13"
+      gross: 107025
+      attendance: 4052
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1990-05-20"
+      gross: 136433
+      attendance: 5128
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1990-05-27"
+      gross: 121310
+      attendance: 4993
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-06-03"
+      gross: 82979
+      attendance: 3972
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1990-06-10"
+      gross: 94285
+      attendance: 4295
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1990-06-17"
+      gross: 104074
+      attendance: 4913
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1990-06-24"
+      gross: 110601
+      attendance: 5031
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-07-01"
+      gross: 87790
+      attendance: 3773
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1990-07-08"
+      gross: 70382
+      attendance: 3591
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1990-07-15"
+      gross: 103168
+      attendance: 5122
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1990-07-22"
+      gross: 96149
+      attendance: 4590
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1990-07-29"
+      gross: 101079
+      attendance: 5094
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1990-08-05"
+      gross: 91767
+      attendance: 4705
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1990-08-12"
+      gross: 115329
+      attendance: 5600
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1990-08-19"
+      gross: 106307
+      attendance: 5037
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-08-26"
+      gross: 114378
+      attendance: 5499
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1990-09-02"
+      gross: 126458
+      attendance: 5917
+      capacity_pct: 69.0
+      performances: 8
 wikipedia:
   title: "The Heidi Chronicles"
   url: "https://en.wikipedia.org/wiki/The_Heidi_Chronicles"
@@ -749,11 +1144,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -769,6 +1162,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -952,7 +1348,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 79 |
+| First report | 1989-03-05 |
+| Last report | 1990-09-02 |
+| Total gross | $13,166,025 |
+| Paid attendance | 492,788 |
+| Reported performances | 622 |
+| Average ticket | $26.72 |
+| Average capacity | 72.5% |
+| Best week | 1989-12-31 · $267,253 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -992,11 +1400,8 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1004,5 +1409,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heidi-chronicles-4538): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

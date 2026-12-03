@@ -38,6 +38,10 @@ people:
       role: "composer"
       name: "Charles Gounod"
       person_id: "16367"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Gounod"
+      person_id: "16367"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,6 +159,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Gounod |
 | composer | Charles Gounod |
 
 ## Direction and Choreography
@@ -222,3 +227,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/faust-13385): opening-night credits, orchestra and understudies.

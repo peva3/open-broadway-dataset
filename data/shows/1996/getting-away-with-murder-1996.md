@@ -421,19 +421,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1996-02-25"
+  last_week: "1996-03-31"
+  weeks: 6
+  total_gross: 1254380
+  total_attendance: 37811
+  total_performances: 17
+  average_ticket: 33.18
+  average_capacity_pct: 68.2
+  best_week: "1996-02-25"
+  best_week_gross: 226155
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1996-02-25"
+      gross: 226155
+      attendance: 7173
+      capacity_pct: 78.0
+      performances: 0
+    - week: "1996-03-03"
+      gross: 191716
+      attendance: 5957
+      capacity_pct: 64.0
+      performances: 0
+    - week: "1996-03-10"
+      gross: 209300
+      attendance: 6142
+      capacity_pct: 66.0
+      performances: 0
+    - week: "1996-03-17"
+      gross: 225680
+      attendance: 6838
+      capacity_pct: 74.0
+      performances: 1
+    - week: "1996-03-24"
+      gross: 210828
+      attendance: 6191
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1996-03-31"
+      gross: 190701
+      attendance: 5510
+      capacity_pct: 60.0
+      performances: 8
 wikipedia:
   title: "Getting Away with Murder (play)"
   url: "https://en.wikipedia.org/wiki/Getting_Away_with_Murder_%28play%29"
@@ -452,11 +482,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -473,6 +501,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Getting Away With Murder
@@ -638,7 +669,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1996-02-25 |
+| Last report | 1996-03-31 |
+| Total gross | $1,254,380 |
+| Paid attendance | 37,811 |
+| Reported performances | 17 |
+| Average ticket | $33.18 |
+| Average capacity | 68.2% |
+| Best week | 1996-02-25 · $226,155 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -657,12 +700,9 @@ This non-musical theatre piece by Stephen Sondheim, co-written with George Furth
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -670,3 +710,4 @@ Flags: `no-box-office`
 - `wikipedia` — [Getting Away with Murder (play)](https://en.wikipedia.org/wiki/Getting_Away_with_Murder_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/getting-away-with-murder-broadhurst-theatre-vault-0000002003): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/getting-away-with-murder-4322): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

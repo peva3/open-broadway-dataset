@@ -372,19 +372,199 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-10-07"
+  last_week: "1985-06-09"
+  weeks: 36
+  total_gross: 2619607
+  total_attendance: 130019
+  total_performances: 276
+  average_ticket: 20.15
+  average_capacity_pct: 42.1
+  best_week: "1984-12-30"
+  best_week_gross: 138301
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-10-07"
+      gross: 34885
+      attendance: 3038
+      capacity_pct: 56.0
+      performances: 0
+    - week: "1984-10-14"
+      gross: 67828
+      attendance: 4641
+      capacity_pct: 53.0
+      performances: 4
+    - week: "1984-10-21"
+      gross: 94952
+      attendance: 4813
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1984-10-28"
+      gross: 107148
+      attendance: 5113
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1984-11-04"
+      gross: 93403
+      attendance: 4070
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 94156
+      attendance: 4057
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 102041
+      attendance: 4270
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 135175
+      attendance: 5276
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 99630
+      attendance: 4218
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 92620
+      attendance: 3838
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 82560
+      attendance: 3602
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 75543
+      attendance: 3069
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 138301
+      attendance: 5811
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 93125
+      attendance: 3877
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1985-01-13"
+      gross: 63384
+      attendance: 2701
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 65081
+      attendance: 2999
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1985-01-27"
+      gross: 55292
+      attendance: 2533
+      capacity_pct: 29.0
+      performances: 8
+    - week: "1985-02-03"
+      gross: 49054
+      attendance: 2346
+      capacity_pct: 27.0
+      performances: 8
+    - week: "1985-02-10"
+      gross: 53918
+      attendance: 2499
+      capacity_pct: 29.0
+      performances: 8
+    - week: "1985-02-17"
+      gross: 80795
+      attendance: 3796
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-02-24"
+      gross: 76690
+      attendance: 3872
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1985-03-03"
+      gross: 54445
+      attendance: 2609
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1985-03-10"
+      gross: 51801
+      attendance: 2581
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1985-03-17"
+      gross: 56365
+      attendance: 2849
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 56245
+      attendance: 3236
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1985-03-31"
+      gross: 51351
+      attendance: 2991
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1985-04-07"
+      gross: 55510
+      attendance: 2677
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 64123
+      attendance: 3120
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 57659
+      attendance: 3006
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 57493
+      attendance: 3575
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 46394
+      attendance: 3305
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 57807
+      attendance: 3720
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 63595
+      attendance: 4145
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 71721
+      attendance: 4506
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 47554
+      attendance: 3248
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1985-06-09"
+      gross: 71963
+      attendance: 4012
+      capacity_pct: 46.0
+      performances: 8
 wikipedia:
   title: "Ma Rainey's Black Bottom"
   url: "https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom"
@@ -508,10 +688,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -527,6 +705,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -690,7 +871,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 36 |
+| First report | 1984-10-07 |
+| Last report | 1985-06-09 |
+| Total gross | $2,619,607 |
+| Paid attendance | 130,019 |
+| Reported performances | 276 |
+| Average ticket | $20.15 |
+| Average capacity | 42.1% |
+| Best week | 1984-12-30 · $138,301 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -719,11 +912,8 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -731,5 +921,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ma-raineys-black-bottom-4346): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

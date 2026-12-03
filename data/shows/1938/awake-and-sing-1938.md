@@ -129,6 +129,14 @@ people:
       role: "Lighting Design"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wood McLane"
+      person_id: "112098"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,7 +277,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Moe Hack |
+| Lighting Designer | Moe Hack |
 | Scenic Design | Wood McLane |
+| Scenic Designer | Wood McLane |
 | lighting designer | Moe Hack |
 | scenic designer | Wood McLane |
 
@@ -328,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/awake-and-sing-broadway-dalys-63rd-street-theatre-1938): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/awake-and-sing-12470): opening-night credits, orchestra and understudies.

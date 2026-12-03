@@ -985,19 +985,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1994-04-17"
+  last_week: "1994-05-22"
+  weeks: 6
+  total_gross: 756503
+  total_attendance: 40023
+  total_performances: 16
+  average_ticket: 18.9
+  average_capacity_pct: 62.3
+  best_week: "1994-05-15"
+  best_week_gross: 163371
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1994-04-17"
+      gross: 55345
+      attendance: 5331
+      capacity_pct: 88.0
+      performances: 0
+    - week: "1994-04-24"
+      gross: 125073
+      attendance: 7782
+      capacity_pct: 64.0
+      performances: 0
+    - week: "1994-05-01"
+      gross: 145488
+      attendance: 7736
+      capacity_pct: 64.0
+      performances: 0
+    - week: "1994-05-08"
+      gross: 143225
+      attendance: 7280
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1994-05-15"
+      gross: 163371
+      attendance: 5949
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1994-05-22"
+      gross: 124001
+      attendance: 5945
+      capacity_pct: 49.0
+      performances: 8
 wikipedia:
   title: "The Best Little Whorehouse Goes Public"
   url: "https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public"
@@ -1076,11 +1106,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1096,6 +1124,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1358,7 +1389,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1994-04-17 |
+| Last report | 1994-05-22 |
+| Total gross | $756,503 |
+| Paid attendance | 40,023 |
+| Reported performances | 16 |
+| Average ticket | $18.90 |
+| Average capacity | 62.3% |
+| Best week | 1994-05-15 · $163,371 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1385,11 +1428,8 @@ The Vegas locale allows for an ongoing parade of barely dressed showgirls in gli
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1397,5 +1437,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Best Little Whorehouse Goes Public](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-best-little-whorehouse-goes-public-4609): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

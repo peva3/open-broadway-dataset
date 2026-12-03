@@ -377,6 +377,10 @@ people:
       role: "Composer"
       name: "Berthold Carrière"
       person_id: "10057"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Berthold Carrière"
+      person_id: "10057"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -522,15 +526,15 @@ people:
       name: "Jerry Altenburg"
       person_id: "54879"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Michael Sharpe"
       person_id: "79166"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Dale Knoth"
       person_id: "20528"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Sharon Reid"
       person_id: "99546"
     - department: "design"
@@ -882,6 +886,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Berthold Carrière |
+| Incidental music by | Berthold Carrière |
 | composer (incidental music) | Berthold Carrière |
 
 ## Direction and Choreography
@@ -905,9 +910,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Dale Knoth, Sharon Reid |
+| Assistant Lighting Design by | Dale Knoth, Sharon Reid |
 | Assistant Lighting Designer | Dale Knoth, Sharon Reid |
-| Associate Costume Design | Michael Sharpe |
+| Associate Costume Design by | Michael Sharpe |
 | Associate Costume Designer | Michael Sharpe |
 | Costume Design | Clare Mitchell |
 | Costume Designer | Clare Mitchell |

@@ -187,19 +187,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-05-13"
+  last_week: "1984-05-20"
+  weeks: 2
+  total_gross: 18324
+  total_attendance: 1318
+  total_performances: 5
+  average_ticket: 13.9
+  average_capacity_pct: 20.0
+  best_week: "1984-05-20"
+  best_week_gross: 11276
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-05-13"
+      gross: 7048
+      attendance: 507
+      capacity_pct: 20.0
+      performances: 0
+    - week: "1984-05-20"
+      gross: 11276
+      attendance: 811
+      capacity_pct: 20.0
+      performances: 5
 wikipedia:
   title: "The Babe"
   url: "https://en.wikipedia.org/wiki/The_Babe"
@@ -220,11 +230,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -241,6 +249,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Babe
@@ -360,7 +371,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1984-05-13 |
+| Last report | 1984-05-20 |
+| Total gross | $18,324 |
+| Paid attendance | 1,318 |
+| Reported performances | 5 |
+| Average ticket | $13.90 |
+| Average capacity | 20.0% |
+| Best week | 1984-05-20 · $11,276 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -383,15 +406,15 @@ The film ends with Ruth broken, trudging alone through the entrance tunnel. He i
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Babe](https://en.wikipedia.org/wiki/The_Babe) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-babe-4338): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

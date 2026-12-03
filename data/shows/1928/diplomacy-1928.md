@@ -148,6 +148,10 @@ people:
       role: "Staging"
       name: "Campbell Gullan"
       person_id: "14106"
+    - department: "direction"
+      role: "Director"
+      name: "Campbell Gullan"
+      person_id: "14106"
   producers:
     - role: "producer"
       name: "George C Tyler"
@@ -286,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Campbell Gullan |
 | Staging | Campbell Gullan |
 | director (staging) | Campbell Gullan |
 
@@ -346,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diplomacy (play)](https://en.wikipedia.org/wiki/Diplomacy_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/diplomacy-9806): opening-night credits, orchestra and understudies.

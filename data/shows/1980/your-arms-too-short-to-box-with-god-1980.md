@@ -513,19 +513,114 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-10-12"
+  weeks: 19
+  total_gross: 1561266
+  total_attendance: 110951
+  total_performances: 149
+  average_ticket: 14.07
+  average_capacity_pct: 69.5
+  best_week: "1980-08-31"
+  best_week_gross: 107325
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 61551
+      attendance: 4181
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 91478
+      attendance: 6451
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 83183
+      attendance: 5830
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 93385
+      attendance: 6614
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 78495
+      attendance: 5519
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 87431
+      attendance: 6284
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 82537
+      attendance: 6313
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 95243
+      attendance: 7026
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 88520
+      attendance: 5516
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 101944
+      attendance: 6877
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 95050
+      attendance: 6397
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 107148
+      attendance: 7297
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 107325
+      attendance: 7220
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 63972
+      attendance: 4535
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 54431
+      attendance: 3686
+      capacity_pct: 80.0
+      performances: 5
+    - week: "1980-09-21"
+      gross: 65398
+      attendance: 5111
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 71807
+      attendance: 5708
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 59044
+      attendance: 4615
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 73324
+      attendance: 5771
+      capacity_pct: 78.0
+      performances: 8
 wikipedia:
   title: "Your Arms Too Short to Box with God"
   url: "https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God"
@@ -561,10 +656,8 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -580,6 +673,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -775,7 +871,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 19 |
+| First report | 1980-06-08 |
+| Last report | 1980-10-12 |
+| Total gross | $1,561,266 |
+| Paid attendance | 110,951 |
+| Reported performances | 149 |
+| Average ticket | $14.07 |
+| Average capacity | 69.5% |
+| Best week | 1980-08-31 · $107,325 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -800,11 +908,10 @@ The Gospel of St. Matthew is retold as a gospel musical, conceived and written b
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
@@ -812,4 +919,5 @@ Flags: `no-understudies`, `no-box-office`
 - `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/your-arms-too-short-to-box-with-god-ambassador-theatre-vault-0000000990): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/your-arms-too-short-to-box-with-god-3958): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

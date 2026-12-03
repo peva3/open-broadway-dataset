@@ -234,6 +234,14 @@ people:
       role: "bookwriter/lyricist"
       name: "\"i\" Dorothy Donnelly"
       person_id: "25032"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Schubert"
+      person_id: "36254"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pierre Dereeder"
+      person_id: "90164"
     - department: "writing"
       role: "source material (based on operetta)"
       name: "AM Willner"
@@ -278,12 +286,20 @@ people:
       role: "Director"
       name: "Edward Scanlon"
       person_id: "28274"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Sam Lamberg"
+      person_id: "98129"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -293,7 +309,19 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
-  crew: []
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
+  crew:
+    - role: "Company Manager"
+      name: "Abe Cohen"
+      person_id: "555"
+    - role: "General Press Representative"
+      name: "CP Greneker"
+      person_id: "13932"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,7 +364,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -438,6 +465,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Schubert |
+| Musical Director | Pierre Dereeder |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 
 ## Direction and Choreography
@@ -445,6 +474,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Edward Scanlon |
+| Stage Director | Sam Lamberg |
 | director | Edward J Scanlon |
 
 ## Design
@@ -452,18 +482,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Abe Cohen |
+| General Press Representative | CP Greneker |
+| Press Representative | Reuben Rabinovitch |
 
 ## Orchestra
 
@@ -496,7 +531,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -509,3 +543,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blossom Time](https://en.wikipedia.org/wiki/Blossom_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blossom-time-11226): opening-night credits, orchestra and understudies.

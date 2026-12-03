@@ -922,19 +922,24 @@ people:
       character: "Donna"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-02-21"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1993-02-14"
   last_week: "1993-08-15"
-  weeks: 24
-  total_gross: 10426688
-  total_attendance: 240866
-  total_performances: 172
+  weeks: 27
+  total_gross: 11456076
+  total_attendance: 264638
+  total_performances: 188
   average_ticket: 43.29
-  average_capacity_pct: 78.8
+  average_capacity_pct: 79.3
   best_week: "1993-03-28"
   best_week_gross: 523983
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1993-02-14"
+      gross: 271573
+      attendance: 4776
+      capacity_pct: 100.0
+      performances: 0
     - week: "1993-02-21"
       gross: 494349
       attendance: 10541
@@ -1019,6 +1024,16 @@ box_office:
       gross: 417637
       attendance: 10333
       capacity_pct: 81.13
+      performances: 8
+    - week: "1993-06-20"
+      gross: 406274
+      attendance: 9518
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1993-06-27"
+      gross: 351541
+      attendance: 9478
+      capacity_pct: 74.0
       performances: 8
     - week: "1993-07-04"
       gross: 288696
@@ -1271,7 +1286,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1533,14 +1548,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 24 |
-| First report | 1993-02-21 |
+| Reported weeks | 27 |
+| First report | 1993-02-14 |
 | Last report | 1993-08-15 |
-| Total gross | $10,426,688 |
-| Paid attendance | 240,866 |
-| Reported performances | 172 |
+| Total gross | $11,456,076 |
+| Paid attendance | 264,638 |
+| Reported performances | 188 |
 | Average ticket | $43.29 |
-| Average capacity | 78.8% |
+| Average capacity | 79.3% |
 | Best week | 1993-03-28 · $523,983 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1588,6 +1603,6 @@ While attempting to cohabit as peacefully as possible, despite their differences
 - `wikipedia` — [The Goodbye Girl (musical)](https://en.wikipedia.org/wiki/The_Goodbye_Girl_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-goodbye-girl-4706): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -171,6 +171,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fiametta"
+      performer: "Doreen Denny"
+      person_id: "24575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gianetta"
+      performer: "Muriel Dickson"
+      person_id: "82923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duchess of Plaza-Toro"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Casilda"
+      performer: "Eileen Moody"
+      person_id: "28780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giulia"
+      performer: "Margaret O'Brien"
+      person_id: "72596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antonio"
+      performer: "Richard Walker"
+      person_id: "93235"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -183,6 +225,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -195,6 +241,22 @@ people:
       role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,20 +362,26 @@ No pre-Broadway engagement recorded.
 | Annibale | Frank Steward |
 | Annibale | Richard Dunn |
 | Antonio | Richard Dunn |
+| Antonio | Richard Walker |
 | Casilda | Brenda Bennett |
+| Casilda | Eileen Moody |
 | Casilda | Margery Abbott |
 | Don Alhambra Del Bolero | Sydney Granville |
+| Fiametta | Doreen Denny |
 | Fiametta | Ann Drummond Grant |
 | Francesco | Robert Wilson |
 | Francesco | Robert Wilson |
 | Gianetta | Sylvia Cecil |
+| Gianetta | Muriel Dickson |
 | Giorgio | Radley Flynn |
+| Giulia | Margaret O'Brien |
 | Giulia | Margery Abbott |
 | Giuseppe Palmieri | Leslie Rands |
 | Inez | Josephine Curtis |
 | Luiz | John Dean |
 | Marco Palmieri | Derek Oldham |
 | Tessa | Marjorie Eyre |
+| The Duchess of Plaza-Toro | Dorothy Gill |
 | The Duchess of Plaza-Toro | Evelyn Gardiner |
 | The Duke of Plaza-Toro | Martyn Green |
 | Vittoria | Elizabeth Nickell Lean |
@@ -336,16 +404,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James McRobbie Gordon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Charles Ricketts |
+| Scenic Designer | Charles Ricketts |
 
 ## Producing and Management
 
@@ -405,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gondoliers](https://en.wikipedia.org/wiki/The_Gondoliers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gondoliers-11893): opening-night credits, orchestra and understudies.

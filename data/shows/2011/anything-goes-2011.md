@@ -1302,14 +1302,14 @@ people:
       character: "Virtue; Swing; Erma"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2011-03-13"
   last_week: "2012-07-08"
-  weeks: 69
-  total_gross: 46518855
-  total_attendance: 508833
-  total_performances: 513
-  average_ticket: 91.42
+  weeks: 70
+  total_gross: 47288859
+  total_attendance: 515954
+  total_performances: 521
+  average_ticket: 91.65
   average_capacity_pct: 90.9
   best_week: "2012-01-01"
   best_week_gross: 1031294
@@ -1509,6 +1509,11 @@ box_office:
       gross: 722042
       attendance: 6583
       capacity_pct: 80.2
+      performances: 8
+    - week: "2011-12-11"
+      gross: 770004
+      attendance: 7121
+      capacity_pct: 87.0
       performances: 8
     - week: "2011-12-18"
       gross: 680888
@@ -2191,7 +2196,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2541,13 +2546,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 69 |
+| Reported weeks | 70 |
 | First report | 2011-03-13 |
 | Last report | 2012-07-08 |
-| Total gross | $46,518,855 |
-| Paid attendance | 508,833 |
-| Reported performances | 513 |
-| Average ticket | $91.42 |
+| Total gross | $47,288,859 |
+| Paid attendance | 515,954 |
+| Reported performances | 521 |
+| Average ticket | $91.65 |
 | Average capacity | 90.9% |
 | Best week | 2012-01-01 · $1,031,294 |
 
@@ -2616,6 +2621,6 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anything-goes-488371): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

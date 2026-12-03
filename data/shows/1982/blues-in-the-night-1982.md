@@ -319,19 +319,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-06-06"
+  last_week: "1982-07-18"
+  weeks: 7
+  total_gross: 182000
+  total_attendance: 14600
+  total_performances: 53
+  average_ticket: 12.47
+  average_capacity_pct: 52.3
+  best_week: "1982-06-06"
+  best_week_gross: 26000
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-06-06"
+      gross: 26000
+      attendance: 2400
+      capacity_pct: 60.0
+      performances: 5
+    - week: "1982-06-13"
+      gross: 26000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-06-20"
+      gross: 26000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-06-27"
+      gross: 26000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-07-04"
+      gross: 26000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-07-11"
+      gross: 26000
+      attendance: 2100
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1982-07-18"
+      gross: 26000
+      attendance: 2100
+      capacity_pct: 53.0
+      performances: 8
 wikipedia:
   title: "Blues in the Night (musical)"
   url: "https://en.wikipedia.org/wiki/Blues_in_the_Night_%28musical%29"
@@ -365,11 +400,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -385,6 +418,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -539,7 +575,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1982-06-06 |
+| Last report | 1982-07-18 |
+| Total gross | $182,000 |
+| Paid attendance | 14,600 |
+| Reported performances | 53 |
+| Average ticket | $12.47 |
+| Average capacity | 52.3% |
+| Best week | 1982-06-06 · $26,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -564,11 +612,8 @@ Using music from great artists such as Bessie Smith, Duke Ellington, Johnny Merc
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -576,4 +621,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Blues in the Night (musical)](https://en.wikipedia.org/wiki/Blues_in_the_Night_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blues-in-the-night-rialto-theatre-vault-0000010025): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blues-in-the-night-4860): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

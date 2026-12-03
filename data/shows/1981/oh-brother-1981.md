@@ -632,19 +632,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-11-01"
+  last_week: "1981-11-15"
+  weeks: 3
+  total_gross: 59016
+  total_attendance: 5269
+  total_performances: 3
+  average_ticket: 11.2
+  average_capacity_pct: 28.7
+  best_week: "1981-11-08"
+  best_week_gross: 29064
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-11-01"
+      gross: 12273
+      attendance: 1361
+      capacity_pct: 28.0
+      performances: 0
+    - week: "1981-11-08"
+      gross: 29064
+      attendance: 2862
+      capacity_pct: 29.0
+      performances: 0
+    - week: "1981-11-15"
+      gross: 17679
+      attendance: 1046
+      capacity_pct: 29.0
+      performances: 3
 wikipedia:
   title: null
   url: null
@@ -664,10 +679,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -680,6 +693,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Oh, Brother!
@@ -884,7 +900,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1981-11-01 |
+| Last report | 1981-11-15 |
+| Total gross | $59,016 |
+| Paid attendance | 5,269 |
+| Reported performances | 3 |
+| Average ticket | $11.20 |
+| Average capacity | 28.7% |
+| Best week | 1981-11-08 · $29,064 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -900,15 +928,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-brother-4141): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

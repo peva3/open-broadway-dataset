@@ -2637,14 +2637,14 @@ people:
       character: "Swing; Nabulungi"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2011-02-27"
-  last_week: "2026-11-22"
-  weeks: 732
-  total_gross: 906962417
-  total_attendance: 6194856
-  total_performances: 5817
-  average_ticket: 146.41
+  last_week: "2026-11-29"
+  weeks: 734
+  total_gross: 909614931
+  total_attendance: 6211659
+  total_performances: 5833
+  average_ticket: 146.44
   average_capacity_pct: 99.7
   best_week: "2026-06-14"
   best_week_gross: 2238369
@@ -4180,6 +4180,11 @@ box_office:
       attendance: 9846
       capacity_pct: 102.63
       performances: 9
+    - week: "2017-01-08"
+      gross: 1446662
+      attendance: 8747
+      capacity_pct: 103.0
+      performances: 8
     - week: "2017-01-15"
       gross: 1450027
       attendance: 8746
@@ -6310,6 +6315,11 @@ box_office:
       attendance: 7568
       capacity_pct: 88.74
       performances: 8
+    - week: "2026-11-29"
+      gross: 1205852
+      attendance: 8056
+      capacity_pct: 94.0
+      performances: 8
 wikipedia:
   title: "The Book of Mormon (musical)"
   url: "https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29"
@@ -7052,7 +7062,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -7629,13 +7639,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 732 |
+| Reported weeks | 734 |
 | First report | 2011-02-27 |
-| Last report | 2026-11-22 |
-| Total gross | $906,962,417 |
-| Paid attendance | 6,194,856 |
-| Reported performances | 5,817 |
-| Average ticket | $146.41 |
+| Last report | 2026-11-29 |
+| Total gross | $909,614,931 |
+| Paid attendance | 6,211,659 |
+| Reported performances | 5,833 |
+| Average ticket | $146.44 |
 | Average capacity | 99.7% |
 | Best week | 2026-06-14 · $2,238,369 |
 
@@ -7724,6 +7734,6 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 - `wikipedia` — [The Book of Mormon (musical)](https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-book-of-mormon-488721): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -218,6 +218,10 @@ people:
       role: "Staging"
       name: "Harrison Grey Fiske"
       person_id: "43681"
+    - department: "direction"
+      role: "Director"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
   producers:
     - role: "Producer"
       name: "Harrison Grey Fiske"
@@ -364,6 +368,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harrison Grey Fiske |
 | Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 
@@ -431,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merry Wives of Windsor](https://en.wikipedia.org/wiki/The_Merry_Wives_of_Windsor) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-merry-wives-of-windsor-knickerbocker-theatre-vault-0000000529): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merry-wives-of-windsor-10610): opening-night credits, orchestra and understudies.

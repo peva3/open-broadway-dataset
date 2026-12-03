@@ -1523,19 +1523,24 @@ people:
       character: "Swing"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1992-03-29"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1992-03-22"
   last_week: "1995-01-08"
-  weeks: 146
-  total_gross: 65175103
-  total_attendance: 1276874
+  weeks: 147
+  total_gross: 65388544
+  total_attendance: 1282292
   total_performances: 1143
-  average_ticket: 51.04
-  average_capacity_pct: 85.3
+  average_ticket: 50.99
+  average_capacity_pct: 85.1
   best_week: "1993-01-03"
   best_week_gross: 611896
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1992-03-22"
+      gross: 213441
+      attendance: 5418
+      capacity_pct: 53.0
+      performances: 0
     - week: "1992-03-29"
       gross: 260597
       attendance: 6346
@@ -2632,7 +2637,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -3001,14 +3006,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 146 |
-| First report | 1992-03-29 |
+| Reported weeks | 147 |
+| First report | 1992-03-22 |
 | Last report | 1995-01-08 |
-| Total gross | $65,175,103 |
-| Paid attendance | 1,276,874 |
+| Total gross | $65,388,544 |
+| Paid attendance | 1,282,292 |
 | Reported performances | 1,143 |
-| Average ticket | $51.04 |
-| Average capacity | 85.3% |
+| Average ticket | $50.99 |
+| Average capacity | 85.1% |
 | Best week | 1993-01-03 · $611,896 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -3071,6 +3076,6 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/guys-and-dolls-4679): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

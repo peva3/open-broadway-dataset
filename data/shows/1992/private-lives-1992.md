@@ -123,6 +123,10 @@ people:
       role: "Fight Director"
       name: "Ellen Saland"
       person_id: "30002"
+    - department: "direction"
+      role: "Tango choreography by"
+      name: "Michael Smuin"
+      person_id: "79189"
     - department: "design"
       role: "scenic designer"
       name: "Loren Sherman"
@@ -155,6 +159,38 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Linda Balmuth"
+      person_id: "ibdbp-lindabalmuth"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Deborah Constantine"
+      person_id: "ibdbp-deborahconstantine"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Dennis Boyle"
+      person_id: "ibdbp-dennisboyle"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Scott Traugott"
+      person_id: "99074"
   producers:
     - role: "producer"
       name: "Charles H Duggan"
@@ -208,6 +244,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,6 +406,7 @@ No music credits recorded.
 | Director | Arvin Brown |
 | Fight Director | Ellen Saland |
 | Tango choreography | Michael Smuin |
+| Tango choreography by | Michael Smuin |
 | director | Arvin Brown |
 | fight director | Ellen Saland |
 
@@ -371,10 +414,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Deborah Constantine |
+| Assistant Scenic Design by | Linda Balmuth |
+| Assistant Sound Design by | Dennis Boyle |
+| Assistant to Costume Designer | Scott Traugott |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Loren Sherman |
+| Scenic Designer | Loren Sherman |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | William Ivey Long |
 | lighting designer | Richard Nelson |
 | scenic designer | Loren Sherman |
@@ -392,10 +443,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Johnson Liff Associates |
 | Company Manager | Kim Sellon |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Judith Binus |
@@ -468,4 +519,5 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-broadhurst-theatre-vault-0000002008): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/private-lives-4663): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -296,38 +296,63 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1990-05-13"
-  last_week: "1990-06-24"
-  weeks: 4
-  total_gross: 169764
-  total_attendance: 18616
-  total_performances: 24
-  average_ticket: 9.12
-  average_capacity_pct: 53.4
-  best_week: "1990-06-10"
-  best_week_gross: 43503
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1990-05-06"
+  last_week: "1990-07-01"
+  weeks: 9
+  total_gross: 363036
+  total_attendance: 36367
+  total_performances: 56
+  average_ticket: 9.98
+  average_capacity_pct: 51.7
+  best_week: "1990-06-17"
+  best_week_gross: 55064
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1990-05-06"
+      gross: 12138
+      attendance: 1374
+      capacity_pct: 63.0
+      performances: 0
     - week: "1990-05-13"
       gross: 40595
       attendance: 6147
       capacity_pct: 70.49
       performances: 0
+    - week: "1990-05-20"
+      gross: 49101
+      attendance: 4980
+      capacity_pct: 57.0
+      performances: 8
     - week: "1990-05-27"
       gross: 43181
       attendance: 5080
       capacity_pct: 58.26
+      performances: 8
+    - week: "1990-06-03"
+      gross: 33888
+      attendance: 3364
+      capacity_pct: 39.0
       performances: 8
     - week: "1990-06-10"
       gross: 43503
       attendance: 4229
       capacity_pct: 48.5
       performances: 8
+    - week: "1990-06-17"
+      gross: 55064
+      attendance: 4582
+      capacity_pct: 53.0
+      performances: 8
     - week: "1990-06-24"
       gross: 42485
       attendance: 3160
       capacity_pct: 36.24
+      performances: 8
+    - week: "1990-07-01"
+      gross: 43081
+      attendance: 3451
+      capacity_pct: 40.0
       performances: 8
 wikipedia:
   title: null
@@ -362,7 +387,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -504,15 +529,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 4 |
-| First report | 1990-05-13 |
-| Last report | 1990-06-24 |
-| Total gross | $169,764 |
-| Paid attendance | 18,616 |
-| Reported performances | 24 |
-| Average ticket | $9.12 |
-| Average capacity | 53.4% |
-| Best week | 1990-06-10 · $43,503 |
+| Reported weeks | 9 |
+| First report | 1990-05-06 |
+| Last report | 1990-07-01 |
+| Total gross | $363,036 |
+| Paid attendance | 36,367 |
+| Reported performances | 56 |
+| Average ticket | $9.98 |
+| Average capacity | 51.7% |
+| Best week | 1990-06-17 · $55,064 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -542,4 +567,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cemetery-club-4327): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

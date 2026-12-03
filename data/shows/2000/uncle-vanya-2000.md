@@ -381,27 +381,27 @@ people:
       name: "David Van+Tieghem"
       person_id: "22374"
     - department: "design"
-      role: "Hair and Wig Design by"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
     - department: "design"
-      role: "Associate Scenic Design"
+      role: "Associate Scenic Design by"
       name: "Anna Louizos"
       person_id: "5609"
     - department: "design"
-      role: "Associate Costume Design"
+      role: "Associate Costume Design by"
       name: "Rachel Gruer"
       person_id: "90841"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Michele Disco"
       person_id: "79377"
     - department: "design"
-      role: "Assistant Lighting Design"
+      role: "Assistant Lighting Design by"
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
     - department: "design"
-      role: "Assistant Sound Design"
+      role: "Assistant Sound Design by"
       name: "David A Arnold"
       person_id: "21467"
   producers:
@@ -490,6 +490,9 @@ people:
     - role: "Advertising"
       name: "The Eliran Murphy Group, Ltd."
       person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Assistant to Mr. Walton"
+      name: "Joanie Schlafer"
+      person_id: "56071"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -873,18 +876,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Daniel Walker, Michele Disco |
+| Assistant Lighting Design by | Daniel Walker, Michele Disco |
 | Assistant Lighting Designer | Daniel L. Walker, Michele Disco |
-| Assistant Sound Design | David A Arnold |
+| Assistant Sound Design by | David A Arnold |
 | Assistant Sound Designer | David A Arnold |
-| Associate Costume Design | Rachel Gruer |
+| Associate Costume Design by | Rachel Gruer |
 | Associate Costume Designer | Rachel Gruer |
-| Associate Scenic Design | Anna Louizos |
+| Associate Scenic Design by | Anna Louizos |
 | Associate Scenic Designer | Anna Louizos |
 | Costume Design | Tony Walton |
 | Costume Designer | Tony Walton |
 | Hair Design | Paul Huntley |
-| Hair and Wig Design by | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
 | Lighting Designer | Kenneth Posner |
 | Scenic Design | Tony Walton |
@@ -914,6 +917,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Jean Haring |
+| Assistant to Mr. Walton | Joanie Schlafer |
 | Associate Production Manager | Christine Dotterweich Bial |
 | Company Manager | Sydney Beers, Sydney Davolos |
 | General Manager | Ellen Richard |

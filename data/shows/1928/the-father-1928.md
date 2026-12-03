@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Alan Dinehart"
       person_id: "1800"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Dinehart"
+      person_id: "1800"
   producers:
     - role: "producer (by arrangement with)"
       name: "Richard Herndon"
@@ -243,6 +247,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Dinehart |
 | Staging | Alan Dinehart |
 | director (staging) | Alan Dinehart |
 
@@ -308,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-belmont-theatre-vault-0000009019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-10391): opening-night credits, orchestra and understudies.

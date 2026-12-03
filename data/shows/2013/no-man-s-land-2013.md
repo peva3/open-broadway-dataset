@@ -390,19 +390,134 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2013-10-27"
+  last_week: "2014-03-30"
+  weeks: 23
+  total_gross: 14346510
+  total_attendance: 160950
+  total_performances: 145
+  average_ticket: 89.14
+  average_capacity_pct: 85.5
+  best_week: "2013-12-29"
+  best_week_gross: 911906
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2013-10-27"
+      gross: 202787
+      attendance: 1986
+      capacity_pct: 93.0
+      performances: 0
+    - week: "2013-11-03"
+      gross: 557098
+      attendance: 6727
+      capacity_pct: 90.0
+      performances: 0
+    - week: "2013-11-10"
+      gross: 635850
+      attendance: 7118
+      capacity_pct: 83.0
+      performances: 0
+    - week: "2013-11-17"
+      gross: 627102
+      attendance: 8215
+      capacity_pct: 96.0
+      performances: 0
+    - week: "2013-11-24"
+      gross: 495083
+      attendance: 7836
+      capacity_pct: 91.0
+      performances: 2
+    - week: "2013-12-01"
+      gross: 709855
+      attendance: 7643
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2013-12-08"
+      gross: 645781
+      attendance: 7579
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2013-12-15"
+      gross: 694111
+      attendance: 7489
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2013-12-22"
+      gross: 720707
+      attendance: 7767
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2013-12-29"
+      gross: 911906
+      attendance: 8485
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2014-01-05"
+      gross: 786972
+      attendance: 8035
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2014-01-12"
+      gross: 718285
+      attendance: 7875
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2014-01-19"
+      gross: 692954
+      attendance: 7079
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2014-01-26"
+      gross: 596123
+      attendance: 6579
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2014-02-02"
+      gross: 536711
+      attendance: 6337
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2014-02-09"
+      gross: 551720
+      attendance: 6284
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2014-02-16"
+      gross: 606324
+      attendance: 6544
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2014-02-23"
+      gross: 555256
+      attendance: 6147
+      capacity_pct: 82.0
+      performances: 7
+    - week: "2014-03-02"
+      gross: 557067
+      attendance: 6296
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2014-03-09"
+      gross: 525313
+      attendance: 6224
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2014-03-16"
+      gross: 589820
+      attendance: 7030
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2014-03-23"
+      gross: 647289
+      attendance: 7389
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2014-03-30"
+      gross: 782396
+      attendance: 8286
+      capacity_pct: 97.0
+      performances: 8
 wikipedia:
   title: "No Man's Land (play)"
   url: "https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29"
@@ -466,11 +581,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -486,6 +599,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -655,7 +771,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 23 |
+| First report | 2013-10-27 |
+| Last report | 2014-03-30 |
+| Total gross | $14,346,510 |
+| Paid attendance | 160,950 |
+| Reported performances | 145 |
+| Average ticket | $89.14 |
+| Average capacity | 85.5% |
+| Best week | 2013-12-29 · $911,906 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -682,11 +810,8 @@ Two aged poets have a conversation in a strange home environment filled with hos
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -694,4 +819,5 @@ Flags: `no-box-office`
 - `wikipedia` — [No Man's Land (play)](https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/no-mans-land-494759): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

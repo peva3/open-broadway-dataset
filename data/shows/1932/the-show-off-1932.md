@@ -121,6 +121,10 @@ people:
       role: "Scenic Design"
       name: "Philip Maltese"
       person_id: "89783"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Philip Maltese"
+      person_id: "89783"
   producers:
     - role: "producer"
       name: "O E Wee"
@@ -265,6 +269,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Philip Maltese |
+| Scenic Designer | Philip Maltese |
 | scenic designer | Philip Maltese |
 
 ## Producing and Management
@@ -320,3 +325,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-show-off-11694): opening-night credits, orchestra and understudies.

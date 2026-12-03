@@ -289,19 +289,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-06-20"
+  last_week: "1982-06-27"
+  weeks: 2
+  total_gross: 14700
+  total_attendance: 698
+  total_performances: 1
+  average_ticket: 21.06
+  average_capacity_pct: 20.0
+  best_week: "1982-06-20"
+  best_week_gross: 7350
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-06-20"
+      gross: 7350
+      attendance: 399
+      capacity_pct: 20.0
+      performances: 0
+    - week: "1982-06-27"
+      gross: 7350
+      attendance: 299
+      capacity_pct: 20.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -322,11 +332,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -339,6 +347,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Cleavage
@@ -475,7 +486,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1982-06-20 |
+| Last report | 1982-06-27 |
+| Total gross | $14,700 |
+| Paid attendance | 698 |
+| Reported performances | 1 |
+| Average ticket | $21.06 |
+| Average capacity | 20.0% |
+| Best week | 1982-06-20 · $7,350 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -492,15 +515,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cleavage-4177): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

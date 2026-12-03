@@ -263,6 +263,14 @@ people:
       role: "Music Arrangements"
       name: "Eddie Barefield"
       person_id: "pbp-eddiebarefield"
+    - department: "music"
+      role: "Composer"
+      name: "Max Marlin"
+      person_id: "77367"
+    - department: "music"
+      role: "Composer"
+      name: "Eddie Barefield"
+      person_id: "pbp-eddiebarefield"
     - department: "writing"
       role: "playwright"
       name: "William Saroyan"
@@ -277,6 +285,10 @@ people:
       person_id: "98576"
     - department: "direction"
       role: "Staging"
+      name: "Sanford Meisner"
+      person_id: "98576"
+    - department: "direction"
+      role: "Director"
       name: "Sanford Meisner"
       person_id: "98576"
     - department: "design"
@@ -303,6 +315,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -467,6 +491,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eddie Barefield, Max Marlin |
 | Music Arrangements | Eddie Barefield, Max Marlin |
 | music arranger | Max Marlin |
 
@@ -474,6 +499,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sanford Meisner |
 | Staging | Sanford Meisner |
 | director (staging) | Sanford Meisner |
 
@@ -482,8 +508,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Grace Houston |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Watson Barratt |
@@ -547,3 +576,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Time of Your Life](https://en.wikipedia.org/wiki/The_Time_of_Your_Life) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-time-of-your-life-478205): opening-night credits, orchestra and understudies.

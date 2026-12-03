@@ -1477,19 +1477,24 @@ people:
       character: "Swing; Jetsam; Prince Eric"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2007-11-11"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "2007-11-04"
   last_week: "2009-08-30"
-  weeks: 95
-  total_gross: 82631399
-  total_attendance: 983171
+  weeks: 96
+  total_gross: 82893600
+  total_attendance: 986179
   total_performances: 685
-  average_ticket: 84.05
-  average_capacity_pct: 88.6
+  average_ticket: 84.06
+  average_capacity_pct: 88.7
   best_week: "2007-12-30"
   best_week_gross: 1325393
   coverage_end: "2026-11-22"
   weekly:
+    - week: "2007-11-04"
+      gross: 262201
+      attendance: 3008
+      capacity_pct: 100.0
+      performances: 0
     - week: "2007-11-11"
       gross: 375925
       attendance: 4505
@@ -2091,7 +2096,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2481,14 +2486,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 95 |
-| First report | 2007-11-11 |
+| Reported weeks | 96 |
+| First report | 2007-11-04 |
 | Last report | 2009-08-30 |
-| Total gross | $82,631,399 |
-| Paid attendance | 983,171 |
+| Total gross | $82,893,600 |
+| Paid attendance | 986,179 |
 | Reported performances | 685 |
-| Average ticket | $84.05 |
-| Average capacity | 88.6% |
+| Average ticket | $84.06 |
+| Average capacity | 88.7% |
 | Best week | 2007-12-30 · $1,325,393 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2536,6 +2541,6 @@ Sebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagu
 - `wikipedia` — [The Little Mermaid (musical)](https://en.wikipedia.org/wiki/The_Little_Mermaid_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-mermaid-456222): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

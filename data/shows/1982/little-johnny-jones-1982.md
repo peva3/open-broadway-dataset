@@ -509,19 +509,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-02-28"
+  last_week: "1982-03-21"
+  weeks: 4
+  total_gross: 336844
+  total_attendance: 23843
+  total_performances: 1
+  average_ticket: 14.13
+  average_capacity_pct: 61.5
+  best_week: "1982-03-21"
+  best_week_gross: 104485
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-02-28"
+      gross: 84117
+      attendance: 7108
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1982-03-07"
+      gross: 64823
+      attendance: 5004
+      capacity_pct: 47.0
+      performances: 0
+    - week: "1982-03-14"
+      gross: 83419
+      attendance: 5801
+      capacity_pct: 54.0
+      performances: 0
+    - week: "1982-03-21"
+      gross: 104485
+      attendance: 5930
+      capacity_pct: 56.0
+      performances: 1
 wikipedia:
   title: "Little Johnny Jones"
   url: "https://en.wikipedia.org/wiki/Little_Johnny_Jones"
@@ -540,11 +560,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -561,6 +579,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Little Johnny Jones
@@ -734,7 +755,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1982-02-28 |
+| Last report | 1982-03-21 |
+| Total gross | $336,844 |
+| Paid attendance | 23,843 |
+| Reported performances | 1 |
+| Average ticket | $14.13 |
+| Average capacity | 61.5% |
+| Best week | 1982-03-21 · $104,485 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -752,15 +785,13 @@ A brash, patriotic American jockey, Johnny Jones, goes to England to ride his ho
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Johnny Jones](https://en.wikipedia.org/wiki/Little_Johnny_Jones) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-johnny-jones-4164): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

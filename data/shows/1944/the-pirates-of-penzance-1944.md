@@ -325,6 +325,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Ruth Cummings"
+      person_id: "97112"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -337,6 +344,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -347,6 +358,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -360,6 +375,9 @@ people:
     - role: "Producer"
       name: "The Gilbert and Sullivan Opera Company"
       person_id: "pbp-thegilbertandsullivanoperacompany"
+    - role: "Producer"
+      name: "Gilbert and Sullivan Opera Company"
+      person_id: "ibdbp-gilbertandsullivanoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -482,6 +500,7 @@ No pre-Broadway engagement recorded.
 | Chorus | August Loring |
 | Chorus | Maxine Masseretto |
 | Chorus | Barry Lyndall |
+| Chorus | Ruth Cummings |
 | Chorus | Ruth D Sinclair |
 | Edith | Kathryn Reece |
 | Frederic | Allen Stewart |
@@ -516,6 +535,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
@@ -533,7 +553,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Gilbert and Sullivan Opera Company |
+| Producer | Gilbert and Sullivan Opera Company, The Gilbert and Sullivan Opera Company |
 | producer | RH Burnside |
 
 ## Stage Crew
@@ -592,3 +612,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-ambassador-theatre-vault-0000001049): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-1392): opening-night credits, orchestra and understudies.

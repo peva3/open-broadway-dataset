@@ -114,6 +114,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Professor Frederich Bhaer"
+      performer: "Herbert Berghof"
+      person_id: "46528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amy"
+      performer: "Susana Garnett"
+      person_id: "102227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beth"
+      performer: "Frances Reid"
+      person_id: "34794"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurie"
+      performer: "John Ruth"
+      person_id: "58470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hannah Mullett"
+      performer: "Valerie Valaire"
+      person_id: "106631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jo"
+      performer: "Mary Welch"
+      person_id: "76328"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -126,6 +175,14 @@ people:
       role: "Adaptation"
       name: "Marian De Forest"
       person_id: "73194"
+    - department: "writing"
+      role: "Writer"
+      name: "Marian De Forest"
+      person_id: "73194"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Louisa May Alcott"
+      person_id: "69326"
     - department: "direction"
       role: "director (staging)"
       name: "Frank McCoy"
@@ -134,10 +191,17 @@ people:
       role: "Staging"
       name: "Frank McCoy"
       person_id: "35745"
+    - department: "direction"
+      role: "Director"
+      name: "Jessie Royce Landis"
+      person_id: "55297"
   producers:
     - role: "Producer"
       name: "Frank McCoy"
       person_id: "35745"
+    - role: "Producer"
+      name: "Eddie Dowling"
+      person_id: "pbp-eddiedowling"
   crew: []
   orchestra: []
   replacements: []
@@ -232,17 +296,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amy | Susana Garnett |
 | Amy | Billie Lou Watt |
 | Aunt March | Grace Mills |
 | Beth | Dortha Duckworth |
+| Beth | Frances Reid |
+| Hannah Mullett | Valerie Valaire |
 | Hannah Mullett | Georgia Harvey |
 | Jo | Margaret Hayes |
+| Jo | Mary Welch |
 | John Brooke | Clark Williams |
+| Laurie | John Ruth |
 | Laurie | Richard Camp |
 | Meg | Gloria Stroock |
+| Meg | Margot Stevenson |
 | Mr. Lawrence | Harrison Dowd |
 | Mr. March | David Lewis |
 | Mrs. March | Velma Royton |
+| Professor Frederich Bhaer | Herbert Berghof |
 | Professor Frederich Bhaer | Jack Lorenz |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -267,6 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jessie Royce Landis |
 | Staging | Frank McCoy |
 | director (staging) | Frank McCoy |
 
@@ -278,7 +350,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Frank McCoy |
+| Producer | Eddie Dowling, Frank McCoy |
 
 ## Stage Crew
 
@@ -328,3 +400,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Women (play)](https://en.wikipedia.org/wiki/Little_Women_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-women-472121): opening-night credits, orchestra and understudies.

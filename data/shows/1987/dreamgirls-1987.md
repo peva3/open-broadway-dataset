@@ -789,28 +789,93 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1987-08-02"
-  last_week: "1987-11-22"
-  weeks: 9
-  total_gross: 1672597
-  total_attendance: 54881
-  total_performances: 72
-  average_ticket: 30.48
-  average_capacity_pct: 70.3
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1987-06-28"
+  last_week: "1987-11-29"
+  weeks: 23
+  total_gross: 4492189
+  total_attendance: 153116
+  total_performances: 177
+  average_ticket: 29.34
+  average_capacity_pct: 76.6
   best_week: "1987-08-02"
   best_week_gross: 271732
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1987-06-28"
+      gross: 108697
+      attendance: 4681
+      capacity_pct: 54.0
+      performances: 1
+    - week: "1987-07-05"
+      gross: 186506
+      attendance: 7941
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1987-07-12"
+      gross: 226380
+      attendance: 7057
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1987-07-19"
+      gross: 246397
+      attendance: 7713
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1987-07-26"
+      gross: 258927
+      attendance: 7896
+      capacity_pct: 91.0
+      performances: 8
     - week: "1987-08-02"
       gross: 271732
       attendance: 8242
       capacity_pct: 94.95
       performances: 8
+    - week: "1987-08-09"
+      gross: 218641
+      attendance: 7215
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1987-08-16"
+      gross: 222547
+      attendance: 7581
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1987-08-23"
+      gross: 225009
+      attendance: 7523
+      capacity_pct: 87.0
+      performances: 8
     - week: "1987-08-30"
       gross: 225284
       attendance: 7602
       capacity_pct: 87.58
+      performances: 8
+    - week: "1987-09-06"
+      gross: 201774
+      attendance: 7074
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1987-09-13"
+      gross: 169845
+      attendance: 7196
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1987-09-20"
+      gross: 182240
+      attendance: 7378
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1987-09-27"
+      gross: 167723
+      attendance: 5750
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1987-10-04"
+      gross: 162818
+      attendance: 5331
+      capacity_pct: 61.0
       performances: 8
     - week: "1987-10-11"
       gross: 188982
@@ -846,6 +911,11 @@ box_office:
       gross: 174751
       attendance: 5851
       capacity_pct: 67.41
+      performances: 8
+    - week: "1987-11-29"
+      gross: 242088
+      attendance: 7899
+      capacity_pct: 91.0
       performances: 8
 wikipedia:
   title: "Dreamgirls"
@@ -928,7 +998,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1163,14 +1233,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 9 |
-| First report | 1987-08-02 |
-| Last report | 1987-11-22 |
-| Total gross | $1,672,597 |
-| Paid attendance | 54,881 |
-| Reported performances | 72 |
-| Average ticket | $30.48 |
-| Average capacity | 70.3% |
+| Reported weeks | 23 |
+| First report | 1987-06-28 |
+| Last report | 1987-11-29 |
+| Total gross | $4,492,189 |
+| Paid attendance | 153,116 |
+| Reported performances | 177 |
+| Average ticket | $29.34 |
+| Average capacity | 76.6% |
 | Best week | 1987-08-02 · $271,732 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1211,6 +1281,6 @@ Strongly determined to make his Black singers household names, Curtis transforms
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dreamgirls-ambassador-theatre-vault-0000000983): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dreamgirls-4474): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -107,6 +107,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mario Cavaradossi"
+      performer: "Mario Berini"
+      person_id: "73916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sacristan"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floria Tosca"
+      performer: "Frances Cassard"
+      person_id: "34567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Scarpia"
+      performer: "George Czaplicki"
+      person_id: "38564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spoletta"
+      performer: "Paul Dennis"
+      person_id: "87553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sciarrone"
+      performer: "Emanuel Kazaras"
+      person_id: "30531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaoler"
+      performer: "Alexander Lorber"
+      person_id: "2658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sacristan"
+      performer: "Emile Renan"
+      person_id: "30617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cesare Angelotti"
+      performer: "Ralph Telasko"
+      person_id: "91203"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,6 +206,18 @@ people:
       role: "Libretto"
       name: "Giuseppe Giacosa"
       person_id: "40694"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Victorien Sardou"
+      person_id: "107328"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Luigi Illica"
+      person_id: "70113"
+    - department: "writing"
+      role: "Libretto by"
+      name: "Giuseppe Giacosa"
+      person_id: "40694"
     - department: "direction"
       role: "director (staging)"
       name: "Leopold Sachse"
@@ -151,6 +226,10 @@ people:
       role: "Staging"
       name: "Leopold Sachse"
       person_id: "66569"
+    - department: "direction"
+      role: "Director"
+      name: "William Wymetal"
+      person_id: "111734"
   producers: []
   crew: []
   orchestra: []
@@ -246,17 +325,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Sacristan | Stanley Carlson |
+| A Sacristan | Emile Renan |
 | A Sacristan | George Lipton |
 | A Shepherd | Elsa Rozner |
+| Baron Scarpia | George Czaplicki |
 | Baron Scarpia | Georges Doubrovsky |
 | Cesare Angelotti | Grant Garnell |
+| Cesare Angelotti | Ralph Telasko |
 | Floria Tosca | Doris Doree |
 | Floria Tosca | Dorothy Sarnoff |
+| Floria Tosca | Frances Cassard |
+| Gaoler | Alexander Lorber |
 | Gaoler | Allen Winston |
+| Mario Cavaradossi | Mario Berini |
 | Mario Cavaradossi | Eugene Conley |
 | Mario Cavaradossi | Pvt. Eugene Conley |
+| Sciarrone | Emanuel Kazaras |
 | Sciarrone | Arthur Newman |
 | Spoletta | Hubert Norville |
+| Spoletta | Paul Dennis |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -285,6 +373,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Wymetal |
 | Staging | Leopold Sachse |
 | director (staging) | Leopold Sachse |
 
@@ -350,3 +439,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Tosca](https://en.wikipedia.org/wiki/La_Tosca) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-tosca-472234): opening-night credits, orchestra and understudies.

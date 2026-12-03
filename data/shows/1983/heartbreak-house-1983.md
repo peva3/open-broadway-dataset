@@ -260,19 +260,79 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-11-20"
+  last_week: "1984-02-05"
+  weeks: 12
+  total_gross: 1053992
+  total_attendance: 50695
+  total_performances: 65
+  average_ticket: 20.79
+  average_capacity_pct: 97.8
+  best_week: "1984-01-01"
+  best_week_gross: 137620
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-11-20"
+      gross: 36897
+      attendance: 2207
+      capacity_pct: 92.0
+      performances: 0
+    - week: "1983-11-27"
+      gross: 69983
+      attendance: 4471
+      capacity_pct: 93.0
+      performances: 0
+    - week: "1983-12-04"
+      gross: 77475
+      attendance: 4804
+      capacity_pct: 100.0
+      performances: 0
+    - week: "1983-12-11"
+      gross: 63491
+      attendance: 3356
+      capacity_pct: 80.0
+      performances: 6
+    - week: "1983-12-18"
+      gross: 96300
+      attendance: 4744
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 79980
+      attendance: 3963
+      capacity_pct: 94.0
+      performances: 7
+    - week: "1984-01-01"
+      gross: 137620
+      attendance: 5054
+      capacity_pct: 105.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 100385
+      attendance: 4883
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 90453
+      attendance: 4378
+      capacity_pct: 104.0
+      performances: 7
+    - week: "1984-01-22"
+      gross: 88549
+      attendance: 4254
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1984-01-29"
+      gross: 111839
+      attendance: 4198
+      capacity_pct: 100.0
+      performances: 7
+    - week: "1984-02-05"
+      gross: 101020
+      attendance: 4383
+      capacity_pct: 104.0
+      performances: 7
 wikipedia:
   title: "Heartbreak House"
   url: "https://en.wikipedia.org/wiki/Heartbreak_House"
@@ -441,11 +501,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -461,6 +519,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -600,7 +661,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1983-11-20 |
+| Last report | 1984-02-05 |
+| Total gross | $1,053,992 |
+| Paid attendance | 50,695 |
+| Reported performances | 65 |
+| Average ticket | $20.79 |
+| Average capacity | 97.8% |
+| Best week | 1984-01-01 · $137,620 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -636,11 +709,8 @@ A servant enters with news that an air-raid is about to happen. The lights are s
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -648,5 +718,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/heartbreak-house-4243): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -308,19 +308,199 @@ people:
       character: "Lennie"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-05-05"
+  last_week: "1986-01-05"
+  weeks: 36
+  total_gross: 2342901
+  total_attendance: 122866
+  total_performances: 277
+  average_ticket: 19.07
+  average_capacity_pct: 70.8
+  best_week: "1985-10-20"
+  best_week_gross: 92951
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-05-05"
+      gross: 19990
+      attendance: 2427
+      capacity_pct: 69.0
+      performances: 0
+    - week: "1985-05-12"
+      gross: 34506
+      attendance: 2059
+      capacity_pct: 52.0
+      performances: 5
+    - week: "1985-05-19"
+      gross: 42388
+      attendance: 2003
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 50744
+      attendance: 2921
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 41727
+      attendance: 2573
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1985-06-09"
+      gross: 47452
+      attendance: 2709
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1985-06-16"
+      gross: 55777
+      attendance: 3126
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1985-06-23"
+      gross: 66309
+      attendance: 3519
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1985-06-30"
+      gross: 69184
+      attendance: 3660
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1985-07-07"
+      gross: 60204
+      attendance: 3615
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1985-07-14"
+      gross: 61308
+      attendance: 3517
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1985-07-21"
+      gross: 64884
+      attendance: 3537
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1985-07-28"
+      gross: 67931
+      attendance: 3720
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1985-08-04"
+      gross: 71166
+      attendance: 3709
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1985-08-11"
+      gross: 77267
+      attendance: 3602
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1985-08-18"
+      gross: 75758
+      attendance: 3597
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1985-08-25"
+      gross: 74070
+      attendance: 3579
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1985-09-01"
+      gross: 81971
+      attendance: 3702
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1985-09-08"
+      gross: 60982
+      attendance: 2905
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1985-09-15"
+      gross: 55243
+      attendance: 2908
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1985-09-22"
+      gross: 59989
+      attendance: 3060
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1985-09-29"
+      gross: 54781
+      attendance: 2804
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1985-10-06"
+      gross: 56034
+      attendance: 2756
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1985-10-13"
+      gross: 86379
+      attendance: 4222
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1985-10-20"
+      gross: 92951
+      attendance: 4557
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1985-10-27"
+      gross: 80675
+      attendance: 4032
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1985-11-03"
+      gross: 85944
+      attendance: 4214
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1985-11-10"
+      gross: 82663
+      attendance: 4058
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1985-11-17"
+      gross: 83465
+      attendance: 4371
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1985-11-24"
+      gross: 65450
+      attendance: 3569
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1985-12-01"
+      gross: 90145
+      attendance: 4309
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1985-12-08"
+      gross: 87371
+      attendance: 4235
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1985-12-15"
+      gross: 63590
+      attendance: 3585
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1985-12-22"
+      gross: 35005
+      attendance: 2276
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1985-12-29"
+      gross: 79146
+      attendance: 4141
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1986-01-05"
+      gross: 60452
+      attendance: 3289
+      capacity_pct: 48.0
+      performances: 8
 wikipedia:
   title: "Doubles"
   url: "https://en.wikipedia.org/wiki/Doubles"
@@ -339,11 +519,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -361,6 +539,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Doubles
@@ -506,7 +687,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 36 |
+| First report | 1985-05-05 |
+| Last report | 1986-01-05 |
+| Total gross | $2,342,901 |
+| Paid attendance | 122,866 |
+| Reported performances | 277 |
+| Average ticket | $19.07 |
+| Average capacity | 70.8% |
+| Best week | 1985-10-20 · $92,951 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -523,16 +716,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doubles](https://en.wikipedia.org/wiki/Doubles) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/doubles-4373): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

@@ -2403,14 +2403,14 @@ people:
       character: "Swing; Omar; Iago"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2014-03-02"
-  last_week: "2026-11-22"
-  weeks: 582
-  total_gross: 803601298
-  total_attendance: 7702679
-  total_performances: 4626
-  average_ticket: 104.33
+  last_week: "2026-11-29"
+  weeks: 583
+  total_gross: 805381997
+  total_attendance: 7715911
+  total_performances: 4634
+  average_ticket: 104.38
   average_capacity_pct: 96.0
   best_week: "2023-12-31"
   best_week_gross: 2979728
@@ -5326,6 +5326,11 @@ box_office:
       attendance: 12348
       capacity_pct: 89.37
       performances: 8
+    - week: "2026-11-29"
+      gross: 1780699
+      attendance: 13232
+      capacity_pct: 96.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -5779,7 +5784,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -6313,13 +6318,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 582 |
+| Reported weeks | 583 |
 | First report | 2014-03-02 |
-| Last report | 2026-11-22 |
-| Total gross | $803,601,298 |
-| Paid attendance | 7,702,679 |
-| Reported performances | 4,626 |
-| Average ticket | $104.33 |
+| Last report | 2026-11-29 |
+| Total gross | $805,381,997 |
+| Paid attendance | 7,715,911 |
+| Reported performances | 4,634 |
+| Average ticket | $104.38 |
 | Average capacity | 96.0% |
 | Best week | 2023-12-31 · $2,979,728 |
 
@@ -6386,6 +6391,6 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aladdin-495244): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

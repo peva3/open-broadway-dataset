@@ -433,17 +433,17 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1992-04-12"
-  last_week: "1992-04-12"
-  weeks: 1
-  total_gross: 26610
-  total_attendance: 2083
-  total_performances: null
-  average_ticket: 12.77
-  average_capacity_pct: 47.4
-  best_week: "1992-04-12"
-  best_week_gross: 26610
+  last_week: "1992-05-03"
+  weeks: 4
+  total_gross: 110732
+  total_attendance: 7243
+  total_performances: 13
+  average_ticket: 15.29
+  average_capacity_pct: 41.4
+  best_week: "1992-04-26"
+  best_week_gross: 29593
   coverage_end: "2026-11-22"
   weekly:
     - week: "1992-04-12"
@@ -451,6 +451,21 @@ box_office:
       attendance: 2083
       capacity_pct: 47.43
       performances: 0
+    - week: "1992-04-19"
+      gross: 28266
+      attendance: 1987
+      capacity_pct: 45.0
+      performances: 0
+    - week: "1992-04-26"
+      gross: 29593
+      attendance: 1525
+      capacity_pct: 35.0
+      performances: 5
+    - week: "1992-05-03"
+      gross: 26263
+      attendance: 1648
+      capacity_pct: 38.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -513,7 +528,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -697,15 +712,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1 |
+| Reported weeks | 4 |
 | First report | 1992-04-12 |
-| Last report | 1992-04-12 |
-| Total gross | $26,610 |
-| Paid attendance | 2,083 |
-| Reported performances | unknown |
-| Average ticket | $12.77 |
-| Average capacity | 47.4% |
-| Best week | 1992-04-12 · $26,610 |
+| Last report | 1992-05-03 |
+| Total gross | $110,732 |
+| Paid attendance | 7,243 |
+| Reported performances | 13 |
+| Average ticket | $15.29 |
+| Average capacity | 41.4% |
+| Best week | 1992-04-26 · $29,593 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -741,6 +756,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-high-rollers-social-and-pleasure-club-4681): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

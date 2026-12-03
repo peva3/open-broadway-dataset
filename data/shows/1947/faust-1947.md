@@ -106,6 +106,10 @@ people:
       role: "Musical Director"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Gounod"
+      person_id: "16367"
     - department: "writing"
       role: "Libretto"
       name: "L Barbier"
@@ -260,6 +264,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Gounod |
 | Musical Director | Anton Coppola, Victor Trucco |
 | composer | Charles Gounod |
 | musical director | Victor Trucco |
@@ -333,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/faust-13385): opening-night credits, orchestra and understudies.

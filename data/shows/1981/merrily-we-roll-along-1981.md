@@ -545,19 +545,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-10-11"
+  last_week: "1981-11-29"
+  weeks: 8
+  total_gross: 1125222
+  total_attendance: 54397
+  total_performances: 16
+  average_ticket: 20.69
+  average_capacity_pct: 69.0
+  best_week: "1981-10-18"
+  best_week_gross: 171223
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-10-11"
+      gross: 92081
+      attendance: 4601
+      capacity_pct: 86.0
+      performances: 0
+    - week: "1981-10-18"
+      gross: 171223
+      attendance: 8842
+      capacity_pct: 83.0
+      performances: 0
+    - week: "1981-10-25"
+      gross: 170941
+      attendance: 8889
+      capacity_pct: 83.0
+      performances: 0
+    - week: "1981-11-01"
+      gross: 152737
+      attendance: 8160
+      capacity_pct: 76.0
+      performances: 0
+    - week: "1981-11-08"
+      gross: 115654
+      attendance: 5514
+      capacity_pct: 52.0
+      performances: 0
+    - week: "1981-11-15"
+      gross: 134490
+      attendance: 5941
+      capacity_pct: 56.0
+      performances: 0
+    - week: "1981-11-22"
+      gross: 151401
+      attendance: 6649
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 136695
+      attendance: 5801
+      capacity_pct: 54.0
+      performances: 8
 wikipedia:
   title: "Merrily We Roll Along (musical)"
   url: "https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29"
@@ -636,12 +676,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -657,6 +695,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -853,7 +894,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1981-10-11 |
+| Last report | 1981-11-29 |
+| Total gross | $1,125,222 |
+| Paid attendance | 54,397 |
+| Reported performances | 16 |
+| Average ticket | $20.69 |
+| Average capacity | 69.0% |
+| Best week | 1981-10-18 · $171,223 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -880,11 +933,8 @@ This is a synopsis of the current, revised version of the show since the 1994 Yo
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -892,5 +942,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Merrily We Roll Along (musical)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/merrily-we-roll-along-4144): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

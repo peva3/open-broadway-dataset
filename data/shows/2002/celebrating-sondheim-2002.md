@@ -112,19 +112,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
+  source: "ibdb-grosses"
+  first_week: "2002-12-08"
+  last_week: "2003-01-12"
+  weeks: 6
+  total_gross: 0
   total_attendance: null
-  total_performances: null
+  total_performances: 9
   average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  average_capacity_pct: 2147483648.0
+  best_week: "2002-12-08"
+  best_week_gross: 0
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2002-12-08"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 1
+    - week: "2002-12-15"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 2
+    - week: "2002-12-22"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 2
+    - week: "2002-12-29"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 2
+    - week: "2003-01-05"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 1
+    - week: "2003-01-12"
+      gross: 0
+      attendance: 0
+      capacity_pct: 2147483648.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -145,13 +175,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -164,6 +192,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Celebrating Sondheim
@@ -260,7 +291,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 2002-12-08 |
+| Last report | 2003-01-12 |
+| Total gross | $0 |
+| Paid attendance | unknown |
+| Reported performances | 9 |
+| Average ticket | unknown |
+| Average capacity | 2147483648.0% |
+| Best week | 2002-12-08 · $0 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -279,15 +322,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/celebrating-sondheim-13463): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

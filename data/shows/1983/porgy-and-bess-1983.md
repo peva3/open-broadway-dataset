@@ -937,19 +937,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-03-20"
+  last_week: "1983-05-15"
+  weeks: 9
+  total_gross: 5827408
+  total_attendance: 275770
+  total_performances: 101
+  average_ticket: 21.13
+  average_capacity_pct: 58.6
+  best_week: "1983-05-08"
+  best_week_gross: 925454
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-03-20"
+      gross: 159914
+      attendance: 9169
+      capacity_pct: 51.0
+      performances: 0
+    - week: "1983-03-27"
+      gross: 765232
+      attendance: 34716
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1983-04-03"
+      gross: 840269
+      attendance: 38298
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1983-04-10"
+      gross: 462092
+      attendance: 27241
+      capacity_pct: 50.0
+      performances: 13
+    - week: "1983-04-17"
+      gross: 613876
+      attendance: 29667
+      capacity_pct: 54.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 668931
+      attendance: 31491
+      capacity_pct: 57.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 520964
+      attendance: 25729
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 925454
+      attendance: 38035
+      capacity_pct: 63.0
+      performances: 16
+    - week: "1983-05-15"
+      gross: 870676
+      attendance: 41424
+      capacity_pct: 72.0
+      performances: 16
 wikipedia:
   title: "Porgy and Bess"
   url: "https://en.wikipedia.org/wiki/Porgy_and_Bess"
@@ -998,12 +1043,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1019,6 +1062,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1255,7 +1301,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1983-03-20 |
+| Last report | 1983-05-15 |
+| Total gross | $5,827,408 |
+| Paid attendance | 275,770 |
+| Reported performances | 101 |
+| Average ticket | $21.13 |
+| Average capacity | 58.6% |
+| Best week | 1983-05-08 · $925,454 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1281,15 +1339,13 @@ Time: The early 1920s.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/porgy-and-bess-4861): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

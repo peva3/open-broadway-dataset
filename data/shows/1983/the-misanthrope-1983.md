@@ -300,19 +300,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-01-09"
+  last_week: "1983-04-03"
+  weeks: 13
+  total_gross: 2220269
+  total_attendance: 109397
+  total_performances: 133
+  average_ticket: 20.3
+  average_capacity_pct: 54.9
+  best_week: "1983-03-27"
+  best_week_gross: 467392
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-01-09"
+      gross: 9801
+      attendance: 716
+      capacity_pct: 26.0
+      performances: 0
+    - week: "1983-01-16"
+      gross: 23703
+      attendance: 1846
+      capacity_pct: 34.0
+      performances: 0
+    - week: "1983-01-23"
+      gross: 103034
+      attendance: 6902
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-01-30"
+      gross: 33863
+      attendance: 2153
+      capacity_pct: 39.0
+      performances: 5
+    - week: "1983-02-06"
+      gross: 359776
+      attendance: 12147
+      capacity_pct: 66.0
+      performances: 16
+    - week: "1983-02-13"
+      gross: 171886
+      attendance: 7443
+      capacity_pct: 43.0
+      performances: 16
+    - week: "1983-02-20"
+      gross: 163109
+      attendance: 10563
+      capacity_pct: 73.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 96634
+      attendance: 6733
+      capacity_pct: 47.0
+      performances: 16
+    - week: "1983-03-06"
+      gross: 161009
+      attendance: 7765
+      capacity_pct: 56.0
+      performances: 16
+    - week: "1983-03-13"
+      gross: 336656
+      attendance: 11445
+      capacity_pct: 71.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 215407
+      attendance: 9809
+      capacity_pct: 70.0
+      performances: 16
+    - week: "1983-03-27"
+      gross: 467392
+      attendance: 27042
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1983-04-03"
+      gross: 77999
+      attendance: 4833
+      capacity_pct: 89.0
+      performances: 0
 wikipedia:
   title: "The Misanthrope"
   url: "https://en.wikipedia.org/wiki/The_Misanthrope"
@@ -361,11 +426,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -381,6 +444,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -524,7 +590,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 1983-01-09 |
+| Last report | 1983-04-03 |
+| Total gross | $2,220,269 |
+| Paid attendance | 109,397 |
+| Reported performances | 133 |
+| Average ticket | $20.30 |
+| Average capacity | 54.9% |
+| Best week | 1983-03-27 · $467,392 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -552,15 +630,13 @@ Arsinoé, in trying to win his affection, shows him a love letter Célimène wro
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Misanthrope](https://en.wikipedia.org/wiki/The_Misanthrope) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-misanthrope-4204): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

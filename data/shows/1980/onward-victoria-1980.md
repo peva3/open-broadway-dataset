@@ -600,19 +600,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-30"
+  last_week: "1980-12-14"
+  weeks: 3
+  total_gross: 138055
+  total_attendance: 18913
+  total_performances: 1
+  average_ticket: 7.3
+  average_capacity_pct: 61.3
+  best_week: "1980-12-14"
+  best_week_gross: 59280
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-30"
+      gross: 37650
+      attendance: 5650
+      capacity_pct: 55.0
+      performances: 0
+    - week: "1980-12-07"
+      gross: 41125
+      attendance: 5856
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1980-12-14"
+      gross: 59280
+      attendance: 7407
+      capacity_pct: 72.0
+      performances: 1
 wikipedia:
   title: "Onward Victoria"
   url: "https://en.wikipedia.org/wiki/Onward_Victoria"
@@ -646,11 +661,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -667,6 +680,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -875,7 +891,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1980-11-30 |
+| Last report | 1980-12-14 |
+| Total gross | $138,055 |
+| Paid attendance | 18,913 |
+| Reported performances | 1 |
+| Average ticket | $7.30 |
+| Average capacity | 61.3% |
+| Best week | 1980-12-14 · $59,280 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -898,16 +926,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Onward Victoria](https://en.wikipedia.org/wiki/Onward_Victoria) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/onward-victoria-4082): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

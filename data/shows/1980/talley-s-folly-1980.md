@@ -260,19 +260,119 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-10-19"
+  weeks: 20
+  total_gross: 1570214
+  total_attendance: 126379
+  total_performances: 160
+  average_ticket: 12.42
+  average_capacity_pct: 72.5
+  best_week: "1980-06-22"
+  best_week_gross: 125994
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 121897
+      attendance: 8048
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 123855
+      attendance: 8124
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 125994
+      attendance: 8271
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 86306
+      attendance: 7140
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 77769
+      attendance: 6881
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 84044
+      attendance: 7504
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 75621
+      attendance: 6967
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 74298
+      attendance: 6685
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 66367
+      attendance: 5955
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 53265
+      attendance: 4628
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 51668
+      attendance: 4484
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 76090
+      attendance: 7137
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 68882
+      attendance: 6439
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 41318
+      attendance: 3689
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 52434
+      attendance: 4277
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 49928
+      attendance: 4232
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 87848
+      attendance: 5833
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 82183
+      attendance: 6593
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 81698
+      attendance: 7407
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 88749
+      attendance: 6085
+      capacity_pct: 70.0
+      performances: 8
 wikipedia:
   title: "Talley's Folly"
   url: "https://en.wikipedia.org/wiki/Talley%27s_Folly"
@@ -531,11 +631,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -551,6 +649,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -686,7 +787,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 1980-06-08 |
+| Last report | 1980-10-19 |
+| Total gross | $1,570,214 |
+| Paid attendance | 126,379 |
+| Reported performances | 160 |
+| Average ticket | $12.42 |
+| Average capacity | 72.5% |
+| Best week | 1980-06-22 · $125,994 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -733,16 +846,14 @@ Having risked the vulnerability of revealing his background, Matt presses Sally 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talley's Folly](https://en.wikipedia.org/wiki/Talley%27s_Folly) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/talleys-folly-3685): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

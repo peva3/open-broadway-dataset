@@ -297,19 +297,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-03-29"
+  last_week: "1981-05-10"
+  weeks: 7
+  total_gross: 466072
+  total_attendance: 28324
+  total_performances: 40
+  average_ticket: 16.46
+  average_capacity_pct: 46.9
+  best_week: "1981-04-12"
+  best_week_gross: 82166
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-03-29"
+      gross: 61296
+      attendance: 1835
+      capacity_pct: 28.0
+      performances: 0
+    - week: "1981-04-05"
+      gross: 75926
+      attendance: 5786
+      capacity_pct: 66.0
+      performances: 0
+    - week: "1981-04-12"
+      gross: 82166
+      attendance: 5130
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 63627
+      attendance: 3998
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 77967
+      attendance: 4868
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 58104
+      attendance: 3520
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 46986
+      attendance: 3187
+      capacity_pct: 36.0
+      performances: 8
 wikipedia:
   title: "Fools (play)"
   url: "https://en.wikipedia.org/wiki/Fools_%28play%29"
@@ -343,11 +378,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -363,6 +396,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -509,7 +545,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1981-03-29 |
+| Last report | 1981-05-10 |
+| Total gross | $466,072 |
+| Paid attendance | 28,324 |
+| Reported performances | 40 |
+| Average ticket | $16.46 |
+| Average capacity | 46.9% |
+| Best week | 1981-04-12 · $82,166 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -538,15 +586,13 @@ Leon, in a flash of inspiration, asks Mishkin the postman for his urgent letter,
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fools (play)](https://en.wikipedia.org/wiki/Fools_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fools-4107): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

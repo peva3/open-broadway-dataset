@@ -301,6 +301,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director (staging)"
       name: "Morton DaCosta"
@@ -309,12 +313,20 @@ people:
       role: "Staging"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
     - department: "design"
       role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ben Edwards"
       person_id: "9169"
   producers:
@@ -499,6 +511,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | director (staging) | Morton DaCosta |
 
@@ -507,6 +520,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
@@ -579,4 +593,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Captain Brassbound's Conversion](https://en.wikipedia.org/wiki/Captain_Brassbound%27s_Conversion) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/captain-brassbounds-conversion-476469): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

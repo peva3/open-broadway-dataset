@@ -268,6 +268,10 @@ people:
       role: "Staging"
       name: "Percival Vivian"
       person_id: "88830"
+    - department: "direction"
+      role: "Director"
+      name: "Percival Vivian"
+      person_id: "88830"
   producers:
     - role: "producer"
       name: "Shakespeare Theatre Company"
@@ -423,6 +427,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Percival Vivian |
 | Staging | Percival Vivian |
 | director (staging) | Percival Vivian |
 
@@ -486,3 +491,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-midsummer-nights-dream-shakespeare-theatre-vault-0000006222): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-midsummer-nights-dream-11677): opening-night credits, orchestra and understudies.

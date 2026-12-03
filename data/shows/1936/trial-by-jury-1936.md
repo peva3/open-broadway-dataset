@@ -72,10 +72,249 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Walter Bartholomew"
+      person_id: "108929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Bast"
+      person_id: "ibdbp-johnbast"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frances Baviello"
+      person_id: "34543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Frank Benedict"
+      person_id: "35218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lauretta Brislin"
+      person_id: "65154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Caroline Cantlin"
+      person_id: "14903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Cardini"
+      person_id: "57075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Jean Chase"
+      person_id: "53476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Right Honorable Sir Joseph Porter, K.C.B. (First Lord of the Admiralty)"
+      performer: "John Cherry"
+      person_id: "57115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Francis Clark"
+      person_id: "34977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sidney Duany"
+      person_id: "100088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Lloyd Ericson"
+      person_id: "68226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Hebe"
+      performer: "Laura Ferguson"
+      person_id: "64905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harrison Fuller"
+      person_id: "43679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eleanor Gilmore"
+      person_id: "29053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Thomas Green"
+      person_id: "104493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Henzel"
+      person_id: "72460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Elizabeth Kerr"
+      person_id: "29643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Siegfried Langer"
+      person_id: "100202"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Barbara Martsin"
+      person_id: "8310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Geraldine Olive"
+      person_id: "40001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Beatrice Pons"
+      person_id: "8863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman)"
+      performer: "Vera Ross"
+      person_id: "106927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Celia Schiffrin"
+      person_id: "15734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Doris Snyder"
+      person_id: "24754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Margaret Walker"
+      person_id: "72705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Allan Ware"
+      person_id: "3726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Corcoran (Commander of H.M.S. Pinafore)"
+      performer: "Allen Waterous"
+      person_id: "3830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Bobstay (Boatswain)"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "John Willard"
+      person_id: "58836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Hobson Young"
+      person_id: "47107"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
+      name: "J Albert Hurley"
+      person_id: "49240"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -88,6 +327,10 @@ people:
       role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director (staging)"
       name: "Frank Moulan"
@@ -96,8 +339,15 @@ people:
       role: "Staging"
       name: "Frank Moulan"
       person_id: "35793"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Daly"
+      person_id: "65593"
   producers:
     - role: "producer"
+      name: "SM Chartock"
+      person_id: "97708"
+    - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
   crew: []
@@ -186,11 +436,44 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Bobstay (Boatswain) | Herbert Waterous |
+| Captain Corcoran (Commander of H.M.S. Pinafore) | Allen Waterous |
+| Chorus | Sidney Duany |
+| Chorus | Siegfried Langer |
+| Chorus | Thomas Green |
+| Chorus | Walter Bartholomew |
+| Chorus | Caroline Cantlin |
+| Chorus | Celia Schiffrin |
+| Chorus | Charlotte LaRose |
+| Chorus | Doris Snyder |
+| Chorus | Eleanor Gilmore |
+| Chorus | Elizabeth Kerr |
+| Chorus | Frances Baviello |
+| Chorus | Francis Clark |
+| Chorus | Frank Benedict |
+| Chorus | Allan Ware |
+| Chorus | Geraldine Olive |
+| Chorus | Harrison Fuller |
+| Chorus | Hobson Young |
+| Chorus | Jean Chase |
+| Chorus | John Cardini |
+| Chorus | John Willard |
+| Chorus | Lauretta Brislin |
+| Chorus | Lloyd Ericson |
+| Chorus | Margaret Henzel |
+| Chorus | Margaret Walker |
+| Chorus | Barbara Martsin |
+| Chorus | Olga Schumacher |
+| Chorus | Beatrice Pons |
+| Chorus | John Bast |
 | Counsel | John Eaton |
+| Cousin Hebe | Laura Ferguson |
 | Foreman of the Jury | Herbert Waterous |
+| Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman) | Vera Ross |
 | Plaintiff | Vivian Hart |
 | The Defendant | Roy Cropper |
 | The Learned Judge | Frank Moulan |
+| The Right Honorable Sir Joseph Porter, K.C.B. (First Lord of the Admiralty) | John Cherry |
 | Usher | William Danforth |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,12 +492,16 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | J Albert Hurley |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Daly |
 | Staging | Frank Moulan |
 | director (staging) | Frank Moulan |
 
@@ -226,6 +513,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -273,3 +561,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/trial-by-jury-11861): opening-night credits, orchestra and understudies.

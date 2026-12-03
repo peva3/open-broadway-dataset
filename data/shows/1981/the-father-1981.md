@@ -262,19 +262,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-03-15"
+  last_week: "1981-04-26"
+  weeks: 7
+  total_gross: 171926
+  total_attendance: 20585
+  total_performances: 29
+  average_ticket: 8.35
+  average_capacity_pct: 50.6
+  best_week: "1981-03-29"
+  best_week_gross: 37095
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-03-15"
+      gross: 6558
+      attendance: 1471
+      capacity_pct: 47.0
+      performances: 0
+    - week: "1981-03-22"
+      gross: 31582
+      attendance: 3429
+      capacity_pct: 55.0
+      performances: 0
+    - week: "1981-03-29"
+      gross: 37095
+      attendance: 3686
+      capacity_pct: 59.0
+      performances: 0
+    - week: "1981-04-05"
+      gross: 27303
+      attendance: 3777
+      capacity_pct: 61.0
+      performances: 5
+    - week: "1981-04-12"
+      gross: 24110
+      attendance: 2978
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 18831
+      attendance: 2582
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 26447
+      attendance: 2662
+      capacity_pct: 43.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -295,12 +330,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -312,6 +345,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Father
@@ -440,7 +476,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1981-03-15 |
+| Last report | 1981-04-26 |
+| Total gross | $171,926 |
+| Paid attendance | 20,585 |
+| Reported performances | 29 |
+| Average ticket | $8.35 |
+| Average capacity | 50.6% |
+| Best week | 1981-03-29 · $37,095 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -460,15 +508,15 @@ A captain and his wife disagree over how to raise their daughter, with the wife 
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-circle-in-the-square-theatre-vault-0000003274): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-4106): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

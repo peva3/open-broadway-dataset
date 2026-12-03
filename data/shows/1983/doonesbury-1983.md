@@ -386,19 +386,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-11-06"
+  last_week: "1984-02-19"
+  weeks: 16
+  total_gross: 1454524
+  total_attendance: 65089
+  total_performances: 104
+  average_ticket: 22.35
+  average_capacity_pct: 56.0
+  best_week: "1984-01-01"
+  best_week_gross: 167029
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-11-06"
+      gross: 82710
+      attendance: 3667
+      capacity_pct: 77.0
+      performances: 0
+    - week: "1983-11-13"
+      gross: 112879
+      attendance: 4729
+      capacity_pct: 71.0
+      performances: 0
+    - week: "1983-11-20"
+      gross: 100621
+      attendance: 4320
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1983-11-27"
+      gross: 152919
+      attendance: 5722
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 74730
+      attendance: 3241
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-12-11"
+      gross: 96085
+      attendance: 3921
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 71777
+      attendance: 3263
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 80264
+      attendance: 3968
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 167029
+      attendance: 6647
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 80337
+      attendance: 4306
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 84538
+      attendance: 3663
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1984-01-22"
+      gross: 61822
+      attendance: 2958
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1984-01-29"
+      gross: 75163
+      attendance: 3930
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 50037
+      attendance: 2417
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 63789
+      attendance: 3275
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 99824
+      attendance: 5062
+      capacity_pct: 67.0
+      performances: 8
 wikipedia:
   title: "Doonesbury (musical)"
   url: "https://en.wikipedia.org/wiki/Doonesbury_%28musical%29"
@@ -492,10 +572,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -511,6 +589,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -681,7 +762,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1983-11-06 |
+| Last report | 1984-02-19 |
+| Total gross | $1,454,524 |
+| Paid attendance | 65,089 |
+| Reported performances | 104 |
+| Average ticket | $22.35 |
+| Average capacity | 56.0% |
+| Best week | 1984-01-01 · $167,029 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -719,15 +812,13 @@ Boopsie and B.D. attempt to discuss the future of their relationship when B.D. r
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doonesbury (musical)](https://en.wikipedia.org/wiki/Doonesbury_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/doonesbury-4240): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

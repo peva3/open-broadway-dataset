@@ -1315,15 +1315,15 @@ people:
       character: "Swing; Ogie"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2016-03-27"
   last_week: "2021-12-26"
-  weeks: 214
-  total_gross: 183425695
-  total_attendance: 1572516
-  total_performances: 1658
-  average_ticket: 116.64
-  average_capacity_pct: 89.1
+  weeks: 215
+  total_gross: 184781819
+  total_attendance: 1580963
+  total_performances: 1666
+  average_ticket: 116.88
+  average_capacity_pct: 89.2
   best_week: "2018-01-28"
   best_week_gross: 1626478
   coverage_end: "2026-11-22"
@@ -1636,6 +1636,11 @@ box_office:
     - week: "2017-05-28"
       gross: 1315553
       attendance: 8444
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2017-06-04"
+      gross: 1356124
+      attendance: 8447
       capacity_pct: 101.0
       performances: 8
     - week: "2017-06-11"
@@ -2659,7 +2664,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2999,14 +3004,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 214 |
+| Reported weeks | 215 |
 | First report | 2016-03-27 |
 | Last report | 2021-12-26 |
-| Total gross | $183,425,695 |
-| Paid attendance | 1,572,516 |
-| Reported performances | 1,658 |
-| Average ticket | $116.64 |
-| Average capacity | 89.1% |
+| Total gross | $184,781,819 |
+| Paid attendance | 1,580,963 |
+| Reported performances | 1,666 |
+| Average ticket | $116.88 |
+| Average capacity | 89.2% |
 | Best week | 2018-01-28 · $1,626,478 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -3064,6 +3069,6 @@ Jenna …
 - `wikipedia` — [Waitress (musical)](https://en.wikipedia.org/wiki/Waitress_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waitress-502861): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -406,28 +406,43 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-09-29"
-  last_week: "1985-11-10"
-  weeks: 5
-  total_gross: 702803
-  total_attendance: 26805
-  total_performances: 25
-  average_ticket: 26.22
-  average_capacity_pct: 59.1
-  best_week: "1985-10-27"
-  best_week_gross: 164715
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-09-22"
+  last_week: "1985-12-01"
+  weeks: 11
+  total_gross: 1505587
+  total_attendance: 58553
+  total_performances: 55
+  average_ticket: 25.71
+  average_capacity_pct: 64.3
+  best_week: "1985-12-01"
+  best_week_gross: 195891
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-09-22"
+      gross: 45466
+      attendance: 2838
+      capacity_pct: 94.0
+      performances: 0
     - week: "1985-09-29"
       gross: 94939
       attendance: 5953
       capacity_pct: 65.66
       performances: 1
+    - week: "1985-10-06"
+      gross: 152720
+      attendance: 7274
+      capacity_pct: 80.0
+      performances: 6
     - week: "1985-10-13"
       gross: 163781
       attendance: 5539
       capacity_pct: 61.1
+      performances: 6
+    - week: "1985-10-20"
+      gross: 168336
+      attendance: 5737
+      capacity_pct: 63.0
       performances: 6
     - week: "1985-10-27"
       gross: 164715
@@ -443,6 +458,21 @@ box_office:
       gross: 140103
       attendance: 4831
       capacity_pct: 53.29
+      performances: 6
+    - week: "1985-11-17"
+      gross: 121011
+      attendance: 4470
+      capacity_pct: 49.0
+      performances: 6
+    - week: "1985-11-24"
+      gross: 119360
+      attendance: 4634
+      capacity_pct: 51.0
+      performances: 6
+    - week: "1985-12-01"
+      gross: 195891
+      attendance: 6795
+      capacity_pct: 75.0
       performances: 6
 wikipedia:
   title: "The Iceman Cometh"
@@ -585,7 +615,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -748,15 +778,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 5 |
-| First report | 1985-09-29 |
-| Last report | 1985-11-10 |
-| Total gross | $702,803 |
-| Paid attendance | 26,805 |
-| Reported performances | 25 |
-| Average ticket | $26.22 |
-| Average capacity | 59.1% |
-| Best week | 1985-10-27 · $164,715 |
+| Reported weeks | 11 |
+| First report | 1985-09-22 |
+| Last report | 1985-12-01 |
+| Total gross | $1,505,587 |
+| Paid attendance | 58,553 |
+| Reported performances | 55 |
+| Average ticket | $25.71 |
+| Average capacity | 64.3% |
+| Best week | 1985-12-01 · $195,891 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -799,6 +829,6 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-iceman-cometh-4379): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

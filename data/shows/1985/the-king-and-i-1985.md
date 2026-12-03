@@ -867,29 +867,154 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
-  last_week: "1985-06-23"
-  weeks: 2
-  total_gross: 725343
-  total_attendance: 17994
-  total_performances: 13
-  average_ticket: 40.31
-  average_capacity_pct: 80.8
-  best_week: "1985-06-09"
-  best_week_gross: 407169
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1984-12-30"
+  last_week: "1985-06-30"
+  weeks: 27
+  total_gross: 12556649
+  total_attendance: 328128
+  total_performances: 191
+  average_ticket: 38.27
+  average_capacity_pct: 89.5
+  best_week: "1985-06-30"
+  best_week_gross: 605546
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1984-12-30"
+      gross: 482280
+      attendance: 11832
+      capacity_pct: 84.0
+      performances: 0
+    - week: "1985-01-06"
+      gross: 502566
+      attendance: 13255
+      capacity_pct: 94.0
+      performances: 0
+    - week: "1985-01-13"
+      gross: 465216
+      attendance: 13652
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 481094
+      attendance: 13721
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1985-01-27"
+      gross: 500548
+      attendance: 13666
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1985-02-03"
+      gross: 497195
+      attendance: 13265
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1985-02-10"
+      gross: 502898
+      attendance: 13271
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1985-02-17"
+      gross: 512277
+      attendance: 13695
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1985-02-24"
+      gross: 520920
+      attendance: 14120
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1985-03-03"
+      gross: 505891
+      attendance: 13273
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1985-03-10"
+      gross: 489777
+      attendance: 12733
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1985-03-17"
+      gross: 497929
+      attendance: 13031
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 502621
+      attendance: 13237
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1985-03-31"
+      gross: 505503
+      attendance: 13253
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1985-04-07"
+      gross: 378601
+      attendance: 10041
+      capacity_pct: 95.0
+      performances: 6
+    - week: "1985-04-14"
+      gross: 533248
+      attendance: 13976
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 495592
+      attendance: 12839
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 509630
+      attendance: 13330
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 487992
+      attendance: 12631
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 429159
+      attendance: 11101
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 435273
+      attendance: 11298
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 437976
+      attendance: 11005
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 373678
+      attendance: 9432
+      capacity_pct: 67.0
+      performances: 8
     - week: "1985-06-09"
       gross: 407169
       attendance: 9969
       capacity_pct: 70.6
       performances: 8
+    - week: "1985-06-16"
+      gross: 177896
+      attendance: 4644
+      capacity_pct: 66.0
+      performances: 4
     - week: "1985-06-23"
       gross: 318174
       attendance: 8025
       capacity_pct: 90.93
       performances: 5
+    - week: "1985-06-30"
+      gross: 605546
+      attendance: 13833
+      capacity_pct: 98.0
+      performances: 8
 wikipedia:
   title: "The King and I"
   url: "https://en.wikipedia.org/wiki/The_King_and_I"
@@ -971,7 +1096,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1219,15 +1344,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
-| First report | 1985-06-09 |
-| Last report | 1985-06-23 |
-| Total gross | $725,343 |
-| Paid attendance | 17,994 |
-| Reported performances | 13 |
-| Average ticket | $40.31 |
-| Average capacity | 80.8% |
-| Best week | 1985-06-09 · $407,169 |
+| Reported weeks | 27 |
+| First report | 1984-12-30 |
+| Last report | 1985-06-30 |
+| Total gross | $12,556,649 |
+| Paid attendance | 328,128 |
+| Reported performances | 191 |
+| Average ticket | $38.27 |
+| Average capacity | 89.5% |
+| Best week | 1985-06-30 · $605,546 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1269,6 +1394,6 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-broadway-theatre-vault-0000012260): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-and-i-4357): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

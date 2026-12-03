@@ -451,19 +451,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1992-02-23"
+  last_week: "1992-04-19"
+  weeks: 9
+  total_gross: 811304
+  total_attendance: 45151
+  total_performances: 38
+  average_ticket: 17.97
+  average_capacity_pct: 69.8
+  best_week: "1992-03-29"
+  best_week_gross: 128257
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1992-02-23"
+      gross: 30005
+      attendance: 1930
+      capacity_pct: 93.0
+      performances: 0
+    - week: "1992-03-01"
+      gross: 67000
+      attendance: 4174
+      capacity_pct: 67.0
+      performances: 0
+    - week: "1992-03-08"
+      gross: 116514
+      attendance: 6992
+      capacity_pct: 84.0
+      performances: 0
+    - week: "1992-03-15"
+      gross: 106663
+      attendance: 6966
+      capacity_pct: 84.0
+      performances: 0
+    - week: "1992-03-22"
+      gross: 111424
+      attendance: 6372
+      capacity_pct: 76.0
+      performances: 6
+    - week: "1992-03-29"
+      gross: 128257
+      attendance: 7025
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1992-04-05"
+      gross: 109204
+      attendance: 6767
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1992-04-12"
+      gross: 66560
+      attendance: 2581
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1992-04-19"
+      gross: 75677
+      attendance: 2344
+      capacity_pct: 28.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -603,10 +648,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -618,6 +661,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -788,7 +834,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1992-02-23 |
+| Last report | 1992-04-19 |
+| Total gross | $811,304 |
+| Paid attendance | 45,151 |
+| Reported performances | 38 |
+| Average ticket | $17.97 |
+| Average capacity | 69.8% |
+| Best week | 1992-03-29 · $128,257 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -817,16 +875,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/four-baboons-adoring-the-sun-4666): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

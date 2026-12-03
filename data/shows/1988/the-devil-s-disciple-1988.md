@@ -415,15 +415,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1988-10-23"
   last_week: "1989-02-19"
-  weeks: 17
-  total_gross: 823401
-  total_attendance: 51198
-  total_performances: 105
-  average_ticket: 16.08
-  average_capacity_pct: 64.1
+  weeks: 18
+  total_gross: 897856
+  total_attendance: 55502
+  total_performances: 113
+  average_ticket: 16.18
+  average_capacity_pct: 65.5
   best_week: "1989-01-01"
   best_week_gross: 91409
   coverage_end: "2026-11-22"
@@ -457,6 +457,11 @@ box_office:
       gross: 71115
       attendance: 3689
       capacity_pct: 76.35
+      performances: 8
+    - week: "1988-12-04"
+      gross: 74455
+      attendance: 4304
+      capacity_pct: 89.0
       performances: 8
     - week: "1988-12-11"
       gross: 73647
@@ -550,7 +555,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -713,14 +718,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 17 |
+| Reported weeks | 18 |
 | First report | 1988-10-23 |
 | Last report | 1989-02-19 |
-| Total gross | $823,401 |
-| Paid attendance | 51,198 |
-| Reported performances | 105 |
-| Average ticket | $16.08 |
-| Average capacity | 64.1% |
+| Total gross | $897,856 |
+| Paid attendance | 55,502 |
+| Reported performances | 113 |
+| Average ticket | $16.18 |
+| Average capacity | 65.5% |
 | Best week | 1989-01-01 · $91,409 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -750,4 +755,4 @@ The setting is in the Fall of 1777, during the Saratoga Campaign.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Devil's Disciple (play)](https://en.wikipedia.org/wiki/The_Devil%27s_Disciple_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-devils-disciple-4523): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

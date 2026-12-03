@@ -1045,15 +1045,15 @@ people:
       character: "Window Dresser at Montoya's"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1993-04-25"
   last_week: "1995-07-02"
-  weeks: 102
-  total_gross: 38379399
-  total_attendance: 779976
-  total_performances: 800
-  average_ticket: 49.21
-  average_capacity_pct: 84.5
+  weeks: 115
+  total_gross: 42138889
+  total_attendance: 863221
+  total_performances: 904
+  average_ticket: 48.82
+  average_capacity_pct: 83.0
   best_week: "1995-01-01"
   best_week_gross: 555460
   coverage_end: "2026-11-22"
@@ -1278,6 +1278,56 @@ box_office:
       attendance: 6726
       capacity_pct: 74.34
       performances: 8
+    - week: "1994-02-27"
+      gross: 261663
+      attendance: 5865
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1994-03-06"
+      gross: 230898
+      attendance: 5028
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1994-03-13"
+      gross: 264322
+      attendance: 5714
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1994-03-20"
+      gross: 282860
+      attendance: 6190
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1994-03-27"
+      gross: 288856
+      attendance: 6459
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1994-04-03"
+      gross: 369380
+      attendance: 8249
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1994-04-10"
+      gross: 311977
+      attendance: 6772
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1994-04-17"
+      gross: 270974
+      attendance: 5680
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1994-04-24"
+      gross: 307510
+      attendance: 6534
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1994-05-01"
+      gross: 268891
+      attendance: 5940
+      capacity_pct: 66.0
+      performances: 8
     - week: "1994-05-08"
       gross: 287491
       attendance: 6324
@@ -1312,6 +1362,21 @@ box_office:
       gross: 283255
       attendance: 6289
       capacity_pct: 69.51
+      performances: 8
+    - week: "1994-06-26"
+      gross: 391068
+      attendance: 8497
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1994-07-03"
+      gross: 284494
+      attendance: 6943
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1994-07-10"
+      gross: 226597
+      attendance: 5374
+      capacity_pct: 59.0
       performances: 8
     - week: "1994-07-17"
       gross: 270951
@@ -1979,7 +2044,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2296,14 +2361,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 102 |
+| Reported weeks | 115 |
 | First report | 1993-04-25 |
 | Last report | 1995-07-02 |
-| Total gross | $38,379,399 |
-| Paid attendance | 779,976 |
-| Reported performances | 800 |
-| Average ticket | $49.21 |
-| Average capacity | 84.5% |
+| Total gross | $42,138,889 |
+| Paid attendance | 863,221 |
+| Reported performances | 904 |
+| Average ticket | $48.82 |
+| Average capacity | 83.0% |
 | Best week | 1995-01-01 · $555,460 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2367,6 +2432,6 @@ Molina is allowed a short telephone conversation with his mother, and he announc
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss of the Spider Woman (musical)](https://en.wikipedia.org/wiki/Kiss_of_the_Spider_Woman_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kiss-of-the-spider-woman-4568): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

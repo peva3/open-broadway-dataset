@@ -402,19 +402,119 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-12-01"
+  last_week: "1986-04-20"
+  weeks: 20
+  total_gross: 3077118
+  total_attendance: 122060
+  total_performances: 141
+  average_ticket: 25.21
+  average_capacity_pct: 48.6
+  best_week: "1985-12-29"
+  best_week_gross: 212863
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-12-01"
+      gross: 175288
+      attendance: 8721
+      capacity_pct: 67.0
+      performances: 0
+    - week: "1985-12-15"
+      gross: 74705
+      attendance: 3368
+      capacity_pct: 52.0
+      performances: 0
+    - week: "1985-12-22"
+      gross: 89645
+      attendance: 3286
+      capacity_pct: 29.0
+      performances: 5
+    - week: "1985-12-29"
+      gross: 212863
+      attendance: 7903
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1986-01-05"
+      gross: 168385
+      attendance: 6910
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1986-01-12"
+      gross: 170346
+      attendance: 6838
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1986-01-19"
+      gross: 163932
+      attendance: 7168
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1986-01-26"
+      gross: 139749
+      attendance: 6061
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1986-02-02"
+      gross: 138618
+      attendance: 5955
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1986-02-09"
+      gross: 122560
+      attendance: 5352
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1986-02-16"
+      gross: 190481
+      attendance: 7328
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1986-02-23"
+      gross: 155838
+      attendance: 6716
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1986-03-02"
+      gross: 156110
+      attendance: 6627
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1986-03-09"
+      gross: 153887
+      attendance: 5009
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1986-03-16"
+      gross: 177563
+      attendance: 6680
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1986-03-23"
+      gross: 181950
+      attendance: 7118
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1986-03-30"
+      gross: 159482
+      attendance: 6212
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1986-04-06"
+      gross: 155955
+      attendance: 4906
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1986-04-13"
+      gross: 147500
+      attendance: 4940
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1986-04-20"
+      gross: 142261
+      attendance: 4962
+      capacity_pct: 38.0
+      performances: 8
 wikipedia:
   title: "Jerry's Girls"
   url: "https://en.wikipedia.org/wiki/Jerry%27s_Girls"
@@ -448,11 +548,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -469,6 +567,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -638,7 +739,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 1985-12-01 |
+| Last report | 1986-04-20 |
+| Total gross | $3,077,118 |
+| Paid attendance | 122,060 |
+| Reported performances | 141 |
+| Average ticket | $25.21 |
+| Average capacity | 48.6% |
+| Best week | 1985-12-29 · $212,863 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -661,16 +774,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerry's Girls](https://en.wikipedia.org/wiki/Jerry%27s_Girls) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jerrys-girls-4389): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

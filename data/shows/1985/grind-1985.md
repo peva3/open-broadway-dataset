@@ -632,19 +632,79 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-03-31"
+  last_week: "1985-06-16"
+  weeks: 12
+  total_gross: 2369009
+  total_attendance: 79934
+  total_performances: 71
+  average_ticket: 29.64
+  average_capacity_pct: 52.3
+  best_week: "1985-04-21"
+  best_week_gross: 248492
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-03-31"
+      gross: 158518
+      attendance: 7195
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1985-04-07"
+      gross: 169063
+      attendance: 7556
+      capacity_pct: 59.0
+      performances: 0
+    - week: "1985-04-14"
+      gross: 191221
+      attendance: 6531
+      capacity_pct: 51.0
+      performances: 0
+    - week: "1985-04-21"
+      gross: 248492
+      attendance: 7102
+      capacity_pct: 56.0
+      performances: 7
+    - week: "1985-04-28"
+      gross: 241038
+      attendance: 7158
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 217832
+      attendance: 6853
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 191205
+      attendance: 6377
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 235946
+      attendance: 7191
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 224245
+      attendance: 7084
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 155384
+      attendance: 6162
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1985-06-09"
+      gross: 189253
+      attendance: 5801
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1985-06-16"
+      gross: 146812
+      attendance: 4924
+      capacity_pct: 39.0
+      performances: 8
 wikipedia:
   title: "Grind (musical)"
   url: "https://en.wikipedia.org/wiki/Grind_%28musical%29"
@@ -903,12 +963,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -924,6 +982,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1135,7 +1196,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1985-03-31 |
+| Last report | 1985-06-16 |
+| Total gross | $2,369,009 |
+| Paid attendance | 79,934 |
+| Reported performances | 71 |
+| Average ticket | $29.64 |
+| Average capacity | 52.3% |
+| Best week | 1985-04-21 · $248,492 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1185,11 +1258,8 @@ Gus and Doyle, having managed to squeak through their first performance, exit in
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1197,5 +1267,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Grind (musical)](https://en.wikipedia.org/wiki/Grind_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grind-4369): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

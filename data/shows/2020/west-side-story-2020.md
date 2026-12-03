@@ -1269,19 +1269,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2019-12-22"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "2019-12-15"
   last_week: "2020-03-08"
-  weeks: 12
-  total_gross: 18534309
-  total_attendance: 160080
+  weeks: 13
+  total_gross: 19788749
+  total_attendance: 170520
   total_performances: 21
-  average_ticket: 115.78
+  average_ticket: 116.05
   average_capacity_pct: 100.0
   best_week: "2019-12-29"
   best_week_gross: 1807025
   coverage_end: "2026-11-22"
   weekly:
+    - week: "2019-12-15"
+      gross: 1254440
+      attendance: 10440
+      capacity_pct: 100.0
+      performances: 0
     - week: "2019-12-22"
       gross: 1497319
       attendance: 12180
@@ -1498,7 +1503,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -1808,13 +1813,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 12 |
-| First report | 2019-12-22 |
+| Reported weeks | 13 |
+| First report | 2019-12-15 |
 | Last report | 2020-03-08 |
-| Total gross | $18,534,309 |
-| Paid attendance | 160,080 |
+| Total gross | $19,788,749 |
+| Paid attendance | 170,520 |
 | Reported performances | 21 |
-| Average ticket | $115.78 |
+| Average ticket | $116.05 |
 | Average capacity | 100.0% |
 | Best week | 2019-12-29 · $1,807,025 |
 
@@ -1864,5 +1869,5 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-storybroadway-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/west-side-story-523117): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

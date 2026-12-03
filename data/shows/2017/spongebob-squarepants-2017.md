@@ -848,19 +848,244 @@ people:
       character: "Swing; Sandy Cheeks"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2017-11-12"
+  last_week: "2018-09-16"
+  weeks: 45
+  total_gross: 37315339
+  total_attendance: 485793
+  total_performances: 327
+  average_ticket: 76.81
+  average_capacity_pct: 84.7
+  best_week: "2017-12-31"
+  best_week_gross: 1456764
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2017-11-12"
+      gross: 615879
+      attendance: 9671
+      capacity_pct: 86.0
+      performances: 0
+    - week: "2017-11-19"
+      gross: 575204
+      attendance: 9394
+      capacity_pct: 83.0
+      performances: 0
+    - week: "2017-11-26"
+      gross: 881481
+      attendance: 11236
+      capacity_pct: 87.0
+      performances: 0
+    - week: "2017-12-03"
+      gross: 583342
+      attendance: 9094
+      capacity_pct: 81.0
+      performances: 0
+    - week: "2017-12-10"
+      gross: 652246
+      attendance: 10912
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2017-12-17"
+      gross: 758067
+      attendance: 10055
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2017-12-24"
+      gross: 930597
+      attendance: 10920
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2017-12-31"
+      gross: 1456764
+      attendance: 12551
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2018-01-07"
+      gross: 971852
+      attendance: 11717
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2018-01-14"
+      gross: 879441
+      attendance: 10986
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2018-01-21"
+      gross: 765406
+      attendance: 10023
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2018-01-28"
+      gross: 809403
+      attendance: 10771
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2018-02-04"
+      gross: 650493
+      attendance: 9685
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2018-02-11"
+      gross: 576290
+      attendance: 8477
+      capacity_pct: 66.0
+      performances: 8
+    - week: "2018-02-18"
+      gross: 800160
+      attendance: 10181
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2018-02-25"
+      gross: 846580
+      attendance: 10799
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2018-03-04"
+      gross: 554231
+      attendance: 8258
+      capacity_pct: 64.0
+      performances: 8
+    - week: "2018-03-11"
+      gross: 620126
+      attendance: 8897
+      capacity_pct: 79.0
+      performances: 7
+    - week: "2018-03-18"
+      gross: 707536
+      attendance: 10483
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2018-03-25"
+      gross: 763617
+      attendance: 10589
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2018-04-01"
+      gross: 1034963
+      attendance: 12292
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2018-04-08"
+      gross: 1024300
+      attendance: 11896
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2018-04-15"
+      gross: 675085
+      attendance: 9735
+      capacity_pct: 76.0
+      performances: 8
+    - week: "2018-04-22"
+      gross: 657315
+      attendance: 9586
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2018-04-29"
+      gross: 543228
+      attendance: 8387
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2018-05-06"
+      gross: 565662
+      attendance: 9308
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2018-05-13"
+      gross: 691085
+      attendance: 10725
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2018-05-20"
+      gross: 730325
+      attendance: 11072
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2018-05-27"
+      gross: 869671
+      attendance: 11479
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2018-06-03"
+      gross: 774588
+      attendance: 11124
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2018-06-10"
+      gross: 898298
+      attendance: 11963
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2018-06-17"
+      gross: 967019
+      attendance: 11779
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2018-06-24"
+      gross: 1007361
+      attendance: 11790
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2018-07-01"
+      gross: 937090
+      attendance: 11325
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2018-07-08"
+      gross: 891818
+      attendance: 11500
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2018-07-15"
+      gross: 910545
+      attendance: 11699
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2018-07-22"
+      gross: 958171
+      attendance: 11629
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2018-07-29"
+      gross: 1022155
+      attendance: 12257
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2018-08-05"
+      gross: 1008671
+      attendance: 12139
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2018-08-12"
+      gross: 1002273
+      attendance: 12006
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2018-08-19"
+      gross: 972007
+      attendance: 11801
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2018-08-26"
+      gross: 917993
+      attendance: 11352
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2018-09-02"
+      gross: 975286
+      attendance: 11690
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2018-09-09"
+      gross: 828818
+      attendance: 10429
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2018-09-16"
+      gross: 1052897
+      attendance: 12131
+      capacity_pct: 94.0
+      performances: 8
 wikipedia:
   title: "SpongeBob SquarePants (musical)"
   url: "https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29"
@@ -2079,11 +2304,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2099,6 +2322,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -2386,7 +2612,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 45 |
+| First report | 2017-11-12 |
+| Last report | 2018-09-16 |
+| Total gross | $37,315,339 |
+| Paid attendance | 485,793 |
+| Reported performances | 327 |
+| Average ticket | $76.81 |
+| Average capacity | 84.7% |
+| Best week | 2017-12-31 · $1,456,764 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -2495,11 +2733,8 @@ Patchy again sneaks onstage, telling the audience that pirates are persecuted by
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -2507,5 +2742,6 @@ Flags: `no-box-office`
 - `wikipedia` — [SpongeBob SquarePants (musical)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spongebobopening): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spongebob-squarepants-515039): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

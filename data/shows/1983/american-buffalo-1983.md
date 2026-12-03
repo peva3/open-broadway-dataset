@@ -206,19 +206,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-10-23"
+  last_week: "1984-02-05"
+  weeks: 16
+  total_gross: 1676832
+  total_attendance: 72019
+  total_performances: 96
+  average_ticket: 23.28
+  average_capacity_pct: 89.0
+  best_week: "1984-01-01"
+  best_week_gross: 132053
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-10-23"
+      gross: 45208
+      attendance: 2496
+      capacity_pct: 79.0
+      performances: 0
+    - week: "1983-10-30"
+      gross: 95327
+      attendance: 5466
+      capacity_pct: 99.0
+      performances: 4
+    - week: "1983-11-06"
+      gross: 114941
+      attendance: 4477
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-11-13"
+      gross: 131652
+      attendance: 5233
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1983-11-20"
+      gross: 117682
+      attendance: 4917
+      capacity_pct: 89.0
+      performances: 7
+    - week: "1983-11-27"
+      gross: 128244
+      attendance: 4824
+      capacity_pct: 102.0
+      performances: 6
+    - week: "1983-12-04"
+      gross: 121603
+      attendance: 4718
+      capacity_pct: 86.0
+      performances: 7
+    - week: "1983-12-11"
+      gross: 127419
+      attendance: 4928
+      capacity_pct: 90.0
+      performances: 7
+    - week: "1983-12-18"
+      gross: 111809
+      attendance: 4631
+      capacity_pct: 84.0
+      performances: 7
+    - week: "1983-12-25"
+      gross: 53174
+      attendance: 2854
+      capacity_pct: 73.0
+      performances: 5
+    - week: "1984-01-01"
+      gross: 132053
+      attendance: 5490
+      capacity_pct: 100.0
+      performances: 7
+    - week: "1984-01-08"
+      gross: 104362
+      attendance: 4526
+      capacity_pct: 96.0
+      performances: 6
+    - week: "1984-01-15"
+      gross: 110541
+      attendance: 4689
+      capacity_pct: 100.0
+      performances: 6
+    - week: "1984-01-22"
+      gross: 83594
+      attendance: 3992
+      capacity_pct: 85.0
+      performances: 6
+    - week: "1984-01-29"
+      gross: 89671
+      attendance: 4131
+      capacity_pct: 88.0
+      performances: 6
+    - week: "1984-02-05"
+      gross: 109552
+      attendance: 4647
+      capacity_pct: 99.0
+      performances: 6
 wikipedia:
   title: "American Buffalo (play)"
   url: "https://en.wikipedia.org/wiki/American_Buffalo_%28play%29"
@@ -282,11 +362,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -302,6 +380,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -429,7 +510,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1983-10-23 |
+| Last report | 1984-02-05 |
+| Total gross | $1,676,832 |
+| Paid attendance | 72,019 |
+| Reported performances | 96 |
+| Average ticket | $23.28 |
+| Average capacity | 89.0% |
+| Best week | 1984-01-01 · $132,053 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -455,11 +548,8 @@ Act II takes place a little before midnight on the same day. Teach and Don make 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -467,5 +557,6 @@ Flags: `no-box-office`
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-buffalo-booth-theatre-vault-0000001687): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/american-buffalo-4235): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

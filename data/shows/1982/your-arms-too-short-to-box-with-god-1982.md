@@ -503,19 +503,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-09-05"
+  last_week: "1982-11-07"
+  weeks: 10
+  total_gross: 1692429
+  total_attendance: 81462
+  total_performances: 69
+  average_ticket: 20.78
+  average_capacity_pct: 76.3
+  best_week: "1982-10-03"
+  best_week_gross: 222206
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-09-05"
+      gross: 132256
+      attendance: 7410
+      capacity_pct: 69.0
+      performances: 0
+    - week: "1982-09-12"
+      gross: 151301
+      attendance: 7067
+      capacity_pct: 66.0
+      performances: 5
+    - week: "1982-09-19"
+      gross: 199075
+      attendance: 8730
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1982-09-26"
+      gross: 213917
+      attendance: 9406
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1982-10-03"
+      gross: 222206
+      attendance: 9468
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1982-10-10"
+      gross: 142221
+      attendance: 7754
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1982-10-17"
+      gross: 143127
+      attendance: 7310
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1982-10-24"
+      gross: 137390
+      attendance: 6603
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-10-31"
+      gross: 174189
+      attendance: 8821
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1982-11-07"
+      gross: 176747
+      attendance: 8893
+      capacity_pct: 83.0
+      performances: 8
 wikipedia:
   title: "Your Arms Too Short to Box with God"
   url: "https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God"
@@ -551,10 +601,8 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -570,6 +618,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -765,7 +816,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1982-09-05 |
+| Last report | 1982-11-07 |
+| Total gross | $1,692,429 |
+| Paid attendance | 81,462 |
+| Reported performances | 69 |
+| Average ticket | $20.78 |
+| Average capacity | 76.3% |
+| Best week | 1982-10-03 · $222,206 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -790,11 +853,10 @@ The Gospel of St. Matthew is retold as a gospel musical, conceived and written b
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
@@ -802,4 +864,5 @@ Flags: `no-understudies`, `no-box-office`
 - `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/your-arms-too-short-to-box-with-god-alvin-theatre-vault-0000000872): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/your-arms-too-short-to-box-with-god-4182): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

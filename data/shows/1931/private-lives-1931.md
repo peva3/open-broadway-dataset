@@ -136,6 +136,10 @@ people:
       role: "Scenic Design"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "GE Calthrop"
+      person_id: "37405"
   producers:
     - role: "producer"
       name: "Charles B Cochran"
@@ -297,6 +301,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | GE Calthrop |
 | scenic designer | GE Calthrop |
 
 ## Producing and Management
@@ -369,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-times-square-theatre-vault-0000010969): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/private-lives-11311): opening-night credits, orchestra and understudies.

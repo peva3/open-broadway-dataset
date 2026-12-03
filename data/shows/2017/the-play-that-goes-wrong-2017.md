@@ -554,15 +554,15 @@ people:
       character: "Robert; Dennis; Jonathan; Max; Trevor"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2017-03-12"
   last_week: "2019-01-06"
-  weeks: 95
-  total_gross: 33991835
-  total_attendance: 495874
-  total_performances: 729
-  average_ticket: 68.55
-  average_capacity_pct: 76.6
+  weeks: 96
+  total_gross: 34341666
+  total_attendance: 500844
+  total_performances: 737
+  average_ticket: 68.57
+  average_capacity_pct: 76.5
   best_week: "2017-12-31"
   best_week_gross: 707315
   coverage_end: "2026-11-22"
@@ -626,6 +626,11 @@ box_office:
       gross: 399887
       attendance: 5468
       capacity_pct: 80.04
+      performances: 8
+    - week: "2017-06-04"
+      gross: 349831
+      attendance: 4970
+      capacity_pct: 73.0
       performances: 8
     - week: "2017-06-11"
       gross: 366882
@@ -1138,7 +1143,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1323,14 +1328,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 95 |
+| Reported weeks | 96 |
 | First report | 2017-03-12 |
 | Last report | 2019-01-06 |
-| Total gross | $33,991,835 |
-| Paid attendance | 495,874 |
-| Reported performances | 729 |
-| Average ticket | $68.55 |
-| Average capacity | 76.6% |
+| Total gross | $34,341,666 |
+| Paid attendance | 500,844 |
+| Reported performances | 737 |
+| Average ticket | $68.57 |
+| Average capacity | 76.5% |
 | Best week | 2017-12-31 · $707,315 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1371,6 +1376,6 @@ During the performance, a plethora of disasters befalls the actors, including do
 - `wikipedia` — [The Play That Goes Wrong](https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-play-that-goes-wrong-511410): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

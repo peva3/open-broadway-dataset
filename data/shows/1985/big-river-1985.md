@@ -1045,19 +1045,64 @@ people:
       character: "Swing; Huckleberry Finn"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-04-07"
   last_week: "1987-09-20"
-  weeks: 120
-  total_gross: 25918125
-  total_attendance: 783628
-  total_performances: 960
-  average_ticket: 33.07
-  average_capacity_pct: 80.2
+  weeks: 129
+  total_gross: 26993872
+  total_attendance: 828755
+  total_performances: 1005
+  average_ticket: 32.57
+  average_capacity_pct: 79.0
   best_week: "1985-12-29"
   best_week_gross: 325070
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-04-07"
+      gross: 18669
+      attendance: 825
+      capacity_pct: 20.0
+      performances: 0
+    - week: "1985-04-14"
+      gross: 79725
+      attendance: 6120
+      capacity_pct: 75.0
+      performances: 0
+    - week: "1985-04-21"
+      gross: 77029
+      attendance: 5168
+      capacity_pct: 63.0
+      performances: 0
+    - week: "1985-04-28"
+      gross: 104409
+      attendance: 5020
+      capacity_pct: 70.0
+      performances: 5
+    - week: "1985-05-05"
+      gross: 124791
+      attendance: 4676
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 152666
+      attendance: 5174
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 168712
+      attendance: 6075
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 190501
+      attendance: 6511
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 159245
+      attendance: 5558
+      capacity_pct: 68.0
+      performances: 8
     - week: "1985-06-09"
       gross: 255386
       attendance: 7992
@@ -2069,7 +2114,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2368,14 +2413,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 120 |
-| First report | 1985-06-09 |
+| Reported weeks | 129 |
+| First report | 1985-04-07 |
 | Last report | 1987-09-20 |
-| Total gross | $25,918,125 |
-| Paid attendance | 783,628 |
-| Reported performances | 960 |
-| Average ticket | $33.07 |
-| Average capacity | 80.2% |
+| Total gross | $26,993,872 |
+| Paid attendance | 828,755 |
+| Reported performances | 1,005 |
+| Average ticket | $32.57 |
+| Average capacity | 79.0% |
 | Best week | 1985-12-29 · $325,070 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2441,6 +2486,6 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/big-river-4370): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

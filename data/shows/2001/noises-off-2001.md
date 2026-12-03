@@ -545,15 +545,15 @@ people:
       character: "Tim Allgood"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2001-10-21"
-  last_week: "2002-08-25"
-  weeks: 45
-  total_gross: 14425949
-  total_attendance: 291574
-  total_performances: 340
-  average_ticket: 49.48
-  average_capacity_pct: 77.0
+  last_week: "2002-09-01"
+  weeks: 46
+  total_gross: 14678125
+  total_attendance: 298100
+  total_performances: 348
+  average_ticket: 49.24
+  average_capacity_pct: 77.1
   best_week: "2001-12-30"
   best_week_gross: 602397
   coverage_end: "2026-11-22"
@@ -783,6 +783,11 @@ box_office:
       attendance: 5417
       capacity_pct: 64.43
       performances: 8
+    - week: "2002-09-01"
+      gross: 252176
+      attendance: 6526
+      capacity_pct: 78.0
+      performances: 8
 wikipedia:
   title: "Noises Off"
   url: "https://en.wikipedia.org/wiki/Noises_Off"
@@ -939,7 +944,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1140,14 +1145,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 45 |
+| Reported weeks | 46 |
 | First report | 2001-10-21 |
-| Last report | 2002-08-25 |
-| Total gross | $14,425,949 |
-| Paid attendance | 291,574 |
-| Reported performances | 340 |
-| Average ticket | $49.48 |
-| Average capacity | 77.0% |
+| Last report | 2002-09-01 |
+| Total gross | $14,678,125 |
+| Paid attendance | 298,100 |
+| Reported performances | 348 |
+| Average ticket | $49.24 |
+| Average capacity | 77.1% |
 | Best week | 2001-12-30 · $602,397 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1195,6 +1200,6 @@ Much of the comedy emerges from the subtle variations in each version as charact
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/noises-off-13061): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

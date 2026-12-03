@@ -309,12 +309,20 @@ people:
       role: "Staging"
       name: "Robert Henderson"
       person_id: "94239"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Henderson"
+      person_id: "94239"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -483,6 +491,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Henderson |
 | Staging | Robert Henderson |
 | director (staging) | Robert Henderson |
 
@@ -491,6 +500,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -555,3 +565,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merry Wives of Windsor](https://en.wikipedia.org/wiki/The_Merry_Wives_of_Windsor) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-merry-wives-of-windsor-empire-theatre-vault-0000003965): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merry-wives-of-windsor-7949): opening-night credits, orchestra and understudies.

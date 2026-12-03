@@ -678,19 +678,224 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2011-12-18"
+  last_week: "2012-09-23"
+  weeks: 41
+  total_gross: 26381453
+  total_attendance: 293984
+  total_performances: 293
+  average_ticket: 89.74
+  average_capacity_pct: 68.9
+  best_week: "2012-01-29"
+  best_week_gross: 921404
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2011-12-18"
+      gross: 292703
+      attendance: 2564
+      capacity_pct: 95.0
+      performances: 0
+    - week: "2011-12-25"
+      gross: 671901
+      attendance: 6911
+      capacity_pct: 73.0
+      performances: 0
+    - week: "2012-01-01"
+      gross: 817960
+      attendance: 6983
+      capacity_pct: 65.0
+      performances: 0
+    - week: "2012-01-08"
+      gross: 862527
+      attendance: 8944
+      capacity_pct: 83.0
+      performances: 0
+    - week: "2012-01-15"
+      gross: 853017
+      attendance: 9744
+      capacity_pct: 90.0
+      performances: 5
+    - week: "2012-01-22"
+      gross: 878884
+      attendance: 9404
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2012-01-29"
+      gross: 921404
+      attendance: 10361
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2012-02-05"
+      gross: 905134
+      attendance: 10120
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2012-02-12"
+      gross: 818346
+      attendance: 8521
+      capacity_pct: 80.0
+      performances: 8
+    - week: "2012-02-19"
+      gross: 858959
+      attendance: 8789
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2012-02-26"
+      gross: 881225
+      attendance: 9284
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2012-03-04"
+      gross: 639026
+      attendance: 6854
+      capacity_pct: 64.0
+      performances: 8
+    - week: "2012-03-11"
+      gross: 686715
+      attendance: 7314
+      capacity_pct: 68.0
+      performances: 8
+    - week: "2012-03-18"
+      gross: 552104
+      attendance: 6107
+      capacity_pct: 57.0
+      performances: 8
+    - week: "2012-03-25"
+      gross: 687792
+      attendance: 7356
+      capacity_pct: 69.0
+      performances: 8
+    - week: "2012-04-01"
+      gross: 622297
+      attendance: 6772
+      capacity_pct: 63.0
+      performances: 8
+    - week: "2012-04-08"
+      gross: 488030
+      attendance: 5158
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2012-04-15"
+      gross: 615553
+      attendance: 6671
+      capacity_pct: 62.0
+      performances: 8
+    - week: "2012-04-22"
+      gross: 533268
+      attendance: 6016
+      capacity_pct: 56.0
+      performances: 8
+    - week: "2012-04-29"
+      gross: 558173
+      attendance: 6237
+      capacity_pct: 58.0
+      performances: 8
+    - week: "2012-05-06"
+      gross: 492622
+      attendance: 5747
+      capacity_pct: 54.0
+      performances: 8
+    - week: "2012-05-13"
+      gross: 571166
+      attendance: 6515
+      capacity_pct: 61.0
+      performances: 8
+    - week: "2012-05-20"
+      gross: 654103
+      attendance: 9019
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2012-05-27"
+      gross: 608570
+      attendance: 7846
+      capacity_pct: 73.0
+      performances: 8
+    - week: "2012-06-03"
+      gross: 514894
+      attendance: 6499
+      capacity_pct: 61.0
+      performances: 8
+    - week: "2012-06-10"
+      gross: 582111
+      attendance: 7354
+      capacity_pct: 69.0
+      performances: 8
+    - week: "2012-06-17"
+      gross: 655364
+      attendance: 7975
+      capacity_pct: 75.0
+      performances: 8
+    - week: "2012-06-24"
+      gross: 529027
+      attendance: 6140
+      capacity_pct: 57.0
+      performances: 8
+    - week: "2012-07-01"
+      gross: 462497
+      attendance: 5166
+      capacity_pct: 48.0
+      performances: 8
+    - week: "2012-07-08"
+      gross: 553531
+      attendance: 6660
+      capacity_pct: 62.0
+      performances: 8
+    - week: "2012-07-15"
+      gross: 550485
+      attendance: 6367
+      capacity_pct: 60.0
+      performances: 8
+    - week: "2012-07-22"
+      gross: 546647
+      attendance: 6066
+      capacity_pct: 57.0
+      performances: 8
+    - week: "2012-07-29"
+      gross: 583774
+      attendance: 6696
+      capacity_pct: 63.0
+      performances: 8
+    - week: "2012-08-05"
+      gross: 532547
+      attendance: 6100
+      capacity_pct: 57.0
+      performances: 8
+    - week: "2012-08-12"
+      gross: 495426
+      attendance: 5736
+      capacity_pct: 54.0
+      performances: 8
+    - week: "2012-08-19"
+      gross: 524067
+      attendance: 5989
+      capacity_pct: 56.0
+      performances: 8
+    - week: "2012-08-26"
+      gross: 508069
+      attendance: 6321
+      capacity_pct: 59.0
+      performances: 8
+    - week: "2012-09-02"
+      gross: 574830
+      attendance: 6544
+      capacity_pct: 61.0
+      performances: 8
+    - week: "2012-09-09"
+      gross: 610897
+      attendance: 6986
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2012-09-16"
+      gross: 794242
+      attendance: 8867
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2012-09-23"
+      gross: 891566
+      attendance: 9281
+      capacity_pct: 87.0
+      performances: 8
 wikipedia:
   title: "The Gershwins' Porgy and Bess"
   url: "https://en.wikipedia.org/wiki/The_Gershwins%27_Porgy_and_Bess"
@@ -859,11 +1064,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -880,6 +1083,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1083,7 +1289,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 41 |
+| First report | 2011-12-18 |
+| Last report | 2012-09-23 |
+| Total gross | $26,381,453 |
+| Paid attendance | 293,984 |
+| Reported performances | 293 |
+| Average ticket | $89.74 |
+| Average capacity | 68.9% |
+| Best week | 2012-01-29 · $921,404 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1115,16 +1333,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gershwins' Porgy and Bess](https://en.wikipedia.org/wiki/The_Gershwins%27_Porgy_and_Bess) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gershwins-porgy-and-bess-490541): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

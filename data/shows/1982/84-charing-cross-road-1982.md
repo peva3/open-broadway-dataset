@@ -294,19 +294,89 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-11-28"
+  last_week: "1983-02-27"
+  weeks: 14
+  total_gross: 1717389
+  total_attendance: 81334
+  total_performances: 136
+  average_ticket: 21.12
+  average_capacity_pct: 43.7
+  best_week: "1983-02-13"
+  best_week_gross: 465138
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-11-28"
+      gross: 70714
+      attendance: 4263
+      capacity_pct: 52.0
+      performances: 0
+    - week: "1982-12-05"
+      gross: 88622
+      attendance: 5628
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1982-12-12"
+      gross: 66466
+      attendance: 2936
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1982-12-19"
+      gross: 79513
+      attendance: 4755
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1982-12-26"
+      gross: 59283
+      attendance: 4260
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1983-01-02"
+      gross: 94192
+      attendance: 5605
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1983-01-09"
+      gross: 56310
+      attendance: 3186
+      capacity_pct: 34.0
+      performances: 8
+    - week: "1983-01-16"
+      gross: 53704
+      attendance: 2984
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 103492
+      attendance: 5312
+      capacity_pct: 28.0
+      performances: 16
+    - week: "1983-01-30"
+      gross: 64254
+      attendance: 4009
+      capacity_pct: 27.0
+      performances: 8
+    - week: "1983-02-06"
+      gross: 131888
+      attendance: 6491
+      capacity_pct: 35.0
+      performances: 16
+    - week: "1983-02-13"
+      gross: 465138
+      attendance: 13864
+      capacity_pct: 66.0
+      performances: 16
+    - week: "1983-02-20"
+      gross: 271643
+      attendance: 11194
+      capacity_pct: 48.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 112170
+      attendance: 6847
+      capacity_pct: 41.0
+      performances: 16
 wikipedia:
   title: "84, Charing Cross Road"
   url: "https://en.wikipedia.org/wiki/84%2C_Charing_Cross_Road"
@@ -325,11 +395,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -347,6 +415,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # 84 Charing Cross Road
@@ -490,7 +561,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1982-11-28 |
+| Last report | 1983-02-27 |
+| Total gross | $1,717,389 |
+| Paid attendance | 81,334 |
+| Reported performances | 136 |
+| Average ticket | $21.12 |
+| Average capacity | 43.7% |
+| Best week | 1983-02-13 · $465,138 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -507,16 +590,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [84, Charing Cross Road](https://en.wikipedia.org/wiki/84%2C_Charing_Cross_Road) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/84-charing-cross-road-4194): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

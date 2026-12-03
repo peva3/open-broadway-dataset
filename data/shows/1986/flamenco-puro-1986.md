@@ -345,19 +345,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1986-10-19"
+  last_week: "1986-11-30"
+  weeks: 7
+  total_gross: 1431495
+  total_attendance: 47604
+  total_performances: 53
+  average_ticket: 30.07
+  average_capacity_pct: 53.1
+  best_week: "1986-11-30"
+  best_week_gross: 259589
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1986-10-19"
+      gross: 150000
+      attendance: 5000
+      capacity_pct: 39.0
+      performances: 5
+    - week: "1986-10-26"
+      gross: 154289
+      attendance: 5235
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1986-11-02"
+      gross: 173977
+      attendance: 5785
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1986-11-09"
+      gross: 221897
+      attendance: 7512
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1986-11-16"
+      gross: 231739
+      attendance: 7522
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1986-11-23"
+      gross: 240004
+      attendance: 8263
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1986-11-30"
+      gross: 259589
+      attendance: 8287
+      capacity_pct: 65.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -378,11 +413,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -395,6 +428,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Flamenco Puro
@@ -525,7 +561,19 @@ No design credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1986-10-19 |
+| Last report | 1986-11-30 |
+| Total gross | $1,431,495 |
+| Paid attendance | 47,604 |
+| Reported performances | 53 |
+| Average ticket | $30.07 |
+| Average capacity | 53.1% |
+| Best week | 1986-11-30 · $259,589 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -542,15 +590,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flamenco-puro-4426): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

@@ -487,19 +487,24 @@ people:
       character: "Tommy Adair"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-11-12"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1995-11-05"
   last_week: "1995-12-31"
-  weeks: 8
-  total_gross: 1160216
-  total_attendance: 47451
+  weeks: 9
+  total_gross: 1247205
+  total_attendance: 51554
   total_performances: 56
-  average_ticket: 24.45
-  average_capacity_pct: 70.2
+  average_ticket: 24.19
+  average_capacity_pct: 68.6
   best_week: "1995-12-31"
   best_week_gross: 208269
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1995-11-05"
+      gross: 86989
+      attendance: 4103
+      capacity_pct: 56.0
+      performances: 0
     - week: "1995-11-12"
       gross: 113592
       attendance: 5798
@@ -621,7 +626,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -815,14 +820,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 8 |
-| First report | 1995-11-12 |
+| Reported weeks | 9 |
+| First report | 1995-11-05 |
 | Last report | 1995-12-31 |
-| Total gross | $1,160,216 |
-| Paid attendance | 47,451 |
+| Total gross | $1,247,205 |
+| Paid attendance | 51,554 |
 | Reported performances | 56 |
-| Average ticket | $24.45 |
-| Average capacity | 70.2% |
+| Average ticket | $24.19 |
+| Average capacity | 68.6% |
 | Best week | 1995-12-31 · $208,269 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -862,6 +867,6 @@ An older, spiritually doubting member of the Church of England's clergy competes
 - `wikipedia` — [Racing Demon (play)](https://en.wikipedia.org/wiki/Racing_Demon_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/racing-demon-4317): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -482,19 +482,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-01-25"
+  last_week: "1981-02-08"
+  weeks: 3
+  total_gross: 89239
+  total_attendance: 5979
+  total_performances: 14
+  average_ticket: 14.93
+  average_capacity_pct: 24.7
+  best_week: "1981-02-01"
+  best_week_gross: 39519
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-01-25"
+      gross: 33390
+      attendance: 550
+      capacity_pct: 9.0
+      performances: 0
+    - week: "1981-02-01"
+      gross: 39519
+      attendance: 4050
+      capacity_pct: 50.0
+      performances: 6
+    - week: "1981-02-08"
+      gross: 16330
+      attendance: 1379
+      capacity_pct: 15.0
+      performances: 8
 wikipedia:
   title: "The Five O'Clock Girl"
   url: "https://en.wikipedia.org/wiki/The_Five_O%27Clock_Girl"
@@ -513,11 +528,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -535,6 +548,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Five O'Clock Girl
@@ -723,7 +739,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1981-01-25 |
+| Last report | 1981-02-08 |
+| Total gross | $89,239 |
+| Paid attendance | 5,979 |
+| Reported performances | 14 |
+| Average ticket | $14.93 |
+| Average capacity | 24.7% |
+| Best week | 1981-02-01 · $39,519 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -740,16 +768,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Five O'Clock Girl](https://en.wikipedia.org/wiki/The_Five_O%27Clock_Girl) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-five-oclock-girl-4094): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

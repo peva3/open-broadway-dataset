@@ -1464,14 +1464,14 @@ people:
       character: "Vera"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1992-02-02"
   last_week: "1996-01-07"
-  weeks: 205
-  total_gross: 92174232
-  total_attendance: 2080938
-  total_performances: 1614
-  average_ticket: 44.29
+  weeks: 206
+  total_gross: 92554871
+  total_attendance: 2090822
+  total_performances: 1622
+  average_ticket: 44.27
   average_capacity_pct: 86.6
   best_week: "1993-01-03"
   best_week_gross: 626317
@@ -2452,6 +2452,11 @@ box_office:
       attendance: 11001
       capacity_pct: 93.87
       performances: 8
+    - week: "1995-10-29"
+      gross: 380639
+      attendance: 9884
+      capacity_pct: 84.0
+      performances: 8
     - week: "1995-11-05"
       gross: 397685
       attendance: 10208
@@ -2883,7 +2888,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -3243,13 +3248,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 205 |
+| Reported weeks | 206 |
 | First report | 1992-02-02 |
 | Last report | 1996-01-07 |
-| Total gross | $92,174,232 |
-| Paid attendance | 2,080,938 |
-| Reported performances | 1,614 |
-| Average ticket | $44.29 |
+| Total gross | $92,554,871 |
+| Paid attendance | 2,090,822 |
+| Reported performances | 1,622 |
+| Average ticket | $44.27 |
 | Average capacity | 86.6% |
 | Best week | 1993-01-03 · $626,317 |
 
@@ -3320,6 +3325,6 @@ Zangler finds Tess, but refuses her …
 - `wikipedia` — [Crazy for You (musical)](https://en.wikipedia.org/wiki/Crazy_for_You_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crazy-for-you-4662): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

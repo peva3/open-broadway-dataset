@@ -135,6 +135,300 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Right Honorable Sir Joseph Porter, K.C.B. (First Lord of the Admiralty)"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beatrice Babush"
+      person_id: "ibdbp-beatricebabush"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Lou Bartholomew"
+      person_id: "ibdbp-maryloubartholomew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Berman"
+      person_id: "ibdbp-williamberman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Phyllis Blake"
+      person_id: "90010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph Rackstraw"
+      performer: "Morton Bowe"
+      person_id: "81926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Burgess"
+      person_id: "ibdbp-williamburgess"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ruth Carrigan"
+      person_id: "ibdbp-ruthcarrigan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Curi"
+      person_id: "93942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Dunkley"
+      person_id: "ibdbp-josephdunkley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Margaret Fischer"
+      person_id: "ibdbp-margaretfischer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Hadley"
+      person_id: "97928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tommy Tucker"
+      performer: "Master Arthur Henderson"
+      person_id: "ibdbp-masterarthurhenderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Bobstay (Boatswain)"
+      performer: "John Henricks"
+      person_id: "ibdbp-johnhenricks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Florence Keezel"
+      person_id: "34105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Konniver"
+      person_id: "ibdbp-lilliankonniver"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman)"
+      performer: "Helen Lanvin"
+      person_id: "45350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Allan Lowell"
+      person_id: "3692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Lundon"
+      person_id: "76027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edith Maison"
+      person_id: "27138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Marsh"
+      person_id: "28114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Victoria Mayer"
+      person_id: "107301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joseph Monte"
+      person_id: "59866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vera Muller"
+      person_id: "106909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doris Pantoplas"
+      person_id: "ibdbp-dorispantoplas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Corcoran (Commander of H.M.S. Pinafore)"
+      performer: "Bertram Peacock"
+      person_id: "10088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Bobstay (Boatswain)"
+      performer: "Frederic Persson"
+      person_id: "36828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick Deadeye"
+      performer: "Robert Pitkin"
+      person_id: "94671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Anthony Pitre"
+      person_id: "ibdbp-anthonypitre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Beckett"
+      performer: "Edward Platt"
+      person_id: "28211"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lillian Purdue"
+      person_id: "ibdbp-lillianpurdue"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Josephine (the Captain's Daughter)"
+      performer: "Kathleen Roche"
+      person_id: "62550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Morris Rohr"
+      person_id: "ibdbp-morrisrohr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rosylin Ross"
+      person_id: "ibdbp-rosylinross"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Hebe"
+      performer: "Margaret Roy"
+      person_id: "72632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Shindel"
+      person_id: "64796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Otto Simanek"
+      person_id: "86378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sylvia Singer"
+      person_id: "102724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marie Valdez"
+      person_id: "73731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Wheeler"
+      person_id: "58825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Natalie Winston"
+      person_id: "ibdbp-nataliewinston"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carl Wolf"
+      person_id: "ibdbp-carlwolf"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +437,22 @@ people:
       role: "composer"
       name: "Frederic Cohen"
       person_id: "36788"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "writing"
       role: "conceiver"
       name: "Kurt Jooss"
       person_id: "64221"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "director"
       name: "Kurt Jooss"
@@ -155,6 +461,10 @@ people:
       role: "Director"
       name: "Kurt Jooss"
       person_id: "64221"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
     - department: "design"
       role: "costume designer"
       name: "H Heckroth"
@@ -170,6 +480,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -256,18 +569,60 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bill Bobstay (Boatswain) | Frederic Persson |
+| Bill Bobstay (Boatswain) | John Henricks |
+| Bob Beckett | Edward Platt |
+| Captain Corcoran (Commander of H.M.S. Pinafore) | Bertram Peacock |
+| Cousin Hebe | Margaret Roy |
 | Death | Rolf Alexander |
+| Dick Deadeye | Robert Pitkin |
+| Ensemble | Sylvia Singer |
+| Ensemble | Vera Muller |
+| Ensemble | Victoria Mayer |
+| Ensemble | Edith Maison |
+| Ensemble | Edward Marsh |
+| Ensemble | Florence Keezel |
+| Ensemble | Allan Lowell |
+| Ensemble | John Wheeler |
+| Ensemble | Joseph Monte |
+| Ensemble | Larry Shindel |
+| Ensemble | Marie Valdez |
+| Ensemble | Mary Lundon |
+| Ensemble | Otto Simanek |
+| Ensemble | Phyllis Blake |
+| Ensemble | Robert Curi |
+| Ensemble | Sally Hadley |
+| Ensemble | Anthony Pitre |
+| Ensemble | Beatrice Babush |
+| Ensemble | Carl Wolf |
+| Ensemble | Doris Pantoplas |
+| Ensemble | Joseph Dunkley |
+| Ensemble | Lillian Konniver |
+| Ensemble | Lillian Purdue |
+| Ensemble | Margaret Fischer |
+| Ensemble | Mary Lou Bartholomew |
+| Ensemble | Morris Rohr |
+| Ensemble | Natalie Winston |
+| Ensemble | Rosylin Ross |
+| Ensemble | Ruth Carrigan |
+| Ensemble | William Berman |
+| Ensemble | William Burgess |
+| Josephine (the Captain's Daughter) | Kathleen Roche |
+| Little Buttercup (Mrs. Cripps, a Portsmouth Bumboat Woman) | Helen Lanvin |
 | Old Mother | Eva Leckstroem |
 | Old Soldier | Jack Skinner |
 | Profiteer | Hans Zullig |
+| Ralph Rackstraw | Morton Bowe |
 | Standard-Bearer | Jack Gansert |
 | The Old Mother | Eva Leckstroem |
 | The Old Soldier | Jack Skinner |
 | The Profiteer | Hans Zullig |
+| The Right Honorable Sir Joseph Porter, K.C.B. (First Lord of the Admiralty) | Florenz Ames |
 | The Standard-Bearer | Jack Gansert |
 | The Woman | Bunty Slack |
 | The Young Girl | Noelle de Mosa |
 | The Young Soldier | Henry Shwarz |
+| Tommy Tucker | Master Arthur Henderson |
 | Woman | Bunty Slack |
 | Young Girl | Noelle de Mosa |
 | Young Soldier | Henry Shwarz |
@@ -290,13 +645,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | Louis Kroll |
 | composer | Frederic Cohen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Kurt Jooss |
+| Director | Kurt Jooss, RH Burnside |
 | director | Kurt Jooss |
 
 ## Design
@@ -310,7 +667,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -361,3 +718,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-green-table-1161): opening-night credits, orchestra and understudies.

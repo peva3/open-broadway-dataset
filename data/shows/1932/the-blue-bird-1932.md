@@ -38,6 +38,10 @@ people:
       role: "bookwriter"
       name: "Yascha Yushny"
       person_id: "112237"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Yascha Yushny"
+      person_id: "112237"
     - department: "direction"
       role: "director"
       name: "Yascha Yushny"
@@ -223,3 +227,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-blue-bird-11533): opening-night credits, orchestra and understudies.

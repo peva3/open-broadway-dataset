@@ -538,8 +538,20 @@ people:
       role: "Conductor"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "direction"
@@ -562,6 +574,14 @@ people:
       role: "Assistant to the Choreographer"
       name: "James Jamieson"
       person_id: "51710"
+    - department: "direction"
+      role: "Director"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "James Jamieson"
+      person_id: "51710"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -580,6 +600,18 @@ people:
       person_id: "100957"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -835,7 +867,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
 | Conductor | Julius Rudel |
+| Lyricist | Alan Jay Lerner |
 | composer | Frederick Loewe |
 | conductor | Julius Rudel |
 | orchestrator | Ted Royal |
@@ -846,6 +880,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | James Jamieson |
+| Assistant. to the Choreographer | James Jamieson |
+| Director | John Fearnley |
 | Staging | John Fearnley |
 | assistant to the choreographer | James Jamieson |
 | choreographer | Agnes de+Mille |
@@ -856,8 +892,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Stanley Simmons |
 | lighting designer | Peggy Clark |
 
@@ -935,4 +974,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brigadoon-city-center-vault-0000013125): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brigadoon-13515): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

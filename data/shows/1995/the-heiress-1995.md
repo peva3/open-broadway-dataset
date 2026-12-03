@@ -431,113 +431,218 @@ people:
       character: "Arthur Townsend; Morris Townsend"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-02-26"
-  last_week: "1995-12-10"
-  weeks: 22
-  total_gross: 4573269
-  total_attendance: 151867
-  total_performances: 164
-  average_ticket: 30.11
-  average_capacity_pct: 78.8
-  best_week: "1995-06-18"
-  best_week_gross: 252933
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1995-02-12"
+  last_week: "1995-12-31"
+  weeks: 47
+  total_gross: 9669425
+  total_attendance: 318243
+  total_performances: 340
+  average_ticket: 30.38
+  average_capacity_pct: 77.8
+  best_week: "1995-12-31"
+  best_week_gross: 346798
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1995-02-12"
+      gross: 46569
+      attendance: 3131
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1995-02-19"
+      gross: 108960
+      attendance: 6445
+      capacity_pct: 74.0
+      performances: 0
     - week: "1995-02-26"
       gross: 107728
       attendance: 7153
       capacity_pct: 81.66
+      performances: 0
+    - week: "1995-03-05"
+      gross: 119379
+      attendance: 6469
+      capacity_pct: 74.0
       performances: 0
     - week: "1995-03-12"
       gross: 113504
       attendance: 6431
       capacity_pct: 73.41
       performances: 4
+    - week: "1995-03-19"
+      gross: 152276
+      attendance: 7720
+      capacity_pct: 88.0
+      performances: 8
     - week: "1995-03-26"
       gross: 178165
       attendance: 8052
       capacity_pct: 91.92
+      performances: 8
+    - week: "1995-04-02"
+      gross: 172398
+      attendance: 7846
+      capacity_pct: 90.0
       performances: 8
     - week: "1995-04-09"
       gross: 177614
       attendance: 8206
       capacity_pct: 93.68
       performances: 8
+    - week: "1995-04-16"
+      gross: 197252
+      attendance: 5952
+      capacity_pct: 68.0
+      performances: 8
     - week: "1995-04-23"
       gross: 250004
       attendance: 7835
       capacity_pct: 89.44
+      performances: 8
+    - week: "1995-04-30"
+      gross: 178410
+      attendance: 5454
+      capacity_pct: 62.0
       performances: 8
     - week: "1995-05-07"
       gross: 190514
       attendance: 6180
       capacity_pct: 70.55
       performances: 8
+    - week: "1995-05-14"
+      gross: 192798
+      attendance: 5752
+      capacity_pct: 66.0
+      performances: 8
     - week: "1995-05-21"
       gross: 218030
       attendance: 6673
       capacity_pct: 76.18
+      performances: 8
+    - week: "1995-05-28"
+      gross: 213566
+      attendance: 6520
+      capacity_pct: 74.0
       performances: 8
     - week: "1995-06-04"
       gross: 192459
       attendance: 6230
       capacity_pct: 71.12
       performances: 8
+    - week: "1995-06-11"
+      gross: 254736
+      attendance: 7803
+      capacity_pct: 89.0
+      performances: 8
     - week: "1995-06-18"
       gross: 252933
       attendance: 7827
       capacity_pct: 89.35
+      performances: 8
+    - week: "1995-06-25"
+      gross: 261078
+      attendance: 7794
+      capacity_pct: 89.0
       performances: 8
     - week: "1995-07-02"
       gross: 252458
       attendance: 7564
       capacity_pct: 86.35
       performances: 8
+    - week: "1995-07-09"
+      gross: 204156
+      attendance: 6372
+      capacity_pct: 73.0
+      performances: 8
     - week: "1995-07-16"
       gross: 241299
       attendance: 7607
       capacity_pct: 86.84
+      performances: 8
+    - week: "1995-07-23"
+      gross: 255059
+      attendance: 7769
+      capacity_pct: 89.0
       performances: 8
     - week: "1995-07-30"
       gross: 238495
       attendance: 7110
       capacity_pct: 81.16
       performances: 8
+    - week: "1995-08-06"
+      gross: 220620
+      attendance: 6862
+      capacity_pct: 78.0
+      performances: 8
     - week: "1995-08-13"
       gross: 250654
       attendance: 7542
       capacity_pct: 86.1
+      performances: 8
+    - week: "1995-08-20"
+      gross: 232092
+      attendance: 7273
+      capacity_pct: 83.0
       performances: 8
     - week: "1995-08-27"
       gross: 221182
       attendance: 6984
       capacity_pct: 79.73
       performances: 8
+    - week: "1995-09-03"
+      gross: 220610
+      attendance: 7191
+      capacity_pct: 82.0
+      performances: 8
     - week: "1995-09-10"
       gross: 186732
       attendance: 6056
       capacity_pct: 69.13
+      performances: 8
+    - week: "1995-09-17"
+      gross: 216797
+      attendance: 6646
+      capacity_pct: 76.0
       performances: 8
     - week: "1995-09-24"
       gross: 213458
       attendance: 6291
       capacity_pct: 71.82
       performances: 8
+    - week: "1995-10-01"
+      gross: 207780
+      attendance: 6306
+      capacity_pct: 72.0
+      performances: 8
     - week: "1995-10-08"
       gross: 206333
       attendance: 6526
       capacity_pct: 74.5
+      performances: 8
+    - week: "1995-10-15"
+      gross: 241813
+      attendance: 7330
+      capacity_pct: 84.0
       performances: 8
     - week: "1995-10-22"
       gross: 215773
       attendance: 6635
       capacity_pct: 75.74
       performances: 8
+    - week: "1995-10-29"
+      gross: 223800
+      attendance: 6863
+      capacity_pct: 78.0
+      performances: 8
     - week: "1995-11-05"
       gross: 200100
       attendance: 6053
       capacity_pct: 69.1
+      performances: 8
+    - week: "1995-11-12"
+      gross: 210050
+      attendance: 6186
+      capacity_pct: 71.0
       performances: 8
     - week: "1995-11-19"
       gross: 194269
@@ -549,10 +654,30 @@ box_office:
       attendance: 5845
       capacity_pct: 66.72
       performances: 8
+    - week: "1995-12-03"
+      gross: 214898
+      attendance: 6355
+      capacity_pct: 73.0
+      performances: 8
     - week: "1995-12-10"
       gross: 245645
       attendance: 7371
       capacity_pct: 84.14
+      performances: 8
+    - week: "1995-12-17"
+      gross: 213672
+      attendance: 6182
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1995-12-24"
+      gross: 190589
+      attendance: 5583
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1995-12-31"
+      gross: 346798
+      attendance: 8572
+      capacity_pct: 98.0
       performances: 8
 wikipedia:
   title: "The Heiress"
@@ -785,7 +910,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -964,15 +1089,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 22 |
-| First report | 1995-02-26 |
-| Last report | 1995-12-10 |
-| Total gross | $4,573,269 |
-| Paid attendance | 151,867 |
-| Reported performances | 164 |
-| Average ticket | $30.11 |
-| Average capacity | 78.8% |
-| Best week | 1995-06-18 · $252,933 |
+| Reported weeks | 47 |
+| First report | 1995-02-12 |
+| Last report | 1995-12-31 |
+| Total gross | $9,669,425 |
+| Paid attendance | 318,243 |
+| Reported performances | 340 |
+| Average ticket | $30.38 |
+| Average capacity | 77.8% |
+| Best week | 1995-12-31 · $346,798 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1027,6 +1152,6 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heiress-4287): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

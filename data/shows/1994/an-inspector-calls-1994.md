@@ -631,15 +631,15 @@ people:
       character: "Crowd"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1994-04-17"
   last_week: "1995-05-28"
-  weeks: 57
-  total_gross: 14138626
-  total_attendance: 336004
-  total_performances: 440
-  average_ticket: 42.08
-  average_capacity_pct: 71.8
+  weeks: 59
+  total_gross: 14597764
+  total_attendance: 347361
+  total_performances: 454
+  average_ticket: 42.02
+  average_capacity_pct: 71.9
   best_week: "1995-01-01"
   best_week_gross: 402142
   coverage_end: "2026-11-22"
@@ -654,6 +654,11 @@ box_office:
       attendance: 6408
       capacity_pct: 77.39
       performances: 0
+    - week: "1994-05-01"
+      gross: 187353
+      attendance: 5491
+      capacity_pct: 76.0
+      performances: 6
     - week: "1994-05-08"
       gross: 269979
       attendance: 7508
@@ -723,6 +728,11 @@ box_office:
       gross: 247224
       attendance: 5341
       capacity_pct: 64.5
+      performances: 8
+    - week: "1994-08-14"
+      gross: 271785
+      attendance: 5866
+      capacity_pct: 71.0
       performances: 8
     - week: "1994-08-21"
       gross: 262956
@@ -1204,7 +1214,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1431,14 +1441,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 57 |
+| Reported weeks | 59 |
 | First report | 1994-04-17 |
 | Last report | 1995-05-28 |
-| Total gross | $14,138,626 |
-| Paid attendance | 336,004 |
-| Reported performances | 440 |
-| Average ticket | $42.08 |
-| Average capacity | 71.8% |
+| Total gross | $14,597,764 |
+| Paid attendance | 347,361 |
+| Reported performances | 454 |
+| Average ticket | $42.02 |
+| Average capacity | 71.9% |
 | Best week | 1995-01-01 · $402,142 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1497,6 +1507,6 @@ Eric enters, and after brief questioning from Goole, breaks down and admits resp
 - `wikipedia` — [An Inspector Calls](https://en.wikipedia.org/wiki/An_Inspector_Calls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-inspector-calls-4605): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

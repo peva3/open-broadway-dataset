@@ -144,19 +144,294 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1986-12-21"
+  last_week: "1988-01-03"
+  weeks: 55
+  total_gross: 9545599
+  total_attendance: 411233
+  total_performances: 394
+  average_ticket: 23.21
+  average_capacity_pct: 95.3
+  best_week: "1988-01-03"
+  best_week_gross: 423754
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1986-12-21"
+      gross: 57338
+      attendance: 4002
+      capacity_pct: 53.0
+      performances: 0
+    - week: "1986-12-28"
+      gross: 103834
+      attendance: 4763
+      capacity_pct: 63.0
+      performances: 7
+    - week: "1987-01-04"
+      gross: 145224
+      attendance: 5901
+      capacity_pct: 78.0
+      performances: 7
+    - week: "1987-01-11"
+      gross: 129305
+      attendance: 7101
+      capacity_pct: 95.0
+      performances: 7
+    - week: "1987-01-18"
+      gross: 153179
+      attendance: 7101
+      capacity_pct: 95.0
+      performances: 7
+    - week: "1987-01-25"
+      gross: 114720
+      attendance: 6713
+      capacity_pct: 89.0
+      performances: 7
+    - week: "1987-02-01"
+      gross: 139473
+      attendance: 6141
+      capacity_pct: 82.0
+      performances: 7
+    - week: "1987-02-08"
+      gross: 148011
+      attendance: 6594
+      capacity_pct: 88.0
+      performances: 7
+    - week: "1987-02-15"
+      gross: 146317
+      attendance: 6639
+      capacity_pct: 88.0
+      performances: 7
+    - week: "1987-02-22"
+      gross: 149210
+      attendance: 6914
+      capacity_pct: 92.0
+      performances: 7
+    - week: "1987-03-01"
+      gross: 140900
+      attendance: 6575
+      capacity_pct: 88.0
+      performances: 7
+    - week: "1987-03-08"
+      gross: 145899
+      attendance: 6514
+      capacity_pct: 87.0
+      performances: 7
+    - week: "1987-03-15"
+      gross: 154232
+      attendance: 7055
+      capacity_pct: 94.0
+      performances: 7
+    - week: "1987-03-22"
+      gross: 152704
+      attendance: 7132
+      capacity_pct: 95.0
+      performances: 7
+    - week: "1987-03-29"
+      gross: 160809
+      attendance: 7211
+      capacity_pct: 96.0
+      performances: 7
+    - week: "1987-04-05"
+      gross: 149377
+      attendance: 6503
+      capacity_pct: 87.0
+      performances: 7
+    - week: "1987-04-12"
+      gross: 144876
+      attendance: 6367
+      capacity_pct: 85.0
+      performances: 7
+    - week: "1987-04-19"
+      gross: 159597
+      attendance: 7085
+      capacity_pct: 94.0
+      performances: 7
+    - week: "1987-04-26"
+      gross: 160208
+      attendance: 7090
+      capacity_pct: 94.0
+      performances: 7
+    - week: "1987-05-03"
+      gross: 154283
+      attendance: 6947
+      capacity_pct: 93.0
+      performances: 7
+    - week: "1987-05-10"
+      gross: 148596
+      attendance: 6599
+      capacity_pct: 88.0
+      performances: 7
+    - week: "1987-05-17"
+      gross: 160157
+      attendance: 7083
+      capacity_pct: 94.0
+      performances: 7
+    - week: "1987-05-24"
+      gross: 161152
+      attendance: 7112
+      capacity_pct: 95.0
+      performances: 7
+    - week: "1987-05-31"
+      gross: 152238
+      attendance: 6471
+      capacity_pct: 86.0
+      performances: 7
+    - week: "1987-06-07"
+      gross: 156990
+      attendance: 6704
+      capacity_pct: 89.0
+      performances: 7
+    - week: "1987-06-14"
+      gross: 188521
+      attendance: 8646
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1987-06-21"
+      gross: 182560
+      attendance: 7613
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1987-06-28"
+      gross: 183383
+      attendance: 7696
+      capacity_pct: 103.0
+      performances: 7
+    - week: "1987-07-05"
+      gross: 101725
+      attendance: 4379
+      capacity_pct: 102.0
+      performances: 4
+    - week: "1987-07-12"
+      gross: 173254
+      attendance: 7662
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-07-19"
+      gross: 173189
+      attendance: 7691
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-07-26"
+      gross: 179710
+      attendance: 7640
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-08-02"
+      gross: 179751
+      attendance: 7676
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-08-09"
+      gross: 184941
+      attendance: 7711
+      capacity_pct: 103.0
+      performances: 7
+    - week: "1987-08-16"
+      gross: 158879
+      attendance: 6606
+      capacity_pct: 103.0
+      performances: 6
+    - week: "1987-08-23"
+      gross: 211291
+      attendance: 8776
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1987-08-30"
+      gross: 185424
+      attendance: 7707
+      capacity_pct: 103.0
+      performances: 7
+    - week: "1987-09-06"
+      gross: 132985
+      attendance: 5460
+      capacity_pct: 102.0
+      performances: 5
+    - week: "1987-09-13"
+      gross: 181630
+      attendance: 7595
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1987-09-20"
+      gross: 184254
+      attendance: 7673
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-09-27"
+      gross: 132667
+      attendance: 5466
+      capacity_pct: 102.0
+      performances: 5
+    - week: "1987-10-04"
+      gross: 145527
+      attendance: 6461
+      capacity_pct: 100.0
+      performances: 6
+    - week: "1987-10-11"
+      gross: 175503
+      attendance: 7633
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-10-18"
+      gross: 183854
+      attendance: 7688
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-10-25"
+      gross: 157886
+      attendance: 6544
+      capacity_pct: 102.0
+      performances: 6
+    - week: "1987-11-01"
+      gross: 182507
+      attendance: 7613
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1987-11-08"
+      gross: 181465
+      attendance: 7602
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1987-11-15"
+      gross: 183569
+      attendance: 7672
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-11-22"
+      gross: 182782
+      attendance: 7614
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1987-11-29"
+      gross: 183483
+      attendance: 7663
+      capacity_pct: 102.0
+      performances: 7
+    - week: "1987-12-06"
+      gross: 182084
+      attendance: 7591
+      capacity_pct: 101.0
+      performances: 7
+    - week: "1987-12-13"
+      gross: 364788
+      attendance: 13060
+      capacity_pct: 102.0
+      performances: 12
+    - week: "1987-12-20"
+      gross: 306950
+      attendance: 12894
+      capacity_pct: 100.0
+      performances: 12
+    - week: "1987-12-27"
+      gross: 368654
+      attendance: 15442
+      capacity_pct: 103.0
+      performances: 14
+    - week: "1988-01-03"
+      gross: 423754
+      attendance: 15442
+      capacity_pct: 103.0
+      performances: 14
 wikipedia:
   title: null
   url: null
@@ -177,13 +452,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -196,6 +469,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Jackie Mason's The World According to Me!
@@ -301,7 +577,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 55 |
+| First report | 1986-12-21 |
+| Last report | 1988-01-03 |
+| Total gross | $9,545,599 |
+| Paid attendance | 411,233 |
+| Reported performances | 394 |
+| Average ticket | $23.21 |
+| Average capacity | 95.3% |
+| Best week | 1988-01-03 · $423,754 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -320,15 +608,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jackie-masons-the-world-according-to-me-4436): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

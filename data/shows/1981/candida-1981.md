@@ -242,19 +242,99 @@ people:
       character: "Miss Proserpine Garnett"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-09-20"
+  last_week: "1982-01-03"
+  weeks: 16
+  total_gross: 836537
+  total_attendance: 56918
+  total_performances: 91
+  average_ticket: 14.7
+  average_capacity_pct: 60.4
+  best_week: "1981-10-25"
+  best_week_gross: 79019
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-09-20"
+      gross: 31425
+      attendance: 2598
+      capacity_pct: 83.0
+      performances: 0
+    - week: "1981-09-27"
+      gross: 60542
+      attendance: 4593
+      capacity_pct: 74.0
+      performances: 0
+    - week: "1981-10-04"
+      gross: 63661
+      attendance: 4840
+      capacity_pct: 78.0
+      performances: 0
+    - week: "1981-10-11"
+      gross: 68585
+      attendance: 5111
+      capacity_pct: 82.0
+      performances: 0
+    - week: "1981-10-18"
+      gross: 68429
+      attendance: 4574
+      capacity_pct: 73.0
+      performances: 5
+    - week: "1981-10-25"
+      gross: 79019
+      attendance: 4964
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-11-01"
+      gross: 64603
+      attendance: 4049
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-11-08"
+      gross: 66024
+      attendance: 4141
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1981-11-15"
+      gross: 66698
+      attendance: 4289
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 51351
+      attendance: 3563
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 37733
+      attendance: 2533
+      capacity_pct: 46.0
+      performances: 7
+    - week: "1981-12-06"
+      gross: 32674
+      attendance: 2070
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 29739
+      attendance: 1835
+      capacity_pct: 29.0
+      performances: 8
+    - week: "1981-12-20"
+      gross: 22402
+      attendance: 1452
+      capacity_pct: 23.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 46826
+      attendance: 3153
+      capacity_pct: 58.0
+      performances: 7
+    - week: "1982-01-03"
+      gross: 46826
+      attendance: 3153
+      capacity_pct: 51.0
+      performances: 8
 wikipedia:
   title: "Candida (play)"
   url: "https://en.wikipedia.org/wiki/Candida_%28play%29"
@@ -273,11 +353,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -294,6 +372,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Candida
@@ -424,7 +505,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1981-09-20 |
+| Last report | 1982-01-03 |
+| Total gross | $836,537 |
+| Paid attendance | 56,918 |
+| Reported performances | 91 |
+| Average ticket | $14.70 |
+| Average capacity | 60.4% |
+| Best week | 1981-10-25 · $79,019 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -442,15 +535,13 @@ Marchbanks is in love with Candida and believes she deserves something more than
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candida-4135): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

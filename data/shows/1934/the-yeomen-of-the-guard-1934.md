@@ -148,6 +148,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -158,6 +162,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -174,6 +182,10 @@ people:
       person_id: "88834"
     - department: "design"
       role: "Costume Design"
+      name: "Percy Anderson"
+      person_id: "88834"
+    - department: "design"
+      role: "Costume Designer"
       name: "Percy Anderson"
       person_id: "88834"
   producers:
@@ -300,6 +312,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
@@ -315,6 +328,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Percy Anderson |
+| Costume Designer | Percy Anderson |
 | costume designer | Percy Anderson |
 
 ## Producing and Management
@@ -370,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-yeomen-of-the-guard-11900): opening-night credits, orchestra and understudies.

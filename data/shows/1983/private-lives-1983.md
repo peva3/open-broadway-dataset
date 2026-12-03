@@ -274,19 +274,79 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-05-01"
+  last_week: "1983-07-17"
+  weeks: 12
+  total_gross: 4546626
+  total_attendance: 128864
+  total_performances: 87
+  average_ticket: 35.28
+  average_capacity_pct: 82.4
+  best_week: "1983-05-15"
+  best_week_gross: 851989
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-05-01"
+      gross: 274133
+      attendance: 7104
+      capacity_pct: 96.0
+      performances: 0
+    - week: "1983-05-08"
+      gross: 381702
+      attendance: 11485
+      capacity_pct: 97.0
+      performances: 1
+    - week: "1983-05-15"
+      gross: 851989
+      attendance: 23486
+      capacity_pct: 100.0
+      performances: 16
+    - week: "1983-05-22"
+      gross: 782524
+      attendance: 22270
+      capacity_pct: 99.0
+      performances: 16
+    - week: "1983-05-29"
+      gross: 717270
+      attendance: 20624
+      capacity_pct: 96.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 376944
+      attendance: 10035
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 386898
+      attendance: 10253
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 349353
+      attendance: 10867
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 223948
+      attendance: 6574
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 13809
+      attendance: 361
+      capacity_pct: 24.0
+      performances: 1
+    - week: "1983-07-10"
+      gross: 117787
+      attendance: 3512
+      capacity_pct: 79.0
+      performances: 3
+    - week: "1983-07-17"
+      gross: 70269
+      attendance: 2293
+      capacity_pct: 78.0
+      performances: 2
 wikipedia:
   title: "Private Lives"
   url: "https://en.wikipedia.org/wiki/Private_Lives"
@@ -305,11 +365,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -326,6 +384,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Private Lives
@@ -469,7 +530,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1983-05-01 |
+| Last report | 1983-07-17 |
+| Total gross | $4,546,626 |
+| Paid attendance | 128,864 |
+| Reported performances | 87 |
+| Average ticket | $35.28 |
+| Average capacity | 82.4% |
+| Best week | 1983-05-15 · $851,989 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -494,12 +567,9 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -507,3 +577,4 @@ Flags: `no-box-office`
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-lunt-fontanne-theatre-vault-0000005039): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/private-lives-4225): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

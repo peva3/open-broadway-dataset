@@ -422,19 +422,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-11-16"
+  last_week: "1980-11-30"
+  weeks: 3
+  total_gross: 161883
+  total_attendance: 15554
+  total_performances: 12
+  average_ticket: 10.41
+  average_capacity_pct: 71.0
+  best_week: "1980-11-23"
+  best_week_gross: 58234
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-11-16"
+      gross: 48321
+      attendance: 4471
+      capacity_pct: 67.0
+      performances: 0
+    - week: "1980-11-23"
+      gross: 58234
+      attendance: 5703
+      capacity_pct: 75.0
+      performances: 4
+    - week: "1980-11-30"
+      gross: 55328
+      attendance: 5380
+      capacity_pct: 71.0
+      performances: 8
 wikipedia:
   title: "The American Clock"
   url: "https://en.wikipedia.org/wiki/The_American_Clock"
@@ -468,11 +483,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -488,6 +501,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -649,7 +665,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1980-11-16 |
+| Last report | 1980-11-30 |
+| Total gross | $161,883 |
+| Paid attendance | 15,554 |
+| Reported performances | 12 |
+| Average ticket | $10.41 |
+| Average capacity | 71.0% |
+| Best week | 1980-11-23 · $58,234 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -672,15 +700,13 @@ The Baum family—father Moe, mother Rose and son Lee are trying to cope during 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The American Clock](https://en.wikipedia.org/wiki/The_American_Clock) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-american-clock-4079): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

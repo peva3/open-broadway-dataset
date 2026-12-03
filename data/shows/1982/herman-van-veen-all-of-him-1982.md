@@ -186,19 +186,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-12-12"
+  last_week: "1982-12-12"
+  weeks: 1
+  total_gross: 13214
+  total_attendance: 910
+  total_performances: 6
+  average_ticket: 14.52
+  average_capacity_pct: 12.0
+  best_week: "1982-12-12"
+  best_week_gross: 13214
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-12-12"
+      gross: 13214
+      attendance: 910
+      capacity_pct: 12.0
+      performances: 6
 wikipedia:
   title: null
   url: null
@@ -219,11 +224,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -236,6 +239,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Herman Van Veen: All of Him
@@ -347,7 +353,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 1 |
+| First report | 1982-12-12 |
+| Last report | 1982-12-12 |
+| Total gross | $13,214 |
+| Paid attendance | 910 |
+| Reported performances | 6 |
+| Average ticket | $14.52 |
+| Average capacity | 12.0% |
+| Best week | 1982-12-12 · $13,214 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -364,15 +382,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/herman-van-veen-all-of-him-4195): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

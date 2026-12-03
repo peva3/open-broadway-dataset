@@ -201,10 +201,17 @@ people:
       role: "Staging"
       name: "Walter Hampden"
       person_id: "109095"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hampden"
+      person_id: "109095"
   producers:
     - role: "Producer"
       name: "William A Brady"
       person_id: "110147"
+    - role: "Producer"
+      name: "Walter Hampden"
+      person_id: "109095"
   crew: []
   orchestra: []
   replacements: []
@@ -344,6 +351,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hampden |
 | Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
@@ -355,7 +363,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | William A Brady |
+| Producer | Walter Hampden, William A Brady |
 
 ## Stage Crew
 
@@ -403,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Richelieu (play)](https://en.wikipedia.org/wiki/Richelieu_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/richelieu-11015): opening-night credits, orchestra and understudies.

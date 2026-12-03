@@ -2328,15 +2328,15 @@ people:
       character: "Twin"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1989-01-15"
-  last_week: "1989-12-31"
-  weeks: 51
-  total_gross: 25455078
-  total_attendance: 557469
-  total_performances: 353
-  average_ticket: 45.66
-  average_capacity_pct: 96.6
+  last_week: "1990-09-02"
+  weeks: 86
+  total_gross: 40683240
+  total_attendance: 910410
+  total_performances: 633
+  average_ticket: 44.69
+  average_capacity_pct: 93.5
   best_week: "1989-12-31"
   best_week_gross: 582171
   coverage_end: "2026-11-22"
@@ -2595,6 +2595,181 @@ box_office:
       gross: 582171
       attendance: 11320
       capacity_pct: 100.0
+      performances: 8
+    - week: "1990-01-07"
+      gross: 503530
+      attendance: 11060
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1990-01-14"
+      gross: 457105
+      attendance: 10014
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1990-01-21"
+      gross: 448540
+      attendance: 10067
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1990-01-28"
+      gross: 428075
+      attendance: 9732
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-02-04"
+      gross: 419139
+      attendance: 9425
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1990-02-11"
+      gross: 386302
+      attendance: 8583
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1990-02-18"
+      gross: 454065
+      attendance: 10028
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1990-02-25"
+      gross: 458570
+      attendance: 10288
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1990-03-04"
+      gross: 379364
+      attendance: 8492
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1990-03-11"
+      gross: 430729
+      attendance: 9783
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-03-18"
+      gross: 446406
+      attendance: 10197
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1990-03-25"
+      gross: 433398
+      attendance: 9891
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1990-04-01"
+      gross: 426037
+      attendance: 9963
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1990-04-08"
+      gross: 425417
+      attendance: 9464
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1990-04-15"
+      gross: 501478
+      attendance: 11471
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1990-04-22"
+      gross: 464424
+      attendance: 10513
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1990-04-29"
+      gross: 442467
+      attendance: 10031
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1990-05-06"
+      gross: 469659
+      attendance: 10661
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1990-05-13"
+      gross: 423759
+      attendance: 9549
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1990-05-20"
+      gross: 474207
+      attendance: 10775
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1990-05-27"
+      gross: 454291
+      attendance: 10463
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1990-06-03"
+      gross: 404432
+      attendance: 9308
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1990-06-10"
+      gross: 428217
+      attendance: 9773
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-06-17"
+      gross: 442503
+      attendance: 10321
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1990-06-24"
+      gross: 427396
+      attendance: 10169
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1990-07-01"
+      gross: 403112
+      attendance: 10022
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1990-07-08"
+      gross: 372222
+      attendance: 9408
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1990-07-15"
+      gross: 424665
+      attendance: 10483
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1990-07-22"
+      gross: 401641
+      attendance: 9846
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1990-07-29"
+      gross: 413760
+      attendance: 10341
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1990-08-05"
+      gross: 390076
+      attendance: 9732
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1990-08-12"
+      gross: 444626
+      attendance: 10774
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1990-08-19"
+      gross: 450844
+      attendance: 10806
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1990-08-26"
+      gross: 441421
+      attendance: 10635
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1990-09-02"
+      gross: 456285
+      attendance: 10873
+      capacity_pct: 96.0
       performances: 8
 wikipedia:
   title: "Jerome Robbins' Broadway"
@@ -2902,7 +3077,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -3423,14 +3598,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 51 |
+| Reported weeks | 86 |
 | First report | 1989-01-15 |
-| Last report | 1989-12-31 |
-| Total gross | $25,455,078 |
-| Paid attendance | 557,469 |
-| Reported performances | 353 |
-| Average ticket | $45.66 |
-| Average capacity | 96.6% |
+| Last report | 1990-09-02 |
+| Total gross | $40,683,240 |
+| Paid attendance | 910,410 |
+| Reported performances | 633 |
+| Average ticket | $44.69 |
+| Average capacity | 93.5% |
 | Best week | 1989-12-31 · $582,171 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -3485,6 +3660,6 @@ Jerome Robbins recreates the direction and choreography of many of his classic s
 - `wikipedia` — [Jerome Robbins' Broadway](https://en.wikipedia.org/wiki/Jerome_Robbins%27_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jerome-robbins-broadway-4533): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

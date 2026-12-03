@@ -398,19 +398,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1986-05-11"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1986-05-04"
   last_week: "1987-03-15"
-  weeks: 27
-  total_gross: 3481001
-  total_attendance: 162712
-  total_performances: 216
-  average_ticket: 21.39
-  average_capacity_pct: 71.4
-  best_week: "1987-01-04"
-  best_week_gross: 165834
+  weeks: 45
+  total_gross: 5831561
+  total_attendance: 278040
+  total_performances: 360
+  average_ticket: 20.97
+  average_capacity_pct: 72.8
+  best_week: "1986-06-22"
+  best_week_gross: 171068
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1986-05-04"
+      gross: 136010
+      attendance: 7362
+      capacity_pct: 85.0
+      performances: 8
     - week: "1986-05-11"
       gross: 143107
       attendance: 7210
@@ -421,20 +426,40 @@ box_office:
       attendance: 7814
       capacity_pct: 89.77
       performances: 8
+    - week: "1986-05-25"
+      gross: 148784
+      attendance: 7735
+      capacity_pct: 89.0
+      performances: 8
     - week: "1986-06-01"
       gross: 132244
       attendance: 6822
       capacity_pct: 78.38
+      performances: 8
+    - week: "1986-06-08"
+      gross: 168726
+      attendance: 8401
+      capacity_pct: 97.0
       performances: 8
     - week: "1986-06-15"
       gross: 160923
       attendance: 8005
       capacity_pct: 91.97
       performances: 8
+    - week: "1986-06-22"
+      gross: 171068
+      attendance: 8421
+      capacity_pct: 97.0
+      performances: 8
     - week: "1986-06-29"
       gross: 162696
       attendance: 7921
       capacity_pct: 91.0
+      performances: 8
+    - week: "1986-07-06"
+      gross: 122353
+      attendance: 6708
+      capacity_pct: 77.0
       performances: 8
     - week: "1986-07-13"
       gross: 162691
@@ -446,40 +471,90 @@ box_office:
       attendance: 8250
       capacity_pct: 94.78
       performances: 8
+    - week: "1986-07-27"
+      gross: 146827
+      attendance: 7545
+      capacity_pct: 87.0
+      performances: 8
     - week: "1986-08-03"
       gross: 147287
       attendance: 7781
       capacity_pct: 89.4
+      performances: 8
+    - week: "1986-08-10"
+      gross: 145449
+      attendance: 7496
+      capacity_pct: 86.0
       performances: 8
     - week: "1986-08-17"
       gross: 141852
       attendance: 7373
       capacity_pct: 84.71
       performances: 8
+    - week: "1986-08-24"
+      gross: 133513
+      attendance: 7217
+      capacity_pct: 83.0
+      performances: 8
     - week: "1986-08-31"
       gross: 136519
       attendance: 7192
       capacity_pct: 82.63
+      performances: 8
+    - week: "1986-09-07"
+      gross: 93012
+      attendance: 5150
+      capacity_pct: 59.0
       performances: 8
     - week: "1986-09-14"
       gross: 115166
       attendance: 6113
       capacity_pct: 70.23
       performances: 8
+    - week: "1986-09-21"
+      gross: 113667
+      attendance: 5646
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1986-09-28"
+      gross: 123427
+      attendance: 5944
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1986-10-05"
+      gross: 131000
+      attendance: 5700
+      capacity_pct: 65.0
+      performances: 8
     - week: "1986-10-19"
       gross: 131749
       attendance: 5516
       capacity_pct: 67.27
+      performances: 8
+    - week: "1986-10-26"
+      gross: 131175
+      attendance: 5647
+      capacity_pct: 69.0
       performances: 8
     - week: "1986-11-02"
       gross: 118594
       attendance: 4952
       capacity_pct: 60.39
       performances: 8
+    - week: "1986-11-09"
+      gross: 144830
+      attendance: 6071
+      capacity_pct: 74.0
+      performances: 8
     - week: "1986-11-16"
       gross: 126862
       attendance: 5291
       capacity_pct: 64.52
+      performances: 8
+    - week: "1986-11-23"
+      gross: 114576
+      attendance: 5003
+      capacity_pct: 61.0
       performances: 8
     - week: "1986-11-30"
       gross: 149227
@@ -490,6 +565,11 @@ box_office:
       gross: 130786
       attendance: 5695
       capacity_pct: 69.45
+      performances: 8
+    - week: "1986-12-14"
+      gross: 115240
+      attendance: 5364
+      capacity_pct: 65.0
       performances: 8
     - week: "1986-12-21"
       gross: 91170
@@ -531,6 +611,11 @@ box_office:
       attendance: 4542
       capacity_pct: 55.39
       performances: 8
+    - week: "1987-02-15"
+      gross: 115176
+      attendance: 5139
+      capacity_pct: 63.0
+      performances: 8
     - week: "1987-02-22"
       gross: 95920
       attendance: 4708
@@ -540,6 +625,11 @@ box_office:
       gross: 84775
       attendance: 4272
       capacity_pct: 52.1
+      performances: 8
+    - week: "1987-03-08"
+      gross: 95727
+      attendance: 4779
+      capacity_pct: 58.0
       performances: 8
     - week: "1987-03-15"
       gross: 124759
@@ -807,7 +897,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -977,15 +1067,15 @@ No music credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 27 |
-| First report | 1986-05-11 |
+| Reported weeks | 45 |
+| First report | 1986-05-04 |
 | Last report | 1987-03-15 |
-| Total gross | $3,481,001 |
-| Paid attendance | 162,712 |
-| Reported performances | 216 |
-| Average ticket | $21.39 |
-| Average capacity | 71.4% |
-| Best week | 1987-01-04 · $165,834 |
+| Total gross | $5,831,561 |
+| Paid attendance | 278,040 |
+| Reported performances | 360 |
+| Average ticket | $20.97 |
+| Average capacity | 72.8% |
+| Best week | 1986-06-22 · $171,068 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1036,6 +1126,6 @@ On the day in 1965 that the Pope visits New York and masses of people line the s
 - `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-house-of-blue-leaves-4411): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

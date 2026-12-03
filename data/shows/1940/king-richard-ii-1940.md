@@ -324,6 +324,10 @@ people:
       role: "Music Arrangements"
       name: "Rupert Graves"
       person_id: "96876"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -344,6 +348,10 @@ people:
       role: "Director of Publicity"
       name: "S.M. Weller"
       person_id: "pbp-smweller"
+    - department: "direction"
+      role: "Director"
+      name: "Margaret Webster"
+      person_id: "72713"
     - department: "design"
       role: "scenic designer"
       name: "David Ffolkes"
@@ -354,6 +362,14 @@ people:
       person_id: "21728"
     - department: "design"
       role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -382,6 +398,9 @@ people:
     - role: "General Manager"
       name: "Edgar Runkle"
       person_id: "26947"
+    - role: "General Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -531,6 +550,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | George Leonard |
 | Incidental Music | Herbert Menges |
+| Incidental music by | Herbert Menges |
 | Music Arrangements | Rupert Graves |
 | composer (incidental music) | Herbert Menges |
 | conductor | George Leonard |
@@ -540,6 +560,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Margaret Webster |
 | Director of Publicity | S.M. Weller |
 | Staging | Margaret Webster |
 | director (staging) | Margaret Webster |
@@ -549,7 +570,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Ffolkes |
+| Costume Designer | David Ffolkes |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
@@ -565,6 +588,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Walter Williams |
 | General Manager | Edgar Runkle |
+| General Stage Manager | Edward P Dimond |
 | Stage Manager | Edward P Dimond |
 | assistant stage manager | Walter Williams |
 | general manager | Edgar Runkle |
@@ -612,3 +636,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-richard-ii-13247): opening-night credits, orchestra and understudies.

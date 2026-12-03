@@ -407,6 +407,10 @@ people:
       role: "Musical Director"
       name: "Royston Nash"
       person_id: "96685"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -429,6 +433,10 @@ people:
       person_id: "78761"
     - department: "direction"
       role: "Technical & Stage Director for Bridget D'Oyly Carte Ltd."
+      name: "Peter Riley"
+      person_id: "pbp-peterriley"
+    - department: "direction"
+      role: "Stage Director for Bridget D'Oyly Carte Ltd"
       name: "Peter Riley"
       person_id: "pbp-peterriley"
   producers:
@@ -496,6 +504,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager for Bridget D'Oyly Carte Ltd"
+      name: "Frederic Lloyd"
+      person_id: "36814"
+    - role: "Company Manager for Bridget D'Oyly Carte Ltd"
+      name: "Herbert Newby"
+      person_id: "pbp-herbertnewby"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -660,6 +677,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Royston Nash |
 | musical director | Royston Nash |
 
@@ -668,6 +686,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Michael Heyland |
+| Stage Director for Bridget D'Oyly Carte Ltd | Peter Riley |
 | Technical & Stage Director for Bridget D'Oyly Carte Ltd. | Peter Riley |
 | director | Michael Heyland |
 
@@ -689,10 +708,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Company Manager | Susan Gustafson |
+| Company Manager for Bridget D'Oyly Carte Ltd | Herbert Newby |
 | Company Manager for Bridget D\'Oyly Carte Ltd. | Herbert Newby |
 | General Manager | Nelle Nugent |
+| General Manager for Bridget D'Oyly Carte Ltd | Frederic Lloyd |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
 | Production Assistant | Kim Sellon, Sandra Mandel |
 | Production Supervisor | Ben Janney |
@@ -759,3 +780,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000013064): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pirates-of-penzance-13079): opening-night credits, orchestra and understudies.

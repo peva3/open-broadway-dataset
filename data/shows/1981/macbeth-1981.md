@@ -546,19 +546,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-01-18"
+  last_week: "1981-03-08"
+  weeks: 8
+  total_gross: 722489
+  total_attendance: 50832
+  total_performances: 53
+  average_ticket: 14.21
+  average_capacity_pct: 69.9
+  best_week: "1981-02-01"
+  best_week_gross: 118511
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-01-18"
+      gross: 84280
+      attendance: 6473
+      capacity_pct: 91.0
+      performances: 0
+    - week: "1981-01-25"
+      gross: 97296
+      attendance: 6766
+      capacity_pct: 71.0
+      performances: 5
+    - week: "1981-02-01"
+      gross: 118511
+      attendance: 7970
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 106395
+      attendance: 6327
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 115774
+      attendance: 7390
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 114959
+      attendance: 8008
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 39901
+      attendance: 3545
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 45373
+      attendance: 4353
+      capacity_pct: 46.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -579,11 +619,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -595,6 +633,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Macbeth
@@ -777,7 +818,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1981-01-18 |
+| Last report | 1981-03-08 |
+| Total gross | $722,489 |
+| Paid attendance | 50,832 |
+| Reported performances | 53 |
+| Average ticket | $14.21 |
+| Average capacity | 69.9% |
+| Best week | 1981-02-01 · $118,511 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -796,15 +849,15 @@ When three witches deliver some surprising prophecies, Macbeth hatches a plan to
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-vivian-beaumont-theatre-vault-0000011262): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/macbeth-4092): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

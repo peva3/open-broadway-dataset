@@ -524,19 +524,104 @@ people:
       character: "Roderigo"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-01-31"
+  last_week: "1982-05-23"
+  weeks: 17
+  total_gross: 3354677
+  total_attendance: 154658
+  total_performances: 126
+  average_ticket: 21.69
+  average_capacity_pct: 77.5
+  best_week: "1982-03-28"
+  best_week_gross: 255569
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-01-31"
+      gross: 81711
+      attendance: 4801
+      capacity_pct: 79.0
+      performances: 0
+    - week: "1982-02-07"
+      gross: 152985
+      attendance: 8757
+      capacity_pct: 72.0
+      performances: 6
+    - week: "1982-02-14"
+      gross: 218591
+      attendance: 12358
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 254413
+      attendance: 11107
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1982-02-28"
+      gross: 240178
+      attendance: 10312
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-03-07"
+      gross: 231849
+      attendance: 10142
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1982-03-14"
+      gross: 225803
+      attendance: 10075
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1982-03-21"
+      gross: 232945
+      attendance: 10545
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1982-03-28"
+      gross: 255569
+      attendance: 11661
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1982-04-04"
+      gross: 174333
+      attendance: 7642
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1982-04-11"
+      gross: 176197
+      attendance: 7847
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1982-04-18"
+      gross: 223709
+      attendance: 10126
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1982-04-25"
+      gross: 131724
+      attendance: 5626
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1982-05-02"
+      gross: 133775
+      attendance: 6020
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-05-09"
+      gross: 159331
+      attendance: 7289
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1982-05-16"
+      gross: 206118
+      attendance: 9635
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1982-05-23"
+      gross: 255446
+      attendance: 10715
+      capacity_pct: 89.0
+      performances: 8
 wikipedia:
   title: "Othello"
   url: "https://en.wikipedia.org/wiki/Othello"
@@ -630,11 +715,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -650,6 +733,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -841,7 +927,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 1982-01-31 |
+| Last report | 1982-05-23 |
+| Total gross | $3,354,677 |
+| Paid attendance | 154,658 |
+| Reported performances | 126 |
+| Average ticket | $21.69 |
+| Average capacity | 77.5% |
+| Best week | 1982-03-28 · $255,569 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -878,11 +976,8 @@ Enraged and hurt, Othello resolves to kill his wife and tells Iago to kill Cassi
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -890,5 +985,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Othello](https://en.wikipedia.org/wiki/Othello) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/othellobroadway-winter-garden-theatre-1982): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/othello-4160): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

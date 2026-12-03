@@ -804,19 +804,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-11-04"
+  last_week: "1984-11-18"
+  weeks: 3
+  total_gross: 407838
+  total_attendance: 19845
+  total_performances: 9
+  average_ticket: 20.55
+  average_capacity_pct: 47.0
+  best_week: "1984-11-11"
+  best_week_gross: 165532
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-11-04"
+      gross: 127000
+      attendance: 6793
+      capacity_pct: 48.0
+      performances: 0
+    - week: "1984-11-11"
+      gross: 165532
+      attendance: 7439
+      capacity_pct: 53.0
+      performances: 1
+    - week: "1984-11-18"
+      gross: 115306
+      attendance: 5613
+      capacity_pct: 40.0
+      performances: 8
 wikipedia:
   title: "The Three Musketeers (musical)"
   url: "https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29"
@@ -850,11 +865,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -870,6 +883,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -1108,7 +1124,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1984-11-04 |
+| Last report | 1984-11-18 |
+| Total gross | $407,838 |
+| Paid attendance | 19,845 |
+| Reported performances | 9 |
+| Average ticket | $20.55 |
+| Average capacity | 47.0% |
+| Best week | 1984-11-11 · $165,532 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1133,11 +1161,8 @@ The young d'Artagnan becomes a Musketeer of the Guard of Louis XIII, joining Ath
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1145,4 +1170,5 @@ Flags: `no-box-office`
 - `wikipedia` — [The Three Musketeers (musical)](https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-musketeers-broadway-theatre-vault-0000012261): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-musketeers-4351): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -298,19 +298,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2017-07-30"
+  last_week: "2017-10-22"
+  weeks: 13
+  total_gross: 4209550
+  total_attendance: 74484
+  total_performances: 83
+  average_ticket: 56.52
+  average_capacity_pct: 78.5
+  best_week: "2017-08-06"
+  best_week_gross: 456195
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2017-07-30"
+      gross: 199041
+      attendance: 1978
+      capacity_pct: 98.0
+      performances: 0
+    - week: "2017-08-06"
+      gross: 456195
+      attendance: 6698
+      capacity_pct: 95.0
+      performances: 0
+    - week: "2017-08-13"
+      gross: 407527
+      attendance: 7008
+      capacity_pct: 87.0
+      performances: 4
+    - week: "2017-08-20"
+      gross: 410588
+      attendance: 6331
+      capacity_pct: 79.0
+      performances: 8
+    - week: "2017-08-27"
+      gross: 353935
+      attendance: 5697
+      capacity_pct: 71.0
+      performances: 8
+    - week: "2017-09-03"
+      gross: 304916
+      attendance: 5139
+      capacity_pct: 73.0
+      performances: 7
+    - week: "2017-09-10"
+      gross: 291912
+      attendance: 5233
+      capacity_pct: 65.0
+      performances: 8
+    - week: "2017-09-17"
+      gross: 308614
+      attendance: 5788
+      capacity_pct: 72.0
+      performances: 8
+    - week: "2017-09-24"
+      gross: 260295
+      attendance: 5638
+      capacity_pct: 70.0
+      performances: 8
+    - week: "2017-10-01"
+      gross: 261107
+      attendance: 5982
+      capacity_pct: 74.0
+      performances: 8
+    - week: "2017-10-08"
+      gross: 291670
+      attendance: 6545
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2017-10-15"
+      gross: 296116
+      attendance: 6195
+      capacity_pct: 77.0
+      performances: 8
+    - week: "2017-10-22"
+      gross: 367634
+      attendance: 6252
+      capacity_pct: 78.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -330,11 +395,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -346,6 +409,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Terms of My Surrender
@@ -480,7 +546,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 13 |
+| First report | 2017-07-30 |
+| Last report | 2017-10-22 |
+| Total gross | $4,209,550 |
+| Paid attendance | 74,484 |
+| Reported performances | 83 |
+| Average ticket | $56.52 |
+| Average capacity | 78.5% |
+| Best week | 2017-08-06 · $456,195 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -499,15 +577,15 @@ In a time like no other in American history, and with a sense of urgency like ne
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/michael-moore-the-terms-of-my-surrender-belasco-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-terms-of-my-surrender-514772): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

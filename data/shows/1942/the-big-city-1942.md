@@ -72,6 +72,76 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ko-Ko (Lord High Executioner of Titipu)"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Boston Opera Company Ensemble"
+      person_id: "ibdbp-bostonoperacompanyensemble"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanki-Poo (son of Mikado, disguised as a wandering minstrel)"
+      performer: "Morton Bowe"
+      person_id: "81926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katisha (an Elderly Lady, in love with Nanki-Poo)"
+      performer: "Helen Lanvin"
+      person_id: "45350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pooh-Bah (Lord High Everything Else)"
+      performer: "Bertram Peacock"
+      person_id: "10088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pish-Tush (a Noble Lord)"
+      performer: "Frederick Persson"
+      person_id: "37015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Mikado of Japan"
+      performer: "Robert Pitkin"
+      person_id: "94671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yum-Yum (one of Three Sisters, ward of Ko-Ko)"
+      performer: "Kathleen Roche"
+      person_id: "62550"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pitti-Sing (one of Three Sisters, ward of Ko-Ko)"
+      performer: "Mary Roche"
+      person_id: "76219"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peep-Bo (one of Three Sisters, ward of Ko-Ko)"
+      performer: "Margaret Roy"
+      person_id: "72632"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,6 +150,18 @@ people:
       role: "composer"
       name: "Alexander Tansman"
       person_id: "2711"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "writing"
+      role: "Writer"
+      name: "W S Gilbert"
+      person_id: "108590"
     - department: "direction"
       role: "choreographer"
       name: "Kurt Jooss"
@@ -88,6 +170,10 @@ people:
       role: "Choreographer"
       name: "Kurt Jooss"
       person_id: "64221"
+    - department: "direction"
+      role: "Director"
+      name: "RH Burnside"
+      person_id: "90787"
     - department: "design"
       role: "costume designer"
       name: "H Heckroth"
@@ -103,6 +189,9 @@ people:
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -189,12 +278,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ensemble | Boston Opera Company Ensemble |
+| Katisha (an Elderly Lady, in love with Nanki-Poo) | Helen Lanvin |
+| Ko-Ko (Lord High Executioner of Titipu) | Florenz Ames |
 | Libertine | Jack Gansert |
+| Nanki-Poo (son of Mikado, disguised as a wandering minstrel) | Morton Bowe |
+| Peep-Bo (one of Three Sisters, ward of Ko-Ko) | Margaret Roy |
+| Pish-Tush (a Noble Lord) | Frederick Persson |
+| Pitti-Sing (one of Three Sisters, ward of Ko-Ko) | Mary Roche |
+| Pooh-Bah (Lord High Everything Else) | Bertram Peacock |
 | The Libertine | Jack Gansert |
+| The Mikado of Japan | Robert Pitkin |
 | The Young Girl | Noelle de Mosa |
 | The Young Workman | Hans Zullig |
 | Young Girl | Noelle de Mosa |
 | Young Workman | Hans Zullig |
+| Yum-Yum (one of Three Sisters, ward of Ko-Ko) | Kathleen Roche |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -214,6 +313,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
+| Musical Director | Louis Kroll |
 | composer | Alexander Tansman |
 
 ## Direction and Choreography
@@ -221,6 +322,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Kurt Jooss |
+| Director | RH Burnside |
 | choreographer | Kurt Jooss |
 
 ## Design
@@ -234,7 +336,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs Shubert |
+| Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -284,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-city-1168): opening-night credits, orchestra and understudies.

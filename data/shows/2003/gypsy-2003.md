@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chowsie"
+      performer: "Coco"
+      person_id: "ibdbp-coco"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Rose"
       performer: "Maureen Moore"
@@ -559,6 +566,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Brooke Engen"
+      person_id: "13068"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -622,6 +635,26 @@ people:
       role: "Musical Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -630,6 +663,10 @@ people:
       role: "source material (suggested by memoirs)"
       name: "Gypsy Rose Lee"
       person_id: "42489"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -668,6 +705,18 @@ people:
       person_id: "89290"
     - department: "direction"
       role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Additional choreography by"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Associate Choreographed by"
       name: "Jodi Moccia"
       person_id: "56192"
     - department: "design"
@@ -764,6 +813,58 @@ people:
       person_id: "98954"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Thom Weaver"
+      person_id: "104315"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design by"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Lighting Design by"
       name: "Thom Weaver"
       person_id: "104315"
   producers:
@@ -903,6 +1004,36 @@ people:
     - role: "Special Promotions"
       name: "Margery Singer Company"
       person_id: "72796"
+    - role: "Automated Lighting Programmer"
+      name: "Laura Frank"
+      person_id: "64907"
+    - role: "Production Supervisor"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "1st Assistant Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
+    - role: "2nd Assistant Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "2nd Assistant Stage Manager"
+      name: "Carrie Meconis"
+      person_id: "pbp-carriemeconis"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Dialect Coach"
+      name: "Timothy Monich"
+      person_id: "105085"
+    - role: "Marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "Associate Casting"
+      name: "Matt Schreiber"
+      person_id: "76626"
   orchestra:
     - instrument: "concert master"
       performer: "Ann Labin"
@@ -1055,6 +1186,18 @@ people:
     - instrument: "Reeds"
       performer: "Christine MacDonnell"
       person_id: "17943"
+      chair: null
+    - instrument: "Concert Master"
+      performer: "Ann Labin"
+      person_id: "5321"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hollis Burridge"
+      person_id: "47132"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ron Janelli"
+      person_id: "ibdbp-ronjanelli"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1650,6 +1793,7 @@ No pre-Broadway engagement recorded.
 | Bougeron-Cochon | Tim Federle |
 | Bougeron-Cochon; Ensemble; Farm Boy | Tim Federle |
 | Chauffeur | Brooks Ashmanskas |
+| Chowsie | Coco |
 | Cigar; Uncle Jocko | Michael McCormick |
 | Clarence (and his classic clarinet); Ensemble; Newsboy | Stephen Scott Scarpulla |
 | Cow | Sarah Jayne Jensen |
@@ -1726,6 +1870,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Cigar; Kringelein; Mr. Goldstone; Pastey; Pop; Uncle Jocko | Wally Dunn | Understudy/Swing |
 | Tulsa | Tim Federle | Understudy/Swing |
 | Tulsa | Matt Bauer | Understudy/Swing |
+| Understudy/Swing | Brooke Engen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1746,11 +1891,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bruce Coughlin |
+| Additional orchestrations by | Bruce Coughlin |
 | Associate Conductor | Ethyl Will |
+| Composer | Jule Styne |
 | Conductor | Marvin Laird |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Marvin Laird |
 | Musical Supervisor | Patrick Vaccariello |
 | Orchestrations | Robert Ginzler, Sid Ramin |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | associate conductor | Ethyl Will |
 | composer | Jule Styne |
 | dance music arranger | John Kander |
@@ -1765,8 +1914,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Jerry Mitchell |
+| Additional choreography by | Jerry Mitchell |
+| Associate Choreographed by | Jodi Moccia |
 | Associate Choreographer | Jodi Moccia |
 | Associate Director | Peter Lawrence |
+| Choreographer | Jerome Robbins |
 | Director | Sam Mendes |
 | Original Choreography | Jerome Robbins |
 | associate choreographer | Jodi Moccia |
@@ -1779,16 +1931,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | Patrick Chevillot |
 | Assistant Costume Designer | Patrick Chevillot |
+| Assistant Lighting Design by | Scott Davis, Thom Weaver |
 | Assistant Lighting Designer | Scott Davis, Thom Weaver |
+| Assistant Scenic Design by | Antje Ellermann, Zhanna Gurvich |
 | Assistant Scenic Designer | Antje Ellermann, Zhanna Gurvich |
+| Associate Scenic Design by | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
 | Costume Design | Anthony Ward |
+| Costume Designer | Anthony Ward |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Anthony Ward |
+| Scenic Designer | Anthony Ward |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | U.K. Associate Costume Designer | Christine Rowland |
 | U.S. Associate Costume Designer | Mitchell Bloom |
 | assistant costume designer | Patrick Chevillot |
@@ -1812,20 +1974,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| 1st Assistant Stage Manager | Richard Hester |
+| 2nd Assistant Stage Manager | Carrie Meconis, Jim Woolley |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Supervisor | Patrick Sullivan |
 | Assistant Stage Manager | Carrie Meconis |
+| Associate Casting | Matt Schreiber |
 | Associate Company Manager | Rachel M Tischler |
+| Automated Lighting Programmer | Laura Frank |
 | Casting | Jim Carnahan |
 | Company Manager | Ken Davenport |
 | Dance Captain | Pamela Remler |
-| Dialect Coach | Tim Monich |
+| Dialect Coach | Tim Monich, Timothy Monich |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
+| Marketing | Hugh Hysell Communications |
 | Musical Coordinator | Michael Keller |
 | Press Associate | Aaron Meier, Jackie Green, Jim Byk |
-| Press Representative | Adrian Bryan Brown |
-| Production Supervisor | Arthur P Siccardi |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
+| Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Special Promotions | Margery Singer Company |
 | Stage Manager | Jim Woolley, Richard Hester |
 | advertising | Inc. Spotco |
@@ -1851,6 +2018,7 @@ No guest appearances recorded.
 | Bass | Bill Ellison |
 | Bass Trombone | Morris Kainuma |
 | Cello | Eileen Folson, Peter Prosser |
+| Concert Master | Ann Labin |
 | Concertmaster | Ann Labin |
 | Drums | Cubby O'Brien |
 | French Horn | Roger Wendt |
@@ -1858,9 +2026,9 @@ No guest appearances recorded.
 | Lead Trumpet | Christian Jaudes |
 | Percussion | Deane Prouty |
 | Piano | Ethyl Will |
-| Reeds | Charles Pillow, Christine MacDonnell, Dennis Anderson, Mort Silver, Ralph Olsen, Ronald Jannelli |
+| Reeds | Charles Pillow, Christine MacDonnell, Dennis Anderson, Mort Silver, Ralph Olsen, Ron Janelli, Ronald Jannelli |
 | Trombone | Bruce Eidem, Michael Seltzer |
-| Trumpet | Bud Burridge, Larry Lunetta |
+| Trumpet | Bud Burridge, Hollis Burridge, Larry Lunetta |
 | Viola | Richard Brice |
 | Violin | Dana Ianculovici, Maura Giannini |
 | bass | Bill Ellison |
@@ -1956,6 +2124,7 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gypsy-13429): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

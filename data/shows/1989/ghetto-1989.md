@@ -466,19 +466,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1989-04-09"
+  last_week: "1989-05-28"
+  weeks: 8
+  total_gross: 308308
+  total_attendance: 18118
+  total_performances: 33
+  average_ticket: 17.02
+  average_capacity_pct: 51.2
+  best_week: "1989-05-21"
+  best_week_gross: 56046
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1989-04-09"
+      gross: 8872
+      attendance: 592
+      capacity_pct: 49.0
+      performances: 0
+    - week: "1989-04-16"
+      gross: 30000
+      attendance: 1900
+      capacity_pct: 39.0
+      performances: 0
+    - week: "1989-04-23"
+      gross: 31844
+      attendance: 1905
+      capacity_pct: 39.0
+      performances: 0
+    - week: "1989-04-30"
+      gross: 32022
+      attendance: 1995
+      capacity_pct: 41.0
+      performances: 1
+    - week: "1989-05-07"
+      gross: 51272
+      attendance: 2656
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1989-05-14"
+      gross: 52309
+      attendance: 2951
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1989-05-21"
+      gross: 56046
+      attendance: 3059
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1989-05-28"
+      gross: 45943
+      attendance: 3060
+      capacity_pct: 63.0
+      performances: 8
 wikipedia:
   title: "Ghetto (play)"
   url: "https://en.wikipedia.org/wiki/Ghetto_%28play%29"
@@ -542,11 +582,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -563,6 +601,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -740,7 +781,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1989-04-09 |
+| Last report | 1989-05-28 |
+| Total gross | $308,308 |
+| Paid attendance | 18,118 |
+| Reported performances | 33 |
+| Average ticket | $17.02 |
+| Average capacity | 51.2% |
+| Best week | 1989-05-21 · $56,046 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -765,17 +818,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghetto (play)](https://en.wikipedia.org/wiki/Ghetto_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ghetto-4544): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

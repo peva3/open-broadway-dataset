@@ -113,6 +113,10 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Straus"
+      person_id: "ibdbp-oscarstraus"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
@@ -133,12 +137,20 @@ people:
       role: "Staging"
       name: "Milton Aborn"
       person_id: "80047"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Aborn"
+      person_id: "80047"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
+    - department: "design"
+      role: "Costume Designer"
       name: "Brooks"
       person_id: "82660"
   producers:
@@ -270,6 +282,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Oscar Straus |
 | Musical Director | Louis Kroll |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
@@ -279,6 +292,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | art director | Charles Baatz |
 
@@ -287,6 +301,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks |
+| Costume Designer | Brooks |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -354,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chocolate Soldier](https://en.wikipedia.org/wiki/The_Chocolate_Soldier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-chocolate-soldier-11168): opening-night credits, orchestra and understudies.

@@ -614,9 +614,6 @@ people:
     - role: "General Press Representative"
       name: "Miller Wright"
       person_id: "ibdbp-millerwright"
-    - role: "Advertising"
-      name: "LeDonne  Wilner"
-      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -901,7 +898,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
+| Advertising | LeDonne &amp; Wilner |
 | Assistant Stage Manager | Lewis Wilkenfeld |
 | Casting Consultant | Jay Binder |
 | Company Manager | Stephen Arnold, Stephen H Arnold |

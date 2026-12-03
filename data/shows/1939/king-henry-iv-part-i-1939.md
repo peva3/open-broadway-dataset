@@ -329,6 +329,10 @@ people:
       role: "Incidental Music"
       name: "Rupert Graves"
       person_id: "96876"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Rupert Graves"
+      person_id: "96876"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -351,6 +355,10 @@ people:
       person_id: "21728"
     - department: "design"
       role: "Scenic Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Scenic Designer"
       name: "David Ffolkes"
       person_id: "21728"
   producers:
@@ -539,6 +547,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Rupert Graves |
+| Incidental music by | Rupert Graves |
 | composer (incidental music) | Rupert Graves |
 
 ## Direction and Choreography
@@ -553,6 +562,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | David Ffolkes |
+| Scenic Designer | David Ffolkes |
 | scenic designer | David Ffolkes |
 
 ## Producing and Management
@@ -615,3 +625,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-henry-iv-part-i-12423): opening-night credits, orchestra and understudies.

@@ -356,19 +356,109 @@ people:
       character: "Oscar Hubbard"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-05-03"
+  last_week: "1981-09-06"
+  weeks: 18
+  total_gross: 4747052
+  total_attendance: 174403
+  total_performances: 127
+  average_ticket: 27.22
+  average_capacity_pct: 100.4
+  best_week: "1981-07-05"
+  best_week_gross: 286890
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-05-03"
+      gross: 172546
+      attendance: 6571
+      capacity_pct: 103.0
+      performances: 0
+    - week: "1981-05-10"
+      gross: 214419
+      attendance: 7000
+      capacity_pct: 78.0
+      performances: 4
+    - week: "1981-05-17"
+      gross: 173242
+      attendance: 5400
+      capacity_pct: 84.0
+      performances: 5
+    - week: "1981-05-31"
+      gross: 269990
+      attendance: 10560
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 277113
+      attendance: 10560
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 213389
+      attendance: 7920
+      capacity_pct: 103.0
+      performances: 6
+    - week: "1981-06-21"
+      gross: 285468
+      attendance: 10564
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 283378
+      attendance: 10560
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-07-05"
+      gross: 286890
+      attendance: 10554
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-07-12"
+      gross: 284853
+      attendance: 10547
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-07-19"
+      gross: 285800
+      attendance: 10557
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-07-26"
+      gross: 285248
+      attendance: 10520
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-08-02"
+      gross: 285934
+      attendance: 10544
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-08-09"
+      gross: 285096
+      attendance: 10388
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-08-16"
+      gross: 286107
+      attendance: 10544
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-08-23"
+      gross: 285875
+      attendance: 10520
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-08-30"
+      gross: 286320
+      attendance: 10550
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-09-06"
+      gross: 285384
+      attendance: 10544
+      capacity_pct: 103.0
+      performances: 8
 wikipedia:
   title: "The Little Foxes"
   url: "https://en.wikipedia.org/wiki/The_Little_Foxes"
@@ -492,11 +582,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -512,6 +600,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -672,7 +763,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 1981-05-03 |
+| Last report | 1981-09-06 |
+| Total gross | $4,747,052 |
+| Paid attendance | 174,403 |
+| Reported performances | 127 |
+| Average ticket | $27.22 |
+| Average capacity | 100.4% |
+| Best week | 1981-07-05 · $286,890 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -703,11 +806,8 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -715,5 +815,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-martin-beck-theatre-vault-0000008227): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-foxes-4117): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

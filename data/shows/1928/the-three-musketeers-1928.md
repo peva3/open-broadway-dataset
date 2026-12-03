@@ -768,6 +768,18 @@ people:
       role: "Composer"
       name: "Rudolf Friml"
       person_id: "96776"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gus Salzer"
+      person_id: "42211"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Père Alexandre Dumas"
@@ -780,6 +792,10 @@ people:
       role: "Source Material (from the novel)"
       name: "Alexandre Dumas"
       person_id: "pbp-alexandredumas"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Anthony McGuire"
+      person_id: "110182"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Albertina Rasch"
@@ -804,6 +820,10 @@ people:
       role: "Musical Staging"
       name: "Albertina Rasch"
       person_id: "2325"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Boleslavsky"
+      person_id: "92538"
     - department: "design"
       role: "costume designer"
       name: "John Harkrider"
@@ -818,6 +838,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "John Harkrider"
       person_id: "57660"
   producers:
@@ -1043,7 +1071,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Rudolf Friml |
-| Musical Director | Gustave Salzer |
+| Lyricist | Clifford Grey, P G Wodehouse |
+| Musical Director | Gus Salzer, Gustave Salzer |
 | composer | Rudolf Friml |
 | lyricist | P G Wodehouse |
 | musical director | Gus Salzer |
@@ -1052,7 +1081,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | William Anthony McGuire |
+| Director | Richard Boleslavsky, William Anthony McGuire |
 | Musical Staging | Albertina Rasch |
 | Staging | Richard Boleslavsky |
 | choreographer (musical staging) | Albertina Rasch |
@@ -1064,7 +1093,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Harkrider |
+| Costume Designer | John Harkrider |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -1127,3 +1158,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Three Musketeers (musical)](https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-musketeers-lyric-theatre-vault-0000007385): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-musketeers-10605): opening-night credits, orchestra and understudies.

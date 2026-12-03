@@ -548,19 +548,364 @@ people:
       character: "\"A Day in Hollywood\" Ensemble; Serge B. Samovar"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1981-09-27"
+  weeks: 69
+  total_gross: 7203851
+  total_attendance: 417484
+  total_performances: 552
+  average_ticket: 17.26
+  average_capacity_pct: 72.1
+  best_week: "1981-01-04"
+  best_week_gross: 162158
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 105223
+      attendance: 6359
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 110921
+      attendance: 6407
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 137347
+      attendance: 7713
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 157537
+      attendance: 8360
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 146041
+      attendance: 8122
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 147757
+      attendance: 8131
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 146991
+      attendance: 8048
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 145204
+      attendance: 8165
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 150459
+      attendance: 8284
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 152656
+      attendance: 8263
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 142751
+      attendance: 7935
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 161330
+      attendance: 8317
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 154033
+      attendance: 8372
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 129535
+      attendance: 6993
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 132688
+      attendance: 6937
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 122159
+      attendance: 6602
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 136712
+      attendance: 7223
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 136408
+      attendance: 7247
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 139371
+      attendance: 7207
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 141401
+      attendance: 7462
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 136581
+      attendance: 7040
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 119591
+      attendance: 6264
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 117438
+      attendance: 6283
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 134426
+      attendance: 7149
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 117420
+      attendance: 6254
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 141479
+      attendance: 7393
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 117308
+      attendance: 6113
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 111387
+      attendance: 5960
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 90975
+      attendance: 4886
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 143394
+      attendance: 7455
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 162158
+      attendance: 8519
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 103814
+      attendance: 5540
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 96213
+      attendance: 5109
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 93301
+      attendance: 5287
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 79103
+      attendance: 4445
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 70359
+      attendance: 3790
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 85289
+      attendance: 4590
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 104051
+      attendance: 6766
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 80743
+      attendance: 4753
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 67009
+      attendance: 3840
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1981-03-15"
+      gross: 88499
+      attendance: 5105
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1981-03-22"
+      gross: 94755
+      attendance: 5551
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1981-03-29"
+      gross: 107677
+      attendance: 6467
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1981-04-05"
+      gross: 84462
+      attendance: 4903
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-04-12"
+      gross: 67932
+      attendance: 4582
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 75045
+      attendance: 4766
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 111201
+      attendance: 6881
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 79766
+      attendance: 4898
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 87741
+      attendance: 5721
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 107074
+      attendance: 6925
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 108681
+      attendance: 7271
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 80204
+      attendance: 5478
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 70018
+      attendance: 4596
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 79735
+      attendance: 5188
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 77086
+      attendance: 5004
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 89688
+      attendance: 5971
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1981-07-05"
+      gross: 74348
+      attendance: 5332
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1981-07-12"
+      gross: 62415
+      attendance: 4256
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1981-07-19"
+      gross: 65751
+      attendance: 4688
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1981-07-26"
+      gross: 65996
+      attendance: 4889
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-08-02"
+      gross: 58394
+      attendance: 4190
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1981-08-09"
+      gross: 64296
+      attendance: 4757
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-08-16"
+      gross: 67765
+      attendance: 4732
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1981-08-23"
+      gross: 76063
+      attendance: 5626
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1981-08-30"
+      gross: 62353
+      attendance: 4277
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1981-09-06"
+      gross: 66352
+      attendance: 4157
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1981-09-13"
+      gross: 51731
+      attendance: 3639
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1981-09-20"
+      gross: 54962
+      attendance: 3927
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1981-09-27"
+      gross: 55298
+      attendance: 4124
+      capacity_pct: 49.0
+      performances: 8
 wikipedia:
   title: "A Day in Hollywood / A Night in the Ukraine"
   url: "https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine"
@@ -774,11 +1119,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -795,6 +1138,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1011,7 +1357,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 69 |
+| First report | 1980-06-08 |
+| Last report | 1981-09-27 |
+| Total gross | $7,203,851 |
+| Paid attendance | 417,484 |
+| Reported performances | 552 |
+| Average ticket | $17.26 |
+| Average capacity | 72.1% |
+| Best week | 1981-01-04 · $162,158 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1046,17 +1404,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in Hollywood / A Night in the Ukraine](https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-day-in-hollywood-a-night-in-the-ukraine-3950): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

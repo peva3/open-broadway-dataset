@@ -2490,14 +2490,14 @@ people:
       character: "Yvonne"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1991-03-24"
   last_week: "2001-01-28"
-  weeks: 514
-  total_gross: 285298537
-  total_attendance: 6148817
-  total_performances: 4084
-  average_ticket: 46.4
+  weeks: 515
+  total_gross: 285843972
+  total_attendance: 6161098
+  total_performances: 4092
+  average_ticket: 46.39
   average_capacity_pct: 85.6
   best_week: "2000-12-31"
   best_week_gross: 949723
@@ -3837,6 +3837,11 @@ box_office:
       gross: 539721
       attendance: 12294
       capacity_pct: 88.17
+      performances: 8
+    - week: "1996-05-05"
+      gross: 545435
+      attendance: 12281
+      capacity_pct: 88.0
       performances: 8
     - week: "1996-05-12"
       gross: 507709
@@ -5409,7 +5414,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -5953,13 +5958,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 514 |
+| Reported weeks | 515 |
 | First report | 1991-03-24 |
 | Last report | 2001-01-28 |
-| Total gross | $285,298,537 |
-| Paid attendance | 6,148,817 |
-| Reported performances | 4,084 |
-| Average ticket | $46.40 |
+| Total gross | $285,843,972 |
+| Paid attendance | 6,161,098 |
+| Reported performances | 4,092 |
+| Average ticket | $46.39 |
 | Average capacity | 85.6% |
 | Best week | 2000-12-31 · $949,723 |
 
@@ -6020,6 +6025,6 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 - `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-saigon-4639): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

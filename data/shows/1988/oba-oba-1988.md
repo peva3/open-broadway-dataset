@@ -521,19 +521,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1988-03-27"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1988-03-20"
   last_week: "1988-05-08"
-  weeks: 7
-  total_gross: 567253
-  total_attendance: 26576
+  weeks: 8
+  total_gross: 697017
+  total_attendance: 36050
   total_performances: 46
-  average_ticket: 21.34
-  average_capacity_pct: 43.1
-  best_week: "1988-05-08"
-  best_week_gross: 104116
+  average_ticket: 19.33
+  average_capacity_pct: 44.4
+  best_week: "1988-03-20"
+  best_week_gross: 129764
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1988-03-20"
+      gross: 129764
+      attendance: 9474
+      capacity_pct: 54.0
+      performances: 0
     - week: "1988-03-27"
       gross: 69804
       attendance: 4676
@@ -605,7 +610,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -770,15 +775,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 7 |
-| First report | 1988-03-27 |
+| Reported weeks | 8 |
+| First report | 1988-03-20 |
 | Last report | 1988-05-08 |
-| Total gross | $567,253 |
-| Paid attendance | 26,576 |
+| Total gross | $697,017 |
+| Paid attendance | 36,050 |
 | Reported performances | 46 |
-| Average ticket | $21.34 |
-| Average capacity | 43.1% |
-| Best week | 1988-05-08 · $104,116 |
+| Average ticket | $19.33 |
+| Average capacity | 44.4% |
+| Best week | 1988-03-20 · $129,764 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -810,4 +815,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oba-oba-4500): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

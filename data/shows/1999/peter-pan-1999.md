@@ -357,6 +357,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jane, Tootles"
+      performer: "Hally McGehean"
+      person_id: "42998"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -388,6 +394,14 @@ people:
       role: "Musical Director"
       name: "Craig Barna"
       person_id: "19951"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -416,6 +430,14 @@ people:
       role: "Originally conceived, directed, and choreographed"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Originally conceived, directed, and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Associate Choreographed by"
+      name: "John Charron"
+      person_id: "57114"
     - department: "design"
       role: "sound designer"
       name: "Francois Bergeron"
@@ -456,6 +478,34 @@ people:
       role: "Hair and Wig Design"
       name: "Robert Cybula"
       person_id: "93948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Shigeru Yaji"
+      person_id: "99860"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Francois Bergeron"
+      person_id: "35139"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Robert Cybula"
+      person_id: "93948"
+    - department: "design"
+      role: "Web Site Designer"
+      name: "BuyBroadway"
+      person_id: "ibdbp-buybroadway"
+    - department: "design"
+      role: "Web Site Designer"
+      name: "Toby Simkin"
+      person_id: "105198"
   producers:
     - role: "producer (in association with)"
       name: "J Lynn Singleton"
@@ -463,6 +513,15 @@ people:
     - role: "producer"
       name: "McCoy Rigby Entertainment"
       person_id: "77911"
+    - role: "Producer"
+      name: "McCoy Rigby Entertainment"
+      person_id: "77911"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
+      name: "La Mirada Theatre for the Performing Arts"
+      person_id: "pbp-lamiradatheatrefortheperformingarts"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -515,6 +574,27 @@ people:
     - role: "Marketing"
       name: "FourFront, Inc."
       person_id: "pbp-fourfrontinc"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Associate General Manager"
+      name: "David Auster"
+      person_id: "21510"
+    - role: "Production Stage Manager"
+      name: "Michael McEowen"
+      person_id: "78964"
+    - role: "Assistant Stage Manager"
+      name: "Gina Farina"
+      person_id: "40582"
+    - role: "NY Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -817,6 +897,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Captain Hook; Mr. Darling | Sam Zeller | Understudy/Swing |
 | Gentleman Starkey | Jeffrey Elsass | Understudy/Swing |
 | Jane | Elisa Sagardia | Understudy/Swing |
+| Jane, Tootles | Hally McGehean | Understudy/Swing |
 | John Darling; Liza; Slightly | Doreen Chila | Understudy/Swing |
 | Liza; Mermaid; Mrs. Darling; Tiger Lily; Wendy (Grown Up) | Kim Arnett | Understudy/Swing |
 | Michael Darling | Harrison Chad | Understudy/Swing |
@@ -843,6 +924,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Moose Charlap |
+| Lyricist | Carolyn Leigh |
 | Musical Director | Craig Barna |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
@@ -855,9 +938,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographed by | John Charron |
 | Choreographer | Patti Colombo |
 | Director | Glenn Casale |
 | Originally conceived, directed, and choreographed | Jerome Robbins |
+| Originally conceived, directed, and choreographed by | Jerome Robbins |
 | associate choreographer | John Charron |
 | choreographer | Patti Colombo |
 | director | Glenn Casale |
@@ -867,10 +952,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Shigeru Yaji |
+| Costume Designer | Shigeru Yaji |
 | Hair and Wig Design | Robert Cybula |
+| Hair and Wig Designer | Robert Cybula |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | John Iacovelli |
+| Scenic Designer | John Iacovelli |
 | Sound Design | Francois Bergeron |
+| Sound Designer | Francois Bergeron |
+| Web Site Designer | BuyBroadway, Toby Simkin |
 | costume designer | Shigeru Yaji |
 | hair and wig designer | Robert Cybula |
 | lighting designer | Martin Aronstein |
@@ -881,6 +972,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | La Mirada Theatre for the Performing Arts, McCoy Rigby Entertainment, The Nederlander Organization |
 | producer | McCoy Rigby Entertainment |
 | producer (in association with) | J Lynn Singleton |
 
@@ -888,11 +980,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Gina Farina |
+| Associate General Manager | David Auster |
 | Casting | Julia Flores |
 | Company Manager | Robert Tevyaw |
+| General Manager | 101 Productions, Ltd. |
 | Marketing | FourFront, Inc. |
+| NY Press Representative | The Pete Sanders Group |
 | Press | Glenna Freedman |
+| Press Associate | Bill Coyle, Glenna Freedman |
 | Press Representative | Pete Sanders |
+| Production Stage Manager | Michael McEowen |
 | Stage Manager | Michael McEowen |
 | Technical Supervisor | David Benken |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -973,6 +1071,7 @@ The boy who would not grow up visits the Darling children and takes them on a ma
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-george-gershwin-theatre-vault-0000011026): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-7750): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

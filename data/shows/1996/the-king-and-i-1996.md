@@ -1675,15 +1675,15 @@ people:
       character: "The King of Siam"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1996-03-24"
   last_week: "1998-02-22"
-  weeks: 99
-  total_gross: 46382744
-  total_attendance: 884827
-  total_performances: 768
-  average_ticket: 52.42
-  average_capacity_pct: 85.1
+  weeks: 101
+  total_gross: 47303633
+  total_attendance: 903673
+  total_performances: 780
+  average_ticket: 52.35
+  average_capacity_pct: 85.2
   best_week: "1996-12-29"
   best_week_gross: 643656
   coverage_end: "2026-11-22"
@@ -1703,6 +1703,11 @@ box_office:
       attendance: 8587
       capacity_pct: 81.69
       performances: 0
+    - week: "1996-04-14"
+      gross: 432724
+      attendance: 9726
+      capacity_pct: 93.0
+      performances: 4
     - week: "1996-04-21"
       gross: 416026
       attendance: 8342
@@ -1717,6 +1722,11 @@ box_office:
       gross: 476881
       attendance: 8744
       capacity_pct: 83.18
+      performances: 8
+    - week: "1996-05-12"
+      gross: 488165
+      attendance: 9120
+      capacity_pct: 87.0
       performances: 8
     - week: "1996-05-19"
       gross: 517433
@@ -2548,7 +2558,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2960,14 +2970,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 99 |
+| Reported weeks | 101 |
 | First report | 1996-03-24 |
 | Last report | 1998-02-22 |
-| Total gross | $46,382,744 |
-| Paid attendance | 884,827 |
-| Reported performances | 768 |
-| Average ticket | $52.42 |
-| Average capacity | 85.1% |
+| Total gross | $47,303,633 |
+| Paid attendance | 903,673 |
+| Reported performances | 780 |
+| Average ticket | $52.35 |
+| Average capacity | 85.2% |
 | Best week | 1996-12-29 · $643,656 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -3028,6 +3038,6 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-and-i-4673): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

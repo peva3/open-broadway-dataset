@@ -431,19 +431,779 @@ people:
       character: "Performer"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-06-13"
+  last_week: "1985-05-19"
+  weeks: 152
+  total_gross: 9258429
+  total_attendance: 469123
+  total_performances: 1191
+  average_ticket: 19.74
+  average_capacity_pct: 66.8
+  best_week: "1983-02-27"
+  best_week_gross: 438731
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-06-13"
+      gross: 63000
+      attendance: 2544
+      capacity_pct: 85.0
+      performances: 6
+    - week: "1982-06-20"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-06-27"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-07-04"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-07-11"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-07-18"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-07-25"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-08-01"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-08-08"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-08-15"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-08-22"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-08-29"
+      gross: 84000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-09-05"
+      gross: 74000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-09-12"
+      gross: 64000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-09-19"
+      gross: 64000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-09-26"
+      gross: 64000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-10-03"
+      gross: 64000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-10-10"
+      gross: 74000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-10-17"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-10-24"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-10-31"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-11-07"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-11-14"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-11-21"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-11-28"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-12-05"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-12-12"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-12-19"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-12-26"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-01-02"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-01-09"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-01-16"
+      gross: 80000
+      attendance: 3393
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 81504
+      attendance: 4548
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1983-02-06"
+      gross: 43715
+      attendance: 2437
+      capacity_pct: 26.0
+      performances: 8
+    - week: "1983-02-13"
+      gross: 78649
+      attendance: 5135
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1983-02-20"
+      gross: 85863
+      attendance: 4105
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1983-02-27"
+      gross: 438731
+      attendance: 11908
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1983-03-06"
+      gross: 242056
+      attendance: 7557
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1983-03-13"
+      gross: 38598
+      attendance: 2893
+      capacity_pct: 64.0
+      performances: 9
+    - week: "1983-03-20"
+      gross: 159914
+      attendance: 9169
+      capacity_pct: 51.0
+      performances: 0
+    - week: "1983-03-27"
+      gross: 11580
+      attendance: 648
+      capacity_pct: 9.0
+      performances: 0
+    - week: "1983-04-10"
+      gross: 416928
+      attendance: 12965
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 194821
+      attendance: 7475
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1983-04-24"
+      gross: 76608
+      attendance: 4624
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1983-05-01"
+      gross: 109888
+      attendance: 4760
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 219545
+      attendance: 8876
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1983-05-15"
+      gross: 59669
+      attendance: 3194
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1983-05-22"
+      gross: 255728
+      attendance: 11537
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-05-29"
+      gross: 10632
+      attendance: 883
+      capacity_pct: 26.0
+      performances: 0
+    - week: "1983-06-05"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-07-10"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-07-17"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-07-24"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-07-31"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-08-07"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-08-14"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-08-21"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-08-28"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-09-04"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-09-11"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-09-18"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-09-25"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-10-02"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-10-09"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-10-16"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-10-23"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-10-30"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-11-06"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-11-13"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-11-20"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-11-27"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-12-11"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-01-22"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-01-29"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-02-26"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-03-04"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-03-11"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-03-18"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-03-25"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-04-01"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-04-08"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-04-15"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-04-22"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-04-29"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-05-06"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-05-13"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-05-20"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-05-27"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-06-03"
+      gross: 56000
+      attendance: 2994
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1984-06-10"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-06-17"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-06-24"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-07-01"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-07-08"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-07-15"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-07-22"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-07-29"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-08-05"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-08-12"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-08-19"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-08-26"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-09-02"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-09-09"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-09-16"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-09-23"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-09-30"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-10-07"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-10-14"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-10-21"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-10-28"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-11-04"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-01-13"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-01-27"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-02-03"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-02-10"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-02-17"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-02-24"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-03-03"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-03-10"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-03-17"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-03-24"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-03-31"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-04-07"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-04-14"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 30000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 25000
+      attendance: 2000
+      capacity_pct: 50.0
+      performances: 8
 wikipedia:
   title: "Torch Song Trilogy"
   url: "https://en.wikipedia.org/wiki/Torch_Song_Trilogy"
@@ -567,12 +1327,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -589,6 +1347,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -763,7 +1524,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 152 |
+| First report | 1982-06-13 |
+| Last report | 1985-05-19 |
+| Total gross | $9,258,429 |
+| Paid attendance | 469,123 |
+| Reported performances | 1,191 |
+| Average ticket | $19.74 |
+| Average capacity | 66.8% |
+| Best week | 1983-02-27 · $438,731 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -793,17 +1566,15 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Torch Song Trilogy](https://en.wikipedia.org/wiki/Torch_Song_Trilogy) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/torch-song-trilogy-4176): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

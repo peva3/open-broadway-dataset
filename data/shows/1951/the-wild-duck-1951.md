@@ -215,6 +215,14 @@ people:
       role: "Staging"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
+    - department: "direction"
+      role: "Artstic Director for the City Center"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -229,6 +237,14 @@ people:
       person_id: "89287"
     - department: "design"
       role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
@@ -389,6 +405,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artstic Director for the City Center | George Schaefer |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | director (staging) | Morton DaCosta |
 
@@ -397,7 +415,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | scenic designer | Peter Larkin |
 
@@ -472,4 +492,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Duck](https://en.wikipedia.org/wiki/The_Wild_Duck) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wild-duck-477526): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

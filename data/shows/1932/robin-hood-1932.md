@@ -492,12 +492,28 @@ people:
       role: "Musical Director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "Composer"
+      name: "Reginald De Koven"
+      person_id: "92032"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "direction"
       role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
@@ -516,6 +532,14 @@ people:
       role: "Costume Design"
       name: "Brooks Costume Company"
       person_id: "13092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brooks Costume Company"
+      person_id: "13092"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Civic Light Opera Co. Studios"
+      person_id: "ibdbp-civiclightoperacostudios"
   producers:
     - role: "Producer"
       name: "The Civic Light Opera Company"
@@ -688,6 +712,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Reginald De Koven |
+| Lyricist | Harry B Smith |
 | Musical Director | Louis Kroll |
 | bookwriter/lyricist | Harry B Smith |
 | lyricist | Reginald De Koven |
@@ -697,6 +723,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Aborn |
 | Staging | Milton Aborn |
 | director (staging) | Milton Aborn |
 
@@ -705,7 +732,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Brooks Costume Company |
+| Costume Designer | Brooks Costume Company |
 | Scenic Design | The Civic Light Opera Company |
+| Scenic Designer | Civic Light Opera Co. Studios |
 | costume designer | Brooks Costume Company |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -764,3 +793,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/robin-hood-7900): opening-night credits, orchestra and understudies.

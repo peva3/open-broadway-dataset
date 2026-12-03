@@ -270,7 +270,7 @@ people:
       name: "David Meschter"
       person_id: "22059"
     - department: "design"
-      role: "Associate Lighting Design"
+      role: "Associate Lighting Design by"
       name: "Bobby Harrell"
       person_id: "12287"
   producers:
@@ -374,6 +374,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant to Mr. Berlind"
+      name: "Jeffrey Hillock"
+      person_id: "54303"
+    - role: "Assistant to Ms. Roth"
+      name: "Greg Raby"
+      person_id: "41901"
+    - role: "Assistant to Mr. Rudin"
+      name: "Q Beck"
+      person_id: "ibdbp-qbeck"
+    - role: "Assistant to Mr. Rudin"
+      name: "Chris Cussen"
+      person_id: "17690"
+    - role: "Assistant to Mr. Thompson"
+      name: "Caroline Prugh"
+      person_id: "14952"
     - role: "General Press Representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -697,7 +712,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Bobby Harrell |
+| Associate Lighting Design by | Bobby Harrell |
 | Associate Lighting Designer | Bobby Harrell |
 | Costume Design | Jacqueline Durran |
 | Costume Designer | Jacqueline Durran |
@@ -730,6 +745,10 @@ No music credits recorded.
 | --- | --- |
 | Additional U.S. Casting | Cindy Tolan |
 | Advertising | SPOTCo, Inc., SpotCo |
+| Assistant to Mr. Berlind | Jeffrey Hillock |
+| Assistant to Mr. Rudin | Chris Cussen, Q Beck |
+| Assistant to Mr. Thompson | Caroline Prugh |
+| Assistant to Ms. Roth | Greg Raby |
 | Company Manager | Barbara Crompton |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman Public Relations |

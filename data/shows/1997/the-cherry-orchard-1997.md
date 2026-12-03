@@ -183,8 +183,16 @@ people:
       role: "Music Arrangements"
       name: "Aleksander Aizenshtadt"
       person_id: "2421"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Rafail Khozaik"
+      person_id: "90949"
     - department: "writing"
       role: "Playwright"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Writer"
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
     - department: "direction"
@@ -251,6 +259,26 @@ people:
       role: "Make-up"
       name: "T. Shmikova"
       person_id: "pbp-tshmikova"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pavel Kaplevich"
+      person_id: "pbp-pavelkaplevich"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Kirillov"
+      person_id: "89273"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vyacheslav Zaitsev"
+      person_id: "108304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Efim Udler"
+      person_id: "pbp-efimudler"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Vladimir Urazbakhtin"
+      person_id: "108278"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -267,6 +295,12 @@ people:
     - role: "Original Producer"
       name: "The Moscow Sovremennik Theatre Company"
       person_id: "pbp-themoscowsovremenniktheatrecompany"
+    - role: "Producer"
+      name: "Marina Kovalyov"
+      person_id: "73904"
+    - role: "Producer"
+      name: "Rina Kovalyov"
+      person_id: "93419"
   crew:
     - role: "general manager"
       name: "Elizabeth I McCann"
@@ -445,6 +479,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Rafail Khozaik |
+| Incidental music by | Rafail Khozaik |
 | Music Arrangements | Aleksander Aizenshtadt |
 | composer (incidental music) | Rafail Khozaik |
 | music arranger | Aleksander Aizenshtadt |
@@ -465,9 +500,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vyacheslav Zaitsev |
+| Costume Designer | Vyacheslav Zaitsev |
 | Lighting Design | Efim Udler, Vladimir Urazbakhtin |
+| Lighting Designer | Efim Udler, Vladimir Urazbakhtin |
 | Make-up | T. Shmikova, T. Zimonina |
 | Scenic Design | Pavel Kaplevich, Peter Kirillov |
+| Scenic Designer | Pavel Kaplevich, Peter Kirillov |
 | costume designer | Vyacheslav Zaitsev |
 | lighting designer | Vladimir Urazbakhtin |
 | scenic designer | Peter Kirillov |
@@ -477,7 +515,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Moscow Sovremennik Theatre Company |
-| Producer | Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, The Russian-American Arts Foundation |
+| Producer | Marina Kovalyov, Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, Rina Kovalyov, The Russian-American Arts Foundation |
 | producer | Rina Kovalyov |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -555,4 +593,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-cherry-orchardbroadway-al-hirschfeld-theatre-1997): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-4757): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

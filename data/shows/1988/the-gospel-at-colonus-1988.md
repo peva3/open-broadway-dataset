@@ -428,17 +428,17 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1988-03-13"
-  last_week: "1988-03-20"
-  weeks: 2
-  total_gross: 178736
-  total_attendance: 12517
-  total_performances: null
-  average_ticket: 14.28
-  average_capacity_pct: 72.4
-  best_week: "1988-03-20"
-  best_week_gross: 111320
+  last_week: "1988-05-15"
+  weeks: 10
+  total_gross: 2154044
+  total_attendance: 87813
+  total_performances: 122
+  average_ticket: 24.53
+  average_capacity_pct: 46.4
+  best_week: "1988-05-15"
+  best_week_gross: 313436
   coverage_end: "2026-11-22"
   weekly:
     - week: "1988-03-13"
@@ -451,6 +451,46 @@ box_office:
       attendance: 7873
       capacity_pct: 66.41
       performances: 0
+    - week: "1988-03-27"
+      gross: 257104
+      attendance: 8974
+      capacity_pct: 38.0
+      performances: 10
+    - week: "1988-04-03"
+      gross: 124872
+      attendance: 7044
+      capacity_pct: 30.0
+      performances: 16
+    - week: "1988-04-10"
+      gross: 277532
+      attendance: 13956
+      capacity_pct: 59.0
+      performances: 16
+    - week: "1988-04-17"
+      gross: 235742
+      attendance: 11608
+      capacity_pct: 49.0
+      performances: 16
+    - week: "1988-04-24"
+      gross: 244990
+      attendance: 7288
+      capacity_pct: 31.0
+      performances: 16
+    - week: "1988-05-01"
+      gross: 234598
+      attendance: 6306
+      capacity_pct: 27.0
+      performances: 16
+    - week: "1988-05-08"
+      gross: 287034
+      attendance: 8684
+      capacity_pct: 37.0
+      performances: 16
+    - week: "1988-05-15"
+      gross: 313436
+      attendance: 11436
+      capacity_pct: 48.0
+      performances: 16
 wikipedia:
   title: "The Gospel at Colonus"
   url: "https://en.wikipedia.org/wiki/The_Gospel_at_Colonus"
@@ -501,7 +541,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -680,15 +720,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 2 |
+| Reported weeks | 10 |
 | First report | 1988-03-13 |
-| Last report | 1988-03-20 |
-| Total gross | $178,736 |
-| Paid attendance | 12,517 |
-| Reported performances | unknown |
-| Average ticket | $14.28 |
-| Average capacity | 72.4% |
-| Best week | 1988-03-20 · $111,320 |
+| Last report | 1988-05-15 |
+| Total gross | $2,154,044 |
+| Paid attendance | 87,813 |
+| Reported performances | 122 |
+| Average ticket | $24.53 |
+| Average capacity | 46.4% |
+| Best week | 1988-05-15 · $313,436 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -724,5 +764,5 @@ Soulful and stirring, The Gospel at Colonus reimagines the story of Oedipus as t
 - `wikipedia` — [The Gospel at Colonus](https://en.wikipedia.org/wiki/The_Gospel_at_Colonus) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-gospel-at-colonus-lunt-fontanne-theatre-vault-0000005030): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gospel-at-colonus-4498): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

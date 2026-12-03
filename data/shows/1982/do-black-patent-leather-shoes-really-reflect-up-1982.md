@@ -441,19 +441,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-05-16"
+  last_week: "1982-05-30"
+  weeks: 3
+  total_gross: 115161
+  total_attendance: 9005
+  total_performances: 5
+  average_ticket: 12.79
+  average_capacity_pct: 31.0
+  best_week: "1982-05-30"
+  best_week_gross: 53655
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-05-16"
+      gross: 13396
+      attendance: 988
+      capacity_pct: 18.0
+      performances: 0
+    - week: "1982-05-23"
+      gross: 48110
+      attendance: 4174
+      capacity_pct: 39.0
+      performances: 0
+    - week: "1982-05-30"
+      gross: 53655
+      attendance: 3843
+      capacity_pct: 36.0
+      performances: 5
 wikipedia:
   title: "Do Black Patent Leather Shoes Really Reflect Up?"
   url: "https://en.wikipedia.org/wiki/Do_Black_Patent_Leather_Shoes_Really_Reflect_Up%3F"
@@ -472,10 +487,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -493,6 +506,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Do Black Patent Leather Shoes Really Reflect Up?
@@ -665,7 +681,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1982-05-16 |
+| Last report | 1982-05-30 |
+| Total gross | $115,161 |
+| Paid attendance | 9,005 |
+| Reported performances | 5 |
+| Average ticket | $12.79 |
+| Average capacity | 31.0% |
+| Best week | 1982-05-30 · $53,655 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -681,16 +709,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Do Black Patent Leather Shoes Really Reflect Up?](https://en.wikipedia.org/wiki/Do_Black_Patent_Leather_Shoes_Really_Reflect_Up%3F) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/do-black-patent-leather-shoes-really-reflect-up-4174): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

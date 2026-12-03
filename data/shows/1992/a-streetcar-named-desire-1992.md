@@ -278,6 +278,42 @@ people:
       role: "Assistant Sound Design"
       name: "Donna Riley"
       person_id: "24475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Mary Beth Kuhn"
+      person_id: "pbp-marybethkuhn"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - department: "design"
+      role: "Assistant Costume Design by"
+      name: "Sarah Edwards"
+      person_id: "98713"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Donna Riley"
+      person_id: "24475"
   producers:
     - role: "Producer"
       name: "Gregory Mosher"
@@ -343,6 +379,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Stage Manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
+    - role: "Advertising"
+      name: "Carol Goren"
+      person_id: "ibdbp-carolgoren"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Dialect Coach"
+      name: "Brooks Baldwin"
+      person_id: "13087"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,13 +726,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Sarah Edwards |
+| Assistant Costume Design by | Sarah Edwards |
 | Assistant Scenic Design | Mary Beth Kuhn, Patricia Woodbridge |
+| Assistant Scenic Design by | Mary Beth Kuhn, Patricia Woodbridge |
 | Assistant Sound Design | Donna Riley |
+| Assistant Sound Design by | Donna Riley |
 | Associate Lighting Design | Howard Werner |
+| Associate Lighting Design by | Howard Werner |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant scenic designer | Patricia Woodbridge |
 | assistant sound designer | Donna Riley |
 | associate lighting designer | Howard Werner |
@@ -699,13 +758,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Carol Goren, Serino Coyne, Serino Coyne, Inc. |
 | Casting | Ann Goulder, Billy Hopkins, Suzanne Smith |
 | Company Manager | Lisa M Poyer |
+| Dialect Coach | Brooks Baldwin |
 | General Manager | James Walsh |
 | Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
-| Production Stage Manager | Michael Ritchie |
-| Stage Manager | Sally Jacobs |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
+| Stage Manager | Sally J Jacobs, Sally Jacobs |
 | advertising | Inc. Serino Coyne |
 | casting | Suzanne Smith |
 | company manager | Lisa M Poyer |
@@ -780,6 +840,7 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-4677): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

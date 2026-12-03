@@ -384,19 +384,79 @@ people:
       character: "Sam Evans"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-02-17"
+  last_week: "1985-05-05"
+  weeks: 12
+  total_gross: 1602954
+  total_attendance: 44844
+  total_performances: 63
+  average_ticket: 35.75
+  average_capacity_pct: 53.4
+  best_week: "1985-03-17"
+  best_week_gross: 187392
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-02-17"
+      gross: 90871
+      attendance: 2555
+      capacity_pct: 53.0
+      performances: 0
+    - week: "1985-02-24"
+      gross: 125110
+      attendance: 4008
+      capacity_pct: 56.0
+      performances: 3
+    - week: "1985-03-03"
+      gross: 180861
+      attendance: 4527
+      capacity_pct: 63.0
+      performances: 6
+    - week: "1985-03-10"
+      gross: 177375
+      attendance: 4430
+      capacity_pct: 62.0
+      performances: 6
+    - week: "1985-03-17"
+      gross: 187392
+      attendance: 5045
+      capacity_pct: 70.0
+      performances: 6
+    - week: "1985-03-24"
+      gross: 178595
+      attendance: 4697
+      capacity_pct: 65.0
+      performances: 6
+    - week: "1985-03-31"
+      gross: 167555
+      attendance: 4390
+      capacity_pct: 61.0
+      performances: 6
+    - week: "1985-04-07"
+      gross: 138925
+      attendance: 3552
+      capacity_pct: 49.0
+      performances: 6
+    - week: "1985-04-14"
+      gross: 89544
+      attendance: 2672
+      capacity_pct: 37.0
+      performances: 6
+    - week: "1985-04-21"
+      gross: 85861
+      attendance: 2652
+      capacity_pct: 37.0
+      performances: 6
+    - week: "1985-04-28"
+      gross: 94655
+      attendance: 2918
+      capacity_pct: 41.0
+      performances: 6
+    - week: "1985-05-05"
+      gross: 86210
+      attendance: 3398
+      capacity_pct: 47.0
+      performances: 6
 wikipedia:
   title: "Strange Interlude"
   url: "https://en.wikipedia.org/wiki/Strange_Interlude"
@@ -520,11 +580,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -540,6 +598,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -703,7 +764,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 1985-02-17 |
+| Last report | 1985-05-05 |
+| Total gross | $1,602,954 |
+| Paid attendance | 44,844 |
+| Reported performances | 63 |
+| Average ticket | $35.75 |
+| Average capacity | 53.4% |
+| Best week | 1985-03-17 · $187,392 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -733,16 +806,14 @@ The meaning of the title is suggested by the aging Nina in a speech near the end
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Strange Interlude](https://en.wikipedia.org/wiki/Strange_Interlude) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/strange-interlude-4360): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

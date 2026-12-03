@@ -106,6 +106,9 @@ people:
     - role: "Producer"
       name: "Patterson McNutt"
       person_id: "87330"
+    - role: "Producer"
+      name: "Charles D Coburn"
+      person_id: "16137"
   crew: []
   orchestra: []
   replacements: []
@@ -245,7 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Charles Coburn, Patterson McNutt |
+| Producer | Charles Coburn, Charles D Coburn, Patterson McNutt |
 | producer | Patterson McNutt |
 
 ## Stage Crew
@@ -297,3 +300,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghosts (play)](https://en.wikipedia.org/wiki/Ghosts_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ghosts-10202): opening-night credits, orchestra and understudies.

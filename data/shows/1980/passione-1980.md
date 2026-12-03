@@ -330,19 +330,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-09-14"
+  last_week: "1980-10-05"
+  weeks: 4
+  total_gross: 117429
+  total_attendance: 14250
+  total_performances: 15
+  average_ticket: 8.24
+  average_capacity_pct: 61.5
+  best_week: "1980-09-28"
+  best_week_gross: 38814
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-09-14"
+      gross: 12557
+      attendance: 1852
+      capacity_pct: 92.0
+      performances: 0
+    - week: "1980-09-21"
+      gross: 37470
+      attendance: 5613
+      capacity_pct: 70.0
+      performances: 0
+    - week: "1980-09-28"
+      gross: 38814
+      attendance: 3662
+      capacity_pct: 45.0
+      performances: 7
+    - week: "1980-10-05"
+      gross: 28588
+      attendance: 3123
+      capacity_pct: 39.0
+      performances: 8
 wikipedia:
   title: "Passione (play)"
   url: "https://en.wikipedia.org/wiki/Passione_%28play%29"
@@ -361,11 +381,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -383,6 +401,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Passione
@@ -528,7 +549,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1980-09-14 |
+| Last report | 1980-10-05 |
+| Total gross | $117,429 |
+| Paid attendance | 14,250 |
+| Reported performances | 15 |
+| Average ticket | $8.24 |
+| Average capacity | 61.5% |
+| Best week | 1980-09-28 · $38,814 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -545,16 +578,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passione (play)](https://en.wikipedia.org/wiki/Passione_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/passione-3966): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

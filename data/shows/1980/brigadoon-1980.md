@@ -729,19 +729,109 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-10-12"
+  last_week: "1981-02-08"
+  weeks: 18
+  total_gross: 2795574
+  total_attendance: 157481
+  total_performances: 133
+  average_ticket: 17.75
+  average_capacity_pct: 67.7
+  best_week: "1981-01-04"
+  best_week_gross: 220227
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-10-12"
+      gross: 80529
+      attendance: 5652
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1980-10-19"
+      gross: 162136
+      attendance: 11543
+      capacity_pct: 87.0
+      performances: 5
+    - week: "1980-10-26"
+      gross: 176961
+      attendance: 10037
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 151998
+      attendance: 8219
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 166894
+      attendance: 8779
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 176144
+      attendance: 8622
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 151908
+      attendance: 8192
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 204705
+      attendance: 9131
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 165474
+      attendance: 8867
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 161991
+      attendance: 8828
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 139231
+      attendance: 7691
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 211231
+      attendance: 10831
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 220227
+      attendance: 11402
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 139968
+      attendance: 11136
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 146063
+      attendance: 7947
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 138596
+      attendance: 7740
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 102425
+      attendance: 6837
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 99093
+      attendance: 6027
+      capacity_pct: 46.0
+      performances: 8
 wikipedia:
   title: "Brigadoon"
   url: "https://en.wikipedia.org/wiki/Brigadoon"
@@ -820,11 +910,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -840,6 +928,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1063,7 +1154,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 1980-10-12 |
+| Last report | 1981-02-08 |
+| Total gross | $2,795,574 |
+| Paid attendance | 157,481 |
+| Reported performances | 133 |
+| Average ticket | $17.75 |
+| Average capacity | 67.7% |
+| Best week | 1981-01-04 · $220,227 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1093,11 +1196,8 @@ The group leaves to go to the wedding, which opens with the clans coming in from
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1105,5 +1205,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brigadoon-majestic-theatre-vault-0000007820): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brigadoon-3971): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

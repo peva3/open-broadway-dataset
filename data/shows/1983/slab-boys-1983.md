@@ -261,19 +261,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-02-27"
+  last_week: "1983-05-01"
+  weeks: 9
+  total_gross: 1519679
+  total_attendance: 56543
+  total_performances: 64
+  average_ticket: 26.88
+  average_capacity_pct: 63.4
+  best_week: "1983-03-27"
+  best_week_gross: 285100
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-02-27"
+      gross: 119052
+      attendance: 5702
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1983-03-06"
+      gross: 60637
+      attendance: 3721
+      capacity_pct: 42.0
+      performances: 8
+    - week: "1983-03-13"
+      gross: 250499
+      attendance: 7701
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1983-03-20"
+      gross: 275533
+      attendance: 7906
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1983-03-27"
+      gross: 285100
+      attendance: 9228
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1983-04-03"
+      gross: 17471
+      attendance: 923
+      capacity_pct: 12.0
+      performances: 0
+    - week: "1983-04-10"
+      gross: 153441
+      attendance: 6450
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 150488
+      attendance: 6593
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1983-05-01"
+      gross: 207458
+      attendance: 8319
+      capacity_pct: 71.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -293,11 +338,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -310,6 +353,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Slab Boys
@@ -438,7 +484,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1983-02-27 |
+| Last report | 1983-05-01 |
+| Total gross | $1,519,679 |
+| Paid attendance | 56,543 |
+| Reported performances | 64 |
+| Average ticket | $26.88 |
+| Average capacity | 63.4% |
+| Best week | 1983-03-27 · $285,100 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -455,15 +513,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/slab-boys-4209): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

@@ -343,15 +343,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2012-09-30"
   last_week: "2013-03-03"
-  weeks: 22
-  total_gross: 6228957
-  total_attendance: 78503
-  total_performances: 140
-  average_ticket: 79.35
-  average_capacity_pct: 66.4
+  weeks: 23
+  total_gross: 6444452
+  total_attendance: 82952
+  total_performances: 142
+  average_ticket: 77.69
+  average_capacity_pct: 67.0
   best_week: "2012-12-30"
   best_week_gross: 344190
   coverage_end: "2026-11-22"
@@ -366,6 +366,11 @@ box_office:
       attendance: 4976
       capacity_pct: 90.9
       performances: 0
+    - week: "2012-10-14"
+      gross: 215495
+      attendance: 4449
+      capacity_pct: 81.0
+      performances: 2
     - week: "2012-10-21"
       gross: 322346
       attendance: 4156
@@ -727,7 +732,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -876,14 +881,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 22 |
+| Reported weeks | 23 |
 | First report | 2012-09-30 |
 | Last report | 2013-03-03 |
-| Total gross | $6,228,957 |
-| Paid attendance | 78,503 |
-| Reported performances | 140 |
-| Average ticket | $79.35 |
-| Average capacity | 66.4% |
+| Total gross | $6,444,452 |
+| Paid attendance | 82,952 |
+| Reported performances | 142 |
+| Average ticket | $77.69 |
+| Average capacity | 67.0% |
 | Best week | 2012-12-30 · $344,190 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -940,6 +945,6 @@ In …
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whos-afraid-of-virginia-woolf-493035): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

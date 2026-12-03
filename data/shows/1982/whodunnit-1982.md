@@ -398,19 +398,129 @@ people:
       character: "Lavinia Hargreaves"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-12-19"
+  last_week: "1983-05-15"
+  weeks: 22
+  total_gross: 3382919
+  total_attendance: 162780
+  total_performances: 258
+  average_ticket: 20.78
+  average_capacity_pct: 53.7
+  best_week: "1983-03-06"
+  best_week_gross: 345162
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-12-19"
+      gross: 57804
+      attendance: 4777
+      capacity_pct: 63.0
+      performances: 0
+    - week: "1982-12-26"
+      gross: 72855
+      attendance: 5379
+      capacity_pct: 71.0
+      performances: 0
+    - week: "1983-01-02"
+      gross: 108887
+      attendance: 5153
+      capacity_pct: 68.0
+      performances: 5
+    - week: "1983-01-09"
+      gross: 102122
+      attendance: 5717
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1983-01-16"
+      gross: 74205
+      attendance: 3090
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 81504
+      attendance: 4548
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1983-01-30"
+      gross: 120774
+      attendance: 6400
+      capacity_pct: 38.0
+      performances: 16
+    - week: "1983-02-06"
+      gross: 121219
+      attendance: 6878
+      capacity_pct: 41.0
+      performances: 13
+    - week: "1983-02-13"
+      gross: 117531
+      attendance: 5230
+      capacity_pct: 31.0
+      performances: 16
+    - week: "1983-02-20"
+      gross: 126906
+      attendance: 7774
+      capacity_pct: 48.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 281488
+      attendance: 11544
+      capacity_pct: 53.0
+      performances: 16
+    - week: "1983-03-06"
+      gross: 345162
+      attendance: 10811
+      capacity_pct: 59.0
+      performances: 16
+    - week: "1983-03-13"
+      gross: 275301
+      attendance: 10427
+      capacity_pct: 59.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 79585
+      attendance: 4556
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1983-03-27"
+      gross: 113000
+      attendance: 7054
+      capacity_pct: 54.0
+      performances: 16
+    - week: "1983-04-03"
+      gross: 84499
+      attendance: 4909
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1983-04-10"
+      gross: 302999
+      attendance: 13854
+      capacity_pct: 72.0
+      performances: 16
+    - week: "1983-04-17"
+      gross: 120884
+      attendance: 7438
+      capacity_pct: 45.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 127797
+      attendance: 6484
+      capacity_pct: 41.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 272423
+      attendance: 12302
+      capacity_pct: 67.0
+      performances: 16
+    - week: "1983-05-08"
+      gross: 142031
+      attendance: 8799
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-05-15"
+      gross: 253943
+      attendance: 9656
+      capacity_pct: 47.0
+      performances: 16
 wikipedia:
   title: "Whodunnit (play)"
   url: "https://en.wikipedia.org/wiki/Whodunnit_%28play%29"
@@ -444,11 +554,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -464,6 +572,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -630,7 +741,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 1982-12-19 |
+| Last report | 1983-05-15 |
+| Total gross | $3,382,919 |
+| Paid attendance | 162,780 |
+| Reported performances | 258 |
+| Average ticket | $20.78 |
+| Average capacity | 53.7% |
+| Best week | 1983-03-06 · $345,162 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -653,11 +776,8 @@ Whodunnit? is a comedy / mystery play.  The first act follows the traditional co
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -665,4 +785,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Whodunnit (play)](https://en.wikipedia.org/wiki/Whodunnit_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whodunnit-biltmore-theatre-vault-0000001531): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whodunnit-4201): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

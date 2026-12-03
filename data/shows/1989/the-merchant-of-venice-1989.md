@@ -541,15 +541,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1989-12-03"
   last_week: "1990-03-11"
-  weeks: 14
-  total_gross: 5069134
-  total_attendance: 121874
+  weeks: 15
+  total_gross: 5444942
+  total_attendance: 131041
   total_performances: 84
-  average_ticket: 41.59
-  average_capacity_pct: 95.9
+  average_ticket: 41.55
+  average_capacity_pct: 96.0
   best_week: "1990-01-21"
   best_week_gross: 428702
   coverage_end: "2026-11-22"
@@ -558,6 +558,11 @@ box_office:
       gross: 179932
       attendance: 5215
       capacity_pct: 97.88
+      performances: 0
+    - week: "1989-12-10"
+      gross: 375808
+      attendance: 9167
+      capacity_pct: 98.0
       performances: 0
     - week: "1989-12-17"
       gross: 358505
@@ -764,7 +769,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -960,14 +965,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 14 |
+| Reported weeks | 15 |
 | First report | 1989-12-03 |
 | Last report | 1990-03-11 |
-| Total gross | $5,069,134 |
-| Paid attendance | 121,874 |
+| Total gross | $5,444,942 |
+| Paid attendance | 131,041 |
 | Reported performances | 84 |
-| Average ticket | $41.59 |
-| Average capacity | 95.9% |
+| Average ticket | $41.55 |
+| Average capacity | 96.0% |
 | Best week | 1990-01-21 · $428,702 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1014,6 +1019,6 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merchant-of-venice-4551): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

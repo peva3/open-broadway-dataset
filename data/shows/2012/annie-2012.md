@@ -1349,15 +1349,15 @@ people:
       character: "Swing; Miss Hannigan"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2012-10-07"
   last_week: "2014-01-05"
-  weeks: 64
-  total_gross: 57561678
-  total_attendance: 658715
-  total_performances: 471
-  average_ticket: 87.38
-  average_capacity_pct: 79.1
+  weeks: 66
+  total_gross: 59051957
+  total_attendance: 677853
+  total_performances: 487
+  average_ticket: 87.12
+  average_capacity_pct: 78.8
   best_week: "2012-12-30"
   best_week_gross: 2054848
   coverage_end: "2026-11-22"
@@ -1512,10 +1512,20 @@ box_office:
       attendance: 8613
       capacity_pct: 63.03
       performances: 8
+    - week: "2013-05-05"
+      gross: 648007
+      attendance: 8284
+      capacity_pct: 61.0
+      performances: 8
     - week: "2013-05-12"
       gross: 743412
       attendance: 8970
       capacity_pct: 65.65
+      performances: 8
+    - week: "2013-05-19"
+      gross: 842272
+      attendance: 10854
+      capacity_pct: 79.0
       performances: 8
     - week: "2013-05-26"
       gross: 975730
@@ -1792,7 +1802,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2153,14 +2163,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 64 |
+| Reported weeks | 66 |
 | First report | 2012-10-07 |
 | Last report | 2014-01-05 |
-| Total gross | $57,561,678 |
-| Paid attendance | 658,715 |
-| Reported performances | 471 |
-| Average ticket | $87.38 |
-| Average capacity | 79.1% |
+| Total gross | $59,051,957 |
+| Paid attendance | 677,853 |
+| Reported performances | 487 |
+| Average ticket | $87.12 |
+| Average capacity | 78.8% |
 | Best week | 2012-12-30 · $2,054,848 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2208,6 +2218,6 @@ Warbucks …
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-palace-theatre-vault-0000013955): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/annie-492932): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

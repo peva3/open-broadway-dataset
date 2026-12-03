@@ -893,19 +893,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-04-22"
+  last_week: "1984-05-13"
+  weeks: 4
+  total_gross: 453865
+  total_attendance: 25416
+  total_performances: 17
+  average_ticket: 17.86
+  average_capacity_pct: 54.8
+  best_week: "1984-05-13"
+  best_week_gross: 134938
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-04-22"
+      gross: 97797
+      attendance: 8025
+      capacity_pct: 83.0
+      performances: 0
+    - week: "1984-04-29"
+      gross: 108569
+      attendance: 5011
+      capacity_pct: 39.0
+      performances: 1
+    - week: "1984-05-06"
+      gross: 112561
+      attendance: 4091
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1984-05-13"
+      gross: 134938
+      attendance: 8289
+      capacity_pct: 65.0
+      performances: 8
 wikipedia:
   title: "Oliver!"
   url: "https://en.wikipedia.org/wiki/Oliver%21"
@@ -939,10 +959,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -958,6 +976,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1207,7 +1228,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1984-04-22 |
+| Last report | 1984-05-13 |
+| Total gross | $453,865 |
+| Paid attendance | 25,416 |
+| Reported performances | 17 |
+| Average ticket | $17.86 |
+| Average capacity | 54.8% |
+| Best week | 1984-05-13 · $134,938 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1234,11 +1267,8 @@ The next morning, at Mr. Brownlow's house in Bloomsbury, Mrs. Bedwin, the housek
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1246,4 +1276,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Oliver!](https://en.wikipedia.org/wiki/Oliver%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oliver-mark-hellinger-theatre-vault-0000005779): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oliver-4465): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

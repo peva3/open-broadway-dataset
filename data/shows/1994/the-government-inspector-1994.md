@@ -598,19 +598,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1993-12-26"
+  last_week: "1994-02-06"
+  weeks: 7
+  total_gross: 476817
+  total_attendance: 20677
+  total_performances: 37
+  average_ticket: 23.06
+  average_capacity_pct: 44.4
+  best_week: "1994-01-02"
+  best_week_gross: 92714
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1993-12-26"
+      gross: 22527
+      attendance: 1001
+      capacity_pct: 23.0
+      performances: 0
+    - week: "1994-01-02"
+      gross: 92714
+      attendance: 3891
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1994-01-09"
+      gross: 78626
+      attendance: 3478
+      capacity_pct: 51.0
+      performances: 5
+    - week: "1994-01-16"
+      gross: 84787
+      attendance: 3559
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1994-01-23"
+      gross: 76866
+      attendance: 3135
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1994-01-30"
+      gross: 53808
+      attendance: 2395
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1994-02-06"
+      gross: 67489
+      attendance: 3218
+      capacity_pct: 47.0
+      performances: 8
 wikipedia:
   title: "The Government Inspector"
   url: "https://en.wikipedia.org/wiki/The_Government_Inspector"
@@ -629,11 +664,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -650,6 +683,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Government Inspector
@@ -838,7 +874,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1993-12-26 |
+| Last report | 1994-02-06 |
+| Total gross | $476,817 |
+| Paid attendance | 20,677 |
+| Reported performances | 37 |
+| Average ticket | $23.06 |
+| Average capacity | 44.4% |
+| Best week | 1994-01-02 · $92,714 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -862,15 +910,13 @@ While the cronies continue arguing, a message arrives from the real Government I
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Government Inspector](https://en.wikipedia.org/wiki/The_Government_Inspector) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-government-inspector-4593): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

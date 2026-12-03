@@ -714,19 +714,144 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1990-03-18"
+  last_week: "1990-09-02"
+  weeks: 25
+  total_gross: 5031529
+  total_attendance: 158138
+  total_performances: 188
+  average_ticket: 31.82
+  average_capacity_pct: 76.1
+  best_week: "1990-09-02"
+  best_week_gross: 268726
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1990-03-18"
+      gross: 118584
+      attendance: 3890
+      capacity_pct: 53.0
+      performances: 0
+    - week: "1990-03-25"
+      gross: 170278
+      attendance: 5486
+      capacity_pct: 66.0
+      performances: 4
+    - week: "1990-04-01"
+      gross: 200787
+      attendance: 6450
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1990-04-08"
+      gross: 203615
+      attendance: 6327
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1990-04-15"
+      gross: 218516
+      attendance: 6719
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-04-22"
+      gross: 202934
+      attendance: 6140
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1990-04-29"
+      gross: 181019
+      attendance: 5532
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1990-05-06"
+      gross: 169579
+      attendance: 5084
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1990-05-13"
+      gross: 196137
+      attendance: 5925
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1990-05-20"
+      gross: 216512
+      attendance: 6621
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1990-05-27"
+      gross: 221466
+      attendance: 6984
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1990-06-03"
+      gross: 170898
+      attendance: 5249
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1990-06-10"
+      gross: 219810
+      attendance: 6823
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1990-06-17"
+      gross: 221918
+      attendance: 6982
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1990-06-24"
+      gross: 217575
+      attendance: 6792
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1990-07-01"
+      gross: 203355
+      attendance: 6312
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1990-07-08"
+      gross: 190548
+      attendance: 6283
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1990-07-15"
+      gross: 210617
+      attendance: 6739
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1990-07-22"
+      gross: 200272
+      attendance: 6480
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1990-07-29"
+      gross: 202692
+      attendance: 6479
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1990-08-05"
+      gross: 177909
+      attendance: 5773
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1990-08-12"
+      gross: 205521
+      attendance: 6651
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-08-19"
+      gross: 209921
+      attendance: 6883
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1990-08-26"
+      gross: 232340
+      attendance: 7464
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1990-09-02"
+      gross: 268726
+      attendance: 8070
+      capacity_pct: 97.0
+      performances: 8
 wikipedia:
   title: "The Grapes of Wrath (play)"
   url: "https://en.wikipedia.org/wiki/The_Grapes_of_Wrath_%28play%29"
@@ -1015,10 +1140,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1034,6 +1157,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1253,7 +1379,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 25 |
+| First report | 1990-03-18 |
+| Last report | 1990-09-02 |
+| Total gross | $5,031,529 |
+| Paid attendance | 158,138 |
+| Reported performances | 188 |
+| Average ticket | $31.82 |
+| Average capacity | 76.1% |
+| Best week | 1990-09-02 · $268,726 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1294,11 +1432,8 @@ The Joads, a family of sharecroppers in Oklahoma, are driven west by the Depress
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1306,5 +1441,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Grapes of Wrath (play)](https://en.wikipedia.org/wiki/The_Grapes_of_Wrath_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-grapes-of-wrath-4557): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -777,15 +777,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2019-02-17"
-  last_week: "2019-08-04"
-  weeks: 25
-  total_gross: 13523340
-  total_attendance: 144949
-  total_performances: 169
-  average_ticket: 93.3
-  average_capacity_pct: 81.9
+  last_week: "2019-08-11"
+  weeks: 26
+  total_gross: 14217781
+  total_attendance: 151941
+  total_performances: 177
+  average_ticket: 93.57
+  average_capacity_pct: 82.5
   best_week: "2019-03-17"
   best_week_gross: 770748
   coverage_end: "2026-11-22"
@@ -914,6 +914,11 @@ box_office:
       gross: 544745
       attendance: 6227
       capacity_pct: 87.36
+      performances: 8
+    - week: "2019-08-11"
+      gross: 694441
+      attendance: 6992
+      capacity_pct: 98.0
       performances: 8
 wikipedia:
   title: "Be More Chill (musical)"
@@ -1176,7 +1181,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1403,14 +1408,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 25 |
+| Reported weeks | 26 |
 | First report | 2019-02-17 |
-| Last report | 2019-08-04 |
-| Total gross | $13,523,340 |
-| Paid attendance | 144,949 |
-| Reported performances | 169 |
-| Average ticket | $93.30 |
-| Average capacity | 81.9% |
+| Last report | 2019-08-11 |
+| Total gross | $14,217,781 |
+| Paid attendance | 151,941 |
+| Reported performances | 177 |
+| Average ticket | $93.57 |
+| Average capacity | 82.5% |
 | Best week | 2019-03-17 · $770,748 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1464,6 +1469,6 @@ Afterward, the SQUIP informs Jeremy that Christine won't date him until his soci
 - `wikipedia` — [Be More Chill (musical)](https://en.wikipedia.org/wiki/Be_More_Chill_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/be-more-chill-519720): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

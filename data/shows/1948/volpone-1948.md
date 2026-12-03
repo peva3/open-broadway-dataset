@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Commendatori (Court Officer)"
+      performer: "Earl Jones"
+      person_id: "ibdbp-earljones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +218,10 @@ people:
       role: "Staging"
       name: "Richard Barr"
       person_id: "92496"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Barr"
+      person_id: "92496"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -229,6 +240,18 @@ people:
       person_id: "46539"
     - department: "design"
       role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Brodkin"
+      person_id: "46539"
+    - department: "design"
+      role: "Costume Designer"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
@@ -339,6 +362,7 @@ No pre-Broadway engagement recorded.
 | Cittadina | Marjorie Byers |
 | Commendatori | Frank Campanella |
 | Commendatori | Earle C. Jones |
+| Commendatori (Court Officer) | Earl Jones |
 | Corbaccio | Fred Stewart |
 | Corvino | LeRoi Operti |
 | First Groom | Victor Thorley |
@@ -377,6 +401,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Barr |
 | Staging | Richard Barr |
 | director (staging) | Richard Barr |
 
@@ -385,8 +410,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Emeline C Roche |
+| Costume Designer | Emeline C Roche |
 | Lighting Design | Herbert Brodkin |
+| Lighting Designer | Herbert Brodkin |
 | Scenic Design | Herbert Brodkin |
+| Scenic Designer | Herbert Brodkin |
 | costume designer | Emeline C Roche |
 | scenic designer | Herbert Brodkin |
 
@@ -449,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Volpone](https://en.wikipedia.org/wiki/Volpone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/volpone-474689): opening-night credits, orchestra and understudies.

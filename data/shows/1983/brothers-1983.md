@@ -228,19 +228,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-11-06"
+  last_week: "1983-11-13"
+  weeks: 2
+  total_gross: 280702
+  total_attendance: 3945
+  total_performances: 1
+  average_ticket: 71.15
+  average_capacity_pct: 57.0
+  best_week: "1983-11-06"
+  best_week_gross: 266814
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-11-06"
+      gross: 266814
+      attendance: 2732
+      capacity_pct: 54.0
+      performances: 0
+    - week: "1983-11-13"
+      gross: 13888
+      attendance: 1213
+      capacity_pct: 60.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -260,11 +270,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -277,6 +285,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Brothers
@@ -403,7 +414,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1983-11-06 |
+| Last report | 1983-11-13 |
+| Total gross | $280,702 |
+| Paid attendance | 3,945 |
+| Reported performances | 1 |
+| Average ticket | $71.15 |
+| Average capacity | 57.0% |
+| Best week | 1983-11-06 · $266,814 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -420,15 +443,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brothers-4236): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

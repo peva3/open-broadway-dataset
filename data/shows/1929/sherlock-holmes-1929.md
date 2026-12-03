@@ -208,6 +208,10 @@ people:
       role: "Staging"
       name: "William Postance"
       person_id: "111330"
+    - department: "direction"
+      role: "Director"
+      name: "William Postance"
+      person_id: "111330"
   producers:
     - role: "producer"
       name: "George C Tyler"
@@ -357,6 +361,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Postance |
 | Staging | William Postance |
 | director (staging) | William Postance |
 
@@ -417,3 +422,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sherlock Holmes (play)](https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sherlock-holmes-10986): opening-night credits, orchestra and understudies.

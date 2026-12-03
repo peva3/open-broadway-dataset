@@ -159,6 +159,14 @@ people:
       role: "Costume Design"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Johannes Larsen"
+      person_id: "56706"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -166,6 +174,9 @@ people:
     - role: "Producer"
       name: "The Surrey Theatre"
       person_id: "pbp-thesurreytheatre"
+    - role: "Producer"
+      name: "The Surrey Theatre (under the sponsorship of Dwight Deere Wiman)"
+      person_id: "ibdbp-thesurreytheatreunderthesponsorshipofdwightdeerewiman"
   crew: []
   orchestra: []
   replacements: []
@@ -294,7 +305,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Scenic Design | Johannes Larsen |
+| Scenic Designer | Johannes Larsen |
 | costume designer | Lucinda Ballard |
 | scenic designer | Johannes Larsen |
 
@@ -302,7 +315,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Surrey Theatre |
+| Producer | The Surrey Theatre, The Surrey Theatre (under the sponsorship of Dwight Deere Wiman) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -355,3 +368,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-longacre-theatre-vault-0000006970): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-13193): opening-night credits, orchestra and understudies.

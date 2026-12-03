@@ -293,19 +293,99 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1987-03-15"
+  last_week: "1987-06-28"
+  weeks: 16
+  total_gross: 3248399
+  total_attendance: 115210
+  total_performances: 104
+  average_ticket: 28.2
+  average_capacity_pct: 65.8
+  best_week: "1987-03-29"
+  best_week_gross: 262249
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1987-03-15"
+      gross: 201931
+      attendance: 8282
+      capacity_pct: 76.0
+      performances: 0
+    - week: "1987-03-22"
+      gross: 250908
+      attendance: 10061
+      capacity_pct: 92.0
+      performances: 0
+    - week: "1987-03-29"
+      gross: 262249
+      attendance: 8763
+      capacity_pct: 80.0
+      performances: 0
+    - week: "1987-04-05"
+      gross: 230126
+      attendance: 8946
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1987-04-12"
+      gross: 257968
+      attendance: 8153
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1987-04-19"
+      gross: 244886
+      attendance: 8108
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1987-04-26"
+      gross: 253632
+      attendance: 7811
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1987-05-03"
+      gross: 248134
+      attendance: 7750
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1987-05-10"
+      gross: 201661
+      attendance: 6465
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1987-05-17"
+      gross: 231719
+      attendance: 7374
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1987-05-24"
+      gross: 211166
+      attendance: 7106
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1987-05-31"
+      gross: 135425
+      attendance: 4722
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1987-06-07"
+      gross: 151856
+      attendance: 5093
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1987-06-14"
+      gross: 164865
+      attendance: 5625
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1987-06-21"
+      gross: 93908
+      attendance: 5459
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1987-06-28"
+      gross: 107965
+      attendance: 5492
+      capacity_pct: 50.0
+      performances: 8
 wikipedia:
   title: "Blithe Spirit (play)"
   url: "https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29"
@@ -339,11 +419,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -359,6 +437,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -500,7 +581,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1987-03-15 |
+| Last report | 1987-06-28 |
+| Total gross | $3,248,399 |
+| Paid attendance | 115,210 |
+| Reported performances | 104 |
+| Average ticket | $28.20 |
+| Average capacity | 65.8% |
+| Best week | 1987-03-29 · $262,249 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -525,11 +618,8 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -537,4 +627,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blithe-spirit-neil-simon-theatre-vault-0000000868): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blithe-spirit-4447): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

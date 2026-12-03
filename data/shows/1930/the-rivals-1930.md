@@ -141,6 +141,10 @@ people:
       role: "Staging"
       name: "Harrison Grey Fiske"
       person_id: "43681"
+    - department: "direction"
+      role: "Director"
+      name: "Harrison Grey Fiske"
+      person_id: "43681"
   producers:
     - role: "producer"
       name: "George C Tyler"
@@ -279,6 +283,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harrison Grey Fiske |
 | Staging | Harrison Grey Fiske |
 | director (staging) | Harrison Grey Fiske |
 
@@ -346,3 +351,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rivals](https://en.wikipedia.org/wiki/The_Rivals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rivals-11076): opening-night credits, orchestra and understudies.

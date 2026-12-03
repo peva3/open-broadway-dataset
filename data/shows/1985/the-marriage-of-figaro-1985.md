@@ -396,19 +396,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-09-29"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-09-22"
   last_week: "1985-12-15"
-  weeks: 11
-  total_gross: 582130
-  total_attendance: 35376
-  total_performances: 69
-  average_ticket: 16.46
-  average_capacity_pct: 66.8
+  weeks: 13
+  total_gross: 664010
+  total_attendance: 40852
+  total_performances: 77
+  average_ticket: 16.25
+  average_capacity_pct: 68.5
   best_week: "1985-10-20"
   best_week_gross: 73530
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-09-22"
+      gross: 9840
+      attendance: 1204
+      capacity_pct: 67.0
+      performances: 0
     - week: "1985-09-29"
       gross: 41424
       attendance: 2813
@@ -428,6 +433,11 @@ box_office:
       gross: 73530
       attendance: 4226
       capacity_pct: 87.75
+      performances: 8
+    - week: "1985-10-27"
+      gross: 72040
+      attendance: 4272
+      capacity_pct: 89.0
       performances: 8
     - week: "1985-11-03"
       gross: 62255
@@ -529,7 +539,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -696,14 +706,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 11 |
-| First report | 1985-09-29 |
+| Reported weeks | 13 |
+| First report | 1985-09-22 |
 | Last report | 1985-12-15 |
-| Total gross | $582,130 |
-| Paid attendance | 35,376 |
-| Reported performances | 69 |
-| Average ticket | $16.46 |
-| Average capacity | 66.8% |
+| Total gross | $664,010 |
+| Paid attendance | 40,852 |
+| Reported performances | 77 |
+| Average ticket | $16.25 |
+| Average capacity | 68.5% |
 | Best week | 1985-10-20 · $73,530 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -738,5 +748,5 @@ The play is set at the castle of Aguas Frescas, three leagues from Seville.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Marriage of Figaro (play)](https://en.wikipedia.org/wiki/The_Marriage_of_Figaro_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-marriage-of-figaro-4381): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -183,6 +183,10 @@ people:
       role: "Coronet Theatre Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
+    - department: "direction"
+      role: "Managing Director for the Coronet Theatre"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "Scenic Design"
       name: "Boris Aronson"
@@ -193,6 +197,18 @@ people:
       person_id: "45824"
     - department: "design"
       role: "Lighting Design"
+      name: "Leland Watson"
+      person_id: "65897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leland Watson"
       person_id: "65897"
   producers:
@@ -224,6 +240,12 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Assistant Stage Manager"
+      name: "Milton Carney"
+      person_id: "80060"
+    - role: "Assistant Stage Manager"
+      name: "Robert Carrington"
+      person_id: "93857"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,14 +424,18 @@ No music credits recorded.
 | --- | --- |
 | Coronet Theatre Managing Director | Louis A Lotito |
 | Director | Martin Ritt |
+| Managing Director for the Coronet Theatre | Louis A Lotito |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Leland Watson |
+| Lighting Designer | Leland Watson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 
 ## Producing and Management
 
@@ -421,6 +447,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Milton Carney, Robert Carrington |
 | General Manager | Max Allentuck |
 | Press Representative | James D Proctor, Merle Debuskey |
 | Stage Manager | Harry Young, Milton Carney, Robert Carrington |
@@ -473,4 +500,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-view-from-the-bridge-2527): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

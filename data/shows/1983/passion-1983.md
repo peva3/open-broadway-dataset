@@ -350,19 +350,89 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-05-08"
+  last_week: "1983-08-07"
+  weeks: 14
+  total_gross: 1675421
+  total_attendance: 76724
+  total_performances: 131
+  average_ticket: 21.84
+  average_capacity_pct: 47.6
+  best_week: "1983-05-22"
+  best_week_gross: 431488
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-05-08"
+      gross: 7914
+      attendance: 407
+      capacity_pct: 12.0
+      performances: 0
+    - week: "1983-05-15"
+      gross: 139018
+      attendance: 6071
+      capacity_pct: 34.0
+      performances: 9
+    - week: "1983-05-22"
+      gross: 431488
+      attendance: 18891
+      capacity_pct: 65.0
+      performances: 24
+    - week: "1983-05-29"
+      gross: 141464
+      attendance: 7465
+      capacity_pct: 54.0
+      performances: 18
+    - week: "1983-06-05"
+      gross: 89376
+      attendance: 3842
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 99038
+      attendance: 4255
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 103236
+      attendance: 5810
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 100253
+      attendance: 4225
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 108503
+      attendance: 4881
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1983-07-10"
+      gross: 89232
+      attendance: 4048
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1983-07-17"
+      gross: 86257
+      attendance: 3839
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1983-07-24"
+      gross: 88713
+      attendance: 4052
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1983-07-31"
+      gross: 88066
+      attendance: 4165
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1983-08-07"
+      gross: 102863
+      attendance: 4773
+      capacity_pct: 54.0
+      performances: 8
 wikipedia:
   title: "Passion Play (play)"
   url: "https://en.wikipedia.org/wiki/Passion_Play_%28play%29"
@@ -396,11 +466,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -417,6 +485,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -570,7 +641,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1983-05-08 |
+| Last report | 1983-08-07 |
+| Total gross | $1,675,421 |
+| Paid attendance | 76,724 |
+| Reported performances | 131 |
+| Average ticket | $21.84 |
+| Average capacity | 47.6% |
+| Best week | 1983-05-22 · $431,488 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -593,16 +676,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passion Play (play)](https://en.wikipedia.org/wiki/Passion_Play_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/passion-4228): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

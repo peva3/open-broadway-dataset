@@ -1487,15 +1487,15 @@ people:
       character: "Young Anna"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2018-02-25"
   last_week: "2020-03-08"
-  weeks: 106
-  total_gross: 154026301
-  total_attendance: 1346741
-  total_performances: 814
-  average_ticket: 114.37
-  average_capacity_pct: 95.3
+  weeks: 107
+  total_gross: 155193520
+  total_attendance: 1359038
+  total_performances: 822
+  average_ticket: 114.19
+  average_capacity_pct: 95.2
   best_week: "2018-12-30"
   best_week_gross: 2624495
   coverage_end: "2026-11-22"
@@ -1835,6 +1835,11 @@ box_office:
       attendance: 11630
       capacity_pct: 86.33
       performances: 8
+    - week: "2019-06-09"
+      gross: 1167219
+      attendance: 12297
+      capacity_pct: 91.0
+      performances: 8
     - week: "2019-06-16"
       gross: 1162867
       attendance: 12587
@@ -2110,7 +2115,7 @@ awards:
     result: "won"
     recipient: "Michael Curry"
     recipient_type: "person"
-    person_id: "78569"
+    person_id: "78568"
     productions:
       - "Frozen"
     production_ids:
@@ -2321,7 +2326,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2695,14 +2700,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 106 |
+| Reported weeks | 107 |
 | First report | 2018-02-25 |
 | Last report | 2020-03-08 |
-| Total gross | $154,026,301 |
-| Paid attendance | 1,346,741 |
-| Reported performances | 814 |
-| Average ticket | $114.37 |
-| Average capacity | 95.3% |
+| Total gross | $155,193,520 |
+| Paid attendance | 1,359,038 |
+| Reported performances | 822 |
+| Average ticket | $114.19 |
+| Average capacity | 95.2% |
 | Best week | 2018-12-30 · $2,624,495 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2759,6 +2764,6 @@ Reaching the ice palace, Anna meets Elsa ("I Can't Lose You"), …
 - `wikipedia` — [Frozen (musical)](https://en.wikipedia.org/wiki/Frozen_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/frozenst-james-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frozen-515657): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

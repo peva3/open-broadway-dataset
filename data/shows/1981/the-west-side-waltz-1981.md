@@ -290,19 +290,104 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-11-22"
+  last_week: "1982-03-14"
+  weeks: 17
+  total_gross: 3237843
+  total_attendance: 131006
+  total_performances: 126
+  average_ticket: 24.72
+  average_capacity_pct: 92.5
+  best_week: "1982-01-03"
+  best_week_gross: 224376
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-11-22"
+      gross: 158452
+      attendance: 6840
+      capacity_pct: 89.0
+      performances: 4
+    - week: "1981-11-29"
+      gross: 205788
+      attendance: 8204
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 211258
+      attendance: 8697
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 212322
+      attendance: 8599
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1981-12-20"
+      gross: 200404
+      attendance: 7990
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 166790
+      attendance: 6702
+      capacity_pct: 87.0
+      performances: 7
+    - week: "1982-01-03"
+      gross: 224376
+      attendance: 8758
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1982-01-10"
+      gross: 208598
+      attendance: 8269
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1982-01-17"
+      gross: 73444
+      attendance: 3018
+      capacity_pct: 92.0
+      performances: 3
+    - week: "1982-01-24"
+      gross: 191001
+      attendance: 7668
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1982-01-31"
+      gross: 183341
+      attendance: 7491
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-02-07"
+      gross: 186045
+      attendance: 7641
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1982-02-14"
+      gross: 189471
+      attendance: 7670
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 205286
+      attendance: 8331
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1982-02-28"
+      gross: 192827
+      attendance: 7945
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1982-03-07"
+      gross: 208735
+      attendance: 8470
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1982-03-14"
+      gross: 219705
+      attendance: 8713
+      capacity_pct: 99.0
+      performances: 8
 wikipedia:
   title: "The West Side Waltz"
   url: "https://en.wikipedia.org/wiki/The_West_Side_Waltz"
@@ -336,10 +421,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -356,6 +439,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -509,7 +595,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 1981-11-22 |
+| Last report | 1982-03-14 |
+| Total gross | $3,237,843 |
+| Paid attendance | 131,006 |
+| Reported performances | 126 |
+| Average ticket | $24.72 |
+| Average capacity | 92.5% |
+| Best week | 1982-01-03 · $224,376 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -531,16 +629,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The West Side Waltz](https://en.wikipedia.org/wiki/The_West_Side_Waltz) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-west-side-waltz-4147): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -133,19 +133,129 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-10-14"
+  last_week: "1985-03-10"
+  weeks: 22
+  total_gross: 1973901
+  total_attendance: 87564
+  total_performances: 156
+  average_ticket: 22.54
+  average_capacity_pct: 69.9
+  best_week: "1985-03-10"
+  best_week_gross: 130493
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-10-14"
+      gross: 38596
+      attendance: 2554
+      capacity_pct: 24.0
+      performances: 0
+    - week: "1984-10-21"
+      gross: 56065
+      attendance: 3596
+      capacity_pct: 34.0
+      performances: 0
+    - week: "1984-10-28"
+      gross: 78448
+      attendance: 3503
+      capacity_pct: 63.0
+      performances: 6
+    - week: "1984-11-04"
+      gross: 96264
+      attendance: 4055
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 111707
+      attendance: 4640
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 103661
+      attendance: 4323
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 102505
+      attendance: 4334
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 75746
+      attendance: 3221
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 75802
+      attendance: 3245
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 65034
+      attendance: 2925
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 65935
+      attendance: 2934
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 106815
+      attendance: 4666
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 84622
+      attendance: 3741
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1985-01-13"
+      gross: 80031
+      attendance: 3489
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1985-01-20"
+      gross: 84015
+      attendance: 3604
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1985-01-27"
+      gross: 93943
+      attendance: 4230
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1985-02-03"
+      gross: 84623
+      attendance: 3804
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1985-02-10"
+      gross: 99588
+      attendance: 4334
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1985-02-17"
+      gross: 91420
+      attendance: 3926
+      capacity_pct: 94.0
+      performances: 6
+    - week: "1985-02-24"
+      gross: 127914
+      attendance: 5498
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1985-03-03"
+      gross: 120674
+      attendance: 5480
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1985-03-10"
+      gross: 130493
+      attendance: 5462
+      capacity_pct: 98.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -226,12 +336,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -242,6 +350,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -345,7 +456,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 22 |
+| First report | 1984-10-14 |
+| Last report | 1985-03-10 |
+| Total gross | $1,973,901 |
+| Paid attendance | 87,564 |
+| Reported performances | 156 |
+| Average ticket | $22.54 |
+| Average capacity | 69.9% |
+| Best week | 1985-03-10 · $130,493 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -374,15 +497,15 @@ Whoopi Goldberg presents an evening of comic monologues spoken by various charac
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whoopi-goldberg-4350): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

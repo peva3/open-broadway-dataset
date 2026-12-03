@@ -830,19 +830,39 @@ people:
       character: "Mrs. Lovett"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-06-29"
+  weeks: 4
+  total_gross: 638637
+  total_attendance: 44487
+  total_performances: 32
+  average_ticket: 14.36
+  average_capacity_pct: 73.2
+  best_week: "1980-06-29"
+  best_week_gross: 199433
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 137596
+      attendance: 9298
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 141766
+      attendance: 9902
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 159842
+      attendance: 11214
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 199433
+      attendance: 14073
+      capacity_pct: 93.0
+      performances: 8
 wikipedia:
   title: "Sweeney Todd: The Demon Barber of Fleet Street"
   url: "https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street"
@@ -1266,12 +1286,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1287,6 +1305,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1540,7 +1561,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1980-06-08 |
+| Last report | 1980-06-29 |
+| Total gross | $638,637 |
+| Paid attendance | 44,487 |
+| Reported performances | 32 |
+| Average ticket | $14.36 |
+| Average capacity | 73.2% |
+| Best week | 1980-06-29 · $199,433 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1590,11 +1623,8 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1602,5 +1632,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweeney-todd-3925): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

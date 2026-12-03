@@ -213,6 +213,10 @@ people:
       role: "composer"
       name: "Dimitri Mitropoulos"
       person_id: "23589"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Malaby"
+      person_id: "92945"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -365,6 +369,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Malaby |
 | composer | Dimitri Mitropoulos |
 
 ## Direction and Choreography
@@ -435,3 +440,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/electra-selwyn-theatre-vault-0000010408): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/electra-11482): opening-night credits, orchestra and understudies.

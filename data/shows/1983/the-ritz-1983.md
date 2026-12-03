@@ -279,19 +279,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-05-08"
+  last_week: "1983-05-15"
+  weeks: 2
+  total_gross: 233709
+  total_attendance: 9512
+  total_performances: 16
+  average_ticket: 24.57
+  average_capacity_pct: 54.0
+  best_week: "1983-05-15"
+  best_week_gross: 135758
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-05-08"
+      gross: 97951
+      attendance: 4244
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1983-05-15"
+      gross: 135758
+      attendance: 5268
+      capacity_pct: 62.0
+      performances: 8
 wikipedia:
   title: "The Ritz (play)"
   url: "https://en.wikipedia.org/wiki/The_Ritz_%28play%29"
@@ -310,12 +320,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -332,6 +340,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Ritz
@@ -462,7 +473,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 2 |
+| First report | 1983-05-08 |
+| Last report | 1983-05-15 |
+| Total gross | $233,709 |
+| Paid attendance | 9,512 |
+| Reported performances | 16 |
+| Average ticket | $24.57 |
+| Average capacity | 54.0% |
+| Best week | 1983-05-15 · $135,758 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -480,15 +503,13 @@ The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman
 
 - No preview start recorded; the preview count is also unknown.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ritz (play)](https://en.wikipedia.org/wiki/The_Ritz_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ritz-4223): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

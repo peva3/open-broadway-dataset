@@ -428,19 +428,119 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2019-10-06"
+  last_week: "2020-02-16"
+  weeks: 20
+  total_gross: 20258316
+  total_attendance: 114302
+  total_performances: 106
+  average_ticket: 177.24
+  average_capacity_pct: 99.3
+  best_week: "2020-02-16"
+  best_week_gross: 1431543
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2019-10-06"
+      gross: 395604
+      attendance: 2788
+      capacity_pct: 99.0
+      performances: 0
+    - week: "2019-10-13"
+      gross: 753709
+      attendance: 5331
+      capacity_pct: 94.0
+      performances: 0
+    - week: "2019-10-20"
+      gross: 618120
+      attendance: 5646
+      capacity_pct: 100.0
+      performances: 1
+    - week: "2019-10-27"
+      gross: 910606
+      attendance: 5744
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2019-11-03"
+      gross: 875078
+      attendance: 5728
+      capacity_pct: 99.0
+      performances: 6
+    - week: "2019-11-10"
+      gross: 965418
+      attendance: 5745
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2019-11-17"
+      gross: 951411
+      attendance: 5726
+      capacity_pct: 99.0
+      performances: 6
+    - week: "2019-11-24"
+      gross: 932781
+      attendance: 5703
+      capacity_pct: 99.0
+      performances: 6
+    - week: "2019-12-01"
+      gross: 1013988
+      attendance: 5705
+      capacity_pct: 99.0
+      performances: 6
+    - week: "2019-12-08"
+      gross: 1027468
+      attendance: 5736
+      capacity_pct: 99.0
+      performances: 6
+    - week: "2019-12-15"
+      gross: 1037759
+      attendance: 5756
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2019-12-22"
+      gross: 1001491
+      attendance: 5722
+      capacity_pct: 99.0
+      performances: 6
+    - week: "2019-12-29"
+      gross: 1102231
+      attendance: 5747
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2020-01-05"
+      gross: 1237144
+      attendance: 6709
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2020-01-12"
+      gross: 1106070
+      attendance: 5764
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2020-01-19"
+      gross: 1137504
+      attendance: 5766
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2020-01-26"
+      gross: 1180829
+      attendance: 5766
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2020-02-02"
+      gross: 1163218
+      attendance: 5766
+      capacity_pct: 100.0
+      performances: 6
+    - week: "2020-02-09"
+      gross: 1416344
+      attendance: 6727
+      capacity_pct: 100.0
+      performances: 7
+    - week: "2020-02-16"
+      gross: 1431543
+      attendance: 6727
+      capacity_pct: 100.0
+      performances: 7
 wikipedia:
   title: "American Utopia"
   url: "https://en.wikipedia.org/wiki/American_Utopia"
@@ -489,11 +589,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -509,6 +607,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -665,7 +766,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 2019-10-06 |
+| Last report | 2020-02-16 |
+| Total gross | $20,258,316 |
+| Paid attendance | 114,302 |
+| Reported performances | 106 |
+| Average ticket | $177.24 |
+| Average capacity | 99.3% |
+| Best week | 2020-02-16 · $1,431,543 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -691,11 +804,8 @@ The theatrical concert includes songs from David Byrne's American Utopia along w
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -703,4 +813,5 @@ Flags: `no-box-office`
 - `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/american-utopia-522679): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

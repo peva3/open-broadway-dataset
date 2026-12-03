@@ -665,19 +665,94 @@ people:
       character: "Ensemble"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-02-24"
   last_week: "1985-07-21"
-  weeks: 7
-  total_gross: 768389
-  total_attendance: 33860
-  total_performances: 56
-  average_ticket: 22.69
-  average_capacity_pct: 55.8
-  best_week: "1985-06-16"
-  best_week_gross: 123752
+  weeks: 22
+  total_gross: 2739475
+  total_attendance: 111515
+  total_performances: 120
+  average_ticket: 24.57
+  average_capacity_pct: 59.9
+  best_week: "1985-04-14"
+  best_week_gross: 166448
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-02-24"
+      gross: 71003
+      attendance: 4388
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1985-03-03"
+      gross: 98186
+      attendance: 5597
+      capacity_pct: 65.0
+      performances: 0
+    - week: "1985-03-10"
+      gross: 130451
+      attendance: 6517
+      capacity_pct: 75.0
+      performances: 0
+    - week: "1985-03-17"
+      gross: 145126
+      attendance: 5773
+      capacity_pct: 67.0
+      performances: 0
+    - week: "1985-03-24"
+      gross: 142031
+      attendance: 4861
+      capacity_pct: 56.0
+      performances: 0
+    - week: "1985-03-31"
+      gross: 135567
+      attendance: 4944
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1985-04-07"
+      gross: 116491
+      attendance: 4304
+      capacity_pct: 50.0
+      performances: 0
+    - week: "1985-04-14"
+      gross: 166448
+      attendance: 5708
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1985-04-21"
+      gross: 157898
+      attendance: 5673
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1985-04-28"
+      gross: 146452
+      attendance: 5133
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1985-05-05"
+      gross: 126147
+      attendance: 4346
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1985-05-12"
+      gross: 130593
+      attendance: 4669
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 147464
+      attendance: 4879
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 141247
+      attendance: 5639
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 115982
+      attendance: 5224
+      capacity_pct: 60.0
+      performances: 8
     - week: "1985-06-09"
       gross: 122005
       attendance: 5210
@@ -763,7 +838,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -984,15 +1059,15 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 7 |
-| First report | 1985-06-09 |
+| Reported weeks | 22 |
+| First report | 1985-02-24 |
 | Last report | 1985-07-21 |
-| Total gross | $768,389 |
-| Paid attendance | 33,860 |
-| Reported performances | 56 |
-| Average ticket | $22.69 |
-| Average capacity | 55.8% |
-| Best week | 1985-06-16 · $123,752 |
+| Total gross | $2,739,475 |
+| Paid attendance | 111,515 |
+| Reported performances | 120 |
+| Average ticket | $24.57 |
+| Average capacity | 59.9% |
+| Best week | 1985-04-14 · $166,448 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1029,5 +1104,5 @@ After a brief flash-forward into the 1980s, we see a renewed adult Ellie Greenwi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leader of the Pack (musical)](https://en.wikipedia.org/wiki/Leader_of_the_Pack_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/leader-of-the-pack-4367): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

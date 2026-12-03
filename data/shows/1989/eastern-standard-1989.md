@@ -239,19 +239,29 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1989-01-08"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1988-12-25"
   last_week: "1989-03-26"
-  weeks: 12
-  total_gross: 947475
-  total_attendance: 40590
+  weeks: 14
+  total_gross: 1197966
+  total_attendance: 51347
   total_performances: 92
-  average_ticket: 23.34
-  average_capacity_pct: 52.5
-  best_week: "1989-01-15"
-  best_week_gross: 115197
+  average_ticket: 23.33
+  average_capacity_pct: 56.9
+  best_week: "1989-01-01"
+  best_week_gross: 152835
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1988-12-25"
+      gross: 97656
+      attendance: 4861
+      capacity_pct: 75.0
+      performances: 0
+    - week: "1989-01-01"
+      gross: 152835
+      attendance: 5896
+      capacity_pct: 92.0
+      performances: 0
     - week: "1989-01-08"
       gross: 101006
       attendance: 4271
@@ -423,7 +433,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -564,15 +574,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 12 |
-| First report | 1989-01-08 |
+| Reported weeks | 14 |
+| First report | 1988-12-25 |
 | Last report | 1989-03-26 |
-| Total gross | $947,475 |
-| Paid attendance | 40,590 |
+| Total gross | $1,197,966 |
+| Paid attendance | 51,347 |
 | Reported performances | 92 |
-| Average ticket | $23.34 |
-| Average capacity | 52.5% |
-| Best week | 1989-01-15 · $115,197 |
+| Average ticket | $23.33 |
+| Average capacity | 56.9% |
+| Best week | 1989-01-01 · $152,835 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -611,6 +621,6 @@ In the second act, six months have elapsed, and the sextet are spending the week
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eastern Standard](https://en.wikipedia.org/wiki/Eastern_Standard) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eastern-standard-4527): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

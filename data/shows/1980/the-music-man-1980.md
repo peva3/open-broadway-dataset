@@ -632,19 +632,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-06-22"
+  weeks: 3
+  total_gross: 350346
+  total_attendance: 23515
+  total_performances: 21
+  average_ticket: 14.9
+  average_capacity_pct: 33.0
+  best_week: "1980-06-22"
+  best_week_gross: 136166
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 89246
+      attendance: 6211
+      capacity_pct: 26.0
+      performances: 5
+    - week: "1980-06-15"
+      gross: 124934
+      attendance: 8318
+      capacity_pct: 35.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 136166
+      attendance: 8986
+      capacity_pct: 38.0
+      performances: 8
 wikipedia:
   title: "The Music Man"
   url: "https://en.wikipedia.org/wiki/The_Music_Man"
@@ -678,10 +693,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -697,6 +710,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -921,7 +937,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1980-06-08 |
+| Last report | 1980-06-22 |
+| Total gross | $350,346 |
+| Paid attendance | 23,515 |
+| Reported performances | 21 |
+| Average ticket | $14.90 |
+| Average capacity | 33.0% |
+| Best week | 1980-06-22 · $136,166 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -946,11 +974,8 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -958,4 +983,5 @@ Flags: `no-box-office`
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-music-man-city-center-vault-0000013122): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-music-man-13314): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

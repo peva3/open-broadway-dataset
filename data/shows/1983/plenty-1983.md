@@ -377,19 +377,89 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-01-02"
+  last_week: "1983-04-03"
+  weeks: 14
+  total_gross: 3491666
+  total_attendance: 148137
+  total_performances: 163
+  average_ticket: 23.57
+  average_capacity_pct: 79.9
+  best_week: "1983-03-20"
+  best_week_gross: 541550
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-01-02"
+      gross: 175362
+      attendance: 8227
+      capacity_pct: 97.0
+      performances: 0
+    - week: "1983-01-09"
+      gross: 164753
+      attendance: 7991
+      capacity_pct: 94.0
+      performances: 5
+    - week: "1983-01-16"
+      gross: 175840
+      attendance: 8105
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1983-01-23"
+      gross: 353410
+      attendance: 14990
+      capacity_pct: 88.0
+      performances: 16
+    - week: "1983-01-30"
+      gross: 212292
+      attendance: 9733
+      capacity_pct: 70.0
+      performances: 13
+    - week: "1983-02-06"
+      gross: 222898
+      attendance: 9711
+      capacity_pct: 60.0
+      performances: 16
+    - week: "1983-02-13"
+      gross: 145042
+      attendance: 6049
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-02-20"
+      gross: 203567
+      attendance: 9581
+      capacity_pct: 54.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 232429
+      attendance: 11475
+      capacity_pct: 66.0
+      performances: 16
+    - week: "1983-03-06"
+      gross: 493442
+      attendance: 17063
+      capacity_pct: 86.0
+      performances: 16
+    - week: "1983-03-13"
+      gross: 306131
+      attendance: 12541
+      capacity_pct: 74.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 541550
+      attendance: 18243
+      capacity_pct: 95.0
+      performances: 16
+    - week: "1983-03-27"
+      gross: 221018
+      attendance: 11137
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1983-04-03"
+      gross: 43932
+      attendance: 3291
+      capacity_pct: 73.0
+      performances: 9
 wikipedia:
   title: "Plenty (play)"
   url: "https://en.wikipedia.org/wiki/Plenty_%28play%29"
@@ -483,11 +553,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -504,6 +572,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -667,7 +738,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1983-01-02 |
+| Last report | 1983-04-03 |
+| Total gross | $3,491,666 |
+| Paid attendance | 148,137 |
+| Reported performances | 163 |
+| Average ticket | $23.57 |
+| Average capacity | 79.9% |
+| Best week | 1983-03-20 · $541,550 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -694,17 +777,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plenty (play)](https://en.wikipedia.org/wiki/Plenty_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/plenty-4202): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

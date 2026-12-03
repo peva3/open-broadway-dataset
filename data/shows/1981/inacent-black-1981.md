@@ -365,19 +365,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-04-26"
+  last_week: "1981-05-17"
+  weeks: 4
+  total_gross: 141085
+  total_attendance: 10914
+  total_performances: 14
+  average_ticket: 12.93
+  average_capacity_pct: 40.8
+  best_week: "1981-05-10"
+  best_week_gross: 62144
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-04-26"
+      gross: 20837
+      attendance: 2391
+      capacity_pct: 50.0
+      performances: 0
+    - week: "1981-05-03"
+      gross: 34116
+      attendance: 3638
+      capacity_pct: 48.0
+      performances: 0
+    - week: "1981-05-10"
+      gross: 62144
+      attendance: 3476
+      capacity_pct: 46.0
+      performances: 6
+    - week: "1981-05-17"
+      gross: 23988
+      attendance: 1409
+      capacity_pct: 19.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -397,11 +417,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -414,6 +432,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Inacent Black
@@ -563,7 +584,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1981-04-26 |
+| Last report | 1981-05-17 |
+| Total gross | $141,085 |
+| Paid attendance | 10,914 |
+| Reported performances | 14 |
+| Average ticket | $12.93 |
+| Average capacity | 40.8% |
+| Best week | 1981-05-10 · $62,144 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -580,15 +613,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inacent-black-4116): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

@@ -223,6 +223,10 @@ people:
       role: "Staging"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "costume designer"
       name: "Emeline Roche"
@@ -235,6 +239,14 @@ people:
       role: "Scenic Design"
       name: "Peter Wolf"
       person_id: "89484"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emeline Roche"
+      person_id: "30546"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -390,6 +402,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | Staging | Morton DaCosta |
 | director (staging) | Morton Da Costa |
 
@@ -397,7 +410,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Emeline Roche |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | costume designer | Emeline Roche |
 | scenic designer | Peter Wolf |
 
@@ -465,3 +480,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Stoops to Conquer](https://en.wikipedia.org/wiki/She_Stoops_to_Conquer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/she-stoops-to-conquer-476313): opening-night credits, orchestra and understudies.

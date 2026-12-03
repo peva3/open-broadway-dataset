@@ -557,24 +557,84 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1987-12-13"
-  last_week: "1987-12-13"
-  weeks: 1
-  total_gross: 130474
-  total_attendance: 5051
-  total_performances: 8
-  average_ticket: 25.83
-  average_capacity_pct: 59.0
-  best_week: "1987-12-13"
-  best_week_gross: 130474
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1987-10-18"
+  last_week: "1988-01-10"
+  weeks: 13
+  total_gross: 2402762
+  total_attendance: 92839
+  total_performances: 117
+  average_ticket: 25.88
+  average_capacity_pct: 65.8
+  best_week: "1988-01-03"
+  best_week_gross: 292826
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1987-10-18"
+      gross: 76298
+      attendance: 4256
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1987-10-25"
+      gross: 110073
+      attendance: 5413
+      capacity_pct: 63.0
+      performances: 0
+    - week: "1987-11-01"
+      gross: 119377
+      attendance: 4631
+      capacity_pct: 54.0
+      performances: 5
+    - week: "1987-11-08"
+      gross: 150935
+      attendance: 5409
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1987-11-15"
+      gross: 188571
+      attendance: 6872
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1987-11-22"
+      gross: 194169
+      attendance: 7152
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1987-11-29"
+      gross: 210644
+      attendance: 7724
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1987-12-06"
+      gross: 148039
+      attendance: 5709
+      capacity_pct: 67.0
+      performances: 8
     - week: "1987-12-13"
       gross: 130474
       attendance: 5051
       capacity_pct: 59.01
       performances: 8
+    - week: "1987-12-20"
+      gross: 229518
+      attendance: 8860
+      capacity_pct: 52.0
+      performances: 16
+    - week: "1987-12-27"
+      gross: 270912
+      attendance: 10050
+      capacity_pct: 59.0
+      performances: 16
+    - week: "1988-01-03"
+      gross: 292826
+      attendance: 10772
+      capacity_pct: 63.0
+      performances: 16
+    - week: "1988-01-10"
+      gross: 280926
+      attendance: 10940
+      capacity_pct: 64.0
+      performances: 16
 wikipedia:
   title: null
   url: null
@@ -609,7 +669,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -797,15 +857,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1 |
-| First report | 1987-12-13 |
-| Last report | 1987-12-13 |
-| Total gross | $130,474 |
-| Paid attendance | 5,051 |
-| Reported performances | 8 |
-| Average ticket | $25.83 |
-| Average capacity | 59.0% |
-| Best week | 1987-12-13 · $130,474 |
+| Reported weeks | 13 |
+| First report | 1987-10-18 |
+| Last report | 1988-01-10 |
+| Total gross | $2,402,762 |
+| Paid attendance | 92,839 |
+| Reported performances | 117 |
+| Average ticket | $25.88 |
+| Average capacity | 65.8% |
+| Best week | 1988-01-03 · $292,826 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -836,4 +896,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dont-get-god-started-4485): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

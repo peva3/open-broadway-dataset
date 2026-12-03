@@ -81,7 +81,7 @@ people:
       note: null
     - character: "Chorus"
       performer: "Boston Opera Company Ensemble"
-      person_id: "pbp-bostonoperacompanyensemble"
+      person_id: "ibdbp-bostonoperacompanyensemble"
       billing: null
       start: null
       end: null

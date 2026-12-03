@@ -83,19 +83,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-03-13"
+  last_week: "1983-04-24"
+  weeks: 7
+  total_gross: 1438555
+  total_attendance: 67431
+  total_performances: 84
+  average_ticket: 21.33
+  average_capacity_pct: 63.7
+  best_week: "1983-03-20"
+  best_week_gross: 359927
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-03-13"
+      gross: 84997
+      attendance: 4051
+      capacity_pct: 55.0
+      performances: 7
+    - week: "1983-03-20"
+      gross: 359927
+      attendance: 14267
+      capacity_pct: 64.0
+      performances: 16
+    - week: "1983-03-27"
+      gross: 180994
+      attendance: 9910
+      capacity_pct: 59.0
+      performances: 16
+    - week: "1983-04-03"
+      gross: 171849
+      attendance: 9211
+      capacity_pct: 58.0
+      performances: 13
+    - week: "1983-04-10"
+      gross: 211105
+      attendance: 13004
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1983-04-17"
+      gross: 133234
+      attendance: 7652
+      capacity_pct: 52.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 296449
+      attendance: 9336
+      capacity_pct: 96.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -116,13 +151,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -135,6 +168,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Marcel Marceau on Broadway
@@ -221,7 +257,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1983-03-13 |
+| Last report | 1983-04-24 |
+| Total gross | $1,438,555 |
+| Paid attendance | 67,431 |
+| Reported performances | 84 |
+| Average ticket | $21.33 |
+| Average capacity | 63.7% |
+| Best week | 1983-03-20 · $359,927 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -240,15 +288,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marcel-marceau-on-broadway-4210): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

@@ -1532,19 +1532,254 @@ people:
       character: "Swing; Dewhurst; Lord Farleigh; Percy Blakeney"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1998-09-06"
-  last_week: "1999-05-30"
-  weeks: 39
-  total_gross: 16717739
-  total_attendance: 388517
-  total_performances: 303
-  average_ticket: 43.03
-  average_capacity_pct: 74.9
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1997-10-12"
+  last_week: "2000-01-02"
+  weeks: 103
+  total_gross: 40692704
+  total_attendance: 924543
+  total_performances: 772
+  average_ticket: 44.01
+  average_capacity_pct: 68.5
   best_week: "1999-01-03"
   best_week_gross: 696919
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1997-10-12"
+      gross: 441481
+      attendance: 11648
+      capacity_pct: 85.0
+      performances: 0
+    - week: "1997-10-19"
+      gross: 453518
+      attendance: 12202
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1997-10-26"
+      gross: 505590
+      attendance: 13077
+      capacity_pct: 96.0
+      performances: 0
+    - week: "1997-11-02"
+      gross: 437766
+      attendance: 11109
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1997-11-09"
+      gross: 408735
+      attendance: 12784
+      capacity_pct: 93.0
+      performances: 1
+    - week: "1997-11-16"
+      gross: 572302
+      attendance: 12692
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1997-11-23"
+      gross: 572081
+      attendance: 12419
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1997-11-30"
+      gross: 638732
+      attendance: 10968
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1997-12-07"
+      gross: 553656
+      attendance: 10621
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1997-12-14"
+      gross: 484174
+      attendance: 9206
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1997-12-21"
+      gross: 376762
+      attendance: 7191
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1997-12-28"
+      gross: 571973
+      attendance: 9511
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1998-01-04"
+      gross: 541871
+      attendance: 9848
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1998-01-11"
+      gross: 350708
+      attendance: 7806
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1998-01-18"
+      gross: 398229
+      attendance: 8627
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1998-01-25"
+      gross: 352080
+      attendance: 7957
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1998-02-01"
+      gross: 320602
+      attendance: 7534
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1998-02-08"
+      gross: 355710
+      attendance: 8508
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1998-02-15"
+      gross: 468241
+      attendance: 10241
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1998-02-22"
+      gross: 386816
+      attendance: 9020
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1998-03-01"
+      gross: 378701
+      attendance: 8399
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1998-03-08"
+      gross: 433962
+      attendance: 9613
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1998-03-15"
+      gross: 440600
+      attendance: 10098
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1998-03-22"
+      gross: 435200
+      attendance: 9657
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1998-03-29"
+      gross: 395236
+      attendance: 9067
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1998-04-05"
+      gross: 281567
+      attendance: 6716
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1998-04-12"
+      gross: 385798
+      attendance: 8680
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1998-04-19"
+      gross: 502840
+      attendance: 11431
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1998-04-26"
+      gross: 400132
+      attendance: 9364
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1998-05-03"
+      gross: 358147
+      attendance: 8134
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1998-05-10"
+      gross: 330180
+      attendance: 7426
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1998-05-17"
+      gross: 374756
+      attendance: 8071
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1998-05-24"
+      gross: 378837
+      attendance: 9006
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1998-05-31"
+      gross: 255605
+      attendance: 6711
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1998-06-07"
+      gross: 366416
+      attendance: 8227
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1998-06-14"
+      gross: 367176
+      attendance: 8476
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1998-06-21"
+      gross: 361477
+      attendance: 8642
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1998-06-28"
+      gross: 405043
+      attendance: 9668
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1998-07-05"
+      gross: 288252
+      attendance: 7707
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1998-07-12"
+      gross: 341135
+      attendance: 8388
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1998-07-19"
+      gross: 325303
+      attendance: 7950
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1998-07-26"
+      gross: 293438
+      attendance: 7064
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1998-08-02"
+      gross: 299274
+      attendance: 7214
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1998-08-09"
+      gross: 361976
+      attendance: 8661
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1998-08-16"
+      gross: 341857
+      attendance: 8323
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1998-08-23"
+      gross: 323766
+      attendance: 7946
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1998-08-30"
+      gross: 304742
+      attendance: 7408
+      capacity_pct: 54.0
+      performances: 8
     - week: "1998-09-06"
       gross: 339991
       attendance: 7911
@@ -1739,6 +1974,91 @@ box_office:
       gross: 505254
       attendance: 10766
       capacity_pct: 78.7
+      performances: 8
+    - week: "1999-09-12"
+      gross: 126597
+      attendance: 2284
+      capacity_pct: 42.0
+      performances: 4
+    - week: "1999-09-19"
+      gross: 242725
+      attendance: 4894
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1999-09-26"
+      gross: 269815
+      attendance: 5730
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1999-10-03"
+      gross: 294524
+      attendance: 6549
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1999-10-10"
+      gross: 345811
+      attendance: 7801
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1999-10-17"
+      gross: 336854
+      attendance: 8020
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1999-10-24"
+      gross: 335552
+      attendance: 7648
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1999-10-31"
+      gross: 256713
+      attendance: 5864
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1999-11-07"
+      gross: 305556
+      attendance: 6421
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1999-11-14"
+      gross: 375751
+      attendance: 8042
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1999-11-21"
+      gross: 288158
+      attendance: 5703
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1999-11-28"
+      gross: 377619
+      attendance: 6960
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1999-12-05"
+      gross: 329452
+      attendance: 6313
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1999-12-12"
+      gross: 345226
+      attendance: 7085
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1999-12-19"
+      gross: 270600
+      attendance: 5327
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1999-12-26"
+      gross: 195192
+      attendance: 3673
+      capacity_pct: 34.0
+      performances: 8
+    - week: "2000-01-02"
+      gross: 356377
+      attendance: 6696
+      capacity_pct: 61.0
       performances: 8
 wikipedia:
   title: "The Scarlet Pimpernel (musical)"
@@ -1941,7 +2261,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -2296,14 +2616,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 39 |
-| First report | 1998-09-06 |
-| Last report | 1999-05-30 |
-| Total gross | $16,717,739 |
-| Paid attendance | 388,517 |
-| Reported performances | 303 |
-| Average ticket | $43.03 |
-| Average capacity | 74.9% |
+| Reported weeks | 103 |
+| First report | 1997-10-12 |
+| Last report | 2000-01-02 |
+| Total gross | $40,692,704 |
+| Paid attendance | 924,543 |
+| Reported performances | 772 |
+| Average ticket | $44.01 |
+| Average capacity | 68.5% |
 | Best week | 1999-01-03 · $696,919 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -2357,6 +2677,6 @@ Chauvelin arrives to meet with the Prince but is brushed aside so that the Leagu
 - `wikipedia` — [The Scarlet Pimpernel (musical)](https://en.wikipedia.org/wiki/The_Scarlet_Pimpernel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-scarlet-pimpernel-12566): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

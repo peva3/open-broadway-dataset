@@ -402,19 +402,169 @@ people:
       character: "Signalman Third Class Junius Urban"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-04-17"
+  last_week: "1983-11-06"
+  weeks: 30
+  total_gross: 1826267
+  total_attendance: 107718
+  total_performances: 253
+  average_ticket: 16.95
+  average_capacity_pct: 53.2
+  best_week: "1983-05-29"
+  best_week_gross: 295942
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-04-17"
+      gross: 8258
+      attendance: 590
+      capacity_pct: 25.0
+      performances: 0
+    - week: "1983-04-24"
+      gross: 27349
+      attendance: 2092
+      capacity_pct: 43.0
+      performances: 0
+    - week: "1983-05-01"
+      gross: 99594
+      attendance: 5652
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1983-05-08"
+      gross: 143354
+      attendance: 6238
+      capacity_pct: 41.0
+      performances: 13
+    - week: "1983-05-15"
+      gross: 269438
+      attendance: 11029
+      capacity_pct: 58.0
+      performances: 16
+    - week: "1983-05-22"
+      gross: 135431
+      attendance: 6823
+      capacity_pct: 50.0
+      performances: 16
+    - week: "1983-05-29"
+      gross: 295942
+      attendance: 14514
+      capacity_pct: 72.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 44447
+      attendance: 2522
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 59764
+      attendance: 3505
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 27194
+      attendance: 1908
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 31831
+      attendance: 2088
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 34212
+      attendance: 2364
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-07-10"
+      gross: 36640
+      attendance: 2580
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1983-07-17"
+      gross: 28573
+      attendance: 2341
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-07-24"
+      gross: 34596
+      attendance: 2943
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1983-07-31"
+      gross: 37907
+      attendance: 2682
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1983-08-07"
+      gross: 33763
+      attendance: 2546
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1983-08-14"
+      gross: 33291
+      attendance: 2377
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1983-08-21"
+      gross: 29957
+      attendance: 2093
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1983-08-28"
+      gross: 29088
+      attendance: 1987
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1983-09-04"
+      gross: 36116
+      attendance: 2565
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1983-09-11"
+      gross: 21962
+      attendance: 1507
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1983-09-18"
+      gross: 26361
+      attendance: 2097
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1983-09-25"
+      gross: 36716
+      attendance: 2947
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1983-10-02"
+      gross: 36714
+      attendance: 3173
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1983-10-09"
+      gross: 43135
+      attendance: 3211
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1983-10-16"
+      gross: 44660
+      attendance: 3264
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1983-10-23"
+      gross: 46673
+      attendance: 3403
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-10-30"
+      gross: 52940
+      attendance: 3830
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1983-11-06"
+      gross: 40361
+      attendance: 2847
+      capacity_pct: 59.0
+      performances: 8
 wikipedia:
   title: "The Caine Mutiny Court-Martial (play)"
   url: "https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29"
@@ -523,11 +673,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -543,6 +691,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -706,7 +857,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 1983-04-17 |
+| Last report | 1983-11-06 |
+| Total gross | $1,826,267 |
+| Paid attendance | 107,718 |
+| Reported performances | 253 |
+| Average ticket | $16.95 |
+| Average capacity | 53.2% |
+| Best week | 1983-05-29 · $295,942 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -734,16 +897,14 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-caine-mutiny-court-martial-4224): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

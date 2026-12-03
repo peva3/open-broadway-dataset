@@ -377,19 +377,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-01-29"
+  last_week: "1984-02-12"
+  weeks: 3
+  total_gross: 104861
+  total_attendance: 9822
+  total_performances: 17
+  average_ticket: 10.68
+  average_capacity_pct: 40.7
+  best_week: "1984-01-29"
+  best_week_gross: 41202
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-01-29"
+      gross: 41202
+      attendance: 3631
+      capacity_pct: 45.0
+      performances: 1
+    - week: "1984-02-05"
+      gross: 36802
+      attendance: 3782
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 26857
+      attendance: 2409
+      capacity_pct: 30.0
+      performances: 8
 wikipedia:
   title: "Open Admissions"
   url: "https://en.wikipedia.org/wiki/Open_Admissions"
@@ -468,11 +483,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -489,6 +502,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -648,7 +664,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1984-01-29 |
+| Last report | 1984-02-12 |
+| Total gross | $104,861 |
+| Paid attendance | 9,822 |
+| Reported performances | 17 |
+| Average ticket | $10.68 |
+| Average capacity | 40.7% |
+| Best week | 1984-01-29 · $41,202 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -674,17 +702,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Open Admissions](https://en.wikipedia.org/wiki/Open_Admissions) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/open-admissions-4332): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

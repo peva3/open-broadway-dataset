@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sir Charles Marlow"
+      performer: "Lawrence D'Orsay"
+      person_id: "65277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -174,6 +181,10 @@ people:
       person_id: "111481"
     - department: "direction"
       role: "Staging"
+      name: "William Seymour"
+      person_id: "111481"
+    - department: "direction"
+      role: "Director"
       name: "William Seymour"
       person_id: "111481"
   producers:
@@ -289,6 +300,7 @@ No pre-Broadway engagement recorded.
 | Mat Muggins | John D Saymour |
 | Mrs. Hardcastle | Leslie Carter |
 | Mrs. Hardcastle | Mrs. Leslie Carter |
+| Sir Charles Marlow | Lawrence D'Orsay |
 | Sir Charles Marlow | Lawrence D'Rosay |
 | Squire Hardcastle | Lyn Harding |
 | Stingo | Thomas Coffin Cooke |
@@ -318,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Seymour |
 | Staging | William Seymour |
 | director (staging) | William Seymour |
 
@@ -385,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Stoops to Conquer](https://en.wikipedia.org/wiki/She_Stoops_to_Conquer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/she-stoops-to-conquer-10392): opening-night credits, orchestra and understudies.

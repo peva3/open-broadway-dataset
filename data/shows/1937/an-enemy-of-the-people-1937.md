@@ -379,12 +379,20 @@ people:
       role: "Staging"
       name: "Walter Hampden"
       person_id: "109095"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hampden"
+      person_id: "109095"
     - department: "design"
       role: "scenic designer"
       name: "Claude Bragdon"
       person_id: "18754"
     - department: "design"
       role: "Scenic Design"
+      name: "Claude Bragdon"
+      person_id: "18754"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Claude Bragdon"
       person_id: "18754"
   producers:
@@ -555,6 +563,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hampden |
 | Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
@@ -563,6 +572,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Claude Bragdon |
+| Scenic Designer | Claude Bragdon |
 | scenic designer | Claude Bragdon |
 
 ## Producing and Management
@@ -619,3 +629,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-hudson-theatre-vault-0000005883): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-enemy-of-the-people-12199): opening-night credits, orchestra and understudies.

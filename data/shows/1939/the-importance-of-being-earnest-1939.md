@@ -124,12 +124,20 @@ people:
       role: "Staging"
       name: "Estelle Winwood"
       person_id: "31823"
+    - department: "direction"
+      role: "Director"
+      name: "Estelle Winwood"
+      person_id: "31823"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
     - department: "design"
       role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
@@ -145,6 +153,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "stage manager"
       name: "Phyllis Perlman"
@@ -290,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Estelle Winwood |
 | Staging | Estelle Winwood |
 | director (staging) | Estelle Winwood |
 | orchestra director | Maurice Nitke |
@@ -299,13 +311,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers |
+| Producer | Richard Aldrich, Richard Meyers, Richard Myers |
 | producer | Richard Meyers |
 | producer (in association with) | Albert Tarbell |
 
@@ -363,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-importance-of-being-earnest-vanderbilt-theatre-vault-0000011102): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-importance-of-being-earnest-12416): opening-night credits, orchestra and understudies.

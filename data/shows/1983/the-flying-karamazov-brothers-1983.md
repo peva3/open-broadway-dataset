@@ -273,19 +273,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-05-01"
+  last_week: "1983-06-12"
+  weeks: 7
+  total_gross: 700046
+  total_attendance: 27470
+  total_performances: 63
+  average_ticket: 25.48
+  average_capacity_pct: 29.7
+  best_week: "1983-05-22"
+  best_week_gross: 472137
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-05-01"
+      gross: 6498
+      attendance: 441
+      capacity_pct: 15.0
+      performances: 0
+    - week: "1983-05-08"
+      gross: 18653
+      attendance: 1871
+      capacity_pct: 25.0
+      performances: 0
+    - week: "1983-05-15"
+      gross: 75746
+      attendance: 4407
+      capacity_pct: 27.0
+      performances: 15
+    - week: "1983-05-22"
+      gross: 472137
+      attendance: 13457
+      capacity_pct: 69.0
+      performances: 16
+    - week: "1983-05-29"
+      gross: 81474
+      attendance: 4688
+      capacity_pct: 38.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 23452
+      attendance: 1390
+      capacity_pct: 18.0
+      performances: 8
+    - week: "1983-06-12"
+      gross: 22086
+      attendance: 1216
+      capacity_pct: 16.0
+      performances: 8
 wikipedia:
   title: "The Flying Karamazov Brothers"
   url: "https://en.wikipedia.org/wiki/The_Flying_Karamazov_Brothers"
@@ -306,10 +341,8 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -327,6 +360,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Flying Karamazov Brothers
@@ -464,7 +500,19 @@ No direction and choreography credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1983-05-01 |
+| Last report | 1983-06-12 |
+| Total gross | $700,046 |
+| Paid attendance | 27,470 |
+| Reported performances | 63 |
+| Average ticket | $25.48 |
+| Average capacity | 29.7% |
+| Best week | 1983-05-22 · $472,137 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -481,16 +529,16 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Flying Karamazov Brothers](https://en.wikipedia.org/wiki/The_Flying_Karamazov_Brothers) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flying-karamazov-brothers-4226): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

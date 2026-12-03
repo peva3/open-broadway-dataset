@@ -355,15 +355,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1985-10-13"
   last_week: "1986-03-30"
-  weeks: 23
-  total_gross: 6237247
-  total_attendance: 183607
-  total_performances: 183
-  average_ticket: 33.97
-  average_capacity_pct: 62.2
+  weeks: 25
+  total_gross: 6632181
+  total_attendance: 195416
+  total_performances: 199
+  average_ticket: 33.94
+  average_capacity_pct: 60.9
   best_week: "1985-11-10"
   best_week_gross: 380667
   coverage_end: "2026-11-22"
@@ -452,6 +452,16 @@ box_office:
       gross: 206855
       attendance: 6506
       capacity_pct: 50.73
+      performances: 8
+    - week: "1986-02-09"
+      gross: 170830
+      attendance: 5609
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1986-02-16"
+      gross: 224104
+      attendance: 6200
+      capacity_pct: 48.0
       performances: 8
     - week: "1986-02-23"
       gross: 156040
@@ -595,7 +605,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -751,14 +761,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 23 |
+| Reported weeks | 25 |
 | First report | 1985-10-13 |
 | Last report | 1986-03-30 |
-| Total gross | $6,237,247 |
-| Paid attendance | 183,607 |
-| Reported performances | 183 |
-| Average ticket | $33.97 |
-| Average capacity | 62.2% |
+| Total gross | $6,632,181 |
+| Paid attendance | 195,416 |
+| Reported performances | 199 |
+| Average ticket | $33.94 |
+| Average capacity | 60.9% |
 | Best week | 1985-11-10 · $380,667 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -802,6 +812,6 @@ Flags: `no-understudies`
 - `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/tango-argentino-mark-hellinger-theatre-vault-0000005777): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tango-argentino-4380): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

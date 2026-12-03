@@ -361,19 +361,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-09-07"
+  last_week: "1980-09-28"
+  weeks: 4
+  total_gross: 111829
+  total_attendance: 9255
+  total_performances: 17
+  average_ticket: 12.08
+  average_capacity_pct: 27.0
+  best_week: "1980-09-14"
+  best_week_gross: 45521
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-09-07"
+      gross: 22809
+      attendance: 1200
+      capacity_pct: 21.0
+      performances: 0
+    - week: "1980-09-14"
+      gross: 45521
+      attendance: 4176
+      capacity_pct: 45.0
+      performances: 1
+    - week: "1980-09-21"
+      gross: 26437
+      attendance: 2879
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 17062
+      attendance: 1000
+      capacity_pct: 11.0
+      performances: 8
 wikipedia:
   title: "Charlie and Algernon"
   url: "https://en.wikipedia.org/wiki/Charlie_and_Algernon"
@@ -407,12 +427,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -428,6 +446,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -587,7 +608,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1980-09-07 |
+| Last report | 1980-09-28 |
+| Total gross | $111,829 |
+| Paid attendance | 9,255 |
+| Reported performances | 17 |
+| Average ticket | $12.08 |
+| Average capacity | 27.0% |
+| Best week | 1980-09-14 · $45,521 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -613,11 +646,8 @@ A medical experiment attempts to turn a brain-damaged man into a genius in this 
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -625,4 +655,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Charlie and Algernon](https://en.wikipedia.org/wiki/Charlie_and_Algernon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/charlie-and-algernon-helen-hayes-theatre-vault-0000004466): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charlie-and-algernon-3965): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -552,19 +552,24 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1985-04-14"
+  last_week: "1985-04-14"
+  weeks: 1
+  total_gross: 71190
+  total_attendance: 4320
+  total_performances: 1
+  average_ticket: 16.48
+  average_capacity_pct: 42.0
+  best_week: "1985-04-14"
+  best_week_gross: 71190
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1985-04-14"
+      gross: 71190
+      attendance: 4320
+      capacity_pct: 42.0
+      performances: 1
 wikipedia:
   title: "Take Me Along"
   url: "https://en.wikipedia.org/wiki/Take_Me_Along"
@@ -598,11 +603,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -618,6 +621,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -809,7 +815,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 1 |
+| First report | 1985-04-14 |
+| Last report | 1985-04-14 |
+| Total gross | $71,190 |
+| Paid attendance | 4,320 |
+| Reported performances | 1 |
+| Average ticket | $16.48 |
+| Average capacity | 42.0% |
+| Best week | 1985-04-14 · $71,190 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -832,11 +850,8 @@ In a small Connecticut town on July 4, 1906, Nat and Essie Miller head a middle 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -844,4 +859,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/take-me-along-martin-beck-theatre-vault-0000008220): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/take-me-along-4368): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -731,19 +731,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-12-12"
+  last_week: "1983-01-09"
+  weeks: 5
+  total_gross: 374359
+  total_attendance: 22816
+  total_performances: 21
+  average_ticket: 16.41
+  average_capacity_pct: 48.4
+  best_week: "1983-01-02"
+  best_week_gross: 117574
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-12-12"
+      gross: 52131
+      attendance: 4881
+      capacity_pct: 57.0
+      performances: 0
+    - week: "1982-12-19"
+      gross: 72299
+      attendance: 5240
+      capacity_pct: 54.0
+      performances: 0
+    - week: "1982-12-26"
+      gross: 81053
+      attendance: 4383
+      capacity_pct: 45.0
+      performances: 5
+    - week: "1983-01-02"
+      gross: 117574
+      attendance: 5614
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1983-01-09"
+      gross: 51302
+      attendance: 2698
+      capacity_pct: 28.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -808,11 +833,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -824,6 +847,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1047,7 +1073,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1982-12-12 |
+| Last report | 1983-01-09 |
+| Total gross | $374,359 |
+| Paid attendance | 22,816 |
+| Reported performances | 21 |
+| Average ticket | $16.41 |
+| Average capacity | 48.4% |
+| Best week | 1983-01-02 · $117,574 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1072,16 +1110,16 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/alice-in-wonderland-4200): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

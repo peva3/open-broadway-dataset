@@ -229,38 +229,168 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-03-21"
-  last_week: "1993-07-18"
-  weeks: 4
-  total_gross: 716173
-  total_attendance: 28581
-  total_performances: 31
-  average_ticket: 25.06
-  average_capacity_pct: 68.8
-  best_week: "1993-03-21"
-  best_week_gross: 217491
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1993-02-14"
+  last_week: "1993-09-05"
+  weeks: 30
+  total_gross: 5666265
+  total_attendance: 202319
+  total_performances: 215
+  average_ticket: 28.01
+  average_capacity_pct: 66.0
+  best_week: "1993-09-05"
+  best_week_gross: 337287
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1993-02-14"
+      gross: 60905
+      attendance: 3096
+      capacity_pct: 58.0
+      performances: 0
+    - week: "1993-02-21"
+      gross: 71620
+      attendance: 3651
+      capacity_pct: 46.0
+      performances: 0
+    - week: "1993-02-28"
+      gross: 128817
+      attendance: 6128
+      capacity_pct: 57.0
+      performances: 5
+    - week: "1993-03-07"
+      gross: 163476
+      attendance: 7384
+      capacity_pct: 79.0
+      performances: 7
+    - week: "1993-03-14"
+      gross: 180516
+      attendance: 6846
+      capacity_pct: 73.0
+      performances: 7
     - week: "1993-03-21"
       gross: 217491
       attendance: 8022
       capacity_pct: 75.0
+      performances: 8
+    - week: "1993-03-28"
+      gross: 238019
+      attendance: 8028
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1993-04-04"
+      gross: 192318
+      attendance: 5524
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1993-04-11"
+      gross: 246824
+      attendance: 6872
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1993-04-18"
+      gross: 225152
+      attendance: 6319
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1993-04-25"
+      gross: 204169
+      attendance: 5640
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1993-05-02"
+      gross: 187075
+      attendance: 5279
+      capacity_pct: 56.0
+      performances: 7
+    - week: "1993-05-09"
+      gross: 177217
+      attendance: 5242
+      capacity_pct: 56.0
+      performances: 7
+    - week: "1993-05-16"
+      gross: 196542
+      attendance: 6022
+      capacity_pct: 64.0
+      performances: 7
+    - week: "1993-05-23"
+      gross: 214757
+      attendance: 6888
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1993-05-30"
+      gross: 189123
+      attendance: 6497
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1993-06-06"
+      gross: 163802
+      attendance: 5798
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1993-06-13"
+      gross: 186466
+      attendance: 6196
+      capacity_pct: 58.0
       performances: 8
     - week: "1993-06-20"
       gross: 188269
       attendance: 6884
       capacity_pct: 64.36
       performances: 8
+    - week: "1993-06-27"
+      gross: 196666
+      attendance: 7624
+      capacity_pct: 71.0
+      performances: 8
     - week: "1993-07-04"
       gross: 146927
       attendance: 6086
       capacity_pct: 65.03
       performances: 7
+    - week: "1993-07-11"
+      gross: 145604
+      attendance: 6849
+      capacity_pct: 64.0
+      performances: 8
     - week: "1993-07-18"
       gross: 163486
       attendance: 7589
       capacity_pct: 70.95
+      performances: 8
+    - week: "1993-07-25"
+      gross: 152457
+      attendance: 6412
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1993-08-01"
+      gross: 168999
+      attendance: 7337
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1993-08-08"
+      gross: 203813
+      attendance: 8295
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1993-08-15"
+      gross: 208920
+      attendance: 8225
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1993-08-22"
+      gross: 245736
+      attendance: 8557
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1993-08-29"
+      gross: 263812
+      attendance: 8905
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1993-09-05"
+      gross: 337287
+      attendance: 10124
+      capacity_pct: 95.0
       performances: 8
 wikipedia:
   title: "Fool Moon"
@@ -344,7 +474,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -489,15 +619,15 @@ No direction and choreography credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 4 |
-| First report | 1993-03-21 |
-| Last report | 1993-07-18 |
-| Total gross | $716,173 |
-| Paid attendance | 28,581 |
-| Reported performances | 31 |
-| Average ticket | $25.06 |
-| Average capacity | 68.8% |
-| Best week | 1993-03-21 · $217,491 |
+| Reported weeks | 30 |
+| First report | 1993-02-14 |
+| Last report | 1993-09-05 |
+| Total gross | $5,666,265 |
+| Paid attendance | 202,319 |
+| Reported performances | 215 |
+| Average ticket | $28.01 |
+| Average capacity | 66.0% |
+| Best week | 1993-09-05 · $337,287 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -538,5 +668,5 @@ Flags: `no-understudies`
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fool-moon-4705): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

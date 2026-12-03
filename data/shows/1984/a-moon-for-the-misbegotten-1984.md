@@ -249,19 +249,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-04-15"
+  last_week: "1984-06-10"
+  weeks: 9
+  total_gross: 433461
+  total_attendance: 25043
+  total_performances: 40
+  average_ticket: 17.31
+  average_capacity_pct: 39.0
+  best_week: "1984-06-10"
+  best_week_gross: 62406
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-04-15"
+      gross: 39082
+      attendance: 2929
+      capacity_pct: 44.0
+      performances: 0
+    - week: "1984-04-22"
+      gross: 38457
+      attendance: 2448
+      capacity_pct: 37.0
+      performances: 0
+    - week: "1984-04-29"
+      gross: 26775
+      attendance: 1204
+      capacity_pct: 18.0
+      performances: 0
+    - week: "1984-05-06"
+      gross: 46544
+      attendance: 2430
+      capacity_pct: 38.0
+      performances: 5
+    - week: "1984-05-13"
+      gross: 53710
+      attendance: 2833
+      capacity_pct: 38.0
+      performances: 7
+    - week: "1984-05-20"
+      gross: 61617
+      attendance: 3219
+      capacity_pct: 43.0
+      performances: 7
+    - week: "1984-05-27"
+      gross: 61392
+      attendance: 3582
+      capacity_pct: 48.0
+      performances: 7
+    - week: "1984-06-03"
+      gross: 43478
+      attendance: 2470
+      capacity_pct: 33.0
+      performances: 7
+    - week: "1984-06-10"
+      gross: 62406
+      attendance: 3928
+      capacity_pct: 52.0
+      performances: 7
 wikipedia:
   title: "A Moon for the Misbegotten"
   url: "https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten"
@@ -355,11 +400,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -375,6 +418,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -514,7 +560,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 9 |
+| First report | 1984-04-15 |
+| Last report | 1984-06-10 |
+| Total gross | $433,461 |
+| Paid attendance | 25,043 |
+| Reported performances | 40 |
+| Average ticket | $17.31 |
+| Average capacity | 39.0% |
+| Best week | 1984-06-10 · $62,406 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -544,11 +602,8 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -556,5 +611,6 @@ Flags: `no-box-office`
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-moon-for-the-misbegotten-cort-theatre-vault-0000003492): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-moon-for-the-misbegotten-4466): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

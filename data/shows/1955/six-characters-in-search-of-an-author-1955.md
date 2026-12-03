@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Second Woman"
+      performer: "Shirley Grossman"
+      person_id: "ibdbp-shirleygrossman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +218,14 @@ people:
       role: "New Adaptation"
       name: "Michael Wager"
       person_id: "79270"
+    - department: "writing"
+      role: "New adaptation by"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - department: "writing"
+      role: "New adaptation by"
+      name: "Michael Wager"
+      person_id: "79270"
     - department: "direction"
       role: "director (staging)"
       name: "Tyrone Guthrie"
@@ -223,6 +238,10 @@ people:
       role: "Assistant Staging"
       name: "Robert Wunsch"
       person_id: "pbp-robertwunsch"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -247,6 +266,22 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,6 +312,12 @@ people:
       name: "Ben Kornzweig"
       person_id: "9235"
     - role: "Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "General Press Representative"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "General Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
   orchestra: []
@@ -410,6 +451,7 @@ No pre-Broadway engagement recorded.
 | The Second Man | William Cottrell |
 | The Second Woman | Grayson Hall |
 | The Second Woman | Shirley Grayson |
+| The Second Woman | Shirley Grossman |
 | The Son | Michael Wager |
 | The Stage Manager | Frederic Warriner |
 | The Stagehand | Russell Morrison |
@@ -439,6 +481,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Staging | Robert Wunsch |
+| Director | Tyrone Guthrie |
 | Staging | Tyrone Guthrie |
 | director (staging) | Tyrone Guthrie |
 
@@ -446,9 +489,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Stanley Simmons |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Klaus Holm |
+| Scenic Designer | Klaus Holm |
 | assistant to the costume designer | Stanley Simmons |
 | costume designer | Alvin Colt |
 | scenic designer | Klaus Holm |
@@ -467,6 +514,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Stark Hesseltine |
 | Company Manager | Nathan Parnes |
+| General Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Press Representative | Ben Kornzweig, Robert Ganshaw |
 | Production Stage Manager | Robert Woods |
 | assistant stage manager | Stark Hesseltine |
@@ -525,4 +573,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six Characters in Search of an Author](https://en.wikipedia.org/wiki/Six_Characters_in_Search_of_an_Author) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/six-characters-in-search-of-an-author-13523): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

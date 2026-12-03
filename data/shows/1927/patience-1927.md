@@ -372,6 +372,10 @@ people:
       role: "Musical Director"
       name: "Perke Hamberg"
       person_id: "88910"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -382,6 +386,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -410,6 +418,14 @@ people:
       person_id: "18727"
     - department: "design"
       role: "Costume Design"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clark Robinson"
+      person_id: "18727"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Clark Robinson"
       person_id: "18727"
   producers:
@@ -571,6 +587,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Perke Hamberg |
 | musical director | Perke Hamberg |
 
@@ -588,7 +605,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Clark Robinson |
+| Costume Designer | Clark Robinson |
 | Scenic Design | Clark Robinson |
+| Scenic Designer | Clark Robinson |
 | scenic designer | Clark Robinson |
 
 ## Producing and Management
@@ -645,3 +664,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/patience-10327): opening-night credits, orchestra and understudies.

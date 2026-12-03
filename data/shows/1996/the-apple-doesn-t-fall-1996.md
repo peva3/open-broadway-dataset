@@ -263,19 +263,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1996-03-31"
+  last_week: "1996-04-14"
+  weeks: 3
+  total_gross: 98544
+  total_attendance: 5256
+  total_performances: 1
+  average_ticket: 18.75
+  average_capacity_pct: 29.3
+  best_week: "1996-04-14"
+  best_week_gross: 43794
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1996-03-31"
+      gross: 23213
+      attendance: 1249
+      capacity_pct: 34.0
+      performances: 0
+    - week: "1996-04-07"
+      gross: 31537
+      attendance: 1701
+      capacity_pct: 23.0
+      performances: 0
+    - week: "1996-04-14"
+      gross: 43794
+      attendance: 2306
+      capacity_pct: 31.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -296,12 +311,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -313,6 +326,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Apple Doesn't Fall...
@@ -445,7 +461,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1996-03-31 |
+| Last report | 1996-04-14 |
+| Total gross | $98,544 |
+| Paid attendance | 5,256 |
+| Reported performances | 1 |
+| Average ticket | $18.75 |
+| Average capacity | 29.3% |
+| Best week | 1996-04-14 · $43,794 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -465,15 +493,15 @@ A woman reestablishes a relationship with her Alzheimer's-afflicted mother in Tr
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-apple-doesnt-fall-lyceum-theatre-vault-0000007101): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-apple-doesnt-fall-4674): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

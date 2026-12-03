@@ -512,15 +512,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1997-06-22"
   last_week: "1998-08-02"
-  weeks: 57
-  total_gross: 13579873
-  total_attendance: 344255
-  total_performances: 450
-  average_ticket: 39.45
-  average_capacity_pct: 70.6
+  weeks: 58
+  total_gross: 13872413
+  total_attendance: 350842
+  total_performances: 458
+  average_ticket: 39.54
+  average_capacity_pct: 70.9
   best_week: "1997-11-30"
   best_week_gross: 304057
   coverage_end: "2026-11-22"
@@ -604,6 +604,11 @@ box_office:
       gross: 283150
       attendance: 6383
       capacity_pct: 85.98
+      performances: 8
+    - week: "1997-10-12"
+      gross: 292540
+      attendance: 6587
+      capacity_pct: 89.0
       performances: 8
     - week: "1997-10-19"
       gross: 293917
@@ -918,7 +923,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1095,14 +1100,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 57 |
+| Reported weeks | 58 |
 | First report | 1997-06-22 |
 | Last report | 1998-08-02 |
-| Total gross | $13,579,873 |
-| Paid attendance | 344,255 |
-| Reported performances | 450 |
-| Average ticket | $39.45 |
-| Average capacity | 70.6% |
+| Total gross | $13,872,413 |
+| Paid attendance | 350,842 |
+| Reported performances | 458 |
+| Average ticket | $39.54 |
+| Average capacity | 70.9% |
 | Best week | 1997-11-30 · $304,057 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1145,6 +1150,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forever-tango-4753): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

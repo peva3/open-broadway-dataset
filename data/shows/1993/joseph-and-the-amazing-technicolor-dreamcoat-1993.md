@@ -958,19 +958,59 @@ people:
       character: "Simeon"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1993-12-26"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1993-10-31"
   last_week: "1994-05-29"
-  weeks: 16
-  total_gross: 7236933
-  total_attendance: 152297
-  total_performances: 128
-  average_ticket: 47.52
-  average_capacity_pct: 74.2
+  weeks: 31
+  total_gross: 14280712
+  total_attendance: 295962
+  total_performances: 231
+  average_ticket: 48.25
+  average_capacity_pct: 74.5
   best_week: "1994-01-02"
   best_week_gross: 729604
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1993-10-31"
+      gross: 450902
+      attendance: 10144
+      capacity_pct: 79.0
+      performances: 0
+    - week: "1993-11-07"
+      gross: 456058
+      attendance: 9321
+      capacity_pct: 73.0
+      performances: 0
+    - week: "1993-11-14"
+      gross: 459761
+      attendance: 10022
+      capacity_pct: 78.0
+      performances: 7
+    - week: "1993-11-21"
+      gross: 564308
+      attendance: 11215
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1993-11-28"
+      gross: 668439
+      attendance: 12265
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1993-12-05"
+      gross: 569624
+      attendance: 11569
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1993-12-12"
+      gross: 602261
+      attendance: 11761
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1993-12-19"
+      gross: 576650
+      attendance: 10871
+      capacity_pct: 85.0
+      performances: 8
     - week: "1993-12-26"
       gross: 647112
       attendance: 12040
@@ -985,6 +1025,41 @@ box_office:
       gross: 504650
       attendance: 10038
       capacity_pct: 78.28
+      performances: 8
+    - week: "1994-01-16"
+      gross: 488721
+      attendance: 9439
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1994-01-23"
+      gross: 400782
+      attendance: 8439
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1994-01-30"
+      gross: 376735
+      attendance: 8303
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1994-02-06"
+      gross: 329485
+      attendance: 6965
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1994-02-13"
+      gross: 295987
+      attendance: 6228
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1994-02-20"
+      gross: 416979
+      attendance: 8846
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1994-02-27"
+      gross: 387087
+      attendance: 8277
+      capacity_pct: 65.0
       performances: 8
     - week: "1994-03-06"
       gross: 316725
@@ -1087,7 +1162,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -1356,14 +1431,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 16 |
-| First report | 1993-12-26 |
+| Reported weeks | 31 |
+| First report | 1993-10-31 |
 | Last report | 1994-05-29 |
-| Total gross | $7,236,933 |
-| Paid attendance | 152,297 |
-| Reported performances | 128 |
-| Average ticket | $47.52 |
-| Average capacity | 74.2% |
+| Total gross | $14,280,712 |
+| Paid attendance | 295,962 |
+| Reported performances | 231 |
+| Average ticket | $48.25 |
+| Average capacity | 74.5% |
 | Best week | 1994-01-02 · $729,604 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1403,4 +1478,4 @@ In Egypt, the brothers beg for food from Joseph, not recognizing him, and Joseph
 - `wikipedia` — [Joseph and the Amazing Technicolor Dreamcoat](https://en.wikipedia.org/wiki/Joseph_and_the_Amazing_Technicolor_Dreamcoat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/joseph-and-the-amazing-technicolor-dreamcoat-minskoff-theatre-vault-0000002335): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joseph-and-the-amazing-technicolor-dreamcoat-4581): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

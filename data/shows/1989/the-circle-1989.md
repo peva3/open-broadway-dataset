@@ -266,17 +266,17 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1989-11-19"
-  last_week: "1989-11-19"
-  weeks: 1
-  total_gross: 175721
-  total_attendance: 6947
-  total_performances: null
-  average_ticket: 25.29
-  average_capacity_pct: 77.5
-  best_week: "1989-11-19"
-  best_week_gross: 175721
+  last_week: "1990-05-20"
+  weeks: 27
+  total_gross: 4075985
+  total_attendance: 150710
+  total_performances: 208
+  average_ticket: 27.05
+  average_capacity_pct: 62.2
+  best_week: "1989-12-31"
+  best_week_gross: 234792
   coverage_end: "2026-11-22"
   weekly:
     - week: "1989-11-19"
@@ -284,6 +284,136 @@ box_office:
       attendance: 6947
       capacity_pct: 77.53
       performances: 0
+    - week: "1989-11-26"
+      gross: 154159
+      attendance: 4667
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1989-12-03"
+      gross: 202009
+      attendance: 6063
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1989-12-10"
+      gross: 226346
+      attendance: 6697
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1989-12-17"
+      gross: 169172
+      attendance: 5034
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1989-12-24"
+      gross: 116928
+      attendance: 3444
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1989-12-31"
+      gross: 234792
+      attendance: 7198
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-01-07"
+      gross: 150230
+      attendance: 5498
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1990-01-14"
+      gross: 189896
+      attendance: 6653
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1990-01-21"
+      gross: 186811
+      attendance: 6995
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1990-01-28"
+      gross: 187180
+      attendance: 7161
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1990-02-04"
+      gross: 121046
+      attendance: 4154
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1990-02-11"
+      gross: 134113
+      attendance: 4979
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1990-02-18"
+      gross: 158128
+      attendance: 6348
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1990-02-25"
+      gross: 128693
+      attendance: 5372
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1990-03-04"
+      gross: 124514
+      attendance: 5496
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1990-03-11"
+      gross: 130610
+      attendance: 4930
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1990-03-18"
+      gross: 129213
+      attendance: 4954
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1990-03-25"
+      gross: 137899
+      attendance: 5193
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-04-01"
+      gross: 124032
+      attendance: 4781
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1990-04-08"
+      gross: 115792
+      attendance: 5179
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-04-15"
+      gross: 118893
+      attendance: 5306
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1990-04-22"
+      gross: 134709
+      attendance: 6042
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1990-04-29"
+      gross: 137100
+      attendance: 5288
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1990-05-06"
+      gross: 120180
+      attendance: 4826
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1990-05-13"
+      gross: 116321
+      attendance: 5207
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1990-05-20"
+      gross: 151498
+      attendance: 6298
+      capacity_pct: 70.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -332,7 +462,7 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -467,15 +597,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1 |
+| Reported weeks | 27 |
 | First report | 1989-11-19 |
-| Last report | 1989-11-19 |
-| Total gross | $175,721 |
-| Paid attendance | 6,947 |
-| Reported performances | unknown |
-| Average ticket | $25.29 |
-| Average capacity | 77.5% |
-| Best week | 1989-11-19 · $175,721 |
+| Last report | 1990-05-20 |
+| Total gross | $4,075,985 |
+| Paid attendance | 150,710 |
+| Reported performances | 208 |
+| Average ticket | $27.05 |
+| Average capacity | 62.2% |
+| Best week | 1989-12-31 · $234,792 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -511,5 +641,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-circle-4257): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

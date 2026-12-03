@@ -672,19 +672,194 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-12-12"
+  last_week: "1983-08-07"
+  weeks: 35
+  total_gross: 11476456
+  total_attendance: 403312
+  total_performances: 325
+  average_ticket: 28.46
+  average_capacity_pct: 65.3
+  best_week: "1983-04-24"
+  best_week_gross: 782722
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-12-12"
+      gross: 154467
+      attendance: 5428
+      capacity_pct: 85.0
+      performances: 0
+    - week: "1982-12-19"
+      gross: 191971
+      attendance: 7176
+      capacity_pct: 64.0
+      performances: 0
+    - week: "1982-12-26"
+      gross: 234236
+      attendance: 7970
+      capacity_pct: 71.0
+      performances: 0
+    - week: "1983-01-02"
+      gross: 421510
+      attendance: 12117
+      capacity_pct: 94.0
+      performances: 0
+    - week: "1983-01-09"
+      gross: 269938
+      attendance: 8785
+      capacity_pct: 69.0
+      performances: 0
+    - week: "1983-01-16"
+      gross: 255825
+      attendance: 8126
+      capacity_pct: 72.0
+      performances: 0
+    - week: "1983-01-23"
+      gross: 440518
+      attendance: 13562
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1983-01-30"
+      gross: 473447
+      attendance: 14011
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1983-02-06"
+      gross: 374825
+      attendance: 13413
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1983-02-13"
+      gross: 180395
+      attendance: 6974
+      capacity_pct: 35.0
+      performances: 9
+    - week: "1983-02-20"
+      gross: 444442
+      attendance: 14999
+      capacity_pct: 64.0
+      performances: 16
+    - week: "1983-02-27"
+      gross: 300363
+      attendance: 9463
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1983-03-06"
+      gross: 319272
+      attendance: 11149
+      capacity_pct: 53.0
+      performances: 16
+    - week: "1983-03-13"
+      gross: 679149
+      attendance: 19605
+      capacity_pct: 80.0
+      performances: 16
+    - week: "1983-03-20"
+      gross: 343642
+      attendance: 12557
+      capacity_pct: 58.0
+      performances: 16
+    - week: "1983-03-27"
+      gross: 442731
+      attendance: 15422
+      capacity_pct: 72.0
+      performances: 16
+    - week: "1983-04-03"
+      gross: 489745
+      attendance: 17247
+      capacity_pct: 82.0
+      performances: 16
+    - week: "1983-04-10"
+      gross: 379459
+      attendance: 14394
+      capacity_pct: 75.0
+      performances: 16
+    - week: "1983-04-17"
+      gross: 532942
+      attendance: 16676
+      capacity_pct: 71.0
+      performances: 16
+    - week: "1983-04-24"
+      gross: 782722
+      attendance: 33264
+      capacity_pct: 56.0
+      performances: 16
+    - week: "1983-05-01"
+      gross: 404755
+      attendance: 18969
+      capacity_pct: 67.0
+      performances: 16
+    - week: "1983-05-08"
+      gross: 225454
+      attendance: 7821
+      capacity_pct: 44.0
+      performances: 13
+    - week: "1983-05-15"
+      gross: 209965
+      attendance: 6627
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1983-05-22"
+      gross: 298433
+      attendance: 11669
+      capacity_pct: 53.0
+      performances: 16
+    - week: "1983-05-29"
+      gross: 374630
+      attendance: 13515
+      capacity_pct: 63.0
+      performances: 16
+    - week: "1983-06-05"
+      gross: 191904
+      attendance: 6764
+      capacity_pct: 60.0
+      performances: 7
+    - week: "1983-06-12"
+      gross: 234932
+      attendance: 8397
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1983-06-19"
+      gross: 228838
+      attendance: 8155
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1983-06-26"
+      gross: 251741
+      attendance: 9098
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-07-03"
+      gross: 206689
+      attendance: 7001
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1983-07-10"
+      gross: 210971
+      attendance: 8101
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1983-07-17"
+      gross: 217871
+      attendance: 7432
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1983-07-24"
+      gross: 220390
+      attendance: 8492
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1983-07-31"
+      gross: 237918
+      attendance: 9127
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1983-08-07"
+      gross: 250366
+      attendance: 9806
+      capacity_pct: 76.0
+      performances: 8
 wikipedia:
   title: "Merlin (musical)"
   url: "https://en.wikipedia.org/wiki/Merlin_%28musical%29"
@@ -883,11 +1058,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -903,6 +1076,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1123,7 +1299,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 35 |
+| First report | 1982-12-12 |
+| Last report | 1983-08-07 |
+| Total gross | $11,476,456 |
+| Paid attendance | 403,312 |
+| Reported performances | 325 |
+| Average ticket | $28.46 |
+| Average capacity | 65.3% |
+| Best week | 1983-04-24 · $782,722 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1157,16 +1345,14 @@ The story focuses on the legendary wizard Merlin, not as an elderly man as he is
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merlin (musical)](https://en.wikipedia.org/wiki/Merlin_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/merlin-4206): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

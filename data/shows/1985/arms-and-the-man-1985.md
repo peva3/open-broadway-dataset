@@ -279,19 +279,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-05-12"
   last_week: "1985-09-01"
-  weeks: 13
-  total_gross: 968786
-  total_attendance: 50005
-  total_performances: 104
-  average_ticket: 19.37
-  average_capacity_pct: 70.5
+  weeks: 17
+  total_gross: 1231248
+  total_attendance: 65324
+  total_performances: 109
+  average_ticket: 18.85
+  average_capacity_pct: 73.0
   best_week: "1985-06-09"
   best_week_gross: 95688
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-05-12"
+      gross: 26832
+      attendance: 1457
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1985-05-19"
+      gross: 72192
+      attendance: 4134
+      capacity_pct: 86.0
+      performances: 0
+    - week: "1985-05-26"
+      gross: 82603
+      attendance: 5553
+      capacity_pct: 102.0
+      performances: 0
+    - week: "1985-06-02"
+      gross: 80835
+      attendance: 4175
+      capacity_pct: 77.0
+      performances: 5
     - week: "1985-06-09"
       gross: 95688
       attendance: 4586
@@ -394,7 +414,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -539,14 +559,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 13 |
-| First report | 1985-06-09 |
+| Reported weeks | 17 |
+| First report | 1985-05-12 |
 | Last report | 1985-09-01 |
-| Total gross | $968,786 |
-| Paid attendance | 50,005 |
-| Reported performances | 104 |
-| Average ticket | $19.37 |
-| Average capacity | 70.5% |
+| Total gross | $1,231,248 |
+| Paid attendance | 65,324 |
+| Reported performances | 109 |
+| Average ticket | $18.85 |
+| Average capacity | 73.0% |
 | Best week | 1985-06-09 · $95,688 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -581,4 +601,4 @@ While Raina is now unattached, Bluntschli protests that—being 34 and believing
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arms and the Man](https://en.wikipedia.org/wiki/Arms_and_the_Man) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/arms-and-the-man-4374): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

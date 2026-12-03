@@ -1972,14 +1972,14 @@ people:
       character: "Young Lola; Young Lola"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2013-03-03"
   last_week: "2019-04-07"
-  weeks: 317
-  total_gross: 317116925
-  total_attendance: 2962599
-  total_performances: 2489
-  average_ticket: 107.04
+  weeks: 319
+  total_gross: 318990000
+  total_attendance: 2980822
+  total_performances: 2505
+  average_ticket: 107.01
   average_capacity_pct: 82.5
   best_week: "2013-12-29"
   best_week_gross: 2247240
@@ -3115,6 +3115,11 @@ box_office:
       attendance: 11362
       capacity_pct: 99.74
       performances: 8
+    - week: "2017-07-02"
+      gross: 1283364
+      attendance: 11077
+      capacity_pct: 97.0
+      performances: 8
     - week: "2017-07-09"
       gross: 1320884
       attendance: 11203
@@ -3269,6 +3274,11 @@ box_office:
       gross: 660652
       attendance: 7845
       capacity_pct: 68.86
+      performances: 8
+    - week: "2018-02-11"
+      gross: 589711
+      attendance: 7146
+      capacity_pct: 63.0
       performances: 8
     - week: "2018-02-18"
       gross: 858691
@@ -4026,7 +4036,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -4465,13 +4475,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 317 |
+| Reported weeks | 319 |
 | First report | 2013-03-03 |
 | Last report | 2019-04-07 |
-| Total gross | $317,116,925 |
-| Paid attendance | 2,962,599 |
-| Reported performances | 2,489 |
-| Average ticket | $107.04 |
+| Total gross | $318,990,000 |
+| Paid attendance | 2,980,822 |
+| Reported performances | 2,505 |
+| Average ticket | $107.01 |
 | Average capacity | 82.5% |
 | Best week | 2013-12-29 · $2,247,240 |
 
@@ -4542,6 +4552,6 @@ Nicola and her boss Richard Bailey arrive from London and present Charlie with a
 - `wikipedia` — [Kinky Boots (musical)](https://en.wikipedia.org/wiki/Kinky_Boots_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kinky-boots-493287): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

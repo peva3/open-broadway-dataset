@@ -242,19 +242,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-05-29"
+  last_week: "1983-06-19"
+  weeks: 4
+  total_gross: 77900
+  total_attendance: 6612
+  total_performances: 9
+  average_ticket: 11.78
+  average_capacity_pct: 19.5
+  best_week: "1983-05-29"
+  best_week_gross: 40897
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-05-29"
+      gross: 40897
+      attendance: 2594
+      capacity_pct: 23.0
+      performances: 8
+    - week: "1983-06-05"
+      gross: 16904
+      attendance: 1935
+      capacity_pct: 21.0
+      performances: 0
+    - week: "1983-06-12"
+      gross: 7660
+      attendance: 1018
+      capacity_pct: 22.0
+      performances: 0
+    - week: "1983-06-19"
+      gross: 12439
+      attendance: 1065
+      capacity_pct: 12.0
+      performances: 1
 wikipedia:
   title: null
   url: null
@@ -275,12 +295,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -293,6 +311,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # The Guys in the Truck
@@ -420,7 +441,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1983-05-29 |
+| Last report | 1983-06-19 |
+| Total gross | $77,900 |
+| Paid attendance | 6,612 |
+| Reported performances | 9 |
+| Average ticket | $11.78 |
+| Average capacity | 19.5% |
+| Best week | 1983-05-29 · $40,897 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -438,15 +471,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-guys-in-the-truck-4229): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

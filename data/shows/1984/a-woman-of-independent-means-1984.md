@@ -201,19 +201,39 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-04-22"
+  last_week: "1984-05-13"
+  weeks: 4
+  total_gross: 56954
+  total_attendance: 4575
+  total_performances: 13
+  average_ticket: 12.45
+  average_capacity_pct: 19.0
+  best_week: "1984-04-29"
+  best_week_gross: 17426
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-04-22"
+      gross: 12675
+      attendance: 1169
+      capacity_pct: 31.0
+      performances: 0
+    - week: "1984-04-29"
+      gross: 17426
+      attendance: 1368
+      capacity_pct: 18.0
+      performances: 0
+    - week: "1984-05-06"
+      gross: 14069
+      attendance: 952
+      capacity_pct: 13.0
+      performances: 5
+    - week: "1984-05-13"
+      gross: 12784
+      attendance: 1086
+      capacity_pct: 14.0
+      performances: 8
 wikipedia:
   title: "A Woman of Independent Means"
   url: "https://en.wikipedia.org/wiki/A_Woman_of_Independent_Means"
@@ -234,11 +254,9 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -256,6 +274,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # A Woman of Independent Means
@@ -381,7 +402,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 4 |
+| First report | 1984-04-22 |
+| Last report | 1984-05-13 |
+| Total gross | $56,954 |
+| Paid attendance | 4,575 |
+| Reported performances | 13 |
+| Average ticket | $12.45 |
+| Average capacity | 19.0% |
+| Best week | 1984-04-29 · $17,426 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -399,16 +432,16 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Woman of Independent Means](https://en.wikipedia.org/wiki/A_Woman_of_Independent_Means) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-woman-of-independent-means-4336): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

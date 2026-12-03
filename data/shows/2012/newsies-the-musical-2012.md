@@ -902,19 +902,659 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2012-03-18"
+  last_week: "2014-08-24"
+  weeks: 128
+  total_gross: 109000717
+  total_attendance: 1156757
+  total_performances: 1004
+  average_ticket: 94.23
+  average_capacity_pct: 95.3
+  best_week: "2012-12-30"
+  best_week_gross: 1396734
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2012-03-18"
+      gross: 735991
+      attendance: 7194
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2012-03-25"
+      gross: 828882
+      attendance: 8393
+      capacity_pct: 100.0
+      performances: 0
+    - week: "2012-04-01"
+      gross: 763682
+      attendance: 9620
+      capacity_pct: 100.0
+      performances: 5
+    - week: "2012-04-08"
+      gross: 963625
+      attendance: 9658
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-04-15"
+      gross: 1024517
+      attendance: 9658
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-04-22"
+      gross: 907684
+      attendance: 9522
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2012-04-29"
+      gross: 897046
+      attendance: 9366
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2012-05-06"
+      gross: 907388
+      attendance: 9486
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2012-05-13"
+      gross: 931370
+      attendance: 9639
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-05-20"
+      gross: 935693
+      attendance: 9647
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-05-27"
+      gross: 976387
+      attendance: 9701
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-06-03"
+      gross: 974540
+      attendance: 9669
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-06-10"
+      gross: 997067
+      attendance: 9650
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-06-17"
+      gross: 1049581
+      attendance: 9691
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-06-24"
+      gross: 1034393
+      attendance: 9686
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-07-01"
+      gross: 1048090
+      attendance: 9716
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-07-08"
+      gross: 1026372
+      attendance: 9721
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-07-15"
+      gross: 1055178
+      attendance: 9711
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-07-22"
+      gross: 1066049
+      attendance: 9716
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-07-29"
+      gross: 1044016
+      attendance: 9736
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-08-05"
+      gross: 1047401
+      attendance: 9736
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-08-12"
+      gross: 1022148
+      attendance: 9715
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2012-08-19"
+      gross: 1003363
+      attendance: 9702
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-08-26"
+      gross: 985639
+      attendance: 9685
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-09-02"
+      gross: 964326
+      attendance: 9669
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2012-09-09"
+      gross: 808755
+      attendance: 9138
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2012-09-16"
+      gross: 866351
+      attendance: 9542
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2012-09-23"
+      gross: 800484
+      attendance: 9249
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2012-09-30"
+      gross: 848585
+      attendance: 9354
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2012-10-07"
+      gross: 993020
+      attendance: 9513
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2012-10-14"
+      gross: 930248
+      attendance: 9516
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2012-10-21"
+      gross: 921648
+      attendance: 9562
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2012-10-28"
+      gross: 845173
+      attendance: 9338
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2012-11-04"
+      gross: 539986
+      attendance: 5977
+      capacity_pct: 83.0
+      performances: 6
+    - week: "2012-11-11"
+      gross: 740138
+      attendance: 8063
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2012-11-18"
+      gross: 801915
+      attendance: 8515
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2012-11-25"
+      gross: 1106383
+      attendance: 9559
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2012-12-02"
+      gross: 841298
+      attendance: 8495
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2012-12-09"
+      gross: 908298
+      attendance: 8852
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2012-12-16"
+      gross: 895240
+      attendance: 8712
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2012-12-23"
+      gross: 952451
+      attendance: 8871
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2012-12-30"
+      gross: 1396734
+      attendance: 10845
+      capacity_pct: 101.0
+      performances: 9
+    - week: "2013-01-06"
+      gross: 998814
+      attendance: 9608
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-01-13"
+      gross: 822822
+      attendance: 8911
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2013-01-20"
+      gross: 793300
+      attendance: 8106
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2013-01-27"
+      gross: 815997
+      attendance: 8721
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2013-02-03"
+      gross: 756383
+      attendance: 8596
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2013-02-10"
+      gross: 659853
+      attendance: 7470
+      capacity_pct: 78.0
+      performances: 8
+    - week: "2013-02-17"
+      gross: 823600
+      attendance: 8437
+      capacity_pct: 88.0
+      performances: 8
+    - week: "2013-02-24"
+      gross: 926915
+      attendance: 9275
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2013-03-03"
+      gross: 768352
+      attendance: 8550
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2013-03-10"
+      gross: 827419
+      attendance: 8616
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2013-03-17"
+      gross: 951680
+      attendance: 9554
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-03-24"
+      gross: 945008
+      attendance: 9578
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-03-31"
+      gross: 1191552
+      attendance: 10855
+      capacity_pct: 101.0
+      performances: 9
+    - week: "2013-04-07"
+      gross: 1091883
+      attendance: 9611
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-04-14"
+      gross: 886357
+      attendance: 8881
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2013-04-21"
+      gross: 910812
+      attendance: 9405
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-04-28"
+      gross: 839263
+      attendance: 9010
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2013-05-05"
+      gross: 762227
+      attendance: 8765
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2013-05-12"
+      gross: 787730
+      attendance: 9323
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-05-19"
+      gross: 839892
+      attendance: 9297
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-05-26"
+      gross: 904712
+      attendance: 9367
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2013-06-02"
+      gross: 823535
+      attendance: 9157
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2013-06-09"
+      gross: 867823
+      attendance: 9332
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-06-16"
+      gross: 908475
+      attendance: 9483
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-06-23"
+      gross: 929144
+      attendance: 9597
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-06-30"
+      gross: 901970
+      attendance: 9603
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-07-07"
+      gross: 889992
+      attendance: 9619
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-07-14"
+      gross: 923780
+      attendance: 9511
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-07-21"
+      gross: 959947
+      attendance: 9526
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-07-28"
+      gross: 953590
+      attendance: 9548
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-08-04"
+      gross: 965025
+      attendance: 9577
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-08-11"
+      gross: 958460
+      attendance: 9503
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-08-18"
+      gross: 904461
+      attendance: 9316
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-08-25"
+      gross: 809180
+      attendance: 8987
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2013-09-01"
+      gross: 802255
+      attendance: 9091
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2013-09-08"
+      gross: 666148
+      attendance: 7862
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2013-09-15"
+      gross: 454268
+      attendance: 5191
+      capacity_pct: 88.0
+      performances: 5
+    - week: "2013-09-22"
+      gross: 630288
+      attendance: 7865
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2013-09-29"
+      gross: 663518
+      attendance: 7920
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2013-10-06"
+      gross: 676380
+      attendance: 7871
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2013-10-13"
+      gross: 843620
+      attendance: 9198
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2013-10-20"
+      gross: 803577
+      attendance: 9042
+      capacity_pct: 95.0
+      performances: 8
+    - week: "2013-10-27"
+      gross: 784099
+      attendance: 8903
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2013-11-03"
+      gross: 624830
+      attendance: 7925
+      capacity_pct: 84.0
+      performances: 8
+    - week: "2013-11-10"
+      gross: 749821
+      attendance: 8110
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2013-11-17"
+      gross: 670758
+      attendance: 7741
+      capacity_pct: 82.0
+      performances: 8
+    - week: "2013-11-24"
+      gross: 688579
+      attendance: 7908
+      capacity_pct: 83.0
+      performances: 8
+    - week: "2013-12-01"
+      gross: 1045626
+      attendance: 9292
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-12-08"
+      gross: 796482
+      attendance: 8408
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2013-12-15"
+      gross: 789589
+      attendance: 9192
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2013-12-22"
+      gross: 805718
+      attendance: 8767
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2013-12-29"
+      gross: 1278045
+      attendance: 10762
+      capacity_pct: 101.0
+      performances: 9
+    - week: "2014-01-05"
+      gross: 934998
+      attendance: 9304
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2014-01-12"
+      gross: 722110
+      attendance: 8628
+      capacity_pct: 91.0
+      performances: 8
+    - week: "2014-01-19"
+      gross: 717531
+      attendance: 8110
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2014-01-26"
+      gross: 687813
+      attendance: 8259
+      capacity_pct: 87.0
+      performances: 8
+    - week: "2014-02-02"
+      gross: 568494
+      attendance: 7678
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2014-02-09"
+      gross: 602699
+      attendance: 7697
+      capacity_pct: 81.0
+      performances: 8
+    - week: "2014-02-16"
+      gross: 748187
+      attendance: 8910
+      capacity_pct: 94.0
+      performances: 8
+    - week: "2014-02-23"
+      gross: 780736
+      attendance: 9101
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2014-03-02"
+      gross: 641338
+      attendance: 8429
+      capacity_pct: 89.0
+      performances: 8
+    - week: "2014-03-09"
+      gross: 648357
+      attendance: 8563
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2014-03-16"
+      gross: 792166
+      attendance: 9114
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2014-03-23"
+      gross: 795046
+      attendance: 9384
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2014-03-30"
+      gross: 798338
+      attendance: 9333
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2014-04-06"
+      gross: 743632
+      attendance: 8795
+      capacity_pct: 93.0
+      performances: 8
+    - week: "2014-04-13"
+      gross: 744353
+      attendance: 8701
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2014-04-20"
+      gross: 1069367
+      attendance: 10756
+      capacity_pct: 101.0
+      performances: 9
+    - week: "2014-04-27"
+      gross: 812665
+      attendance: 9232
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2014-05-04"
+      gross: 576874
+      attendance: 8038
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2014-05-11"
+      gross: 592716
+      attendance: 8132
+      capacity_pct: 86.0
+      performances: 8
+    - week: "2014-05-18"
+      gross: 588306
+      attendance: 8084
+      capacity_pct: 85.0
+      performances: 8
+    - week: "2014-05-25"
+      gross: 647526
+      attendance: 9113
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2014-06-01"
+      gross: 627670
+      attendance: 8573
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2014-06-08"
+      gross: 636215
+      attendance: 8508
+      capacity_pct: 90.0
+      performances: 8
+    - week: "2014-06-15"
+      gross: 770524
+      attendance: 9067
+      capacity_pct: 96.0
+      performances: 8
+    - week: "2014-06-22"
+      gross: 799894
+      attendance: 9400
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2014-06-29"
+      gross: 793740
+      attendance: 9209
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2014-07-06"
+      gross: 699637
+      attendance: 8711
+      capacity_pct: 92.0
+      performances: 8
+    - week: "2014-07-13"
+      gross: 745988
+      attendance: 9273
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2014-07-20"
+      gross: 862977
+      attendance: 9359
+      capacity_pct: 99.0
+      performances: 8
+    - week: "2014-07-27"
+      gross: 896763
+      attendance: 9461
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2014-08-03"
+      gross: 919050
+      attendance: 9289
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2014-08-10"
+      gross: 929159
+      attendance: 9245
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2014-08-17"
+      gross: 966603
+      attendance: 9485
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2014-08-24"
+      gross: 878556
+      attendance: 9285
+      capacity_pct: 98.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -1054,11 +1694,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1070,6 +1708,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1332,7 +1973,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 128 |
+| First report | 2012-03-18 |
+| Last report | 2014-08-24 |
+| Total gross | $109,000,717 |
+| Paid attendance | 1,156,757 |
+| Reported performances | 1,004 |
+| Average ticket | $94.23 |
+| Average capacity | 95.3% |
+| Best week | 2012-12-30 · $1,396,734 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1362,15 +2015,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/newsies-the-musical-491210): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

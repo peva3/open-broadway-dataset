@@ -264,19 +264,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1991-02-24"
+  last_week: "1991-04-07"
+  weeks: 7
+  total_gross: 519527
+  total_attendance: 25658
+  total_performances: 41
+  average_ticket: 20.25
+  average_capacity_pct: 47.1
+  best_week: "1991-03-10"
+  best_week_gross: 88457
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1991-02-24"
+      gross: 62920
+      attendance: 3203
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1991-03-03"
+      gross: 71902
+      attendance: 3557
+      capacity_pct: 48.0
+      performances: 1
+    - week: "1991-03-10"
+      gross: 88457
+      attendance: 4103
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1991-03-17"
+      gross: 83689
+      attendance: 4318
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1991-03-24"
+      gross: 84403
+      attendance: 4275
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1991-03-31"
+      gross: 63062
+      attendance: 3405
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1991-04-07"
+      gross: 65094
+      attendance: 2797
+      capacity_pct: 33.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -327,12 +362,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -344,6 +377,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -483,7 +519,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 7 |
+| First report | 1991-02-24 |
+| Last report | 1991-04-07 |
+| Total gross | $519,527 |
+| Paid attendance | 25,658 |
+| Reported performances | 41 |
+| Average ticket | $20.25 |
+| Average capacity | 47.1% |
+| Best week | 1991-03-10 · $88,457 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -508,15 +556,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-love-4634): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

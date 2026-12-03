@@ -208,6 +208,10 @@ people:
       role: "Staging"
       name: "Clifford Brooke"
       person_id: "19059"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Brook"
+      person_id: "19058"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -354,6 +358,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Brook |
 | Staging | Clifford Brooke |
 | director (staging) | Clifford Brook |
 
@@ -414,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sherlock Holmes (play)](https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sherlock-holmes-10586): opening-night credits, orchestra and understudies.

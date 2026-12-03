@@ -354,6 +354,10 @@ people:
       role: "Composer"
       name: "Oscar Strauss"
       person_id: "86274"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Straus"
+      person_id: "ibdbp-oscarstraus"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
@@ -370,6 +374,14 @@ people:
       role: "Original German libretto (\"Dertapfere Soldat\")"
       name: "Leopold Jacobson"
       person_id: "66563"
+    - department: "writing"
+      role: "Original German libretto by"
+      name: "Rudolph Bernauer"
+      person_id: "pbp-rudolphbernauer"
+    - department: "writing"
+      role: "Original German libretto by"
+      name: "Leopold Jacobson"
+      person_id: "66563"
     - department: "direction"
       role: "director"
       name: "Alonzo Price"
@@ -378,8 +390,16 @@ people:
       role: "Staging"
       name: "Alonzo Price"
       person_id: "4020"
+    - department: "direction"
+      role: "Director"
+      name: "Alonzo Price"
+      person_id: "4020"
     - department: "design"
       role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+    - department: "design"
+      role: "Costume Designer"
       name: "Tams"
       person_id: "pbp-tams"
   producers:
@@ -549,7 +569,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Oscar Strauss |
+| Composer | Oscar Straus, Oscar Strauss |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
 
@@ -557,6 +577,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alonzo Price |
 | Staging | Alonzo Price |
 | director | Alonzo Price |
 
@@ -565,6 +586,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tams |
+| Costume Designer | Tams |
 
 ## Producing and Management
 
@@ -629,3 +651,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chocolate Soldier](https://en.wikipedia.org/wiki/The_Chocolate_Soldier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-chocolate-soldier-11874): opening-night credits, orchestra and understudies.

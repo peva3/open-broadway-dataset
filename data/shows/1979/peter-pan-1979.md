@@ -900,19 +900,164 @@ people:
       character: "Tootles"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1981-01-04"
+  weeks: 29
+  total_gross: 5144468
+  total_attendance: 274427
+  total_performances: 232
+  average_ticket: 18.75
+  average_capacity_pct: 79.6
+  best_week: "1981-01-04"
+  best_week_gross: 257676
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 140515
+      attendance: 7987
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 156926
+      attendance: 8837
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 176828
+      attendance: 9998
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 187566
+      attendance: 10531
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 162834
+      attendance: 9369
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 170282
+      attendance: 9721
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 172160
+      attendance: 9427
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 172616
+      attendance: 9825
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 185947
+      attendance: 10399
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 180840
+      attendance: 10218
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 171931
+      attendance: 9668
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 202374
+      attendance: 10820
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 197492
+      attendance: 10717
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 139221
+      attendance: 7489
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 147931
+      attendance: 7943
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 142937
+      attendance: 7621
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 152232
+      attendance: 7875
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 172302
+      attendance: 8942
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 154531
+      attendance: 8176
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 134038
+      attendance: 7481
+      capacity_pct: 63.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 169685
+      attendance: 8831
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 183005
+      attendance: 9131
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 148841
+      attendance: 8184
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 231238
+      attendance: 11386
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 169036
+      attendance: 8725
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 192272
+      attendance: 10039
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 223141
+      attendance: 11185
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 248071
+      attendance: 11866
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 257676
+      attendance: 12036
+      capacity_pct: 101.0
+      performances: 8
 wikipedia:
   title: "Peter Pan"
   url: "https://en.wikipedia.org/wiki/Peter_Pan"
@@ -976,11 +1121,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -996,6 +1139,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1270,7 +1416,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 29 |
+| First report | 1980-06-08 |
+| Last report | 1981-01-04 |
+| Total gross | $5,144,468 |
+| Paid attendance | 274,427 |
+| Reported performances | 232 |
+| Average ticket | $18.75 |
+| Average capacity | 79.6% |
+| Best week | 1981-01-04 · $257,676 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1297,11 +1455,8 @@ The boy who would not grow up visits the Darling children and takes them on a ma
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1309,5 +1464,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/peter-pan-lunt-fontanne-theatre-vault-0000013052): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-3807): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

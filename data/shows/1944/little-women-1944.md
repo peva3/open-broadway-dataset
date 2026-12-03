@@ -126,12 +126,20 @@ people:
       role: "Writer"
       name: "Marian De Forest"
       person_id: "73194"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Louisa May Alcott"
+      person_id: "69326"
     - department: "direction"
       role: "director (staging)"
       name: "Jessie Royce Landis"
       person_id: "55297"
     - department: "direction"
       role: "Staging"
+      name: "Jessie Royce Landis"
+      person_id: "55297"
+    - department: "direction"
+      role: "Director"
       name: "Jessie Royce Landis"
       person_id: "55297"
   producers:
@@ -267,6 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jessie Royce Landis |
 | Staging | Jessie Royce Landis |
 | director (staging) | Jessie Royce Landis |
 
@@ -328,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Women (play)](https://en.wikipedia.org/wiki/Little_Women_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-women-472121): opening-night credits, orchestra and understudies.

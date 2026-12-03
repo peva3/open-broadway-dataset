@@ -406,19 +406,59 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-03-28"
+  last_week: "1982-05-16"
+  weeks: 8
+  total_gross: 182790
+  total_attendance: 21612
+  total_performances: 12
+  average_ticket: 8.46
+  average_capacity_pct: 35.0
+  best_week: "1982-04-11"
+  best_week_gross: 40736
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-03-28"
+      gross: 23124
+      attendance: 2944
+      capacity_pct: 67.0
+      performances: 0
+    - week: "1982-04-04"
+      gross: 39099
+      attendance: 5576
+      capacity_pct: 63.0
+      performances: 0
+    - week: "1982-04-11"
+      gross: 40736
+      attendance: 5584
+      capacity_pct: 64.0
+      performances: 0
+    - week: "1982-04-18"
+      gross: 32938
+      attendance: 3253
+      capacity_pct: 37.0
+      performances: 0
+    - week: "1982-04-25"
+      gross: 14608
+      attendance: 1517
+      capacity_pct: 17.0
+      performances: 0
+    - week: "1982-05-02"
+      gross: 11433
+      attendance: 1298
+      capacity_pct: 15.0
+      performances: 0
+    - week: "1982-05-09"
+      gross: 11740
+      attendance: 856
+      capacity_pct: 10.0
+      performances: 4
+    - week: "1982-05-16"
+      gross: 9112
+      attendance: 584
+      capacity_pct: 7.0
+      performances: 8
 wikipedia:
   title: "Is There Life After High School?"
   url: "https://en.wikipedia.org/wiki/Is_There_Life_After_High_School%3F"
@@ -452,10 +492,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -472,6 +510,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -646,7 +687,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 8 |
+| First report | 1982-03-28 |
+| Last report | 1982-05-16 |
+| Total gross | $182,790 |
+| Paid attendance | 21,612 |
+| Reported performances | 12 |
+| Average ticket | $8.46 |
+| Average capacity | 35.0% |
+| Best week | 1982-04-11 · $40,736 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -668,16 +721,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Is There Life After High School?](https://en.wikipedia.org/wiki/Is_There_Life_After_High_School%3F) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/is-there-life-after-high-school-4171): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

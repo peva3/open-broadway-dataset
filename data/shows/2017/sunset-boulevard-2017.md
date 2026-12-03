@@ -982,15 +982,15 @@ people:
       character: "Max von Mayerling"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2017-02-05"
   last_week: "2017-06-25"
-  weeks: 20
-  total_gross: 22625028
-  total_attendance: 189236
-  total_performances: 131
-  average_ticket: 119.56
-  average_capacity_pct: 81.7
+  weeks: 21
+  total_gross: 23831688
+  total_attendance: 198663
+  total_performances: 138
+  average_ticket: 119.96
+  average_capacity_pct: 81.6
   best_week: "2017-02-26"
   best_week_gross: 1325121
   coverage_end: "2026-11-22"
@@ -1034,6 +1034,11 @@ box_office:
       gross: 1256096
       attendance: 9845
       capacity_pct: 83.77
+      performances: 7
+    - week: "2017-04-02"
+      gross: 1206660
+      attendance: 9427
+      capacity_pct: 80.0
       performances: 7
     - week: "2017-04-09"
       gross: 1123570
@@ -1190,7 +1195,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -1456,14 +1461,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 20 |
+| Reported weeks | 21 |
 | First report | 2017-02-05 |
 | Last report | 2017-06-25 |
-| Total gross | $22,625,028 |
-| Paid attendance | 189,236 |
-| Reported performances | 131 |
-| Average ticket | $119.56 |
-| Average capacity | 81.7% |
+| Total gross | $23,831,688 |
+| Paid attendance | 198,663 |
+| Reported performances | 138 |
+| Average ticket | $119.96 |
+| Average capacity | 81.6% |
 | Best week | 2017-02-26 · $1,325,121 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1509,5 +1514,5 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunset-boulevard-511108): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

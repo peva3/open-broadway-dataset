@@ -500,15 +500,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1991-02-17"
   last_week: "1993-01-03"
-  weeks: 98
-  total_gross: 23125680
-  total_attendance: 765601
-  total_performances: 772
-  average_ticket: 30.21
-  average_capacity_pct: 71.5
+  weeks: 99
+  total_gross: 23275602
+  total_attendance: 772566
+  total_performances: 780
+  average_ticket: 30.13
+  average_capacity_pct: 71.4
   best_week: "1991-06-30"
   best_week_gross: 388720
   coverage_end: "2026-11-22"
@@ -877,6 +877,11 @@ box_office:
       gross: 126112
       attendance: 6782
       capacity_pct: 61.97
+      performances: 8
+    - week: "1992-07-12"
+      gross: 149922
+      attendance: 6965
+      capacity_pct: 64.0
       performances: 8
     - week: "1992-07-19"
       gross: 144395
@@ -1249,7 +1254,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1431,14 +1436,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 98 |
+| Reported weeks | 99 |
 | First report | 1991-02-17 |
 | Last report | 1993-01-03 |
-| Total gross | $23,125,680 |
-| Paid attendance | 765,601 |
-| Reported performances | 772 |
-| Average ticket | $30.21 |
-| Average capacity | 71.5% |
+| Total gross | $23,275,602 |
+| Paid attendance | 772,566 |
+| Reported performances | 780 |
+| Average ticket | $30.13 |
+| Average capacity | 71.4% |
 | Best week | 1991-06-30 · $388,720 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1487,6 +1492,6 @@ Into their collective lives returns one of Eddie and Bella's other siblings, Lou
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in Yonkers](https://en.wikipedia.org/wiki/Lost_in_Yonkers) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lost-in-yonkers-4632): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

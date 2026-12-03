@@ -144,10 +144,17 @@ people:
       role: "Director"
       name: "James Bernard Fagan"
       person_id: "51217"
+    - department: "direction"
+      role: "Director"
+      name: "James B Fagan"
+      person_id: "51172"
   producers:
     - role: "Producer"
       name: "James Bernard Fagan"
       person_id: "51217"
+    - role: "Producer"
+      name: "James B Fagan"
+      person_id: "51172"
   crew: []
   orchestra: []
   replacements: []
@@ -279,7 +286,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | James Bernard Fagan |
+| Director | James B Fagan, James Bernard Fagan |
 | director | James B Fagan |
 
 ## Design
@@ -290,7 +297,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James Bernard Fagan |
+| Producer | James B Fagan, James Bernard Fagan |
 
 ## Stage Crew
 
@@ -346,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-bijou-theatre-vault-0000001445): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-10597): opening-night credits, orchestra and understudies.

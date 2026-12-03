@@ -629,15 +629,15 @@ people:
       character: "Rick; Trent"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1990-11-04"
   last_week: "1992-01-05"
-  weeks: 61
-  total_gross: 15177511
-  total_attendance: 442583
-  total_performances: 477
-  average_ticket: 34.29
-  average_capacity_pct: 86.1
+  weeks: 62
+  total_gross: 15446459
+  total_attendance: 450785
+  total_performances: 485
+  average_ticket: 34.27
+  average_capacity_pct: 86.3
   best_week: "1991-08-18"
   best_week_gross: 336681
   coverage_end: "2026-11-22"
@@ -806,6 +806,11 @@ box_office:
       gross: 262005
       attendance: 7954
       capacity_pct: 94.42
+      performances: 8
+    - week: "1991-06-23"
+      gross: 268948
+      attendance: 8202
+      capacity_pct: 97.0
       performances: 8
     - week: "1991-06-30"
       gross: 260851
@@ -1148,7 +1153,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1354,14 +1359,14 @@ No other credits credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 61 |
+| Reported weeks | 62 |
 | First report | 1990-11-04 |
 | Last report | 1992-01-05 |
-| Total gross | $15,177,511 |
-| Paid attendance | 442,583 |
-| Reported performances | 477 |
-| Average ticket | $34.29 |
-| Average capacity | 86.1% |
+| Total gross | $15,446,459 |
+| Paid attendance | 450,785 |
+| Reported performances | 485 |
+| Average ticket | $34.27 |
+| Average capacity | 86.3% |
 | Best week | 1991-08-18 · $336,681 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1409,6 +1414,6 @@ Inspired by a true story, a group of wealthy New Yorkers are taken in by a conma
 - `wikipedia` — [Six degrees of separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/six-degrees-of-separation-4622): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

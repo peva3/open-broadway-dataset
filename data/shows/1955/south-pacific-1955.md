@@ -324,6 +324,18 @@ people:
       role: "Music Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "source material (based on book \"tales of the south pacific\")"
       name: "James A Michener"
@@ -332,12 +344,24 @@ people:
       role: "bookwriter"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Atkin"
       person_id: "15912"
     - department: "direction"
       role: "Staging"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - department: "direction"
+      role: "Director"
       name: "Charles Atkin"
       person_id: "99413"
     - department: "design"
@@ -356,6 +380,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -531,8 +563,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Robert Russell Bennett |
 | Musical Director | Frederick Dvonch |
+| Orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | Frederick Dvonch |
@@ -542,6 +577,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Atkin |
 | Staging | Charles Atkin |
 | director (staging) | Charles Atkin |
 
@@ -550,7 +586,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
@@ -623,3 +661,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/south-pacific-city-center-vault-0000013145): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/south-pacific-478429): opening-night credits, orchestra and understudies.

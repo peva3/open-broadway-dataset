@@ -287,15 +287,15 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1987-11-08"
   last_week: "1988-04-10"
-  weeks: 22
-  total_gross: 3945536
-  total_attendance: 155304
-  total_performances: 161
-  average_ticket: 25.41
-  average_capacity_pct: 69.4
+  weeks: 23
+  total_gross: 4186299
+  total_attendance: 164051
+  total_performances: 169
+  average_ticket: 25.52
+  average_capacity_pct: 69.9
   best_week: "1988-01-03"
   best_week_gross: 276746
   coverage_end: "2026-11-22"
@@ -319,6 +319,11 @@ box_office:
       gross: 239027
       attendance: 8076
       capacity_pct: 75.67
+      performances: 8
+    - week: "1987-12-06"
+      gross: 240763
+      attendance: 8747
+      capacity_pct: 82.0
       performances: 8
     - week: "1987-12-13"
       gross: 242544
@@ -522,7 +527,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -669,14 +674,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 22 |
+| Reported weeks | 23 |
 | First report | 1987-11-08 |
 | Last report | 1988-04-10 |
-| Total gross | $3,945,536 |
-| Paid attendance | 155,304 |
-| Reported performances | 161 |
-| Average ticket | $25.41 |
-| Average capacity | 69.4% |
+| Total gross | $4,186,299 |
+| Paid attendance | 164,051 |
+| Reported performances | 169 |
+| Average ticket | $25.52 |
+| Average capacity | 69.9% |
 | Best week | 1988-01-03 · $276,746 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -716,6 +721,6 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Breaking the Code](https://en.wikipedia.org/wiki/Breaking_the_Code) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/breaking-the-code-4488): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

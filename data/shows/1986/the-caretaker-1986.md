@@ -196,24 +196,64 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1986-01-19"
-  last_week: "1986-01-19"
-  weeks: 1
-  total_gross: 37767
-  total_attendance: 2563
-  total_performances: null
-  average_ticket: 14.74
-  average_capacity_pct: 48.1
-  best_week: "1986-01-19"
-  best_week_gross: 37767
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1986-01-12"
+  last_week: "1986-03-09"
+  weeks: 9
+  total_gross: 385496
+  total_attendance: 24335
+  total_performances: 45
+  average_ticket: 15.84
+  average_capacity_pct: 52.2
+  best_week: "1986-02-16"
+  best_week_gross: 54768
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1986-01-12"
+      gross: 14855
+      attendance: 879
+      capacity_pct: 31.0
+      performances: 0
     - week: "1986-01-19"
       gross: 37767
       attendance: 2563
       capacity_pct: 48.1
       performances: 0
+    - week: "1986-01-26"
+      gross: 45556
+      attendance: 3067
+      capacity_pct: 58.0
+      performances: 0
+    - week: "1986-02-02"
+      gross: 41669
+      attendance: 2446
+      capacity_pct: 46.0
+      performances: 5
+    - week: "1986-02-09"
+      gross: 53411
+      attendance: 3132
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1986-02-16"
+      gross: 54768
+      attendance: 3276
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1986-02-23"
+      gross: 49864
+      attendance: 3170
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1986-03-02"
+      gross: 44543
+      attendance: 2850
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1986-03-09"
+      gross: 43063
+      attendance: 2952
+      capacity_pct: 55.0
+      performances: 8
 wikipedia:
   title: "The Caretaker (play)"
   url: "https://en.wikipedia.org/wiki/The_Caretaker_%28play%29"
@@ -251,7 +291,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
 ---
@@ -376,15 +416,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1 |
-| First report | 1986-01-19 |
-| Last report | 1986-01-19 |
-| Total gross | $37,767 |
-| Paid attendance | 2,563 |
-| Reported performances | unknown |
-| Average ticket | $14.74 |
-| Average capacity | 48.1% |
-| Best week | 1986-01-19 · $37,767 |
+| Reported weeks | 9 |
+| First report | 1986-01-12 |
+| Last report | 1986-03-09 |
+| Total gross | $385,496 |
+| Paid attendance | 24,335 |
+| Reported performances | 45 |
+| Average ticket | $15.84 |
+| Average capacity | 52.2% |
+| Best week | 1986-02-16 · $54,768 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -436,4 +476,4 @@ It appears to Davies that "the damn light's gone now", but, it becomes clear tha
 - `wikipedia` — [The Caretaker (play)](https://en.wikipedia.org/wiki/The_Caretaker_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-caretaker-circle-in-the-square-theatre-vault-0000003259): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-caretaker-4397): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

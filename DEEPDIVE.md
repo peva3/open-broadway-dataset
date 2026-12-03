@@ -83,6 +83,31 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-03 — The League publishes its own grosses, and forgot to say so
+
+The box-office gap looked like a paywall problem: Variety ends in 1961, Playbill
+starts in 1985, and 1962-84 lives in trade press nobody can read for free. Half
+of that is true. While probing IBDB's `robots.txt` after the credit harvest I
+found `Disallow: /grosses-production/`, and testing the path showed it renders
+the ordinary production page — which is when the page source turned out to
+contain `var grossdata`, the Broadway League's weekly report for every season
+the production played, keyed to the season selector's `<option>` order. It is
+embedded, not fetched; one page load yields the whole run.
+
+The data starts with the 1980-81 season, so it closes 1980-84 and fills holes
+inside Playbill's coverage rather than the 1962-79 hole. Across the pages
+already downloaded for the credit harvest it added 8,256 weeks and 256
+productions (55,430 → 63,686 weeks, 1,674 → 1,930 series). Against Playbill on
+45,577 overlapping weeks it agrees within a dollar 98.9% of the time; the
+exceptions are factor-of-two rows where Playbill splits a short week, and the
+merge rule — existing row wins, IBDB only fills gaps — keeps those out.
+
+The lesson repeats the IBDB one: an endpoint a site disallows in robots.txt may
+still be the same content it already serves, and data can be cheaper to read
+than to scrape. Read the page source before assuming a table is behind an API.
+
+
+
 ### 2026-12-03 — The Times was readable; the tables were not there
 
 Two mistakes and one source fact closed the 1927–1930 *New York Times* window.

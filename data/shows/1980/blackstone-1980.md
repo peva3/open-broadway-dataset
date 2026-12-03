@@ -315,19 +315,74 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-08-17"
+  weeks: 11
+  total_gross: 850608
+  total_attendance: 59851
+  total_performances: 88
+  average_ticket: 14.21
+  average_capacity_pct: 41.0
+  best_week: "1980-06-29"
+  best_week_gross: 115258
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 67375
+      attendance: 4208
+      capacity_pct: 32.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 87222
+      attendance: 5676
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 108157
+      attendance: 7448
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 115258
+      attendance: 7841
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 71024
+      attendance: 5213
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 75260
+      attendance: 5293
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 68653
+      attendance: 5021
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 92303
+      attendance: 6879
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 54102
+      attendance: 3976
+      capacity_pct: 30.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 54266
+      attendance: 3897
+      capacity_pct: 29.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 56988
+      attendance: 4399
+      capacity_pct: 33.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -378,12 +433,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -395,6 +448,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -543,7 +599,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 1980-06-08 |
+| Last report | 1980-08-17 |
+| Total gross | $850,608 |
+| Paid attendance | 59,851 |
+| Reported performances | 88 |
+| Average ticket | $14.21 |
+| Average capacity | 41.0% |
+| Best week | 1980-06-29 · $115,258 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -568,15 +636,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackstone-3955): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

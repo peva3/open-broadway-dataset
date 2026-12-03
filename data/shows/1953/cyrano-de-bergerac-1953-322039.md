@@ -379,6 +379,14 @@ people:
       role: "Spanish adaptation"
       name: "Señor Tintore"
       person_id: "pbp-senortintore"
+    - department: "writing"
+      role: "Spanish adaptation by"
+      name: "Señor Vila"
+      person_id: "pbp-senorvila"
+    - department: "writing"
+      role: "Spanish adaptation by"
+      name: "Señor Tintore"
+      person_id: "pbp-senortintore"
     - department: "direction"
       role: "director (staging)"
       name: "Alejandro Ulloa"
@@ -387,12 +395,20 @@ people:
       role: "Staging"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Director"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
       name: "Ramon Batlle"
       person_id: "91241"
     - department: "design"
       role: "Scenic Design"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
@@ -572,6 +588,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alejandro Ulloa |
 | Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
@@ -580,6 +597,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ramon Batlle |
+| Scenic Designer | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
@@ -637,3 +655,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-broadhurst-theatre-vault-0000002079): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-13352): opening-night credits, orchestra and understudies.

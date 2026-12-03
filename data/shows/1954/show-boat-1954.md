@@ -868,10 +868,22 @@ people:
       role: "Musical Director"
       name: "Julius Rudel"
       person_id: "61356"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "assistant to the director"
       name: "Michael Shurtleff"
@@ -888,6 +900,10 @@ people:
       role: "Assistant to the Director"
       name: "Michael Shurtleff"
       person_id: "79177"
+    - department: "direction"
+      role: "Director"
+      name: "William Hammerstein"
+      person_id: "110796"
     - department: "design"
       role: "settings"
       name: "Howard Bay"
@@ -910,6 +926,18 @@ people:
       person_id: "56949"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -1159,6 +1187,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerome Kern |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Julius Rudel |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -1172,6 +1202,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Director | Michael Shurtleff |
+| Director | William Hammerstein |
 | Staging | William Hammerstein |
 | assistant to the director | Michael Shurtleff |
 | director (staging) | William Hammerstein |
@@ -1181,8 +1212,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boyt |
+| Costume Designer | John Boyt |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | John Boyt |
 | lighting designer | Jean Rosenthal |
 | settings | Howard Bay |
@@ -1253,3 +1287,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/show-boatbroadway-city-center-1954): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-boat-477951): opening-night credits, orchestra and understudies.

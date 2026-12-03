@@ -508,15 +508,15 @@ people:
       character: "Dixie"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2008-02-17"
   last_week: "2008-06-22"
-  weeks: 18
-  total_gross: 11920646
-  total_attendance: 153816
-  total_performances: 117
-  average_ticket: 77.5
-  average_capacity_pct: 91.5
+  weeks: 19
+  total_gross: 12603337
+  total_attendance: 162346
+  total_performances: 125
+  average_ticket: 77.63
+  average_capacity_pct: 91.4
   best_week: "2008-06-22"
   best_week_gross: 784781
   coverage_end: "2026-11-22"
@@ -580,6 +580,11 @@ box_office:
       gross: 504854
       attendance: 7382
       capacity_pct: 79.0
+      performances: 8
+    - week: "2008-05-11"
+      gross: 682691
+      attendance: 8530
+      capacity_pct: 91.0
       performances: 8
     - week: "2008-05-18"
       gross: 651472
@@ -661,7 +666,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -854,14 +859,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 18 |
+| Reported weeks | 19 |
 | First report | 2008-02-17 |
 | Last report | 2008-06-22 |
-| Total gross | $11,920,646 |
-| Paid attendance | 153,816 |
-| Reported performances | 117 |
-| Average ticket | $77.50 |
-| Average capacity | 91.5% |
+| Total gross | $12,603,337 |
+| Paid attendance | 162,346 |
+| Reported performances | 125 |
+| Average ticket | $77.63 |
+| Average capacity | 91.4% |
 | Best week | 2008-06-22 · $784,781 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -901,5 +906,5 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-broadhurst-theatre-vault-0000001990): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cat-on-a-hot-tin-roof-474986): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

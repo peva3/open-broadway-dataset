@@ -506,6 +506,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cuigy"
+      performer: "Joseph V. De Santis"
+      person_id: "ibdbp-josephvdesantis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -530,12 +537,20 @@ people:
       role: "Staging"
       name: "Walter Hampden"
       person_id: "109095"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hampden"
+      person_id: "109095"
     - department: "design"
       role: "scenic designer"
       name: "Claude Bragdon"
       person_id: "18754"
     - department: "design"
       role: "Scenic Design"
+      name: "Claude Bragdon"
+      person_id: "18754"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Claude Bragdon"
       person_id: "18754"
   producers:
@@ -679,6 +694,7 @@ No pre-Broadway engagement recorded.
 | Citizen's Son | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Citizen's Son | Robert B. Mantell, Jr. |
 | Cuigy | Joe De Santis |
+| Cuigy | Joseph V. De Santis |
 | Cyrano de Bergerac | Walter Hampden |
 | D'Artagnan; Cadet of Gascoyne | John P Marquand |
 | Intellectual/Precieuses | Bessie Beatty |
@@ -728,6 +744,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hampden |
 | Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
@@ -736,6 +753,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Claude Bragdon |
+| Scenic Designer | Claude Bragdon |
 | scenic designer | Claude Bragdon |
 
 ## Producing and Management
@@ -790,3 +808,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-new-amsterdam-theatre-vault-0000013302): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-11548): opening-night credits, orchestra and understudies.

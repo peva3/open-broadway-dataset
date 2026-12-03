@@ -104,19 +104,44 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-01-22"
+  last_week: "1984-02-19"
+  weeks: 5
+  total_gross: 430841
+  total_attendance: 25841
+  total_performances: 37
+  average_ticket: 16.67
+  average_capacity_pct: 67.8
+  best_week: "1984-02-19"
+  best_week_gross: 126302
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-01-22"
+      gross: 44882
+      attendance: 2963
+      capacity_pct: 39.0
+      performances: 5
+    - week: "1984-01-29"
+      gross: 73622
+      attendance: 4598
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 83587
+      attendance: 5014
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 102448
+      attendance: 6050
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 126302
+      attendance: 7216
+      capacity_pct: 95.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -167,12 +192,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -184,6 +207,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -286,7 +312,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1984-01-22 |
+| Last report | 1984-02-19 |
+| Total gross | $430,841 |
+| Paid attendance | 25,841 |
+| Reported performances | 37 |
+| Average ticket | $16.67 |
+| Average capacity | 67.8% |
+| Best week | 1984-02-19 · $126,302 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -311,16 +349,16 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ian-mckellen-acting-shakespeare-4331): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

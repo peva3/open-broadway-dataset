@@ -332,6 +332,10 @@ people:
       role: "bookwriter/lyricist"
       name: "\"i\" Dorothy Donnelly"
       person_id: "25032"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
     - department: "writing"
       role: "source material (based on operetta)"
       name: "AM Willner"
@@ -368,12 +372,20 @@ people:
       role: "Source Material (Melodies)"
       name: "Heinrich Berte"
       person_id: "44941"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Donnelly"
+      person_id: "25031"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Scanlon"
       person_id: "28274"
     - department: "direction"
       role: "Staging"
+      name: "Edward Scanlon"
+      person_id: "28274"
+    - department: "direction"
+      role: "Director"
       name: "Edward Scanlon"
       person_id: "28274"
   producers:
@@ -386,6 +398,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -545,12 +560,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Dorothy Donnelly |
 | bookwriter/lyricist | "i" Dorothy Donnelly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Scanlon |
 | Staging | Edward Scanlon |
 | director (staging) | Edward Scanlon |
 
@@ -562,7 +579,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -614,3 +631,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blossom Time](https://en.wikipedia.org/wiki/Blossom_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blossom-time-11333): opening-night credits, orchestra and understudies.

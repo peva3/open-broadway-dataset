@@ -324,19 +324,49 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-02-22"
+  last_week: "1981-03-29"
+  weeks: 6
+  total_gross: 457962
+  total_attendance: 26253
+  total_performances: 12
+  average_ticket: 17.44
+  average_capacity_pct: 57.5
+  best_week: "1981-03-01"
+  best_week_gross: 95574
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-02-22"
+      gross: 46301
+      attendance: 2252
+      capacity_pct: 69.0
+      performances: 0
+    - week: "1981-03-01"
+      gross: 95574
+      attendance: 5349
+      capacity_pct: 61.0
+      performances: 0
+    - week: "1981-03-08"
+      gross: 91618
+      attendance: 4826
+      capacity_pct: 55.0
+      performances: 0
+    - week: "1981-03-15"
+      gross: 89931
+      attendance: 5625
+      capacity_pct: 65.0
+      performances: 0
+    - week: "1981-03-22"
+      gross: 89342
+      attendance: 5625
+      capacity_pct: 65.0
+      performances: 4
+    - week: "1981-03-29"
+      gross: 45196
+      attendance: 2576
+      capacity_pct: 30.0
+      performances: 8
 wikipedia:
   title: "Lolita (play)"
   url: "https://en.wikipedia.org/wiki/Lolita_%28play%29"
@@ -355,11 +385,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -377,6 +405,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Lolita
@@ -525,7 +556,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 6 |
+| First report | 1981-02-22 |
+| Last report | 1981-03-29 |
+| Total gross | $457,962 |
+| Paid attendance | 26,253 |
+| Reported performances | 12 |
+| Average ticket | $17.44 |
+| Average capacity | 57.5% |
+| Best week | 1981-03-01 · $95,574 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -542,16 +585,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lolita (play)](https://en.wikipedia.org/wiki/Lolita_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lolita-4102): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

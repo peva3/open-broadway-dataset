@@ -481,3 +481,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [L'Aiglon](https://en.wikipedia.org/wiki/L%27Aiglon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/laiglon-10533): opening-night credits, orchestra and understudies.

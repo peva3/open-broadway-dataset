@@ -4512,15 +4512,15 @@ people:
       character: "Young Eponine"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1987-03-01"
   last_week: "2003-05-18"
-  weeks: 845
-  total_gross: 405696051
-  total_attendance: 8911153
-  total_performances: 6648
-  average_ticket: 45.53
-  average_capacity_pct: 89.8
+  weeks: 846
+  total_gross: 406244731
+  total_attendance: 8925169
+  total_performances: 6656
+  average_ticket: 45.52
+  average_capacity_pct: 89.9
   best_week: "2003-01-05"
   best_week_gross: 854775
   coverage_end: "2026-11-22"
@@ -5069,6 +5069,11 @@ box_office:
       gross: 562850
       attendance: 14046
       capacity_pct: 100.21
+      performances: 8
+    - week: "1989-04-09"
+      gross: 548680
+      attendance: 14016
+      capacity_pct: 100.0
       performances: 8
     - week: "1989-04-16"
       gross: 548680
@@ -9296,7 +9301,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -10234,14 +10239,14 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 845 |
+| Reported weeks | 846 |
 | First report | 1987-03-01 |
 | Last report | 2003-05-18 |
-| Total gross | $405,696,051 |
-| Paid attendance | 8,911,153 |
-| Reported performances | 6,648 |
-| Average ticket | $45.53 |
-| Average capacity | 89.8% |
+| Total gross | $406,244,731 |
+| Paid attendance | 8,925,169 |
+| Reported performances | 6,656 |
+| Average ticket | $45.52 |
+| Average capacity | 89.9% |
 | Best week | 2003-01-05 · $854,775 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -10318,6 +10323,6 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/les-miserables-4443): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

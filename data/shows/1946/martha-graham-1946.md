@@ -54,6 +54,18 @@ people:
       role: "Costume Design"
       name: "Edythe Gilfond"
       person_id: "28651"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Isamu Noguchi"
+      person_id: "49019"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Philip Stapp"
+      person_id: "89854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edythe Gilfond"
+      person_id: "28651"
   producers:
     - role: "producer"
       name: "Martha Graham"
@@ -174,7 +186,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edythe Gilfond |
+| Costume Designer | Edythe Gilfond |
 | Scenic Design | Isamu Noguchi, Philip Stapp |
+| Scenic Designer | Isamu Noguchi, Philip Stapp |
 | costume designer | Edythe Gilfond |
 | scenic designer | Philip Stapp |
 
@@ -231,3 +245,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/martha-graham-1764): opening-night credits, orchestra and understudies.

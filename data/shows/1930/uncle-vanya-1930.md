@@ -109,6 +109,10 @@ people:
       role: "Staging"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "costume designer"
       name: "Herman Patrick Tappe"
@@ -119,6 +123,14 @@ people:
       person_id: "46831"
     - department: "design"
       role: "Costume Design"
+      name: "Fania Mindell"
+      person_id: "pbp-faniamindell"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Herman Patrick Tappe"
+      person_id: "46831"
+    - department: "design"
+      role: "Costume Designer"
       name: "Fania Mindell"
       person_id: "pbp-faniamindell"
   producers:
@@ -133,6 +145,9 @@ people:
       name: "Richard Maney"
       person_id: "92951"
     - role: "General Manager"
+      name: "Richard Maney"
+      person_id: "92951"
+    - role: "Press Representative"
       name: "Richard Maney"
       person_id: "92951"
   orchestra: []
@@ -259,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | Staging | Jed Harris |
 
 ## Design
@@ -266,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fania Mindell, Herman Patrick Tappe |
+| Costume Designer | Fania Mindell, Herman Patrick Tappe |
 | costume designer | Herman Patrick Tappe |
 
 ## Producing and Management
@@ -280,6 +297,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Richard Maney |
+| Press Representative | Richard Maney |
 | general manager | Richard Maney |
 
 ## Orchestra
@@ -332,3 +350,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-cort-theatre-vault-0000003642): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/uncle-vanya-11102): opening-night credits, orchestra and understudies.

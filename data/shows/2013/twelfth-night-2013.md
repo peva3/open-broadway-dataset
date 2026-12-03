@@ -504,19 +504,109 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "2013-10-20"
+  last_week: "2014-02-16"
+  weeks: 18
+  total_gross: 13930965
+  total_attendance: 147748
+  total_performances: 113
+  average_ticket: 94.29
+  average_capacity_pct: 99.7
+  best_week: "2014-02-16"
+  best_week_gross: 944755
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "2013-10-20"
+      gross: 468429
+      attendance: 6129
+      capacity_pct: 97.0
+      performances: 0
+    - week: "2013-10-27"
+      gross: 669342
+      attendance: 8143
+      capacity_pct: 97.0
+      performances: 0
+    - week: "2013-11-03"
+      gross: 590481
+      attendance: 7988
+      capacity_pct: 95.0
+      performances: 0
+    - week: "2013-11-10"
+      gross: 491847
+      attendance: 8263
+      capacity_pct: 98.0
+      performances: 2
+    - week: "2013-11-17"
+      gross: 686649
+      attendance: 8238
+      capacity_pct: 98.0
+      performances: 8
+    - week: "2013-11-24"
+      gross: 715799
+      attendance: 8484
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-12-01"
+      gross: 826487
+      attendance: 8165
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2013-12-08"
+      gross: 794894
+      attendance: 8120
+      capacity_pct: 97.0
+      performances: 8
+    - week: "2013-12-15"
+      gross: 805442
+      attendance: 8368
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2013-12-22"
+      gross: 845435
+      attendance: 8524
+      capacity_pct: 101.0
+      performances: 8
+    - week: "2013-12-29"
+      gross: 786377
+      attendance: 7464
+      capacity_pct: 101.0
+      performances: 7
+    - week: "2014-01-05"
+      gross: 871219
+      attendance: 8561
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2014-01-12"
+      gross: 852893
+      attendance: 8562
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2014-01-19"
+      gross: 881048
+      attendance: 8571
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2014-01-26"
+      gross: 878829
+      attendance: 8410
+      capacity_pct: 100.0
+      performances: 8
+    - week: "2014-02-02"
+      gross: 907006
+      attendance: 8586
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2014-02-09"
+      gross: 914033
+      attendance: 8585
+      capacity_pct: 102.0
+      performances: 8
+    - week: "2014-02-16"
+      gross: 944755
+      attendance: 8587
+      capacity_pct: 102.0
+      performances: 8
 wikipedia:
   title: "Twelfth Night"
   url: "https://en.wikipedia.org/wiki/Twelfth_Night"
@@ -805,10 +895,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -824,6 +912,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1013,7 +1104,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 2013-10-20 |
+| Last report | 2014-02-16 |
+| Total gross | $13,930,965 |
+| Paid attendance | 147,748 |
+| Reported performances | 113 |
+| Average ticket | $94.29 |
+| Average capacity | 99.7% |
+| Best week | 2014-02-16 · $944,755 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1061,11 +1164,8 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1073,5 +1173,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/twelfth-night-494842): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

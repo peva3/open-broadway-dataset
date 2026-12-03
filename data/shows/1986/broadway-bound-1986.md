@@ -398,19 +398,129 @@ people:
       character: "Understudy"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1987-05-03"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1986-11-30"
   last_week: "1988-09-25"
-  weeks: 71
-  total_gross: 9859625
-  total_attendance: 407788
-  total_performances: 568
-  average_ticket: 24.18
-  average_capacity_pct: 60.5
-  best_week: "1987-06-14"
-  best_week_gross: 256682
+  weeks: 96
+  total_gross: 15991551
+  total_attendance: 612247
+  total_performances: 756
+  average_ticket: 26.12
+  average_capacity_pct: 67.2
+  best_week: "1987-01-04"
+  best_week_gross: 319508
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1986-11-30"
+      gross: 202977
+      attendance: 7224
+      capacity_pct: 76.0
+      performances: 0
+    - week: "1986-12-07"
+      gross: 179728
+      attendance: 6009
+      capacity_pct: 63.0
+      performances: 4
+    - week: "1986-12-14"
+      gross: 257625
+      attendance: 8754
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1986-12-21"
+      gross: 264868
+      attendance: 9257
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1986-12-28"
+      gross: 310156
+      attendance: 9698
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1987-01-04"
+      gross: 319508
+      attendance: 9718
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1987-01-11"
+      gross: 282955
+      attendance: 9420
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1987-01-18"
+      gross: 279137
+      attendance: 9370
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1987-01-25"
+      gross: 269052
+      attendance: 8771
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1987-02-01"
+      gross: 229668
+      attendance: 7511
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1987-02-08"
+      gross: 225929
+      attendance: 7235
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1987-02-15"
+      gross: 241017
+      attendance: 7597
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1987-02-22"
+      gross: 254810
+      attendance: 8302
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1987-03-01"
+      gross: 212667
+      attendance: 6957
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1987-03-08"
+      gross: 223641
+      attendance: 7486
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1987-03-15"
+      gross: 249826
+      attendance: 8206
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1987-03-22"
+      gross: 257370
+      attendance: 8548
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1987-03-29"
+      gross: 252460
+      attendance: 8271
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1987-04-05"
+      gross: 230439
+      attendance: 7564
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1987-04-12"
+      gross: 217821
+      attendance: 7184
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1987-04-19"
+      gross: 237255
+      attendance: 8143
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1987-04-26"
+      gross: 237917
+      attendance: 7835
+      capacity_pct: 83.0
+      performances: 8
     - week: "1987-05-03"
       gross: 233290
       attendance: 7699
@@ -445,6 +555,21 @@ box_office:
       gross: 256682
       attendance: 9043
       capacity_pct: 95.31
+      performances: 8
+    - week: "1987-06-21"
+      gross: 245559
+      attendance: 8712
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1987-06-28"
+      gross: 251262
+      attendance: 8892
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1987-07-05"
+      gross: 198279
+      attendance: 7795
+      capacity_pct: 82.0
       performances: 8
     - week: "1987-07-12"
       gross: 194335
@@ -892,7 +1017,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -1059,15 +1184,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 71 |
-| First report | 1987-05-03 |
+| Reported weeks | 96 |
+| First report | 1986-11-30 |
 | Last report | 1988-09-25 |
-| Total gross | $9,859,625 |
-| Paid attendance | 407,788 |
-| Reported performances | 568 |
-| Average ticket | $24.18 |
-| Average capacity | 60.5% |
-| Best week | 1987-06-14 · $256,682 |
+| Total gross | $15,991,551 |
+| Paid attendance | 612,247 |
+| Reported performances | 756 |
+| Average ticket | $26.12 |
+| Average capacity | 67.2% |
+| Best week | 1987-01-04 · $319,508 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -1109,5 +1234,5 @@ In the third and last play of Neil Simon's Brighton Beach trilogy, Eugene Jerome
 - `wikipedia` — [Broadway Bound](https://en.wikipedia.org/wiki/Broadway_Bound) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/broadway-bound-4434): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

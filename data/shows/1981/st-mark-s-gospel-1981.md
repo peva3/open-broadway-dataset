@@ -105,19 +105,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-05-17"
+  last_week: "1981-05-31"
+  weeks: 3
+  total_gross: 19000
+  total_attendance: 4000
+  total_performances: 22
+  average_ticket: 4.75
+  average_capacity_pct: 36.3
+  best_week: "1981-05-24"
+  best_week_gross: 7000
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-05-17"
+      gross: 5000
+      attendance: 1000
+      capacity_pct: 33.0
+      performances: 6
+    - week: "1981-05-24"
+      gross: 7000
+      attendance: 1500
+      capacity_pct: 38.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 7000
+      attendance: 1500
+      capacity_pct: 38.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -138,13 +153,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -157,6 +170,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # St. Mark's Gospel
@@ -249,7 +265,19 @@ No other credits credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1981-05-17 |
+| Last report | 1981-05-31 |
+| Total gross | $19,000 |
+| Paid attendance | 4,000 |
+| Reported performances | 22 |
+| Average ticket | $4.75 |
+| Average capacity | 36.3% |
+| Best week | 1981-05-24 · $7,000 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -268,15 +296,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/st-marks-gospel-4121): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

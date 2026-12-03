@@ -483,19 +483,69 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-09-28"
+  last_week: "1980-11-30"
+  weeks: 10
+  total_gross: 800493
+  total_attendance: 65688
+  total_performances: 60
+  average_ticket: 12.19
+  average_capacity_pct: 68.7
+  best_week: "1980-11-30"
+  best_week_gross: 91625
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-09-28"
+      gross: 63323
+      attendance: 6801
+      capacity_pct: 80.0
+      performances: 0
+    - week: "1980-10-05"
+      gross: 68293
+      attendance: 8287
+      capacity_pct: 85.0
+      performances: 0
+    - week: "1980-10-12"
+      gross: 79122
+      attendance: 7015
+      capacity_pct: 72.0
+      performances: 4
+    - week: "1980-10-19"
+      gross: 90783
+      attendance: 7649
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 85780
+      attendance: 5524
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 76634
+      attendance: 5201
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 74846
+      attendance: 5137
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 85545
+      attendance: 6415
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 84542
+      attendance: 6902
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 91625
+      attendance: 6757
+      capacity_pct: 70.0
+      performances: 8
 wikipedia:
   title: "The Suicide (play)"
   url: "https://en.wikipedia.org/wiki/The_Suicide_%28play%29"
@@ -544,10 +594,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -563,6 +611,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -751,7 +802,19 @@ No guest appearances recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1980-09-28 |
+| Last report | 1980-11-30 |
+| Total gross | $800,493 |
+| Paid attendance | 65,688 |
+| Reported performances | 60 |
+| Average ticket | $12.19 |
+| Average capacity | 68.7% |
+| Best week | 1980-11-30 · $91,625 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -774,16 +837,14 @@ A young, unemployed man, Semyon, believes the answer to his problems is to learn
 
 ## Data Gaps
 
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Suicide (play)](https://en.wikipedia.org/wiki/The_Suicide_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-suicide-3970): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

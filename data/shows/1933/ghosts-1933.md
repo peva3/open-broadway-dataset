@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "George H Brennan"
       person_id: "38832"
+    - department: "direction"
+      role: "Director"
+      name: "George H Brennan"
+      person_id: "38832"
   producers:
     - role: "Producer"
       name: "George H Brennan"
@@ -247,6 +251,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George H Brennan |
 | Staging | George H Brennan |
 | director (staging) | George H Brennan |
 
@@ -306,3 +311,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghosts (play)](https://en.wikipedia.org/wiki/Ghosts_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ghosts-9706): opening-night credits, orchestra and understudies.

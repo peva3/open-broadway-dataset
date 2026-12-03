@@ -502,19 +502,154 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-10-30"
+  last_week: "1984-04-29"
+  weeks: 27
+  total_gross: 3910951
+  total_attendance: 151562
+  total_performances: 191
+  average_ticket: 25.8
+  average_capacity_pct: 64.5
+  best_week: "1984-01-01"
+  best_week_gross: 263357
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-10-30"
+      gross: 122461
+      attendance: 4196
+      capacity_pct: 48.0
+      performances: 0
+    - week: "1983-11-06"
+      gross: 144540
+      attendance: 5225
+      capacity_pct: 60.0
+      performances: 0
+    - week: "1983-11-13"
+      gross: 138989
+      attendance: 5365
+      capacity_pct: 62.0
+      performances: 0
+    - week: "1983-11-20"
+      gross: 175974
+      attendance: 5246
+      capacity_pct: 60.0
+      performances: 7
+    - week: "1983-11-27"
+      gross: 234121
+      attendance: 7752
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1983-12-04"
+      gross: 214944
+      attendance: 7712
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1983-12-11"
+      gross: 222444
+      attendance: 7843
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1983-12-18"
+      gross: 190812
+      attendance: 6268
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1983-12-25"
+      gross: 168803
+      attendance: 5623
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1984-01-01"
+      gross: 263357
+      attendance: 8802
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1984-01-08"
+      gross: 158778
+      attendance: 5535
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1984-01-15"
+      gross: 157519
+      attendance: 5964
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1984-01-22"
+      gross: 149244
+      attendance: 5605
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1984-01-29"
+      gross: 140793
+      attendance: 5421
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1984-02-05"
+      gross: 124194
+      attendance: 5012
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1984-02-12"
+      gross: 131691
+      attendance: 5430
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1984-02-19"
+      gross: 132305
+      attendance: 5668
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1984-02-26"
+      gross: 124284
+      attendance: 4181
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1984-03-04"
+      gross: 112808
+      attendance: 5104
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1984-03-11"
+      gross: 121561
+      attendance: 5817
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1984-03-18"
+      gross: 112980
+      attendance: 5608
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1984-03-25"
+      gross: 104204
+      attendance: 4927
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1984-04-01"
+      gross: 89850
+      attendance: 4568
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-04-08"
+      gross: 86705
+      attendance: 4255
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1984-04-15"
+      gross: 97612
+      attendance: 4941
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1984-04-22"
+      gross: 88345
+      attendance: 4532
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1984-04-29"
+      gross: 101633
+      attendance: 4962
+      capacity_pct: 57.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -550,12 +685,10 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -567,6 +700,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "playbill"
     fields:
       - "awards"
@@ -737,7 +873,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 27 |
+| First report | 1983-10-30 |
+| Last report | 1984-04-29 |
+| Total gross | $3,910,951 |
+| Paid attendance | 151,562 |
+| Reported performances | 191 |
+| Average ticket | $25.80 |
+| Average capacity | 64.5% |
+| Best week | 1984-01-01 · $263,357 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -761,15 +909,15 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-tragedie-de-carmen-4238): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

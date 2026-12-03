@@ -1855,15 +1855,15 @@ people:
       character: "Ensemble; Ensemble"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2018-03-25"
-  last_week: "2026-11-22"
-  weeks: 365
-  total_gross: 553869665
-  total_attendance: 4332338
-  total_performances: 2835
-  average_ticket: 127.85
-  average_capacity_pct: 92.6
+  last_week: "2026-11-29"
+  weeks: 366
+  total_gross: 556322664
+  total_attendance: 4345002
+  total_performances: 2843
+  average_ticket: 128.04
+  average_capacity_pct: 92.7
   best_week: "2025-12-28"
   best_week_gross: 3709875
   coverage_end: "2026-11-22"
@@ -3693,6 +3693,11 @@ box_office:
       attendance: 11833
       capacity_pct: 91.19
       performances: 8
+    - week: "2026-11-29"
+      gross: 2452999
+      attendance: 12664
+      capacity_pct: 98.0
+      performances: 8
 wikipedia:
   title: "Harry Potter and the Cursed Child"
   url: "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child"
@@ -4288,7 +4293,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -4720,14 +4725,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 365 |
+| Reported weeks | 366 |
 | First report | 2018-03-25 |
-| Last report | 2026-11-22 |
-| Total gross | $553,869,665 |
-| Paid attendance | 4,332,338 |
-| Reported performances | 2,835 |
-| Average ticket | $127.85 |
-| Average capacity | 92.6% |
+| Last report | 2026-11-29 |
+| Total gross | $556,322,664 |
+| Paid attendance | 4,345,002 |
+| Reported performances | 2,843 |
+| Average ticket | $128.04 |
+| Average capacity | 92.7% |
 | Best week | 2025-12-28 · $3,709,875 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -4803,6 +4808,6 @@ Flags: `no-understudies`
 - `wikipedia` — [Harry Potter and the Cursed Child](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harry-potter-and-the-cursed-child-514844): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

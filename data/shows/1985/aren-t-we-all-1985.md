@@ -402,19 +402,54 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1985-06-09"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
+  first_week: "1985-04-21"
   last_week: "1985-07-21"
-  weeks: 7
-  total_gross: 1505392
-  total_attendance: 46983
-  total_performances: 56
-  average_ticket: 32.04
-  average_capacity_pct: 77.1
-  best_week: "1985-06-09"
-  best_week_gross: 249272
+  weeks: 14
+  total_gross: 3208200
+  total_attendance: 98681
+  total_performances: 93
+  average_ticket: 32.51
+  average_capacity_pct: 81.1
+  best_week: "1985-05-19"
+  best_week_gross: 282765
   coverage_end: "2026-11-22"
   weekly:
+    - week: "1985-04-21"
+      gross: 207798
+      attendance: 6604
+      capacity_pct: 76.0
+      performances: 0
+    - week: "1985-04-28"
+      gross: 218228
+      attendance: 7010
+      capacity_pct: 81.0
+      performances: 0
+    - week: "1985-05-05"
+      gross: 220096
+      attendance: 6684
+      capacity_pct: 77.0
+      performances: 5
+    - week: "1985-05-12"
+      gross: 261671
+      attendance: 7746
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1985-05-19"
+      gross: 282765
+      attendance: 8301
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1985-05-26"
+      gross: 278363
+      attendance: 8314
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1985-06-02"
+      gross: 233887
+      attendance: 7039
+      capacity_pct: 81.0
+      performances: 8
     - week: "1985-06-09"
       gross: 249272
       attendance: 7386
@@ -516,7 +551,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "playbill"
@@ -684,15 +719,15 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 7 |
-| First report | 1985-06-09 |
+| Reported weeks | 14 |
+| First report | 1985-04-21 |
 | Last report | 1985-07-21 |
-| Total gross | $1,505,392 |
-| Paid attendance | 46,983 |
-| Reported performances | 56 |
-| Average ticket | $32.04 |
-| Average capacity | 77.1% |
-| Best week | 1985-06-09 · $249,272 |
+| Total gross | $3,208,200 |
+| Paid attendance | 98,681 |
+| Reported performances | 93 |
+| Average ticket | $32.51 |
+| Average capacity | 81.1% |
+| Best week | 1985-05-19 · $282,765 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
 The weekly source ends on 2026-11-22; later weeks are not recorded.
@@ -728,5 +763,5 @@ Meanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Aren't We All?](https://en.wikipedia.org/wiki/Aren%27t_We_All%3F) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/arent-we-all-4371): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

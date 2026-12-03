@@ -247,7 +247,7 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martin an Orderly"
+    - character: "Martin (an Orderly)"
       performer: "Bob Lewis"
       person_id: "ibdbp-boblewis"
       billing: null
@@ -278,6 +278,10 @@ people:
       role: "Director"
       name: "Cheryl Crawford"
       person_id: "17495"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Chertoff"
+      person_id: "2596"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -288,7 +292,13 @@ people:
     - role: "Producer"
       name: "The Group Theatre, Inc."
       person_id: "ibdbp-thegrouptheatreinc"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - role: "Press Representative"
+      name: "Helen Deutsch"
+      person_id: "45129"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,7 +341,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -404,7 +413,7 @@ No pre-Broadway engagement recorded.
 | Karl Taussig | Walter Coy |
 | Major Duhring | Roman Bohnen |
 | Martin | Robert Lewis |
-| Martin an Orderly | Bob Lewis |
+| Martin (an Orderly) | Bob Lewis |
 | Other Prisoner | Paul Morrison |
 | Performer | Dane Clark |
 | Schlupp | Russell Collins |
@@ -443,7 +452,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Designer | Alexander Chertoff |
 
 ## Producing and Management
 
@@ -454,7 +465,10 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Helen Deutsch |
+| Stage Manager | Paul Morrison |
 
 ## Orchestra
 
@@ -485,7 +499,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -498,4 +511,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Till the Day I Die](https://en.wikipedia.org/wiki/Till_the_Day_I_Die) (CC BY-SA).
-- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/till-the-day-i-die-9727): opening-night credits, orchestra and understudies.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/till-the-day-i-die-528848): opening-night credits, orchestra and understudies.

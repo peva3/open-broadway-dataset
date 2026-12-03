@@ -287,6 +287,10 @@ people:
       role: "Assistant Director"
       name: "Richard Baldridge"
       person_id: "92488"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Lemuel Ayers"
@@ -299,6 +303,14 @@ people:
       role: "Costume Design"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -306,7 +318,19 @@ people:
     - role: "Producer"
       name: "New York City Drama Company"
       person_id: "ibdbp-newyorkcitydramacompany"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Gilman Haskell"
+      person_id: "40570"
+    - role: "Stage Manager"
+      name: "MacGregor Gibb"
+      person_id: "71170"
+    - role: "Stage Manager"
+      name: "Richard Baldridge"
+      person_id: "92488"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,7 +373,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -460,6 +483,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Richard Baldridge |
 | Choreographer | Todd Bolender |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | choreographer | Todd Bolender |
 | director (staging) | Albert Marre |
@@ -469,7 +493,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lemuel Ayers |
+| Costume Designer | Lemuel Ayers |
 | Scenic Design | Lemuel Ayers |
+| Scenic Designer | Lemuel Ayers |
 | costume designer | Lemuel Ayers |
 
 ## Producing and Management
@@ -481,7 +507,11 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Gilman Haskell |
+| Press Representative | Philip Bloom |
+| Stage Manager | MacGregor Gibb, Richard Baldridge |
 
 ## Orchestra
 
@@ -519,7 +549,6 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -531,3 +560,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merchant-of-venice-477780): opening-night credits, orchestra and understudies.

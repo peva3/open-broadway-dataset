@@ -165,19 +165,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1983-03-20"
+  last_week: "1983-04-03"
+  weeks: 3
+  total_gross: 623263
+  total_attendance: 23678
+  total_performances: 22
+  average_ticket: 26.32
+  average_capacity_pct: 72.3
+  best_week: "1983-03-27"
+  best_week_gross: 411161
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1983-03-20"
+      gross: 195296
+      attendance: 6704
+      capacity_pct: 64.0
+      performances: 7
+    - week: "1983-03-27"
+      gross: 411161
+      attendance: 16071
+      capacity_pct: 82.0
+      performances: 15
+    - week: "1983-04-03"
+      gross: 16806
+      attendance: 903
+      capacity_pct: 71.0
+      performances: 0
 wikipedia:
   title: null
   url: null
@@ -198,13 +213,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -217,6 +230,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Aznavour
@@ -323,7 +339,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1983-03-20 |
+| Last report | 1983-04-03 |
+| Total gross | $623,263 |
+| Paid attendance | 23,678 |
+| Reported performances | 22 |
+| Average ticket | $26.32 |
+| Average capacity | 72.3% |
+| Best week | 1983-03-27 · $411,161 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -342,15 +370,15 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aznavour-13053): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

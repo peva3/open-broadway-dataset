@@ -425,6 +425,10 @@ people:
       role: "Staging"
       name: "John Koenig"
       person_id: "90520"
+    - department: "direction"
+      role: "Director"
+      name: "John Koenig"
+      person_id: "90520"
     - department: "design"
       role: "costume designer"
       name: "Grace Houston"
@@ -435,6 +439,14 @@ people:
       person_id: "41564"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Grace Houston"
+      person_id: "41564"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -626,6 +638,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Koenig |
 | Staging | John Koenig |
 | director (staging) | John Koenig |
 
@@ -634,7 +647,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Grace Houston |
+| Costume Designer | Grace Houston |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | costume designer | Grace Houston |
 
 ## Producing and Management
@@ -697,3 +712,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What Every Woman Knows (play)](https://en.wikipedia.org/wiki/What_Every_Woman_Knows_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-every-woman-knows-478082): opening-night credits, orchestra and understudies.

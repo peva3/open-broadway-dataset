@@ -407,6 +407,10 @@ people:
       role: "Staging"
       name: "Walter Hampden"
       person_id: "109095"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Hampden"
+      person_id: "109095"
   producers:
     - role: "Producer"
       name: "Walter Hampden"
@@ -580,6 +584,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Hampden |
 | Staging | Walter Hampden |
 | director (staging) | Walter Hampden |
 
@@ -641,3 +646,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-hampdens-theatre-vault-0000011915): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-10807): opening-night credits, orchestra and understudies.

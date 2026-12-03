@@ -37,6 +37,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Servants"
+      performer: "Arnold Bankston III"
+      person_id: "ibdbp-arnoldbankstoniii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercutio (kinsman to the prince and friend to Romeo)"
+      performer: "Christian Baskous"
+      person_id: "17805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servants"
+      performer: "Deborah Bremer"
+      person_id: "ibdbp-deborahbremer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servants"
+      performer: "Rocky Carroll"
+      person_id: "95247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Ivonne Coll"
+      person_id: "49157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capulet"
+      performer: "Keith David"
+      person_id: "62974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen"
+      performer: "Mariye Inouye"
+      person_id: "ibdbp-mariyeinouye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benvolio (nephew to Montague and friend to Romeo)"
+      performer: "Jeffery Logan"
+      person_id: "ibdbp-jefferylogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montague"
+      performer: "Jordan Lund"
+      person_id: "ibdbp-jordanlund"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Montague (wife to Montague)"
+      performer: "Judith Moreland"
+      person_id: "ibdbp-judithmoreland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romeo (son of Montague)"
+      performer: "Rene Moreno"
+      person_id: "ibdbp-renemoreno"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregory (servant to Capulet)"
+      performer: "James Puig"
+      person_id: "52040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sampson (servant to Capulet)"
+      performer: "Mac Randall"
+      person_id: "ibdbp-macrandall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paris (a young nobleman, kinsman to the prince)"
+      performer: "Michael Rivera"
+      person_id: "79113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tybalt (nephew to Lady Capulet)"
+      performer: "René Rivera"
+      person_id: "92267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Capulet (wife to Capulet)"
+      performer: "Ching Valdes Aran"
+      person_id: "17625"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -61,6 +173,10 @@ people:
       role: "Director"
       name: "Estelle Parsons"
       person_id: "31796"
+    - department: "direction"
+      role: "Fight Choreographier"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -85,6 +201,18 @@ people:
       role: "Lighting Design"
       name: "Victor En Yu Tan"
       person_id: "pbp-victorenyutan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Victor En Yu Tan"
+      person_id: "pbp-victorenyutan"
   producers:
     - role: "producer"
       name: "Joseph Papp"
@@ -92,7 +220,28 @@ people:
     - role: "Producer"
       name: "Joseph Papp"
       person_id: "59906"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "General Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "Production Stage Manager"
+      name: "Lisa Ledwich"
+      person_id: "68012"
+    - role: "Assistant Stage Manager"
+      name: "Lloyd Davis Jr."
+      person_id: "ibdbp-lloyddavisjr"
+    - role: "Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "Casting"
+      name: "James Mulkin"
+      person_id: "pbp-jamesmulkin"
+    - role: "Fight Captain"
+      name: "Rocky Carroll"
+      person_id: "95247"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -135,7 +284,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -187,7 +335,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Benvolio (nephew to Montague and friend to Romeo) | Jeffery Logan |
+| Capulet | Keith David |
+| Citizen | Ivonne Coll |
+| Citizen | Mariye Inouye |
+| Gregory (servant to Capulet) | James Puig |
 | Juliet | Regina Taylor |
+| Lady Capulet (wife to Capulet) | Ching Valdes Aran |
+| Lady Montague (wife to Montague) | Judith Moreland |
+| Mercutio (kinsman to the prince and friend to Romeo) | Christian Baskous |
+| Montague | Jordan Lund |
+| Paris (a young nobleman, kinsman to the prince) | Michael Rivera |
+| Romeo (son of Montague) | Rene Moreno |
+| Sampson (servant to Capulet) | Mac Randall |
+| Servants | Rocky Carroll |
+| Servants | Arnold Bankston III |
+| Servants | Deborah Bremer |
+| Tybalt (nephew to Lady Capulet) | René Rivera |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -214,6 +378,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Estelle Parsons |
+| Fight Choreographier | BH Barry |
 | director | Estelle Parsons |
 
 ## Design
@@ -221,8 +386,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Victor En Yu Tan |
+| Lighting Designer | Victor En Yu Tan |
 | Scenic Design | Loren Sherman |
+| Scenic Designer | Loren Sherman |
 | costume designer | Ruth Morley |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Loren Sherman |
@@ -236,7 +404,13 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Lloyd Davis Jr. |
+| Casting | James Mulkin, Rosemarie Tichler |
+| Fight Captain | Rocky Carroll |
+| General Manager | Bob MacDonald, Laurel Ann Wilson |
+| Production Stage Manager | Lisa Ledwich |
 
 ## Orchestra
 
@@ -276,7 +450,6 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -289,3 +462,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-belasco-theatre-vault-0000010778): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/romeo-and-juliet-13268): opening-night credits, orchestra and understudies.

@@ -629,19 +629,299 @@ people:
       character: "Mrs. Kendal"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1981-06-28"
+  weeks: 56
+  total_gross: 4551227
+  total_attendance: 290387
+  total_performances: 448
+  average_ticket: 15.67
+  average_capacity_pct: 82.8
+  best_week: "1981-01-04"
+  best_week_gross: 123623
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 62828
+      attendance: 5022
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 66543
+      attendance: 5127
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 71006
+      attendance: 5365
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 73639
+      attendance: 5528
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 60760
+      attendance: 4989
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 68947
+      attendance: 5456
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 70005
+      attendance: 5176
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 70664
+      attendance: 5417
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 74188
+      attendance: 5417
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 73927
+      attendance: 5363
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 70859
+      attendance: 5040
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 83897
+      attendance: 5620
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 82642
+      attendance: 5650
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 61699
+      attendance: 4381
+      capacity_pct: 70.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 71360
+      attendance: 4891
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 70627
+      attendance: 5180
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 108517
+      attendance: 5831
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 116680
+      attendance: 6278
+      capacity_pct: 100.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 118259
+      attendance: 6379
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 118086
+      attendance: 6440
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 119022
+      attendance: 6417
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 113612
+      attendance: 6210
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 118210
+      attendance: 6399
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 112304
+      attendance: 6217
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 117465
+      attendance: 6417
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 122711
+      attendance: 6446
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 118022
+      attendance: 5609
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 116948
+      attendance: 6339
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 114062
+      attendance: 6221
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 118372
+      attendance: 6331
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 123623
+      attendance: 6442
+      capacity_pct: 103.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 100346
+      attendance: 5930
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 94940
+      attendance: 5969
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 90401
+      attendance: 5876
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 83678
+      attendance: 5615
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 83871
+      attendance: 5788
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 85720
+      attendance: 5433
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 81201
+      attendance: 5243
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 75196
+      attendance: 5156
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 71722
+      attendance: 4961
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-03-15"
+      gross: 73811
+      attendance: 5173
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-03-22"
+      gross: 69297
+      attendance: 4766
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1981-03-29"
+      gross: 77590
+      attendance: 5595
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1981-04-05"
+      gross: 60129
+      attendance: 4243
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1981-04-12"
+      gross: 65845
+      attendance: 5326
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 57808
+      attendance: 3980
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 74074
+      attendance: 5357
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 50062
+      attendance: 3622
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 46559
+      attendance: 3234
+      capacity_pct: 52.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 52805
+      attendance: 4074
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 53627
+      attendance: 3994
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 34001
+      attendance: 2435
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 36929
+      attendance: 2531
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 44364
+      attendance: 2884
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 39115
+      attendance: 2565
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 58652
+      attendance: 3039
+      capacity_pct: 49.0
+      performances: 8
 wikipedia:
   title: "The Elephant Man (play)"
   url: "https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29"
@@ -960,11 +1240,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -980,6 +1258,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1181,7 +1462,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 56 |
+| First report | 1980-06-08 |
+| Last report | 1981-06-28 |
+| Total gross | $4,551,227 |
+| Paid attendance | 290,387 |
+| Reported performances | 448 |
+| Average ticket | $15.67 |
+| Average capacity | 82.8% |
+| Best week | 1981-01-04 · $123,623 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1231,11 +1524,8 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1243,5 +1533,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-elephant-man-3938): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

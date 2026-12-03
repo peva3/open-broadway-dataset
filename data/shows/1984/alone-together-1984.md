@@ -252,19 +252,89 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-10-14"
+  last_week: "1985-01-13"
+  weeks: 14
+  total_gross: 1135019
+  total_attendance: 55617
+  total_performances: 97
+  average_ticket: 20.41
+  average_capacity_pct: 49.2
+  best_week: "1984-12-30"
+  best_week_gross: 135284
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-10-14"
+      gross: 76703
+      attendance: 5431
+      capacity_pct: 67.0
+      performances: 0
+    - week: "1984-10-21"
+      gross: 100291
+      attendance: 5738
+      capacity_pct: 71.0
+      performances: 1
+    - week: "1984-10-28"
+      gross: 97713
+      attendance: 4637
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1984-11-04"
+      gross: 77732
+      attendance: 3759
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1984-11-11"
+      gross: 70564
+      attendance: 3336
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1984-11-18"
+      gross: 97039
+      attendance: 4515
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1984-11-25"
+      gross: 82296
+      attendance: 3863
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1984-12-02"
+      gross: 85521
+      attendance: 3788
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1984-12-09"
+      gross: 85281
+      attendance: 3949
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1984-12-16"
+      gross: 62664
+      attendance: 2956
+      capacity_pct: 37.0
+      performances: 8
+    - week: "1984-12-23"
+      gross: 38338
+      attendance: 1754
+      capacity_pct: 22.0
+      performances: 8
+    - week: "1984-12-30"
+      gross: 135284
+      attendance: 6569
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1985-01-06"
+      gross: 71460
+      attendance: 2932
+      capacity_pct: 36.0
+      performances: 8
+    - week: "1985-01-13"
+      gross: 54133
+      attendance: 2390
+      capacity_pct: 30.0
+      performances: 8
 wikipedia:
   title: null
   url: null
@@ -284,11 +354,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -301,6 +369,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Alone Together
@@ -426,7 +497,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 14 |
+| First report | 1984-10-14 |
+| Last report | 1985-01-13 |
+| Total gross | $1,135,019 |
+| Paid attendance | 55,617 |
+| Reported performances | 97 |
+| Average ticket | $20.41 |
+| Average capacity | 49.2% |
+| Best week | 1984-12-30 · $135,284 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -443,15 +526,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-box-office`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/alone-together-4349): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

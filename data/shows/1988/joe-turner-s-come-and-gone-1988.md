@@ -337,19 +337,94 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1988-03-20"
+  last_week: "1988-06-26"
+  weeks: 15
+  total_gross: 2179951
+  total_attendance: 111767
+  total_performances: 178
+  average_ticket: 19.5
+  average_capacity_pct: 50.8
+  best_week: "1988-05-22"
+  best_week_gross: 234870
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1988-03-20"
+      gross: 55266
+      attendance: 4172
+      capacity_pct: 48.0
+      performances: 0
+    - week: "1988-03-27"
+      gross: 90194
+      attendance: 5550
+      capacity_pct: 32.0
+      performances: 2
+    - week: "1988-04-03"
+      gross: 147278
+      attendance: 7784
+      capacity_pct: 44.0
+      performances: 16
+    - week: "1988-04-10"
+      gross: 188330
+      attendance: 9726
+      capacity_pct: 55.0
+      performances: 16
+    - week: "1988-04-17"
+      gross: 119038
+      attendance: 6366
+      capacity_pct: 36.0
+      performances: 16
+    - week: "1988-04-24"
+      gross: 219372
+      attendance: 10772
+      capacity_pct: 61.0
+      performances: 16
+    - week: "1988-05-01"
+      gross: 170770
+      attendance: 8694
+      capacity_pct: 50.0
+      performances: 16
+    - week: "1988-05-08"
+      gross: 175802
+      attendance: 8050
+      capacity_pct: 46.0
+      performances: 16
+    - week: "1988-05-15"
+      gross: 186114
+      attendance: 9612
+      capacity_pct: 55.0
+      performances: 16
+    - week: "1988-05-22"
+      gross: 234870
+      attendance: 12140
+      capacity_pct: 69.0
+      performances: 16
+    - week: "1988-05-29"
+      gross: 215424
+      attendance: 11250
+      capacity_pct: 64.0
+      performances: 16
+    - week: "1988-06-05"
+      gross: 81371
+      attendance: 4399
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1988-06-12"
+      gross: 103287
+      attendance: 4626
+      capacity_pct: 53.0
+      performances: 8
+    - week: "1988-06-19"
+      gross: 89953
+      attendance: 3912
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1988-06-26"
+      gross: 102882
+      attendance: 4714
+      capacity_pct: 54.0
+      performances: 8
 wikipedia:
   title: "Joe Turner's Come and Gone"
   url: "https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone"
@@ -578,11 +653,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -598,6 +671,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -745,7 +821,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 15 |
+| First report | 1988-03-20 |
+| Last report | 1988-06-26 |
+| Total gross | $2,179,951 |
+| Paid attendance | 111,767 |
+| Reported performances | 178 |
+| Average ticket | $19.50 |
+| Average capacity | 50.8% |
+| Best week | 1988-05-22 · $234,870 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -783,11 +871,8 @@ Set in Pittsburgh in 1911 during a pivotal era of migration and transformation, 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -795,5 +880,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/joe-turners-come-and-gone-4499): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

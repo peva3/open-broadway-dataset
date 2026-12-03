@@ -136,6 +136,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Leonard Meryll"
+      performer: "John Dean"
+      person_id: "57254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie Maynard"
+      performer: "Muriel Dickson"
+      person_id: "82923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate"
+      performer: "Kathleen Frances"
+      person_id: "62480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dame Carruthers"
+      performer: "Dorothy Gill"
+      person_id: "25102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Yeoman"
+      performer: "Samuel Mooney"
+      person_id: "98393"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -148,6 +183,10 @@ people:
       role: "Musical Director"
       name: "Isidore Godfrey"
       person_id: "pbp-isidoregodfrey"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -160,6 +199,18 @@ people:
       role: "Writer"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "direction"
+      role: "Director"
+      name: "James McRobbie Gordon"
+      person_id: "51911"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Percy Anderson"
+      person_id: "88834"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -254,17 +305,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Colonel Fairfax | Derek Oldham |
+| Dame Carruthers | Dorothy Gill |
 | Dame Carruthers | Evelyn Gardiner |
 | Elsie Maynard | Sylvia Cecil |
+| Elsie Maynard | Muriel Dickson |
 | First Citizen | C William Morgan |
 | First Yeoman | Bernard Maher |
 | Jack Point | Martyn Green |
+| Kate | Kathleen Frances |
 | Kate | Margery Abbott |
+| Leonard Meryll | John Dean |
 | Leonard Meryll | Robert Wilson |
 | Leonard Meryll | Robert Wilson |
 | Phoebe Meryll | Marjorie Eyre |
 | Second Citizen | Frank Steward |
 | Second Yeoman | Mansel Dyer |
+| Second Yeoman | Samuel Mooney |
 | Sergeant Meryll | Darrell Fancourt |
 | Sir Richard Cholmondeley | Leslie Rands |
 | Wilfred Shadbolt | Sydney Granville |
@@ -287,16 +343,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | James McRobbie Gordon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Percy Anderson |
 
 ## Producing and Management
 
@@ -352,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-yeomen-of-the-guard-11900): opening-night credits, orchestra and understudies.

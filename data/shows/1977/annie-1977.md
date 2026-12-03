@@ -1308,19 +1308,694 @@ people:
       character: "Swing; F.D.R."
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1983-01-02"
+  weeks: 135
+  total_gross: 27420566
+  total_attendance: 1373059
+  total_performances: 1076
+  average_ticket: 19.97
+  average_capacity_pct: 83.1
+  best_week: "1983-01-02"
+  best_week_gross: 409267
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 173799
+      attendance: 10499
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 178471
+      attendance: 10806
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 179697
+      attendance: 10899
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 178901
+      attendance: 10909
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 186924
+      attendance: 10453
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 200801
+      attendance: 10885
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 200187
+      attendance: 10838
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 201408
+      attendance: 10908
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 200403
+      attendance: 10883
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 200742
+      attendance: 10876
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 200230
+      attendance: 10847
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 200473
+      attendance: 10910
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 201732
+      attendance: 10912
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 174367
+      attendance: 9319
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 187662
+      attendance: 10259
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 188285
+      attendance: 10376
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 193164
+      attendance: 10272
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 187320
+      attendance: 9817
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 191213
+      attendance: 10198
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 191092
+      attendance: 10128
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1980-10-26"
+      gross: 191159
+      attendance: 10085
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1980-11-02"
+      gross: 176180
+      attendance: 9348
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-11-09"
+      gross: 189665
+      attendance: 9729
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1980-11-16"
+      gross: 194288
+      attendance: 9955
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1980-11-23"
+      gross: 187180
+      attendance: 9390
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1980-11-30"
+      gross: 215331
+      attendance: 10821
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1980-12-07"
+      gross: 196196
+      attendance: 9582
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-12-14"
+      gross: 196330
+      attendance: 9599
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1980-12-21"
+      gross: 194047
+      attendance: 9624
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1980-12-28"
+      gross: 215654
+      attendance: 10836
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-01-04"
+      gross: 227100
+      attendance: 10849
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-01-11"
+      gross: 186093
+      attendance: 9193
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-01-18"
+      gross: 171041
+      attendance: 8540
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-01-25"
+      gross: 161559
+      attendance: 8110
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1981-02-01"
+      gross: 162256
+      attendance: 8263
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1981-02-08"
+      gross: 151950
+      attendance: 7662
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1981-02-15"
+      gross: 184973
+      attendance: 9330
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1981-02-22"
+      gross: 213920
+      attendance: 10793
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-03-01"
+      gross: 176794
+      attendance: 8952
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-03-08"
+      gross: 165941
+      attendance: 8497
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-03-15"
+      gross: 181453
+      attendance: 9359
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1981-03-22"
+      gross: 195034
+      attendance: 9970
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-03-29"
+      gross: 191752
+      attendance: 9719
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1981-04-05"
+      gross: 172596
+      attendance: 8764
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1981-04-12"
+      gross: 176995
+      attendance: 8997
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-04-19"
+      gross: 214603
+      attendance: 10951
+      capacity_pct: 102.0
+      performances: 8
+    - week: "1981-04-26"
+      gross: 210896
+      attendance: 10592
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1981-05-03"
+      gross: 176323
+      attendance: 8867
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-05-10"
+      gross: 172683
+      attendance: 8684
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1981-05-17"
+      gross: 183946
+      attendance: 9190
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-05-24"
+      gross: 186392
+      attendance: 9375
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1981-05-31"
+      gross: 176770
+      attendance: 9001
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1981-06-07"
+      gross: 178253
+      attendance: 8625
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1981-06-14"
+      gross: 197309
+      attendance: 9617
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1981-06-21"
+      gross: 210659
+      attendance: 10075
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-06-28"
+      gross: 206808
+      attendance: 10192
+      capacity_pct: 95.0
+      performances: 8
+    - week: "1981-07-05"
+      gross: 160972
+      attendance: 8290
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1981-07-12"
+      gross: 182435
+      attendance: 8909
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-07-19"
+      gross: 183047
+      attendance: 9138
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1981-07-26"
+      gross: 191619
+      attendance: 9492
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-08-02"
+      gross: 186196
+      attendance: 9445
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-08-09"
+      gross: 200603
+      attendance: 9877
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1981-08-16"
+      gross: 199633
+      attendance: 9811
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1981-08-23"
+      gross: 194153
+      attendance: 9567
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1981-08-30"
+      gross: 188790
+      attendance: 9461
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-09-06"
+      gross: 172536
+      attendance: 8386
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1981-09-13"
+      gross: 150460
+      attendance: 7418
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1981-09-20"
+      gross: 152416
+      attendance: 7376
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1981-09-27"
+      gross: 181394
+      attendance: 8530
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1981-10-04"
+      gross: 197174
+      attendance: 9029
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-10-11"
+      gross: 202243
+      attendance: 9573
+      capacity_pct: 99.0
+      performances: 8
+    - week: "1981-10-18"
+      gross: 210238
+      attendance: 9475
+      capacity_pct: 98.0
+      performances: 8
+    - week: "1981-10-25"
+      gross: 187545
+      attendance: 9029
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1981-11-01"
+      gross: 109133
+      attendance: 4805
+      capacity_pct: 75.0
+      performances: 6
+    - week: "1981-11-08"
+      gross: 172277
+      attendance: 7297
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1981-11-15"
+      gross: 190840
+      attendance: 7991
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 183587
+      attendance: 7758
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 219265
+      attendance: 8618
+      capacity_pct: 101.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 201221
+      attendance: 8047
+      capacity_pct: 94.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 211731
+      attendance: 9548
+      capacity_pct: 82.0
+      performances: 6
+    - week: "1981-12-20"
+      gross: 235511
+      attendance: 11556
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 338769
+      attendance: 15020
+      capacity_pct: 97.0
+      performances: 8
+    - week: "1982-01-03"
+      gross: 349286
+      attendance: 13676
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1982-01-10"
+      gross: 244653
+      attendance: 11132
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1982-01-17"
+      gross: 226028
+      attendance: 10402
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1982-01-24"
+      gross: 200589
+      attendance: 9647
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-01-31"
+      gross: 216889
+      attendance: 10426
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1982-02-07"
+      gross: 190162
+      attendance: 9462
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1982-02-14"
+      gross: 250727
+      attendance: 12076
+      capacity_pct: 78.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 286494
+      attendance: 14045
+      capacity_pct: 91.0
+      performances: 8
+    - week: "1982-02-28"
+      gross: 214473
+      attendance: 10976
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1982-03-07"
+      gross: 194930
+      attendance: 10177
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1982-03-14"
+      gross: 226941
+      attendance: 11501
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1982-03-21"
+      gross: 245194
+      attendance: 12270
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1982-03-28"
+      gross: 272323
+      attendance: 13869
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1982-04-04"
+      gross: 238073
+      attendance: 11880
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1982-04-11"
+      gross: 284313
+      attendance: 13341
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1982-04-18"
+      gross: 312739
+      attendance: 14780
+      capacity_pct: 96.0
+      performances: 8
+    - week: "1982-04-25"
+      gross: 270098
+      attendance: 12899
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1982-05-02"
+      gross: 225435
+      attendance: 11252
+      capacity_pct: 73.0
+      performances: 8
+    - week: "1982-05-09"
+      gross: 210393
+      attendance: 10471
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1982-05-16"
+      gross: 243623
+      attendance: 11948
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1982-05-23"
+      gross: 264756
+      attendance: 12987
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1982-05-30"
+      gross: 229751
+      attendance: 11478
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1982-06-06"
+      gross: 224552
+      attendance: 11167
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1982-06-13"
+      gross: 234155
+      attendance: 11577
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1982-06-20"
+      gross: 253038
+      attendance: 12142
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1982-06-27"
+      gross: 253162
+      attendance: 12511
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1982-07-04"
+      gross: 191386
+      attendance: 9644
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-07-11"
+      gross: 203111
+      attendance: 10066
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1982-07-18"
+      gross: 205936
+      attendance: 10360
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1982-07-25"
+      gross: 215870
+      attendance: 11187
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1982-08-01"
+      gross: 203615
+      attendance: 10347
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1982-08-08"
+      gross: 208313
+      attendance: 10694
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1982-08-15"
+      gross: 205043
+      attendance: 10529
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1982-08-22"
+      gross: 204043
+      attendance: 10507
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1982-08-29"
+      gross: 183379
+      attendance: 9559
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1982-09-05"
+      gross: 169382
+      attendance: 8895
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1982-09-12"
+      gross: 135413
+      attendance: 7502
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1982-09-19"
+      gross: 128981
+      attendance: 6754
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1982-09-26"
+      gross: 143455
+      attendance: 7680
+      capacity_pct: 50.0
+      performances: 8
+    - week: "1982-10-03"
+      gross: 164136
+      attendance: 9098
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1982-10-10"
+      gross: 215390
+      attendance: 11709
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1982-10-17"
+      gross: 167418
+      attendance: 8719
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1982-10-24"
+      gross: 158629
+      attendance: 8334
+      capacity_pct: 54.0
+      performances: 8
+    - week: "1982-10-31"
+      gross: 126253
+      attendance: 6848
+      capacity_pct: 44.0
+      performances: 8
+    - week: "1982-11-07"
+      gross: 171534
+      attendance: 9405
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1982-11-14"
+      gross: 216772
+      attendance: 12731
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1982-11-21"
+      gross: 166970
+      attendance: 9958
+      capacity_pct: 64.0
+      performances: 8
+    - week: "1982-11-28"
+      gross: 267848
+      attendance: 13503
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1982-12-05"
+      gross: 219869
+      attendance: 11746
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1982-12-12"
+      gross: 247512
+      attendance: 13023
+      capacity_pct: 84.0
+      performances: 8
+    - week: "1982-12-19"
+      gross: 253014
+      attendance: 12630
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1982-12-26"
+      gross: 264462
+      attendance: 12725
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1983-01-02"
+      gross: 409267
+      attendance: 15238
+      capacity_pct: 99.0
+      performances: 8
 wikipedia:
   title: "Annie (musical)"
   url: "https://en.wikipedia.org/wiki/Annie_%28musical%29"
@@ -1744,12 +2419,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1765,6 +2438,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -2089,7 +2765,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 135 |
+| First report | 1980-06-08 |
+| Last report | 1983-01-02 |
+| Total gross | $27,420,566 |
+| Paid attendance | 1,373,059 |
+| Reported performances | 1,076 |
+| Average ticket | $19.97 |
+| Average capacity | 83.1% |
+| Best week | 1983-01-02 · $409,267 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -2148,11 +2836,8 @@ Warbucks …
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -2160,5 +2845,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-alvin-theatre-vault-0000000878): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/annie-3996): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

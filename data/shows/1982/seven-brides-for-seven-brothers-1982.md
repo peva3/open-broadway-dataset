@@ -696,19 +696,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-06-27"
+  last_week: "1982-07-11"
+  weeks: 3
+  total_gross: 299943
+  total_attendance: 16357
+  total_performances: 5
+  average_ticket: 18.34
+  average_capacity_pct: 58.0
+  best_week: "1982-07-11"
+  best_week_gross: 124052
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-06-27"
+      gross: 55946
+      attendance: 2312
+      capacity_pct: 43.0
+      performances: 0
+    - week: "1982-07-04"
+      gross: 119945
+      attendance: 7926
+      capacity_pct: 74.0
+      performances: 0
+    - week: "1982-07-11"
+      gross: 124052
+      attendance: 6119
+      capacity_pct: 57.0
+      performances: 5
 wikipedia:
   title: "Seven Brides for Seven Brothers (musical)"
   url: "https://en.wikipedia.org/wiki/Seven_Brides_for_Seven_Brothers_%28musical%29"
@@ -742,11 +757,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -762,6 +775,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -975,7 +991,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1982-06-27 |
+| Last report | 1982-07-11 |
+| Total gross | $299,943 |
+| Paid attendance | 16,357 |
+| Reported performances | 5 |
+| Average ticket | $18.34 |
+| Average capacity | 58.0% |
+| Best week | 1982-07-11 · $124,052 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1002,15 +1030,13 @@ The brothers kidnap the girls and then cause an avalanche to fall and block the 
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Brides for Seven Brothers (musical)](https://en.wikipedia.org/wiki/Seven_Brides_for_Seven_Brothers_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seven-brides-for-seven-brothers-4179): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

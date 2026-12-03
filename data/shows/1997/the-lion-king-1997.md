@@ -5175,14 +5175,14 @@ people:
       character: "Zazu; Timon; Pumbaa; Pumbaa; Timon; Zazu"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "1997-10-19"
-  last_week: "2026-11-22"
-  weeks: 1437
-  total_gross: 2225822333
-  total_attendance: 19228035
-  total_performances: 11458
-  average_ticket: 115.76
+  last_week: "2026-11-29"
+  weeks: 1439
+  total_gross: 2230324669
+  total_attendance: 19253685
+  total_performances: 11474
+  average_ticket: 115.84
   average_capacity_pct: 97.5
   best_week: "2023-12-31"
   best_week_gross: 4316629
@@ -10243,6 +10243,11 @@ box_office:
       attendance: 13565
       capacity_pct: 99.98
       performances: 8
+    - week: "2017-03-12"
+      gross: 1740082
+      attendance: 13110
+      capacity_pct: 97.0
+      performances: 8
     - week: "2017-03-19"
       gross: 1996381
       attendance: 13544
@@ -12373,6 +12378,11 @@ box_office:
       attendance: 12670
       capacity_pct: 93.38
       performances: 8
+    - week: "2026-11-29"
+      gross: 2762254
+      attendance: 12540
+      capacity_pct: 92.0
+      performances: 8
 wikipedia:
   title: "The Lion King (musical)"
   url: "https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29"
@@ -12995,7 +13005,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -13991,13 +14001,13 @@ No guest appearances recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 1437 |
+| Reported weeks | 1439 |
 | First report | 1997-10-19 |
-| Last report | 2026-11-22 |
-| Total gross | $2,225,822,333 |
-| Paid attendance | 19,228,035 |
-| Reported performances | 11,458 |
-| Average ticket | $115.76 |
+| Last report | 2026-11-29 |
+| Total gross | $2,230,324,669 |
+| Paid attendance | 19,253,685 |
+| Reported performances | 11,474 |
+| Average ticket | $115.84 |
 | Average capacity | 97.5% |
 | Best week | 2023-12-31 · $4,316,629 |
 
@@ -14080,6 +14090,6 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 - `wikipedia` — [The Lion King (musical)](https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lion-king-4761): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

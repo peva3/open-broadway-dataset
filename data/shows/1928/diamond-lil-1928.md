@@ -309,6 +309,10 @@ people:
       role: "Staging"
       name: "Ira Hards"
       person_id: "48355"
+    - department: "direction"
+      role: "Director"
+      name: "Ira Hards"
+      person_id: "48355"
     - department: "design"
       role: "scenic designer"
       name: "August Vimnera Studios"
@@ -325,6 +329,14 @@ people:
       role: "Costume Design"
       name: "Dolly Tree"
       person_id: "23781"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dolly Tree"
+      person_id: "23781"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "August Vimnera Studios"
+      person_id: "7677"
   producers:
     - role: "Producer"
       name: "Jack Linder"
@@ -513,6 +525,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ira Hards |
 | Staging | Ira Hards |
 | director (staging) | Ira Hards |
 
@@ -521,7 +534,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dolly Tree |
+| Costume Designer | Dolly Tree |
 | Scenic Design | August Vimnera Studios |
+| Scenic Designer | August Vimnera Studios |
 | costume designer | Dolly Tree |
 | scenic designer | August Vimnera Studios |
 
@@ -588,3 +603,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diamond Lil (play)](https://en.wikipedia.org/wiki/Diamond_Lil_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/diamond-lil-10620): opening-night credits, orchestra and understudies.

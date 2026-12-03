@@ -170,6 +170,14 @@ people:
       role: "Costume Design"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -202,6 +210,9 @@ people:
     - role: "Business Manager"
       name: "Caroline King Drum"
       person_id: "14925"
+    - role: "Assistant to Aline Bernstein"
+      name: "Irene Sharaff"
+      person_id: "48549"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -347,7 +358,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Aline Bernstein |
+| Costume Designer | Aline Bernstein |
 | Scenic Design | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 | costume designer | Aline Bernstein |
 
 ## Producing and Management
@@ -362,6 +375,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Assistant to Aline Bernstein | Irene Sharaff |
 | Business Manager | Caroline King Drum |
 | Stage Manager | Walter Tupper Jones |
 | assistant stage manager | Francoise Du Moulin |
@@ -419,3 +433,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-civic-repertory-theatre-vault-0000013346): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-10745): opening-night credits, orchestra and understudies.

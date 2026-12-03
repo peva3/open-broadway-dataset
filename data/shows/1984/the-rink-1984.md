@@ -571,19 +571,169 @@ people:
       character: "Mrs. Antonelli"
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1984-01-15"
+  last_week: "1984-08-05"
+  weeks: 30
+  total_gross: 7303234
+  total_attendance: 227878
+  total_performances: 204
+  average_ticket: 32.05
+  average_capacity_pct: 76.8
+  best_week: "1984-02-26"
+  best_week_gross: 332724
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1984-01-15"
+      gross: 136562
+      attendance: 4583
+      capacity_pct: 90.0
+      performances: 0
+    - week: "1984-01-22"
+      gross: 255839
+      attendance: 9148
+      capacity_pct: 89.0
+      performances: 0
+    - week: "1984-01-29"
+      gross: 186186
+      attendance: 6099
+      capacity_pct: 95.0
+      performances: 0
+    - week: "1984-02-05"
+      gross: 268286
+      attendance: 9229
+      capacity_pct: 90.0
+      performances: 0
+    - week: "1984-02-12"
+      gross: 304925
+      attendance: 9043
+      capacity_pct: 88.0
+      performances: 4
+    - week: "1984-02-19"
+      gross: 329871
+      attendance: 9084
+      capacity_pct: 89.0
+      performances: 8
+    - week: "1984-02-26"
+      gross: 332724
+      attendance: 9419
+      capacity_pct: 92.0
+      performances: 8
+    - week: "1984-03-04"
+      gross: 269424
+      attendance: 7817
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1984-03-11"
+      gross: 294795
+      attendance: 8345
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1984-03-18"
+      gross: 305958
+      attendance: 8825
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1984-03-25"
+      gross: 305247
+      attendance: 8843
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1984-04-01"
+      gross: 291807
+      attendance: 8401
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1984-04-08"
+      gross: 292145
+      attendance: 8337
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1984-04-15"
+      gross: 238273
+      attendance: 6876
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1984-04-22"
+      gross: 291050
+      attendance: 8797
+      capacity_pct: 86.0
+      performances: 8
+    - week: "1984-04-29"
+      gross: 289594
+      attendance: 8547
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1984-05-06"
+      gross: 257169
+      attendance: 7550
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1984-05-13"
+      gross: 162379
+      attendance: 4660
+      capacity_pct: 46.0
+      performances: 8
+    - week: "1984-05-20"
+      gross: 300381
+      attendance: 8968
+      capacity_pct: 88.0
+      performances: 8
+    - week: "1984-05-27"
+      gross: 266373
+      attendance: 7321
+      capacity_pct: 71.0
+      performances: 8
+    - week: "1984-06-03"
+      gross: 229099
+      attendance: 6956
+      capacity_pct: 68.0
+      performances: 8
+    - week: "1984-06-10"
+      gross: 266797
+      attendance: 8393
+      capacity_pct: 82.0
+      performances: 8
+    - week: "1984-06-17"
+      gross: 259931
+      attendance: 8190
+      capacity_pct: 80.0
+      performances: 8
+    - week: "1984-06-24"
+      gross: 260789
+      attendance: 8343
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1984-07-01"
+      gross: 238191
+      attendance: 7823
+      capacity_pct: 76.0
+      performances: 8
+    - week: "1984-07-08"
+      gross: 133712
+      attendance: 4445
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1984-07-15"
+      gross: 188311
+      attendance: 6324
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1984-07-22"
+      gross: 121092
+      attendance: 6613
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1984-07-29"
+      gross: 115818
+      attendance: 6321
+      capacity_pct: 62.0
+      performances: 8
+    - week: "1984-08-05"
+      gross: 110506
+      attendance: 4578
+      capacity_pct: 45.0
+      performances: 8
 wikipedia:
   title: "The Rink (musical)"
   url: "https://en.wikipedia.org/wiki/The_Rink_%28musical%29"
@@ -767,12 +917,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -788,6 +936,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1009,7 +1160,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 30 |
+| First report | 1984-01-15 |
+| Last report | 1984-08-05 |
+| Total gross | $7,303,234 |
+| Paid attendance | 227,878 |
+| Reported performances | 204 |
+| Average ticket | $32.05 |
+| Average capacity | 76.8% |
+| Best week | 1984-02-26 · $332,724 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -1045,11 +1208,8 @@ An Italian housewife who runs a roller-skating rink on the Eastern seaboard prep
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1057,5 +1217,6 @@ Flags: `no-box-office`
 - `wikipedia` — [The Rink (musical)](https://en.wikipedia.org/wiki/The_Rink_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rink-4333): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

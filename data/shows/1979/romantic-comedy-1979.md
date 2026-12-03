@@ -255,19 +255,119 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1980-06-08"
+  last_week: "1980-10-19"
+  weeks: 20
+  total_gross: 922021
+  total_attendance: 75280
+  total_performances: 160
+  average_ticket: 12.25
+  average_capacity_pct: 43.0
+  best_week: "1980-06-29"
+  best_week_gross: 62975
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1980-06-08"
+      gross: 54275
+      attendance: 4149
+      capacity_pct: 47.0
+      performances: 8
+    - week: "1980-06-15"
+      gross: 53558
+      attendance: 4232
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1980-06-22"
+      gross: 60442
+      attendance: 4841
+      capacity_pct: 55.0
+      performances: 8
+    - week: "1980-06-29"
+      gross: 62975
+      attendance: 5119
+      capacity_pct: 58.0
+      performances: 8
+    - week: "1980-07-06"
+      gross: 50351
+      attendance: 4438
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1980-07-13"
+      gross: 50564
+      attendance: 4223
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1980-07-20"
+      gross: 43225
+      attendance: 3511
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1980-07-27"
+      gross: 45412
+      attendance: 3724
+      capacity_pct: 43.0
+      performances: 8
+    - week: "1980-08-03"
+      gross: 43022
+      attendance: 3601
+      capacity_pct: 41.0
+      performances: 8
+    - week: "1980-08-10"
+      gross: 43853
+      attendance: 3494
+      capacity_pct: 40.0
+      performances: 8
+    - week: "1980-08-17"
+      gross: 35857
+      attendance: 2892
+      capacity_pct: 33.0
+      performances: 8
+    - week: "1980-08-24"
+      gross: 61815
+      attendance: 5278
+      capacity_pct: 60.0
+      performances: 8
+    - week: "1980-08-31"
+      gross: 61481
+      attendance: 5150
+      capacity_pct: 59.0
+      performances: 8
+    - week: "1980-09-07"
+      gross: 34930
+      attendance: 2693
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1980-09-14"
+      gross: 50783
+      attendance: 3919
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1980-09-21"
+      gross: 26297
+      attendance: 2315
+      capacity_pct: 26.0
+      performances: 8
+    - week: "1980-09-28"
+      gross: 34938
+      attendance: 2690
+      capacity_pct: 31.0
+      performances: 8
+    - week: "1980-10-05"
+      gross: 29435
+      attendance: 2412
+      capacity_pct: 28.0
+      performances: 8
+    - week: "1980-10-12"
+      gross: 41411
+      attendance: 3434
+      capacity_pct: 39.0
+      performances: 8
+    - week: "1980-10-19"
+      gross: 37397
+      attendance: 3165
+      capacity_pct: 36.0
+      performances: 8
 wikipedia:
   title: "Romantic Comedy (play)"
   url: "https://en.wikipedia.org/wiki/Romantic_Comedy_%28play%29"
@@ -286,11 +386,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -308,6 +406,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
 ---
 
 # Romantic Comedy
@@ -437,7 +538,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 20 |
+| First report | 1980-06-08 |
+| Last report | 1980-10-19 |
+| Total gross | $922,021 |
+| Paid attendance | 75,280 |
+| Reported performances | 160 |
+| Average ticket | $12.25 |
+| Average capacity | 43.0% |
+| Best week | 1980-06-29 · $62,975 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -454,16 +567,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romantic Comedy (play)](https://en.wikipedia.org/wiki/Romantic_Comedy_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/romantic-comedy-3817): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.

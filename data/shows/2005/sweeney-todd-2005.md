@@ -626,15 +626,15 @@ people:
       character: "Jonas Fogg; Judge Turpin; Sweeney Todd; The Beadle"
   guest_appearances: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
+  source: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
   first_week: "2005-10-09"
   last_week: "2006-09-03"
-  weeks: 47
-  total_gross: 21695773
-  total_attendance: 295562
-  total_performances: 341
-  average_ticket: 73.41
-  average_capacity_pct: 71.2
+  weeks: 48
+  total_gross: 22218240
+  total_attendance: 302836
+  total_performances: 349
+  average_ticket: 73.37
+  average_capacity_pct: 71.4
   best_week: "2006-01-01"
   best_week_gross: 802997
   coverage_end: "2026-11-22"
@@ -778,6 +778,11 @@ box_office:
       gross: 488365
       attendance: 6651
       capacity_pct: 75.31
+      performances: 8
+    - week: "2006-04-23"
+      gross: 522467
+      attendance: 7274
+      capacity_pct: 82.0
       performances: 8
     - week: "2006-04-30"
       gross: 405173
@@ -1256,7 +1261,7 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
+  - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
@@ -1469,14 +1474,14 @@ No orchestra credits recorded.
 
 | Field | Value |
 | --- | --- |
-| Reported weeks | 47 |
+| Reported weeks | 48 |
 | First report | 2005-10-09 |
 | Last report | 2006-09-03 |
-| Total gross | $21,695,773 |
-| Paid attendance | 295,562 |
-| Reported performances | 341 |
-| Average ticket | $73.41 |
-| Average capacity | 71.2% |
+| Total gross | $22,218,240 |
+| Paid attendance | 302,836 |
+| Reported performances | 349 |
+| Average ticket | $73.37 |
+| Average capacity | 71.4% |
 | Best week | 2006-01-01 · $802,997 |
 
 The full weekly series is embedded in `box_office.weekly` in the front matter.
@@ -1535,6 +1540,6 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweeney-todd-400379): opening-night credits, orchestra and understudies.
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

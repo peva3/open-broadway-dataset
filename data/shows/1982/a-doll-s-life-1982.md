@@ -634,19 +634,34 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1982-09-12"
+  last_week: "1982-09-26"
+  weeks: 3
+  total_gross: 366247
+  total_attendance: 25205
+  total_performances: 5
+  average_ticket: 14.53
+  average_capacity_pct: 68.3
+  best_week: "1982-09-26"
+  best_week_gross: 141266
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1982-09-12"
+      gross: 97509
+      attendance: 7677
+      capacity_pct: 68.0
+      performances: 0
+    - week: "1982-09-19"
+      gross: 127472
+      attendance: 9630
+      capacity_pct: 75.0
+      performances: 0
+    - week: "1982-09-26"
+      gross: 141266
+      attendance: 7898
+      capacity_pct: 62.0
+      performances: 5
 wikipedia:
   title: "A Doll's Life"
   url: "https://en.wikipedia.org/wiki/A_Doll%27s_Life"
@@ -740,12 +755,10 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -761,6 +774,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -965,7 +981,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 3 |
+| First report | 1982-09-12 |
+| Last report | 1982-09-26 |
+| Total gross | $366,247 |
+| Paid attendance | 25,205 |
+| Reported performances | 5 |
+| Average ticket | $14.53 |
+| Average capacity | 68.3% |
+| Best week | 1982-09-26 · $141,266 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -993,11 +1021,8 @@ Set within the framework of a contemporary rehearsal of Henrik Ibsen's classic p
 
 - Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
@@ -1005,5 +1030,6 @@ Flags: `no-box-office`
 - `wikipedia` — [A Doll's Life](https://en.wikipedia.org/wiki/A_Doll%27s_Life) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-dolls-life-4183): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -142,6 +142,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stationmaster"
+      performer: "Leslie Cooley"
+      person_id: "66668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunyasha (a chambermaid)"
+      performer: "Beatrice De Neergaard"
+      person_id: "8772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Epikhodov, Semen Panteleevich (a clerk)"
+      performer: "John Eldredge"
+      person_id: "57378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ranevskaya, Lyubov Andreevna"
+      performer: "Alla Nazimova"
+      person_id: "3641"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,6 +186,18 @@ people:
       role: "Staging"
       name: "Eva LeGallienne"
       person_id: "32624"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -165,7 +205,22 @@ people:
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
-  crew: []
+  crew:
+    - role: "Business Manager"
+      name: "Caroline King Drum"
+      person_id: "14925"
+    - role: "Stage Manager"
+      name: "Walter Tupper Jones"
+      person_id: "109341"
+    - role: "Assistant Stage Manager"
+      name: "Francoise Du Moulin"
+      person_id: "35150"
+    - role: "Assistant Stage Manager"
+      name: "Landon Herrick"
+      person_id: "64569"
+    - role: "Assistant to Aline Bernstein"
+      name: "Irene Sharaff"
+      person_id: "48549"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -208,7 +263,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -262,14 +316,18 @@ No pre-Broadway engagement recorded.
 | A Vagrant | Robert Ross |
 | Anya | Josephine Hutchinson |
 | Dunyasha | Ria Mooney |
+| Dunyasha (a chambermaid) | Beatrice De Neergaard |
 | Epikhodov, Semen Panteleevich | Jacob Ben Ami |
+| Epikhodov, Semen Panteleevich (a clerk) | John Eldredge |
 | Firs | Sayre Crawley |
 | Gayev, Leonid Andreyevich | Paul Leyssac |
 | Lopakhin, Ermolai Alekseevich | Donald Cameron |
 | Postal Official | Herbert Shapiro |
+| Ranevskaya, Lyubov Andreevna | Alla Nazimova |
 | Ranevskaya, Lyubov Andreevna | Merle Maddern |
 | Sharlotta Ivanovna | Leona Roberts |
 | Simeonov-Pishchik, Boris Borisovich | Walter Beck |
+| Stationmaster | Leslie Cooley |
 | Stationmaster | Robert H Gordon |
 | Trofimov, Petr Sergeyevich | Harold Moulton |
 | Varya | Eva Le Gallienne |
@@ -298,12 +356,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Aline Bernstein |
+| Scenic Designer | Aline Bernstein |
 
 ## Producing and Management
 
@@ -314,7 +376,12 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Francoise Du Moulin, Landon Herrick |
+| Assistant to Aline Bernstein | Irene Sharaff |
+| Business Manager | Caroline King Drum |
+| Stage Manager | Walter Tupper Jones |
 
 ## Orchestra
 
@@ -353,7 +420,6 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -366,3 +432,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-civic-repertory-theatre-vault-0000000022): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-10745): opening-night credits, orchestra and understudies.

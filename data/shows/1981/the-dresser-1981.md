@@ -346,19 +346,164 @@ people:
   replacements: []
   guest_appearances: []
 box_office:
-  source: null
-  first_week: null
-  last_week: null
-  weeks: 0
-  total_gross: null
-  total_attendance: null
-  total_performances: null
-  average_ticket: null
-  average_capacity_pct: null
-  best_week: null
-  best_week_gross: null
+  source: "ibdb-grosses"
+  first_week: "1981-10-18"
+  last_week: "1982-05-02"
+  weeks: 29
+  total_gross: 2934524
+  total_attendance: 163166
+  total_performances: 200
+  average_ticket: 17.98
+  average_capacity_pct: 68.3
+  best_week: "1982-01-03"
+  best_week_gross: 173932
   coverage_end: null
-  weekly: []
+  weekly:
+    - week: "1981-10-18"
+      gross: 36315
+      attendance: 3206
+      capacity_pct: 73.0
+      performances: 0
+    - week: "1981-10-25"
+      gross: 86638
+      attendance: 6579
+      capacity_pct: 75.0
+      performances: 0
+    - week: "1981-11-01"
+      gross: 28448
+      attendance: 1857
+      capacity_pct: 85.0
+      performances: 0
+    - week: "1981-11-08"
+      gross: 69058
+      attendance: 3612
+      capacity_pct: 55.0
+      performances: 0
+    - week: "1981-11-15"
+      gross: 136922
+      attendance: 7210
+      capacity_pct: 83.0
+      performances: 8
+    - week: "1981-11-22"
+      gross: 136034
+      attendance: 6736
+      capacity_pct: 77.0
+      performances: 8
+    - week: "1981-11-29"
+      gross: 146135
+      attendance: 6909
+      capacity_pct: 79.0
+      performances: 8
+    - week: "1981-12-06"
+      gross: 150224
+      attendance: 7858
+      capacity_pct: 90.0
+      performances: 8
+    - week: "1981-12-13"
+      gross: 147484
+      attendance: 7610
+      capacity_pct: 87.0
+      performances: 8
+    - week: "1981-12-20"
+      gross: 127433
+      attendance: 6255
+      capacity_pct: 72.0
+      performances: 8
+    - week: "1981-12-27"
+      gross: 130242
+      attendance: 6519
+      capacity_pct: 75.0
+      performances: 8
+    - week: "1982-01-03"
+      gross: 173932
+      attendance: 8124
+      capacity_pct: 93.0
+      performances: 8
+    - week: "1982-01-10"
+      gross: 127984
+      attendance: 7044
+      capacity_pct: 81.0
+      performances: 8
+    - week: "1982-01-17"
+      gross: 117848
+      attendance: 5836
+      capacity_pct: 67.0
+      performances: 8
+    - week: "1982-01-24"
+      gross: 88758
+      attendance: 4437
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1982-01-31"
+      gross: 87119
+      attendance: 4449
+      capacity_pct: 51.0
+      performances: 8
+    - week: "1982-02-07"
+      gross: 73616
+      attendance: 3943
+      capacity_pct: 45.0
+      performances: 8
+    - week: "1982-02-14"
+      gross: 80285
+      attendance: 4870
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1982-02-21"
+      gross: 89964
+      attendance: 5755
+      capacity_pct: 66.0
+      performances: 8
+    - week: "1982-02-28"
+      gross: 87949
+      attendance: 6016
+      capacity_pct: 69.0
+      performances: 8
+    - week: "1982-03-07"
+      gross: 88115
+      attendance: 5370
+      capacity_pct: 61.0
+      performances: 8
+    - week: "1982-03-14"
+      gross: 89676
+      attendance: 5682
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1982-03-21"
+      gross: 102113
+      attendance: 6458
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1982-03-28"
+      gross: 113955
+      attendance: 7462
+      capacity_pct: 85.0
+      performances: 8
+    - week: "1982-04-04"
+      gross: 72287
+      attendance: 4310
+      capacity_pct: 49.0
+      performances: 8
+    - week: "1982-04-11"
+      gross: 77017
+      attendance: 4184
+      capacity_pct: 48.0
+      performances: 8
+    - week: "1982-04-18"
+      gross: 86212
+      attendance: 4971
+      capacity_pct: 57.0
+      performances: 8
+    - week: "1982-04-25"
+      gross: 85956
+      attendance: 4881
+      capacity_pct: 56.0
+      performances: 8
+    - week: "1982-05-02"
+      gross: 96805
+      attendance: 5023
+      capacity_pct: 57.0
+      performances: 8
 wikipedia:
   title: "The Dresser"
   url: "https://en.wikipedia.org/wiki/The_Dresser"
@@ -452,11 +597,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-box-office"
+flags: []
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -473,6 +616,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-grosses"
+    fields:
+      - "box_office"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -630,7 +776,19 @@ No orchestra credits recorded.
 
 ## Box Office
 
-No weekly grosses recorded. Playbill's table begins in 1985 and Variety's printed reports only cover 1948-1961, so productions outside those windows need newspaper sourcing.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 29 |
+| First report | 1981-10-18 |
+| Last report | 1982-05-02 |
+| Total gross | $2,934,524 |
+| Paid attendance | 163,166 |
+| Reported performances | 200 |
+| Average ticket | $17.98 |
+| Average capacity | 68.3% |
+| Best week | 1982-01-03 · $173,932 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
@@ -657,17 +815,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dresser](https://en.wikipedia.org/wiki/The_Dresser) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dresser-4140): opening-night credits, orchestra and understudies.
+- `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
