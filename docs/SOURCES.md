@@ -472,6 +472,18 @@ actor-x ≈ 3130–3478, y ≈ 3374–3760.
     usable block under the current anchor, so name precision for this path is
     **not established**. The free window is therefore **open, not closed**: the
     28-row table exists, but the extractor does not yet reach the 0.9 bar.
+  - Three further strategies failed after measurement, and are recorded so they
+    are not retried: (a) raising the line-grouping tolerance to 14 px fixes the
+    role/actor baseline offset but merges each row with the review prose in the
+    next column; (b) clustering candidate rows as vertical runs (same name-x
+    within 28 px, y-step ≤ 46 px) finds only 3 rows on a page with 28, because
+    the actor column drifts ~350 px across the table; (c) anchoring on any
+    `… Theatre.` line picks theatre advertisements elsewhere on the page.
+  - Row-level reading is good (10 of the 11 rows a correct anchor yields carry
+    the right actor), but **block detection recall is zero** on a 15-show control
+    of productions with known casts, so precision cannot be measured and nothing
+    is ingested. The window stays open; a working parser needs adaptive
+    per-column y-clustering (or external OCR), not a fixed-tolerance line model.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
