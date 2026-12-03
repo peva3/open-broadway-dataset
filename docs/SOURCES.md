@@ -497,6 +497,21 @@ actor-x ≈ 3130–3478, y ≈ 3374–3760.
     A cast table and a theatre-directory column look identical to this feature
     set, so the path needs a layout classifier or external OCR. Nothing is
     ingested and the window remains open.
+  - A layout classifier was then built and measured. It scores a candidate block
+    by three features: how many actor names appear in the 112,670-row OBD person
+    table, how many role cells begin with one of the 223 theatre names in the
+    corpus, and whether the compacted title appears within 1,600 px above the
+    block. It classifies correctly where the block is found — on the
+    *White Eagle* page it picks the cast table over the amusement directory with
+    6 rows and 5 known persons — but on a 15-show cast-known control it found
+    **no block at all** (`CONTROL {'names': 0, 'matched': 0, 'precision': 0}`).
+    Recall, not classification, is now the binding defect: the cast tables in
+    those reviews either sit in columns whose word gaps fall below the 40 px
+    candidate threshold or are broken by the same baseline offset. Precision
+    therefore remains unestablished, nothing is ingested, and the window stays
+    open. The next step is page-image OCR, which requires a dependency this
+    repository does not have (no tesseract, gocr, ocrad, pdftoppm or ImageMagick
+    installed).
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
