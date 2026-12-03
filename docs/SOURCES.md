@@ -512,6 +512,27 @@ actor-x ≈ 3130–3478, y ≈ 3374–3760.
     open. The next step is page-image OCR, which requires a dependency this
     repository does not have (no tesseract, gocr, ocrad, pdftoppm or ImageMagick
     installed).
+  - The sub-40 px and per-column retry was then implemented and measured, and it
+    closed the question rather than reopening it. Four variants were built:
+    (a) pairing a role cell with the name cell to its right (cells split at
+    ≥20 px gaps, baselines merged within 26 px, role-x stable within 45 px) —
+    it found blocks on 10 of the 15 control shows but scored
+    `52 names, 1 matched, precision 0.019`, because prose justifies lines into
+    the same shape; (b) detecting the actor column first (a 460 px band, 8 px
+    line tolerance, 18–52 px pitch) — 0 blocks, since real names straddle the
+    band edges (`Ralph` at x 3254, `Moana` at x 3370) and single tokens fail the
+    name test; (c) anchoring on names found in the OBD person table and stacking
+    those hits into a column — 0 runs, because OCR fuses the role into the name
+    token (`Utes..John Mealey`) and appends the neighbouring column's prose to
+    it (`Ralph Moana forthright`); (d) lexicon-gating the text-layer extractor
+    (keep a row only when its trailing tokens are a real person) — 0 rows,
+    because the block anchor inside `review_cast` never fires on those issues.
+    The failure is therefore in the OCR text itself, not in a threshold: role
+    and actor are not separable tokens on these pages, which is what page-image
+    OCR would fix. **Ingest: none. Precision: not established.** The window
+    stays open and the OCR dependency (tesseract-ocr + poppler-utils +
+    pytesseract, or easyocr) is recorded as a user decision, alongside NYPL
+    ProQuest credentials for 1931+.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 

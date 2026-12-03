@@ -103,6 +103,17 @@ no usable block at all. So the free window is open, not closed: unlike Variety,
 where the source was too rare and too noisy, here the source is good and the
 parser is not yet good enough.
 
+Four more variants — role/name cell pairing below 40 px, actor-column detection,
+person-lexicon column stacking and lexicon-gated text extraction — were then
+built and measured, and none reached the bar: the pairing variant found blocks on
+ten of fifteen control shows but matched 1 of 52 names (0.019), and the other
+three found no block at all. The reason is visible in the words themselves:
+OCR fuses the role into the actor token (`Utes..John Mealey`) and appends the
+neighbouring column's prose (`Ralph Moana forthright`), so no coordinate model
+can separate the two. That is an OCR-quality limit, not a threshold, which is
+why the next move is page-image OCR (a dependency decision) or ProQuest, not a
+fifth geometry variant.
+
 ### 2026-12-03 — The New York Times is free for exactly forty months
 
 The periodical census started as a formality — *Billboard*, the *Clipper*, the
