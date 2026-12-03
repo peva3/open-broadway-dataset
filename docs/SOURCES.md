@@ -451,11 +451,24 @@ Internet Archive periodical shelf; the only title on it that prints casts is the
 ### The *Times* page coordinates — measured, and not yet good enough
 
 The plain-text extraction above was retried column-aware on the DjVu XML of the
-1927-12-27 issue (13.75 MB, 153,465 `<WORD>` tags). Coordinates are bottom-up
-(`coords="543,880,777,710"`, so `y0 > y1`) exactly as in Variety's scans, and the
-review page (page 23 of the issue) has the cast block at role-x ≈ 2712–3017 and
-actor-x ≈ 3130–3478, y ≈ 3374–3760.
+1927-12-27 issue (13.75 MB, 153,465 `<WORD>` tags). The two y values inside a box are
+baseline and cap-height (`coords="543,880,777,710"`, so `y0 > y1`), but the page
+origin is the **top-left**, unlike Variety's bottom-up scans. Reversing them put
+every crop on the wrong part of the page, which is why the first geometry pass
+found nothing. With the origin right way up the review page (page 23 of the
+1927-12-27 issue) has the cast block at role-x ≈ 2712–3017, actor-x ≈ 3130–3478,
+y ≈ 3374–3760 measured from the top.
 
+  - The corrected origin makes a plain word-based reader work: anchor on the
+    review's `At the ... Theatre.` line, take the words 560 px below it between
+    role-x and actor-x, and split each row on its leader. On the *White Eagle*
+    page that returns six correct rows (`The Medicine Man of the Utes / John
+    Mealey`, `Lieutenant Henry. George / Cariton Neville`, `Earl of Kerhill /
+    Fred Tiden`, …). The same reader still returns **0 rows on all 15
+    cast-known control productions**: the title lookup and the anchor both land
+    in theatre advertisements (an ad below the headline also says "at the …
+    Theatre"), so page and block location — not row reading — is the remaining
+    defect. Nothing is ingested; the window stays open.
   - Cropping to that x band and grouping by y reproduces the 28-row *White Eagle*
     table correctly, including `The Sun Watcher / Ralph Moana`,
     `The Medicine Man of the Utes / John Mealey`, `Lady Mabel / Blanche Fleming`,

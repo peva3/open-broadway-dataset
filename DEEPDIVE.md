@@ -106,6 +106,24 @@ from 26 to 147 lines in a single regeneration. 1920s–40s pages still return
 about three rows each, because those productions never printed a staff block —
 the same ceiling the archived pages hit.
 
+### 2026-12-03 — The Times coordinates were upside down
+
+The 1927-1930 *Times* cast tables had been declared unreadable by geometry:
+role and actor text sat on different baselines, the columns fused, and a
+fifteen-show control returned nothing. The real cause was simpler. The archive's
+DjVu boxes store the baseline above the cap-height (`y0 > y1`), and I read that
+as a bottom-up page origin because Variety's scans are bottom-up. The Times is
+top-left based: every crop was landing on the opposite half of the page, which
+is why the *White Eagle* band looked like prose and the control looked empty.
+
+With the origin corrected, a plain word reader reproduces real rows on the
+verified page (`The Medicine Man of the Utes / John Mealey`,
+`Lieutenant Henry. George / Cariton Neville`). Page and block location is still
+unsolved — theatre advertisements below a headline also say "at the … Theatre",
+so the anchor can select an ad — and the control remains at zero, so the window
+stays open and nothing is ingested. The lesson is to verify the coordinate
+convention with one known word before building a classifier on top of it.
+
 ### 2026-12-03 — The periodical shelf is enumerated; one window stays open
 
 The first census named four titles. The follow-up enumerated the rest of the
