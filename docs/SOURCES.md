@@ -484,6 +484,19 @@ actor-x ≈ 3130–3478, y ≈ 3374–3760.
     of productions with known casts, so precision cannot be measured and nothing
     is ingested. The window stays open; a working parser needs adaptive
     per-column y-clustering (or external OCR), not a fixed-tolerance line model.
+  - Adaptive per-column scanning was then tried and measured: slide a 1,100 px
+    x-window across the page, group words at 22 px tolerance, score vertical runs
+    (y-step 6–120 px, name-x within 180 px) and keep the longest run of ≥6 rows.
+    It finds dense capitalised columns reliably — but not the right ones. On the
+    1927-11-06 issue it selected the **amusement directory**, pairing venue with
+    play title (`Playhouse Sept / The Beli`, `Royale / The Taming`,
+    `National / Escape Ba`, `Martin Beck / Take My Advice`). Requiring the word
+    `theatre` within 1,700 px above the run does not help (the directory sits
+    under a theatre heading), and requiring an uppercase role start leaves it
+    intact. Control precision on 15 cast-known productions: **0 of 25 names**.
+    A cast table and a theatre-directory column look identical to this feature
+    set, so the path needs a layout classifier or external OCR. Nothing is
+    ingested and the window remains open.
 
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
