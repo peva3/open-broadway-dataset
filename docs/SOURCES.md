@@ -384,6 +384,49 @@ carries one open licence.
   usable, but interleaved columns are rejected. Free scans stop at 1946-47; every
   later volume is lending-restricted and 1932-34 has no accessible scan.
 
+### Periodicals — a census, and the free *New York Times* window
+
+- **Census (2026-12-03):** the 362 productions missing a cast or a producer were
+  paired with every free theatre periodical issue on the Internet Archive within
+  ±14 days of the opening.
+
+  | Periodical | Issues | Run | Gap shows within ±14 d |
+  | --- | ---: | --- | ---: |
+  | *Billboard* (`sim_billboard_*`) | 2,079 | 1895-01-01…1938-12-31 | 151 |
+  | *New York Dramatic Mirror* | 2,241 | 1879-01-18…1922-04-01 | 0 (ends before 1927) |
+  | *New York Clipper* | 499 | 1856…2025, ~12/yr 1903-19 | 51 |
+  | *Theatre Magazine* | 198 | 1907…2019, monthly 1907-26 | 6 |
+
+- **All four are dead for cast data.** *Billboard* carries the title of a revue
+  (*Hot Chocolates*, *Cotton Club Parade*, *Spring*) but never a Broadway cast
+  list: 12 gap shows sampled → 0 dotted tables, and a control of 12 shows that
+  *do* have a cast found dotted rows in only 1 (*Good News* 1927, two rows). The
+  absence is the paper's format, not the shows' obscurity. The *Clipper*'s 51
+  hits are scattered to the 2010s (later identifiers are a different *Clipper*),
+  and *Theatre Magazine*'s monthly run ends in 1926.
+- **The *New York Times* is free on the Internet Archive — for 1927 to April
+  1930 only.** `sim_new-york-times_*` sits in `pub_new-york-times`/`sim_microfilm`
+  with no lending restriction: 365 issues for 1927, 365 for 1928, 960 for 1929
+  (duplicate scans), and 120 for 1930 (January–April). `collection:pub_new-york-times
+  AND year:[1931 TO 1983]` returns 1, so the free daily run stops 1930-04-30.
+  A review prints the credit paragraph and then the full cast list — the
+  1927-12-27 review of *The White Eagle* prints 28 role/actor rows verbatim
+  (`The Sun Watcher … Ralph Moana`, `Captain James Wyneegate … Allan Prior`).
+- **Measured extraction, both paths below the bar.** The free window contains
+  only **42** gap productions (14 missing a cast, 28 missing producers). Cast
+  rows were recovered for **5 of 42** shows (26 rows) and name precision against
+  the corpus was **0.50** — OCR replaces the dot leaders with letter noise
+  (`The Indian Dancer....cccscsessese Aysa Kaz`) and review prose leaks into the
+  table (*The Comic* produced `a cast including / Harold Vermilyea`). The credit
+  paragraph was reachable for **4 of 42** shows (12 role rows): real credits
+  (*Shuberts*, Lionel Atwill, Rollo Wayne) mixed with hyphenation splits
+  (`Jo Miel- Ziner`), corporate fragments (`Frobisher` + `Inc`) and OCR
+  (`Nevin- Clarke Cerporation`). Neither path clears 0.9, so nothing was
+  ingested.
+- **Limits:** free coverage is one 40-month window and touches 42 of the 519
+  gaps; 1930-05 onward needs a *Times* subscription (NYPL ProQuest). Recorded so
+  the free-Times idea is not re-opened.
+
 ### Playbill Vault via the Wayback Machine — 328 pages, one understudy gain
 
 - **What:** the retired Playbill Vault mirrored the same credit model as the live
@@ -602,6 +645,8 @@ carries one open licence.
 | Chronicling America (Library of Congress) | The old `chroniclingamerica.loc.gov/search/pages/results/?format=json` endpoint is **404**; the working route is `loc.gov/collections/chronicling-america/?q=...&fo=json` plus the page's `text/plain` `fulltext_service`. The corpus holds no Broadway cast lists: `"cast of characters" "Broadway"` for 1930–1945 returns 203 hits, all small-town reprints, and the New York titles are ethnic and left-wing papers, not the theatre dailies. |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
 | `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
+| *Billboard*, *Clipper*, *Theatre Magazine* (Internet Archive) | Census of 5,017 free issues against 362 cast/producer gaps (±14 days): *Billboard* 151 shows within range but prints no Broadway cast lists (12 gap shows → 0 dotted tables; 12-show control → 1 with rows), the *Clipper* run is sparse and the hits are later unrelated identifiers, *Theatre Magazine* is monthly and ends 1926, and the *Dramatic Mirror* ends 1922-04-01, before the corpus starts. | *Billboard* 1895–1938; *Dramatic Mirror* 1879–1922; *Clipper* 1856–2025; *Theatre Magazine* 1907–2019. | **Exhausted: 0 cast rows.** No ingestion. |
+| Free *New York Times* 1927-01-01…1930-04-30 (Internet Archive) | The daily paper is free (`sim_new-york-times_*`, 1,081 issues) and prints full credit paragraphs plus cast lists. Measured over the 42 gap productions in that window: cast rows for 5 shows (26 rows) at **0.50** name precision; credit paragraph for 4 shows (12 rows) with hyphenation and corporate-fragment noise. | Free; 1931+ is subscription-only (NYPL ProQuest). | **Exhausted for the free window: 0 ingested.** The data is there but OCR does not clear 0.9. |
 
 ## Open leads — not yet ingested
 

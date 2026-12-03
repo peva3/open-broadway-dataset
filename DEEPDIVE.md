@@ -83,6 +83,34 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-03 — The New York Times is free for exactly forty months
+
+The periodical census started as a formality — *Billboard*, the *Clipper*, the
+*Dramatic Mirror*, *Theatre Magazine* — and ended on the one title nobody had
+checked: the daily *New York Times* is on the Internet Archive, unrestricted,
+from 1927-01-01 to 1930-04-30. Its opening-night reviews print the credit
+paragraph (`Book and lyrics by Brian Hooker and W. H. Post; music by Rudolf
+Friml; staged by Richard Boleslavsky; … produced by Russell Janney. At the
+Casino Theatre.`) followed by the full cast list, role and actor, which is
+exactly what the seed is missing for 1927–1930.
+
+It is still not usable. The free window contains only 42 of the 519 cast and
+producer gaps. Cast rows were recoverable for 5 of those 42 shows and name
+precision was 0.50, because OCR turns the dot leaders into letter noise
+(`The Indian Dancer....cccscsessese Aysa Kaz`) and review prose drifts into the
+table. The credit paragraph is cleaner but still yields `Jo Miel- Ziner`,
+`Frobisher` + `Inc` and `Nevin- Clarke Cerporation`. Both are below the 0.9 bar,
+so nothing was ingested.
+
+The other papers are format dead ends, not access problems: *Billboard* prints
+revue titles and no Broadway casts at all (1 of 12 control shows had any dotted
+rows), *Theatre Magazine* is monthly and stops in 1926, the *Dramatic Mirror*
+stops in 1922, and the *Clipper*'s hits are mostly later unrelated identifiers.
+
+The remaining *Times* years are behind ProQuest, which needs a library card. That
+is a user decision, not an engineering one.
+
+
 ### 2026-12-02 — The critics' reviews were reviewed, and they do not cover our gaps
 
 The National Theatre Critics' Reviews collection looked like the answer for the
