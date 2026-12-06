@@ -21,7 +21,7 @@ HOST = "peva3.github.io"
 SITEMAP = "https://peva3.github.io/open-broadway-dataset/sitemap.xml"
 KEY_LOCATION = f"https://{HOST}/open-broadway-dataset/{KEY}.txt"
 ENDPOINT = "https://api.indexnow.org/indexnow"
-BATCH = 10_000
+BATCH = 1_000
 
 
 def fetch_urls() -> list[str]:
@@ -40,7 +40,10 @@ def post(urls: list[str]) -> int:
     request = urllib.request.Request(
         ENDPOINT,
         data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json; charset=utf-8"},
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "User-Agent": "open-broadway-dataset-indexnow/1.0",
+        },
         method="POST",
     )
     with urllib.request.urlopen(request, timeout=60) as response:
@@ -58,11 +61,17 @@ def main() -> int:
         print("Dry run; no request sent.")
         return 0
 
+    failures = 0
     for start in range(0, len(urls), BATCH):
         batch = urls[start : start + BATCH]
-        status = post(batch)
+        try:
+            status = post(batch)
+        except Exception as exc:  # report the batch and continue
+            failures += 1
+            print(f"  {start + 1:,}–{start + len(batch):,}: {exc}")
+            continue
         print(f"  {start + 1:,}–{start + len(batch):,}: HTTP {status}")
-    return 0
+    return 1 if failures else 0
 
 
 if __name__ == "__main__":
