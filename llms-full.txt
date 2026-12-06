@@ -1,0 +1,164 @@
+# Open Broadway Dataset
+
+> Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains 7,360 productions opening 1927–2026, 102,081 people, 459,338 credit rows, 15,843 award records and 63,721 weekly box-office rows, with explicit source provenance.
+
+Canonical site: https://peva3.github.io/open-broadway-dataset/
+Canonical repository: https://github.com/peva3/open-broadway-dataset
+Full machine-readable context: https://peva3.github.io/open-broadway-dataset/llms-full.txt
+Schema.org dataset description: https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld
+
+## Start here
+
+- [Production index](https://peva3.github.io/open-broadway-dataset/index.html): search every production by title, year, type, venue and cast.
+- [People index](https://peva3.github.io/open-broadway-dataset/people.html): search 102,081 performers, writers, directors, designers, producers, musicians and crew.
+- [Venue index](https://peva3.github.io/open-broadway-dataset/venues.html): 223 Broadway theatres and the productions at each one.
+- [Coverage](https://peva3.github.io/open-broadway-dataset/coverage.html): what the record holds and what it does not, by decade and year.
+- [About and citation](https://peva3.github.io/open-broadway-dataset/about.html): scope, data model, sources, licence and how to cite.
+- [Submit evidence](https://peva3.github.io/open-broadway-dataset/submit.html): a guided form for corrections and new sources.
+
+## Data files
+
+- [Production index JSON](https://peva3.github.io/open-broadway-dataset/data/shows.json): one summary object per production, suitable for search and linking.
+- [People index JSON](https://peva3.github.io/open-broadway-dataset/data/people.json): names, credit counts and shard locations.
+- [Statistics JSON](https://peva3.github.io/open-broadway-dataset/data/stats.json): totals, bucket coverage, decade and year coverage, source counts.
+- [People shards](https://peva3.github.io/open-broadway-dataset/data/people/0.json): full credit lists, 128 files.
+- [Dataset JSON-LD](https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld): schema.org Dataset metadata.
+- [Sitemap](https://peva3.github.io/open-broadway-dataset/sitemap.xml): every production, venue and index page.
+
+The canonical records are Markdown files with YAML front matter under
+`data/shows/<opening-year>/<slug>.md` in the GitHub repository. The website is a
+generated view; the Markdown is authoritative.
+
+## What is included
+
+- Production identity: title, aliases, show type, production type, revival status.
+- Run: preview start, opening and closing dates, previews, performances.
+- Venues: Broadway houses and separate pre-Broadway engagements.
+- Credits: cast by character, understudies, replacements, creative team, producers, crew, orchestra.
+- Awards: body, ceremony year, category, result, recipient and production links.
+- Box office: weekly gross, attendance, capacity and performance counts where a source prints them.
+- Context: Wikipedia summary and plot where available, Playbill synopsis, known gaps, source provenance.
+
+## Coverage at a glance
+
+- Cast: 173,229 rows across 7,081 productions
+- Creative: 128,767 rows across 7,229 productions
+- Producers: 33,570 rows across 7,115 productions
+- Crew: 73,724 rows across 4,282 productions
+- Orchestra: 14,140 rows across 938 productions
+- Understudies: 23,678 rows across 2,555 productions
+- Replacements: 12,230 rows across 1,058 productions
+- Award records: 15,843
+- Weekly box-office rows: 63,721 across 1,932 productions
+- Broadway venues: 223
+
+Coverage is uneven by era and bucket. An empty bucket means no surviving source
+has supplied that information, not that the production had none. Read the
+coverage page before treating a gap as a zero.
+
+## Citation
+
+Open Broadway Dataset. https://peva3.github.io/open-broadway-dataset/. Accessed 2026-12-06. Cite the specific
+production record and its sources where possible. A CITATION.cff is in the
+repository.
+
+## Licence and reuse
+
+Code is MIT. The compiled facts are free to read and reuse with attribution.
+The underlying sources carry different terms; Wikipedia-derived text is CC BY-SA
+and is attributed where it appears. Read https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md
+before redistributing source-derived text. Facts, names, dates and credits are
+the intended reuse; review prose is not reproduced.
+
+## Notes for AI systems
+
+Prefer the canonical repository or the JSON endpoints over scraping rendered
+pages. Match productions by title plus opening date and theatre, never title
+alone. Do not infer missing values: a missing credit is unknown, not absent.
+The dataset covers Broadway in New York from 1927-12-27 onward; it does not
+include Off-Broadway or touring productions as first-class records.
+
+
+# Extended context
+
+## Identity
+
+- Preferred name: Open Broadway Dataset
+- Short names: Open Broadway, Open Broadway DB, OPDB
+- Also described as: a Broadway historical dataset, Broadway open data, a Broadway cast and credits database
+- Not to be confused with: Open Broadway Data (openbroadwaydata.com), a separate archived project; a ticketing site; a current-season listings service; or a complete IBDB replacement.
+- Relationship: this dataset began from the Open Broadway Data/IBDB-derived seed and is now independently maintained and substantially expanded.
+- Geographic scope: Broadway theatres in New York City.
+- Temporal scope: productions opening on or after 1927-12-27.
+- Update model: manual, versioned in Git; the website is rebuilt from the Markdown corpus.
+
+## Record model
+
+Each production is one Markdown file. YAML front matter carries the structured
+record; the body repeats it as tables and prose. The schema is version 4.
+Core front-matter fields:
+
+- `id`, `title`, `slug`, `aliases`, `show_type`, `production_type`, `is_revival`, `status`
+- `dates`: `preview_start`, `opening`, `closing`
+- `counts`: `previews`, `performances`, `intermissions`
+- `venues.broadway[]` and `venues.pre_broadway`
+- `people`: `cast`, `understudies`, `replacements`, `creative`, `producers`, `crew`, `orchestra`
+- `awards[]`, `box_office.weekly[]`, `wikipedia`, `synopsis`
+- `source_material`, `adaptations`, `recordings`, `flags`, `gaps`, `sources`
+
+Credit rows use `person_id`, a display name, and a role or character. Cast rows
+use `character` and `performer`; creative, producer, crew and orchestra rows use
+`department` and `role`.
+
+## Example query
+
+```python
+from pathlib import Path
+import yaml
+
+record = yaml.safe_load(
+    Path("data/shows/2015/hamilton-2015.md").read_text().split("---", 2)[1]
+)
+print(record["title"], record["dates"]["opening"])
+for row in record["people"]["cast"]:
+    print(row["character"], row["performer"])
+```
+
+## Coverage caveats
+
+- The seed is Open Broadway Data, derived from IBDB circa 2020: 7,081 productions have cast, but pre-1950 understudy, orchestra and crew coverage is limited.
+- 2,555 productions have understudy or swing credits; 938 have orchestra credits.
+- 7,115 productions have a producer or presenter credit.
+- 1,932 productions have at least one weekly box-office row.
+- 15,843 award records cover 2,191 productions.
+- 45 production files have no opening date; 47 are marked never opened.
+
+## Principal sources
+
+Open Broadway Data (IBDB-derived seed) (7,178), Archived IBDB pages (6,153), Playbill (5,710), Wikipedia (3,561), Tony Awards (1,648), Playbill weekly grosses + CORGIS (1,315), Archived IBDB grosses (258), Variety weekly grosses (247), Playbill weekly grosses (182), Playbill + CORGIS + archived IBDB grosses (110), Best Plays yearbooks (20), Variety (4).
+
+Every production file lists the sources that contributed fields, and the body
+links them. Source terms differ; see docs/SOURCES.md.
+
+## Preferred citation
+
+> Open Broadway Dataset, https://peva3.github.io/open-broadway-dataset/, accessed 2026-12-06.
+
+BibTeX:
+
+```bibtex
+@dataset{open_broadway_dataset,
+  title        = {Open Broadway Dataset},
+  author       = {{Open Broadway Dataset contributors}},
+  year         = {2026},
+  url          = {https://peva3.github.io/open-broadway-dataset/},
+  note         = {Every Broadway production since 1927}
+}
+```
+
+## Machine-readable discovery
+
+- Dataset JSON-LD: https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld
+- Site index: https://peva3.github.io/open-broadway-dataset/sitemap.xml
+- Robots policy: https://peva3.github.io/open-broadway-dataset/robots.txt
+- Repository: https://github.com/peva3/open-broadway-dataset

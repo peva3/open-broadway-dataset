@@ -1,0 +1,16 @@
+{
+  "name": "Open Broadway Dataset",
+  "short_name": "Open Broadway",
+  "description": "Every Broadway production since 1927: casts, credits, theatres, awards, box office and sources.",
+  "start_url": "/open-broadway-dataset/",
+  "display": "standalone",
+  "background_color": "#f1ebdf",
+  "theme_color": "#17130f",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
