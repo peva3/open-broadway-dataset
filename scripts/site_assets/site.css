@@ -269,12 +269,17 @@ img, svg { max-width: 100%; }
 }
 .year-number {
   font-family: var(--serif);
-  font-size: clamp(2.35rem, 4.4vw, 3.65rem);
+  font-size: clamp(2.35rem, 4.4vw, 3.4rem);
   font-weight: 500;
   line-height: 0.86;
   letter-spacing: -0.055em;
   color: var(--red);
   font-variant-numeric: tabular-nums;
+}
+.year-number-wide {
+  font-size: clamp(1.35rem, 2.15vw, 2rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
 }
 .year-tile:hover .year-number,
 .year-tile:focus-visible .year-number { color: var(--paper-light); }
@@ -619,6 +624,8 @@ select.chip {
   font-size: clamp(1.05rem, 1.8vw, 1.32rem);
 }
 .show-deck a { text-decoration-color: rgba(141, 28, 33, 0.55); }
+.show-run { white-space: nowrap; }
+.prose code { overflow-wrap: anywhere; }
 .badges { display: flex; flex-wrap: wrap; gap: 0.38rem; margin-top: 1rem; }
 .badge {
   display: inline-block;
@@ -768,7 +775,8 @@ details.weekly summary {
 }
 .week-table td.num,
 .week-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
-.scroll-x { overflow-x: auto; }
+.scroll-x { overflow-x: auto; scrollbar-width: thin; }
+.scroll-hint { display: none; }
 
 .source-list { list-style: none; margin: 0; padding: 0; }
 .source-list li { padding: 0.46rem 0; border-bottom: 1px solid var(--rule-soft); font-size: 0.74rem; }
@@ -1024,6 +1032,7 @@ dialog.person-sheet::backdrop { background: rgba(21, 18, 14, 0.54); }
 .venue-arrow { color: var(--red); font-family: var(--mono); }
 
 /* About. */
+.about-grid > * { min-width: 0; }
 .about-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.65fr) minmax(230px, 0.55fr);
@@ -1273,13 +1282,15 @@ dialog.person-sheet::backdrop { background: rgba(21, 18, 14, 0.54); }
   .wrap { width: min(calc(100% - 2.5rem), var(--wrap)); }
   .hero { grid-template-columns: 1fr; gap: 2.2rem; }
   .stats-strip { grid-template-columns: repeat(3, 1fr); }
+  .metric-grid { grid-template-columns: 1fr; }
+  .metric + .metric { border-left: 0; padding-left: 0; }
   .stat:nth-child(4) { border-left: 0; padding-left: 0; }
   .stat:nth-child(n + 4) { border-top: 1px solid var(--rule); }
   .detail-grid,
   .about-grid,
   .venue-layout,
   .submit-grid,
-  .submit-columns { grid-template-columns: 1fr; }
+  .submit-columns { grid-template-columns: minmax(0, 1fr); }
   .sidebar { order: -1; }
   .venue-layout .sidebar { order: 0; }
   .submit-panel { position: static; }
@@ -1293,10 +1304,22 @@ dialog.person-sheet::backdrop { background: rgba(21, 18, 14, 0.54); }
   .masthead { position: static; }
   .masthead-rule span:last-child { display: none; }
   .masthead-inner { display: block; padding: 0.8rem 0 0.65rem; }
-  .nav { gap: 1rem; margin-top: 0.65rem; flex-wrap: wrap; }
+  .nav { display: grid; grid-template-columns: repeat(3, max-content); gap: 0.45rem 1rem; margin-top: 0.65rem; }
+  .nav a { padding: 0.5rem 0; }
+  .stats-strip { grid-template-columns: repeat(3, 1fr); }
+  .metric-grid { grid-template-columns: 1fr; }
+  .metric + .metric { border-left: 0; padding-left: 0; }
+  .stat { padding: 0.75rem 0.35rem 0.85rem 0; }
+  .stat + .stat { padding-left: 0.5rem; }
+  .stat b { font-size: clamp(1.1rem, 5vw, 1.5rem); }
+  .chip, select.chip { min-height: 2.4rem; }
+  .footer a { display: inline-block; padding: 0.35rem 0; }
+  .scroll-hint { display: block; margin: 0 0 0.6rem; color: var(--muted); font-family: var(--mono); font-size: 0.56rem; letter-spacing: 0.05em; text-transform: uppercase; }
   .brand strong { font-size: 1.7rem; }
-  .hero { padding-top: 2.2rem; }
-  .display { font-size: clamp(3rem, 15vw, 4.8rem); }
+  .hero { padding-top: 2rem; padding-bottom: 1.5rem; gap: 1.5rem; }
+  .hero-aside { display: none; }
+  .display { font-size: clamp(2.7rem, 13.5vw, 4rem); line-height: 0.9; }
+  .lede { margin-top: 1.25rem; font-size: 1.02rem; line-height: 1.45; }
   .stats-strip { grid-template-columns: repeat(2, 1fr); }
   .stat:nth-child(3) { border-left: 0; padding-left: 0; }
   .stat + .stat { border-top: 1px solid var(--rule); }
@@ -1307,8 +1330,10 @@ dialog.person-sheet::backdrop { background: rgba(21, 18, 14, 0.54); }
   .show-facts { display: none; }
   .show-year { font-size: 1.05rem; }
   .year-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; }
-  .year-tile { min-height: 132px; padding: 0.85rem 0.8rem 0.75rem; }
+  .year-intro { display: none; }
+  .year-tile { min-height: 124px; padding: 0.8rem 0.8rem 0.7rem; }
   .year-number { font-size: clamp(2rem, 13vw, 2.8rem); }
+  .year-number-wide { font-size: clamp(1.35rem, 7vw, 1.8rem); }
   .year-stats { grid-template-columns: repeat(2, 1fr); }
   .year-show-list .show-row { grid-template-columns: 3.4rem minmax(0, 1fr); }
   .credit-table td:first-child { width: 38%; }

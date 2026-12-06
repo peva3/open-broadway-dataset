@@ -1072,7 +1072,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
   <header class="show-header">
     <div class="show-kicker">{esc(kicker)}</div>
     <h1>{esc(title)}</h1>
-    <p class="show-deck">{venue_html} · {esc(date_range(opening, closing))}</p>
+    <p class="show-deck">{venue_html} <span class="show-run">· {esc(date_range(opening, closing))}</span></p>
     <div class="badges">{''.join(badges)}</div>
   </header>
   <div class="detail-grid">
@@ -1384,9 +1384,10 @@ def year_tile_html(entry: dict[str, Any]) -> str:
     count = entry["productions"]
     awards = entry["award_wins"]
     cast = entry["cast_people"]
+    number_class = "year-number year-number-wide" if len(entry["label"]) > 4 else "year-number"
     return (
         f'<a class="year-tile" href="years/{entry["slug"]}.html" data-year="{esc(entry["label"])}">'
-        f'<span class="year-number">{esc(entry["label"])}</span>'
+        f'<span class="{number_class}">{esc(entry["label"])}</span>'
         f'<span class="year-count">{fmt_int(count)} {plural(count, "production")}</span>'
         f'<span class="year-meta">{fmt_int(cast)} cast · {fmt_int(awards)} award{"s" if awards != 1 else ""}</span>'
         "</a>"
@@ -1681,6 +1682,7 @@ def coverage_page(stats: dict[str, Any]) -> str:
   </div>
 
   <div class="section-head"><h2>By decade</h2><span class="note">Productions with at least one recorded credit</span></div>
+  <p class="scroll-hint">Swipe tables sideways to see every column.</p>
   <div class="scroll-x"><table class="heat-table heat-wrap"><thead><tr>
     <th scope="col">Decade</th><th scope="col" class="num">Productions</th>{header}<th scope="col">Box office</th><th scope="col">Wikipedia</th>
   </tr></thead><tbody>{''.join(rows)}</tbody></table></div>

@@ -70,3 +70,17 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
         assert person["id"] in shard
         credit = shard[person["id"]]["credits"][0]
         assert credit["s"] and credit["t"] and credit["b"] and credit["r"] is not None
+
+
+def test_undated_year_tile_uses_compact_label_class() -> None:
+    html = build_site.year_tile_html(
+        {
+            "year": None,
+            "label": "Undated",
+            "slug": "undated",
+            "productions": 45,
+            "cast_people": 0,
+            "award_wins": 0,
+        }
+    )
+    assert "year-number year-number-wide" in html
