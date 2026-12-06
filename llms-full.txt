@@ -10,7 +10,7 @@ Schema.org dataset description: https://peva3.github.io/open-broadway-dataset/da
 
 ## Start here
 
-- [Production index](https://peva3.github.io/open-broadway-dataset/index.html): search every production by title, year, type, venue and cast.
+- [Years](https://peva3.github.io/open-broadway-dataset/index.html): browse Broadway one opening year at a time, newest first, with cast and award totals; search any production by title, year, type, venue or cast.
 - [People index](https://peva3.github.io/open-broadway-dataset/people.html): search 102,081 performers, writers, directors, designers, producers, musicians and crew.
 - [Venue index](https://peva3.github.io/open-broadway-dataset/venues.html): 223 Broadway theatres and the productions at each one.
 - [Coverage](https://peva3.github.io/open-broadway-dataset/coverage.html): what the record holds and what it does not, by decade and year.
@@ -22,11 +22,12 @@ Schema.org dataset description: https://peva3.github.io/open-broadway-dataset/da
 ## Data files
 
 - [Production index JSON](https://peva3.github.io/open-broadway-dataset/data/shows.json): one summary object per production, suitable for search and linking.
+- [Year index JSON](https://peva3.github.io/open-broadway-dataset/data/years.json): production, cast, award and performance totals by opening year.
 - [People index JSON](https://peva3.github.io/open-broadway-dataset/data/people.json): names, credit counts and shard locations.
 - [Statistics JSON](https://peva3.github.io/open-broadway-dataset/data/stats.json): totals, bucket coverage, decade and year coverage, source counts.
 - [People shards](https://peva3.github.io/open-broadway-dataset/data/people/0.json): full credit lists, 128 files.
 - [Dataset JSON-LD](https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld): schema.org Dataset metadata.
-- [Sitemap](https://peva3.github.io/open-broadway-dataset/sitemap.xml): every production, venue and index page.
+- [Sitemap](https://peva3.github.io/open-broadway-dataset/sitemap.xml): every production, year, venue and index page.
 
 The canonical records are Markdown files with YAML front matter under
 `data/shows/<opening-year>/<slug>.md` in the GitHub repository. The website is a

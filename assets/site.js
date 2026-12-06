@@ -50,6 +50,67 @@
     history.replaceState(null, "", url);
   };
 
+  /* ------------------------------------------------------------------ years */
+  function initYears() {
+    const grid = $("#year-grid");
+    if (!grid) return;
+    const tiles = [...grid.querySelectorAll(".year-tile")];
+    const sentinel = $("#year-sentinel");
+    const loading = $("#year-loading");
+    if (!tiles.length) return;
+
+    let visible = 0;
+    const columns = () => {
+      const columnsValue = getComputedStyle(grid).gridTemplateColumns;
+      return columnsValue.split(" ").filter(Boolean).length || 1;
+    };
+    const reveal = (count) => {
+      visible = Math.min(tiles.length, count);
+      tiles.forEach((tile, index) => {
+        tile.hidden = index >= visible;
+      });
+      if (loading) loading.hidden = true;
+      if (sentinel) sentinel.hidden = visible >= tiles.length;
+    };
+    const initialCount = () => {
+      const cols = columns();
+      const first = tiles[0].getBoundingClientRect();
+      const top = grid.getBoundingClientRect().top;
+      const rowHeight = first.height || 160;
+      const rows = Math.max(2, Math.floor(Math.max(0, window.innerHeight - top) / rowHeight));
+      return Math.min(tiles.length, Math.max(cols * 2, cols * rows));
+    };
+
+    reveal(initialCount());
+    if (!("IntersectionObserver" in window)) {
+      reveal(tiles.length);
+      return;
+    }
+
+    let busy = false;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (busy || !entries.some((entry) => entry.isIntersecting)) return;
+        busy = true;
+        const next = Math.min(tiles.length, visible + columns() * 2);
+        if (next === visible) {
+          observer.disconnect();
+          busy = false;
+          return;
+        }
+        reveal(next);
+        requestAnimationFrame(() => {
+          busy = false;
+        });
+      },
+      { rootMargin: "0px" },
+    );
+    observer.observe(sentinel);
+    window.addEventListener("resize", debounce(() => {
+      if (visible < tiles.length) reveal(Math.max(visible, columns() * 2));
+    }, 200));
+  }
+
   /* ------------------------------------------------------------------ shows */
   function initShows() {
     const search = $("#show-search");
@@ -58,6 +119,9 @@
     const count = $("#result-count");
     const more = $("#show-more");
     const empty = $("#show-empty");
+    const results = $("#production-results");
+    const years = $("#year-browser");
+    const back = $("#browse-years");
     const typeSelect = $("#type-filter");
     const statusSelect = $("#status-filter");
     const decadeSelect = $("#decade-filter");
@@ -68,6 +132,9 @@
     let shows = [];
     let filtered = [];
     let shown = 60;
+    let loaded = false;
+    let loadFailed = false;
+    let loadPromise = null;
 
     const params = new URLSearchParams(location.search);
     search.value = params.get("q") || "";
@@ -88,6 +155,48 @@
       sort: sortSelect?.value || "relevance",
     });
 
+    const isSearching = (state) =>
+      Boolean(
+        state.q ||
+        state.decade ||
+        state.type ||
+        state.status ||
+        state.awards ||
+        state.gross ||
+        state.sort !== "relevance",
+      );
+
+    const populateTypes = () => {
+      if (!typeSelect) return;
+      const current = typeSelect.value;
+      const types = [...new Set(shows.map((show) => show.type).filter(Boolean))].sort();
+      typeSelect.innerHTML =
+        '<option value="">All types</option>' +
+        types.map((type) => `<option value="${escapeHTML(type)}">${escapeHTML(type[0].toUpperCase() + type.slice(1))}</option>`).join("");
+      typeSelect.value = current;
+    };
+
+    const loadShows = () => {
+      if (loadPromise) return loadPromise;
+      count.textContent = "Loading…";
+      loadPromise = fetch(`${ROOT}data/shows.json?v=${VERSION}`)
+        .then((response) => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return response.json();
+        })
+        .then((data) => {
+          shows = data;
+          loaded = true;
+          populateTypes();
+          return shows;
+        })
+        .catch((error) => {
+          loadFailed = true;
+          throw error;
+        });
+      return loadPromise;
+    };
+
     const score = (show, q) => {
       if (!q) return 0;
       const title = show.kt;
@@ -97,43 +206,6 @@
       if ((show.ka || "").includes(q)) return 3;
       if ((show.kv || "").includes(q)) return 4;
       return 5;
-    };
-
-    const apply = () => {
-      const state = activeQuery();
-      const terms = state.q ? state.q.split(/\s+/).filter(Boolean) : [];
-      filtered = shows.filter((show) => {
-        if (state.decade === "undated" && show.decade !== null) return false;
-        if (state.decade && state.decade !== "undated" && String(show.decade) !== state.decade) return false;
-        if (state.type && show.type !== state.type) return false;
-        if (state.status && show.status !== state.status) return false;
-        if (state.awards && !show.awards) return false;
-        if (state.gross && !show.weeks) return false;
-        if (!terms.length) return true;
-        const haystack = show.k;
-        return terms.every((term) => haystack.includes(term));
-      });
-
-      const sort = state.sort;
-      filtered.sort((a, b) => {
-        if (sort === "year-asc") return (a.year || 9999) - (b.year || 9999) || a.title.localeCompare(b.title);
-        if (sort === "title") return a.title.localeCompare(b.title);
-        if (sort === "performances") return (b.performances || 0) - (a.performances || 0);
-        if (sort === "awards") return (b.awards || 0) - (a.awards || 0);
-        if (sort === "year-desc") return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
-        if (state.q) return score(a, state.q) - score(b, state.q) || (b.year || 0) - (a.year || 0);
-        return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
-      });
-
-      shown = 60;
-      render();
-      setParam("q", search.value.trim());
-      setParam("decade", state.decade);
-      setParam("type", state.type);
-      setParam("status", state.status);
-      setParam("awards", state.awards ? "1" : "");
-      setParam("gross", state.gross ? "1" : "");
-      setParam("sort", sort === "relevance" ? "" : sort);
     };
 
     const render = () => {
@@ -166,44 +238,94 @@
       more.textContent = `Show ${Math.min(60, total - shown)} more`;
     };
 
-    const populateTypes = () => {
-      if (!typeSelect) return;
-      const current = typeSelect.value;
-      const types = [...new Set(shows.map((s) => s.type).filter(Boolean))].sort();
-      typeSelect.innerHTML =
-        '<option value="">All types</option>' +
-        types.map((t) => `<option value="${escapeHTML(t)}">${escapeHTML(t[0].toUpperCase() + t.slice(1))}</option>`).join("");
-      typeSelect.value = current;
-    };
+    const apply = () => {
+      const state = activeQuery();
+      const searching = isSearching(state);
+      setParam("q", search.value.trim());
+      setParam("decade", state.decade);
+      setParam("type", state.type);
+      setParam("status", state.status);
+      setParam("awards", state.awards ? "1" : "");
+      setParam("gross", state.gross ? "1" : "");
+      setParam("sort", state.sort === "relevance" ? "" : state.sort);
 
-    fetch(`${ROOT}data/shows.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
-        return r.json();
-      })
-      .then((data) => {
-        shows = data;
-        populateTypes();
-        apply();
-      })
-      .catch(() => {
-        list.innerHTML = "";
+      if (!searching) {
+        results.hidden = true;
+        years.hidden = false;
+        return;
+      }
+
+      results.hidden = false;
+      years.hidden = true;
+      if (loadFailed) {
+        count.textContent = "Unavailable";
         empty.hidden = false;
         empty.textContent = "The production index could not be loaded.";
+        return;
+      }
+      if (!loaded) {
+        count.textContent = "Loading…";
+        empty.hidden = true;
+        list.innerHTML = "";
+        loadShows().then(apply).catch(() => {});
+        return;
+      }
+
+      const terms = state.q ? state.q.split(/\s+/).filter(Boolean) : [];
+      filtered = shows.filter((show) => {
+        if (state.decade === "undated" && show.decade !== null) return false;
+        if (state.decade && state.decade !== "undated" && String(show.decade) !== state.decade) return false;
+        if (state.type && show.type !== state.type) return false;
+        if (state.status && show.status !== state.status) return false;
+        if (state.awards && !show.awards) return false;
+        if (state.gross && !show.weeks) return false;
+        if (!terms.length) return true;
+        return terms.every((term) => show.k.includes(term));
       });
 
+      const sort = state.sort;
+      filtered.sort((a, b) => {
+        if (sort === "year-asc") return (a.year || 9999) - (b.year || 9999) || a.title.localeCompare(b.title);
+        if (sort === "title") return a.title.localeCompare(b.title);
+        if (sort === "performances") return (b.performances || 0) - (a.performances || 0);
+        if (sort === "awards") return (b.awards || 0) - (a.awards || 0);
+        if (sort === "year-desc") return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
+        if (state.q) return score(a, state.q) - score(b, state.q) || (b.year || 0) - (a.year || 0);
+        return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
+      });
+
+      shown = 60;
+      render();
+    };
+
     search.addEventListener("input", debounce(apply));
-    [typeSelect, statusSelect, decadeSelect, sortSelect].forEach((el) => el?.addEventListener("change", apply));
-    [awardsBox, grossBox].forEach((el) => el?.addEventListener("change", apply));
+    [typeSelect, statusSelect, decadeSelect, sortSelect].forEach((element) => element?.addEventListener("change", apply));
+    [awardsBox, grossBox].forEach((element) => element?.addEventListener("change", apply));
     more.addEventListener("click", () => {
       shown += 60;
       render();
     });
-    randomBtn?.addEventListener("click", () => {
-      if (!shows.length) return;
-      const pick = shows[Math.floor(Math.random() * shows.length)];
-      window.location.href = `${ROOT}shows/${encodeURIComponent(pick.slug)}.html`;
+    back?.addEventListener("click", () => {
+      search.value = "";
+      if (decadeSelect) decadeSelect.value = "";
+      if (typeSelect) typeSelect.value = "";
+      if (statusSelect) statusSelect.value = "";
+      if (sortSelect) sortSelect.value = "relevance";
+      if (awardsBox) awardsBox.checked = false;
+      if (grossBox) grossBox.checked = false;
+      apply();
+      search.focus();
     });
+    randomBtn?.addEventListener("click", () => {
+      loadShows()
+        .then(() => {
+          const pick = shows[Math.floor(Math.random() * shows.length)];
+          if (pick) window.location.href = `${ROOT}shows/${encodeURIComponent(pick.slug)}.html`;
+        })
+        .catch(() => {});
+    });
+
+    apply();
   }
 
   /* ----------------------------------------------------------------- people */
@@ -345,6 +467,7 @@
     });
   }
 
+  initYears();
   initShows();
   initPeople();
 })();
