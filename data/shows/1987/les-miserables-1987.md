@@ -23,6 +23,11 @@ venues:
     - name: "Broadway Theatre"
       city: "New York"
       start: "1987-03-12"
+      end: "1990-10-16"
+      note: null
+    - name: "Imperial Theatre"
+      city: "New York"
+      start: "1990-10-17"
       end: "2003-05-18"
       note: null
   pre_broadway:

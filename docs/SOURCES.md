@@ -883,6 +883,17 @@ gross, attendance, capacity and performances but no ticket-price split; and the
 disallowed `/grosses-production/` route renders the same production page, so
 there is nothing extra to scrape there.
 
+### Venue history — run dates, aliases and sourced notes
+
+`data/venues.json` records 23 canonical Broadway buildings, their same-building
+name variants, and short sourced notes on closures, renamings, changes of use
+and reopenings. The website uses it to merge 223 recorded venue names into 197
+buildings and to calculate dark periods from production run dates rather than
+opening years. The notes are historical facts, not scraping: each links to the
+relevant Wikipedia theatre-history page, while run dates come from the
+production records and Playbill. See `research/venue-gaps.md` for the sweep and
+its remaining uncertainties.
+
 ## Evaluated and rejected
 
 | Source | Why not |

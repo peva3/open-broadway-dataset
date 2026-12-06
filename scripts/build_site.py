@@ -373,6 +373,86 @@ def slugify(value: Any) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text).strip("-") or "venue"
 
 
+VENUE_HISTORY_PATH = ROOT / "data" / "venues.json"
+_VENUE_HISTORY: dict[str, Any] | None = None
+
+
+def venue_history() -> dict[str, Any]:
+    """Canonical venue names, aliases and sourced history notes."""
+    global _VENUE_HISTORY
+    if _VENUE_HISTORY is None:
+        if not VENUE_HISTORY_PATH.exists():
+            _VENUE_HISTORY = {"aliases": {}, "notes": {}}
+            return _VENUE_HISTORY
+        data = json.loads(VENUE_HISTORY_PATH.read_text(encoding="utf-8"))
+        aliases: dict[str, str] = {}
+        notes: dict[str, list[dict[str, Any]]] = {}
+        for venue in as_list(data.get("venues")):
+            if not isinstance(venue, dict):
+                continue
+            name = as_text(venue.get("name"))
+            if not name:
+                continue
+            aliases[fold(name)] = name
+            for alias in as_list(venue.get("aliases")):
+                if as_text(alias):
+                    aliases[fold(alias)] = name
+            notes[name] = [note for note in as_list(venue.get("notes")) if isinstance(note, dict)]
+        _VENUE_HISTORY = {"aliases": aliases, "notes": notes}
+    return _VENUE_HISTORY
+
+
+def canonical_venue(name: str) -> str:
+    return venue_history()["aliases"].get(fold(name), name)
+
+
+def venue_gaps(shows: list[dict[str, Any]], name: str) -> list[dict[str, Any]]:
+    """Recorded dark periods of at least a year, based on run dates rather than opening years."""
+    intervals: list[tuple[dt.date, dt.date, str]] = []
+    for show in shows:
+        for run in as_list(show.get("venue_runs")):
+            if not isinstance(run, dict) or canonical_venue(as_text(run.get("name"))) != name:
+                continue
+            start_text = as_text(run.get("start")) or as_text(show.get("opening"))
+            end_text = as_text(run.get("end")) or as_text(show.get("closing"))
+            if not start_text:
+                continue
+            if not end_text:
+                if show.get("status") != "open-ended":
+                    continue
+                end_text = dt.date.today().isoformat()
+            try:
+                start = dt.date.fromisoformat(start_text[:10])
+                end = dt.date.fromisoformat(end_text[:10])
+            except ValueError:
+                continue
+            if end < start:
+                continue
+            intervals.append((start, end, as_text(show.get("title"))))
+    if not intervals:
+        return []
+    intervals.sort()
+    merged: list[list[Any]] = []
+    for start, end, title in intervals:
+        if merged and start <= merged[-1][1] + dt.timedelta(days=1):
+            if end > merged[-1][1]:
+                merged[-1][1] = end
+            continue
+        merged.append([start, end, title])
+    gaps = []
+    for previous, current in zip(merged, merged[1:]):
+        days = (current[0] - previous[1]).days
+        if days >= 365:
+            gaps.append({
+                "start": previous[1].isoformat(),
+                "end": current[0].isoformat(),
+                "years": round(days / 365.25, 1),
+                "before": previous[2],
+                "after": current[2],
+            })
+    return gaps
+
+
 def fmt_int(value: Any) -> str:
     try:
         return f"{int(value):,}"
@@ -500,7 +580,17 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
     counts = as_dict(show.get("counts"))
     venues = as_dict(show.get("venues"))
     broadway = [v for v in as_list(venues.get("broadway")) if isinstance(v, dict)]
-    venue_names = list(dict.fromkeys(as_text(v.get("name")) for v in broadway if v.get("name")))
+    venue_names = list(dict.fromkeys(canonical_venue(as_text(v.get("name"))) for v in broadway if v.get("name")))
+    venue_runs = [
+        {
+            "name": canonical_venue(as_text(v.get("name"))),
+            "start": as_text(v.get("start")),
+            "end": as_text(v.get("end")),
+            "note": as_text(v.get("note")),
+        }
+        for v in broadway
+        if v.get("name")
+    ]
     awards = [row for row in as_list(show.get("awards")) if isinstance(row, dict)]
     box = as_dict(show.get("box_office"))
     weekly = [row for row in as_list(box.get("weekly")) if isinstance(row, dict)]
@@ -549,6 +639,7 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
         "is_revival": bool(show.get("is_revival")),
         "venue": " / ".join(venue_names),
         "venue_names": venue_names,
+        "venue_runs": venue_runs,
         "performances": counts.get("performances"),
         "previews": counts.get("previews"),
         "cast": len(credits["cast"]),
@@ -1513,7 +1604,7 @@ def venue_year_span(shows: list[dict[str, Any]]) -> str:
     return str(first) if first == last else f"{first}–{last}"
 
 
-def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
+def venue_page(name: str, shows: list[dict[str, Any]], notes: list[dict[str, Any]] | None = None) -> str:
     root = "../"
     total_performances = sum(show.get("performances") or 0 for show in shows)
     rows = []
@@ -1568,6 +1659,28 @@ def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
             },
         ],
     }
+    gaps = venue_gaps(shows, name)
+    gap_html = "".join(
+        f'<li><b>{esc(gap["start"])} → {esc(gap["end"])}</b> '
+        f'<span>{gap["years"]:g} years · after <i>{esc(gap["before"])}</i>, before <i>{esc(gap["after"])}</i></span></li>'
+        for gap in gaps
+    )
+    note_html = "".join(
+        f'<li><b>{esc(as_text(note.get("period")) or "History")}</b> '
+        f'<span>{esc(as_text(note.get("text")))}'
+        + (" " + " ".join(f'<a href="{esc(url)}">source</a>' for url in as_list(note.get("sources")) if as_text(url)) if as_list(note.get("sources")) else "")
+        + "</span></li>"
+        for note in (notes or [])
+    )
+    history_html = ""
+    if note_html or gap_html:
+        history_html = (
+            '<div class="venue-history"><div class="section-head"><h2>History and recorded gaps</h2>'
+            '<span class="note">Run dates · sourced notes</span></div>'
+            + (f'<ul class="venue-history-notes">{note_html}</ul>' if note_html else "")
+            + (f'<h3>Recorded dark periods</h3><ul class="venue-gaps">{gap_html}</ul>' if gap_html else "")
+            + '</div>'
+        )
     body = f"""
 <div class="wrap">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / <a href="../venues.html">Venues</a></nav>
@@ -1584,7 +1697,7 @@ def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
       </div>
       <div class="sidebar-box">
         <h2>The record</h2>
-        <p class="venue-note">Productions are listed under the theatre name recorded in their source. A building that operated under more than one name appears on more than one page.</p>
+        <p class="venue-note">Productions are listed by the theatre name recorded in their source. Run dates, not opening years, determine the gaps below; a long-running production therefore does not look like a dark house.</p>
       </div>
     </aside>
     <div class="detail-main">
@@ -1592,6 +1705,7 @@ def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
       <div class="scroll-x"><table class="venue-table"><thead><tr>
         <th scope="col" class="num">Year</th><th scope="col">Production</th><th scope="col">Run</th><th scope="col" class="num">Perfs</th><th scope="col">Status</th>
       </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+      {history_html}
     </div>
   </div>
 </div>
@@ -1637,7 +1751,7 @@ def venues_page(venues: dict[str, list[dict[str, Any]]]) -> str:
 """
     return shell(
         title="Broadway theatres and venues — complete index",
-        description="Browse 223 Broadway theatres and venues, from the Ziegfeld to the Richard Rodgers, with every production recorded at each house and its run dates.",
+        description=f"Browse {len(venues)} Broadway theatres and venues, from the Ziegfeld to the Richard Rodgers, with every production recorded at each house and its run dates.",
         root="",
         body=body,
         page="venues",
@@ -2625,8 +2739,11 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     (out / "people.html").write_text(people_page(stats), encoding="utf-8")
     (out / "venues.html").write_text(venues_page(venues), encoding="utf-8")
     (out / "venues").mkdir()
+    history_notes = venue_history()["notes"]
     for name, shows in venues.items():
-        (out / "venues" / f"{slugify(name)}.html").write_text(venue_page(name, shows), encoding="utf-8")
+        (out / "venues" / f"{slugify(name)}.html").write_text(
+            venue_page(name, shows, history_notes.get(name)), encoding="utf-8"
+        )
     (out / "coverage.html").write_text(coverage_page(stats), encoding="utf-8")
     (out / "submit.html").write_text(submit_page(), encoding="utf-8")
     (out / "about.html").write_text(about_page(stats), encoding="utf-8")

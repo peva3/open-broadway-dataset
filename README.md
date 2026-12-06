@@ -51,6 +51,7 @@ values mean the source record is silent, not that the fact was zero.
 - `scripts/publish_site.sh` — manual build and publish to the `gh-pages` branch.
 - `scripts/ping_indexnow.py` — manual sitemap submission to IndexNow after publishing.
 - `CITATION.cff` and `llms.txt` — citation metadata and the machine-readable project index.
+- `data/venues.json` — canonical theatre names, aliases and sourced venue history.
 - `docs/SOURCES.md` — every source, its licence, limits, measured yield and
   rejected alternatives.
 - `CONTRIBUTING.md` — how to send a correction, issue or pull request.

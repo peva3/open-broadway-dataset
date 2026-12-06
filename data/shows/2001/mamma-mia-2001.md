@@ -19,9 +19,14 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadhurst Theatre"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "2001-10-18"
+      end: "2013-10-19"
+      note: null
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "2013-11-02"
       end: "2015-09-13"
       note: null
   pre_broadway:

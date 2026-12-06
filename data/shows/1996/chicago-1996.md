@@ -19,9 +19,19 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Ambassador Theatre"
+    - name: "Richard Rodgers Theatre"
       city: "New York"
       start: "1996-11-14"
+      end: "1997-02-09"
+      note: null
+    - name: "Shubert Theatre"
+      city: "New York"
+      start: "1997-02-11"
+      end: "2003-01-26"
+      note: null
+    - name: "Ambassador Theatre"
+      city: "New York"
+      start: "2003-01-29"
       end: null
       note: null
   pre_broadway:

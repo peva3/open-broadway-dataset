@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "generated": "2026-12-06",
+  "note": "Canonical Broadway venue names, same-building aliases, and sourced history notes used by the static site. Histories explain recorded gaps; they do not imply that a theatre was closed for the whole period.",
+  "venues": [
+    {
+      "name": "Majestic Theatre",
+      "aliases": ["Majestic Theatre (Broadway)", "Majestic Theater"],
+      "notes": [
+        {
+          "period": "1988–2023",
+          "text": "The Phantom of the Opera opened at the Majestic on 26 January 1988 and closed on 16 April 2023, so the apparent 1996–2024 gap in the production list is not a closure. The building was continuously occupied by the same production.",
+          "sources": ["https://en.wikipedia.org/wiki/Majestic_Theatre_(Broadway)"]
+        }
+      ]
+    },
+    {
+      "name": "Winter Garden Theatre",
+      "aliases": ["Winter Garden Theatre (Broadway)", "Winter Garden Theater", "Cadillac Winter Garden Theatre"],
+      "notes": [
+        {
+          "period": "1982–2000",
+          "text": "Cats ran at the Winter Garden from 1982 until 2000.",
+          "sources": ["https://en.wikipedia.org/wiki/Winter_Garden_Theatre"]
+        },
+        {
+          "period": "2001–2013",
+          "text": "Mamma Mia! opened at the Winter Garden in 2001 and transferred to the Broadhurst in 2013. Its record was previously attached only to the Broadhurst, which created a false gap here.",
+          "sources": ["https://en.wikipedia.org/wiki/Mamma_Mia!"]
+        },
+        {
+          "period": "2014",
+          "text": "Rocky opened at the Winter Garden in 2014, ending the recorded gap after Cats and Mamma Mia!.",
+          "sources": ["https://en.wikipedia.org/wiki/Rocky_(musical)"]
+        }
+      ]
+    },
+    {
+      "name": "Imperial Theatre",
+      "aliases": ["Imperial Theatre (Broadway)", "Imperial Theater"],
+      "notes": [
+        {
+          "period": "1990–2003",
+          "text": "Les Misérables transferred from the Broadway Theatre to the Imperial in October 1990 and played there until May 2003. The dataset's single Les Misérables record previously named only the Broadway Theatre, which made the Imperial look dark for thirteen years.",
+          "sources": ["https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)"]
+        }
+      ]
+    },
+    {
+      "name": "Palace Theatre",
+      "aliases": ["Palace Theatre (Broadway)", "Palace Theater"],
+      "notes": [
+        {
+          "period": "1932–1951",
+          "text": "The Palace was converted to a motion-picture house in 1932 and returned to occasional live performance before returning to legitimate Broadway use in the 1960s. The long gap is a change of use, not missing Broadway bookings.",
+          "sources": ["https://en.wikipedia.org/wiki/Palace_Theatre_(New_York_City)"]
+        },
+        {
+          "period": "1987–1991",
+          "text": "The theatre closed for a major restoration and reopened in 1991.",
+          "sources": ["https://en.wikipedia.org/wiki/Palace_Theatre_(New_York_City)"]
+        },
+        {
+          "period": "1994–1999",
+          "text": "Beauty and the Beast played the Palace from 1994 to 1999. That production is not yet in this dataset, so the recorded 1993–1999 gap is a missing record rather than a closure.",
+          "sources": ["https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(musical)"]
+        }
+      ]
+    },
+    {
+      "name": "New Amsterdam Theatre",
+      "aliases": ["New Amsterdam Theatre (Broadway)", "New Amsterdam Theater"],
+      "notes": [
+        {
+          "period": "1937–1997",
+          "text": "The New Amsterdam stopped presenting legitimate Broadway productions in the 1930s and spent decades as a movie theatre before Disney's restoration. It reopened in 1997.",
+          "sources": ["https://en.wikipedia.org/wiki/New_Amsterdam_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Vivian Beaumont Theater",
+      "aliases": ["Vivian Beaumont Theatre", "Vivian Beaumont Theater (Broadway)"],
+      "notes": [
+        {
+          "period": "1977–1980",
+          "text": "The Beaumont closed after the 1977 season and was largely dark until it reopened in November 1980.",
+          "sources": ["https://en.wikipedia.org/wiki/Vivian_Beaumont_Theater"]
+        },
+        {
+          "period": "1981–1983",
+          "text": "The theatre closed for renovation and reopened in 1983.",
+          "sources": ["https://en.wikipedia.org/wiki/Vivian_Beaumont_Theater"]
+        },
+        {
+          "period": "2020–2021",
+          "text": "The COVID-19 shutdown closed all Broadway theatres in March 2020; the Beaumont reopened in late 2021.",
+          "sources": ["https://en.wikipedia.org/wiki/COVID-19_pandemic_in_New_York_City"]
+        }
+      ]
+    },
+    {
+      "name": "Lyric Theatre",
+      "aliases": ["Lyric Theatre (Broadway)", "Lyric Theater", "Foxwoods Theatre"],
+      "notes": [
+        {
+          "period": "1934–1998",
+          "text": "The original Lyric Theatre became a movie house in 1934; the site's later Broadway house opened in 1998 as the Ford Center, later became the Foxwoods, and was renamed the Lyric in 2014. The long recorded gap spans different buildings and uses on the site.",
+          "sources": ["https://en.wikipedia.org/wiki/Lyric_Theatre_(Broadway)"]
+        }
+      ]
+    },
+    {
+      "name": "Helen Hayes Theatre",
+      "aliases": ["Helen Hayes Theater", "Little Theatre", "Little Theater"],
+      "notes": [
+        {
+          "period": "1983",
+          "text": "The Little Theatre was renamed the Helen Hayes Theatre in 1983. Records under both names describe the same building; the site now groups them together.",
+          "sources": ["https://en.wikipedia.org/wiki/Helen_Hayes_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Al Hirschfeld Theatre",
+      "aliases": ["Martin Beck Theatre", "Martin Beck Theater"],
+      "notes": [
+        {
+          "period": "2003",
+          "text": "The Martin Beck Theatre was renamed the Al Hirschfeld Theatre in 2003.",
+          "sources": ["https://en.wikipedia.org/wiki/Al_Hirschfeld_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Neil Simon Theatre",
+      "aliases": ["Alvin Theatre", "Alvin Theater"],
+      "notes": [
+        {
+          "period": "1983",
+          "text": "The Alvin Theatre was renamed the Neil Simon Theatre in 1983.",
+          "sources": ["https://en.wikipedia.org/wiki/Neil_Simon_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Bernard B. Jacobs Theatre",
+      "aliases": ["Royale Theatre", "Royale Theater"],
+      "notes": [
+        {
+          "period": "2005",
+          "text": "The Royale Theatre was renamed the Bernard B. Jacobs Theatre in 2005.",
+          "sources": ["https://en.wikipedia.org/wiki/Bernard_B._Jacobs_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "James Earl Jones Theatre",
+      "aliases": ["Cort Theatre", "Cort Theater", "Cort Theatre (Broadway)"],
+      "notes": [
+        {
+          "period": "2022",
+          "text": "The Cort Theatre was renamed the James Earl Jones Theatre in 2022.",
+          "sources": ["https://en.wikipedia.org/wiki/James_Earl_Jones_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Lena Horne Theatre",
+      "aliases": ["Brooks Atkinson Theatre", "Brooks Atkinson Theater"],
+      "notes": [
+        {
+          "period": "2022",
+          "text": "The Brooks Atkinson Theatre was renamed the Lena Horne Theatre in 2022.",
+          "sources": ["https://en.wikipedia.org/wiki/Lena_Horne_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Stephen Sondheim Theatre",
+      "aliases": ["Henry Miller's Theatre", "Henry Miller's Theater"],
+      "notes": [
+        {
+          "period": "2010",
+          "text": "Henry Miller's Theatre was rebuilt and reopened as the Stephen Sondheim Theatre in 2010.",
+          "sources": ["https://en.wikipedia.org/wiki/Stephen_Sondheim_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "August Wilson Theatre",
+      "aliases": ["Virginia Theatre", "Virginia Theater", "ANTA Theatre", "ANTA Theater"],
+      "notes": [
+        {
+          "period": "2005",
+          "text": "The Virginia Theatre, formerly the ANTA, was renamed the August Wilson Theatre in 2005.",
+          "sources": ["https://en.wikipedia.org/wiki/August_Wilson_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Todd Haimes Theatre",
+      "aliases": ["Selwyn Theatre", "Selwyn Theater", "American Airlines Theatre", "American Airlines Theater"],
+      "notes": [
+        {
+          "period": "2000",
+          "text": "The Selwyn Theatre reopened as the American Airlines Theatre in 2000 and was renamed the Todd Haimes Theatre in 2024.",
+          "sources": ["https://en.wikipedia.org/wiki/Todd_Haimes_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Gershwin Theatre",
+      "aliases": ["Uris Theatre", "Uris Theater"],
+      "notes": [
+        {
+          "period": "1983",
+          "text": "The Uris Theatre was renamed the Gershwin Theatre in 1983.",
+          "sources": ["https://en.wikipedia.org/wiki/Gershwin_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Walter Kerr Theatre",
+      "aliases": ["Ritz Theatre", "Ritz Theater"],
+      "notes": [
+        {
+          "period": "1990",
+          "text": "The Ritz Theatre was renamed the Walter Kerr Theatre in 1990.",
+          "sources": ["https://en.wikipedia.org/wiki/Walter_Kerr_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Nederlander Theatre",
+      "aliases": ["Billy Rose Theatre", "Billy Rose Theater"],
+      "notes": [
+        {
+          "period": "1980",
+          "text": "The Billy Rose Theatre was renamed the Nederlander Theatre in 1980.",
+          "sources": ["https://en.wikipedia.org/wiki/Nederlander_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Gerald Schoenfeld Theatre",
+      "aliases": ["Plymouth Theatre", "Plymouth Theater"],
+      "notes": [
+        {
+          "period": "2005",
+          "text": "The Plymouth Theatre was renamed the Gerald Schoenfeld Theatre in 2005.",
+          "sources": ["https://en.wikipedia.org/wiki/Gerald_Schoenfeld_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Eugene O'Neill Theatre",
+      "aliases": ["Coronet Theatre", "Coronet Theater"],
+      "notes": [
+        {
+          "period": "1959",
+          "text": "The Coronet Theatre was renamed the Eugene O'Neill Theatre in 1959.",
+          "sources": ["https://en.wikipedia.org/wiki/Eugene_O%27Neill_Theatre"]
+        }
+      ]
+    },
+    {
+      "name": "Shubert Theatre",
+      "aliases": ["Sam S. Shubert Theatre", "Shubert Theatre (Broadway)", "Shubert Theater"],
+      "notes": [
+        {
+          "period": "1913",
+          "text": "The Sam S. Shubert Theatre is the Shubert Organization's flagship house; records under both forms describe the same building.",
+          "sources": ["https://en.wikipedia.org/wiki/Shubert_Theatre_(Broadway)"]
+        }
+      ]
+    },
+    {
+      "name": "City Center",
+      "aliases": ["New York City Center", "New York City Centre"],
+      "notes": [
+        {
+          "period": "1943",
+          "text": "New York City Center opened in 1943 and is recorded here under both its full and short names.",
+          "sources": ["https://en.wikipedia.org/wiki/New_York_City_Center"]
+        }
+      ]
+    }
+  ]
+}

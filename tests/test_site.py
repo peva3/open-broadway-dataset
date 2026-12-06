@@ -110,3 +110,24 @@ def test_official_site_metadata_is_summarized_and_linked() -> None:
     link = build_site.official_link_html(summary["official"])
     assert 'href="https://showboat1927.com/"' in link
     assert "archived" in link
+
+
+def test_venue_aliases_and_run_based_gaps() -> None:
+    assert build_site.canonical_venue("Vivian Beaumont Theatre") == "Vivian Beaumont Theater"
+    assert build_site.canonical_venue("Majestic Theatre (Broadway)") == "Majestic Theatre"
+    shows = [
+        {
+            "title": "First",
+            "status": "closed",
+            "venue_runs": [{"name": "Test Theatre", "start": "2000-01-01", "end": "2005-01-01"}],
+        },
+        {
+            "title": "Second",
+            "status": "closed",
+            "venue_runs": [{"name": "Test Theatre", "start": "2008-01-01", "end": "2010-01-01"}],
+        },
+    ]
+    gaps = build_site.venue_gaps(shows, "Test Theatre")
+    assert len(gaps) == 1
+    assert gaps[0]["start"] == "2005-01-01"
+    assert gaps[0]["end"] == "2008-01-01"
