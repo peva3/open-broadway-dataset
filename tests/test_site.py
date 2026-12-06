@@ -31,6 +31,7 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
     assert (out / "index.html").exists()
     assert (out / "people.html").exists()
     assert (out / "coverage.html").exists()
+    assert (out / "venues.html").exists()
     assert (out / ".nojekyll").exists()
     assert (out / "sitemap.xml").exists()
 
@@ -41,8 +42,12 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
     assert len(people) == stats["people"]
     assert all(summary["slug"] for summary in summaries)
     assert all((out / "shows" / f"{summary['slug']}.html").exists() for summary in summaries)
+    assert all(summary["venue_names"] for summary in summaries if summary["venue"])
+    for venue in {name for summary in summaries for name in summary["venue_names"]}:
+        assert (out / "venues" / f"{build_site.slugify(venue)}.html").exists()
 
     for person in people[:5]:
         shard = json.loads((out / "data" / "people" / f"{person['shard']}.json").read_text())
         assert person["id"] in shard
-        assert shard[person["id"]]["credits"]
+        credit = shard[person["id"]]["credits"][0]
+        assert credit["s"] and credit["t"] and credit["b"] and credit["r"] is not None

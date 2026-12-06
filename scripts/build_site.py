@@ -166,6 +166,13 @@ def title_year(title: str) -> str:
     return re.sub(r"^(the|a|an)\s+", "", title.strip(), flags=re.I)
 
 
+def slugify(value: Any) -> str:
+    """ASCII slug used for stable venue page URLs."""
+    text = unicodedata.normalize("NFKD", as_text(value))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch)).lower()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-") or "venue"
+
+
 def fmt_int(value: Any) -> str:
     try:
         return f"{int(value):,}"
@@ -332,6 +339,7 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
         "production_type": as_text(show.get("production_type")),
         "is_revival": bool(show.get("is_revival")),
         "venue": " / ".join(venue_names),
+        "venue_names": venue_names,
         "performances": counts.get("performances"),
         "previews": counts.get("previews"),
         "cast": len(credits["cast"]),
@@ -355,8 +363,9 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
 
 def nav_html(root: str, current: str) -> str:
     links = [
-        ("index.html", "Shows", "shows"),
+        ("index.html", "Productions", "shows"),
         ("people.html", "People", "people"),
+        ("venues.html", "Venues", "venues"),
         ("coverage.html", "Coverage", "coverage"),
         ("about.html", "About", "about"),
     ]
@@ -402,6 +411,7 @@ def shell(
 <body data-page="{esc(page)}" data-root="{esc(root)}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
+  <div class="wrap masthead-rule"><span>New York · 1927–2026</span><span>A public record of the Broadway stage</span></div>
   <div class="wrap masthead-inner">
     <a class="brand" href="{root}index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
     {nav_html(root, current)}
@@ -539,7 +549,11 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
     show_type = as_text(show.get("show_type"))
     production_type = as_text(show.get("production_type"))
     status = as_text(show.get("status"))
-    venue_text = " / ".join(as_text(v.get("name")) for v in broadway if v.get("name")) or "Venue not recorded"
+    venue_names = [as_text(v.get("name")) for v in broadway if as_text(v.get("name"))]
+    venue_text = " / ".join(venue_names) or "Venue not recorded"
+    venue_html = " / ".join(
+        f'<a href="{root}venues/{slugify(name)}.html">{esc(name)}</a>' for name in venue_names
+    ) or "Venue not recorded"
 
     previews = counts.get("previews")
     performances = counts.get("performances")
@@ -740,8 +754,10 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
     for venue in broadway:
         dates_text = date_range(venue.get("start"), venue.get("end"))
         note = as_text(venue.get("note"))
+        name = as_text(venue.get("name"))
+        label = f'<a href="{root}venues/{slugify(name)}.html">{esc(name)}</a>' if name else "Venue not named"
         venue_items.append(
-            f"<li><span>{esc(as_text(venue.get('name')) or 'Venue not named')}</span>"
+            f"<li><span>{label}</span>"
             f"<span>{esc(dates_text)}{(' · ' + esc(note)) if note else ''}</span></li>"
         )
     if pre_broadway.get("flagged") and as_list(pre_broadway.get("engagements")):
@@ -773,11 +789,11 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
 
     body = f"""
 <div class="wrap">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Shows</a> / {esc(as_text(year) or "Undated")}</nav>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / {esc(as_text(year) or "Undated")}</nav>
   <header class="show-header">
     <div class="show-kicker">{esc(kicker)}</div>
     <h1>{esc(title)}</h1>
-    <p class="show-deck">{esc(venue_text)} · {esc(date_range(opening, closing))}</p>
+    <p class="show-deck">{venue_html} · {esc(date_range(opening, closing))}</p>
     <div class="badges">{''.join(badges)}</div>
   </header>
   <div class="detail-grid">
@@ -853,13 +869,13 @@ def index_page(stats: dict[str, Any]) -> str:
 <div class="wrap">
   <section class="hero">
     <div>
-      <p class="eyebrow">An open record of the American stage</p>
-      <h1 class="display">Every Broadway production since <em>1927.</em></h1>
-      <p class="lede">One structured file for every production since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, run dates and theatres, awards, weekly box office, and the sources behind every field.</p>
+      <p class="eyebrow">Open Broadway Dataset · New York</p>
+      <h1 class="display">The Broadway<br>production record.</h1>
+      <p class="lede">An open, versioned record of the Broadway stage since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
     </div>
     <aside class="hero-aside">
-      <p><span class="stamp">Built {BUILD_DATE}</span></p>
-      <p>7,360 productions. 102,081 people. 459,338 credit rows. Search the corpus, follow a person across their career, or audit the gaps by decade.</p>
+      <p class="stamp">Built {BUILD_DATE}</p>
+      <p>7,360 productions. 102,081 people. 459,338 credit rows. Search the productions, follow a person across their career, browse the theatres, or inspect the gaps by decade.</p>
       <p><a href="{REPO_URL}">Read the dataset on GitHub →</a></p>
     </aside>
   </section>
@@ -869,6 +885,7 @@ def index_page(stats: dict[str, Any]) -> str:
     <div class="stat"><b>{fmt_int(stats['people'])}</b><span>People</span></div>
     <div class="stat"><b>{fmt_int(stats['credits'])}</b><span>Credit rows</span></div>
     <div class="stat"><b>{fmt_int(stats['weeks'])}</b><span>Box-office weeks</span></div>
+    <div class="stat"><b>{fmt_int(stats['venues'])}</b><span>Venues</span></div>
   </section>
 
   <section aria-labelledby="search-title">
@@ -911,7 +928,7 @@ def index_page(stats: dict[str, Any]) -> str:
     </div>
 
     <div class="results-head">
-      <h2 id="search-title">The productions</h2>
+      <h2 id="search-title">Production index</h2>
       <span class="result-count" id="result-count">Loading…</span>
     </div>
     <div class="show-list" id="show-list" aria-live="polite"></div>
@@ -935,8 +952,8 @@ def people_page(stats: dict[str, Any]) -> str:
     body = f"""
 <div class="wrap">
   <section class="coverage-hero">
-    <p class="eyebrow">People of the Broadway stage</p>
-    <h1>Find a name.<br>Follow the work.</h1>
+    <p class="eyebrow">People index</p>
+    <h1>People of the<br>Broadway stage.</h1>
     <p>{fmt_int(stats['people'])} people appear in {fmt_int(stats['credits'])} credit rows across the dataset. Search performers, playwrights, directors, designers, producers, musicians and crews; open a name to see every recorded production.</p>
   </section>
   <div class="panel search-panel">
@@ -975,6 +992,122 @@ def people_page(stats: dict[str, Any]) -> str:
         page="people",
         current="people",
         canonical="people.html",
+    )
+
+
+def aggregate_venues(summaries: list[dict[str, Any]]) -> dict[str, list[dict[str, Any]]]:
+    venues: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for summary in summaries:
+        for name in summary.get("venue_names", []):
+            if name:
+                venues[name].append(summary)
+    for shows in venues.values():
+        shows.sort(key=lambda show: (show.get("year") or 9999, show.get("opening") or "", show["title"]))
+    return dict(sorted(venues.items(), key=lambda item: fold(item[0])))
+
+
+def venue_year_span(shows: list[dict[str, Any]]) -> str:
+    years = [show["year"] for show in shows if show.get("year")]
+    if not years:
+        return "Dates not recorded"
+    first, last = min(years), max(years)
+    return str(first) if first == last else f"{first}–{last}"
+
+
+def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
+    root = "../"
+    total_performances = sum(show.get("performances") or 0 for show in shows)
+    rows = []
+    for show in shows:
+        rows.append(
+            "<tr>"
+            f'<td class="num">{esc(show.get("year") or "—")}</td>'
+            f'<td><a href="../shows/{esc(show["slug"])}.html">{esc(show["title"])}</a>'
+            f'<span class="sub">{esc(show.get("type") or "Production")}</span></td>'
+            f'<td>{esc(date_range(show.get("opening"), show.get("closing")))}</td>'
+            f'<td class="num">{fmt_int(show.get("performances"))}</td>'
+            f'<td>{esc(STATUS_LABELS.get(show.get("status"), show.get("status") or "—"))}</td>'
+            "</tr>"
+        )
+    facts = [
+        ("Productions", fmt_int(len(shows))),
+        ("Years", venue_year_span(shows)),
+        ("Performances", fmt_int(total_performances) if total_performances else "—"),
+    ]
+    fact_list = "".join(f"<li><span>{label}</span><span>{value}</span></li>" for label, value in facts)
+    body = f"""
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / <a href="../venues.html">Venues</a></nav>
+  <header class="show-header venue-header">
+    <p class="show-kicker">Broadway venue</p>
+    <h1>{esc(name)}</h1>
+    <p class="show-deck">{fmt_int(len(shows))} recorded {plural(len(shows), "production")} · {esc(venue_year_span(shows))}</p>
+  </header>
+  <div class="venue-layout">
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h2>At a glance</h2>
+        <ul class="fact-list">{fact_list}</ul>
+      </div>
+      <div class="sidebar-box">
+        <h2>The record</h2>
+        <p class="venue-note">Productions are listed under the theatre name recorded in their source. A building that operated under more than one name appears on more than one page.</p>
+      </div>
+    </aside>
+    <div class="detail-main">
+      <div class="section-head"><h2>Productions at this venue</h2><span class="note">Oldest first</span></div>
+      <div class="scroll-x"><table class="venue-table"><thead><tr>
+        <th scope="col" class="num">Year</th><th scope="col">Production</th><th scope="col">Run</th><th scope="col" class="num">Perfs</th><th scope="col">Status</th>
+      </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+    </div>
+  </div>
+</div>
+"""
+    return shell(
+        title=name,
+        description=f"Broadway productions recorded at {name} in the Open Broadway Dataset.",
+        root=root,
+        body=body,
+        page="venue",
+        current="venues",
+        canonical=f"venues/{slugify(name)}.html",
+    )
+
+
+def venues_page(venues: dict[str, list[dict[str, Any]]]) -> str:
+    groups: dict[str, list[tuple[str, list[dict[str, Any]]]]] = defaultdict(list)
+    for name, shows in venues.items():
+        initial = fold(name)[:1].upper() or "#"
+        if not initial.isalpha():
+            initial = "#"
+        groups[initial].append((name, shows))
+    sections = []
+    for initial in sorted(groups):
+        rows = "".join(
+            f'<a class="venue-row" href="venues/{slugify(name)}.html">'
+            f'<span><strong>{esc(name)}</strong><span>{fmt_int(len(shows))} {plural(len(shows), "production")} · {esc(venue_year_span(shows))}</span></span>'
+            f'<span class="venue-arrow" aria-hidden="true">→</span></a>'
+            for name, shows in groups[initial]
+        )
+        sections.append(f'<section class="venue-letter"><h2>{esc(initial)}</h2><div class="venue-list">{rows}</div></section>')
+    body = f"""
+<div class="wrap">
+  <section class="coverage-hero venue-hero">
+    <p class="eyebrow">Theatres of the Broadway stage</p>
+    <h1>Venue index</h1>
+    <p>{fmt_int(len(venues))} theatres, halls and houses, listed under the names recorded in the production files. Open a venue to see every production the dataset places there.</p>
+  </section>
+  {''.join(sections)}
+</div>
+"""
+    return shell(
+        title="Venues",
+        description="Browse every Broadway venue in the Open Broadway Dataset and the productions recorded at each one.",
+        root="",
+        body=body,
+        page="venues",
+        current="venues",
+        canonical="venues.html",
     )
 
 
@@ -1027,8 +1160,8 @@ def coverage_page(stats: dict[str, Any]) -> str:
     body = f"""
 <div class="wrap">
   <section class="coverage-hero">
-    <p class="eyebrow">What is here, and what is missing</p>
-    <h1>Coverage,<br>without the varnish.</h1>
+    <p class="eyebrow">Coverage</p>
+    <h1>What the record<br>holds — and what it does not.</h1>
     <p>The dataset is broad but deliberately uneven. This page reports the share of productions with at least one credit in each bucket, by decade and by year. Empty is not the same as zero: the corpus records a gap when a source does not survive.</p>
   </section>
 
@@ -1040,13 +1173,13 @@ def coverage_page(stats: dict[str, Any]) -> str:
 
   <div class="section-head"><h2>By decade</h2><span class="note">Productions with at least one recorded credit</span></div>
   <div class="scroll-x"><table class="heat-table heat-wrap"><thead><tr>
-    <th scope="col">Decade</th><th scope="col" class="num">Shows</th>{header}<th scope="col">Box office</th><th scope="col">Wikipedia</th>
+    <th scope="col">Decade</th><th scope="col" class="num">Productions</th>{header}<th scope="col">Box office</th><th scope="col">Wikipedia</th>
   </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
   <p class="coverage-key"><span>Below 40%</span><span>40–89%</span><span>90% or more</span></p>
 
   <div class="section-head"><h2>By opening year</h2><span class="note">Selected buckets</span></div>
   <div class="scroll-x"><table class="heat-table heat-wrap"><thead><tr>
-    <th scope="col">Year</th><th scope="col" class="num">Shows</th><th scope="col">Cast</th><th scope="col">Box office</th><th scope="col">Wikipedia</th><th scope="col">Plot or synopsis</th>
+    <th scope="col">Year</th><th scope="col" class="num">Productions</th><th scope="col">Cast</th><th scope="col">Box office</th><th scope="col">Wikipedia</th><th scope="col">Plot or synopsis</th>
   </tr></thead><tbody>{''.join(year_rows)}</tbody></table></div>
 
   <div class="section-head"><h2>Why the gaps look like this</h2></div>
@@ -1075,8 +1208,8 @@ def about_page(stats: dict[str, Any]) -> str:
     body = f"""
 <div class="wrap">
   <section class="coverage-hero">
-    <p class="eyebrow">About the dataset</p>
-    <h1>A public record<br>of the Broadway stage.</h1>
+    <p class="eyebrow">About</p>
+    <h1>The open Broadway<br>dataset.</h1>
     <p>Open Broadway Dataset is a flat-file, versioned corpus of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. It is built to be read, queried, corrected and reused.</p>
   </section>
   <div class="about-grid">
@@ -1159,9 +1292,20 @@ def write_site_assets(out: Path) -> None:
     )
 
 
-def write_sitemap(out: Path, summaries: list[dict[str, Any]]) -> None:
-    urls = [f"{SITE_URL}/", f"{SITE_URL}/people.html", f"{SITE_URL}/coverage.html", f"{SITE_URL}/about.html"]
+def write_sitemap(
+    out: Path,
+    summaries: list[dict[str, Any]],
+    venues: dict[str, list[dict[str, Any]]],
+) -> None:
+    urls = [
+        f"{SITE_URL}/",
+        f"{SITE_URL}/people.html",
+        f"{SITE_URL}/venues.html",
+        f"{SITE_URL}/coverage.html",
+        f"{SITE_URL}/about.html",
+    ]
     urls.extend(f"{SITE_URL}/shows/{summary['slug']}.html" for summary in summaries)
+    urls.extend(f"{SITE_URL}/venues/{slugify(name)}.html" for name in venues)
     entries = "".join(
         f"<url><loc>{html.escape(url)}</loc><lastmod>{BUILD_DATE}</lastmod></url>" for url in urls
     )
@@ -1179,7 +1323,7 @@ def write_404(out: Path) -> None:
 <div class="wrap">
   <section class="coverage-hero">
     <p class="eyebrow">404</p>
-    <h1>That page has<br>left the stage.</h1>
+    <h1>Page not found.</h1>
     <p>The record may have moved, or the link may be wrong.</p>
     <p><a class="btn" href="index.html">Search the productions</a></p>
   </section>
@@ -1336,6 +1480,7 @@ def build_stats(
         "shows": totals["shows"],
         "credits": totals["credits"],
         "people": totals["people"],
+        "venues": 0,
         "awards": totals["awards"],
         "weeks": totals["weeks"],
         "statuses": dict(status_counts),
@@ -1437,16 +1582,22 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
 
     totals["people"] = len(people)
     stats = build_stats(totals, decades, years, source_counts, status_counts, type_counts)
+    venues = aggregate_venues(summaries)
+    stats["venues"] = len(venues)
     write_json(out / "data" / "shows.json", summaries)
     write_json(out / "data" / "stats.json", stats)
     write_people(out, people)
 
     (out / "index.html").write_text(index_page(stats), encoding="utf-8")
     (out / "people.html").write_text(people_page(stats), encoding="utf-8")
+    (out / "venues.html").write_text(venues_page(venues), encoding="utf-8")
+    (out / "venues").mkdir()
+    for name, shows in venues.items():
+        (out / "venues" / f"{slugify(name)}.html").write_text(venue_page(name, shows), encoding="utf-8")
     (out / "coverage.html").write_text(coverage_page(stats), encoding="utf-8")
     (out / "about.html").write_text(about_page(stats), encoding="utf-8")
     write_404(out)
-    write_sitemap(out, summaries)
+    write_sitemap(out, summaries, venues)
     return stats
 
 

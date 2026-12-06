@@ -93,9 +93,9 @@ python3 -m http.server 8000 --directory site # preview at localhost:8000
 scripts/publish_site.sh                      # rebuild and force-push gh-pages
 ```
 
-`build_site.py` writes one page per production, a show index, a people index and
-person shards, a coverage dashboard, an about/source page, a sitemap and
-`.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
+`build_site.py` writes one page per production, a production index, a people
+index and person shards, a venue index with one page per theatre, a coverage
+dashboard, an about/source page, a sitemap and `.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
 manual; the repository does not use GitHub Actions. The generator, assets and
 tests are versioned on `main`, while the rendered output lives only on
 `gh-pages`.
