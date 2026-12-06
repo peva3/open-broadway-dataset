@@ -32,8 +32,12 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
     assert (out / "people.html").exists()
     assert (out / "coverage.html").exists()
     assert (out / "venues.html").exists()
+    assert (out / "submit.html").exists()
     assert (out / ".nojekyll").exists()
     assert (out / "sitemap.xml").exists()
+    assert "submit.html" in (out / "sitemap.xml").read_text()
+    assert "id=\"evidence-form\"" in (out / "submit.html").read_text()
+    assert (out / "assets" / "submit.js").exists()
     people_html = (out / "people.html").read_text()
     assert f"site.css?v={build_site.ASSET_VERSION}" in people_html
     assert f"site.js?v={build_site.ASSET_VERSION}" in people_html

@@ -29,6 +29,7 @@ manually to the `gh-pages` branch; there is no build service.
 - `scripts/publish_site.sh` — manual build and publish to the `gh-pages` branch.
 - `docs/SOURCES.md` — every source, its licence, limits, measured yield and
   rejected alternatives.
+- `CONTRIBUTING.md` — how to send a correction, issue or pull request.
 - `research/` — provisional source leads that are not yet part of the corpus.
 - `TODO.md` — what is done, what is measured, and what remains.
 
@@ -95,7 +96,8 @@ scripts/publish_site.sh                      # rebuild and force-push gh-pages
 
 `build_site.py` writes one page per production, a production index, a people
 index and person shards, a venue index with one page per theatre, a coverage
-dashboard, an about/source page, a sitemap and `.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
+dashboard, an evidence-submission page, an about/source page, a sitemap and
+`.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
 manual; the repository does not use GitHub Actions. The generator, assets and
 tests are versioned on `main`, while the rendered output lives only on
 `gh-pages`.

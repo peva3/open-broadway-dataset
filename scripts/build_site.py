@@ -22,6 +22,7 @@ import re
 import shutil
 import sys
 import unicodedata
+from urllib.parse import quote
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any, Iterable
@@ -40,7 +41,7 @@ SHARDS = 128
 
 def asset_version() -> str:
     digest = hashlib.sha256()
-    for name in ("site.css", "site.js"):
+    for name in ("site.css", "site.js", "submit.js"):
         digest.update(name.encode("utf-8"))
         digest.update((ASSETS_DIR / name).read_bytes())
     return digest.hexdigest()[:10]
@@ -378,6 +379,7 @@ def nav_html(root: str, current: str) -> str:
         ("people.html", "People", "people"),
         ("venues.html", "Venues", "venues"),
         ("coverage.html", "Coverage", "coverage"),
+        ("submit.html", "Submit", "submit"),
         ("about.html", "About", "about"),
     ]
     parts = []
@@ -434,6 +436,7 @@ def shell(
     <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
     <nav aria-label="Footer">
       <a href="{REPO_URL}">GitHub</a>
+      <a href="{root}submit.html">Submit evidence</a>
       <a href="{root}coverage.html">Coverage</a>
       <a href="{root}about.html">About &amp; sources</a>
       <a href="{REPO_URL}/blob/main/docs/SOURCES.md">Documentation</a>
@@ -853,6 +856,11 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
         <p style="font-size:.8rem;color:var(--muted)">The Markdown file is the authoritative version of this production.</p>
         <a class="btn ghost small" href="{REPO_URL}/blob/main/data/shows/{esc(as_text(year) or 'undated')}/{esc(summary['slug'])}.md">View Markdown</a>
       </div>
+      <div class="sidebar-box">
+        <h2>Correct this record</h2>
+        <p style="font-size:.8rem;color:var(--muted)">Found a dated programme, review or archive scan? Send the fact and the citation; a maintainer will format it.</p>
+        <a class="btn ghost small" href="../submit.html?show={quote(summary['slug'])}&amp;title={quote(title, safe='')}&amp;year={quote(as_text(year) or '', safe='')}">Submit evidence</a>
+      </div>
     </aside>
   </div>
 </div>
@@ -1245,7 +1253,7 @@ def about_page(stats: dict[str, Any]) -> str:
       <p>Code is MIT. The data has no single blanket licence; Wikipedia-derived text is CC BY-SA and is attributed on the production pages where it appears. Facts are stored with a source; review prose is not reproduced.</p>
 
       <h2>Correcting the record</h2>
-      <p>The best correction is a pull request against one Markdown file with a source and an opening date. See <a href="{REPO_URL}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. The project prefers a documented gap to an unsourced guess.</p>
+      <p>Send one fact, the production it belongs to and a source someone else can check. The <a href="submit.html">submission page</a> turns that into a pre-written GitHub issue; no Git or YAML knowledge is required. You can also edit the Markdown file directly and open a pull request. The project prefers a documented gap to an unsourced guess.</p>
     </div>
     <aside>
       <div class="about-note">
@@ -1269,6 +1277,217 @@ def about_page(stats: dict[str, Any]) -> str:
     )
 
 
+def submit_page() -> str:
+    field_options = [
+        ("production", "Production identity or run dates"),
+        ("venue", "Theatre or venue"),
+        ("cast", "Cast or performer"),
+        ("creative", "Creative credit"),
+        ("producer", "Producer or presenter"),
+        ("crew", "Crew or staff"),
+        ("orchestra", "Orchestra or musician"),
+        ("understudy", "Understudy, standby or swing"),
+        ("award", "Award or nomination"),
+        ("box-office", "Weekly box office"),
+        ("plot", "Plot, synopsis or Wikipedia link"),
+        ("source", "Source or provenance"),
+        ("new-production", "A missing production"),
+        ("other", "Something else"),
+    ]
+    source_options = [
+        ("program", "Opening-night programme, Playbill or theatre programme"),
+        ("review", "Contemporaneous newspaper or magazine review"),
+        ("archive", "Archive scan, microfilm or digitised document"),
+        ("book", "Published reference book or production history"),
+        ("official", "Official production, theatre, award or union record"),
+        ("database", "Online database or catalogue"),
+        ("recording", "Cast recording or liner notes"),
+        ("other", "Other source"),
+    ]
+    field_html = "".join(f'<option value="{value}">{esc(label)}</option>' for value, label in field_options)
+    source_html = "".join(f'<option value="{value}">{esc(label)}</option>' for value, label in source_options)
+    body = f"""
+<div class="wrap submit-page">
+  <section class="submit-hero">
+    <p class="eyebrow">Contribute</p>
+    <h1>Send the evidence.<br>We will handle the format.</h1>
+    <p class="lede">A useful correction is one fact, the production it belongs to, and a source someone else can check. You do not need to know Git, YAML or the schema to send one.</p>
+    <div class="submit-paths">
+      <a class="path-card" href="#packet">
+        <b>Send a correction</b>
+        <span>Fill in the form. Open a pre-written GitHub issue in one click.</span>
+      </a>
+      <a class="path-card" href="#pull-request">
+        <b>Edit the record</b>
+        <span>For GitHub users: change the Markdown file and open a pull request.</span>
+      </a>
+      <a class="path-card" href="#no-account">
+        <b>New to GitHub</b>
+        <span>No Git experience needed. A free account is enough; the form keeps a draft.</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="submit-grid" id="packet">
+    <form class="evidence-form" id="evidence-form">
+      <div class="section-head">
+        <h2>What should change?</h2>
+        <span class="note">Required fields are marked. Only send facts you have checked.</span>
+      </div>
+      <input type="hidden" id="show-slug">
+      <input type="hidden" id="show-url">
+      <div class="form-grid">
+        <div class="field full">
+          <label for="production">Production title <span>required</span></label>
+          <input id="production" name="production" type="text" required autocomplete="off" placeholder="e.g. The Lady of the Carnellias">
+          <p class="hint">Use the title as it appears on the website. If you came from a production page, this is already filled.</p>
+        </div>
+        <div class="field">
+          <label for="year">Opening year</label>
+          <input id="year" name="year" type="number" min="1927" max="2100" inputmode="numeric" placeholder="1963">
+        </div>
+        <div class="field">
+          <label for="field">Field to correct <span>required</span></label>
+          <select id="field" name="field" required>{field_html}</select>
+        </div>
+        <div class="field full">
+          <label for="current">What the record says now</label>
+          <input id="current" name="current" type="text" autocomplete="off" placeholder="Leave blank if the field is empty or you are adding a missing production.">
+        </div>
+        <div class="field full">
+          <label for="correction">What it should say <span>required</span></label>
+          <textarea id="correction" name="correction" rows="4" required placeholder="Give the corrected fact, name, date, role or run. One clear statement is enough."></textarea>
+        </div>
+      </div>
+
+      <div class="section-head form-section">
+        <h2>Where does it come from?</h2>
+        <span class="note">A link is ideal. A citation with a date, page or call number is enough if there is no link.</span>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="source-type">Source type <span>required</span></label>
+          <select id="source-type" name="source-type" required>{source_html}</select>
+        </div>
+        <div class="field">
+          <label for="source-title">Publication, archive or collection</label>
+          <input id="source-title" name="source-title" type="text" autocomplete="off" placeholder="e.g. New York Times, 4 March 1963, p. 27">
+        </div>
+        <div class="field">
+          <label for="source-date">Date, page or call number</label>
+          <input id="source-date" name="source-date" type="text" autocomplete="off" placeholder="e.g. 1963-03-04 · p. 27 · *ZAN-*T282">
+        </div>
+        <div class="field">
+          <label for="source-url">Link to the source</label>
+          <input id="source-url" name="source-url" type="url" inputmode="url" autocomplete="off" placeholder="https://…">
+        </div>
+        <div class="field full">
+          <label for="evidence">What does the source say? <span>required</span></label>
+          <textarea id="evidence" name="evidence" rows="5" required placeholder="Quote a short line or describe the relevant entry. Include the names, dates or role exactly as printed."></textarea>
+          <p class="hint">A short quotation is fine. Do not paste a whole review or a full scan into the issue.</p>
+        </div>
+      </div>
+
+      <div class="section-head form-section">
+        <h2>Who is sending it?</h2>
+        <span class="note">Optional. A name is useful if you want to be credited in the change history.</span>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="submitter">Your name or handle</label>
+          <input id="submitter" name="submitter" type="text" autocomplete="name" placeholder="Leave blank to stay anonymous">
+        </div>
+        <div class="field checkbox-field">
+          <label class="check"><input id="attach" name="attach" type="checkbox"> I can attach a scan or photograph if needed.</label>
+          <label class="check"><input id="confirm" name="confirm" type="checkbox" required> I checked this source myself, and I understand the issue and evidence will be public.</label>
+        </div>
+      </div>
+      <p class="form-note">Do not include private addresses, phone numbers, email addresses or other personal information in the issue.</p>
+    </form>
+
+    <aside class="submit-aside">
+      <div class="submit-panel">
+        <div class="section-head"><h2>Your issue</h2><span class="note">Updates as you type</span></div>
+        <pre class="issue-preview" id="issue-preview" aria-live="polite"></pre>
+        <div class="submit-actions">
+          <button class="btn" type="button" id="open-issue">Open GitHub issue</button>
+          <button class="btn ghost" type="button" id="copy-issue">Copy issue text</button>
+          <button class="btn ghost" type="button" id="download-issue">Download .md</button>
+          <button class="btn ghost" type="button" id="clear-draft">Clear draft</button>
+        </div>
+        <p class="form-note" id="form-status" role="status"></p>
+        <p class="form-note">Your draft is saved in this browser. Nothing is sent until you open the issue and press <b>Submit new issue</b> on GitHub.</p>
+      </div>
+    </aside>
+  </div>
+
+  <section class="submit-section" id="no-account">
+    <div class="section-head"><h2>If you do not have a GitHub account</h2></div>
+    <div class="submit-columns">
+      <div class="prose">
+        <p>GitHub is the project’s public submission channel. You do not need Git, a repository or any coding knowledge. A free account is enough, and the form keeps your draft while you sign up.</p>
+        <ol class="steps">
+          <li><b>Prepare the issue.</b> Fill in the form and press <b>Copy issue text</b> or <b>Download .md</b>. Keep that copy.</li>
+          <li><b>Create a free account.</b> Go to <a href="https://github.com/signup">github.com/signup</a>. Verify the email address GitHub sends you.</li>
+          <li><b>Open the issue.</b> Return to this page and press <b>Open GitHub issue</b>. If the text did not carry over, paste the copy into the large comment box.</li>
+          <li><b>Attach the evidence.</b> Drag in a scan, photograph or document if you have one. Short quotations are enough if you do not.</li>
+          <li><b>Press “Submit new issue”.</b> A maintainer will reply, check the source and either apply the correction or explain what is still missing.</li>
+        </ol>
+      </div>
+      <aside class="submit-note">
+        <p><b>What counts as evidence</b></p>
+        <p>An opening-night programme, a dated review, a theatre or union record, an archive scan, or a published production history. A source that merely repeats another database is weaker than a contemporary document.</p>
+        <p><b>What to leave out</b></p>
+        <p>Unsourced recollections, guesses, full copyrighted reviews, and personal information. If a fact cannot be checked, the project records it as a gap instead.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="submit-section" id="pull-request">
+    <div class="section-head"><h2>For GitHub users: edit the record directly</h2></div>
+    <div class="submit-columns">
+      <div class="prose">
+        <p>Every production is one Markdown file under <code>data/shows/&lt;year&gt;/&lt;slug&gt;.md</code>. The YAML front matter is the structured record; the body is the human-readable version. A small correction is easiest as an issue, but a pull request is welcome.</p>
+        <ol class="steps">
+          <li>Open the production page and follow <b>View Markdown</b>.</li>
+          <li>Press the pencil button to edit the file in GitHub’s web editor.</li>
+          <li>Change only the field you have evidence for. Keep the existing structure and formatting.</li>
+          <li>Add the citation under <code>## Sources</code> in the body, and to front-matter <code>sources:</code> when the field supports it.</li>
+          <li>Press <b>Propose changes</b>, then <b>Create pull request</b>. Describe the correction and link the source in the pull request.</li>
+        </ol>
+        <p>For local work, follow <a href="{REPO_URL}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> and run the test suite before opening the pull request.</p>
+      </div>
+      <aside class="submit-note">
+        <p><b>The rules</b></p>
+        <p>Never invent a value to fill a gap. Do not edit generated files by hand and regenerate over them. Keep changes focused; one production per commit where practical.</p>
+        <p><a href="{REPO_URL}/blob/main/docs/SOURCES.md">Read the source rules →</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="submit-section" id="standards">
+    <div class="section-head"><h2>What makes a correction easy to accept</h2></div>
+    <div class="submit-standards">
+      <div><b>Anchor it</b><span>Title, opening date and theatre. A title alone is often ambiguous across revivals.</span></div>
+      <div><b>Cite it</b><span>Publication, date, page or URL. For archives, include the collection and call number.</span></div>
+      <div><b>Quote briefly</b><span>One relevant line is enough. Store the fact, not the review.</span></div>
+      <div><b>Separate fact from inference</b><span>Say what the source prints and what you concluded. Do not present a guess as a record.</span></div>
+    </div>
+  </section>
+</div>
+<script defer src="assets/submit.js?v={ASSET_VERSION}"></script>
+"""
+    return shell(
+        title="Submit evidence",
+        description="Submit a correction, source or missing production to the Open Broadway Dataset. No Git knowledge required.",
+        root="",
+        body=body,
+        page="submit",
+        current="submit",
+        canonical="submit.html",
+    )
+
+
 # --------------------------------------------------------------------------- #
 # Data writers
 # --------------------------------------------------------------------------- #
@@ -1285,7 +1504,7 @@ def write_json(path: Path, value: Any) -> None:
 def write_site_assets(out: Path) -> None:
     assets = out / "assets"
     assets.mkdir(parents=True, exist_ok=True)
-    for name in ("site.css", "site.js"):
+    for name in ("site.css", "site.js", "submit.js"):
         shutil.copyfile(ASSETS_DIR / name, assets / name)
     (assets / "favicon.svg").write_text(
         """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
@@ -1313,6 +1532,7 @@ def write_sitemap(
         f"{SITE_URL}/people.html",
         f"{SITE_URL}/venues.html",
         f"{SITE_URL}/coverage.html",
+        f"{SITE_URL}/submit.html",
         f"{SITE_URL}/about.html",
     ]
     urls.extend(f"{SITE_URL}/shows/{summary['slug']}.html" for summary in summaries)
@@ -1606,6 +1826,7 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     for name, shows in venues.items():
         (out / "venues" / f"{slugify(name)}.html").write_text(venue_page(name, shows), encoding="utf-8")
     (out / "coverage.html").write_text(coverage_page(stats), encoding="utf-8")
+    (out / "submit.html").write_text(submit_page(), encoding="utf-8")
     (out / "about.html").write_text(about_page(stats), encoding="utf-8")
     write_404(out)
     write_sitemap(out, summaries, venues)

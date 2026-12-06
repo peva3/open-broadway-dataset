@@ -131,6 +131,7 @@ licence the compiled dataset does not have.
 - [x] Per-production pages with full credits, awards and weekly box office
 - [x] Show search with filters, sorting and URL state
 - [x] People search across 102,081 credited identities, with credit side sheet
+- [x] Public evidence-submission page with a pre-written GitHub issue flow
 - [x] Venue search index and one page per theatre
 - [x] Coverage dashboard by decade and year
 - [x] Sitemap, JSON-LD, `.nojekyll` and a 404 page
