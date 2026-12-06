@@ -139,7 +139,7 @@ for row in record["people"]["cast"]:
 
 ## Principal sources
 
-Open Broadway Data (IBDB-derived seed) (7,178), Archived IBDB pages (6,153), Playbill (5,710), Wikipedia (3,561), Tony Awards (1,648), Playbill weekly grosses + CORGIS (1,315), Archived IBDB grosses (258), Variety weekly grosses (247), Playbill weekly grosses (182), Playbill + CORGIS + archived IBDB grosses (110), Best Plays yearbooks (20), Variety (4).
+Open Broadway Data (IBDB-derived seed) (7,178), Archived IBDB pages (6,153), Playbill (5,710), Wikipedia (3,561), Tony Awards (1,648), Playbill weekly grosses + CORGIS (1,315), Official website (693), Archived IBDB grosses (258), Variety weekly grosses (247), Playbill weekly grosses (182), Playbill + CORGIS + archived IBDB grosses (110), Best Plays yearbooks (20).
 
 Every production file lists the sources that contributed fields, and the body
 links them. Source terms differ; see docs/SOURCES.md.
