@@ -125,6 +125,17 @@ licence the compiled dataset does not have.
 - [ ] Coverage report per field, per decade; publish it in the repo
 - [ ] Golden-file tests for the renderer
 
+## Phase 8 — Public website ✅
+
+- [x] Static generator (`scripts/build_site.py`) with no runtime framework
+- [x] Per-production pages with full credits, awards and weekly box office
+- [x] Show search with filters, sorting and URL state
+- [x] People search across 102,081 credited identities, with credit side sheet
+- [x] Coverage dashboard by decade and year
+- [x] Sitemap, JSON-LD, `.nojekyll` and a 404 page
+- [x] Manual `gh-pages` publisher (`scripts/publish_site.sh`); no GitHub Actions
+- [x] Publish at <https://peva3.github.io/open-broadway-dataset/>
+
 ---
 
 ## Open questions for the owner

@@ -1,0 +1,1469 @@
+#!/usr/bin/env python3
+"""Build the static Open Broadway Dataset website.
+
+The site is deliberately dependency-light: Python, PyYAML and no runtime
+framework. It writes a GitHub Pages-ready tree with a searchable production
+index, a people index, per-production pages and a coverage dashboard.
+
+Usage:
+    PYTHONPATH=src .venv/bin/python scripts/build_site.py --out site
+
+Publishing is manual; see scripts/publish_site.sh.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import html
+import json
+import re
+import shutil
+import sys
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+from typing import Any, Iterable
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+SHOWS_DIR = ROOT / "data" / "shows"
+ASSETS_DIR = Path(__file__).resolve().parent / "site_assets"
+SITE_URL = "https://peva3.github.io/open-broadway-dataset"
+REPO_URL = "https://github.com/peva3/open-broadway-dataset"
+WEB_URL = "https://github.com/peva3/open-broadway-web"
+BUILD_DATE = dt.date.today().isoformat()
+SHARDS = 128
+
+BUCKETS = (
+    ("cast", "Cast"),
+    ("creative", "Creative"),
+    ("producers", "Producers"),
+    ("crew", "Crew"),
+    ("orchestra", "Orchestra"),
+    ("understudies", "Understudies"),
+    ("replacements", "Replacements"),
+)
+BUCKET_LABELS = dict(BUCKETS)
+BUCKET_KEYS = tuple(key for key, _ in BUCKETS)
+
+DEPARTMENT_ORDER = (
+    "writing",
+    "music",
+    "direction",
+    "choreography",
+    "design",
+    "puppetry",
+    "fight direction",
+    "intimacy direction",
+    "other",
+)
+DEPARTMENT_LABELS = {
+    "writing": "Writing",
+    "music": "Music",
+    "direction": "Direction",
+    "choreography": "Choreography",
+    "design": "Design",
+    "puppetry": "Puppetry",
+    "fight direction": "Fight direction",
+    "intimacy direction": "Intimacy direction",
+    "other": "Other",
+}
+
+STATUS_LABELS = {
+    "closed": "Closed",
+    "open-ended": "Open-ended",
+    "never-opened": "Never opened",
+}
+
+AWARD_BODIES = {
+    "tony": "Tony Awards",
+    "drama-desk": "Drama Desk",
+    "outer-critics-circle": "Outer Critics Circle",
+    "drama-league": "Drama League",
+    "theatre-world": "Theatre World",
+    "ny-drama-critics-circle": "NY Drama Critics' Circle",
+    "astaire": "Chita Rivera Awards",
+    "chita-rivera": "Chita Rivera Awards",
+    "pulitzer": "Pulitzer Prize",
+    "clarence-derwent": "Clarence Derwent Awards",
+}
+
+SOURCE_LABELS = {
+    "obd-ibdb-2020": "Open Broadway Data (IBDB-derived seed)",
+    "wikipedia": "Wikipedia",
+    "playbill": "Playbill",
+    "playbill-weekly": "Playbill weekly grosses",
+    "playbill-weekly+corgis": "Playbill weekly grosses + CORGIS",
+    "playbill-weekly+corgis-broadway-weekly": "Playbill weekly grosses + CORGIS",
+    "playbill-weekly+corgis-broadway-weekly+ibdb-grosses": "Playbill + CORGIS + archived IBDB grosses",
+    "playbill-weekly+corgis-broadway-weekly+variety-weekly": "Playbill + CORGIS + Variety grosses",
+    "variety-weekly": "Variety weekly grosses",
+    "variety+corgis+playbill": "Variety + CORGIS + Playbill weekly grosses",
+    "tonyawards": "Tony Awards",
+    "ibdb-wayback": "Archived IBDB pages",
+    "ibdb-grosses": "Archived IBDB grosses",
+    "bestplays": "Best Plays yearbooks",
+    "playbill-vault": "Playbill Vault (archived)",
+    "playbill-scan": "Scanned Playbill",
+    "dramanerds": "Drama Nerds",
+    "broadwayworld": "BroadwayWorld",
+    "variety": "Variety",
+}
+
+SOURCE_LINKS = {
+    "obd-ibdb-2020": "https://www.ibdb.com/",
+    "wikipedia": "https://en.wikipedia.org/",
+    "playbill": "https://playbill.com/",
+    "tonyawards": "https://www.tonyawards.com/",
+    "ibdb-wayback": "https://web.archive.org/",
+    "bestplays": "https://en.wikipedia.org/wiki/The_Best_Plays",
+    "playbill-vault": "https://web.archive.org/",
+    "dramanerds": "https://www.dramanerds.com/",
+    "broadwayworld": "https://www.broadwayworld.com/",
+}
+
+PLACEHOLDER_GAPS = {
+    "Source material, adaptations and recordings are not imported yet.",
+}
+
+
+# --------------------------------------------------------------------------- #
+# Small utilities
+# --------------------------------------------------------------------------- #
+
+
+def esc(value: Any) -> str:
+    """HTML-escape a value, including quotes for attributes."""
+    return html.escape("" if value is None else str(value), quote=True)
+
+
+def as_text(value: Any) -> str:
+    if value is None:
+        return ""
+    if isinstance(value, (dt.date, dt.datetime)):
+        return value.isoformat()
+    return str(value)
+
+
+def as_list(value: Any) -> list[Any]:
+    return value if isinstance(value, list) else []
+
+
+def as_dict(value: Any) -> dict[str, Any]:
+    return value if isinstance(value, dict) else {}
+
+
+def fold(value: Any) -> str:
+    text = unicodedata.normalize("NFKD", as_text(value))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def title_year(title: str) -> str:
+    return re.sub(r"^(the|a|an)\s+", "", title.strip(), flags=re.I)
+
+
+def fmt_int(value: Any) -> str:
+    try:
+        return f"{int(value):,}"
+    except (TypeError, ValueError):
+        return "—"
+
+
+def fmt_money(value: Any) -> str:
+    if value is None or value == "":
+        return "—"
+    try:
+        amount = float(value)
+    except (TypeError, ValueError):
+        return "—"
+    if amount >= 1_000_000:
+        return f"${amount / 1_000_000:.2f}m"
+    if amount >= 1_000:
+        return f"${amount / 1_000:,.0f}k"
+    return f"${amount:,.0f}"
+
+
+def pct(covered: int, total: int) -> int:
+    return round(100 * covered / total) if total else 0
+
+
+def plural(count: int, singular: str, plural_form: str | None = None) -> str:
+    return singular if count == 1 else (plural_form or singular + "s")
+
+
+def excerpt(value: Any, length: int = 170) -> str:
+    text = re.sub(r"\s+", " ", as_text(value)).strip()
+    if len(text) <= length:
+        return text
+    return text[: length - 1].rsplit(" ", 1)[0] + "…"
+
+
+def date_range(start: Any, end: Any) -> str:
+    first, last = as_text(start), as_text(end)
+    if first and last:
+        return f"{first} – {last}"
+    if first:
+        return f"From {first}"
+    if last:
+        return f"Until {last}"
+    return "Dates not recorded"
+
+
+def duration_label(opening: Any, closing: Any) -> str:
+    try:
+        start = dt.date.fromisoformat(as_text(opening))
+        end = dt.date.fromisoformat(as_text(closing))
+    except ValueError:
+        return "—"
+    days = (end - start).days
+    if days < 0:
+        return "—"
+    if days < 60:
+        return f"{days} {plural(days, 'day')}"
+    if days < 730:
+        return f"{round(days / 30.44)} months"
+    return f"{days / 365.25:.1f} years"
+
+
+def person_link(person_id: Any, name: Any, root: str) -> str:
+    label = esc(name)
+    person_id = as_text(person_id).strip()
+    if not person_id:
+        return label
+    return f'<a href="{root}people.html?person={esc(person_id)}">{label}</a>'
+
+
+def source_label(source_id: str) -> str:
+    return SOURCE_LABELS.get(source_id, source_id.replace("-", " ").title())
+
+
+def award_body(award: Any) -> str:
+    key = as_text(award).strip().lower()
+    return AWARD_BODIES.get(key, key.replace("-", " ").title() or "Award")
+
+
+# --------------------------------------------------------------------------- #
+# Corpus loading
+# --------------------------------------------------------------------------- #
+
+
+def read_front_matter(path: Path) -> dict[str, Any]:
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---\n"):
+        raise ValueError(f"{path}: missing YAML front matter")
+    end = text.find("\n---\n", 4)
+    if end < 0:
+        raise ValueError(f"{path}: unterminated YAML front matter")
+    data = yaml.safe_load(text[4:end])
+    if not isinstance(data, dict):
+        raise ValueError(f"{path}: front matter is not a mapping")
+    return data
+
+
+def load_show(path: Path) -> dict[str, Any]:
+    show = read_front_matter(path)
+    show["_path"] = path
+    folder_year = path.parent.name
+    show["_folder_year"] = int(folder_year) if folder_year.isdigit() else None
+    return show
+
+
+def show_year(show: dict[str, Any]) -> int | None:
+    opening = as_text(as_dict(show.get("dates")).get("opening"))
+    if len(opening) >= 4 and opening[:4].isdigit():
+        return int(opening[:4])
+    return show.get("_folder_year")
+
+
+def show_credits(show: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    people = as_dict(show.get("people"))
+    return {
+        key: [row for row in as_list(people.get(key)) if isinstance(row, dict)]
+        for key in BUCKET_KEYS
+    }
+
+
+def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
+    credits = show_credits(show)
+    dates = as_dict(show.get("dates"))
+    counts = as_dict(show.get("counts"))
+    venues = as_dict(show.get("venues"))
+    broadway = [v for v in as_list(venues.get("broadway")) if isinstance(v, dict)]
+    venue_names = list(dict.fromkeys(as_text(v.get("name")) for v in broadway if v.get("name")))
+    awards = [row for row in as_list(show.get("awards")) if isinstance(row, dict)]
+    box = as_dict(show.get("box_office"))
+    weekly = [row for row in as_list(box.get("weekly")) if isinstance(row, dict)]
+    wiki = as_dict(show.get("wikipedia"))
+    synopsis = as_dict(show.get("synopsis"))
+    opening_year = show_year(show)
+
+    search_names: list[str] = []
+    for row in credits["cast"][:12]:
+        search_names.append(as_text(row.get("performer")))
+    for row in credits["creative"][:8]:
+        search_names.append(as_text(row.get("name")))
+    for row in credits["producers"][:5]:
+        search_names.append(as_text(row.get("name")))
+
+    searchable = " ".join(
+        [
+            as_text(show.get("title")),
+            *[as_text(alias) for alias in as_list(show.get("aliases"))],
+            *venue_names,
+            *search_names,
+            as_text(opening_year),
+        ]
+    )
+
+    return {
+        "id": as_text(show.get("id")),
+        "slug": show["_path"].stem,
+        "title": as_text(show.get("title")) or show["_path"].stem,
+        "year": opening_year,
+        "decade": (opening_year // 10 * 10) if opening_year else None,
+        "opening": as_text(dates.get("opening")),
+        "closing": as_text(dates.get("closing")),
+        "status": as_text(show.get("status")),
+        "type": as_text(show.get("show_type")),
+        "production_type": as_text(show.get("production_type")),
+        "is_revival": bool(show.get("is_revival")),
+        "venue": " / ".join(venue_names),
+        "performances": counts.get("performances"),
+        "previews": counts.get("previews"),
+        "cast": len(credits["cast"]),
+        "creative": len(credits["creative"]),
+        "awards": len(awards),
+        "award_wins": sum(1 for row in awards if as_text(row.get("result")).lower() == "won"),
+        "weeks": len(weekly),
+        "wiki": bool(wiki.get("title") or wiki.get("url")),
+        "plot": bool(wiki.get("plot") or synopsis.get("text")),
+        "k": fold(searchable),
+        "kt": fold(show.get("title")),
+        "ka": fold(" ".join(as_text(alias) for alias in as_list(show.get("aliases")))),
+        "kv": fold(" ".join(venue_names)),
+    }
+
+
+# --------------------------------------------------------------------------- #
+# Page shell
+# --------------------------------------------------------------------------- #
+
+
+def nav_html(root: str, current: str) -> str:
+    links = [
+        ("index.html", "Shows", "shows"),
+        ("people.html", "People", "people"),
+        ("coverage.html", "Coverage", "coverage"),
+        ("about.html", "About", "about"),
+    ]
+    parts = []
+    for href, label, key in links:
+        active = ' aria-current="page"' if key == current else ""
+        parts.append(f'<a href="{root}{href}"{active}>{label}</a>')
+    return '<nav class="nav" aria-label="Primary">' + "".join(parts) + "</nav>"
+
+
+def shell(
+    *,
+    title: str,
+    description: str,
+    root: str,
+    body: str,
+    page: str,
+    current: str = "",
+    canonical: str = "",
+    extra_head: str = "",
+) -> str:
+    full_title = f"{title} · Open Broadway Dataset"
+    canonical_url = f"{SITE_URL}/{canonical}" if canonical else SITE_URL + "/"
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(full_title)}</title>
+<meta name="description" content="{esc(excerpt(description, 180))}">
+<link rel="canonical" href="{esc(canonical_url)}">
+<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:description" content="{esc(excerpt(description, 180))}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{esc(canonical_url)}">
+<meta property="og:site_name" content="Open Broadway Dataset">
+<meta name="theme-color" content="#f6f1e6">
+<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{root}assets/site.css">
+<script defer src="{root}assets/site.js"></script>
+{extra_head}
+</head>
+<body data-page="{esc(page)}" data-root="{esc(root)}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="{root}index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
+    {nav_html(root, current)}
+  </div>
+</header>
+<main id="main">{body}</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
+    <nav aria-label="Footer">
+      <a href="{REPO_URL}">GitHub</a>
+      <a href="{root}coverage.html">Coverage</a>
+      <a href="{root}about.html">About &amp; sources</a>
+      <a href="{REPO_URL}/blob/main/docs/SOURCES.md">Documentation</a>
+      <a href="{WEB_URL}">API &amp; frontend</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+
+# --------------------------------------------------------------------------- #
+# Show detail pages
+# --------------------------------------------------------------------------- #
+
+
+def credit_meta(row: dict[str, Any]) -> str:
+    bits: list[str] = []
+    start = as_text(row.get("start"))
+    end = as_text(row.get("end"))
+    if start and end:
+        bits.append(f"{start} – {end}")
+    elif start:
+        bits.append(f"From {start}")
+    elif end:
+        bits.append(f"Until {end}")
+    if row.get("covers"):
+        bits.append(f"Covers {as_text(row.get('covers'))}")
+    if row.get("billing"):
+        bits.append(f"Billing {as_text(row.get('billing'))}")
+    if row.get("note"):
+        bits.append(as_text(row.get("note")))
+    if row.get("chair"):
+        bits.append(f"Chair {as_text(row.get('chair'))}")
+    return " · ".join(bit for bit in bits if bit)
+
+
+def person_rows(rows: Iterable[dict[str, Any]], root: str, empty: str) -> str:
+    rows = [row for row in rows if isinstance(row, dict)]
+    if not rows:
+        return f'<p class="gap-note">{esc(empty)}</p>'
+    body = []
+    for row in rows:
+        name = as_text(row.get("performer") or row.get("name"))
+        role = as_text(row.get("character") or row.get("role") or row.get("instrument"))
+        meta = credit_meta(row)
+        note = f'<span class="sub">{esc(meta)}</span>' if meta else ""
+        body.append(
+            "<tr>"
+            f"<td>{esc(role or 'Unnamed role')}</td>"
+            f"<td>{person_link(row.get('person_id'), name or 'Unnamed', root)}{note}</td>"
+            "</tr>"
+        )
+    return (
+        '<table class="credit-table"><thead><tr><th scope="col">Role</th>'
+        '<th scope="col">Person</th></tr></thead><tbody>'
+        + "".join(body)
+        + "</tbody></table>"
+    )
+
+
+def grouped_people(
+    rows: Iterable[dict[str, Any]],
+    root: str,
+    empty: str,
+    *,
+    by_department: bool = False,
+) -> str:
+    rows = [row for row in rows if isinstance(row, dict)]
+    if not rows:
+        return f'<p class="gap-note">{esc(empty)}</p>'
+
+    groups: dict[str, dict[str, dict[str, Any]]] = defaultdict(dict)
+    for row in rows:
+        department = as_text(row.get("department")).strip().lower() or "other"
+        if not by_department:
+            department = "all"
+        person_id = as_text(row.get("person_id")).strip()
+        name = as_text(row.get("name") or row.get("performer"))
+        key = person_id or fold(name) or name
+        person = groups[department].setdefault(key, {"name": name, "person_id": person_id, "roles": []})
+        role = as_text(row.get("role") or row.get("character") or row.get("instrument"))
+        if role and role.casefold() not in {existing.casefold() for existing in person["roles"]}:
+            person["roles"].append(role)
+
+    chunks: list[str] = []
+    departments = list(groups)
+    if by_department:
+        departments.sort(key=lambda dep: (DEPARTMENT_ORDER.index(dep) if dep in DEPARTMENT_ORDER else 99, dep))
+    for department in departments:
+        if by_department:
+            chunks.append(f'<p class="dept-label">{esc(DEPARTMENT_LABELS.get(department, department.title()))}</p>')
+        items = []
+        for person in sorted(groups[department].values(), key=lambda item: fold(item["name"])):
+            roles = " · ".join(person["roles"]) or "Credit not described"
+            items.append(
+                "<li>"
+                f"<span>{person_link(person['person_id'], person['name'], root)}</span>"
+                f'<span class="roles">{esc(roles)}</span>'
+                "</li>"
+            )
+        chunks.append('<ul class="people-roles">' + "".join(items) + "</ul>")
+    return "".join(chunks)
+
+
+def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
+    root = "../"
+    credits = show_credits(show)
+    dates = as_dict(show.get("dates"))
+    counts = as_dict(show.get("counts"))
+    venues = as_dict(show.get("venues"))
+    broadway = [venue for venue in as_list(venues.get("broadway")) if isinstance(venue, dict)]
+    pre_broadway = as_dict(venues.get("pre_broadway"))
+    wiki = as_dict(show.get("wikipedia"))
+    synopsis = as_dict(show.get("synopsis"))
+    awards = [row for row in as_list(show.get("awards")) if isinstance(row, dict)]
+    box = as_dict(show.get("box_office"))
+    weekly = [row for row in as_list(box.get("weekly")) if isinstance(row, dict)]
+    gaps = [as_text(gap) for gap in as_list(show.get("gaps")) if as_text(gap)]
+    sources = [row for row in as_list(show.get("sources")) if isinstance(row, dict)]
+    title = as_text(show.get("title"))
+    year = summary["year"]
+    show_type = as_text(show.get("show_type"))
+    production_type = as_text(show.get("production_type"))
+    status = as_text(show.get("status"))
+    venue_text = " / ".join(as_text(v.get("name")) for v in broadway if v.get("name")) or "Venue not recorded"
+
+    previews = counts.get("previews")
+    performances = counts.get("performances")
+    opening = as_text(dates.get("opening"))
+    closing = as_text(dates.get("closing"))
+
+    kicker = " · ".join(
+        part
+        for part in [
+            str(year) if year else "Undated",
+            show_type,
+            production_type,
+            "revival" if show.get("is_revival") else "",
+        ]
+        if part
+    )
+
+    badges = [f'<span class="badge">{esc(STATUS_LABELS.get(status, status or "Status unknown"))}</span>']
+    if summary["awards"]:
+        badges.append(f'<span class="badge red">{fmt_int(summary["awards"])} award records</span>')
+    if weekly:
+        badges.append(f'<span class="badge green">{fmt_int(len(weekly))} weeks of box office</span>')
+
+    about_parts: list[str] = []
+    if wiki.get("summary"):
+        about_parts.append(f"<p>{esc(excerpt(wiki.get('summary'), 900))}</p>")
+    if wiki.get("plot"):
+        about_parts.append(
+            "<details class=\"weekly\"><summary>Plot summary</summary>"
+            f'<div class="prose" style="margin-top:.7rem"><p>{esc(excerpt(wiki.get("plot"), 1800))}</p></div>'
+            "</details>"
+        )
+    if synopsis.get("text"):
+        about_parts.append(
+            '<div class="gap-note" style="border-color:var(--rule);margin-top:1.2rem">'
+            f'<b>Playbill synopsis.</b> {esc(excerpt(synopsis.get("text"), 700))}'
+            + (f' <a href="{esc(synopsis.get("url"))}">Read on Playbill</a>.' if synopsis.get("url") else "")
+            + "</div>"
+        )
+    if wiki.get("url"):
+        about_parts.append(
+            f'<p class="attrib">Encyclopedic text from <a href="{esc(wiki.get("url"))}">Wikipedia</a>, '
+            "available under CC BY-SA. Plot and summary are excerpted for context; the canonical "
+            "production record is linked below.</p>"
+        )
+    if not about_parts:
+        about_parts.append('<p class="gap-note">No narrative summary is recorded for this production.</p>')
+
+    credit_total = sum(len(credits[key]) for key in BUCKET_KEYS)
+    credit_chunks = [
+        f'<div class="section-head"><h2>Credits</h2><span class="note">{fmt_int(credit_total)} rows</span></div>'
+    ]
+    credit_chunks.append(
+        '<div class="credit-block"><h3>Cast <span>' + fmt_int(len(credits["cast"])) + "</span></h3>"
+        + person_rows(credits["cast"], root, "No cast list is recorded.")
+        + "</div>"
+    )
+    if credits["understudies"]:
+        credit_chunks.append(
+            '<div class="credit-block"><h3>Understudies and swings <span>'
+            + fmt_int(len(credits["understudies"]))
+            + "</span></h3>"
+            + person_rows(credits["understudies"], root, "")
+            + "</div>"
+        )
+    if credits["replacements"]:
+        credit_chunks.append(
+            '<div class="credit-block"><h3>Replacements <span>'
+            + fmt_int(len(credits["replacements"]))
+            + "</span></h3>"
+            + person_rows(credits["replacements"], root, "")
+            + "</div>"
+        )
+    credit_chunks.append(
+        '<div class="credit-block"><h3>Creative team <span>'
+        + fmt_int(len(credits["creative"]))
+        + "</span></h3>"
+        + grouped_people(credits["creative"], root, "No creative credits are recorded.", by_department=True)
+        + "</div>"
+    )
+    credit_chunks.append(
+        '<div class="credit-block"><h3>Producers <span>'
+        + fmt_int(len(credits["producers"]))
+        + "</span></h3>"
+        + grouped_people(credits["producers"], root, "No producer credits are recorded.")
+        + "</div>"
+    )
+    if credits["orchestra"]:
+        credit_chunks.append(
+            '<div class="credit-block"><h3>Orchestra <span>'
+            + fmt_int(len(credits["orchestra"]))
+            + "</span></h3>"
+            + person_rows(credits["orchestra"], root, "")
+            + "</div>"
+        )
+    if credits["crew"]:
+        credit_chunks.append(
+            '<div class="credit-block"><h3>Crew <span>'
+            + fmt_int(len(credits["crew"]))
+            + "</span></h3>"
+            + grouped_people(credits["crew"], root, "")
+            + "</div>"
+        )
+
+    awards_html = ""
+    if awards:
+        rows = []
+        for award in sorted(
+            awards,
+            key=lambda row: (as_text(row.get("year")), as_text(row.get("body")), as_text(row.get("category"))),
+            reverse=True,
+        ):
+            recipient = as_text(award.get("recipient"))
+            recipient_html = person_link(award.get("person_id"), recipient, root) if award.get("person_id") else esc(recipient)
+            rows.append(
+                "<tr>"
+                f'<td>{esc(as_text(award.get("year")))}</td>'
+                f'<td>{esc(award_body(award.get("award") or award.get("body")))}</td>'
+                f'<td>{esc(as_text(award.get("category")))}</td>'
+                f'<td>{esc(as_text(award.get("result")).title())}</td>'
+                f"<td>{recipient_html}</td>"
+                "</tr>"
+            )
+        awards_html = (
+            '<div class="section-head"><h2>Awards</h2><span class="note">'
+            + fmt_int(len(awards))
+            + " records</span></div>"
+            '<div class="scroll-x"><table class="credit-table"><thead><tr>'
+            '<th scope="col">Year</th><th scope="col">Body</th><th scope="col">Category</th>'
+            '<th scope="col">Result</th><th scope="col">Recipient</th></tr></thead><tbody>'
+            + "".join(rows)
+            + "</tbody></table></div>"
+        )
+
+    box_html = ""
+    if weekly:
+        week_rows = []
+        for week in sorted(weekly, key=lambda row: as_text(row.get("week"))):
+            week_rows.append(
+                "<tr>"
+                f'<td>{esc(as_text(week.get("week")))}</td>'
+                f'<td class="num">{fmt_money(week.get("gross"))}</td>'
+                f'<td class="num">{fmt_int(week.get("attendance"))}</td>'
+                f'<td class="num">{esc(as_text(week.get("capacity_pct")) or "—")}</td>'
+                f'<td class="num">{fmt_int(week.get("performances"))}</td>'
+                "</tr>"
+            )
+        box_html = (
+            '<div class="section-head"><h2>Box office</h2><span class="note">'
+            + esc(source_label(as_text(box.get("source"))))
+            + "</span></div>"
+            '<ul class="fact-list">'
+            f'<li><span>Weeks reported</span><span>{fmt_int(len(weekly))}</span></li>'
+            f'<li><span>Total gross</span><span>{fmt_money(box.get("total_gross"))}</span></li>'
+            f'<li><span>Total attendance</span><span>{fmt_int(box.get("total_attendance"))}</span></li>'
+            f'<li><span>Best week</span><span>{esc(as_text(box.get("best_week")) or "—")} · {fmt_money(box.get("best_week_gross"))}</span></li>'
+            "</ul>"
+            f'<details class="weekly"><summary>Weekly table ({fmt_int(len(weekly))} weeks)</summary>'
+            '<div class="scroll-x"><table class="credit-table week-table"><thead><tr>'
+            '<th scope="col">Week</th><th scope="col" class="num">Gross</th>'
+            '<th scope="col" class="num">Attendance</th><th scope="col" class="num">Capacity</th>'
+            '<th scope="col" class="num">Perfs</th></tr></thead><tbody>'
+            + "".join(week_rows)
+            + "</tbody></table></div></details>"
+        )
+
+    gaps = [gap for gap in gaps if gap not in PLACEHOLDER_GAPS]
+    gaps_html = ""
+    if gaps:
+        gaps_html = (
+            '<div class="section-head"><h2>Known gaps</h2></div>'
+            '<ul class="prose" style="font-family:var(--sans);font-size:.84rem;color:var(--muted)">'
+            + "".join(f"<li>{esc(gap)}</li>" for gap in gaps)
+            + "</ul>"
+        )
+
+    source_items = []
+    for source in sources:
+        source_id = as_text(source.get("id"))
+        if not source_id:
+            continue
+        fields = ", ".join(as_text(field) for field in as_list(source.get("fields")))
+        link = SOURCE_LINKS.get(source_id)
+        label = source_label(source_id)
+        label_html = f'<a href="{esc(link)}">{esc(label)}</a>' if link else esc(label)
+        source_items.append(
+            f"<li><b>{label_html}</b><span>{esc(source_id)}"
+            + (f" · {esc(fields)}" if fields else "")
+            + "</span></li>"
+        )
+    sources_html = (
+        '<div class="sidebar-box"><h2>Sources</h2>'
+        + ('<ul class="source-list">' + "".join(source_items) + "</ul>" if source_items else '<p class="gap-note">No structured provenance is recorded.</p>')
+        + "</div>"
+    )
+
+    venue_items = []
+    for venue in broadway:
+        dates_text = date_range(venue.get("start"), venue.get("end"))
+        note = as_text(venue.get("note"))
+        venue_items.append(
+            f"<li><span>{esc(as_text(venue.get('name')) or 'Venue not named')}</span>"
+            f"<span>{esc(dates_text)}{(' · ' + esc(note)) if note else ''}</span></li>"
+        )
+    if pre_broadway.get("flagged") and as_list(pre_broadway.get("engagements")):
+        for engagement in as_list(pre_broadway.get("engagements")):
+            if isinstance(engagement, dict):
+                venue_items.append(
+                    f"<li><span>{esc(as_text(engagement.get('venue')) or 'Pre-Broadway engagement')}</span>"
+                    f"<span>{esc(date_range(engagement.get('start'), engagement.get('end')))}</span></li>"
+                )
+
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "TheaterEvent",
+        "name": title,
+        "url": f"{SITE_URL}/shows/{summary['slug']}.html",
+        "startDate": opening or None,
+        "endDate": closing or None,
+        "eventStatus": "https://schema.org/EventScheduled" if status != "never-opened" else "https://schema.org/EventCancelled",
+        "location": {
+            "@type": "PerformingArtsTheater",
+            "name": venue_text,
+            "address": {"@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY"},
+        }
+        if broadway
+        else None,
+        "description": excerpt(wiki.get("summary") or synopsis.get("text") or "", 250) or None,
+    }
+    json_ld_text = json.dumps(json_ld, ensure_ascii=False).replace("</", "<\\/")
+
+    body = f"""
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Shows</a> / {esc(as_text(year) or "Undated")}</nav>
+  <header class="show-header">
+    <div class="show-kicker">{esc(kicker)}</div>
+    <h1>{esc(title)}</h1>
+    <p class="show-deck">{esc(venue_text)} · {esc(date_range(opening, closing))}</p>
+    <div class="badges">{''.join(badges)}</div>
+  </header>
+  <div class="detail-grid">
+    <div class="detail-main">
+      <div class="section-head"><h2>About the production</h2></div>
+      <div class="prose">{''.join(about_parts)}</div>
+      {''.join(credit_chunks)}
+      {awards_html}
+      {box_html}
+      {gaps_html}
+    </div>
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h2>At a glance</h2>
+        <ul class="fact-list">
+          <li><span>Opening</span><span>{esc(opening or 'Not recorded')}</span></li>
+          <li><span>Closing</span><span>{esc(closing or 'Not recorded')}</span></li>
+          <li><span>Run</span><span>{esc(duration_label(opening, closing))}</span></li>
+          <li><span>Performances</span><span>{fmt_int(performances)}</span></li>
+          <li><span>Previews</span><span>{fmt_int(previews)}</span></li>
+          <li><span>Status</span><span>{esc(STATUS_LABELS.get(status, status or 'Unknown'))}</span></li>
+          <li><span>Type</span><span>{esc(show_type or 'Unknown')}{(' · ' + esc(production_type)) if production_type else ''}</span></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h2>Venues</h2>
+        <ul class="fact-list">
+          {''.join(venue_items) or '<li><span>No Broadway venue recorded</span><span></span></li>'}
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h2>Record coverage</h2>
+        <ul class="fact-list">
+          <li><span>Cast</span><span>{fmt_int(len(credits['cast']))}</span></li>
+          <li><span>Creative</span><span>{fmt_int(len(credits['creative']))}</span></li>
+          <li><span>Producers</span><span>{fmt_int(len(credits['producers']))}</span></li>
+          <li><span>Crew</span><span>{fmt_int(len(credits['crew']))}</span></li>
+          <li><span>Orchestra</span><span>{fmt_int(len(credits['orchestra']))}</span></li>
+          <li><span>Understudies</span><span>{fmt_int(len(credits['understudies']))}</span></li>
+          <li><span>Replacements</span><span>{fmt_int(len(credits['replacements']))}</span></li>
+        </ul>
+      </div>
+      {sources_html}
+      <div class="sidebar-box">
+        <h2>Canonical record</h2>
+        <p style="font-size:.8rem;color:var(--muted)">The Markdown file is the authoritative version of this production.</p>
+        <a class="btn ghost small" href="{REPO_URL}/blob/main/data/shows/{esc(as_text(year) or 'undated')}/{esc(summary['slug'])}.md">View Markdown</a>
+      </div>
+    </aside>
+  </div>
+</div>
+<script type="application/ld+json">{json_ld_text}</script>
+"""
+    description = wiki.get("summary") or synopsis.get("text") or f"{title} on Broadway, opening {opening}."
+    return shell(
+        title=title,
+        description=as_text(description),
+        root=root,
+        body=body,
+        page="show",
+        current="shows",
+        canonical=f"shows/{summary['slug']}.html",
+    )
+
+
+# --------------------------------------------------------------------------- #
+# Index, people, coverage and about pages
+# --------------------------------------------------------------------------- #
+
+
+def index_page(stats: dict[str, Any]) -> str:
+    body = f"""
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">An open record of the American stage</p>
+      <h1 class="display">Every Broadway production since <em>1927.</em></h1>
+      <p class="lede">One structured file for every production since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, run dates and theatres, awards, weekly box office, and the sources behind every field.</p>
+    </div>
+    <aside class="hero-aside">
+      <p><span class="stamp">Built {BUILD_DATE}</span></p>
+      <p>7,360 productions. 102,081 people. 459,338 credit rows. Search the corpus, follow a person across their career, or audit the gaps by decade.</p>
+      <p><a href="{REPO_URL}">Read the dataset on GitHub →</a></p>
+    </aside>
+  </section>
+
+  <section class="stats-strip" aria-label="Dataset totals">
+    <div class="stat"><b>{fmt_int(stats['shows'])}</b><span>Productions</span></div>
+    <div class="stat"><b>{fmt_int(stats['people'])}</b><span>People</span></div>
+    <div class="stat"><b>{fmt_int(stats['credits'])}</b><span>Credit rows</span></div>
+    <div class="stat"><b>{fmt_int(stats['weeks'])}</b><span>Box-office weeks</span></div>
+  </section>
+
+  <section aria-labelledby="search-title">
+    <div class="panel search-panel">
+      <div class="search-line">
+        <label class="search-box" for="show-search">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
+          <span class="sr-only">Search productions</span>
+          <input id="show-search" type="search" placeholder="Title, theatre, or cast…" autocomplete="off" spellcheck="false">
+        </label>
+        <button class="btn ghost" id="random-show" type="button" title="Open a random production">Random ↗</button>
+      </div>
+      <div class="filters">
+        <span class="filter-label">Filter</span>
+        <label class="chip"><input type="checkbox" id="has-awards"> Has awards</label>
+        <label class="chip"><input type="checkbox" id="has-grosses"> Has box office</label>
+        <select class="chip" id="decade-filter" aria-label="Filter by decade">
+          <option value="">All decades</option>
+          <option value="2020">2020s</option><option value="2010">2010s</option><option value="2000">2000s</option>
+          <option value="1990">1990s</option><option value="1980">1980s</option><option value="1970">1970s</option>
+          <option value="1960">1960s</option><option value="1950">1950s</option><option value="1940">1940s</option>
+          <option value="1930">1930s</option><option value="1920">1920s</option><option value="undated">Undated</option>
+        </select>
+        <select class="chip" id="type-filter" aria-label="Filter by production type"><option value="">All types</option></select>
+        <select class="chip" id="status-filter" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option value="closed">Closed</option>
+          <option value="open-ended">Open-ended</option>
+          <option value="never-opened">Never opened</option>
+        </select>
+        <select class="chip" id="sort-filter" aria-label="Sort productions">
+          <option value="relevance">Best match</option>
+          <option value="year-desc">Newest first</option>
+          <option value="year-asc">Oldest first</option>
+          <option value="title">Title A–Z</option>
+          <option value="performances">Longest run</option>
+          <option value="awards">Most awards</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="results-head">
+      <h2 id="search-title">The productions</h2>
+      <span class="result-count" id="result-count">Loading…</span>
+    </div>
+    <div class="show-list" id="show-list" aria-live="polite"></div>
+    <div class="empty" id="show-empty" hidden>No productions match those filters.</div>
+    <div class="more-wrap"><button class="btn ghost" id="show-more" type="button" hidden>Show more</button></div>
+  </section>
+</div>
+"""
+    return shell(
+        title="Every Broadway production since 1927",
+        description="Search 7,360 Broadway productions since 1927: casts, creative teams, awards, box office and sources.",
+        root="",
+        body=body,
+        page="index",
+        current="shows",
+        canonical="index.html",
+    )
+
+
+def people_page(stats: dict[str, Any]) -> str:
+    body = f"""
+<div class="wrap">
+  <section class="coverage-hero">
+    <p class="eyebrow">People of the Broadway stage</p>
+    <h1>Find a name.<br>Follow the work.</h1>
+    <p>{fmt_int(stats['people'])} people appear in {fmt_int(stats['credits'])} credit rows across the dataset. Search performers, playwrights, directors, designers, producers, musicians and crews; open a name to see every recorded production.</p>
+  </section>
+  <div class="panel search-panel">
+    <div class="search-line">
+      <label class="search-box" for="people-search">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
+        <span class="sr-only">Search people</span>
+        <input id="people-search" type="search" placeholder="Search 102,081 people…" autocomplete="off" spellcheck="false">
+      </label>
+    </div>
+  </div>
+  <div class="results-head">
+    <h2>People</h2>
+    <span class="result-count" id="people-count">Loading…</span>
+  </div>
+  <div class="people-layout">
+    <div class="people-list" id="people-list" aria-live="polite"></div>
+    <div class="empty" id="people-empty" hidden>No people match that search.</div>
+  </div>
+  <div class="more-wrap"><button class="btn ghost" id="people-more" type="button" hidden>Show more</button></div>
+</div>
+
+<dialog class="person-sheet" id="person-sheet" aria-labelledby="person-sheet-title">
+  <div class="sheet-head">
+    <div><h2 id="person-sheet-title">Person</h2><p id="person-sheet-meta"></p></div>
+    <button class="sheet-close" type="button" aria-label="Close person details">×</button>
+  </div>
+  <div class="sheet-body" id="person-sheet-body"></div>
+</dialog>
+"""
+    return shell(
+        title="People",
+        description="Search more than 100,000 performers, writers, directors, designers, producers and crew in the Open Broadway Dataset.",
+        root="",
+        body=body,
+        page="people",
+        current="people",
+        canonical="people.html",
+    )
+
+
+def coverage_cell(covered: int, total: int) -> str:
+    ratio = pct(covered, total)
+    tone = "low" if ratio < 40 else ("high" if ratio >= 90 else "")
+    return (
+        f'<div class="bar {tone}" title="{covered:,} of {total:,}"><i style="width:{ratio}%"></i></div>'
+        f'<span style="font-size:.68rem;color:var(--muted);white-space:nowrap">{covered:,} / {total:,} · {ratio}%</span>'
+    )
+
+
+def coverage_page(stats: dict[str, Any]) -> str:
+    decades = stats["decades"]
+    years = stats["years"]
+    bucket_keys = ["cast", "creative", "producers", "understudies", "orchestra", "crew"]
+    header = "".join(f"<th scope=\"col\">{esc(BUCKET_LABELS[key])}</th>" for key in bucket_keys)
+    rows = []
+    for decade in decades:
+        cells = "".join(f"<td>{coverage_cell(decade['buckets'][key]['covered'], decade['buckets'][key]['total'])}</td>" for key in bucket_keys)
+        rows.append(
+            "<tr>"
+            f"<th scope=\"row\">{esc(decade['label'])}</th>"
+            f"<td class=\"num\">{fmt_int(decade['shows'])}</td>"
+            f"{cells}"
+            f"<td>{coverage_cell(decade['box'], decade['shows'])}</td>"
+            f"<td>{coverage_cell(decade['wiki'], decade['shows'])}</td>"
+            "</tr>"
+        )
+
+    year_rows = []
+    for year in years:
+        year_rows.append(
+            "<tr>"
+            f"<th scope=\"row\">{esc(year['label'])}</th>"
+            f"<td class=\"num\">{fmt_int(year['shows'])}</td>"
+            f"<td>{coverage_cell(year['buckets']['cast']['covered'], year['shows'])}</td>"
+            f"<td>{coverage_cell(year['box'], year['shows'])}</td>"
+            f"<td>{coverage_cell(year['wiki'], year['shows'])}</td>"
+            f"<td>{coverage_cell(year['plot'], year['shows'])}</td>"
+            "</tr>"
+        )
+
+    source_rows = "".join(
+        f"<tr><th scope=\"row\">{esc(source_label(source['id']))}</th><td>{esc(source['id'])}</td>"
+        f"<td class=\"num\">{fmt_int(source['records'])}</td></tr>"
+        for source in stats["sources"][:18]
+    )
+
+    body = f"""
+<div class="wrap">
+  <section class="coverage-hero">
+    <p class="eyebrow">What is here, and what is missing</p>
+    <h1>Coverage,<br>without the varnish.</h1>
+    <p>The dataset is broad but deliberately uneven. This page reports the share of productions with at least one credit in each bucket, by decade and by year. Empty is not the same as zero: the corpus records a gap when a source does not survive.</p>
+  </section>
+
+  <div class="metric-grid">
+    <div class="metric"><b>{fmt_int(stats['shows'])}</b><span>Productions</span></div>
+    <div class="metric"><b>{fmt_int(stats['credits'])}</b><span>Credit rows</span></div>
+    <div class="metric"><b>{fmt_int(stats['awards'])}</b><span>Award records</span></div>
+  </div>
+
+  <div class="section-head"><h2>By decade</h2><span class="note">Productions with at least one recorded credit</span></div>
+  <div class="scroll-x"><table class="heat-table heat-wrap"><thead><tr>
+    <th scope="col">Decade</th><th scope="col" class="num">Shows</th>{header}<th scope="col">Box office</th><th scope="col">Wikipedia</th>
+  </tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+  <p class="coverage-key"><span>Below 40%</span><span>40–89%</span><span>90% or more</span></p>
+
+  <div class="section-head"><h2>By opening year</h2><span class="note">Selected buckets</span></div>
+  <div class="scroll-x"><table class="heat-table heat-wrap"><thead><tr>
+    <th scope="col">Year</th><th scope="col" class="num">Shows</th><th scope="col">Cast</th><th scope="col">Box office</th><th scope="col">Wikipedia</th><th scope="col">Plot or synopsis</th>
+  </tr></thead><tbody>{''.join(year_rows)}</tbody></table></div>
+
+  <div class="section-head"><h2>Why the gaps look like this</h2></div>
+  <div class="prose" style="max-width:52rem">
+    <p>Modern productions are covered by Playbill, archived IBDB pages and the League's weekly grosses. For the 1920s through the 1940s the record thins out: understudy and orchestra rosters were rarely printed, and many pre-1950 production files survive only as reviews and playbills. The dataset does not invent a roster to fill a bucket.</p>
+    <p>Box office is strongest from the 1980s onward. Variety's 1948–1961 weekly reports add a substantial early series, but many weeks print grosses without attendance or capacity. Wikipedia and plot coverage follow the existence of a suitable article, not the importance of the production.</p>
+    <p>The full source inventory, measured ceilings and rejected alternatives live in <a href="{REPO_URL}/blob/main/docs/SOURCES.md">docs/SOURCES.md</a>. Credit gaps by production are listed on each production page.</p>
+  </div>
+
+  <div class="section-head"><h2>Provenance</h2><span class="note">Records listing each source</span></div>
+  <div class="scroll-x"><table class="heat-table"><thead><tr><th scope="col">Source</th><th scope="col">Identifier</th><th scope="col" class="num">Records</th></tr></thead><tbody>{source_rows}</tbody></table></div>
+</div>
+"""
+    return shell(
+        title="Coverage",
+        description="Coverage by decade and year for cast, creative, producers, crew, orchestra, understudies, box office and Wikipedia in the Open Broadway Dataset.",
+        root="",
+        body=body,
+        page="coverage",
+        current="coverage",
+        canonical="coverage.html",
+    )
+
+
+def about_page(stats: dict[str, Any]) -> str:
+    body = f"""
+<div class="wrap">
+  <section class="coverage-hero">
+    <p class="eyebrow">About the dataset</p>
+    <h1>A public record<br>of the Broadway stage.</h1>
+    <p>Open Broadway Dataset is a flat-file, versioned corpus of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. It is built to be read, queried, corrected and reused.</p>
+  </section>
+  <div class="about-grid">
+    <div>
+      <h2>What is in a record</h2>
+      <p>Each production is one Markdown file under <code>data/shows/&lt;year&gt;/&lt;slug&gt;.md</code>. YAML front matter holds the structured record; the body repeats it for human readers. A record can include run dates, venues, cast, understudies, replacements, creative credits, producers, crew, orchestra, awards, weekly box office, plot or synopsis text, known gaps and explicit source provenance.</p>
+      <p>The Markdown corpus is canonical. The website is a generated view of it; the companion API and Next.js frontend are maintained in a separate repository. Nothing in the dataset depends on either.</p>
+
+      <h2>How to read a gap</h2>
+      <p>An empty credit bucket means no source in the project has supplied that information for that production. It does not mean the production had no understudies or no orchestra. The same rule applies to box-office weeks: a null gross is not a missing week, and a missing week is not a zero.</p>
+
+      <h2>Coverage in numbers</h2>
+      <ul>
+        <li>{fmt_int(stats['shows'])} productions, opening 1927–2026</li>
+        <li>{fmt_int(stats['credits'])} credit rows across {fmt_int(stats['people'])} people</li>
+        <li>{fmt_int(stats['awards'])} award records</li>
+        <li>{fmt_int(stats['weeks'])} weekly box-office rows</li>
+      </ul>
+
+      <h2>Sources and licence</h2>
+      <p>The corpus compiles facts from Open Broadway Data (IBDB-derived), Wikipedia, Playbill, the Tony Awards, Variety, archived IBDB pages, Best Plays yearbooks, Drama Nerds, BroadwayWorld and others. Each source has different terms. Every production file lists the sources that contributed fields. Read <a href="{REPO_URL}/blob/main/docs/SOURCES.md">docs/SOURCES.md</a> before redistributing.</p>
+      <p>Code is MIT. The data has no single blanket licence; Wikipedia-derived text is CC BY-SA and is attributed on the production pages where it appears. Facts are stored with a source; review prose is not reproduced.</p>
+
+      <h2>Correcting the record</h2>
+      <p>The best correction is a pull request against one Markdown file with a source and an opening date. See <a href="{REPO_URL}/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. The project prefers a documented gap to an unsourced guess.</p>
+    </div>
+    <aside>
+      <div class="about-note">
+        <p><b>Canonical repository</b><br><a href="{REPO_URL}">github.com/peva3/open-broadway-dataset</a></p>
+        <p><b>Companion API</b><br><a href="{WEB_URL}">github.com/peva3/open-broadway-web</a></p>
+        <p><b>Build</b><br>{BUILD_DATE}<br>{fmt_int(stats['shows'])} production pages</p>
+        <p><b>Site</b><br>Static HTML, CSS and vanilla JavaScript. No tracking, no third-party scripts, no build service.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+"""
+    return shell(
+        title="About",
+        description="About the Open Broadway Dataset: scope, file format, source provenance, licence and corrections.",
+        root="",
+        body=body,
+        page="about",
+        current="about",
+        canonical="about.html",
+    )
+
+
+# --------------------------------------------------------------------------- #
+# Data writers
+# --------------------------------------------------------------------------- #
+
+
+def write_json(path: Path, value: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(value, ensure_ascii=False, separators=(",", ":"), default=as_text),
+        encoding="utf-8",
+    )
+
+
+def write_site_assets(out: Path) -> None:
+    assets = out / "assets"
+    assets.mkdir(parents=True, exist_ok=True)
+    for name in ("site.css", "site.js"):
+        shutil.copyfile(ASSETS_DIR / name, assets / name)
+    (assets / "favicon.svg").write_text(
+        """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" fill="#17130f"/>
+<circle cx="32" cy="30" r="13" fill="none" stroke="#f6f1e6" stroke-width="4"/>
+<path d="M32 43v12M22 55h20" stroke="#a4262c" stroke-width="4"/>
+</svg>
+""",
+        encoding="utf-8",
+    )
+    (out / ".nojekyll").write_text("", encoding="utf-8")
+    (out / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+
+
+def write_sitemap(out: Path, summaries: list[dict[str, Any]]) -> None:
+    urls = [f"{SITE_URL}/", f"{SITE_URL}/people.html", f"{SITE_URL}/coverage.html", f"{SITE_URL}/about.html"]
+    urls.extend(f"{SITE_URL}/shows/{summary['slug']}.html" for summary in summaries)
+    entries = "".join(
+        f"<url><loc>{html.escape(url)}</loc><lastmod>{BUILD_DATE}</lastmod></url>" for url in urls
+    )
+    (out / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + entries
+        + "</urlset>\n",
+        encoding="utf-8",
+    )
+
+
+def write_404(out: Path) -> None:
+    body = """
+<div class="wrap">
+  <section class="coverage-hero">
+    <p class="eyebrow">404</p>
+    <h1>That page has<br>left the stage.</h1>
+    <p>The record may have moved, or the link may be wrong.</p>
+    <p><a class="btn" href="index.html">Search the productions</a></p>
+  </section>
+</div>
+"""
+    (out / "404.html").write_text(
+        shell(
+            title="Page not found",
+            description="Page not found in the Open Broadway Dataset.",
+            root="",
+            body=body,
+            page="404",
+            canonical="404.html",
+        ),
+        encoding="utf-8",
+    )
+
+
+# --------------------------------------------------------------------------- #
+# Aggregation
+# --------------------------------------------------------------------------- #
+
+
+def empty_bucket_stats() -> dict[str, dict[str, int]]:
+    return {key: {"rows": 0, "covered": 0} for key in BUCKET_KEYS}
+
+
+def add_to_group(group: dict[str, Any], summary: dict[str, Any], credits: dict[str, list[dict[str, Any]]]) -> None:
+    group["shows"] += 1
+    for key in BUCKET_KEYS:
+        count = len(credits[key])
+        group["buckets"][key]["rows"] += count
+        if count:
+            group["buckets"][key]["covered"] += 1
+    if summary["awards"]:
+        group["awards"] += 1
+    if summary["weeks"]:
+        group["box"] += 1
+    if summary["wiki"]:
+        group["wiki"] += 1
+    if summary["plot"]:
+        group["plot"] += 1
+
+
+def new_group(label: str) -> dict[str, Any]:
+    return {
+        "label": label,
+        "shows": 0,
+        "buckets": empty_bucket_stats(),
+        "awards": 0,
+        "box": 0,
+        "wiki": 0,
+        "plot": 0,
+    }
+
+
+def finalize_group(group: dict[str, Any]) -> dict[str, Any]:
+    total = group["shows"]
+    for bucket in group["buckets"].values():
+        bucket["total"] = total
+        bucket["pct"] = pct(bucket["covered"], total)
+    return group
+
+
+def add_person(
+    people: dict[str, dict[str, Any]],
+    summary: dict[str, Any],
+    bucket: str,
+    row: dict[str, Any],
+) -> None:
+    person_id = as_text(row.get("person_id")).strip()
+    name = as_text(row.get("performer") or row.get("name")).strip()
+    if not person_id or not name:
+        return
+    record = people.setdefault(
+        person_id,
+        {
+            "names": Counter(),
+            "credits": 0,
+            "shows": set(),
+            "buckets": Counter(),
+            "credit_rows": [],
+        },
+    )
+    record["names"][name] += 1
+    record["credits"] += 1
+    record["shows"].add(summary["slug"])
+    record["buckets"][bucket] += 1
+    role = as_text(row.get("character") or row.get("role") or row.get("instrument"))
+    record["credit_rows"].append(
+        {
+            "s": summary["slug"],
+            "t": summary["title"],
+            "y": summary["year"],
+            "b": BUCKET_LABELS[bucket],
+            "r": role,
+        }
+    )
+
+
+def person_shard(person_id: str) -> int:
+    digest = hashlib.sha1(person_id.encode("utf-8")).hexdigest()
+    return int(digest[:8], 16) % SHARDS
+
+
+def write_people(out: Path, people: dict[str, dict[str, Any]]) -> int:
+    index = []
+    shards: dict[int, dict[str, Any]] = defaultdict(dict)
+    for person_id, record in people.items():
+        name = record["names"].most_common(1)[0][0]
+        shard = person_shard(person_id)
+        top_buckets = [BUCKET_LABELS.get(key, key) for key, _ in record["buckets"].most_common(2)]
+        index.append(
+            {
+                "id": person_id,
+                "name": name,
+                "credits": record["credits"],
+                "shows": len(record["shows"]),
+                "role": " · ".join(top_buckets),
+                "shard": shard,
+                "k": fold(name),
+            }
+        )
+        shards[shard][person_id] = {
+            "name": name,
+            "credits": sorted(
+                record["credit_rows"],
+                key=lambda credit: (-(credit["y"] or 0), credit["t"], credit["r"]),
+            ),
+        }
+    index.sort(key=lambda person: (-person["credits"], person["name"]))
+    write_json(out / "data" / "people.json", index)
+    for shard, records in shards.items():
+        write_json(out / "data" / "people" / f"{shard}.json", records)
+    return len(index)
+
+
+def build_stats(
+    totals: dict[str, Any],
+    decades: dict[int | None, dict[str, Any]],
+    years: dict[int | None, dict[str, Any]],
+    source_counts: Counter[str],
+    status_counts: Counter[str],
+    type_counts: Counter[str],
+) -> dict[str, Any]:
+    decade_list = [finalize_group(decades[key]) for key in sorted(decades, key=lambda value: (value is None, value or 0))]
+    year_list = [finalize_group(years[key]) for key in sorted(years, key=lambda value: (value is None, value or 0))]
+    sources = [
+        {"id": source_id, "records": count}
+        for source_id, count in sorted(source_counts.items(), key=lambda item: (-item[1], item[0]))
+    ]
+    return {
+        "generated": BUILD_DATE,
+        "shows": totals["shows"],
+        "credits": totals["credits"],
+        "people": totals["people"],
+        "awards": totals["awards"],
+        "weeks": totals["weeks"],
+        "statuses": dict(status_counts),
+        "types": dict(type_counts),
+        "buckets": {
+            key: {
+                "covered": totals["buckets"][key]["covered"],
+                "rows": totals["buckets"][key]["rows"],
+                "total": totals["shows"],
+                "pct": pct(totals["buckets"][key]["covered"], totals["shows"]),
+            }
+            for key in BUCKET_KEYS
+        },
+        "decades": decade_list,
+        "years": year_list,
+        "sources": sources,
+    }
+
+
+# --------------------------------------------------------------------------- #
+# Main build
+# --------------------------------------------------------------------------- #
+
+
+def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> dict[str, Any]:
+    global SHARDS
+    SHARDS = shards
+    resolved = out.resolve()
+    if resolved == ROOT or resolved == SHOWS_DIR or resolved == SHOWS_DIR.parent:
+        raise ValueError(f"refusing to overwrite the project or corpus: {out}")
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+
+    write_site_assets(out)
+    (out / "shows").mkdir()
+
+    totals = {
+        "shows": 0,
+        "credits": 0,
+        "awards": 0,
+        "weeks": 0,
+        "buckets": empty_bucket_stats(),
+    }
+    decades: dict[int | None, dict[str, Any]] = {}
+    years: dict[int | None, dict[str, Any]] = {}
+    source_counts: Counter[str] = Counter()
+    status_counts: Counter[str] = Counter()
+    type_counts: Counter[str] = Counter()
+    people: dict[str, dict[str, Any]] = {}
+    summaries: list[dict[str, Any]] = []
+
+    paths = sorted(SHOWS_DIR.glob("*/*.md"))
+    if limit:
+        paths = paths[:limit]
+
+    for index, path in enumerate(paths, start=1):
+        show = load_show(path)
+        summary = summarize_show(show)
+        if not summary["slug"]:
+            raise ValueError(f"{path}: missing slug")
+        credits = show_credits(show)
+
+        totals["shows"] += 1
+        totals["awards"] += summary["awards"]
+        totals["weeks"] += summary["weeks"]
+        for key in BUCKET_KEYS:
+            count = len(credits[key])
+            totals["buckets"][key]["rows"] += count
+            totals["credits"] += count
+            if count:
+                totals["buckets"][key]["covered"] += 1
+
+        decade_key = summary["decade"]
+        year_key = summary["year"]
+        if decade_key not in decades:
+            label = f"{decade_key}s" if decade_key is not None else "Undated"
+            decades[decade_key] = new_group(label)
+        if year_key not in years:
+            years[year_key] = new_group(str(year_key) if year_key is not None else "Undated")
+        add_to_group(decades[decade_key], summary, credits)
+        add_to_group(years[year_key], summary, credits)
+
+        status_counts[summary["status"] or "unknown"] += 1
+        type_counts[summary["type"] or "unknown"] += 1
+        for source in as_list(show.get("sources")):
+            if isinstance(source, dict) and source.get("id"):
+                source_counts[as_text(source["id"])] += 1
+        for key in BUCKET_KEYS:
+            for row in credits[key]:
+                add_person(people, summary, key, row)
+
+        page = render_show_page(show, summary)
+        (out / "shows" / f"{summary['slug']}.html").write_text(page, encoding="utf-8")
+        summaries.append(summary)
+
+        if index % 500 == 0:
+            print(f"  {index:,} / {len(paths):,} production pages", file=sys.stderr)
+
+    totals["people"] = len(people)
+    stats = build_stats(totals, decades, years, source_counts, status_counts, type_counts)
+    write_json(out / "data" / "shows.json", summaries)
+    write_json(out / "data" / "stats.json", stats)
+    write_people(out, people)
+
+    (out / "index.html").write_text(index_page(stats), encoding="utf-8")
+    (out / "people.html").write_text(people_page(stats), encoding="utf-8")
+    (out / "coverage.html").write_text(coverage_page(stats), encoding="utf-8")
+    (out / "about.html").write_text(about_page(stats), encoding="utf-8")
+    write_404(out)
+    write_sitemap(out, summaries)
+    return stats
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=ROOT / "site", help="output directory (default: site/)")
+    parser.add_argument("--limit", type=int, default=None, help="build only the first N productions (testing)")
+    parser.add_argument("--shards", type=int, default=SHARDS, help="number of people shards (default: 128)")
+    args = parser.parse_args()
+    stats = build_site(args.out.resolve(), limit=args.limit, shards=args.shards)
+    print(
+        f"Built {stats['shows']:,} shows, {stats['people']:,} people, "
+        f"{stats['credits']:,} credit rows at {args.out}",
+        file=sys.stderr,
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

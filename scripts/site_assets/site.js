@@ -1,0 +1,343 @@
+/* Open Broadway Dataset — static search and person browser. */
+(() => {
+  "use strict";
+
+  const ROOT = document.body.dataset.root || "";
+  const $ = (sel, root = document) => root.querySelector(sel);
+
+  const escapeHTML = (value) =>
+    String(value ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+
+  const fmtInt = (value) =>
+    value === null || value === undefined || Number.isNaN(Number(value))
+      ? "—"
+      : Number(value).toLocaleString("en-US");
+
+  const fmtMoney = (value) => {
+    if (value === null || value === undefined || Number.isNaN(Number(value))) return "—";
+    const n = Number(value);
+    if (n >= 1_000_000) return `$${(n / 1_000_000).toFixed(2)}m`;
+    if (n >= 1_000) return `$${Math.round(n / 1_000).toLocaleString("en-US")}k`;
+    return `$${n.toLocaleString("en-US")}`;
+  };
+
+  const fold = (value) =>
+    String(value ?? "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, " ")
+      .trim();
+
+  const debounce = (fn, wait = 110) => {
+    let timer;
+    return (...args) => {
+      clearTimeout(timer);
+      timer = setTimeout(() => fn(...args), wait);
+    };
+  };
+
+  const setParam = (key, value) => {
+    const url = new URL(window.location.href);
+    if (value === null || value === "" || value === false) url.searchParams.delete(key);
+    else url.searchParams.set(key, value);
+    history.replaceState(null, "", url);
+  };
+
+  /* ------------------------------------------------------------------ shows */
+  function initShows() {
+    const search = $("#show-search");
+    if (!search) return;
+    const list = $("#show-list");
+    const count = $("#result-count");
+    const more = $("#show-more");
+    const empty = $("#show-empty");
+    const typeSelect = $("#type-filter");
+    const statusSelect = $("#status-filter");
+    const decadeSelect = $("#decade-filter");
+    const sortSelect = $("#sort-filter");
+    const awardsBox = $("#has-awards");
+    const grossBox = $("#has-grosses");
+    const randomBtn = $("#random-show");
+    let shows = [];
+    let filtered = [];
+    let shown = 60;
+
+    const params = new URLSearchParams(location.search);
+    search.value = params.get("q") || "";
+    if (decadeSelect) decadeSelect.value = params.get("decade") || "";
+    if (typeSelect) typeSelect.value = params.get("type") || "";
+    if (statusSelect) statusSelect.value = params.get("status") || "";
+    if (sortSelect) sortSelect.value = params.get("sort") || "relevance";
+    if (awardsBox) awardsBox.checked = params.get("awards") === "1";
+    if (grossBox) grossBox.checked = params.get("gross") === "1";
+
+    const activeQuery = () => ({
+      q: fold(search.value),
+      decade: decadeSelect?.value || "",
+      type: typeSelect?.value || "",
+      status: statusSelect?.value || "",
+      awards: Boolean(awardsBox?.checked),
+      gross: Boolean(grossBox?.checked),
+      sort: sortSelect?.value || "relevance",
+    });
+
+    const score = (show, q) => {
+      if (!q) return 0;
+      const title = show.kt;
+      if (title === q) return 0;
+      if (title.startsWith(q)) return 1;
+      if (title.includes(q)) return 2;
+      if ((show.ka || "").includes(q)) return 3;
+      if ((show.kv || "").includes(q)) return 4;
+      return 5;
+    };
+
+    const apply = () => {
+      const state = activeQuery();
+      const terms = state.q ? state.q.split(/\s+/).filter(Boolean) : [];
+      filtered = shows.filter((show) => {
+        if (state.decade === "undated" && show.decade !== null) return false;
+        if (state.decade && state.decade !== "undated" && String(show.decade) !== state.decade) return false;
+        if (state.type && show.type !== state.type) return false;
+        if (state.status && show.status !== state.status) return false;
+        if (state.awards && !show.awards) return false;
+        if (state.gross && !show.weeks) return false;
+        if (!terms.length) return true;
+        const haystack = show.k;
+        return terms.every((term) => haystack.includes(term));
+      });
+
+      const sort = state.sort;
+      filtered.sort((a, b) => {
+        if (sort === "year-asc") return (a.year || 9999) - (b.year || 9999) || a.title.localeCompare(b.title);
+        if (sort === "title") return a.title.localeCompare(b.title);
+        if (sort === "performances") return (b.performances || 0) - (a.performances || 0);
+        if (sort === "awards") return (b.awards || 0) - (a.awards || 0);
+        if (sort === "year-desc") return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
+        if (state.q) return score(a, state.q) - score(b, state.q) || (b.year || 0) - (a.year || 0);
+        return (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title);
+      });
+
+      shown = 60;
+      render();
+      setParam("q", search.value.trim());
+      setParam("decade", state.decade);
+      setParam("type", state.type);
+      setParam("status", state.status);
+      setParam("awards", state.awards ? "1" : "");
+      setParam("gross", state.gross ? "1" : "");
+      setParam("sort", sort === "relevance" ? "" : sort);
+    };
+
+    const render = () => {
+      const total = filtered.length;
+      count.textContent = `${fmtInt(total)} production${total === 1 ? "" : "s"}`;
+      empty.hidden = total !== 0;
+      list.innerHTML = filtered
+        .slice(0, shown)
+        .map((show) => {
+          const meta = [show.venue, show.type, show.production_type]
+            .filter(Boolean)
+            .map((part) => escapeHTML(part))
+            .join(" · ");
+          const facts = [
+            show.performances ? `${fmtInt(show.performances)} perfs` : "",
+            show.cast ? `${fmtInt(show.cast)} cast` : "",
+            show.awards ? `${fmtInt(show.awards)} award${show.awards === 1 ? "" : "s"}` : "",
+          ]
+            .filter(Boolean)
+            .map((fact) => `<span>${fact}</span>`)
+            .join("");
+          return `<a class="show-row" href="${ROOT}shows/${encodeURIComponent(show.slug)}.html">
+            <span class="show-year">${show.year ?? "—"}</span>
+            <span class="show-main"><strong>${escapeHTML(show.title)}</strong><span class="show-meta">${meta || "Production record"}</span></span>
+            <span class="show-facts">${facts}</span>
+          </a>`;
+        })
+        .join("");
+      more.hidden = shown >= total;
+      more.textContent = `Show ${Math.min(60, total - shown)} more`;
+    };
+
+    const populateTypes = () => {
+      if (!typeSelect) return;
+      const current = typeSelect.value;
+      const types = [...new Set(shows.map((s) => s.type).filter(Boolean))].sort();
+      typeSelect.innerHTML =
+        '<option value="">All types</option>' +
+        types.map((t) => `<option value="${escapeHTML(t)}">${escapeHTML(t[0].toUpperCase() + t.slice(1))}</option>`).join("");
+      typeSelect.value = current;
+    };
+
+    fetch(`${ROOT}data/shows.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then((data) => {
+        shows = data;
+        populateTypes();
+        apply();
+      })
+      .catch(() => {
+        list.innerHTML = "";
+        empty.hidden = false;
+        empty.textContent = "The production index could not be loaded.";
+      });
+
+    search.addEventListener("input", debounce(apply));
+    [typeSelect, statusSelect, decadeSelect, sortSelect].forEach((el) => el?.addEventListener("change", apply));
+    [awardsBox, grossBox].forEach((el) => el?.addEventListener("change", apply));
+    more.addEventListener("click", () => {
+      shown += 60;
+      render();
+    });
+    randomBtn?.addEventListener("click", () => {
+      if (!shows.length) return;
+      const pick = shows[Math.floor(Math.random() * shows.length)];
+      window.location.href = `${ROOT}shows/${encodeURIComponent(pick.slug)}.html`;
+    });
+  }
+
+  /* ----------------------------------------------------------------- people */
+  function initPeople() {
+    const search = $("#people-search");
+    if (!search) return;
+    const list = $("#people-list");
+    const count = $("#people-count");
+    const more = $("#people-more");
+    const empty = $("#people-empty");
+    const dialog = $("#person-sheet");
+    const dialogBody = $("#person-sheet-body");
+    const dialogTitle = $("#person-sheet-title");
+    const dialogMeta = $("#person-sheet-meta");
+    let people = [];
+    let matches = [];
+    let shown = 100;
+    const shardCache = new Map();
+
+    const params = new URLSearchParams(location.search);
+    search.value = params.get("q") || "";
+
+    const render = () => {
+      count.textContent = `${fmtInt(matches.length)} people`;
+      empty.hidden = matches.length !== 0;
+      list.innerHTML = matches
+        .slice(0, shown)
+        .map((person) => {
+          const role = person.role ? escapeHTML(person.role) : "Credited";
+          return `<button class="person-row" type="button" data-person="${escapeHTML(person.id)}">
+            <span><strong>${escapeHTML(person.name)}</strong><span>${role}</span></span>
+            <span class="count">${fmtInt(person.shows)} show${person.shows === 1 ? "" : "s"}<br>${fmtInt(person.credits)} credits</span>
+          </button>`;
+        })
+        .join("");
+      more.hidden = shown >= matches.length;
+      more.textContent = `Show ${Math.min(100, matches.length - shown)} more`;
+    };
+
+    const apply = () => {
+      const q = fold(search.value);
+      const terms = q ? q.split(/\s+/).filter(Boolean) : [];
+      matches = people.filter((person) => {
+        if (!terms.length) return true;
+        return terms.every((term) => person.k.includes(term));
+      });
+      matches.sort((a, b) => b.credits - a.credits || a.name.localeCompare(b.name));
+      shown = 100;
+      render();
+      setParam("q", search.value.trim());
+    };
+
+    const creditGroup = (credits) => {
+      const groups = new Map();
+      credits.forEach((credit) => {
+        const key = credit.slug;
+        if (!groups.has(key)) groups.set(key, { ...credit, roles: [] });
+        groups.get(key).roles.push(credit);
+      });
+      return [...groups.values()].sort((a, b) => (b.year || 0) - (a.year || 0) || a.title.localeCompare(b.title));
+    };
+
+    const openPerson = async (id, push = true) => {
+      const person = people.find((p) => p.id === id);
+      if (!person) return;
+      dialogTitle.textContent = person.name;
+      dialogMeta.textContent = `${fmtInt(person.shows)} productions · ${fmtInt(person.credits)} credit${person.credits === 1 ? "" : "s"}`;
+      dialogBody.innerHTML = '<p class="gap-note">Loading credits…</p>';
+      if (!dialog.open) dialog.showModal();
+      if (push) setParam("person", id);
+      try {
+        let shard = shardCache.get(person.shard);
+        if (!shard) {
+          const response = await fetch(`${ROOT}data/people/${person.shard}.json`);
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          shard = await response.json();
+          shardCache.set(person.shard, shard);
+        }
+        const record = shard[person.id];
+        if (!record) throw new Error("Missing person record");
+        const groups = creditGroup(record.credits);
+        dialogBody.innerHTML = groups
+          .map((group) => {
+            const rows = group.roles
+              .map((credit) => {
+                const label = credit.character || credit.role || credit.bucket;
+                const detail = credit.role && credit.character && credit.role !== credit.character ? credit.role : "";
+                return `<li><b>${escapeHTML(label)}</b>${detail ? ` <span>${escapeHTML(detail)}</span>` : ""}<span> · ${escapeHTML(credit.bucket)}</span></li>`;
+              })
+              .join("");
+            return `<section class="person-credit-group">
+              <h3><a href="${ROOT}shows/${encodeURIComponent(group.slug)}.html">${escapeHTML(group.title)}</a> <span class="year">${group.year ?? ""}</span></h3>
+              <ul>${rows}</ul>
+            </section>`;
+          })
+          .join("");
+        if (!groups.length) dialogBody.innerHTML = '<p class="gap-note">No production credits are recorded.</p>';
+      } catch {
+        dialogBody.innerHTML = '<p class="gap-note">This person’s credit record could not be loaded.</p>';
+      }
+    };
+
+    fetch(`${ROOT}data/people.json`)
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
+      .then((data) => {
+        people = data;
+        apply();
+        const target = new URLSearchParams(location.search).get("person");
+        if (target) openPerson(target, false);
+      })
+      .catch(() => {
+        list.innerHTML = "";
+        empty.hidden = false;
+        empty.textContent = "The people index could not be loaded.";
+      });
+
+    search.addEventListener("input", debounce(apply));
+    more.addEventListener("click", () => {
+      shown += 100;
+      render();
+    });
+    list.addEventListener("click", (event) => {
+      const row = event.target.closest("[data-person]");
+      if (row) openPerson(row.dataset.person);
+    });
+    $(".sheet-close", dialog).addEventListener("click", () => dialog.close());
+    dialog.addEventListener("close", () => setParam("person", ""));
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
+
+  initShows();
+  initPeople();
+})();

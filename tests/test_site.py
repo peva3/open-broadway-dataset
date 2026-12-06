@@ -1,0 +1,48 @@
+"""Tests for the static website generator."""
+
+from __future__ import annotations
+
+import importlib.util
+import json
+from pathlib import Path
+
+SPEC = importlib.util.spec_from_file_location(
+    "build_site",
+    Path(__file__).resolve().parents[1] / "scripts" / "build_site.py",
+)
+assert SPEC and SPEC.loader
+build_site = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(build_site)
+
+
+def test_fold_is_accent_and_punctuation_insensitive() -> None:
+    assert build_site.fold("Café  Society!") == "cafe society"
+    assert build_site.fold("The Pajama Game") == "the pajama game"
+
+
+def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
+    out = tmp_path / "site"
+    stats = build_site.build_site(out, limit=12, shards=4)
+
+    assert stats["shows"] == 12
+    assert stats["people"] > 0
+    assert stats["credits"] > 0
+    assert stats["buckets"]["cast"]["total"] == 12
+    assert (out / "index.html").exists()
+    assert (out / "people.html").exists()
+    assert (out / "coverage.html").exists()
+    assert (out / ".nojekyll").exists()
+    assert (out / "sitemap.xml").exists()
+
+    summaries = json.loads((out / "data" / "shows.json").read_text())
+    people = json.loads((out / "data" / "people.json").read_text())
+    assert len(summaries) == 12
+    assert len({summary["slug"] for summary in summaries}) == 12
+    assert len(people) == stats["people"]
+    assert all(summary["slug"] for summary in summaries)
+    assert all((out / "shows" / f"{summary['slug']}.html").exists() for summary in summaries)
+
+    for person in people[:5]:
+        shard = json.loads((out / "data" / "people" / f"{person['shard']}.json").read_text())
+        assert person["id"] in shard
+        assert shard[person["id"]]["credits"]

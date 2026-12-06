@@ -10,6 +10,11 @@ plain Python, imported into a database, or rendered into a website. A companion
 read API and frontend are maintained separately and consume this corpus; nothing
 here depends on them.
 
+**Browse the dataset:** <https://peva3.github.io/open-broadway-dataset/> —
+search 7,360 productions and 102,081 people, inspect full credits, and see
+coverage by decade. The site is generated from the Markdown and published
+manually to the `gh-pages` branch; there is no build service.
+
 ## What is here
 
 - `data/shows/<opening-year>/<slug>.md` — 7,360 production records.
@@ -19,6 +24,9 @@ here depends on them.
 - `src/broadway_charts/` — the Python pipeline that fetches sources, resolves
   identities and renders the corpus.
 - `scripts/` — reproducible source-fetch and cache-build entry points.
+- `scripts/build_site.py` and `scripts/site_assets/` — the static site generator
+  and its dependency-free CSS/JS.
+- `scripts/publish_site.sh` — manual build and publish to the `gh-pages` branch.
 - `docs/SOURCES.md` — every source, its licence, limits, measured yield and
   rejected alternatives.
 - `research/` — provisional source leads that are not yet part of the corpus.
@@ -73,6 +81,24 @@ PYTHONPATH=src python3 -m broadway_charts generate --min-year 1927
 A single record can be rendered with `--id`, but a full run is the reproducible
 operation. The renderer is conservative: it fills a missing bucket only when the
 source identifies the production by title, date and (where available) theatre.
+
+## Website
+
+The public site is a static build of the corpus. It has no server, database or
+JavaScript framework, and it never becomes the source of truth.
+
+```bash
+python3 scripts/build_site.py --out site     # ~4 minutes for the full corpus
+python3 -m http.server 8000 --directory site # preview at localhost:8000
+scripts/publish_site.sh                      # rebuild and force-push gh-pages
+```
+
+`build_site.py` writes one page per production, a show index, a people index and
+person shards, a coverage dashboard, awards and box-office summaries, a sitemap
+and `.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
+manual; the repository does not use GitHub Actions. The generator, assets and
+tests are versioned on `main`, while the rendered output lives only on
+`gh-pages`.
 
 ## File format
 

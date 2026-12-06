@@ -31,6 +31,8 @@ dist/
 .vscode/
 
 # Local scratch and generated artifacts
+site/
+_site/
 tests/scripts/
 logs/
 tmp/
