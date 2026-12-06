@@ -62,6 +62,9 @@ licence position changes.
 
 - Open Graph and Twitter cards point to `/assets/social-card.png`.
 - `CITATION.cff` provides a dataset citation for reference managers.
+- The repository's GitHub social preview must be uploaded manually under
+  **Settings → Social preview** using `scripts/site_assets/social-card.png`.
+  GitHub exposes no API for that setting.
 - README uses the full dataset name and links the live site, LLM files and JSON
   indexes near the top.
 

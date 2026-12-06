@@ -1553,6 +1553,9 @@ def about_page(stats: dict[str, Any]) -> str:
       <h2>Correcting the record</h2>
       <p>Send one fact, the production it belongs to and a source someone else can check. The <a href="submit.html">submission page</a> turns that into a pre-written GitHub issue; no Git or YAML knowledge is required. You can also edit the Markdown file directly and open a pull request. The project prefers a documented gap to an unsourced guess.</p>
 
+      <h2>Machine-readable access</h2>
+      <p>The site publishes an <a href="llms.txt">LLM index</a> and <a href="llms-full.txt">extended context</a> for AI assistants, plus <a href="data/dataset.jsonld">schema.org Dataset metadata</a>, a <a href="data/shows.json">production index</a>, a <a href="data/people.json">people index</a> and a full <a href="sitemap.xml">sitemap</a>. The canonical records remain the Markdown files in the repository.</p>
+
       <h2 id="cite">Cite this dataset</h2>
       <p>Cite the <b>Open Broadway Dataset</b>, with the page or record URL and the date you accessed it. The repository includes a <a href="{REPO_URL}/blob/main/CITATION.cff">CITATION.cff</a> for reference managers.</p>
       <pre class="citation"><code>@dataset{{open_broadway_dataset,
@@ -1922,6 +1925,7 @@ def write_llms(out: Path, stats: dict[str, Any]) -> None:
 
 > Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains {fmt_int(stats['shows'])} productions opening 1927–2026, {fmt_int(stats['people'])} people, {fmt_int(stats['credits'])} credit rows, {fmt_int(stats['awards'])} award records and {fmt_int(stats['weeks'])} weekly box-office rows, with explicit source provenance.
 
+Last updated: {BUILD_DATE}
 Canonical site: {SITE_URL}/
 Canonical repository: {REPO_URL}
 Full machine-readable context: {SITE_URL}/llms-full.txt
@@ -1935,6 +1939,8 @@ Schema.org dataset description: {SITE_URL}/data/dataset.jsonld
 - [Coverage]({SITE_URL}/coverage.html): what the record holds and what it does not, by decade and year.
 - [About and citation]({SITE_URL}/about.html): scope, data model, sources, licence and how to cite.
 - [Submit evidence]({SITE_URL}/submit.html): a guided form for corrections and new sources.
+- [Schema]({REPO_URL}/blob/main/schema/show.schema.json): the version 4 production record contract.
+- [Source inventory]({REPO_URL}/blob/main/docs/SOURCES.md): every source, its terms and measured yield.
 
 ## Data files
 

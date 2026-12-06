@@ -8,6 +8,7 @@
 > Broadway Data/IBDB-derived seed; the original Open Broadway Data site is a
 > separate, archived project.
 
+Last updated: 2026-12-06
 Canonical site: https://peva3.github.io/open-broadway-dataset/
 Canonical repository: https://github.com/peva3/open-broadway-dataset
 Extended machine-readable context:
@@ -24,6 +25,8 @@ https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld
 - About, sources and citation:
   https://peva3.github.io/open-broadway-dataset/about.html
 - Submit evidence: https://peva3.github.io/open-broadway-dataset/submit.html
+- Schema: https://github.com/peva3/open-broadway-dataset/blob/main/schema/show.schema.json
+- Sources: https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md
 
 ## Data
 
