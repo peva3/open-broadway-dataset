@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Broadway production since 1927 · Open Broadway Dataset</title>
+<meta name="description" content="Search 7,360 Broadway productions since 1927: casts, creative teams, awards, box office and sources.">
+<link rel="canonical" href="https://peva3.github.io/open-broadway-dataset/index.html">
+<meta property="og:title" content="Every Broadway production since 1927 · Open Broadway Dataset">
+<meta property="og:description" content="Search 7,360 Broadway productions since 1927: casts, creative teams, awards, box office and sources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://peva3.github.io/open-broadway-dataset/index.html">
+<meta property="og:site_name" content="Open Broadway Dataset">
+<meta name="theme-color" content="#f6f1e6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-page="index" data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html" aria-current="page">Shows</a><a href="people.html">People</a><a href="coverage.html">Coverage</a><a href="about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">An open record of the American stage</p>
+      <h1 class="display">Every Broadway production since <em>1927.</em></h1>
+      <p class="lede">One structured file for every production since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, run dates and theatres, awards, weekly box office, and the sources behind every field.</p>
+    </div>
+    <aside class="hero-aside">
+      <p><span class="stamp">Built 2026-12-06</span></p>
+      <p>7,360 productions. 102,081 people. 459,338 credit rows. Search the corpus, follow a person across their career, or audit the gaps by decade.</p>
+      <p><a href="https://github.com/peva3/open-broadway-dataset">Read the dataset on GitHub →</a></p>
+    </aside>
+  </section>
+
+  <section class="stats-strip" aria-label="Dataset totals">
+    <div class="stat"><b>7,360</b><span>Productions</span></div>
+    <div class="stat"><b>102,081</b><span>People</span></div>
+    <div class="stat"><b>459,338</b><span>Credit rows</span></div>
+    <div class="stat"><b>63,721</b><span>Box-office weeks</span></div>
+  </section>
+
+  <section aria-labelledby="search-title">
+    <div class="panel search-panel">
+      <div class="search-line">
+        <label class="search-box" for="show-search">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
+          <span class="sr-only">Search productions</span>
+          <input id="show-search" type="search" placeholder="Title, theatre, or cast…" autocomplete="off" spellcheck="false">
+        </label>
+        <button class="btn ghost" id="random-show" type="button" title="Open a random production">Random ↗</button>
+      </div>
+      <div class="filters">
+        <span class="filter-label">Filter</span>
+        <label class="chip"><input type="checkbox" id="has-awards"> Has awards</label>
+        <label class="chip"><input type="checkbox" id="has-grosses"> Has box office</label>
+        <select class="chip" id="decade-filter" aria-label="Filter by decade">
+          <option value="">All decades</option>
+          <option value="2020">2020s</option><option value="2010">2010s</option><option value="2000">2000s</option>
+          <option value="1990">1990s</option><option value="1980">1980s</option><option value="1970">1970s</option>
+          <option value="1960">1960s</option><option value="1950">1950s</option><option value="1940">1940s</option>
+          <option value="1930">1930s</option><option value="1920">1920s</option><option value="undated">Undated</option>
+        </select>
+        <select class="chip" id="type-filter" aria-label="Filter by production type"><option value="">All types</option></select>
+        <select class="chip" id="status-filter" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option value="closed">Closed</option>
+          <option value="open-ended">Open-ended</option>
+          <option value="never-opened">Never opened</option>
+        </select>
+        <select class="chip" id="sort-filter" aria-label="Sort productions">
+          <option value="relevance">Best match</option>
+          <option value="year-desc">Newest first</option>
+          <option value="year-asc">Oldest first</option>
+          <option value="title">Title A–Z</option>
+          <option value="performances">Longest run</option>
+          <option value="awards">Most awards</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="results-head">
+      <h2 id="search-title">The productions</h2>
+      <span class="result-count" id="result-count">Loading…</span>
+    </div>
+    <div class="show-list" id="show-list" aria-live="polite"></div>
+    <div class="empty" id="show-empty" hidden>No productions match those filters.</div>
+    <div class="more-wrap"><button class="btn ghost" id="show-more" type="button" hidden>Show more</button></div>
+  </section>
+</div>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/peva3/open-broadway-dataset">GitHub</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="about.html">About &amp; sources</a>
+      <a href="https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md">Documentation</a>
+      <a href="https://github.com/peva3/open-broadway-web">API &amp; frontend</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

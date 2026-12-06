@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>People · Open Broadway Dataset</title>
+<meta name="description" content="Search more than 100,000 performers, writers, directors, designers, producers and crew in the Open Broadway Dataset.">
+<link rel="canonical" href="https://peva3.github.io/open-broadway-dataset/people.html">
+<meta property="og:title" content="People · Open Broadway Dataset">
+<meta property="og:description" content="Search more than 100,000 performers, writers, directors, designers, producers and crew in the Open Broadway Dataset.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://peva3.github.io/open-broadway-dataset/people.html">
+<meta property="og:site_name" content="Open Broadway Dataset">
+<meta name="theme-color" content="#f6f1e6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-page="people" data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Shows</a><a href="people.html" aria-current="page">People</a><a href="coverage.html">Coverage</a><a href="about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <section class="coverage-hero">
+    <p class="eyebrow">People of the Broadway stage</p>
+    <h1>Find a name.<br>Follow the work.</h1>
+    <p>102,081 people appear in 459,338 credit rows across the dataset. Search performers, playwrights, directors, designers, producers, musicians and crews; open a name to see every recorded production.</p>
+  </section>
+  <div class="panel search-panel">
+    <div class="search-line">
+      <label class="search-box" for="people-search">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
+        <span class="sr-only">Search people</span>
+        <input id="people-search" type="search" placeholder="Search 102,081 people…" autocomplete="off" spellcheck="false">
+      </label>
+    </div>
+  </div>
+  <div class="results-head">
+    <h2>People</h2>
+    <span class="result-count" id="people-count">Loading…</span>
+  </div>
+  <div class="people-layout">
+    <div class="people-list" id="people-list" aria-live="polite"></div>
+    <div class="empty" id="people-empty" hidden>No people match that search.</div>
+  </div>
+  <div class="more-wrap"><button class="btn ghost" id="people-more" type="button" hidden>Show more</button></div>
+</div>
+
+<dialog class="person-sheet" id="person-sheet" aria-labelledby="person-sheet-title">
+  <div class="sheet-head">
+    <div><h2 id="person-sheet-title">Person</h2><p id="person-sheet-meta"></p></div>
+    <button class="sheet-close" type="button" aria-label="Close person details">×</button>
+  </div>
+  <div class="sheet-body" id="person-sheet-body"></div>
+</dialog>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/peva3/open-broadway-dataset">GitHub</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="about.html">About &amp; sources</a>
+      <a href="https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md">Documentation</a>
+      <a href="https://github.com/peva3/open-broadway-web">API &amp; frontend</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

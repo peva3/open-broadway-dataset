@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Open Broadway Dataset</title>
+<meta name="description" content="About the Open Broadway Dataset: scope, file format, source provenance, licence and corrections.">
+<link rel="canonical" href="https://peva3.github.io/open-broadway-dataset/about.html">
+<meta property="og:title" content="About · Open Broadway Dataset">
+<meta property="og:description" content="About the Open Broadway Dataset: scope, file format, source provenance, licence and corrections.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://peva3.github.io/open-broadway-dataset/about.html">
+<meta property="og:site_name" content="Open Broadway Dataset">
+<meta name="theme-color" content="#f6f1e6">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+
+</head>
+<body data-page="about" data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
+    <nav class="nav" aria-label="Primary"><a href="index.html">Shows</a><a href="people.html">People</a><a href="coverage.html">Coverage</a><a href="about.html" aria-current="page">About</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <section class="coverage-hero">
+    <p class="eyebrow">About the dataset</p>
+    <h1>A public record<br>of the Broadway stage.</h1>
+    <p>Open Broadway Dataset is a flat-file, versioned corpus of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. It is built to be read, queried, corrected and reused.</p>
+  </section>
+  <div class="about-grid">
+    <div>
+      <h2>What is in a record</h2>
+      <p>Each production is one Markdown file under <code>data/shows/&lt;year&gt;/&lt;slug&gt;.md</code>. YAML front matter holds the structured record; the body repeats it for human readers. A record can include run dates, venues, cast, understudies, replacements, creative credits, producers, crew, orchestra, awards, weekly box office, plot or synopsis text, known gaps and explicit source provenance.</p>
+      <p>The Markdown corpus is canonical. The website is a generated view of it; the companion API and Next.js frontend are maintained in a separate repository. Nothing in the dataset depends on either.</p>
+
+      <h2>How to read a gap</h2>
+      <p>An empty credit bucket means no source in the project has supplied that information for that production. It does not mean the production had no understudies or no orchestra. The same rule applies to box-office weeks: a null gross is not a missing week, and a missing week is not a zero.</p>
+
+      <h2>Coverage in numbers</h2>
+      <ul>
+        <li>7,360 productions, opening 1927–2026</li>
+        <li>459,338 credit rows across 102,081 people</li>
+        <li>15,843 award records</li>
+        <li>63,721 weekly box-office rows</li>
+      </ul>
+
+      <h2>Sources and licence</h2>
+      <p>The corpus compiles facts from Open Broadway Data (IBDB-derived), Wikipedia, Playbill, the Tony Awards, Variety, archived IBDB pages, Best Plays yearbooks, Drama Nerds, BroadwayWorld and others. Each source has different terms. Every production file lists the sources that contributed fields. Read <a href="https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md">docs/SOURCES.md</a> before redistributing.</p>
+      <p>Code is MIT. The data has no single blanket licence; Wikipedia-derived text is CC BY-SA and is attributed on the production pages where it appears. Facts are stored with a source; review prose is not reproduced.</p>
+
+      <h2>Correcting the record</h2>
+      <p>The best correction is a pull request against one Markdown file with a source and an opening date. See <a href="https://github.com/peva3/open-broadway-dataset/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>. The project prefers a documented gap to an unsourced guess.</p>
+    </div>
+    <aside>
+      <div class="about-note">
+        <p><b>Canonical repository</b><br><a href="https://github.com/peva3/open-broadway-dataset">github.com/peva3/open-broadway-dataset</a></p>
+        <p><b>Companion API</b><br><a href="https://github.com/peva3/open-broadway-web">github.com/peva3/open-broadway-web</a></p>
+        <p><b>Build</b><br>2026-12-06<br>7,360 production pages</p>
+        <p><b>Site</b><br>Static HTML, CSS and vanilla JavaScript. No tracking, no third-party scripts, no build service.</p>
+      </div>
+    </aside>
+  </div>
+</div>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/peva3/open-broadway-dataset">GitHub</a>
+      <a href="coverage.html">Coverage</a>
+      <a href="about.html">About &amp; sources</a>
+      <a href="https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md">Documentation</a>
+      <a href="https://github.com/peva3/open-broadway-web">API &amp; frontend</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
