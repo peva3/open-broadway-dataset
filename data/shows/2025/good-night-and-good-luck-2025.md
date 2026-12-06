@@ -826,6 +826,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Good Night, and Good Luck"
+    url: "https://goodnightgoodluckbroadway.com/"
+    archived_url: "https://web.archive.org/web/20250117203029/https://goodnightgoodluckbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -837,6 +844,8 @@ sources:
 # Good Night, and Good Luck
 
 *Original play · opened 03 April 2025 at the Winter Garden Theatre, New York*
+
+**Official website:** [goodnightgoodluckbroadway.com](https://goodnightgoodluckbroadway.com/) · [archived](https://web.archive.org/web/20250117203029/https://goodnightgoodluckbroadway.com/)
 
 ## Run
 
@@ -1053,6 +1062,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://goodnightgoodluckbroadway.com/) ([archived](https://web.archive.org/web/20250117203029/https://goodnightgoodluckbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

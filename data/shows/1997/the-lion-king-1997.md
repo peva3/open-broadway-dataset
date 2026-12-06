@@ -13009,6 +13009,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Lion King"
+    url: "https://lionking.com/"
+    archived_url: "https://web.archive.org/web/19970329000754/http://www.lionking.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -13020,6 +13027,8 @@ sources:
 # The Lion King
 
 *Original musical · opened 13 November 1997 at the Minskoff Theatre, New York*
+
+**Official website:** [lionking.com](https://lionking.com/) · [archived](https://web.archive.org/web/19970329000754/http://www.lionking.com:80/)
 
 ## Summary
 
@@ -14090,6 +14099,7 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 - `wikipedia` — [The Lion King (musical)](https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lion-king-4761): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lionking.com/) ([archived](https://web.archive.org/web/19970329000754/http://www.lionking.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

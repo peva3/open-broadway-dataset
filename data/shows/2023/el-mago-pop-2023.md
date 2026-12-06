@@ -195,6 +195,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "El Mago Pop"
+    url: "https://elmagopop.com/en/home.html"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -203,6 +209,8 @@ sources:
 # El Mago Pop
 
 *Original production · opened 20 August 2023 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [elmagopop.com](https://elmagopop.com/en/home.html)
 
 ## Run
 
@@ -346,4 +354,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/el-mago-pop-broadway-ethel-barrymore-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://elmagopop.com/en/home.html).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

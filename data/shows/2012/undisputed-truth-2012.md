@@ -198,11 +198,20 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Undisputed Truth"
+    url: "https://tysononbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120620174006/http://www.tysononbroadway.com:80/"
+    retrieved: "2026-12-06"
 ---
 
 # Undisputed Truth
 
 *Original play · opened 31 July 2012 at the Longacre Theatre, New York*
+
+**Official website:** [tysononbroadway.com](https://tysononbroadway.com/) · [archived](https://web.archive.org/web/20120620174006/http://www.tysononbroadway.com:80/)
 
 ## Run
 
@@ -329,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://tysononbroadway.com/) ([archived](https://web.archive.org/web/20120620174006/http://www.tysononbroadway.com:80/)).

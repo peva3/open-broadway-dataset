@@ -1066,6 +1066,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Coast of Utopia: Part 1 - Voyage"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1074,6 +1080,8 @@ sources:
 # The Coast of Utopia: Part 1 - Voyage
 
 *Original play · opened 27 November 2006 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Run
 
@@ -1352,4 +1360,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-coast-of-utopia-part-1-voyage-442570): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `ibdb-grosses` — weekly Broadway box-office reports.

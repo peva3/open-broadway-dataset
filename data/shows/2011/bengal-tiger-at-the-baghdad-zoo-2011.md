@@ -816,6 +816,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bengal Tiger at the Baghdad Zoo"
+    url: "https://bengaltigeronbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -827,6 +833,8 @@ sources:
 # Bengal Tiger at the Baghdad Zoo
 
 *Original play · opened 31 March 2011 at the Richard Rodgers Theatre, New York*
+
+**Official website:** [bengaltigeronbroadway.com](https://bengaltigeronbroadway.com/)
 
 ## Summary
 
@@ -1054,6 +1062,7 @@ The rest of the play goes on with the ghosts of the dead characters haunting and
 - `wikipedia` — [Bengal Tiger at the Baghdad Zoo](https://en.wikipedia.org/wiki/Bengal_Tiger_at_the_Baghdad_Zoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bengal-tiger-at-the-baghdad-zoo-489285): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bengaltigeronbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

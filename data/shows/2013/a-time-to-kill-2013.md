@@ -649,6 +649,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Time To Kill"
+    url: "https://atimetokillonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -657,6 +663,8 @@ sources:
 # A Time To Kill
 
 *Original play · opened 20 October 2013 at the John Golden Theatre, New York*
+
+**Official website:** [atimetokillonbroadway.com](https://atimetokillonbroadway.com/)
 
 ## Run
 
@@ -869,4 +877,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-time-to-kill-john-golden-theatre-vault-0000014029): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-time-to-kill-494965): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://atimetokillonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

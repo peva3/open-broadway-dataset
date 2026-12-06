@@ -298,6 +298,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Walking with Ghosts"
+    url: "https://gabrielbyrneonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -306,6 +312,8 @@ sources:
 # Walking with Ghosts
 
 *Original production · opened 27 October 2022 at the Music Box Theatre, New York*
+
+**Official website:** [gabrielbyrneonbroadway.com](https://gabrielbyrneonbroadway.com/)
 
 ## Run
 
@@ -460,4 +468,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/walking-with-ghosts-broadway-music-box-theatre-2022): production synopsis.
+- `official-site` — [Official website](https://gabrielbyrneonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

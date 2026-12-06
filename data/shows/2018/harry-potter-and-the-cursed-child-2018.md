@@ -4300,6 +4300,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Harry Potter and the Cursed Child"
+    url: "https://harrypottertheplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -4311,6 +4317,8 @@ sources:
 # Harry Potter and the Cursed Child
 
 *Original play · opened 22 April 2018 at the Lyric Theatre, New York*
+
+**Official website:** [harrypottertheplay.com](https://harrypottertheplay.com/)
 
 ## Summary
 
@@ -4812,6 +4820,7 @@ Flags: `no-understudies`
 - `wikipedia` — [Harry Potter and the Cursed Child](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harry-potter-and-the-cursed-child-514844): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://harrypottertheplay.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

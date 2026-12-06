@@ -1150,6 +1150,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Play That Goes Wrong"
+    url: "https://broadwaygoeswrong.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1161,6 +1167,8 @@ sources:
 # The Play That Goes Wrong
 
 *Original play · opened 02 April 2017 at the Lyceum Theatre, New York*
+
+**Official website:** [broadwaygoeswrong.com](https://broadwaygoeswrong.com/)
 
 ## Summary
 
@@ -1380,6 +1388,7 @@ During the performance, a plethora of disasters befalls the actors, including do
 - `wikipedia` — [The Play That Goes Wrong](https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-play-that-goes-wrong-511410): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://broadwaygoeswrong.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

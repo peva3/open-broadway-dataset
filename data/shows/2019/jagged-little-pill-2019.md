@@ -1582,6 +1582,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jagged Little Pill"
+    url: "https://jaggedlittlepill.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1593,6 +1599,8 @@ sources:
 # Jagged Little Pill
 
 *Original musical · opened 05 December 2019 at the Broadhurst Theatre, New York*
+
+**Official website:** [jaggedlittlepill.com](https://jaggedlittlepill.com/)
 
 ## Summary
 
@@ -1914,6 +1922,7 @@ Setting: Connecticut
 - `wikipedia` — [Jagged Little Pill (musical)](https://en.wikipedia.org/wiki/Jagged_Little_Pill_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jagged-little-pill-522465): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://jaggedlittlepill.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

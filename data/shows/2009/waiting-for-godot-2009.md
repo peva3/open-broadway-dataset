@@ -704,6 +704,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Waiting for Godot"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -715,6 +721,8 @@ sources:
 # Waiting for Godot
 
 *Revival play · opened 30 April 2009 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -939,6 +947,7 @@ Soon after, the boy reappears to again report that Godot will not be coming toni
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/waiting-for-godot-481504): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

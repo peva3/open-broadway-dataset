@@ -782,6 +782,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Three Tall Women"
+    url: "https://threetallwomenbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -790,6 +796,8 @@ sources:
 # Three Tall Women
 
 *Original play · opened 29 March 2018 at the John Golden Theatre, New York*
+
+**Official website:** [threetallwomenbroadway.com](https://threetallwomenbroadway.com/)
 
 ## Summary
 
@@ -993,5 +1001,6 @@ The play ends with A, B, and C debating about the happiest moment in their life.
 - `wikipedia` — [Three Tall Women](https://en.wikipedia.org/wiki/Three_Tall_Women) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-tall-women-515801): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://threetallwomenbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

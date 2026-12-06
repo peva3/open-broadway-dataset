@@ -1145,6 +1145,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Scottsboro Boys"
+    url: "https://scottsboromusical.com/"
+    archived_url: "https://web.archive.org/web/20100527224805/http://www.scottsboromusical.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1156,6 +1163,8 @@ sources:
 # The Scottsboro Boys
 
 *Original musical · opened 31 October 2010 at the Lyceum Theatre, New York*
+
+**Official website:** [scottsboromusical.com](https://scottsboromusical.com/) · [archived](https://web.archive.org/web/20100527224805/http://www.scottsboromusical.com:80/)
 
 ## Summary
 
@@ -1463,6 +1472,7 @@ The scene fades back to the bus stop, just as the bus arrives. The lady, who is,
 - `wikipedia` — [The Scottsboro Boys (musical)](https://en.wikipedia.org/wiki/The_Scottsboro_Boys_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-scottsboro-boys-488110): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://scottsboromusical.com/) ([archived](https://web.archive.org/web/20100527224805/http://www.scottsboromusical.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

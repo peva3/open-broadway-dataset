@@ -826,6 +826,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bad Cinderella"
+    url: "https://badcinderellabroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -834,6 +840,8 @@ sources:
 # Bad Cinderella
 
 *Original production · opened 23 March 2023 at the Imperial Theatre, New York*
+
+**Official website:** [badcinderellabroadway.com](https://badcinderellabroadway.com/)
 
 ## Run
 
@@ -1081,4 +1089,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/bad-cinderella-broadway-imperial-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://badcinderellabroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

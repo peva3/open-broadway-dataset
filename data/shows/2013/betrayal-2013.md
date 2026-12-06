@@ -616,6 +616,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Betrayal"
+    url: "https://betrayalbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -624,6 +630,8 @@ sources:
 # Betrayal
 
 *Revival play · opened 27 October 2013 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [betrayalbroadway.com](https://betrayalbroadway.com/)
 
 ## Summary
 
@@ -854,4 +862,5 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/betrayal-ethel-barrymore-theatre-vault-0000014006): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/betrayal-494564): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://betrayalbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

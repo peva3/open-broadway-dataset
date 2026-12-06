@@ -904,6 +904,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Diana"
+    url: "https://thedianamusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -912,6 +918,8 @@ sources:
 # Diana
 
 *Revival musical · opened 17 November 2021 at the Longacre Theatre, New York*
+
+**Official website:** [thedianamusical.com](https://thedianamusical.com/)
 
 ## Summary
 
@@ -1172,5 +1180,6 @@ Barbara Cartland, novelist and Diana's step-grandmother, introduces the audience
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diana (musical)](https://en.wikipedia.org/wiki/Diana_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dianalongacre-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://thedianamusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

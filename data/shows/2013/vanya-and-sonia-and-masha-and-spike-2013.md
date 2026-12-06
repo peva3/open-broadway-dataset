@@ -852,6 +852,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Vanya and Sonia and Masha and Spike"
+    url: "https://vanyasoniamashaspike.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -863,6 +869,8 @@ sources:
 # Vanya and Sonia and Masha and Spike
 
 *Original play · opened 14 March 2013 at the John Golden Theatre, New York*
+
+**Official website:** [vanyasoniamashaspike.com](https://vanyasoniamashaspike.com/)
 
 ## Summary
 
@@ -1079,6 +1087,7 @@ Masha realizes that the person Spike is texting is her personal assistant, with 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vanya and Sonia and Masha and Spike](https://en.wikipedia.org/wiki/Vanya_and_Sonia_and_Masha_and_Spike) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/vanya-and-sonia-and-masha-and-spike-494053): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://vanyasoniamashaspike.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

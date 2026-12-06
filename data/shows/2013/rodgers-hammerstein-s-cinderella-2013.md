@@ -2448,6 +2448,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Rodgers + Hammerstein's Cinderella"
+    url: "https://cinderellaonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -2459,6 +2465,8 @@ sources:
 # Rodgers + Hammerstein's Cinderella
 
 *Original musical · opened 03 March 2013 at the Broadway Theatre, New York*
+
+**Official website:** [cinderellaonbroadway.com](https://cinderellaonbroadway.com/)
 
 ## Run
 
@@ -2888,6 +2896,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rodgers-hammersteins-cinderella-493254): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://cinderellaonbroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

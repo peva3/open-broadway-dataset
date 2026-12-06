@@ -521,6 +521,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Straight White Men"
+    url: "https://2st.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -529,6 +535,8 @@ sources:
 # Straight White Men
 
 *Original play · opened 23 July 2018 at the Helen Hayes Theater, New York*
+
+**Official website:** [2st.com](https://2st.com/)
 
 ## Summary
 
@@ -724,5 +732,6 @@ During the Christmas holidays, three brothers return to their family home in the
 - `wikipedia` — [Straight White Men](https://en.wikipedia.org/wiki/Straight_White_Men) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/straight-white-men-helen-hayes-theater-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/straight-white-men-517091): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://2st.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

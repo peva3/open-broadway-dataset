@@ -1261,6 +1261,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Beautiful Noise, The Neil Diamond Musical"
+    url: "https://abeautifulnoisethemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1269,6 +1275,8 @@ sources:
 # A Beautiful Noise, The Neil Diamond Musical
 
 *Original production · opened 04 December 2022 at the Broadhurst Theatre, New York*
+
+**Official website:** [abeautifulnoisethemusical.com](https://abeautifulnoisethemusical.com/)
 
 ## Run
 
@@ -1522,5 +1530,6 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022): production synopsis.
+- `official-site` — [Official website](https://abeautifulnoisethemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

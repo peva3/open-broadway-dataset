@@ -450,6 +450,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The River"
+    url: "https://theriveronbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -458,6 +464,8 @@ sources:
 # The River
 
 *Original play · opened 16 November 2014 at the Circle in the Square Theatre, New York*
+
+**Official website:** [theriveronbroadway.com](https://theriveronbroadway.com/)
 
 ## Run
 
@@ -637,5 +645,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-river-497103): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theriveronbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

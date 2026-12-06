@@ -749,6 +749,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dog Day Afternoon"
+    url: "https://dogdayafternoonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -760,6 +766,8 @@ sources:
 # Dog Day Afternoon
 
 *Original play · opened 30 March 2026 at the August Wilson Theatre, New York*
+
+**Official website:** [dogdayafternoonbroadway.com](https://dogdayafternoonbroadway.com/)
 
 ## Run
 
@@ -961,6 +969,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/dog-day-afternoon-broadway-august-wilson-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://dogdayafternoonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -226,6 +226,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Shatner's World: We Just Live In It"
+    url: "https://shatnersworld.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -234,6 +240,8 @@ sources:
 # Shatner's World: We Just Live In It
 
 *Original play · opened 16 February 2012 at the Music Box Theatre, New York*
+
+**Official website:** [shatnersworld.com](https://shatnersworld.com/)
 
 ## Run
 
@@ -376,4 +384,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shatners-world-we-just-live-in-it-491532): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://shatnersworld.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

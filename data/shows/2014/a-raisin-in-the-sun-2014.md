@@ -721,6 +721,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Raisin in the Sun"
+    url: "https://raisinbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -732,6 +738,8 @@ sources:
 # A Raisin in the Sun
 
 *Revival play · opened 03 April 2014 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [raisinbroadway.com](https://raisinbroadway.com/)
 
 ## Summary
 
@@ -943,6 +951,7 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-raisin-in-the-sun-495163): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://raisinbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

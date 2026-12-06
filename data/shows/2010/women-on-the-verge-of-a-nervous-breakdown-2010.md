@@ -1278,6 +1278,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Women On The Verge Of A Nervous Breakdown"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/20100613093344/http://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1289,6 +1296,8 @@ sources:
 # Women On The Verge Of A Nervous Breakdown
 
 *Original musical · opened 04 November 2010 at the Belasco Theatre, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/20100613093344/http://lct.org/)
 
 ## Summary
 
@@ -1647,6 +1656,7 @@ Sometime during the intermission, Candela has changed her mind; she can't go thr
 - `wikipedia` — [Women on the Verge of a Nervous Breakdown (musical)](https://en.wikipedia.org/wiki/Women_on_the_Verge_of_a_Nervous_Breakdown_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/women-on-the-verge-of-a-nervous-breakdown-488085): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/20100613093344/http://lct.org/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

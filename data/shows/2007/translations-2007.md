@@ -595,6 +595,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Translations"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -606,6 +612,8 @@ sources:
 # Translations
 
 *Revival play · opened 25 January 2007 at the Biltmore Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -823,6 +831,7 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 - `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/translations-biltmore-theatre-vault-0000001515): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/translations-446110): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

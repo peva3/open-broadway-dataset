@@ -2770,6 +2770,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dear Evan Hansen"
+    url: "https://dearevanhansen.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2781,6 +2787,8 @@ sources:
 # Dear Evan Hansen
 
 *Original musical · opened 04 December 2016 at the Music Box Theatre, New York*
+
+**Official website:** [dearevanhansen.com](https://dearevanhansen.com/)
 
 ## Summary
 
@@ -3177,6 +3185,7 @@ Evan and Alana pitch a fundraising campaign on The Connor Project's website, to 
 - `wikipedia` — [Dear Evan Hansen](https://en.wikipedia.org/wiki/Dear_Evan_Hansen) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dear-evan-hansen-508238): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://dearevanhansen.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

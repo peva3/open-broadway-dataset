@@ -839,6 +839,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Little Foxes"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -847,6 +853,8 @@ sources:
 # The Little Foxes
 
 *Revival play · opened 19 April 2017 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -1082,5 +1090,6 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-foxes-508257): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

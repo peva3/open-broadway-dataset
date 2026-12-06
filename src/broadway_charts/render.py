@@ -17,6 +17,7 @@ from datetime import date
 
 from .grosses import BoxOffice
 from .obd import GuestAppearance, Person, Show, Theatre
+from .official_sites import OfficialSite
 from .roles import DEPARTMENTS, department
 from .tony import Award
 from .playbill_synopsis import Synopsis
@@ -69,6 +70,7 @@ def render_show(
     vault: str | None = None,
     scan: str | None = None,
     ibdb: str | None = None,
+    official: OfficialSite | None = None,
 ) -> str:
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
@@ -102,12 +104,18 @@ def render_show(
             vault,
             scan,
             ibdb,
+            official,
         )
     )
     lines.append(f"# {show.title}")
     lines.append("")
     lines.append(_subtitle(show, theatre))
     lines.append("")
+    if official:
+        website = f"**Official website:** [{official.label}]({official.url})"
+        if official.archived_url:
+            website += f" · [archived]({official.archived_url})"
+        lines.extend([website, ""])
 
     if wiki and wiki.summary:
         lines.extend(["## Summary", "", _paragraph(wiki.summary), ""])
@@ -127,7 +135,7 @@ def render_show(
     lines.extend(_gaps_section(gaps, flags))
     lines.extend(
         _sources_section(
-            show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan, ibdb
+            show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan, ibdb, official
         )
     )
     return "\n".join(lines).rstrip() + "\n"
@@ -233,6 +241,7 @@ def _front_matter(
     vault: str | None = None,
     scan: str | None = None,
     ibdb: str | None = None,
+    official: OfficialSite | None = None,
 ) -> list[str]:
     data = {
         "schema_version": 4,
@@ -370,7 +379,7 @@ def _front_matter(
         "flags": flags,
         "gaps": gaps,
         "sources": _sources(
-            show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan, ibdb
+            show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan, ibdb, official
         ),
     }
     lines = ["---"]
@@ -482,6 +491,7 @@ def _sources(
     vault: str | None = None,
     scan: str | None = None,
     ibdb: str | None = None,
+    official: OfficialSite | None = None,
 ) -> list[dict]:
     sources: dict[str, list[str]] = {}
     if show.discovered:
@@ -508,13 +518,26 @@ def _sources(
         sources["playbill-scan"] = ["crew"]
     if ibdb:
         sources["ibdb-wayback"] = ["credits"]
+    if official:
+        sources["official-site"] = ["website"]
     if box_office:
         fields = sources.setdefault(box_office.source, [])
         if "box_office" not in fields:
             fields.append("box_office")
     for source in {award.source for award in awards}:
         sources.setdefault(source, ["awards"])
-    return [{"id": key, "fields": value} for key, value in sources.items()]
+    result = []
+    for key, value in sources.items():
+        entry: dict = {"id": key, "fields": value}
+        if key == "official-site" and official:
+            entry["title"] = official.title
+            entry["url"] = official.url
+            if official.archived_url:
+                entry["archived_url"] = official.archived_url
+            if official.retrieved:
+                entry["retrieved"] = official.retrieved
+        result.append(entry)
+    return result
 
 
 def _subtitle(show: Show, theatre: Theatre | None) -> str:
@@ -794,6 +817,7 @@ def _sources_section(
     vault: str | None = None,
     scan: str | None = None,
     ibdb: str | None = None,
+    official: OfficialSite | None = None,
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -834,6 +858,11 @@ def _sources_section(
             f"- `ibdb-wayback` — [IBDB production page, archived]({ibdb}): "
             "opening-night credits, orchestra and understudies."
         )
+    if official:
+        line = f"- `official-site` — [Official website]({official.url})"
+        if official.archived_url:
+            line += f" ([archived]({official.archived_url}))"
+        lines.append(line + ".")
     if variety:
         stamp = variety[0].removeprefix("sim_variety_").split("_")[0]
         lines.append(

@@ -1272,6 +1272,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Big Fish"
+    url: "https://bigfishthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1280,6 +1286,8 @@ sources:
 # Big Fish
 
 *Original musical · opened 06 October 2013 at the Neil Simon Theatre, New York*
+
+**Official website:** [bigfishthemusical.com](https://bigfishthemusical.com/)
 
 ## Summary
 
@@ -1634,5 +1642,6 @@ In the present, Will prepares to confront Edward about the deed he and Josephine
 - `wikipedia` — [Big Fish (musical)](https://en.wikipedia.org/wiki/Big_Fish_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/big-fish-493988): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bigfishthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

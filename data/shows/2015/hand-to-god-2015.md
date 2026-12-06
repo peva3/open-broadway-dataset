@@ -815,6 +815,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hand to God"
+    url: "https://handtogodbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -826,6 +832,8 @@ sources:
 # Hand to God
 
 *Original play · opened 07 April 2015 at the Booth Theatre, New York*
+
+**Official website:** [handtogodbroadway.com](https://handtogodbroadway.com/)
 
 ## Summary
 
@@ -1031,6 +1039,7 @@ The rest of the group gathers in …
 - `wikipedia` — [Hand to God (play)](https://en.wikipedia.org/wiki/Hand_to_God_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hand-to-god-498573): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://handtogodbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -637,6 +637,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "To Be or Not To Be"
+    url: "https://manhattantheatreclub.com/"
+    archived_url: "https://web.archive.org/web/20080518005819/http://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -645,6 +652,8 @@ sources:
 # To Be or Not To Be
 
 *Original play · opened 14 October 2008 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/) · [archived](https://web.archive.org/web/20080518005819/http://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -870,4 +879,5 @@ help catch a spy, with the aid of Stanislaw Sobinskya, a handsome fighter pilot.
 - `wikipedia` — [To Be or Not to Be (play)](https://en.wikipedia.org/wiki/To_Be_or_Not_to_Be_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/to-be-or-not-to-be-samuel-j-friedman-theatre-vault-0000001510): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/to-be-or-not-to-be-478640): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/) ([archived](https://web.archive.org/web/20080518005819/http://manhattantheatreclub.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

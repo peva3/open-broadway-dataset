@@ -739,6 +739,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Who's Afraid of Virginia Woolf?"
+    url: "https://virginiawoolfbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120630175731/http://www.virginiawoolfbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -750,6 +757,8 @@ sources:
 # Who's Afraid of Virginia Woolf?
 
 *Revival play · opened 13 October 2012 at the Booth Theatre, New York*
+
+**Official website:** [virginiawoolfbroadway.com](https://virginiawoolfbroadway.com/) · [archived](https://web.archive.org/web/20120630175731/http://www.virginiawoolfbroadway.com:80/)
 
 ## Summary
 
@@ -949,6 +958,7 @@ In …
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whos-afraid-of-virginia-woolf-493035): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://virginiawoolfbroadway.com/) ([archived](https://web.archive.org/web/20120630175731/http://www.virginiawoolfbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

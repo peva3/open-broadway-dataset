@@ -774,6 +774,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Long Day's Journey Into Night"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -785,6 +791,8 @@ sources:
 # Long Day's Journey Into Night
 
 *Revival play · opened 27 April 2016 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1012,6 +1020,7 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/long-days-journey-into-night-501115): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

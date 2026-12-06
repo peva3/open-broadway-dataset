@@ -877,6 +877,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lucky Guy"
+    url: "https://luckyguyplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -888,6 +894,8 @@ sources:
 # Lucky Guy
 
 *Original play · opened 01 April 2013 at the Broadhurst Theatre, New York*
+
+**Official website:** [luckyguyplay.com](https://luckyguyplay.com/)
 
 ## Summary
 
@@ -1121,6 +1129,7 @@ McAlary recovers from the accident and writes two defining stories of his career
 - `wikipedia` — [Lucky Guy (play)](https://en.wikipedia.org/wiki/Lucky_Guy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lucky-guy-493577): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://luckyguyplay.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

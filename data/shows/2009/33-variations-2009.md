@@ -888,6 +888,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "33 Variations"
+    url: "https://33variations.com/"
+    archived_url: "https://web.archive.org/web/20090523131146/http://www.33variations.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -899,6 +906,8 @@ sources:
 # 33 Variations
 
 *Original play · opened 09 March 2009 at the Eugene O'Neill Theatre, New York*
+
+**Official website:** [33variations.com](https://33variations.com/) · [archived](https://web.archive.org/web/20090523131146/http://www.33variations.com:80/)
 
 ## Summary
 
@@ -1143,6 +1152,7 @@ The action takes place both in Beethoven's time and the present, switching back 
 - `wikipedia` — [33 Variations](https://en.wikipedia.org/wiki/33_Variations) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/33-variations-482128): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://33variations.com/) ([archived](https://web.archive.org/web/20090523131146/http://www.33variations.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

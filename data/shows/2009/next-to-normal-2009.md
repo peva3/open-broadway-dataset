@@ -1458,6 +1458,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Next to Normal"
+    url: "https://nexttonormal.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1469,6 +1475,8 @@ sources:
 # Next to Normal
 
 *Original musical · opened 15 April 2009 at the Booth Theatre, New York*
+
+**Official website:** [nexttonormal.com](https://nexttonormal.com/)
 
 ## Summary
 
@@ -1765,6 +1773,7 @@ Dr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesit
 - `wikipedia` — [Next to Normal](https://en.wikipedia.org/wiki/Next_to_Normal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/next-to-normal-booth-theatre-vault-0000001652): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/next-to-normal-483136): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://nexttonormal.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

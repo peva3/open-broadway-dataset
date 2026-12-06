@@ -625,6 +625,17 @@ select.chip {
 }
 .show-deck a { text-decoration-color: rgba(141, 28, 33, 0.55); }
 .show-run { white-space: nowrap; }
+.show-official {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.show-official > span:first-child { margin-right: 0.45rem; }
+.show-official a { text-decoration-color: rgba(141, 28, 33, 0.55); text-underline-offset: 0.18em; }
 .prose code { overflow-wrap: anywhere; }
 .badges { display: flex; flex-wrap: wrap; gap: 0.38rem; margin-top: 1rem; }
 .badge {

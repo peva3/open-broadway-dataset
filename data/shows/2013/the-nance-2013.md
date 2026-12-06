@@ -868,6 +868,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Nance"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -879,6 +885,8 @@ sources:
 # The Nance
 
 *Original play · opened 15 April 2013 at the Lyceum Theatre, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -1121,6 +1129,7 @@ Finally, Chauncey appears on stage in …
 - `wikipedia` — [The Nance](https://en.wikipedia.org/wiki/The_Nance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-nance-493671): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -621,6 +621,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Skylight"
+    url: "https://skylightbwy.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -632,6 +638,8 @@ sources:
 # Skylight
 
 *Revival play · opened 02 April 2015 at the John Golden Theatre, New York*
+
+**Official website:** [skylightbwy.com](https://skylightbwy.com/)
 
 ## Summary
 
@@ -817,6 +825,7 @@ On a bitterly cold London evening, schoolteacher Kyra Hollis receives an unexpec
 - `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/skylight-497982): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://skylightbwy.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

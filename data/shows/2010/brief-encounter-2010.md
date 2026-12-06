@@ -619,6 +619,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Brief Encounter"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -630,6 +636,8 @@ sources:
 # Brief Encounter
 
 *Revival play · opened 28 September 2010 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -856,6 +864,7 @@ A parallel subplot involves the interactions of the station and refreshment room
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brief Encounter](https://en.wikipedia.org/wiki/Brief_Encounter) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/brief-encounter-488164): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1202,6 +1202,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Honeymoon in Vegas"
+    url: "https://honeymoonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1210,6 +1216,8 @@ sources:
 # Honeymoon in Vegas
 
 *Original musical · opened 15 January 2015 at the Nederlander Theatre, New York*
+
+**Official website:** [honeymoonbroadway.com](https://honeymoonbroadway.com/)
 
 ## Summary
 
@@ -1507,5 +1515,6 @@ The travelers arrive in Hawaii ("Hawaii/Waiting for You"). Jack is approached by
 - `wikipedia` — [Honeymoon in Vegas (musical)](https://en.wikipedia.org/wiki/Honeymoon_in_Vegas_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/honeymoon-in-vegas-497532): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://honeymoonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

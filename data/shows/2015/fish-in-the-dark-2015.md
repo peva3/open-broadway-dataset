@@ -832,6 +832,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Fish In the Dark"
+    url: "https://fishinthedark.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -840,6 +846,8 @@ sources:
 # Fish In the Dark
 
 *Original play · opened 05 March 2015 at the Cort Theatre, New York*
+
+**Official website:** [fishinthedark.com](https://fishinthedark.com/)
 
 ## Summary
 
@@ -1064,4 +1072,5 @@ The play opens in a hospital waiting room.  Sidney Drexel, the family patriarch,
 - `wikipedia` — [Fish in the Dark](https://en.wikipedia.org/wiki/Fish_in_the_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fish-in-the-dark-cort-theatre-vault-0000014078): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fish-in-the-dark-497971): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://fishinthedark.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

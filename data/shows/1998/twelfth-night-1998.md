@@ -908,6 +908,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Twelfth Night"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -919,6 +925,8 @@ sources:
 # Twelfth Night
 
 *Revival play · opened 16 July 1998 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -1191,6 +1199,7 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twelfth-night-4732): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

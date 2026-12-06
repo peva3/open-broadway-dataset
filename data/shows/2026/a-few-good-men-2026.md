@@ -459,6 +459,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Few Good Men"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/20250123034648/https://www.lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -467,6 +474,8 @@ sources:
 # A Few Good Men
 
 *Revival play · opened 29 October 2026 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/20250123034648/https://www.lct.org/)
 
 ## Run
 
@@ -642,4 +651,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-few-good-men-broadway-vivian-beaumont-theater-2026): production synopsis.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/20250123034648/https://www.lct.org/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

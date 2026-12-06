@@ -523,6 +523,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Losing Louie"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -531,6 +537,8 @@ sources:
 # Losing Louie
 
 *Original play · opened 12 October 2006 at the Biltmore Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Run
 
@@ -731,4 +739,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/losing-louie-432540): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

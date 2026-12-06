@@ -148,6 +148,12 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lewis Black: Running on Empty"
+    url: "https://lewisblack.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -156,6 +162,8 @@ sources:
 # Lewis Black: Running on Empty
 
 *Original play · opened 09 October 2012 at the Richard Rodgers Theatre, New York*
+
+**Official website:** [lewisblack.com](https://lewisblack.com/)
 
 ## Run
 
@@ -279,4 +287,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://lewisblack.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -3091,6 +3091,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Spider-Man Turn Off the Dark"
+    url: "https://spidermanonbroadway.marvel.com/"
+    archived_url: "https://web.archive.org/web/20110614143150/http://spidermanonbroadway.marvel.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -3102,6 +3109,8 @@ sources:
 # Spider-Man Turn Off the Dark
 
 *Original musical · opened 14 June 2011 at the Foxwoods Theatre, New York*
+
+**Official website:** [spidermanonbroadway.marvel.com](https://spidermanonbroadway.marvel.com/) · [archived](https://web.archive.org/web/20110614143150/http://spidermanonbroadway.marvel.com/)
 
 ## Summary
 
@@ -3607,6 +3616,7 @@ Peter wants to spend more time with Mary Jane after missing the opening night of
 - `wikipedia` — [Spider-Man: Turn Off the Dark](https://en.wikipedia.org/wiki/Spider-Man%3A_Turn_Off_the_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spider-man-turn-off-the-dark-488485): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://spidermanonbroadway.marvel.com/) ([archived](https://web.archive.org/web/20110614143150/http://spidermanonbroadway.marvel.com/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

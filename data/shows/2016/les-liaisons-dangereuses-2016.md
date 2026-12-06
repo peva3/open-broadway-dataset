@@ -631,6 +631,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Les Liaisons Dangereuses"
+    url: "https://liaisonsbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -639,6 +645,8 @@ sources:
 # Les Liaisons Dangereuses
 
 *Revival play · opened 30 October 2016 at the Booth Theatre, New York*
+
+**Official website:** [liaisonsbroadway.com](https://liaisonsbroadway.com/)
 
 ## Summary
 
@@ -852,4 +860,5 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-liaisons-dangereuses-booth-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/les-liaisons-dangereuses-506985): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://liaisonsbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

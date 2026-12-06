@@ -872,6 +872,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Slave Play"
+    url: "https://slaveplaybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -883,6 +889,8 @@ sources:
 # Slave Play
 
 *Original play · opened 06 October 2019 at the John Golden Theatre, New York*
+
+**Official website:** [slaveplaybroadway.com](https://slaveplaybroadway.com/)
 
 ## Summary
 
@@ -1106,6 +1114,7 @@ After Patricia and Teá read back to the group what they have said, Alana points
 - `wikipedia` — [Slave Play](https://en.wikipedia.org/wiki/Slave_Play) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/slave-playjohn-golden-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slave-play-523147): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://slaveplaybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

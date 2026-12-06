@@ -566,6 +566,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Winslow Boy"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -574,6 +580,8 @@ sources:
 # The Winslow Boy
 
 *Revival play · opened 17 October 2013 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -782,5 +790,6 @@ Although the family has won the case at law and lifted the cloud over Ronnie, it
 - `wikipedia` — [The Winslow Boy](https://en.wikipedia.org/wiki/The_Winslow_Boy) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-winslow-boy-american-airlines-theatre-vault-0000014032): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-winslow-boy-495075): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

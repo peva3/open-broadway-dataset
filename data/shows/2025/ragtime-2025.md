@@ -1985,6 +1985,12 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Ragtime"
+    url: "https://lct.org/shows/ragtime"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1996,6 +2002,8 @@ sources:
 # Ragtime
 
 *Revival musical · opened 16 October 2025 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/shows/ragtime)
 
 ## Run
 
@@ -2372,6 +2380,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://lct.org/shows/ragtime).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

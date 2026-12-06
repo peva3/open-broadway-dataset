@@ -731,6 +731,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Saint Joan"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -742,6 +748,8 @@ sources:
 # Saint Joan
 
 *Revival play · opened 25 April 2018 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -987,6 +995,7 @@ Joan accepts …
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/saint-joan-515949): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

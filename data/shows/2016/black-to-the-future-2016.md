@@ -186,6 +186,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Black to the Future"
+    url: "https://lewisblackonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -194,6 +200,8 @@ sources:
 # Black to the Future
 
 *Original play · opened 12 September 2016 at the Marquis Theatre, New York*
+
+**Official website:** [lewisblackonbroadway.com](https://lewisblackonbroadway.com/)
 
 ## Run
 
@@ -327,4 +335,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/lewis-black-black-to-the-future-marquis-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-to-the-future-508588): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lewisblackonbroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.

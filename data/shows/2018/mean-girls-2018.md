@@ -2441,6 +2441,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mean Girls"
+    url: "https://meangirlsonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -2452,6 +2458,8 @@ sources:
 # Mean Girls
 
 *Original musical · opened 08 April 2018 at the August Wilson Theatre, New York*
+
+**Official website:** [meangirlsonbroadway.com](https://meangirlsonbroadway.com/)
 
 ## Summary
 
@@ -2852,6 +2860,7 @@ After the winter break, Cady is the new "Queen Bee", leading Karen and Gretchen 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mean Girls (musical)](https://en.wikipedia.org/wiki/Mean_Girls_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mean-girls-515822): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://meangirlsonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

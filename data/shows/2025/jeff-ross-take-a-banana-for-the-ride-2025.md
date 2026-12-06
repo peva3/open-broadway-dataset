@@ -311,6 +311,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jeff Ross: Take a Banana For the Ride"
+    url: "https://jeffrossbroadway.com/"
+    archived_url: "https://web.archive.org/web/20250619165408/https://jeffrossbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -319,6 +326,8 @@ sources:
 # Jeff Ross: Take a Banana For the Ride
 
 *Original production · opened 18 August 2025 at the Nederlander Theatre, New York*
+
+**Official website:** [jeffrossbroadway.com](https://jeffrossbroadway.com/) · [archived](https://web.archive.org/web/20250619165408/https://jeffrossbroadway.com/)
 
 ## Run
 
@@ -484,4 +493,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/jeff-ross-take-a-banana-for-the-ride-broadway-nederlander-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://jeffrossbroadway.com/) ([archived](https://web.archive.org/web/20250619165408/https://jeffrossbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

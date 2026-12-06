@@ -1611,6 +1611,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Fun Home"
+    url: "https://funhomebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1622,6 +1628,8 @@ sources:
 # Fun Home
 
 *Original musical · opened 19 April 2015 at the Circle in the Square Theatre, New York*
+
+**Official website:** [funhomebroadway.com](https://funhomebroadway.com/)
 
 ## Summary
 
@@ -1914,6 +1922,7 @@ Alison remembers a time when Bruce took her and her brothers on a trip to New Yo
 - `wikipedia` — [Fun Home (musical)](https://en.wikipedia.org/wiki/Fun_Home_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fun-home-497807): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://funhomebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

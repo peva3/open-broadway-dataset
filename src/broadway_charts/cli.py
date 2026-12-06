@@ -26,6 +26,7 @@ from .dramanerds import choose as choose_dramanerds
 from .dramanerds import load as load_dramanerds
 from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
 from .obd import Dataset, Show, dedupe_credits
+from .official_sites import load as load_official_sites
 from .playbill import fetch_range
 from .playbill_synopsis import fetch_many as fetch_synopses
 from .playbill_synopsis import cached as cached_synopsis
@@ -150,6 +151,11 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--scan-cache", type=Path, default=Path("data/cache/playbill_scans"),
         help="Downloaded Playbill scans from scripts/fetch_playbill_scans.py",
+    )
+    gen.add_argument(
+        "--official-sites", type=Path,
+        default=Path("data/cache/official_sites/registry.json"),
+        help="Official production websites discovered by scripts/fetch_official_sites.py",
     )
 
     bww = sub.add_parser("bww", help="fetch BroadwayWorld cast and production-team pages for gaps")
@@ -469,6 +475,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     matched_scans = 0
     matched_ibdb = 0
     matched_ibdb_grosses = 0
+    matched_official = 0
+    official_index = load_official_sites(args.official_sites)
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
@@ -505,10 +513,13 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         ibdb = ibdb_sources.get(show.id)
         matched_ibdb += bool(ibdb)
         directory = args.out / _folder(show, box_office)
-        slug = file_slug(show)
+        base_slug = file_slug(show)
+        slug = base_slug
         if (str(directory), slug) in used:
             slug = f"{slug}-{show.id}"
         used.add((str(directory), slug))
+        official = official_index.match(show, base_slug)
+        matched_official += bool(official)
         directory.mkdir(parents=True, exist_ok=True)
         show.credits = dedupe_credits(show.credits)
         (directory / f"{slug}.md").write_text(
@@ -525,6 +536,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 vault=vault,
                 scan=scan,
                 ibdb=ibdb,
+                official=official,
             ),
             encoding="utf-8",
         )
@@ -534,7 +546,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
         f"synopsis {matched_synopsis}, variety {matched_variety}, "
         f"bestplays {matched_bestplays}, vault {matched_vault}, scans {matched_scans}, "
-        f"ibdb {matched_ibdb}, ibdb-grosses {matched_ibdb_grosses})"
+        f"ibdb {matched_ibdb}, ibdb-grosses {matched_ibdb_grosses}, "
+        f"official {matched_official})"
     )
     return 0
 

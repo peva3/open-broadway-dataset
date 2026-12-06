@@ -619,6 +619,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Prelude to a Kiss"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20070315113311/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -627,6 +634,8 @@ sources:
 # Prelude to a Kiss
 
 *Revival play · opened 08 March 2007 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20070315113311/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -847,5 +856,6 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/prelude-to-a-kiss-455728): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20070315113311/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

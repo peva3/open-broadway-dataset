@@ -1665,6 +1665,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Curious Incident of the Dog in the Night-Time"
+    url: "https://curiousonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1676,6 +1682,8 @@ sources:
 # The Curious Incident of the Dog in the Night-Time
 
 *Original play · opened 05 October 2014 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [curiousonbroadway.com](https://curiousonbroadway.com/)
 
 ## Summary
 
@@ -1949,6 +1957,7 @@ In a short scene after the curtain call, Christopher reappears to brilliantly so
 - `wikipedia` — [The Curious Incident of the Dog in the Night-Time (play)](https://en.wikipedia.org/wiki/The_Curious_Incident_of_the_Dog_in_the_Night-Time_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-curious-incident-of-the-dog-in-the-night-time-496544): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://curiousonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

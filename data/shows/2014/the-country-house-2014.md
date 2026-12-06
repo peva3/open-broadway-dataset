@@ -482,6 +482,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Country House"
+    url: "https://thecountryhousebway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -490,6 +496,8 @@ sources:
 # The Country House
 
 *Original play · opened 02 October 2014 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [thecountryhousebway.com](https://thecountryhousebway.com/)
 
 ## Run
 
@@ -686,4 +694,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-country-house-samuel-j-friedman-theatre-vault-0000014068): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-country-house-496692): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thecountryhousebway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

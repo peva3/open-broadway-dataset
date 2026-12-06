@@ -1692,6 +1692,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed"
+    url: "https://shufflealongbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1703,6 +1709,8 @@ sources:
 # Shuffle Along Or The Making of the Musical Sensation of 1921 and All That Followed
 
 *Original musical · opened 28 April 2016 at the Music Box Theatre, New York*
+
+**Official website:** [shufflealongbroadway.com](https://shufflealongbroadway.com/)
 
 ## Run
 
@@ -2048,6 +2056,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-499865): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://shufflealongbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

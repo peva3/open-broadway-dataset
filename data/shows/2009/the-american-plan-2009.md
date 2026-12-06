@@ -459,6 +459,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The American Plan"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -467,6 +473,8 @@ sources:
 # The American Plan
 
 *Original play · opened 22 January 2009 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -650,4 +658,5 @@ In 1960 Eva Adler, who is a widow, has a vacation home in the Catskill Mountains
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The American Plan](https://en.wikipedia.org/wiki/The_American_Plan) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-american-plan-478645): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

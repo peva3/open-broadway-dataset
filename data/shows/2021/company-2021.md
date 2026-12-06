@@ -1306,6 +1306,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Company"
+    url: "https://companymusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1317,6 +1323,8 @@ sources:
 # Company
 
 *Revival musical · opened 09 December 2021 at the Bernard B. Jacobs Theatre, New York*
+
+**Official website:** [companymusical.com](https://companymusical.com/)
 
 ## Summary
 
@@ -1594,6 +1602,7 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://companymusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -341,6 +341,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Harry Connick, Jr. - A Celebration of Cole Porter"
+    url: "https://harryconnickjr.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -349,6 +355,8 @@ sources:
 # Harry Connick, Jr. - A Celebration of Cole Porter
 
 *Original musical · opened 12 December 2019 at the Nederlander Theatre, New York*
+
+**Official website:** [harryconnickjr.com](https://harryconnickjr.com/)
 
 ## Run
 
@@ -515,4 +523,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/harry-connick-jra-celebration-of-cole-porternederlander-theatre-2019-2020): production synopsis.
+- `official-site` — [Official website](https://harryconnickjr.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

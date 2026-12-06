@@ -169,6 +169,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Kathy Griffin Wants a Tony"
+    url: "https://kathygriffin.net/broadway.php"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -177,6 +183,8 @@ sources:
 # Kathy Griffin Wants a Tony
 
 *Original production · opened 11 March 2011 at the Belasco Theatre, New York*
+
+**Official website:** [kathygriffin.net](https://kathygriffin.net/broadway.php)
 
 ## Run
 
@@ -306,4 +314,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kathy-griffin-wants-a-tony-489723): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://kathygriffin.net/broadway.php).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -510,6 +510,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Magic/Bird"
+    url: "https://magicbirdbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120606074723/http://www.magicbirdbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -518,6 +525,8 @@ sources:
 # Magic/Bird
 
 *Original play · opened 11 April 2012 at the Longacre Theatre, New York*
+
+**Official website:** [magicbirdbroadway.com](https://magicbirdbroadway.com/) · [archived](https://web.archive.org/web/20120606074723/http://www.magicbirdbroadway.com:80/)
 
 ## Summary
 
@@ -714,4 +723,5 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Magic/Bird](https://en.wikipedia.org/wiki/Magic/Bird) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/magic-bird-491567): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://magicbirdbroadway.com/) ([archived](https://web.archive.org/web/20120606074723/http://www.magicbirdbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

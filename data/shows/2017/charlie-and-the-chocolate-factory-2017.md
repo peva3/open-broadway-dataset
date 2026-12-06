@@ -1335,6 +1335,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Charlie and the Chocolate Factory"
+    url: "https://charlieonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1343,6 +1349,8 @@ sources:
 # Charlie and the Chocolate Factory
 
 *Original musical · opened 23 April 2017 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [charlieonbroadway.com](https://charlieonbroadway.com/)
 
 ## Summary
 
@@ -1663,5 +1671,6 @@ With Augustus gone, Wonka is more concerned about the possible contamination of 
 - `wikipedia` — [Charlie and the Chocolate Factory (musical)](https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charlie-and-the-chocolate-factory-509567): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://charlieonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

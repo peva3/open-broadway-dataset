@@ -566,6 +566,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Master Class"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -577,6 +583,8 @@ sources:
 # Master Class
 
 *Revival play · opened 07 July 2011 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -786,6 +794,7 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 - `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/master-class-samuel-j-friedman-theatre-vault-0000013725): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/master-class-489512): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -420,6 +420,12 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Illusionists- Witness the Impossible"
+    url: "https://theillusionistslive.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -428,6 +434,8 @@ sources:
 # The Illusionists- Witness the Impossible
 
 *Original other · opened 04 December 2014 at the Marquis Theatre, New York*
+
+**Official website:** [theillusionistslive.com](https://theillusionistslive.com/)
 
 ## Run
 
@@ -608,4 +616,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://theillusionistslive.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

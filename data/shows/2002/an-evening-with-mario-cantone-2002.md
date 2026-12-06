@@ -181,11 +181,19 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "An Evening With Mario Cantone"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
 ---
 
 # An Evening With Mario Cantone
 
 *Original play · opened 19 May 2002 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Run
 
@@ -312,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-mario-cantone-american-airlines-theatre-vault-0000010389): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-mario-cantone-13410): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).

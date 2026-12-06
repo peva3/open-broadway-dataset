@@ -589,6 +589,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Disgraced"
+    url: "https://disgracedonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -600,6 +606,8 @@ sources:
 # Disgraced
 
 *Original play · opened 23 October 2014 at the Lyceum Theatre, New York*
+
+**Official website:** [disgracedonbroadway.com](https://disgracedonbroadway.com/)
 
 ## Summary
 
@@ -795,6 +803,7 @@ The play jumps ahead a period of time. Amir is packing his belongings and prepar
 - `wikipedia` — [Disgraced](https://en.wikipedia.org/wiki/Disgraced) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/disgraced-lyceum-theatre-vault-0000014067): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/disgraced-497477): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://disgracedonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

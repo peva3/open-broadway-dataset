@@ -6665,6 +6665,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mamma Mia!"
+    url: "https://mamma-mia.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -6676,6 +6682,8 @@ sources:
 # Mamma Mia!
 
 *Original musical · opened 18 October 2001 at the Broadhurst Theatre, New York*
+
+**Official website:** [mamma-mia.com](https://mamma-mia.com/)
 
 ## Summary
 
@@ -7303,6 +7311,7 @@ Before the curtain rises, the orchestra starts playing the overture, which is a 
 - `wikipedia` — [Mamma Mia! (musical)](https://en.wikipedia.org/wiki/Mamma_Mia%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mamma-mia-12925): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://mamma-mia.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

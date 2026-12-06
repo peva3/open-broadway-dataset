@@ -658,6 +658,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Children of a Lesser God"
+    url: "https://childrenofalessergodbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -669,6 +675,8 @@ sources:
 # Children of a Lesser God
 
 *Revival play · opened 11 April 2018 at the Studio 54, New York*
+
+**Official website:** [childrenofalessergodbroadway.com](https://childrenofalessergodbroadway.com/)
 
 ## Summary
 
@@ -877,6 +885,7 @@ A unconventional speech therapist who works at a school for the deaf attempts to
 - `wikipedia` — [Children of a Lesser God (play)](https://en.wikipedia.org/wiki/Children_of_a_Lesser_God_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/children-of-a-lesser-god-515596): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://childrenofalessergodbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

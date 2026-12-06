@@ -656,6 +656,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Joe Turner's Come and Gone"
+    url: "https://joeturnerbway.com/"
+    archived_url: "https://web.archive.org/web/20260519030759/https://joeturnerbway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -664,6 +671,8 @@ sources:
 # Joe Turner's Come and Gone
 
 *Revival play · opened 25 April 2026 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [joeturnerbway.com](https://joeturnerbway.com/) · [archived](https://web.archive.org/web/20260519030759/https://joeturnerbway.com/)
 
 ## Run
 
@@ -847,5 +856,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/joe-turners-come-and-gone-broadway-ethel-barrymore-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://joeturnerbway.com/) ([archived](https://web.archive.org/web/20260519030759/https://joeturnerbway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

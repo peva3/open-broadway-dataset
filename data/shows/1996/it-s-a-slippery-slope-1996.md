@@ -242,6 +242,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "It's a Slippery Slope"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/19981203035124/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -250,6 +257,8 @@ sources:
 # It's a Slippery Slope
 
 *Original production · opened 10 November 1996 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)
 
 ## Run
 
@@ -392,4 +401,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/its-a-slippery-slope-4803): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

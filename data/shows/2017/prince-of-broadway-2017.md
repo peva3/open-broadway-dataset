@@ -856,6 +856,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Prince of Broadway"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -864,6 +870,8 @@ sources:
 # Prince of Broadway
 
 *Original musical · opened 24 August 2017 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -1134,5 +1142,6 @@ Harold Prince is a legend in the American theatre—the acclaimed director and p
 - `wikipedia` — [Prince of Broadway](https://en.wikipedia.org/wiki/Prince_of_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prince-of-broadway-512381): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1267,6 +1267,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dr. Seuss' How the Grinch Stole Christmas!"
+    url: "https://grinchmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1275,6 +1281,8 @@ sources:
 # Dr. Seuss' How the Grinch Stole Christmas!
 
 *Original musical · opened 08 November 2006 at the Hilton Theatre, New York*
+
+**Official website:** [grinchmusical.com](https://grinchmusical.com/)
 
 ## Summary
 
@@ -1625,5 +1633,6 @@ Dr. Seuss’s How the Grinch Stole Christmas! is a wonderful, whimsical musical 
 - `wikipedia` — [Dr. Seuss' How the Grinch Stole Christmas! The Musical](https://en.wikipedia.org/wiki/Dr._Seuss%27_How_the_Grinch_Stole_Christmas%21_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-hilton-theatre-vault-0000004678): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dr-seuss-how-the-grinch-stole-christmas-438379): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://grinchmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -580,6 +580,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Meteor Shower"
+    url: "https://meteoronbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -591,6 +597,8 @@ sources:
 # Meteor Shower
 
 *Original play · opened 29 November 2017 at the Booth Theatre, New York*
+
+**Official website:** [meteoronbroadway.com](https://meteoronbroadway.com/)
 
 ## Summary
 
@@ -782,6 +790,7 @@ In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm 
 - `wikipedia` — [Meteor Shower (play)](https://en.wikipedia.org/wiki/Meteor_Shower_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/meteorshoweropening): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/meteor-shower-515445): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://meteoronbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

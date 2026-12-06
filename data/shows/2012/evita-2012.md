@@ -1635,6 +1635,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Evita"
+    url: "https://evitaonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1646,6 +1652,8 @@ sources:
 # Evita
 
 *Revival musical · opened 05 April 2012 at the Marquis Theatre, New York*
+
+**Official website:** [evitaonbroadway.com](https://evitaonbroadway.com/)
 
 ## Summary
 
@@ -1987,6 +1995,7 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/evita-marquis-theatre-vault-0000013852): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/evita-491036): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://evitaonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

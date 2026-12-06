@@ -1107,6 +1107,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Henry IV"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1118,6 +1124,8 @@ sources:
 # Henry IV
 
 *Revival play · opened 20 November 2003 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Run
 
@@ -1396,6 +1404,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/henry-iv-13517): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

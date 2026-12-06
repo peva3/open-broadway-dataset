@@ -654,6 +654,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "After The Fall"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -662,6 +669,8 @@ sources:
 # After The Fall
 
 *Revival play · opened 29 July 2004 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -884,5 +893,6 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After the Fall (play)](https://en.wikipedia.org/wiki/After_the_Fall_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/after-the-fall-13593/): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

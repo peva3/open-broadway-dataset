@@ -870,6 +870,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Juan Darién"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/19981203035124/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -881,6 +888,8 @@ sources:
 # Juan Darién
 
 *Original musical · opened 24 November 1996 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)
 
 ## Summary
 
@@ -1133,6 +1142,7 @@ The musical, based on a modern fable of the same name by Horacio Quiroga, is set
 - `wikipedia` — [Juan Darién: A Carnival Mass](https://en.wikipedia.org/wiki/Juan_Dari%C3%A9n%3A_A_Carnival_Mass) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/juan-darien-5139): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

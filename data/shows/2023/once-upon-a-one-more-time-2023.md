@@ -864,6 +864,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Once Upon A One More Time"
+    url: "https://onemoretimemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -872,6 +878,8 @@ sources:
 # Once Upon A One More Time
 
 *Original production · opened 22 June 2023 at the Marquis Theatre, New York*
+
+**Official website:** [onemoretimemusical.com](https://onemoretimemusical.com/)
 
 ## Run
 
@@ -1114,5 +1122,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://onemoretimemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

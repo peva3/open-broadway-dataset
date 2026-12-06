@@ -495,11 +495,19 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Waiting for Godot"
+    url: "https://twoplaysinrep.com/"
+    retrieved: "2026-12-06"
 ---
 
 # Waiting for Godot
 
 *Revival play · opened 24 November 2013 at the Cort Theatre, New York*
+
+**Official website:** [twoplaysinrep.com](https://twoplaysinrep.com/)
 
 ## Summary
 
@@ -705,4 +713,5 @@ Flags: `no-box-office`
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-godot-cort-theatre-vault-0000014013): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/waiting-for-godot-494777): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://twoplaysinrep.com/).
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

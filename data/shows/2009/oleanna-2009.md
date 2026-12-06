@@ -411,6 +411,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Oleanna"
+    url: "https://oleannaonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -419,6 +425,8 @@ sources:
 # Oleanna
 
 *Original play · opened 11 October 2009 at the John Golden Theatre, New York*
+
+**Official website:** [oleannaonbroadway.com](https://oleannaonbroadway.com/)
 
 ## Summary
 
@@ -595,4 +603,5 @@ There have been several endings produced for the end of Act III.  In the origina
 - `wikipedia` — [Oleanna (play)](https://en.wikipedia.org/wiki/Oleanna_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oleanna-john-golden-theatre-vault-0000008379): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oleanna-484336): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://oleannaonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

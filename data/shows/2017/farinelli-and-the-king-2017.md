@@ -773,6 +773,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Farinelli and the King"
+    url: "https://farinelliandthekingbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -784,6 +790,8 @@ sources:
 # Farinelli and the King
 
 *Original play · opened 17 December 2017 at the Belasco Theatre, New York*
+
+**Official website:** [farinelliandthekingbroadway.com](https://farinelliandthekingbroadway.com/)
 
 ## Summary
 
@@ -1003,6 +1011,7 @@ Rich, who has appeared from time to time commenting on developments in the theat
 - `wikipedia` — [Farinelli and the King](https://en.wikipedia.org/wiki/Farinelli_and_the_King) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/farinelli-and-the-king-514892): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://farinelliandthekingbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -379,6 +379,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Doubt"
+    url: "https://roundabouttheatre.org/get-tickets/2023-2024-season/doubt-a-parable"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -387,6 +393,8 @@ sources:
 # Doubt
 
 *Revival play · opened 07 March 2024 at the Todd Haimes Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/get-tickets/2023-2024-season/doubt-a-parable)
 
 ## Run
 
@@ -555,5 +563,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/doubt-broadway-todd-haimes-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://roundabouttheatre.org/get-tickets/2023-2024-season/doubt-a-parable).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

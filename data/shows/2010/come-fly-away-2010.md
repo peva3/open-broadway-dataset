@@ -1271,6 +1271,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Come Fly Away"
+    url: "https://comeflyaway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1282,6 +1288,8 @@ sources:
 # Come Fly Away
 
 *Original musical · opened 25 March 2010 at the Marquis Theatre, New York*
+
+**Official website:** [comeflyaway.com](https://comeflyaway.com/)
 
 ## Summary
 
@@ -1603,6 +1611,7 @@ In a dance revue conceived and choreographed by Twyla Tharp, four couples fall i
 - `wikipedia` — [Come Fly Away](https://en.wikipedia.org/wiki/Come_Fly_Away) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-fly-away-485560): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://comeflyaway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

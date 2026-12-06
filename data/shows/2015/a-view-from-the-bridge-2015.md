@@ -787,6 +787,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A View from the Bridge"
+    url: "https://aviewfromthebridgebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -798,6 +804,8 @@ sources:
 # A View from the Bridge
 
 *Revival play · opened 12 November 2015 at the Lyceum Theatre, New York*
+
+**Official website:** [aviewfromthebridgebroadway.com](https://aviewfromthebridgebroadway.com/)
 
 ## Summary
 
@@ -997,6 +1005,7 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-view-from-the-bridge-501195): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://aviewfromthebridgebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

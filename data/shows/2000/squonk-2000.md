@@ -423,6 +423,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Squonk"
+    url: "https://squonkopera.org/"
+    archived_url: "https://web.archive.org/web/20010720101917/http://squonkopera.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -431,6 +438,8 @@ sources:
 # Squonk
 
 *Original revue · opened 29 February 2000 at the Helen Hayes Theatre, New York*
+
+**Official website:** [squonkopera.org](https://squonkopera.org/) · [archived](https://web.archive.org/web/20010720101917/http://squonkopera.org:80/)
 
 ## Run
 
@@ -625,4 +634,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/squonk-helen-hayes-theatre-vault-0000006708): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/squonk-12496): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://squonkopera.org/) ([archived](https://web.archive.org/web/20010720101917/http://squonkopera.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

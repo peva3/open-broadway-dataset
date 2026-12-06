@@ -2598,6 +2598,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "South Pacific"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2606,6 +2612,8 @@ sources:
 # South Pacific
 
 *Revival musical · opened 03 April 2008 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -3054,5 +3062,6 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/south-pacific-463981): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

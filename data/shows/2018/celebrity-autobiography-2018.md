@@ -283,6 +283,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Celebrity Autobiography"
+    url: "https://celebrityautobiography.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -291,6 +297,8 @@ sources:
 # Celebrity Autobiography
 
 *Original special · opened 26 November 2018 at the Marquis Theatre, New York*
+
+**Official website:** [celebrityautobiography.com](https://celebrityautobiography.com/)
 
 ## Summary
 
@@ -445,4 +453,5 @@ Flags: `no-understudies`
 - `wikipedia` — [Celebrity Autobiography: In Their Own Words](https://en.wikipedia.org/wiki/Celebrity_Autobiography%3A_In_Their_Own_Words) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/celebrity-autobiographymarquis-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/celebrity-autobiography-520492): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://celebrityautobiography.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

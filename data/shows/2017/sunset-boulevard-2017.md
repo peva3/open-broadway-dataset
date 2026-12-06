@@ -1202,6 +1202,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Sunset Boulevard"
+    url: "https://sunsetboulevardthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1210,6 +1216,8 @@ sources:
 # Sunset Boulevard
 
 *Revival musical · opened 09 February 2017 at the Palace Theatre, New York*
+
+**Official website:** [sunsetboulevardthemusical.com](https://sunsetboulevardthemusical.com/)
 
 ## Summary
 
@@ -1518,5 +1526,6 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunset-boulevard-511108): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://sunsetboulevardthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

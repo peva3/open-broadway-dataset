@@ -552,6 +552,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Misery"
+    url: "https://miserybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -563,6 +569,8 @@ sources:
 # Misery
 
 *Original play · opened 15 November 2015 at the Broadhurst Theatre, New York*
+
+**Official website:** [miserybroadway.com](https://miserybroadway.com/)
 
 ## Summary
 
@@ -764,6 +772,7 @@ Successful romance novelist Paul Sheldon is rescued from a car crash by his 'Num
 - `wikipedia` — [Misery (play)](https://en.wikipedia.org/wiki/Misery_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/misery-broadhurst-theatre-vault-0000014136): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/misery-501289): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://miserybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

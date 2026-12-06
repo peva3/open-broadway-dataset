@@ -498,6 +498,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Glengarry Glen Ross"
+    url: "https://glengarrybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -506,6 +512,8 @@ sources:
 # Glengarry Glen Ross
 
 *Revival play · opened 08 December 2012 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [glengarrybroadway.com](https://glengarrybroadway.com/)
 
 ## Summary
 
@@ -692,4 +700,5 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/glengarry-glen-ross-gerald-schoenfeld-theatre-vault-0000013965): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/glengarry-glen-ross-493046): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://glengarrybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

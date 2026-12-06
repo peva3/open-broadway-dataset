@@ -1779,6 +1779,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Carousel"
+    url: "https://carouselbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1787,6 +1793,8 @@ sources:
 # Carousel
 
 *Revival musical · opened 12 April 2018 at the Imperial Theatre, New York*
+
+**Official website:** [carouselbroadway.com](https://carouselbroadway.com/)
 
 ## Summary
 
@@ -2138,5 +2146,6 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 - `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/carousel-imperial-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/carousel-515791): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://carouselbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

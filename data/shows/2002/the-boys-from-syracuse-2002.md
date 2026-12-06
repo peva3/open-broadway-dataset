@@ -828,6 +828,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Boys from Syracuse"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -836,6 +842,8 @@ sources:
 # The Boys from Syracuse
 
 *Revival musical · opened 18 August 2002 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1094,4 +1102,5 @@ Identical twins Antipholus of Ephesus and Antipholus of Syracuse were separated 
 - `wikipedia` — [The Boys from Syracuse](https://en.wikipedia.org/wiki/The_Boys_from_Syracuse) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-boys-from-syracuse-american-airlines-theatre-vault-0000010388): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-from-syracuse-12918): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

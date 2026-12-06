@@ -594,6 +594,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Mountaintop"
+    url: "https://themountaintopplay.com/"
+    archived_url: "https://web.archive.org/web/20110627113752/http://www.themountaintopplay.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -602,6 +609,8 @@ sources:
 # The Mountaintop
 
 *Original play · opened 13 October 2011 at the Bernard B. Jacobs Theatre, New York*
+
+**Official website:** [themountaintopplay.com](https://themountaintopplay.com/) · [archived](https://web.archive.org/web/20110627113752/http://www.themountaintopplay.com:80/)
 
 ## Summary
 
@@ -811,5 +820,6 @@ The Mountaintop is full of symbols that a multitude of readers skip over thinkin
 - `wikipedia` — [The Mountaintop](https://en.wikipedia.org/wiki/The_Mountaintop) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mountaintop-bernard-b-jacobs-theatre-vault-0000013741): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mountaintop-490429): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://themountaintopplay.com/) ([archived](https://web.archive.org/web/20110627113752/http://www.themountaintopplay.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

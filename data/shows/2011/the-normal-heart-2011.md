@@ -780,6 +780,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Normal Heart"
+    url: "https://thenormalheartbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110606053505/http://www.thenormalheartbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -791,6 +798,8 @@ sources:
 # The Normal Heart
 
 *Original play · opened 27 April 2011 at the John Golden Theatre, New York*
+
+**Official website:** [thenormalheartbroadway.com](https://thenormalheartbroadway.com/) · [archived](https://web.archive.org/web/20110606053505/http://www.thenormalheartbroadway.com:80/)
 
 ## Summary
 
@@ -1014,6 +1023,7 @@ As Felix's condition worsens, he visits Ben in order to make his will, and in th
 - `wikipedia` — [The Normal Heart](https://en.wikipedia.org/wiki/The_Normal_Heart) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-normal-heart-489853): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thenormalheartbroadway.com/) ([archived](https://web.archive.org/web/20110606053505/http://www.thenormalheartbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

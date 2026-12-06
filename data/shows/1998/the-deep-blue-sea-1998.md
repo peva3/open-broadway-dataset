@@ -454,6 +454,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Deep Blue Sea"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/19980614171006/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -462,6 +469,8 @@ sources:
 # The Deep Blue Sea
 
 *Revival play · opened 26 March 1998 at the Criterion Center Stage Right, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/19980614171006/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -646,4 +655,5 @@ By the end of the day, Hester is brought to a hard decision to live, partly thro
 - `wikipedia` — [The Deep Blue Sea (play)](https://en.wikipedia.org/wiki/The_Deep_Blue_Sea_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-deep-blue-sea-criterion-center-stage-right-vault-0000003803): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-deep-blue-sea-4862): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/19980614171006/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -889,6 +889,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Gettin' the Band Back Together"
+    url: "https://gettinthebandbacktogether.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -897,6 +903,8 @@ sources:
 # Gettin' the Band Back Together
 
 *Original musical · opened 13 August 2018 at the Belasco Theatre, New York*
+
+**Official website:** [gettinthebandbacktogether.com](https://gettinthebandbacktogether.com/)
 
 ## Summary
 
@@ -1149,4 +1157,5 @@ The band gets out of jail just in time for the Battle of the Bands, where Jugger
 - `wikipedia` — [Gettin' the Band Back Together](https://en.wikipedia.org/wiki/Gettin%27_the_Band_Back_Together) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gettin-the-band-back-together-belasco-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gettin-the-band-back-together-515587): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://gettinthebandbacktogether.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

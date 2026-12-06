@@ -1582,6 +1582,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "La Cage aux Folles"
+    url: "https://lacage.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1593,6 +1599,8 @@ sources:
 # La Cage aux Folles
 
 *Revival musical · opened 18 April 2010 at the Longacre Theatre, New York*
+
+**Official website:** [lacage.com](https://lacage.com/)
 
 ## Summary
 
@@ -1917,6 +1925,7 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-cage-aux-folles-longacre-theatre-vault-0000006847): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/la-cage-aux-folles-484929): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lacage.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

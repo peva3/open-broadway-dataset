@@ -1516,6 +1516,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "American Idiot"
+    url: "https://americanidiotonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1527,6 +1533,8 @@ sources:
 # American Idiot
 
 *Original musical · opened 20 April 2010 at the St. James Theatre, New York*
+
+**Official website:** [americanidiotonbroadway.com](https://americanidiotonbroadway.com/)
 
 ## Summary
 
@@ -1873,6 +1881,7 @@ Back in the city, Johnny refuses some dope from Jimmy and instead chooses to rev
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Idiot (musical)](https://en.wikipedia.org/wiki/American_Idiot_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/american-idiot-485578): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://americanidiotonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

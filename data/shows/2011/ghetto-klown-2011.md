@@ -459,6 +459,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Ghetto Klown"
+    url: "https://ghettoklownonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -467,6 +473,8 @@ sources:
 # Ghetto Klown
 
 *Original play · opened 22 March 2011 at the Lyceum Theatre, New York*
+
+**Official website:** [ghettoklownonbroadway.com](https://ghettoklownonbroadway.com/)
 
 ## Run
 
@@ -652,5 +660,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ghetto-klown-489556): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://ghettoklownonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

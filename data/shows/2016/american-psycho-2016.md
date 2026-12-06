@@ -1175,6 +1175,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "American Psycho"
+    url: "https://americanpsychobroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1186,6 +1192,8 @@ sources:
 # American Psycho
 
 *Original musical · opened 21 April 2016 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [americanpsychobroadway.com](https://americanpsychobroadway.com/)
 
 ## Summary
 
@@ -1481,6 +1489,7 @@ Patrick takes Owen's body to an apartment he owns anonymously and dissolves it i
 - `wikipedia` — [American Psycho (musical)](https://en.wikipedia.org/wiki/American_Psycho_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/american-psycho-503809): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://americanpsychobroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

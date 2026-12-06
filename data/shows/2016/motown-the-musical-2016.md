@@ -836,6 +836,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Motown the Musical"
+    url: "https://motownthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -844,6 +850,8 @@ sources:
 # Motown the Musical
 
 *Revival musical · opened 21 July 2016 at the Nederlander Theatre, New York*
+
+**Official website:** [motownthemusical.com](https://motownthemusical.com/)
 
 ## Run
 
@@ -1179,4 +1187,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/motown-the-musical-nederlander-theatre-vault-0000014153): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/motown-the-musical-503905): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://motownthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

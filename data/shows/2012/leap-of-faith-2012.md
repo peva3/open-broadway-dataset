@@ -1366,6 +1366,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Leap of Faith"
+    url: "https://leapoffaithbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1377,6 +1383,8 @@ sources:
 # Leap of Faith
 
 *Original musical · opened 26 April 2012 at the St. James Theatre, New York*
+
+**Official website:** [leapoffaithbroadway.com](https://leapoffaithbroadway.com/)
 
 ## Summary
 
@@ -1703,6 +1711,7 @@ A con artist, the "Reverend" Jonas Nightingale, travels with his ministry, but h
 - `wikipedia` — [Leap of Faith (musical)](https://en.wikipedia.org/wiki/Leap_of_Faith_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/leap-of-faith-491632): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://leapoffaithbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

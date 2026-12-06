@@ -1287,6 +1287,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Oklahoma!"
+    url: "https://oklahomabroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1295,6 +1301,8 @@ sources:
 # Oklahoma!
 
 *Revival musical · opened 07 April 2019 at the Circle in the Square Theatre, New York*
+
+**Official website:** [oklahomabroadway.com](https://oklahomabroadway.com/)
 
 ## Summary
 
@@ -1583,5 +1591,6 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oklahoma-520829): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://oklahomabroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

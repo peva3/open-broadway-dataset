@@ -608,6 +608,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Heiress"
+    url: "https://theheiressonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -619,6 +625,8 @@ sources:
 # The Heiress
 
 *Revival play · opened 01 November 2012 at the Walter Kerr Theatre, New York*
+
+**Official website:** [theheiressonbroadway.com](https://theheiressonbroadway.com/)
 
 ## Summary
 
@@ -823,6 +831,7 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heiress-walter-kerr-theatre-vault-0000013956): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heiress-493115): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theheiressonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

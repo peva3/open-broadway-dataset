@@ -798,6 +798,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lombardi"
+    url: "https://lombardibroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -809,6 +815,8 @@ sources:
 # Lombardi
 
 *Original play · opened 21 October 2010 at the Circle in the Square Theatre, New York*
+
+**Official website:** [lombardibroadway.com](https://lombardibroadway.com/)
 
 ## Summary
 
@@ -1036,6 +1044,7 @@ After he writes his news story, Michael reveals to Lombardi that he is quitting 
 - `wikipedia` — [Lombardi (play)](https://en.wikipedia.org/wiki/Lombardi_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lombardi-487855): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lombardibroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

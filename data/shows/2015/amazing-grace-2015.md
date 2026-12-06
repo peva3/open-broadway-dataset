@@ -1161,6 +1161,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Amazing Grace"
+    url: "https://amazinggracemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1169,6 +1175,8 @@ sources:
 # Amazing Grace
 
 *Original musical · opened 16 July 2015 at the Nederlander Theatre, New York*
+
+**Official website:** [amazinggracemusical.com](https://amazinggracemusical.com/)
 
 ## Summary
 
@@ -1482,4 +1490,5 @@ John assumes the role of Captain and finds Mary's letter inside his father's coa
 - `wikipedia` — [Amazing Grace (musical)](https://en.wikipedia.org/wiki/Amazing_Grace_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/amazing-grace-nederlander-theatre-vault-0000014118): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amazing-grace-500421): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://amazinggracemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

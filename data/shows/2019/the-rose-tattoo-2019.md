@@ -765,6 +765,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Rose Tattoo"
+    url: "https://roundabouttheatre.org/get-tickets/2019-2020-season/the-rose-tattoo"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -776,6 +782,8 @@ sources:
 # The Rose Tattoo
 
 *Revival play · opened 15 October 2019 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/get-tickets/2019-2020-season/the-rose-tattoo)
 
 ## Summary
 
@@ -1019,6 +1027,7 @@ A Sicilian seamstress mourning her husband's death finds love again with a passi
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rose-tattooamerican-airlines-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rose-tattoo-522730): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/get-tickets/2019-2020-season/the-rose-tattoo).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

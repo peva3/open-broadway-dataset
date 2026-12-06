@@ -715,6 +715,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The House of Blue Leaves"
+    url: "https://houseofblueleaves.com/home.php"
+    archived_url: "https://web.archive.org/web/20110430162253/http://www.houseofblueleaves.com:80/home.php"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -726,6 +733,8 @@ sources:
 # The House of Blue Leaves
 
 *Revival play · opened 25 April 2011 at the Walter Kerr Theatre, New York*
+
+**Official website:** [houseofblueleaves.com](https://houseofblueleaves.com/home.php) · [archived](https://web.archive.org/web/20110430162253/http://www.houseofblueleaves.com:80/home.php)
 
 ## Summary
 
@@ -941,6 +950,7 @@ On the day in 1965 that the Pope visits New York and masses of people line the s
 - `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-house-of-blue-leaves-walter-kerr-theatre-vault-0000013722): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-house-of-blue-leaves-489428): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://houseofblueleaves.com/home.php) ([archived](https://web.archive.org/web/20110430162253/http://www.houseofblueleaves.com:80/home.php)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

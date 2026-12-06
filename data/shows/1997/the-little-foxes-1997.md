@@ -662,6 +662,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Little Foxes"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -673,6 +679,8 @@ sources:
 # The Little Foxes
 
 *Revival play · opened 27 April 1997 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -893,6 +901,7 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-little-foxes-4749): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

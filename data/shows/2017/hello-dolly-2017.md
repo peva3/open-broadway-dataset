@@ -2212,6 +2212,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hello, Dolly!"
+    url: "https://hellodollyonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2223,6 +2229,8 @@ sources:
 # Hello, Dolly!
 
 *Revival musical · opened 20 April 2017 at the Sam S. Shubert Theatre, New York*
+
+**Official website:** [hellodollyonbroadway.com](https://hellodollyonbroadway.com/)
 
 ## Summary
 
@@ -2590,6 +2598,7 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hello-dolly-vault-0000014156): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-dolly-507877): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hellodollyonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

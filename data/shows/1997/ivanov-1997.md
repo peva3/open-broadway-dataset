@@ -735,6 +735,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Ivanov"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/19981203035124/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -746,6 +753,8 @@ sources:
 # Ivanov
 
 *Revival production · opened 20 November 1997 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)
 
 ## Run
 
@@ -972,6 +981,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ivanov-4763): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

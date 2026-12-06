@@ -1614,6 +1614,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Follies"
+    url: "https://folliesbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1625,6 +1631,8 @@ sources:
 # Follies
 
 *Revival musical · opened 12 September 2011 at the Marquis Theatre, New York*
+
+**Official website:** [folliesbroadway.com](https://folliesbroadway.com/)
 
 ## Summary
 
@@ -1960,6 +1968,7 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/follies-marquis-theatre-vault-0000013739): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/follies-490537): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://folliesbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

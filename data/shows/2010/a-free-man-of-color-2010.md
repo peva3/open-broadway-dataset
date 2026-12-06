@@ -997,6 +997,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Free Man Of Color"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1005,6 +1011,8 @@ sources:
 # A Free Man Of Color
 
 *Original play · opened 18 November 2010 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -1285,5 +1293,6 @@ Set in New Orleans in 1802, the play concerns Jacques Cornet, a new-world Don Ju
 - `wikipedia` — [A Free Man of Color](https://en.wikipedia.org/wiki/A_Free_Man_of_Color) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-free-man-of-color-487904): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

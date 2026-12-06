@@ -511,6 +511,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Performers"
+    url: "https://theperformersonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120902195430/http://www.theperformersonbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -519,6 +526,8 @@ sources:
 # The Performers
 
 *Original play · opened 14 November 2012 at the Longacre Theatre, New York*
+
+**Official website:** [theperformersonbroadway.com](https://theperformersonbroadway.com/) · [archived](https://web.archive.org/web/20120902195430/http://www.theperformersonbroadway.com:80/)
 
 ## Summary
 
@@ -713,4 +722,5 @@ The Performers is a romantic comedy set during the Adult Film Awards in Las Vega
 - `wikipedia` — [The Performers (play)](https://en.wikipedia.org/wiki/The_Performers_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-performers-longacre-theatre-vault-0000013972): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-performers-493214): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theperformersonbroadway.com/) ([archived](https://web.archive.org/web/20120902195430/http://www.theperformersonbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

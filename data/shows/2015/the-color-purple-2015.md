@@ -1415,6 +1415,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Color Purple"
+    url: "https://colorpurple.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1426,6 +1432,8 @@ sources:
 # The Color Purple
 
 *Revival musical · opened 10 December 2015 at the Bernard B. Jacobs Theatre, New York*
+
+**Official website:** [colorpurple.com](https://colorpurple.com/)
 
 ## Summary
 
@@ -1723,6 +1731,7 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-color-purple-499928): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://colorpurple.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

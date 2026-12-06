@@ -1188,6 +1188,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Be More Chill"
+    url: "https://bemorechillmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1199,6 +1205,8 @@ sources:
 # Be More Chill
 
 *Original musical · opened 10 March 2019 at the Lyceum Theatre, New York*
+
+**Official website:** [bemorechillmusical.com](https://bemorechillmusical.com/)
 
 ## Summary
 
@@ -1473,6 +1481,7 @@ Afterward, the SQUIP informs Jeremy that Christine won't date him until his soci
 - `wikipedia` — [Be More Chill (musical)](https://en.wikipedia.org/wiki/Be_More_Chill_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/be-more-chill-519720): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bemorechillmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

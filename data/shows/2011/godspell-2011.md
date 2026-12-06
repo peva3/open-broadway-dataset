@@ -957,6 +957,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Godspell"
+    url: "https://godspell.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -965,6 +971,8 @@ sources:
 # Godspell
 
 *Revival musical · opened 07 November 2011 at the Circle in the Square Theatre, New York*
+
+**Official website:** [godspell.com](https://godspell.com/)
 
 ## Summary
 
@@ -1234,4 +1242,5 @@ In an antiphonic chorus, the cast recites the Beatitudes. Judas directs the fina
 - `wikipedia` — [Godspell](https://en.wikipedia.org/wiki/Godspell) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/godspell-circle-in-the-square-theatre-vault-0000013743): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/godspell-490436): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://godspell.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

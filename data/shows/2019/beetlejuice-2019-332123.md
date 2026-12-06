@@ -1812,6 +1812,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Beetlejuice"
+    url: "https://beetlejuicebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1820,6 +1826,8 @@ sources:
 # Beetlejuice
 
 *Original musical · opened 25 April 2019 at the Winter Garden Theatre, New York*
+
+**Official website:** [beetlejuicebroadway.com](https://beetlejuicebroadway.com/)
 
 ## Summary
 
@@ -2153,5 +2161,6 @@ At the dinner party, Barbara and Adam possess Charles, Delia, and their guests (
 - `wikipedia` — [Beetlejuice (musical)](https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beetlejuice-519779): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://beetlejuicebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

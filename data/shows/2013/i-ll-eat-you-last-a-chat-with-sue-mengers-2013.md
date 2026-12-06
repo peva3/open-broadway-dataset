@@ -467,6 +467,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "I'll Eat You Last: A Chat With Sue Mengers"
+    url: "https://illeatyoulast.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -475,6 +481,8 @@ sources:
 # I'll Eat You Last: A Chat With Sue Mengers
 
 *Original play · opened 24 April 2013 at the Booth Theatre, New York*
+
+**Official website:** [illeatyoulast.com](https://illeatyoulast.com/)
 
 ## Run
 
@@ -648,5 +656,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ill-eat-you-last-a-chat-with-sue-mengers-494064): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://illeatyoulast.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

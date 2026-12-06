@@ -1765,6 +1765,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Finding Neverland"
+    url: "https://findingneverlandthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1773,6 +1779,8 @@ sources:
 # Finding Neverland
 
 *Original musical · opened 15 April 2015 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [findingneverlandthemusical.com](https://findingneverlandthemusical.com/)
 
 ## Summary
 
@@ -2136,5 +2144,6 @@ The following synopsis is based on the Broadway version of the show.
 - `wikipedia` — [Finding Neverland (musical)](https://en.wikipedia.org/wiki/Finding_Neverland_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/finding-neverland-498337): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://findingneverlandthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

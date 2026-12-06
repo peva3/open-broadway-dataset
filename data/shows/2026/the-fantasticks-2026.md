@@ -415,6 +415,13 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Fantasticks"
+    url: "https://2st.com/shows/the-fantasticks"
+    archived_url: "https://web.archive.org/web/20260709152928/https://2st.com/shows/the-fantasticks"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -423,6 +430,8 @@ sources:
 # The Fantasticks
 
 *Original musical · opened 16 November 2026 at the Helen Hayes Theatre, New York*
+
+**Official website:** [2st.com](https://2st.com/shows/the-fantasticks) · [archived](https://web.archive.org/web/20260709152928/https://2st.com/shows/the-fantasticks)
 
 ## Run
 
@@ -609,4 +618,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://2st.com/shows/the-fantasticks) ([archived](https://web.archive.org/web/20260709152928/https://2st.com/shows/the-fantasticks)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -631,6 +631,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Driving Miss Daisy"
+    url: "https://daisyonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -642,6 +648,8 @@ sources:
 # Driving Miss Daisy
 
 *Original play · opened 25 October 2010 at the John Golden Theatre, New York*
+
+**Official website:** [daisyonbroadway.com](https://daisyonbroadway.com/)
 
 ## Summary
 
@@ -844,5 +852,6 @@ No cast recordings, film or television adaptations recorded yet.
 - `wikipedia` — [Driving Miss Daisy (play)](https://en.wikipedia.org/wiki/Driving_Miss_Daisy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/driving-miss-daisy-john-golden-theatre-vault-0000013657): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/driving-miss-daisy-488275): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://daisyonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -767,6 +767,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Floyd Collins"
+    url: "https://lct.org/shows/floyd-collins"
+    archived_url: "https://web.archive.org/web/20250530235624/https://www.lct.org/shows/floyd-collins/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -778,6 +785,8 @@ sources:
 # Floyd Collins
 
 *Original musical · opened 21 April 2025 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/shows/floyd-collins) · [archived](https://web.archive.org/web/20250530235624/https://www.lct.org/shows/floyd-collins/)
 
 ## Run
 
@@ -1009,6 +1018,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025): production synopsis.
+- `official-site` — [Official website](https://lct.org/shows/floyd-collins) ([archived](https://web.archive.org/web/20250530235624/https://www.lct.org/shows/floyd-collins/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

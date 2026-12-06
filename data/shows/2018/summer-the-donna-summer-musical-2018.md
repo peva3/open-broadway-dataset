@@ -1038,6 +1038,12 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Summer: The Donna Summer Musical"
+    url: "https://thedonnasummermusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1049,6 +1055,8 @@ sources:
 # Summer: The Donna Summer Musical
 
 *Original musical · opened 23 April 2018 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [thedonnasummermusical.com](https://thedonnasummermusical.com/)
 
 ## Summary
 
@@ -1332,6 +1340,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Summer: The Donna Summer Musical](https://en.wikipedia.org/wiki/Summer%3A_The_Donna_Summer_Musical) (CC BY-SA).
+- `official-site` — [Official website](https://thedonnasummermusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

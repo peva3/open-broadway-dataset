@@ -589,6 +589,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive"
+    url: "https://potusbway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -600,6 +606,8 @@ sources:
 # POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive
 
 *Original play · opened 27 April 2022 at the Sam S. Shubert Theatre, New York*
+
+**Official website:** [potusbway.com](https://potusbway.com/)
 
 ## Run
 
@@ -786,6 +794,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/potus-or-behind-every-great-dumbass-are-seven-women-trying-to-keep-him-alive-broadway-sam-s-shubert-theatre-2022): production synopsis.
+- `official-site` — [Official website](https://potusbway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

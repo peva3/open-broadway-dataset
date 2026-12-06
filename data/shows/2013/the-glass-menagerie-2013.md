@@ -886,6 +886,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Glass Menagerie"
+    url: "https://theglassmenageriebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -897,6 +903,8 @@ sources:
 # The Glass Menagerie
 
 *Revival play · opened 26 September 2013 at the Booth Theatre, New York*
+
+**Official website:** [theglassmenageriebroadway.com](https://theglassmenageriebroadway.com/)
 
 ## Summary
 
@@ -1122,6 +1130,7 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-glass-menagerie-494802): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theglassmenageriebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

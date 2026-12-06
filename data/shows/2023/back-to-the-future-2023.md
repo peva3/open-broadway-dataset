@@ -1369,6 +1369,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Back To The Future"
+    url: "https://backtothefuturemusical.com/new-york"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1380,6 +1386,8 @@ sources:
 # Back To The Future
 
 *Original production · opened 03 August 2023 at the Winter Garden Theatre, New York*
+
+**Official website:** [backtothefuturemusical.com](https://backtothefuturemusical.com/new-york)
 
 ## Run
 
@@ -1660,6 +1668,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/back-to-the-future-broadway-winter-garden-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://backtothefuturemusical.com/new-york).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

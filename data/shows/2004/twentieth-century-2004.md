@@ -679,6 +679,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Twentieth Century"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -690,6 +697,8 @@ sources:
 # Twentieth Century
 
 *Revival play · opened 25 March 2004 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -909,6 +918,7 @@ The Hecht-MacArthur comedy is set in the observation car of the 20th Century Lim
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twentieth Century (play)](https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twentieth-century-12294): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

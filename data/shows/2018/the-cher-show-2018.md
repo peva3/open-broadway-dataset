@@ -1514,6 +1514,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Cher Show"
+    url: "https://thechershowbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1525,6 +1531,8 @@ sources:
 # The Cher Show
 
 *Original musical · opened 03 December 2018 at the Neil Simon Theatre, New York*
+
+**Official website:** [thechershowbroadway.com](https://thechershowbroadway.com/)
 
 ## Summary
 
@@ -1859,6 +1867,7 @@ The Cher Show is based on the life of Cherilyn Sarkisian La Piere Bono Allman or
 - `wikipedia` — [The Cher Show (musical)](https://en.wikipedia.org/wiki/The_Cher_Show_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cher-show-518460): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thechershowbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

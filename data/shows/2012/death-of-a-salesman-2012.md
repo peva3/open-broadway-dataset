@@ -891,6 +891,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Death of a Salesman"
+    url: "https://deathofasalesmanbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -902,6 +908,8 @@ sources:
 # Death of a Salesman
 
 *Revival play · opened 15 March 2012 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [deathofasalesmanbroadway.com](https://deathofasalesmanbroadway.com/)
 
 ## Summary
 
@@ -1125,6 +1133,7 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-of-a-salesman-491286): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://deathofasalesmanbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

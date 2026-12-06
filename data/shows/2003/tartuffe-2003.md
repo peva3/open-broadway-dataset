@@ -809,6 +809,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Tartuffe"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -820,6 +826,8 @@ sources:
 # Tartuffe
 
 *Revival play · opened 09 January 2003 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1068,6 +1076,7 @@ The entire family is thankful that it has escaped the mortification of both Orgo
 - `wikipedia` — [Tartuffe](https://en.wikipedia.org/wiki/Tartuffe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tartuffe-american-airlines-theatre-vault-0000010387): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tartuffe-13308): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

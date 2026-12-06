@@ -1551,6 +1551,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Tina: The Tina Turner Musical"
+    url: "https://tinaonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1562,6 +1568,8 @@ sources:
 # Tina: The Tina Turner Musical
 
 *Original musical · opened 07 November 2019 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [tinaonbroadway.com](https://tinaonbroadway.com/)
 
 ## Summary
 
@@ -1886,6 +1894,7 @@ Tina and Ike get into another violent fight, causing Tina to run away. …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tina (musical)](https://en.wikipedia.org/wiki/Tina_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020): production synopsis.
+- `official-site` — [Official website](https://tinaonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -2332,6 +2332,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "War Horse"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/20110606023724/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2343,6 +2350,8 @@ sources:
 # War Horse
 
 *Original play · opened 14 April 2011 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/20110606023724/http://www.lct.org:80/)
 
 ## Summary
 
@@ -2761,6 +2770,7 @@ Behind the lines, in a British encampment, Albert tells his story to a nurse jus
 - `wikipedia` — [War Horse (play)](https://en.wikipedia.org/wiki/War_Horse_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/war-horse-488128): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/20110606023724/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

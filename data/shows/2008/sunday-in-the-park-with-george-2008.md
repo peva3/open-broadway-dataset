@@ -1378,6 +1378,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Sunday in the Park with George"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20080513103635/http://www.roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1389,6 +1396,8 @@ sources:
 # Sunday in the Park with George
 
 *Revival musical · opened 21 February 2008 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20080513103635/http://www.roundabouttheatre.org/)
 
 ## Summary
 
@@ -1718,6 +1727,7 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 - `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sunday-in-the-park-with-george-457137): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20080513103635/http://www.roundabouttheatre.org/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

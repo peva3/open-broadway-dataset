@@ -1121,6 +1121,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Last Ship"
+    url: "https://thelastshipbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1132,6 +1138,8 @@ sources:
 # The Last Ship
 
 *Original musical · opened 26 October 2014 at the Neil Simon Theatre, New York*
+
+**Official website:** [thelastshipbroadway.com](https://thelastshipbroadway.com/)
 
 ## Summary
 
@@ -1423,6 +1431,7 @@ The Last Ship was initially inspired by Sting's 1991 album The Soul Cages and St
 - `wikipedia` — [The Last Ship (musical)](https://en.wikipedia.org/wiki/The_Last_Ship_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-last-ship-neil-simon-theatre-vault-0000014056): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-last-ship-496367): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thelastshipbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

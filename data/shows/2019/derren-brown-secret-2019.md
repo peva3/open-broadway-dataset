@@ -397,6 +397,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Derren Brown: Secret"
+    url: "https://derrenbrownsecret.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -405,6 +411,8 @@ sources:
 # Derren Brown: Secret
 
 *Original play · opened 15 September 2019 at the Cort Theatre, New York*
+
+**Official website:** [derrenbrownsecret.com](https://derrenbrownsecret.com/)
 
 ## Run
 
@@ -564,4 +572,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/derren-brown-secretcort-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/derren-brown-secret-522958): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://derrenbrownsecret.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.

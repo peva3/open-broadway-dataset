@@ -618,6 +618,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Man For All Seasons"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -626,6 +632,8 @@ sources:
 # A Man For All Seasons
 
 *Revival play · opened 07 October 2008 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -838,5 +846,6 @@ Robert Bolt's historical drama follows Sir Thomas More, the 16th-century Chancel
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-man-for-all-seasons-479103): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

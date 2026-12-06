@@ -429,6 +429,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Glengarry Glen Ross"
+    url: "https://glengarryonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20250530235638/https://www.glengarryonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -440,6 +447,8 @@ sources:
 # Glengarry Glen Ross
 
 *Revival play · opened 31 March 2025 at the Palace Theatre, New York*
+
+**Official website:** [glengarryonbroadway.com](https://glengarryonbroadway.com/) · [archived](https://web.archive.org/web/20250530235638/https://www.glengarryonbroadway.com/)
 
 ## Run
 
@@ -602,6 +611,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/glengarry-glen-ross-broadway-palace-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://glengarryonbroadway.com/) ([archived](https://web.archive.org/web/20250530235638/https://www.glengarryonbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

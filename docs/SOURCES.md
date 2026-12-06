@@ -84,6 +84,37 @@ carries one open licence.
   reports week-ending dates, so a production's first reported week is an upper
   bound on its opening, not the opening date itself.
 
+### Official production websites — links, archived on demand
+
+- **What:** the production's own website, where one survives. The record stores
+  the URL, host label, capture date and, when available, a Wayback Machine
+  snapshot. It does **not** store marketing copy, plot text or cast lists from
+  these pages.
+- **Discovery:** the social-link block on each Playbill production page. Playbill
+  groups the official site with Facebook, Instagram, X and ticketing links;
+  `scripts/fetch_official_sites.py` classifies those links and picks the
+  production or institutional site. Institutional pages (Lincoln Center
+  Theater, Roundabout, MTC, Second Stage and similar) are accepted when the
+  production has no dedicated domain.
+- **Coverage:** **693 of 1,240 productions opening in 1995 or later** have a
+  discoverable official link (492 production sites, 201 institutional pages).
+  Coverage is sparse before 2010 and strong after it: 5% in 1995, 44% in 2008,
+  58% in 2010, 88% in 2011 and 83–100% from 2013 onward. Playbill's older pages
+  usually have no social block, so a missing link is a source gap, not evidence
+  that no site existed.
+- **Archive:** `scripts/fetch_official_sites.py archive` queries the Wayback CDX
+  API for a snapshot near the opening year and stores a gzipped record under
+  `data/cache/official_sites/wayback/`. Of the 693 links, 168 produced a usable
+  HTML snapshot. Old sites are often framesets, splash pages or
+  JavaScript shells; the archive is recorded as provenance, not mined for
+  credits.
+- **Use here:** the optional `official-site` source entry in a production's
+  `sources:` list, and a visible Official website link on the generated site.
+  A Wayback URL is included only when a snapshot was actually retrieved.
+- **Limits:** this is link discovery, not a second credit source. A sample of
+  the 693 linked shows found only six that still lacked cast, creative or
+  producer rows. Official pages largely repeat Playbill and archived IBDB data.
+
 ### Playbill Vault — show index and full credits
 
 - **What:** the production record (title, Broadway theatre, first preview,

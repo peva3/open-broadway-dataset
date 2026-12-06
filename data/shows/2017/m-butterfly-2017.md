@@ -678,6 +678,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "M. Butterfly"
+    url: "https://mbutterflybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -686,6 +692,8 @@ sources:
 # M. Butterfly
 
 *Revival play · opened 26 October 2017 at the Cort Theatre, New York*
+
+**Official website:** [mbutterflybroadway.com](https://mbutterflybroadway.com/)
 
 ## Summary
 
@@ -910,4 +918,5 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 - `wikipedia` — [M. Butterfly](https://en.wikipedia.org/wiki/M._Butterfly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/m-butterfly-cort-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/m-butterfly-515103): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://mbutterflybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

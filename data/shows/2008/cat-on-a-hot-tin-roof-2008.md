@@ -670,6 +670,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Cat on a Hot Tin Roof"
+    url: "https://cat2008onbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -678,6 +684,8 @@ sources:
 # Cat on a Hot Tin Roof
 
 *Revival play · opened 06 March 2008 at the Broadhurst Theatre, New York*
+
+**Official website:** [cat2008onbroadway.com](https://cat2008onbroadway.com/)
 
 ## Summary
 
@@ -905,5 +913,6 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-broadhurst-theatre-vault-0000001990): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cat-on-a-hot-tin-roof-474986): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://cat2008onbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

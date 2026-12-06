@@ -539,6 +539,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Parisian Woman"
+    url: "https://parisianwomanbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -547,6 +553,8 @@ sources:
 # The Parisian Woman
 
 *Original play · opened 30 November 2017 at the Hudson Theatre, New York*
+
+**Official website:** [parisianwomanbroadway.com](https://parisianwomanbroadway.com/)
 
 ## Summary
 
@@ -742,4 +750,5 @@ Chloe, a socialite armed with charm and wit, comes to terms with politics, her p
 - `wikipedia` — [The Parisian Woman](https://en.wikipedia.org/wiki/The_Parisian_Woman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/parisianwomanopening): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-parisian-woman-515423): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://parisianwomanbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

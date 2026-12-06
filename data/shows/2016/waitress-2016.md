@@ -2668,6 +2668,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Waitress"
+    url: "https://waitressthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -2679,6 +2685,8 @@ sources:
 # Waitress
 
 *Original musical · opened 24 April 2016 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [waitressthemusical.com](https://waitressthemusical.com/)
 
 ## Summary
 
@@ -3069,6 +3077,7 @@ Jenna …
 - `wikipedia` — [Waitress (musical)](https://en.wikipedia.org/wiki/Waitress_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waitress-502861): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://waitressthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

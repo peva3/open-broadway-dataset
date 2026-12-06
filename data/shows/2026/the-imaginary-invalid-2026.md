@@ -407,6 +407,13 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Imaginary Invalid"
+    url: "https://roundabouttheatre.org/production/2026-2027-season/the-imaginary-invalid"
+    archived_url: "https://web.archive.org/web/20260703090026/https://www.roundabouttheatre.org/production/2026-2027-season/the-imaginary-invalid/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -415,6 +422,8 @@ sources:
 # The Imaginary Invalid
 
 *Revival musical · opened 22 October 2026 at the Todd Haimes Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/production/2026-2027-season/the-imaginary-invalid) · [archived](https://web.archive.org/web/20260703090026/https://www.roundabouttheatre.org/production/2026-2027-season/the-imaginary-invalid/)
 
 ## Run
 
@@ -595,4 +604,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://roundabouttheatre.org/production/2026-2027-season/the-imaginary-invalid) ([archived](https://web.archive.org/web/20260703090026/https://www.roundabouttheatre.org/production/2026-2027-season/the-imaginary-invalid/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

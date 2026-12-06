@@ -480,6 +480,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Prayer for the French Republic"
+    url: "https://manhattantheatreclub.com/shows/2023-24-season/prayer-for-the-french-republic"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -491,6 +497,8 @@ sources:
 # Prayer for the French Republic
 
 *Original play · opened 09 January 2024 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/shows/2023-24-season/prayer-for-the-french-republic)
 
 ## Run
 
@@ -674,6 +682,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://manhattantheatreclub.com/shows/2023-24-season/prayer-for-the-french-republic).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

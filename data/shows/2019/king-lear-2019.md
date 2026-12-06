@@ -753,6 +753,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "King Lear"
+    url: "https://kinglearonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -764,6 +770,8 @@ sources:
 # King Lear
 
 *Revival play · opened 04 April 2019 at the Cort Theatre, New York*
+
+**Official website:** [kinglearonbroadway.com](https://kinglearonbroadway.com/)
 
 ## Summary
 
@@ -996,6 +1004,7 @@ Regan declares she will marry Edmund, not knowing she has been poisoned by Goner
 - `wikipedia` — [King Lear](https://en.wikipedia.org/wiki/King_Lear) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-learcort-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-lear-519767): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://kinglearonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

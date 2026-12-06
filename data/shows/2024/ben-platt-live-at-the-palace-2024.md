@@ -237,6 +237,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Ben Platt: Live at the Palace"
+    url: "https://benplattmusic.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -245,6 +251,8 @@ sources:
 # Ben Platt: Live at the Palace
 
 *Original production · opened 28 May 2024 at the Palace Theatre, New York*
+
+**Official website:** [benplattmusic.com](https://benplattmusic.com/)
 
 ## Run
 
@@ -395,4 +403,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/ben-platt-live-at-the-palace-broadway-palace-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://benplattmusic.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

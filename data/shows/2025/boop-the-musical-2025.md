@@ -1141,6 +1141,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "BOOP! The Musical"
+    url: "https://boopthemusical.com/"
+    archived_url: "https://web.archive.org/web/20241219023505/https://boopthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1152,6 +1159,8 @@ sources:
 # BOOP! The Musical
 
 *Original musical · opened 05 April 2025 at the Broadhurst Theatre, New York*
+
+**Official website:** [boopthemusical.com](https://boopthemusical.com/) · [archived](https://web.archive.org/web/20241219023505/https://boopthemusical.com/)
 
 ## Run
 
@@ -1409,6 +1418,7 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://boopthemusical.com/) ([archived](https://web.archive.org/web/20241219023505/https://boopthemusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1392,6 +1392,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Cabaret"
+    url: "https://cabaretmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1403,6 +1409,8 @@ sources:
 # Cabaret
 
 *Revival musical · opened 24 April 2014 at the Studio 54, New York*
+
+**Official website:** [cabaretmusical.com](https://cabaretmusical.com/)
 
 ## Summary
 
@@ -1736,6 +1744,7 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cabaret-studio-54-vault-0000014038): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cabaret-495251): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://cabaretmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1033,6 +1033,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "On A Clear Day You Can See Forever"
+    url: "https://onacleardaybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1044,6 +1050,8 @@ sources:
 # On A Clear Day You Can See Forever
 
 *Revival musical · opened 11 December 2011 at the St. James Theatre, New York*
+
+**Official website:** [onacleardaybroadway.com](https://onacleardaybroadway.com/)
 
 ## Summary
 
@@ -1329,6 +1337,7 @@ Daisy goes to the airport, ready to return home. Her ESP powers warn her that th
 - `wikipedia` — [On a Clear Day You Can See Forever](https://en.wikipedia.org/wiki/On_a_Clear_Day_You_Can_See_Forever) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-a-clear-day-you-can-see-forever-st-james-theatre-vault-0000013746): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-a-clear-day-you-can-see-forever-490538): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://onacleardaybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

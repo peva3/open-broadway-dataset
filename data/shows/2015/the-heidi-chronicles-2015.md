@@ -688,6 +688,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Heidi Chronicles"
+    url: "https://theheidichroniclesonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -699,6 +705,8 @@ sources:
 # The Heidi Chronicles
 
 *Revival play · opened 19 March 2015 at the Music Box Theatre, New York*
+
+**Official website:** [theheidichroniclesonbroadway.com](https://theheidichroniclesonbroadway.com/)
 
 ## Summary
 
@@ -912,6 +920,7 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-heidi-chronicles-498692): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theheidichroniclesonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

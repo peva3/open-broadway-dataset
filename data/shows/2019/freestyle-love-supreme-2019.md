@@ -620,6 +620,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Freestyle Love Supreme"
+    url: "https://freestylelovesupreme.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -628,6 +634,8 @@ sources:
 # Freestyle Love Supreme
 
 *Original musical · opened 02 October 2019 at the Booth Theatre, New York*
+
+**Official website:** [freestylelovesupreme.com](https://freestylelovesupreme.com/)
 
 ## Summary
 
@@ -828,4 +836,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Freestyle Love Supreme](https://en.wikipedia.org/wiki/Freestyle_Love_Supreme) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/freestyle-love-supreme-522984): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://freestylelovesupreme.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

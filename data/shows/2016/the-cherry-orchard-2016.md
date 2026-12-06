@@ -638,6 +638,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Cherry Orchard"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -646,6 +652,8 @@ sources:
 # The Cherry Orchard
 
 *Revival play · opened 16 October 2016 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -887,4 +895,5 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-american-airlines-theatre-vault-0000014151): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-503847): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

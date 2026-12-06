@@ -11343,6 +11343,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Wicked"
+    url: "https://wickedthemusical.com/"
+    archived_url: "https://web.archive.org/web/20030923141016/http://wickedthemusical.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -11354,6 +11361,8 @@ sources:
 # Wicked
 
 *Original musical · opened 30 October 2003 at the Gershwin Theatre, New York*
+
+**Official website:** [wickedthemusical.com](https://wickedthemusical.com/) · [archived](https://web.archive.org/web/20030923141016/http://wickedthemusical.com:80/)
 
 ## Summary
 
@@ -12406,6 +12415,7 @@ Elphaba returns to the Emerald City to free the Wizard's monkey servants, but th
 - `wikipedia` — [Wicked (musical)](https://en.wikipedia.org/wiki/Wicked_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wicked-broadway-gershwin-theatre-2003): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wicked-13485): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://wickedthemusical.com/) ([archived](https://web.archive.org/web/20030923141016/http://wickedthemusical.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

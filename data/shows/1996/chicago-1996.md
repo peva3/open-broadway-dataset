@@ -12233,6 +12233,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Chicago"
+    url: "https://chicagothemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -12244,6 +12250,8 @@ sources:
 # Chicago
 
 *Revival musical · opened 14 November 1996 at the Ambassador Theatre, New York*
+
+**Official website:** [chicagothemusical.com](https://chicagothemusical.com/)
 
 ## Summary
 
@@ -13116,6 +13124,7 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chicago-4804): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://chicagothemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

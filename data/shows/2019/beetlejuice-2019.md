@@ -855,6 +855,12 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Beetlejuice"
+    url: "https://beetlejuicebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -866,6 +872,8 @@ sources:
 # Beetlejuice
 
 *Revival musical · opened 25 April 2019 at the Winter Garden Theatre, London*
+
+**Official website:** [beetlejuicebroadway.com](https://beetlejuicebroadway.com/)
 
 ## Run
 
@@ -1015,5 +1023,6 @@ Flags: `non-new-york-venue`, `no-understudies`, `no-wikipedia-match`, `discovere
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://beetlejuicebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

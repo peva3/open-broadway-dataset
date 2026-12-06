@@ -843,6 +843,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Angels in America"
+    url: "https://angelsbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -851,6 +857,8 @@ sources:
 # Angels in America
 
 *Revival play · opened 25 March 2018 at the Neil Simon Theatre, New York*
+
+**Official website:** [angelsbroadway.com](https://angelsbroadway.com/)
 
 ## Summary
 
@@ -1078,4 +1086,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angels in America](https://en.wikipedia.org/wiki/Angels_in_America) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/angels-in-america-millennium-approaches-neil-simon-theatre-2017-2018): production synopsis.
+- `official-site` — [Official website](https://angelsbroadway.com/).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

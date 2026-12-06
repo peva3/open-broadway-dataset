@@ -3220,6 +3220,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Rock of Ages"
+    url: "https://rockofagesmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -3231,6 +3237,8 @@ sources:
 # Rock of Ages
 
 *Original musical · opened 07 April 2009 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [rockofagesmusical.com](https://rockofagesmusical.com/)
 
 ## Summary
 
@@ -3653,6 +3661,7 @@ Hertz and Franz begin demolition on the Sunset Strip, alienating them from each 
 - `wikipedia` — [Rock of Ages (musical)](https://en.wikipedia.org/wiki/Rock_of_Ages_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rock-of-ages-482291): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://rockofagesmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

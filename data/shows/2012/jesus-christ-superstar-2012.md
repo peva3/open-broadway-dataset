@@ -1142,6 +1142,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jesus Christ Superstar"
+    url: "https://superstaronbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1153,6 +1159,8 @@ sources:
 # Jesus Christ Superstar
 
 *Revival musical · opened 22 March 2012 at the Neil Simon Theatre, New York*
+
+**Official website:** [superstaronbroadway.com](https://superstaronbroadway.com/)
 
 ## Summary
 
@@ -1453,6 +1461,7 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 - `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jesus-christ-superstar-neil-simon-theatre-vault-0000013824): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jesus-christ-superstar-490940): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://superstaronbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

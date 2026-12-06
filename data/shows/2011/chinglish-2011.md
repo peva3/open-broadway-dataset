@@ -721,6 +721,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Chinglish"
+    url: "https://chinglishbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -729,6 +735,8 @@ sources:
 # Chinglish
 
 *Original play · opened 27 October 2011 at the Longacre Theatre, New York*
+
+**Official website:** [chinglishbroadway.com](https://chinglishbroadway.com/)
 
 ## Summary
 
@@ -954,5 +962,6 @@ The U.S. and China are at a critical moment in history—each nation is deeply i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chinglish (play)](https://en.wikipedia.org/wiki/Chinglish_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chinglish-490700): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://chinglishbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

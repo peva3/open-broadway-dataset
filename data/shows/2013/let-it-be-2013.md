@@ -380,6 +380,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Let It Be"
+    url: "https://letitbebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -388,6 +394,8 @@ sources:
 # Let It Be
 
 *Original concert · opened 24 July 2013 at the St. James Theatre, New York*
+
+**Official website:** [letitbebroadway.com](https://letitbebroadway.com/)
 
 ## Run
 
@@ -558,4 +566,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/let-it-be-st-james-theatre-vault-0000014014): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/let-it-be-494772): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://letitbebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

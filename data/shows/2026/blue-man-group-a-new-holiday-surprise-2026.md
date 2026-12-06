@@ -227,6 +227,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Blue Man Group \"A New Holiday Surprise\""
+    url: "https://blueman.com/holiday-tour"
+    archived_url: "https://web.archive.org/web/20261008015138/https://www.blueman.com/holiday-tour"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -235,6 +242,8 @@ sources:
 # Blue Man Group "A New Holiday Surprise"
 
 *Original production · opened 17 November 2026 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [blueman.com](https://blueman.com/holiday-tour) · [archived](https://web.archive.org/web/20261008015138/https://www.blueman.com/holiday-tour)
 
 ## Run
 
@@ -389,4 +398,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/blue-man-group-a-new-holiday-surprise-broadway-lunt-fontanne-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://blueman.com/holiday-tour) ([archived](https://web.archive.org/web/20261008015138/https://www.blueman.com/holiday-tour)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

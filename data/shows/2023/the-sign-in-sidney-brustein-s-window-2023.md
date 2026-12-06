@@ -569,6 +569,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Sign in Sidney Brustein's Window"
+    url: "https://thesignonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -580,6 +586,8 @@ sources:
 # The Sign in Sidney Brustein's Window
 
 *Revival play · opened 27 April 2023 at the James Earl Jones Theatre, New York*
+
+**Official website:** [thesignonbroadway.com](https://thesignonbroadway.com/)
 
 ## Run
 
@@ -754,6 +762,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://thesignonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

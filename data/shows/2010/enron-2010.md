@@ -843,6 +843,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Enron"
+    url: "https://https://www.facebook.com/EnronOnBroadway"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -854,6 +860,8 @@ sources:
 # Enron
 
 *Original play · opened 27 April 2010 at the Broadhurst Theatre, New York*
+
+**Official website:** [https:](https://https://www.facebook.com/EnronOnBroadway)
 
 ## Summary
 
@@ -1088,6 +1096,7 @@ The play concerns the financial scandal and collapse of Enron, the American ener
 - `wikipedia` — [Enron (play)](https://en.wikipedia.org/wiki/Enron_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/enron-broadhurst-theatre-vault-0000001986): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/enron-485537): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://https://www.facebook.com/EnronOnBroadway).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

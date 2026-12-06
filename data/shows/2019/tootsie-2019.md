@@ -1773,6 +1773,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Tootsie"
+    url: "https://tootsiemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1784,6 +1790,8 @@ sources:
 # Tootsie
 
 *Original musical · opened 23 April 2019 at the Marquis Theatre, New York*
+
+**Official website:** [tootsiemusical.com](https://tootsiemusical.com/)
 
 ## Summary
 
@@ -2117,6 +2125,7 @@ Michael heads back home to tell Jeff about his day with Julie, which is interrup
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tootsie (musical)](https://en.wikipedia.org/wiki/Tootsie_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tootsie-519394): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://tootsiemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

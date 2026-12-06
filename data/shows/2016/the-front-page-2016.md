@@ -943,6 +943,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Front Page"
+    url: "https://thefrontpagebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -954,6 +960,8 @@ sources:
 # The Front Page
 
 *Revival play · opened 20 October 2016 at the Broadhurst Theatre, New York*
+
+**Official website:** [thefrontpagebroadway.com](https://thefrontpagebroadway.com/)
 
 ## Summary
 
@@ -1185,6 +1193,7 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/15001): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-front-page-508298): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thefrontpagebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

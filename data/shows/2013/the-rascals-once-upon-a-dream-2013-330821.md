@@ -222,11 +222,19 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Rascals: Once Upon a Dream"
+    url: "https://rascalsbway.com/"
+    retrieved: "2026-12-06"
 ---
 
 # The Rascals: Once Upon a Dream
 
 *Revival concert · opened 16 December 2013 at the Richard Rodgers Theatre, New York*
+
+**Official website:** [rascalsbway.com](https://rascalsbway.com/)
 
 ## Run
 
@@ -356,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://rascalsbway.com/).

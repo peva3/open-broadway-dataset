@@ -2200,6 +2200,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Anything Goes"
+    url: "https://anythinggoesonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110608135126/http://www.anythinggoesonbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -2211,6 +2218,8 @@ sources:
 # Anything Goes
 
 *Revival musical · opened 07 April 2011 at the Stephen Sondheim Theatre, New York*
+
+**Official website:** [anythinggoesonbroadway.com](https://anythinggoesonbroadway.com/) · [archived](https://web.archive.org/web/20110608135126/http://www.anythinggoesonbroadway.com:80/)
 
 ## Summary
 
@@ -2620,6 +2629,7 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anything-goes-488371): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://anythinggoesonbroadway.com/) ([archived](https://web.archive.org/web/20110608135126/http://www.anythinggoesonbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

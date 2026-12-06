@@ -474,6 +474,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Inter Alia"
+    url: "https://interaliabroadway.com/"
+    archived_url: "https://web.archive.org/web/20260602053718/https://interaliabroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -482,6 +489,8 @@ sources:
 # Inter Alia
 
 *Original play · opened 01 December 2026 at the Music Box Theatre, New York*
+
+**Official website:** [interaliabroadway.com](https://interaliabroadway.com/) · [archived](https://web.archive.org/web/20260602053718/https://interaliabroadway.com/)
 
 ## Run
 
@@ -655,4 +664,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/inter-alia-broadway-music-box-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://interaliabroadway.com/) ([archived](https://web.archive.org/web/20260602053718/https://interaliabroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

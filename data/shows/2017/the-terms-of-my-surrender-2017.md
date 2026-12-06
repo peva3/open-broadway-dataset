@@ -409,6 +409,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Terms of My Surrender"
+    url: "https://michaelmooreonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -417,6 +423,8 @@ sources:
 # The Terms of My Surrender
 
 *Original play · opened 10 August 2017 at the Belasco Theatre, New York*
+
+**Official website:** [michaelmooreonbroadway.com](https://michaelmooreonbroadway.com/)
 
 ## Run
 
@@ -587,4 +595,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/michael-moore-the-terms-of-my-surrender-belasco-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-terms-of-my-surrender-514772): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://michaelmooreonbroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.

@@ -1005,6 +1005,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Golden Boy"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1016,6 +1022,8 @@ sources:
 # Golden Boy
 
 *Original play · opened 06 December 2012 at the Belasco Theatre, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -1265,6 +1273,7 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-boy-493270): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

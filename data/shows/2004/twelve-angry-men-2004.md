@@ -898,6 +898,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Twelve Angry Men"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -909,6 +916,8 @@ sources:
 # Twelve Angry Men
 
 *Original play · opened 28 October 2004 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)
 
 ## Run
 
@@ -1140,6 +1149,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/twelve-angry-men-382999): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

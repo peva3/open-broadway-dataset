@@ -577,6 +577,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "An Enemy of the People"
+    url: "https://manhattantheatreclub.com/"
+    archived_url: "https://web.archive.org/web/20120531140614/http://www.manhattantheatreclub.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -585,6 +592,8 @@ sources:
 # An Enemy of the People
 
 *Original play · opened 27 September 2012 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/) · [archived](https://web.archive.org/web/20120531140614/http://www.manhattantheatreclub.com:80/)
 
 ## Summary
 
@@ -791,4 +800,5 @@ A small-town doctor considers himself a proud, upstanding member of his close-kn
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-samuel-j-friedman-theatre-vault-0000013958): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-enemy-of-the-people-492979): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/) ([archived](https://web.archive.org/web/20120531140614/http://www.manhattantheatreclub.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

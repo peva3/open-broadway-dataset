@@ -506,6 +506,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Sylvia"
+    url: "https://sylviabroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -514,6 +520,8 @@ sources:
 # Sylvia
 
 *Revival play · opened 27 October 2015 at the Cort Theatre, New York*
+
+**Official website:** [sylviabroadway.com](https://sylviabroadway.com/)
 
 ## Summary
 
@@ -704,5 +712,6 @@ The last scene is directed toward the audience. Sylvia has died, and Greg and Ka
 - `wikipedia` — [Sylvia (play)](https://en.wikipedia.org/wiki/Sylvia_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/sylvia-cort-theatre-vault-0000014131): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sylvia-501241): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://sylviabroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

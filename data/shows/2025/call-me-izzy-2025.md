@@ -413,6 +413,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Call Me Izzy"
+    url: "https://callmeizzyplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -421,6 +427,8 @@ sources:
 # Call Me Izzy
 
 *Original play · opened 12 June 2025 at the Studio 54, New York*
+
+**Official website:** [callmeizzyplay.com](https://callmeizzyplay.com/)
 
 ## Run
 
@@ -584,5 +592,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/call-me-izzy-broadway-studio-54-2025): production synopsis.
+- `official-site` — [Official website](https://callmeizzyplay.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

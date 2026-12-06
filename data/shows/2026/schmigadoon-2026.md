@@ -1363,6 +1363,13 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Schmigadoon!"
+    url: "https://schmigadoonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20260608073559/https://schmigadoonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1374,6 +1381,8 @@ sources:
 # Schmigadoon!
 
 *Original musical · opened 20 April 2026 at the Nederlander Theatre, New York*
+
+**Official website:** [schmigadoonbroadway.com](https://schmigadoonbroadway.com/) · [archived](https://web.archive.org/web/20260608073559/https://schmigadoonbroadway.com/)
 
 ## Run
 
@@ -1637,6 +1646,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://schmigadoonbroadway.com/) ([archived](https://web.archive.org/web/20260608073559/https://schmigadoonbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

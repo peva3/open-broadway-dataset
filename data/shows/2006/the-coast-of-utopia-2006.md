@@ -652,6 +652,12 @@ sources:
   - id: "playbill"
     fields:
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Coast of Utopia"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -660,6 +666,8 @@ sources:
 # The Coast of Utopia
 
 *Original play · opened 21 December 2006 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -810,5 +818,6 @@ Flags: `no-cast`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Coast of Utopia](https://en.wikipedia.org/wiki/The_Coast_of_Utopia) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764): production synopsis.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -735,6 +735,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Romeo and Juliet"
+    url: "https://romeoandjulietbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -743,6 +749,8 @@ sources:
 # Romeo and Juliet
 
 *Revival play · opened 19 September 2013 at the Richard Rodgers Theatre, New York*
+
+**Official website:** [romeoandjulietbroadway.com](https://romeoandjulietbroadway.com/)
 
 ## Summary
 
@@ -981,4 +989,5 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-richard-rodgers-theatre-vault-0000014005): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/romeo-and-juliet-494555): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://romeoandjulietbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

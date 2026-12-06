@@ -1013,6 +1013,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Wolf Hall: Parts 1 & 2"
+    url: "https://wolfhallbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1021,6 +1027,8 @@ sources:
 # Wolf Hall: Parts 1 & 2
 
 *Original play · opened 09 April 2015 at the Winter Garden Theatre, New York*
+
+**Official website:** [wolfhallbroadway.com](https://wolfhallbroadway.com/)
 
 ## Run
 
@@ -1263,5 +1271,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/productions/wolf-hall-parts-1-2-winter-garden-theatre-vault-0000014083): production synopsis.
+- `official-site` — [Official website](https://wolfhallbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

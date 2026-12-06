@@ -531,6 +531,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Delicate Balance"
+    url: "https://adelicatebalancebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -539,6 +545,8 @@ sources:
 # A Delicate Balance
 
 *Revival play · opened 20 November 2014 at the John Golden Theatre, New York*
+
+**Official website:** [adelicatebalancebroadway.com](https://adelicatebalancebroadway.com/)
 
 ## Summary
 
@@ -721,4 +729,5 @@ Suburban couple Agnes and Tobias, who live with Agnes's alcoholic sister Claire,
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-delicate-balance-john-golden-theatre-vault-0000014064): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-delicate-balance-497118): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://adelicatebalancebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

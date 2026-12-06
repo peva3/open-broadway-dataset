@@ -1621,6 +1621,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Parade"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/19981203035124/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1632,6 +1639,8 @@ sources:
 # Parade
 
 *Original musical · opened 17 December 1998 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)
 
 ## Summary
 
@@ -1993,6 +2002,7 @@ Leo's trial begins, presided over by Judge Roan. A hysterical crowd gathers outs
 - `wikipedia` — [Parade (musical)](https://en.wikipedia.org/wiki/Parade_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/parade-5704): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/19981203035124/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

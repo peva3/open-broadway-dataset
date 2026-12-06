@@ -1577,6 +1577,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Miss Saigon"
+    url: "https://saigonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1588,6 +1594,8 @@ sources:
 # Miss Saigon
 
 *Revival musical · opened 23 March 2017 at the Broadway Theatre, New York*
+
+**Official website:** [saigonbroadway.com](https://saigonbroadway.com/)
 
 ## Summary
 
@@ -1944,6 +1952,7 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 - `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-saigon-509511): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://saigonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

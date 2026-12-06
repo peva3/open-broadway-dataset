@@ -321,6 +321,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "An Evening with Patti LuPone and Mandy Patinkin"
+    url: "https://pattiandmandyonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20111018222208/http://www.pattiandmandyonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -329,6 +336,8 @@ sources:
 # An Evening with Patti LuPone and Mandy Patinkin
 
 *Other concert · opened 21 November 2011 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [pattiandmandyonbroadway.com](https://pattiandmandyonbroadway.com/) · [archived](https://web.archive.org/web/20111018222208/http://www.pattiandmandyonbroadway.com/)
 
 ## Run
 
@@ -496,4 +505,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-patti-lupone-and-mandy-patinkin-ethel-barrymore-theatre-vault-0000013750): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-evening-with-patti-lupone-and-mandy-patinkin-490614): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://pattiandmandyonbroadway.com/) ([archived](https://web.archive.org/web/20111018222208/http://www.pattiandmandyonbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

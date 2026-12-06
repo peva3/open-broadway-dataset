@@ -1070,6 +1070,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Pal Joey"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1081,6 +1087,8 @@ sources:
 # Pal Joey
 
 *Revival musical · opened 11 December 2008 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1369,6 +1377,7 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pal-joey-studio-54-vault-0000004917): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pal-joey-477922): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

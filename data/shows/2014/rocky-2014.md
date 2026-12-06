@@ -1657,6 +1657,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Rocky"
+    url: "https://rockybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1668,6 +1674,8 @@ sources:
 # Rocky
 
 *Original musical · opened 13 March 2014 at the Winter Garden Theatre, New York*
+
+**Official website:** [rockybroadway.com](https://rockybroadway.com/)
 
 ## Summary
 
@@ -2024,6 +2032,7 @@ From the Academy Award® winner for Best Picture, Rocky has entered the ring aga
 - `wikipedia` — [Rocky the Musical](https://en.wikipedia.org/wiki/Rocky_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rocky-495233): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://rockybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -702,6 +702,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lysistrata Jones"
+    url: "https://lysistratajones.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -713,6 +719,8 @@ sources:
 # Lysistrata Jones
 
 *Original musical · opened 14 December 2011 at the Walter Kerr Theatre, New York*
+
+**Official website:** [lysistratajones.com](https://lysistratajones.com/)
 
 ## Summary
 
@@ -949,6 +957,7 @@ The plot of the musical is inspired by the plot of the ancient Greek play Lysist
 - `wikipedia` — [Lysistrata Jones](https://en.wikipedia.org/wiki/Lysistrata_Jones) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lysistrata-jones-walter-kerr-theatre-vault-0000013755): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lysistrata-jones-490623): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lysistratajones.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

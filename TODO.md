@@ -38,6 +38,7 @@ licence the compiled dataset does not have.
 - [x] Seed index of productions with an opening date, 1927-01-01 → 2020 (7,114)
 - [x] Stable ids (`bway-<seed id>`) and file slugs (`<slug>-<year>`)
 - [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 207 runs discovered, 25 merged back into cancelled seed records, 182 rendered
+- [x] Discover official production websites for 1995+ shows from Playbill, with Wayback Machine snapshots where available
 - [x] Verify the *Show Boat* 1927 opening house — Playbill confirms the Ziegfeld Theatre, New York
 - [x] Find and merge an authoritative list of openings 2021–2026 (Playbill weekly reports; 24 openings confirmed from article text)
 - [ ] Deduplicate productions that the seed splits or merges (revivals vs. transfers)

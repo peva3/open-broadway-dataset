@@ -945,6 +945,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dinner At Eight"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -956,6 +962,8 @@ sources:
 # Dinner At Eight
 
 *Revival play · opened 19 December 2002 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -1208,6 +1216,7 @@ A couple in financial trouble invite a variety of socially prominent, social-cli
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dinner-at-eight-13435): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

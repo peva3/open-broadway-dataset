@@ -2372,6 +2372,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The King and I"
+    url: "https://kingandibroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2383,6 +2389,8 @@ sources:
 # The King and I
 
 *Revival musical · opened 16 April 2015 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [kingandibroadway.com](https://kingandibroadway.com/)
 
 ## Summary
 
@@ -2843,6 +2851,7 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-king-and-i-497593): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://kingandibroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

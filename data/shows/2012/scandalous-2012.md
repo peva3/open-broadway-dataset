@@ -896,6 +896,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Scandalous"
+    url: "https://scandalousonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -907,6 +913,8 @@ sources:
 # Scandalous
 
 *Original musical · opened 15 November 2012 at the Neil Simon Theatre, New York*
+
+**Official website:** [scandalousonbroadway.com](https://scandalousonbroadway.com/)
 
 ## Summary
 
@@ -1178,6 +1186,7 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Scandalous: The Life and Trials of Aimee Semple McPherson](https://en.wikipedia.org/wiki/Scandalous%3A_The_Life_and_Trials_of_Aimee_Semple_McPherson) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scandalous-493183): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://scandalousonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

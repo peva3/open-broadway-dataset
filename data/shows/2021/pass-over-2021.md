@@ -347,6 +347,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Pass Over"
+    url: "https://passoverbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -355,6 +361,8 @@ sources:
 # Pass Over
 
 *Original play · opened 22 August 2021 at the August Wilson Theatre, New York*
+
+**Official website:** [passoverbroadway.com](https://passoverbroadway.com/)
 
 ## Run
 
@@ -514,5 +522,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/pass-overaugust-wilson-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://passoverbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

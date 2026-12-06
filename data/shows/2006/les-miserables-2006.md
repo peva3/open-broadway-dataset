@@ -1887,6 +1887,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Les Miserables"
+    url: "https://lesmis.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1895,6 +1901,8 @@ sources:
 # Les Miserables
 
 *Revival musical · opened 09 November 2006 at the Broadhurst Theatre, New York*
+
+**Official website:** [lesmis.com](https://lesmis.com/)
 
 ## Summary
 
@@ -2304,5 +2312,6 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-broadhurst-theatre-vault-0000001991): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/les-miserables-413358): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lesmis.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

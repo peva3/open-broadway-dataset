@@ -2457,6 +2457,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "West Side Story"
+    url: "https://broadwaywestsidestory.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2468,6 +2474,8 @@ sources:
 # West Side Story
 
 *Revival musical · opened 19 March 2009 at the Palace Theatre, New York*
+
+**Official website:** [broadwaywestsidestory.com](https://broadwaywestsidestory.com/)
 
 ## Summary
 
@@ -2935,6 +2943,7 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-story-palace-theatre-vault-0000009137): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/west-side-story-481437): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://broadwaywestsidestory.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -2352,6 +2352,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "An American in Paris"
+    url: "https://americaninparisonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2363,6 +2369,8 @@ sources:
 # An American in Paris
 
 *Revival musical · opened 12 April 2015 at the Palace Theatre, New York*
+
+**Official website:** [americaninparisonbroadway.com](https://americaninparisonbroadway.com/)
 
 ## Summary
 
@@ -2764,6 +2772,7 @@ At the Baurel home, Henri attempts to write a letter proposing to his girlfriend
 - `wikipedia` — [An American in Paris (musical)](https://en.wikipedia.org/wiki/An_American_in_Paris_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-american-in-paris-497695): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://americaninparisonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

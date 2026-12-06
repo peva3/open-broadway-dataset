@@ -601,6 +601,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hugh Jackman, Back on Broadway"
+    url: "https://hughjackmanonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -609,6 +615,8 @@ sources:
 # Hugh Jackman, Back on Broadway
 
 *Original concert · opened 10 November 2011 at the Broadhurst Theatre, New York*
+
+**Official website:** [hughjackmanonbroadway.com](https://hughjackmanonbroadway.com/)
 
 ## Run
 
@@ -815,5 +823,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/hugh-jackman-back-on-broadway-broadhurst-theatre-vault-0000013768): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hugh-jackman-back-on-broadway-490814): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hughjackmanonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -321,11 +321,19 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Illusionists"
+    url: "https://theillusionistslive.com/"
+    retrieved: "2026-12-06"
 ---
 
 # The Illusionists
 
 *Original other · opened 19 November 2015 at the Neil Simon Theatre, New York*
+
+**Official website:** [theillusionistslive.com](https://theillusionistslive.com/)
 
 ## Run
 
@@ -482,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://theillusionistslive.com/).

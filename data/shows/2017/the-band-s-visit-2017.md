@@ -1565,6 +1565,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Band's Visit"
+    url: "https://thebandsvisitmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1576,6 +1582,8 @@ sources:
 # The Band's Visit
 
 *Original musical · opened 09 November 2017 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [thebandsvisitmusical.com](https://thebandsvisitmusical.com/)
 
 ## Summary
 
@@ -1879,6 +1887,7 @@ Meanwhile, Itzik allows Simon and Camal to stay with him and his family, consist
 - `wikipedia` — [The Band's Visit (musical)](https://en.wikipedia.org/wiki/The_Band%27s_Visit_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bands-visit-514964): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thebandsvisitmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

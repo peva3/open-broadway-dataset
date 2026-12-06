@@ -653,6 +653,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Sound Inside"
+    url: "https://soundinsidebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -664,6 +670,8 @@ sources:
 # The Sound Inside
 
 *Original play · opened 17 October 2019 at the Studio 54, New York*
+
+**Official website:** [soundinsidebroadway.com](https://soundinsidebroadway.com/)
 
 ## Summary
 
@@ -858,6 +866,7 @@ Not everything is as it seems behind the ivy-covered walls of Yale, where an unl
 - `wikipedia` — [The Sound Inside (play)](https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sound-insidestudio-54-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-sound-inside-522762): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://soundinsidebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -298,11 +298,20 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Long Story Short"
+    url: "https://colinquinnlongstoryshort.com/"
+    archived_url: "https://web.archive.org/web/20100620194454/http://www.colinquinnlongstoryshort.com:80/"
+    retrieved: "2026-12-06"
 ---
 
 # Long Story Short
 
 *Original play · opened 09 November 2010 at the Helen Hayes Theatre, New York*
+
+**Official website:** [colinquinnlongstoryshort.com](https://colinquinnlongstoryshort.com/) · [archived](https://web.archive.org/web/20100620194454/http://www.colinquinnlongstoryshort.com:80/)
 
 ## Run
 
@@ -453,4 +462,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://colinquinnlongstoryshort.com/) ([archived](https://web.archive.org/web/20100620194454/http://www.colinquinnlongstoryshort.com:80/)).
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

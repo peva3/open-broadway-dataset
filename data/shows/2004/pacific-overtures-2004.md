@@ -1023,6 +1023,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Pacific Overtures"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1034,6 +1041,8 @@ sources:
 # Pacific Overtures
 
 *Revival musical · opened 02 December 2004 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -1337,6 +1346,7 @@ The child …
 - `wikipedia` — [Pacific Overtures](https://en.wikipedia.org/wiki/Pacific_Overtures) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pacific-overtures-studio-54-vault-0000004926): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pacific-overtures-383003): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20040602095625/http://roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

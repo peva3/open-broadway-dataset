@@ -838,6 +838,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dames at Sea"
+    url: "https://damesatseabroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -849,6 +855,8 @@ sources:
 # Dames at Sea
 
 *Original musical · opened 22 October 2015 at the Helen Hayes Theatre, New York*
+
+**Official website:** [damesatseabroadway.com](https://damesatseabroadway.com/)
 
 ## Summary
 
@@ -1083,6 +1091,7 @@ In the early 1930s, a Broadway musical is in rehearsal. Mona Kent is its tempera
 - `wikipedia` — [Dames at Sea](https://en.wikipedia.org/wiki/Dames_at_Sea) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dames-at-sea-501154): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://damesatseabroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

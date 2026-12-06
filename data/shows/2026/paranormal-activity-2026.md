@@ -481,6 +481,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Paranormal Activity"
+    url: "https://paranormalbroadway.com/"
+    archived_url: "https://web.archive.org/web/20260617195748/https://paranormalbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -489,6 +496,8 @@ sources:
 # Paranormal Activity
 
 *Original play · opened 25 August 2026 at the August Wilson Theatre, New York*
+
+**Official website:** [paranormalbroadway.com](https://paranormalbroadway.com/) · [archived](https://web.archive.org/web/20260617195748/https://paranormalbroadway.com/)
 
 ## Run
 
@@ -656,4 +665,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/paranormal-activity-broadway-august-wilson-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://paranormalbroadway.com/) ([archived](https://web.archive.org/web/20260617195748/https://paranormalbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

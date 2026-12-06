@@ -2406,6 +2406,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Billy Elliot"
+    url: "https://billyelliotbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -2414,6 +2420,8 @@ sources:
 # Billy Elliot
 
 *Original musical · opened 13 November 2008 at the Imperial Theatre, New York*
+
+**Official website:** [billyelliotbroadway.com](https://billyelliotbroadway.com/)
 
 ## Summary
 
@@ -2900,5 +2908,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy Elliot the Musical](https://en.wikipedia.org/wiki/Billy_Elliot_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027): production synopsis.
+- `official-site` — [Official website](https://billyelliotbroadway.com/).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

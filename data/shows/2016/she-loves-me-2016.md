@@ -1510,6 +1510,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "She Loves Me"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1521,6 +1527,8 @@ sources:
 # She Loves Me
 
 *Revival musical · opened 17 March 2016 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1842,6 +1850,7 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/she-loves-me-studio-54-vault-0000014138): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/she-loves-me-501744): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

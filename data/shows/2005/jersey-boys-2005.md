@@ -5025,6 +5025,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jersey Boys"
+    url: "https://jerseyboysinfo.com/broadway"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -5036,6 +5042,8 @@ sources:
 # Jersey Boys
 
 *Original musical · opened 06 November 2005 at the August Wilson Theatre, New York*
+
+**Official website:** [jerseyboysinfo.com](https://jerseyboysinfo.com/broadway)
 
 ## Summary
 
@@ -5496,6 +5504,7 @@ Crewe schedules the group's first true recording session, and minutes before it 
 - `wikipedia` — [Jersey Boys](https://en.wikipedia.org/wiki/Jersey_Boys) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jersey-boys-394781): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://jerseyboysinfo.com/broadway).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

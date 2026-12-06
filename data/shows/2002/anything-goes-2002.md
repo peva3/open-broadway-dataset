@@ -614,11 +614,19 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Anything Goes"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
 ---
 
 # Anything Goes
 
 *Revival musical · opened 01 April 2002 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -833,3 +841,4 @@ Flags: `no-understudies`, `no-box-office`
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goesbroadway-vivian-beaumont-theater-2002): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anything-goes-13405): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).

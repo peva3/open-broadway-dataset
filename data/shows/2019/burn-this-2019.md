@@ -588,6 +588,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Burn This"
+    url: "https://burnthisplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -599,6 +605,8 @@ sources:
 # Burn This
 
 *Revival play · opened 16 April 2019 at the Hudson Theatre, New York*
+
+**Official website:** [burnthisplay.com](https://burnthisplay.com/)
 
 ## Summary
 
@@ -787,6 +795,7 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn This](https://en.wikipedia.org/wiki/Burn_This) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/burn-this-520708): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://burnthisplay.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

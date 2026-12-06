@@ -1165,6 +1165,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bring It On: The Musical"
+    url: "https://bringitonmusical.com/"
+    archived_url: "https://web.archive.org/web/20120614065903/http://www.bringitonmusical.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1176,6 +1183,8 @@ sources:
 # Bring It On: The Musical
 
 *Original musical · opened 01 August 2012 at the St. James Theatre, New York*
+
+**Official website:** [bringitonmusical.com](https://bringitonmusical.com/) · [archived](https://web.archive.org/web/20120614065903/http://www.bringitonmusical.com:80/)
 
 ## Summary
 
@@ -1488,6 +1497,7 @@ Two squads, one mission: claim the title at the National Cheerleading Championsh
 - `wikipedia` — [Bring It On: The Musical](https://en.wikipedia.org/wiki/Bring_It_On%3A_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bring-it-on-the-musical-492887): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bringitonmusical.com/) ([archived](https://web.archive.org/web/20120614065903/http://www.bringitonmusical.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

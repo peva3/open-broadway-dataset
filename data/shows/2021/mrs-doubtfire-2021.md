@@ -1135,6 +1135,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mrs. Doubtfire"
+    url: "https://mrsdoubtfirebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1146,6 +1152,8 @@ sources:
 # Mrs. Doubtfire
 
 *Revival musical · opened 05 December 2021 at the Stephen Sondheim Theatre, New York*
+
+**Official website:** [mrsdoubtfirebroadway.com](https://mrsdoubtfirebroadway.com/)
 
 ## Summary
 
@@ -1418,6 +1426,7 @@ After losing custody in a messy divorce, Daniel Hillard creates the kindly alter
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mrs. Doubtfire (musical)](https://en.wikipedia.org/wiki/Mrs._Doubtfire_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://mrsdoubtfirebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

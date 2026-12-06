@@ -4043,6 +4043,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Kinky Boots"
+    url: "https://kinkybootsthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -4054,6 +4060,8 @@ sources:
 # Kinky Boots
 
 *Original musical · opened 04 April 2013 at the Al Hirschfeld Theatre, New York*
+
+**Official website:** [kinkybootsthemusical.com](https://kinkybootsthemusical.com/)
 
 ## Summary
 
@@ -4556,6 +4564,7 @@ Nicola and her boss Richard Bailey arrive from London and present Charlie with a
 - `wikipedia` — [Kinky Boots (musical)](https://en.wikipedia.org/wiki/Kinky_Boots_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kinky-boots-493287): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://kinkybootsthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

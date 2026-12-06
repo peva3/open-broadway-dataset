@@ -922,6 +922,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Farnsworth Invention"
+    url: "https://farnsworthonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -930,6 +936,8 @@ sources:
 # The Farnsworth Invention
 
 *Original play · opened 03 December 2007 at the Music Box Theatre, New York*
+
+**Official website:** [farnsworthonbroadway.com](https://farnsworthonbroadway.com/)
 
 ## Summary
 
@@ -1201,5 +1209,6 @@ Cocker and a lawyer he hired inform Farnsworth of Zworykin's breakthrough and te
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Farnsworth Invention](https://en.wikipedia.org/wiki/The_Farnsworth_Invention) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-farnsworth-invention-465456): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://farnsworthonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

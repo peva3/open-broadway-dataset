@@ -816,6 +816,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lempicka"
+    url: "https://lempickamusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -827,6 +833,8 @@ sources:
 # Lempicka
 
 *Revival musical · opened 14 April 2024 at the Longacre Theatre, New York*
+
+**Official website:** [lempickamusical.com](https://lempickamusical.com/)
 
 ## Summary
 
@@ -1071,6 +1079,7 @@ Tamara returns several times to the Dead Rat Cafe in search of Rafaela. Then, sh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lempicka (musical)](https://en.wikipedia.org/wiki/Lempicka_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lempicka-broadway-longacre-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://lempickamusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

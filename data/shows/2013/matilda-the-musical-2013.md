@@ -3373,6 +3373,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Matilda the Musical"
+    url: "https://matildathemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -3384,6 +3390,8 @@ sources:
 # Matilda the Musical
 
 *Original musical · opened 11 April 2013 at the Sam S. Shubert Theatre, New York*
+
+**Official website:** [matildathemusical.com](https://matildathemusical.com/)
 
 ## Summary
 
@@ -3911,6 +3919,7 @@ Mr. Wormwood is pleased because he tricked his Russian customers ("I'm So Clever
 - `wikipedia` — [Matilda the Musical](https://en.wikipedia.org/wiki/Matilda_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/matilda-the-musical-493194): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://matildathemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

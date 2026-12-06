@@ -1108,6 +1108,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Baby It's You!"
+    url: "https://babyitsyouonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110510094947/http://babyitsyouonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1119,6 +1126,8 @@ sources:
 # Baby It's You!
 
 *Original musical · opened 27 April 2011 at the Broadhurst Theatre, New York*
+
+**Official website:** [babyitsyouonbroadway.com](https://babyitsyouonbroadway.com/) · [archived](https://web.archive.org/web/20110510094947/http://babyitsyouonbroadway.com/)
 
 ## Summary
 
@@ -1422,6 +1431,7 @@ Florence Greenberg is an average New Jersey housewife. A talent show is held at 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Baby It's You!](https://en.wikipedia.org/wiki/Baby_It%27s_You%21) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/baby-its-you-489611): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://babyitsyouonbroadway.com/) ([archived](https://web.archive.org/web/20110510094947/http://babyitsyouonbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

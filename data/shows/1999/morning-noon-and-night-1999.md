@@ -272,6 +272,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Morning, Noon and Night"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/19990424161522/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -280,6 +287,8 @@ sources:
 # Morning, Noon and Night
 
 *Original musical · opened 22 November 1999 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/19990424161522/http://www.lct.org:80/)
 
 ## Summary
 
@@ -443,5 +452,6 @@ Flags: `no-understudies`
 - `wikipedia` — [Morning, Noon and Night](https://en.wikipedia.org/wiki/Morning%2C_Noon_and_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/morning-noon-and-night-12577): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/19990424161522/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

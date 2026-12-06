@@ -402,6 +402,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Rob Lake Magic with Special Guests The Muppets"
+    url: "https://roblake.com/broadway"
+    archived_url: "https://web.archive.org/web/20250820134058/https://www.roblake.com/broadway"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -410,6 +417,8 @@ sources:
 # Rob Lake Magic with Special Guests The Muppets
 
 *Original production · opened 14 November 2025 at the Broadhurst Theatre, New York*
+
+**Official website:** [roblake.com](https://roblake.com/broadway) · [archived](https://web.archive.org/web/20250820134058/https://www.roblake.com/broadway)
 
 ## Run
 
@@ -583,4 +592,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/rob-lake-magic-with-special-guests-the-muppets-broadway-broadhurst-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://roblake.com/broadway) ([archived](https://web.archive.org/web/20250820134058/https://www.roblake.com/broadway)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

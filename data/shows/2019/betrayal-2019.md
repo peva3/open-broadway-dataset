@@ -607,6 +607,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Betrayal"
+    url: "https://betrayalonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -618,6 +624,8 @@ sources:
 # Betrayal
 
 *Revival play · opened 05 September 2019 at the Bernard B. Jacobs Theatre, New York*
+
+**Official website:** [betrayalonbroadway.com](https://betrayalonbroadway.com/)
 
 ## Summary
 
@@ -826,6 +834,7 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/betrayalbernard-b-jacobs-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/betrayal-523033): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://betrayalonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

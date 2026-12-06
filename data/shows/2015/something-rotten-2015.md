@@ -2234,6 +2234,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Something Rotten!"
+    url: "https://rottenbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2245,6 +2251,8 @@ sources:
 # Something Rotten!
 
 *Original musical · opened 22 April 2015 at the St. James Theatre, New York*
+
+**Official website:** [rottenbroadway.com](https://rottenbroadway.com/)
 
 ## Summary
 
@@ -2620,6 +2628,7 @@ The troupe is rehearsing Omelette: The Musical ("It's Eggs!"). Shylock is their 
 - `wikipedia` — [Something Rotten!](https://en.wikipedia.org/wiki/Something_Rotten%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-rotten-498917): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://rottenbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

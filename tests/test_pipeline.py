@@ -6,6 +6,7 @@ import yaml
 from broadway_charts import playbill_scan
 from broadway_charts.grosses import BoxOffice, Week
 from broadway_charts.playbill_synopsis import Synopsis
+from broadway_charts.official_sites import OfficialSite, load as load_official_sites
 from broadway_charts.obd import (
     Credit,
     GuestAppearance,
@@ -400,3 +401,31 @@ def test_variety_fill_is_attributed_to_the_scanned_issue():
         "(https://archive.org/details/sim_variety_1954-11-17_196_11): "
         "cast from the opening review (Internet Archive scan)." in text
     )
+
+
+def test_official_site_matches_registry_and_renders_source(tmp_path):
+    registry = tmp_path / "registry.json"
+    registry.write_text(
+        '{"shows": [{"path": "data/shows/1927/show-boat-1927.md",'
+        ' "title": "Show Boat", "year": 1927, "official": {'
+        ' "url": "https://example.com/showboat", "host": "www.example.com",'
+        ' "kind": "production"}, "archive": {"status": "ok",'
+        ' "snapshot": "https://web.archive.org/web/20200101000000id_/https://example.com/showboat",'
+        ' "fetched": "2026-12-06"}}]}',
+        encoding="utf-8",
+    )
+    index = load_official_sites(registry)
+    show = make_show()
+    site = index.match(show, "show-boat-1927")
+
+    assert site is not None
+    assert site.label == "example.com"
+    text = render_show(show, PEOPLE, THEATRES, official=site)
+    data = front_matter(text)
+
+    source = next(row for row in data["sources"] if row["id"] == "official-site")
+    assert source["fields"] == ["website"]
+    assert source["url"] == "https://example.com/showboat"
+    assert source["archived_url"].startswith("https://web.archive.org/")
+    assert "**Official website:** [example.com](https://example.com/showboat)" in text
+    assert "`official-site` — [Official website](https://example.com/showboat)" in text

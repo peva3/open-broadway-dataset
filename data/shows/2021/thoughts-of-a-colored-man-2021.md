@@ -484,6 +484,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Thoughts of a Colored Man"
+    url: "https://thoughtsofacoloredman.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -492,6 +498,8 @@ sources:
 # Thoughts of a Colored Man
 
 *Original play · opened 13 October 2021 at the John Golden Theatre, New York*
+
+**Official website:** [thoughtsofacoloredman.com](https://thoughtsofacoloredman.com/)
 
 ## Run
 
@@ -660,5 +668,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021): production synopsis.
+- `official-site` — [Official website](https://thoughtsofacoloredman.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -493,6 +493,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Springsteen on Broadway"
+    url: "https://brucespringsteen.net/broadway"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -501,6 +507,8 @@ sources:
 # Springsteen on Broadway
 
 *Original musical · opened 12 October 2017 at the Walter Kerr Theatre, New York*
+
+**Official website:** [brucespringsteen.net](https://brucespringsteen.net/broadway)
 
 ## Summary
 
@@ -661,4 +669,5 @@ Flags: `no-understudies`
 - `wikipedia` — [Springsteen on Broadway](https://en.wikipedia.org/wiki/Springsteen_on_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/springsteen-on-broadwaywalter-kerr-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/springsteen-on-broadway-515480): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://brucespringsteen.net/broadway).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

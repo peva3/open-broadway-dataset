@@ -759,6 +759,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Eclipsed"
+    url: "https://eclipsedbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -770,6 +776,8 @@ sources:
 # Eclipsed
 
 *Original play · opened 06 March 2016 at the John Golden Theatre, New York*
+
+**Official website:** [eclipsedbroadway.com](https://eclipsedbroadway.com/)
 
 ## Summary
 
@@ -976,6 +984,7 @@ Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one ro
 - `wikipedia` — [Eclipsed (play)](https://en.wikipedia.org/wiki/Eclipsed_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eclipsed-503176): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://eclipsedbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

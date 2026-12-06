@@ -637,11 +637,19 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Amelie"
+    url: "https://ameliebroadway.com/"
+    retrieved: "2026-12-06"
 ---
 
 # Amelie
 
 *Original musical · opened 03 April 2017 at the Walter Kerr Theatre, New York*
+
+**Official website:** [ameliebroadway.com](https://ameliebroadway.com/)
 
 ## Summary
 
@@ -903,4 +911,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amélie (musical)](https://en.wikipedia.org/wiki/Am%C3%A9lie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/amelie-a-new-musicalwalter-kerr-theatre-2016-2017): production synopsis.
+- `official-site` — [Official website](https://ameliebroadway.com/).
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

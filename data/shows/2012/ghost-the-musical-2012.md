@@ -1097,6 +1097,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Ghost the Musical"
+    url: "https://ghostonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1108,6 +1114,8 @@ sources:
 # Ghost the Musical
 
 *Original musical · opened 23 April 2012 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [ghostonbroadway.com](https://ghostonbroadway.com/)
 
 ## Summary
 
@@ -1418,6 +1426,7 @@ At the police station, Molly discovers Oda Mae has an extensive criminal record.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghost (musical)](https://en.wikipedia.org/wiki/Ghost_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ghost-the-musical-490920): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://ghostonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

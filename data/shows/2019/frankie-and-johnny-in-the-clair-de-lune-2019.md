@@ -544,6 +544,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Frankie and Johnny in the Clair de Lune"
+    url: "https://frankieandjohnnybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -555,6 +561,8 @@ sources:
 # Frankie and Johnny in the Clair de Lune
 
 *Revival play · opened 30 May 2019 at the Broadhurst Theatre, New York*
+
+**Official website:** [frankieandjohnnybroadway.com](https://frankieandjohnnybroadway.com/)
 
 ## Summary
 
@@ -739,6 +747,7 @@ The play opens in the dark with a couple making love in her one-room walk-up apa
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frankie and Johnny in the Clair de Lune](https://en.wikipedia.org/wiki/Frankie_and_Johnny_in_the_Clair_de_Lune) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frankie-and-johnny-in-the-clair-de-lune-521362): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://frankieandjohnnybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

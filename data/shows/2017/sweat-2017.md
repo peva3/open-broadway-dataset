@@ -813,6 +813,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Sweat"
+    url: "https://sweatbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -824,6 +830,8 @@ sources:
 # Sweat
 
 *Original play · opened 26 March 2017 at the Studio 54, New York*
+
+**Official website:** [sweatbroadway.com](https://sweatbroadway.com/)
 
 ## Summary
 
@@ -1048,6 +1056,7 @@ The play also examines the disintegration of a friendship, after two of the wome
 - `wikipedia` — [Sweat (play)](https://en.wikipedia.org/wiki/Sweat_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweat-studio-54-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweat-512126): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://sweatbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

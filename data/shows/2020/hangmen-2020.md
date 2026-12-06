@@ -627,6 +627,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hangmen"
+    url: "https://hangmenbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -635,6 +641,8 @@ sources:
 # Hangmen
 
 *Original play · opened 11 March 2020 at the John Golden Theatre, New York*
+
+**Official website:** [hangmenbroadway.com](https://hangmenbroadway.com/)
 
 ## Summary
 
@@ -834,4 +842,5 @@ Over the next day or so, Mooney toys with Harry and leads him and his wife to be
 - `wikipedia` — [Hangmen (play)](https://en.wikipedia.org/wiki/Hangmen_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hangmenjohn-golden-theatre): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hangmen-534367): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hangmenbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

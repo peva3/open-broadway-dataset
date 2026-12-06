@@ -990,6 +990,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "You Can't Take It with You"
+    url: "https://youcanttakeitwithyoubroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1001,6 +1007,8 @@ sources:
 # You Can't Take It with You
 
 *Revival play · opened 28 September 2014 at the Longacre Theatre, New York*
+
+**Official website:** [youcanttakeitwithyoubroadway.com](https://youcanttakeitwithyoubroadway.com/)
 
 ## Summary
 
@@ -1254,6 +1262,7 @@ To break the tension, Penny suggests they play a free association game and instr
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-cant-take-it-with-you-497263): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://youcanttakeitwithyoubroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

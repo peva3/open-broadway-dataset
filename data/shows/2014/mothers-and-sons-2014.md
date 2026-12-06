@@ -577,6 +577,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mothers and Sons"
+    url: "https://mothersandsonsbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -588,6 +594,8 @@ sources:
 # Mothers and Sons
 
 *Original play · opened 24 March 2014 at the John Golden Theatre, New York*
+
+**Official website:** [mothersandsonsbroadway.com](https://mothersandsonsbroadway.com/)
 
 ## Summary
 
@@ -772,6 +780,7 @@ The play takes place 20 years after the events in McNally's 1990 television play
 - `wikipedia` — [Mothers and Sons (play)](https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mothers-and-sons-495880): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://mothersandsonsbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

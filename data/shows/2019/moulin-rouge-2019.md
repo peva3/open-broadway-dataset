@@ -3807,6 +3807,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Moulin Rouge!"
+    url: "https://moulinrougemusical.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -3818,6 +3824,8 @@ sources:
 # Moulin Rouge!
 
 *Original musical · opened 25 July 2019 at the Al Hirschfeld Theatre, New York*
+
+**Official website:** [moulinrougemusical.com](https://moulinrougemusical.com/)
 
 ## Summary
 
@@ -4299,6 +4307,7 @@ In the Champs-Élysées neighborhood, the Duke tells Satine that he wants every 
 - `wikipedia` — [Moulin Rouge! (musical)](https://en.wikipedia.org/wiki/Moulin_Rouge%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moulin-rouge-520640): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://moulinrougemusical.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

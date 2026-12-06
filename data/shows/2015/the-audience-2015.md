@@ -852,6 +852,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Audience"
+    url: "https://theaudiencebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -863,6 +869,8 @@ sources:
 # The Audience
 
 *Original play · opened 08 March 2015 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [theaudiencebroadway.com](https://theaudiencebroadway.com/)
 
 ## Summary
 
@@ -1080,6 +1088,7 @@ For sixty years Elizabeth II has met each of her twelve Prime Ministers in a wee
 - `wikipedia` — [The Audience (2013 play)](https://en.wikipedia.org/wiki/The_Audience_%282013_play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-audience-497830): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theaudiencebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -982,6 +982,13 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Rocky Horror Show"
+    url: "https://rockyhorrorshowbroadway.com/"
+    archived_url: "https://web.archive.org/web/20260605180740/https://rockyhorrorshowbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -990,6 +997,8 @@ sources:
 # The Rocky Horror Show
 
 *Revival musical · opened 23 April 2026 at the Studio 54, New York*
+
+**Official website:** [rockyhorrorshowbroadway.com](https://rockyhorrorshowbroadway.com/) · [archived](https://web.archive.org/web/20260605180740/https://rockyhorrorshowbroadway.com/)
 
 ## Run
 
@@ -1227,5 +1236,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://rockyhorrorshowbroadway.com/) ([archived](https://web.archive.org/web/20260605180740/https://rockyhorrorshowbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

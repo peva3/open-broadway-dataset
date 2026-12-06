@@ -1305,6 +1305,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Chaplin"
+    url: "https://chaplinbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120615070714/http://www.chaplinbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1316,6 +1323,8 @@ sources:
 # Chaplin
 
 *Original musical · opened 10 September 2012 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [chaplinbroadway.com](https://chaplinbroadway.com/) · [archived](https://web.archive.org/web/20120615070714/http://www.chaplinbroadway.com:80/)
 
 ## Run
 
@@ -1624,6 +1633,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chaplin-492870): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://chaplinbroadway.com/) ([archived](https://web.archive.org/web/20120615070714/http://www.chaplinbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

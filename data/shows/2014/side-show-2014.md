@@ -1082,6 +1082,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Side Show"
+    url: "https://sideshowbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1090,6 +1096,8 @@ sources:
 # Side Show
 
 *Revival musical · opened 17 November 2014 at the St. James Theatre, New York*
+
+**Official website:** [sideshowbroadway.com](https://sideshowbroadway.com/)
 
 ## Summary
 
@@ -1396,5 +1404,6 @@ The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a We
 - `wikipedia` — [Side Show (musical)](https://en.wikipedia.org/wiki/Side_Show_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/side-show-st-james-theatre-vault-0000014077): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/side-show-497803): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://sideshowbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

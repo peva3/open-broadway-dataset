@@ -1313,6 +1313,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Groundhog Day"
+    url: "https://groundhogdaymusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1324,6 +1330,8 @@ sources:
 # Groundhog Day
 
 *Original musical · opened 17 April 2017 at the August Wilson Theatre, New York*
+
+**Official website:** [groundhogdaymusical.com](https://groundhogdaymusical.com/)
 
 ## Summary
 
@@ -1631,6 +1639,7 @@ The next morning, Phil wakes on 2 February, alone again and decides to engage wi
 - `wikipedia` — [Groundhog Day (musical)](https://en.wikipedia.org/wiki/Groundhog_Day_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/groundhog-day-510225): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://groundhogdaymusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

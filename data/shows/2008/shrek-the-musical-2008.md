@@ -1829,6 +1829,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Shrek the Musical"
+    url: "https://shrekthemusical.com/"
+    archived_url: "https://web.archive.org/web/20080604014915/http://www.shrekthemusical.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1840,6 +1847,8 @@ sources:
 # Shrek the Musical
 
 *Original musical · opened 14 December 2008 at the Broadway Theatre, New York*
+
+**Official website:** [shrekthemusical.com](https://shrekthemusical.com/) · [archived](https://web.archive.org/web/20080604014915/http://www.shrekthemusical.com:80/)
 
 ## Summary
 
@@ -2229,6 +2238,7 @@ A benign green ogre and his sidekick Donkey save the land from an evil lord and 
 - `wikipedia` — [Shrek the Musical](https://en.wikipedia.org/wiki/Shrek_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shrek-the-musical-477427): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://shrekthemusical.com/) ([archived](https://web.archive.org/web/20080604014915/http://www.shrekthemusical.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

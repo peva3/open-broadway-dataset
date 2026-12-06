@@ -716,6 +716,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Of Mice and Men"
+    url: "https://ofmiceandmenonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -727,6 +733,8 @@ sources:
 # Of Mice and Men
 
 *Revival play · opened 16 April 2014 at the Longacre Theatre, New York*
+
+**Official website:** [ofmiceandmenonbroadway.com](https://ofmiceandmenonbroadway.com/)
 
 ## Summary
 
@@ -931,6 +939,7 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/of-mice-and-men-longacre-theatre-vault-0000014046): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/of-mice-and-men-495843): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://ofmiceandmenonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

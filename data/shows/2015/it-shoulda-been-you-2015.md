@@ -990,6 +990,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "It Shoulda Been You"
+    url: "https://itshouldabeenyou.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -998,6 +1004,8 @@ sources:
 # It Shoulda Been You
 
 *Original musical · opened 14 April 2015 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [itshouldabeenyou.com](https://itshouldabeenyou.com/)
 
 ## Summary
 
@@ -1266,5 +1274,6 @@ Brian tries to confide in Georgette and tells her that he owes everything he has
 - `wikipedia` — [It Shoulda Been You](https://en.wikipedia.org/wiki/It_Shoulda_Been_You) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/it-shoulda-been-you-498636): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://itshouldabeenyou.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

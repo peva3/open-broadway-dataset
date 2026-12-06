@@ -693,6 +693,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Galileo"
+    url: "https://galileothemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -701,6 +707,8 @@ sources:
 # Galileo
 
 *Revival musical · opened 06 December 2026 at the Sam S. Shubert Theatre, New York*
+
+**Official website:** [galileothemusical.com](https://galileothemusical.com/)
 
 ## Run
 
@@ -920,4 +928,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/galileo-broadway-sam-s-shubert-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://galileothemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

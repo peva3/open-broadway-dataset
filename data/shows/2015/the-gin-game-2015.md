@@ -448,6 +448,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Gin Game"
+    url: "https://thegingamebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -456,6 +462,8 @@ sources:
 # The Gin Game
 
 *Revival play · opened 14 October 2015 at the John Golden Theatre, New York*
+
+**Official website:** [thegingamebroadway.com](https://thegingamebroadway.com/)
 
 ## Summary
 
@@ -633,5 +641,6 @@ While playing their games of gin, they engage in lengthy conversations about the
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000014119): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gin-game-500650): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thegingamebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

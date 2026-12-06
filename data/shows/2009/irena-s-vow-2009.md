@@ -597,6 +597,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Irena's Vow"
+    url: "https://irenasvow.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -605,6 +611,8 @@ sources:
 # Irena's Vow
 
 *Original play · opened 29 March 2009 at the Walter Kerr Theatre, New York*
+
+**Official website:** [irenasvow.com](https://irenasvow.com/)
 
 ## Summary
 
@@ -809,5 +817,6 @@ One day Gut's employer discovered that she was concealing Jews in his house. Gut
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irena's Vow](https://en.wikipedia.org/wiki/Irena%27s_Vow) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irenas-vow-482325): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://irenasvow.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

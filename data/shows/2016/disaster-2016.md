@@ -816,6 +816,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Disaster!"
+    url: "https://disastermusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -827,6 +833,8 @@ sources:
 # Disaster!
 
 *Original musical · opened 08 March 2016 at the Nederlander Theatre, New York*
+
+**Official website:** [disastermusical.com](https://disastermusical.com/)
 
 ## Summary
 
@@ -1093,6 +1101,7 @@ Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, t
 - `wikipedia` — [Disaster! (musical)](https://en.wikipedia.org/wiki/Disaster%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/disaster-503579): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://disastermusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

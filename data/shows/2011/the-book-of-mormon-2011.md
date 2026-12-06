@@ -7069,6 +7069,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Book of Mormon"
+    url: "https://bookofmormonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110526103329/http://www.bookofmormonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -7080,6 +7087,8 @@ sources:
 # The Book of Mormon
 
 *Original musical · opened 24 March 2011 at the Eugene O'Neill Theatre, New York*
+
+**Official website:** [bookofmormonbroadway.com](https://bookofmormonbroadway.com/) · [archived](https://web.archive.org/web/20110526103329/http://www.bookofmormonbroadway.com/)
 
 ## Summary
 
@@ -7737,6 +7746,7 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 - `wikipedia` — [The Book of Mormon (musical)](https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-book-of-mormon-488721): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bookofmormonbroadway.com/) ([archived](https://web.archive.org/web/20110526103329/http://www.bookofmormonbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

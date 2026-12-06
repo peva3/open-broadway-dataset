@@ -852,6 +852,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jitney"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -860,6 +866,8 @@ sources:
 # Jitney
 
 *Revival play · opened 19 January 2017 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -1098,5 +1106,6 @@ Tragedy strikes unexpectedly when Becker, who has taken a second job at the stee
 - `wikipedia` — [Jitney (play)](https://en.wikipedia.org/wiki/Jitney_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jitney-507859): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

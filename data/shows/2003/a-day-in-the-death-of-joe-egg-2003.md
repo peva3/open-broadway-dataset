@@ -721,6 +721,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Day in the Death of Joe Egg"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -732,6 +738,8 @@ sources:
 # A Day in the Death of Joe Egg
 
 *Revival play · opened 03 April 2003 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -953,6 +961,7 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 - `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-day-in-the-death-of-joe-egg-13455): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

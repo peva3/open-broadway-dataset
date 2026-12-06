@@ -1770,6 +1770,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Ain't Too Proud"
+    url: "https://ainttooproudmusical.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1781,6 +1787,8 @@ sources:
 # Ain't Too Proud
 
 *Original musical · opened 21 March 2019 at the Imperial Theatre, New York*
+
+**Official website:** [ainttooproudmusical.com](https://ainttooproudmusical.com/)
 
 ## Summary
 
@@ -2107,6 +2115,7 @@ Follow The Temptations’ extraordinary journey from the streets of Detroit to t
 - `wikipedia` — [Ain't Too Proud](https://en.wikipedia.org/wiki/Ain%27t_Too_Proud) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aint-too-proud-520004): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://ainttooproudmusical.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -547,6 +547,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Stick Fly"
+    url: "https://stickflybroadway.com/"
+    archived_url: "https://web.archive.org/web/20110706021610/http://stickflybroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -558,6 +565,8 @@ sources:
 # Stick Fly
 
 *Original play · opened 08 December 2011 at the Cort Theatre, New York*
+
+**Official website:** [stickflybroadway.com](https://stickflybroadway.com/) · [archived](https://web.archive.org/web/20110706021610/http://stickflybroadway.com:80/)
 
 ## Summary
 
@@ -746,6 +755,7 @@ The show takes place at the LeVay Home, in Edgartown, as it is a point of conten
 - `wikipedia` — [Stick Fly](https://en.wikipedia.org/wiki/Stick_Fly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/stick-fly-cort-theatre-vault-0000013745): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stick-fly-490503): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://stickflybroadway.com/) ([archived](https://web.archive.org/web/20110706021610/http://stickflybroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

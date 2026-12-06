@@ -893,6 +893,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Caroline, or Change"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -904,6 +910,8 @@ sources:
 # Caroline, or Change
 
 *Revival musical · opened 27 October 2021 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1156,6 +1164,7 @@ At the Chanukah party, Noah educates Emmie about the holiday ("The Chanukah Part
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caroline, or Change](https://en.wikipedia.org/wiki/Caroline%2C_or_Change) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/caroline-or-changestudio-54-2021-2022): production synopsis.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

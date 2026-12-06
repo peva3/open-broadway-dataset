@@ -470,6 +470,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Fool for Love"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -478,6 +484,8 @@ sources:
 # Fool for Love
 
 *Revival play · opened 08 October 2015 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -670,5 +678,6 @@ The "fools" in the play are battling lovers at a run-down Mojave Desert motel. M
 - `wikipedia` — [Fool for Love (play)](https://en.wikipedia.org/wiki/Fool_for_Love_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/fool-for-love-samuel-j-friedman-theatre-vault-0000014113): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fool-for-love-498865): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

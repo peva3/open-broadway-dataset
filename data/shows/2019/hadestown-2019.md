@@ -3971,6 +3971,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hadestown"
+    url: "https://hadestown.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -3982,6 +3988,8 @@ sources:
 # Hadestown
 
 *Original musical · opened 17 April 2019 at the Walter Kerr Theatre, New York*
+
+**Official website:** [hadestown.com](https://hadestown.com/)
 
 ## Summary
 
@@ -4409,6 +4417,7 @@ Persephone is inspired by Orpheus's determination and pleads with Hades to let E
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hadestown](https://en.wikipedia.org/wiki/Hadestown) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hadestown-520711): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hadestown.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

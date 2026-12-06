@@ -1328,6 +1328,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The 39 Steps"
+    url: "https://39stepsny.com/"
+    archived_url: "https://web.archive.org/web/20100322192912/http://www.39stepsny.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1339,6 +1346,8 @@ sources:
 # The 39 Steps
 
 *Original play · opened 15 January 2008 at the American Airlines Theatre, New York*
+
+**Official website:** [39stepsny.com](https://39stepsny.com/) · [archived](https://web.archive.org/web/20100322192912/http://www.39stepsny.com:80/)
 
 ## Summary
 
@@ -1590,6 +1599,7 @@ Combine a film masterpiece by Alfred Hitchcock with a juicy spy novel and add a 
 - `wikipedia` — [The 39 Steps (play)](https://en.wikipedia.org/wiki/The_39_Steps_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-39-steps-469215): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://39stepsny.com/) ([archived](https://web.archive.org/web/20100322192912/http://www.39stepsny.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

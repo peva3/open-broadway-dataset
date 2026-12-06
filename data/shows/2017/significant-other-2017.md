@@ -571,6 +571,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Significant Other"
+    url: "https://significantotherbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -579,6 +585,8 @@ sources:
 # Significant Other
 
 *Original play · opened 02 March 2017 at the Booth Theatre, New York*
+
+**Official website:** [significantotherbroadway.com](https://significantotherbroadway.com/)
 
 ## Summary
 
@@ -779,5 +787,6 @@ The play concerns the lives of four friends in their late 20s and their search f
 - `wikipedia` — [Significant Other (play)](https://en.wikipedia.org/wiki/Significant_Other_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/significant-other-booth-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/significant-other-509696): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://significantotherbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

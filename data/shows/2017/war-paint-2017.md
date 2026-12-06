@@ -1204,6 +1204,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "War Paint"
+    url: "https://warpaintmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1215,6 +1221,8 @@ sources:
 # War Paint
 
 *Original musical · opened 06 April 2017 at the Nederlander Theatre, New York*
+
+**Official website:** [warpaintmusical.com](https://warpaintmusical.com/)
 
 ## Summary
 
@@ -1511,6 +1519,7 @@ In the 1950s, Tommy and Harry urge their respective employers to update their ad
 - `wikipedia` — [War Paint (musical)](https://en.wikipedia.org/wiki/War_Paint_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/war-paint-nederlander-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/war-paint-510889): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://warpaintmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

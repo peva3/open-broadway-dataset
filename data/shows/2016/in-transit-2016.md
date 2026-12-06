@@ -789,6 +789,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "In Transit"
+    url: "https://intransitbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -797,6 +803,8 @@ sources:
 # In Transit
 
 *Original musical · opened 11 December 2016 at the Circle in the Square Theatre, New York*
+
+**Official website:** [intransitbroadway.com](https://intransitbroadway.com/)
 
 ## Summary
 
@@ -1021,4 +1029,5 @@ Boxman begins the show by pointing out the amount of time spent in transit by Ne
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In Transit (musical)](https://en.wikipedia.org/wiki/In_Transit_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-transit-509159): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://intransitbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

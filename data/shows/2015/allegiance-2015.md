@@ -1014,6 +1014,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Allegiance"
+    url: "https://allegiancemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1022,6 +1028,8 @@ sources:
 # Allegiance
 
 *Original musical · opened 08 November 2015 at the Longacre Theatre, New York*
+
+**Official website:** [allegiancemusical.com](https://allegiancemusical.com/)
 
 ## Summary
 
@@ -1303,5 +1311,6 @@ Kei and Frankie help lead the camp's resistance ("This Is Not Over") before Fran
 - `wikipedia` — [Allegiance (musical)](https://en.wikipedia.org/wiki/Allegiance_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/allegiance-longacre-theatre-vault-0000014103): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/allegiance-499860/): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://allegiancemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

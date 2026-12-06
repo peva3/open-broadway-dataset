@@ -1947,6 +1947,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "School of Rock"
+    url: "https://schoolofrockthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1958,6 +1964,8 @@ sources:
 # School of Rock
 
 *Original musical · opened 06 December 2015 at the Winter Garden Theatre, New York*
+
+**Official website:** [schoolofrockthemusical.com](https://schoolofrockthemusical.com/)
 
 ## Summary
 
@@ -2348,6 +2356,7 @@ Billy is reading a Vogue magazine disguised as Sports Illustrated on …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [School of Rock (musical)](https://en.wikipedia.org/wiki/School_of_Rock_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098): production synopsis.
+- `official-site` — [Official website](https://schoolofrockthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

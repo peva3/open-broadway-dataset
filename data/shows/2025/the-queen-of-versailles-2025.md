@@ -735,6 +735,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Queen of Versailles"
+    url: "https://queenofversaillesmusical.com/"
+    archived_url: "https://web.archive.org/web/20240928120013/http://queenofversaillesmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -743,6 +750,8 @@ sources:
 # The Queen of Versailles
 
 *Original musical · opened 09 November 2025 at the St. James Theatre, New York*
+
+**Official website:** [queenofversaillesmusical.com](https://queenofversaillesmusical.com/) · [archived](https://web.archive.org/web/20240928120013/http://queenofversaillesmusical.com/)
 
 ## Run
 
@@ -968,4 +977,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-queen-of-versailles-broadway-st-james-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://queenofversaillesmusical.com/) ([archived](https://web.archive.org/web/20240928120013/http://queenofversaillesmusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

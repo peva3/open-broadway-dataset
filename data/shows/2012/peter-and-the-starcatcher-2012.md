@@ -1053,6 +1053,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Peter and the Starcatcher"
+    url: "https://peterandthestarcatcher.com/"
+    archived_url: "https://web.archive.org/web/20120527141451/http://peterandthestarcatcher.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1064,6 +1071,8 @@ sources:
 # Peter and the Starcatcher
 
 *Original play · opened 15 April 2012 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [peterandthestarcatcher.com](https://peterandthestarcatcher.com/) · [archived](https://web.archive.org/web/20120527141451/http://peterandthestarcatcher.com:80/)
 
 ## Summary
 
@@ -1312,6 +1321,7 @@ The next morning, Smee and Stache try to lure the children into the open. Smee r
 - `wikipedia` — [Peter and the Starcatcher](https://en.wikipedia.org/wiki/Peter_and_the_Starcatcher) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-and-the-starcatcher-brooks-atkinson-theatre-vault-0000013872): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-and-the-starcatcher-491597): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://peterandthestarcatcher.com/) ([archived](https://web.archive.org/web/20120527141451/http://peterandthestarcatcher.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

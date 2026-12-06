@@ -1123,6 +1123,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Coast of Utopia: Part 3 - Salvage"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1131,6 +1137,8 @@ sources:
 # The Coast of Utopia: Part 3 - Salvage
 
 *Original play · opened 18 February 2007 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Run
 
@@ -1417,5 +1425,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-coast-of-utopia-part-3-salvage-442572): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1283,6 +1283,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Doctor Zhivago"
+    url: "https://doctorzhivagobroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1291,6 +1297,8 @@ sources:
 # Doctor Zhivago
 
 *Original musical · opened 21 April 2015 at the Broadway Theatre, New York*
+
+**Official website:** [doctorzhivagobroadway.com](https://doctorzhivagobroadway.com/)
 
 ## Summary
 
@@ -1624,5 +1632,6 @@ It is …
 - `wikipedia` — [Doctor Zhivago (musical)](https://en.wikipedia.org/wiki/Doctor_Zhivago_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/doctor-zhivago-broadway-theatre-vault-0000014085): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/doctor-zhivago-498431): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://doctorzhivagobroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

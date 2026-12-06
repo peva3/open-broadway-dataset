@@ -493,6 +493,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Encounter"
+    url: "https://theencounterbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -501,6 +507,8 @@ sources:
 # The Encounter
 
 *Original play · opened 29 September 2016 at the John Golden Theatre, New York*
+
+**Official website:** [theencounterbroadway.com](https://theencounterbroadway.com/)
 
 ## Run
 
@@ -680,5 +688,6 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-encounter-508470): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theencounterbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

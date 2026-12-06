@@ -525,6 +525,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Columnist"
+    url: "https://manhattantheatreclub.com/"
+    archived_url: "https://web.archive.org/web/20120531140614/http://www.manhattantheatreclub.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -536,6 +543,8 @@ sources:
 # The Columnist
 
 *Original play · opened 25 April 2012 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/) · [archived](https://web.archive.org/web/20120531140614/http://www.manhattantheatreclub.com:80/)
 
 ## Summary
 
@@ -731,6 +740,7 @@ Set between 1954 and 1968, American journalist Joseph Alsop finds his relevance 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Columnist (play)](https://en.wikipedia.org/wiki/The_Columnist_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-columnist-490405): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/) ([archived](https://web.archive.org/web/20120531140614/http://www.manhattantheatreclub.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

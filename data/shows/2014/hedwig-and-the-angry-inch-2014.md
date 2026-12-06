@@ -1274,6 +1274,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hedwig and the Angry Inch"
+    url: "https://hedwigbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1285,6 +1291,8 @@ sources:
 # Hedwig and the Angry Inch
 
 *Original musical · opened 22 April 2014 at the Belasco Theatre, New York*
+
+**Official website:** [hedwigbroadway.com](https://hedwigbroadway.com/)
 
 ## Summary
 
@@ -1548,6 +1556,7 @@ Hedwig grows more erratic and unstable as the evening progresses, …
 - `wikipedia` — [Hedwig and the Angry Inch (musical)](https://en.wikipedia.org/wiki/Hedwig_and_the_Angry_Inch_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedwig-and-the-angry-inch-495294): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hedwigbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -507,6 +507,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Grace"
+    url: "https://graceonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -515,6 +521,8 @@ sources:
 # Grace
 
 *Original play · opened 04 October 2012 at the Cort Theatre, New York*
+
+**Official website:** [graceonbroadway.com](https://graceonbroadway.com/)
 
 ## Summary
 
@@ -705,5 +713,6 @@ After the funeral, Grace begins to have visions of Tom through her helmet. She b
 - `wikipedia` — [Grace (play)](https://en.wikipedia.org/wiki/Grace_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grace-cort-theatre-vault-0000013959): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grace-493112): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://graceonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

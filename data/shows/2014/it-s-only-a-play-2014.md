@@ -806,6 +806,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "It's Only a Play"
+    url: "https://itsonlyaplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -817,6 +823,8 @@ sources:
 # It's Only a Play
 
 *Revival play · opened 09 October 2014 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [itsonlyaplay.com](https://itsonlyaplay.com/)
 
 ## Summary
 
@@ -1028,6 +1036,7 @@ Emma, a no-nonsense taxi driver (dropped from the 2014 revival)
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It's Only a Play](https://en.wikipedia.org/wiki/It%27s_Only_a_Play) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/its-only-a-play-497345): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://itsonlyaplay.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

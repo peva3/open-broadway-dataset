@@ -460,6 +460,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dead Accounts"
+    url: "https://deadaccountsonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -468,6 +474,8 @@ sources:
 # Dead Accounts
 
 *Original play · opened 29 November 2012 at the Music Box Theatre, New York*
+
+**Official website:** [deadaccountsonbroadway.com](https://deadaccountsonbroadway.com/)
 
 ## Summary
 
@@ -646,4 +654,5 @@ Dead Accounts centers on Jack's unexpected return to Cincinnati, after spending 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dead Accounts](https://en.wikipedia.org/wiki/Dead_Accounts) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dead-accounts-493275): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://deadaccountsonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

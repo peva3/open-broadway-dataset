@@ -640,6 +640,13 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Rain: A Tribute to the Beatles"
+    url: "https://raintribute.com/"
+    archived_url: "https://web.archive.org/web/20100529004557/http://www.raintribute.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -648,6 +655,8 @@ sources:
 # Rain: A Tribute to the Beatles
 
 *Original special · opened 26 October 2010 at the Neil Simon Theatre, New York*
+
+**Official website:** [raintribute.com](https://raintribute.com/) · [archived](https://web.archive.org/web/20100529004557/http://www.raintribute.com:80/)
 
 ## Summary
 
@@ -840,5 +849,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rain: A Tribute to the Beatles](https://en.wikipedia.org/wiki/Rain%3A_A_Tribute_to_the_Beatles) (CC BY-SA).
+- `official-site` — [Official website](https://raintribute.com/) ([archived](https://web.archive.org/web/20100529004557/http://www.raintribute.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

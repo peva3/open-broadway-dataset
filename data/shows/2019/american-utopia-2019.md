@@ -614,6 +614,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "American Utopia"
+    url: "https://americanutopiabroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -622,6 +628,8 @@ sources:
 # American Utopia
 
 *Original musical · opened 20 October 2019 at the Hudson Theatre, New York*
+
+**Official website:** [americanutopiabroadway.com](https://americanutopiabroadway.com/)
 
 ## Summary
 
@@ -817,5 +825,6 @@ The theatrical concert includes songs from David Byrne's American Utopia along w
 - `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/american-utopia-522679): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://americanutopiabroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

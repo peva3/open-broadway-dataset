@@ -462,6 +462,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Cult of Love"
+    url: "https://2st.com/shows/cult-of-love"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -470,6 +476,8 @@ sources:
 # Cult of Love
 
 *Original play · opened 12 December 2024 at the Helen Hayes Theater, New York*
+
+**Official website:** [2st.com](https://2st.com/shows/cult-of-love)
 
 ## Run
 
@@ -654,5 +662,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://2st.com/shows/cult-of-love).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

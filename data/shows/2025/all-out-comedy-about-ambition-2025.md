@@ -642,6 +642,13 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "All Out: Comedy About Ambition"
+    url: "https://alloutbroadway.com/"
+    archived_url: "https://web.archive.org/web/20250517024329/https://alloutbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -650,6 +657,8 @@ sources:
 # All Out: Comedy About Ambition
 
 *Original production · opened 12 December 2025 at the Nederlander Theatre, New York*
+
+**Official website:** [alloutbroadway.com](https://alloutbroadway.com/) · [archived](https://web.archive.org/web/20250517024329/https://alloutbroadway.com/)
 
 ## Run
 
@@ -850,4 +859,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 ## Sources
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
+- `official-site` — [Official website](https://alloutbroadway.com/) ([archived](https://web.archive.org/web/20250517024329/https://alloutbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

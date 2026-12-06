@@ -84,3 +84,29 @@ def test_undated_year_tile_uses_compact_label_class() -> None:
         }
     )
     assert "year-number year-number-wide" in html
+
+
+def test_official_site_metadata_is_summarized_and_linked() -> None:
+    show = {
+        "id": "313896",
+        "title": "Show Boat",
+        "_path": Path("data/shows/1927/show-boat-1927.md"),
+        "sources": [
+            {
+                "id": "official-site",
+                "fields": ["website"],
+                "title": "showboat1927.com",
+                "url": "https://showboat1927.com/",
+                "archived_url": "https://web.archive.org/web/20200101000000/https://showboat1927.com/",
+            }
+        ],
+    }
+    summary = build_site.summarize_show(show)
+    assert summary["official"] == {
+        "url": "https://showboat1927.com/",
+        "label": "showboat1927.com",
+        "archived": "https://web.archive.org/web/20200101000000/https://showboat1927.com/",
+    }
+    link = build_site.official_link_html(summary["official"])
+    assert 'href="https://showboat1927.com/"' in link
+    assert "archived" in link

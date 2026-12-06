@@ -1779,6 +1779,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "King Kong"
+    url: "https://kingkongbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1790,6 +1796,8 @@ sources:
 # King Kong
 
 *Original musical · opened 08 November 2018 at the Broadway Theatre, New York*
+
+**Official website:** [kingkongbroadway.com](https://kingkongbroadway.com/)
 
 ## Summary
 
@@ -2148,6 +2156,7 @@ Ann Darrow, a girl from the countryside, comes to New York City to seek out her 
 - `wikipedia` — [King Kong (2013 musical)](https://en.wikipedia.org/wiki/King_Kong_%282013_musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-kongbroadway-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-kong-516830): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://kingkongbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

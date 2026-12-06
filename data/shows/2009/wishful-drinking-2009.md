@@ -390,6 +390,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Wishful Drinking"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -398,6 +404,8 @@ sources:
 # Wishful Drinking
 
 *Original play · opened 04 October 2009 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -573,5 +581,6 @@ Flags: `no-understudies`
 - `wikipedia` — [Wishful Drinking](https://en.wikipedia.org/wiki/Wishful_Drinking) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wishful-drinking-483888): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

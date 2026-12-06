@@ -419,6 +419,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Slava's Snowshow"
+    url: "https://slavaonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -427,6 +433,8 @@ sources:
 # Slava's Snowshow
 
 *Revival other · opened 13 November 2019 at the Stephen Sondheim Theatre, New York*
+
+**Official website:** [slavaonbroadway.com](https://slavaonbroadway.com/)
 
 ## Run
 
@@ -589,4 +597,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/slavas-snowshowstephen-sondheim-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slavas-snowshow-523929): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://slavaonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -495,6 +495,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Lightning Thief: The Percy Jackson Musical"
+    url: "https://lightningthiefmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -503,6 +509,8 @@ sources:
 # The Lightning Thief: The Percy Jackson Musical
 
 *Original musical · opened 16 October 2019 at the Longacre Theatre, New York*
+
+**Official website:** [lightningthiefmusical.com](https://lightningthiefmusical.com/)
 
 ## Run
 
@@ -701,4 +709,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lightning-thief-the-percy-jackson-musicallongacre-theatre-2019-2020): production synopsis.
+- `official-site` — [Official website](https://lightningthiefmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

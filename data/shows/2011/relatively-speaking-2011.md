@@ -542,6 +542,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Relatively Speaking"
+    url: "https://relativelyspeakingbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110521090929/http://www.relativelyspeakingbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -550,6 +557,8 @@ sources:
 # Relatively Speaking
 
 *Original play · opened 20 October 2011 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [relativelyspeakingbroadway.com](https://relativelyspeakingbroadway.com/) · [archived](https://web.archive.org/web/20110521090929/http://www.relativelyspeakingbroadway.com:80/)
 
 ## Summary
 
@@ -735,4 +744,5 @@ Although it is basically a comedy of misunderstandings and mistaken identity, as
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Relatively Speaking (Ayckbourn play)](https://en.wikipedia.org/wiki/Relatively_Speaking_%28Ayckbourn_play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/relatively-speaking-490498): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://relativelyspeakingbroadway.com/) ([archived](https://web.archive.org/web/20110521090929/http://www.relativelyspeakingbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

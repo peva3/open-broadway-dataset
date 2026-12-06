@@ -845,6 +845,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Night With Janis Joplin"
+    url: "https://anightwithjanisjoplin.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -856,6 +862,8 @@ sources:
 # A Night With Janis Joplin
 
 *Original musical · opened 10 October 2013 at the Lyceum Theatre, New York*
+
+**Official website:** [anightwithjanisjoplin.com](https://anightwithjanisjoplin.com/)
 
 ## Summary
 
@@ -1119,6 +1127,7 @@ With a voice like whiskey and a laugh like pure joy, Janis Joplin took the music
 - `wikipedia` — [A Night with Janis Joplin](https://en.wikipedia.org/wiki/A_Night_with_Janis_Joplin) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-night-with-janis-joplin-lyceum-theatre-vault-0000014030): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-night-with-janis-joplin-494972): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://anightwithjanisjoplin.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1195,6 +1195,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Chess"
+    url: "https://chessbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1206,6 +1212,8 @@ sources:
 # Chess
 
 *Revival musical · opened 16 November 2025 at the Imperial Theatre, New York*
+
+**Official website:** [chessbroadway.com](https://chessbroadway.com/)
 
 ## Run
 
@@ -1461,6 +1469,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/chess-broadway-imperial-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://chessbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

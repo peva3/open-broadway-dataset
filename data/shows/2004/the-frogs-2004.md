@@ -1102,6 +1102,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Frogs"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/20040525005908/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1110,6 +1117,8 @@ sources:
 # The Frogs
 
 *Original musical · opened 22 July 2004 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/20040525005908/http://www.lct.org:80/)
 
 ## Summary
 
@@ -1453,4 +1462,5 @@ Dionysos tells Pluto of his plan to bring Shaw back to earth, and Pluto reveals 
 - `wikipedia` — [The Frogs (musical)](https://en.wikipedia.org/wiki/The_Frogs_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-frogs-vivian-beaumont-theatre-vault-0000011220): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-frogs-13591): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/20040525005908/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

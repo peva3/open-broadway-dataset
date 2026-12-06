@@ -378,6 +378,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jay Johnson: The Two and Only"
+    url: "https://thetwoandonly.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -386,6 +392,8 @@ sources:
 # Jay Johnson: The Two and Only
 
 *Original play · opened 28 September 2006 at the Helen Hayes Theatre, New York*
+
+**Official website:** [thetwoandonly.com](https://thetwoandonly.com/)
 
 ## Run
 
@@ -552,5 +560,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jay-johnson-the-two-and-only-408471): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thetwoandonly.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

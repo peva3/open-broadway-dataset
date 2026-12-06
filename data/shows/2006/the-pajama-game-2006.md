@@ -1369,6 +1369,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Pajama Game"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20060115070828/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1380,6 +1387,8 @@ sources:
 # The Pajama Game
 
 *Revival musical · opened 23 February 2006 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20060115070828/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -1698,6 +1707,7 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 - `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pajama-game-403179): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20060115070828/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

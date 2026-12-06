@@ -541,6 +541,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "American Buffalo"
+    url: "https://americanbuffalonyc.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -552,6 +558,8 @@ sources:
 # American Buffalo
 
 *Return engagement play · opened 14 April 2022 at the Circle in the Square Theatre, New York*
+
+**Official website:** [americanbuffalonyc.com](https://americanbuffalonyc.com/)
 
 ## Summary
 
@@ -723,6 +731,7 @@ Flags: `return-engagement`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://americanbuffalonyc.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

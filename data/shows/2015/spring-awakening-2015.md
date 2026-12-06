@@ -1432,6 +1432,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Spring Awakening"
+    url: "https://springawakeningthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1443,6 +1449,8 @@ sources:
 # Spring Awakening
 
 *Revival musical · opened 27 September 2015 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [springawakeningthemusical.com](https://springawakeningthemusical.com/)
 
 ## Summary
 
@@ -1752,6 +1760,7 @@ Martha accidentally admits to her friends that her father abuses her physically 
 - `wikipedia` — [Spring Awakening (musical)](https://en.wikipedia.org/wiki/Spring_Awakening_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/spring-awakening-501403): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://springawakeningthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -816,6 +816,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Holler If Ya Hear Me"
+    url: "https://hollerifyahearme.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -824,6 +830,8 @@ sources:
 # Holler If Ya Hear Me
 
 *Original musical · opened 19 June 2014 at the Palace Theatre, New York*
+
+**Official website:** [hollerifyahearme.com](https://hollerifyahearme.com/)
 
 ## Summary
 
@@ -1085,4 +1093,5 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holler If Ya Hear Me (musical)](https://en.wikipedia.org/wiki/Holler_If_Ya_Hear_Me_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holler-if-ya-hear-me-496054): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hollerifyahearme.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

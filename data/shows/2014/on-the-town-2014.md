@@ -1838,6 +1838,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "On The Town"
+    url: "https://onthetownbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1849,6 +1855,8 @@ sources:
 # On The Town
 
 *Revival musical · opened 16 October 2014 at the Lyric Theatre, New York*
+
+**Official website:** [onthetownbroadway.com](https://onthetownbroadway.com/)
 
 ## Summary
 
@@ -2195,6 +2203,7 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-town-497107): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://onthetownbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

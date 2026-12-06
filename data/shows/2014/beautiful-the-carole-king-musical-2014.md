@@ -3349,6 +3349,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Beautiful: The Carole King Musical"
+    url: "https://beautifulonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -3360,6 +3366,8 @@ sources:
 # Beautiful: The Carole King Musical
 
 *Original musical · opened 12 January 2014 at the Stephen Sondheim Theatre, New York*
+
+**Official website:** [beautifulonbroadway.com](https://beautifulonbroadway.com/)
 
 ## Summary
 
@@ -3764,6 +3772,7 @@ From the Beautiful: The Carole King Musical cast recording booklet
 - `wikipedia` — [Beautiful: The Carole King Musical](https://en.wikipedia.org/wiki/Beautiful%3A_The_Carole_King_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beautiful-the-carole-king-musical-495178): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://beautifulonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

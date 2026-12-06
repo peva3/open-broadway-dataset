@@ -522,6 +522,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Soul of Shaolin"
+    url: "https://easternshanghaitheater.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -530,6 +536,8 @@ sources:
 # Soul of Shaolin
 
 *Original special · opened 15 January 2009 at the Marquis Theatre, New York*
+
+**Official website:** [easternshanghaitheater.com](https://easternshanghaitheater.com/)
 
 ## Summary
 
@@ -723,5 +731,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Soul of Shaolin](https://en.wikipedia.org/wiki/Soul_of_Shaolin) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/soul-of-shaolin-481614): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://easternshanghaitheater.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

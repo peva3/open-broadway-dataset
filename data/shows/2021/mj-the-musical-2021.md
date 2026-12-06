@@ -2938,6 +2938,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "MJ the Musical"
+    url: "https://mjthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2946,6 +2952,8 @@ sources:
 # MJ the Musical
 
 *Revival musical · opened 06 December 2021 at the Neil Simon Theatre, New York*
+
+**Official website:** [mjthemusical.com](https://mjthemusical.com/)
 
 ## Summary
 
@@ -3336,5 +3344,6 @@ As Rob comes to check up on him, Jackson recalls when he played at the Apollo Th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [MJ the Musical](https://en.wikipedia.org/wiki/MJ_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://mjthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

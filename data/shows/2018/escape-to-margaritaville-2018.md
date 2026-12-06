@@ -1040,6 +1040,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Escape to Margaritaville"
+    url: "https://escapetomargaritavillemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1048,6 +1054,8 @@ sources:
 # Escape to Margaritaville
 
 *Original musical · opened 15 March 2018 at the Marquis Theatre, New York*
+
+**Official website:** [escapetomargaritavillemusical.com](https://escapetomargaritavillemusical.com/)
 
 ## Summary
 
@@ -1338,5 +1346,6 @@ Tully decides to tell Rachel how he feels, but she and Tammy leave before he can
 - `wikipedia` — [Escape to Margaritaville](https://en.wikipedia.org/wiki/Escape_to_Margaritaville) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/escape-to-margaritaville-marquis-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/escape-to-margaritaville-515030): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://escapetomargaritavillemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

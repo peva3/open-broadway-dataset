@@ -208,6 +208,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Kristin Chenoweth: My Love Letter to Broadway"
+    url: "https://kristinonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -216,6 +222,8 @@ sources:
 # Kristin Chenoweth: My Love Letter to Broadway
 
 *Other musical · opened 02 November 2016 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [kristinonbroadway.com](https://kristinonbroadway.com/)
 
 ## Summary
 
@@ -366,4 +374,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kristin Chenoweth: My Love Letter to Broadway](https://en.wikipedia.org/wiki/Kristin_Chenoweth%3A_My_Love_Letter_to_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kristin-chenoweth-my-love-letter-to-broadway-lunt-fontanne-theatre-2016-2017): production synopsis.
+- `official-site` — [Official website](https://kristinonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

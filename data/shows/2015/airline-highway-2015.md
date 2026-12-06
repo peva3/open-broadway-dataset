@@ -709,6 +709,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Airline Highway"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -720,6 +726,8 @@ sources:
 # Airline Highway
 
 *Original play · opened 23 April 2015 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -943,6 +951,7 @@ Airline Highway takes place in the parking lot of The Hummingbird Motel, off the
 - `wikipedia` — [Airline Highway (play)](https://en.wikipedia.org/wiki/Airline_Highway_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/airline-highway-497979): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

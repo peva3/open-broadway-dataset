@@ -538,6 +538,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Outside Mullingar"
+    url: "https://outsidemullingarbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -549,6 +555,8 @@ sources:
 # Outside Mullingar
 
 *Original play · opened 23 January 2014 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [outsidemullingarbroadway.com](https://outsidemullingarbroadway.com/)
 
 ## Summary
 
@@ -742,6 +750,7 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Outside Mullingar](https://en.wikipedia.org/wiki/Outside_Mullingar) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/outside-mullingar-495057): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://outsidemullingarbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

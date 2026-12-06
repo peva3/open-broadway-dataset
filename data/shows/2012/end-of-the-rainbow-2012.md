@@ -591,6 +591,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "End of the Rainbow"
+    url: "https://endoftherainbowbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -602,6 +608,8 @@ sources:
 # End of the Rainbow
 
 *Original play · opened 02 April 2012 at the Belasco Theatre, New York*
+
+**Official website:** [endoftherainbowbroadway.com](https://endoftherainbowbroadway.com/)
 
 ## Summary
 
@@ -788,6 +796,7 @@ Judy Garland is staying in London, along with young new fiancé Mickey Deans and
 - `wikipedia` — [End of the Rainbow](https://en.wikipedia.org/wiki/End_of_the_Rainbow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/end-of-the-rainbow-491212): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://endoftherainbowbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -740,6 +740,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Cripple of Inishmaan"
+    url: "https://crippleofinishmaan.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -751,6 +757,8 @@ sources:
 # The Cripple of Inishmaan
 
 *Revival production · opened 20 April 2014 at the Cort Theatre, New York*
+
+**Official website:** [crippleofinishmaan.com](https://crippleofinishmaan.com/)
 
 ## Summary
 
@@ -971,6 +979,7 @@ Billy is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers 
 - `wikipedia` — [The Cripple of Inishmaan](https://en.wikipedia.org/wiki/The_Cripple_of_Inishmaan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cripple-of-inishmaan-496113): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://crippleofinishmaan.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

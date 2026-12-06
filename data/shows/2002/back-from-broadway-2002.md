@@ -145,11 +145,19 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Back From Broadway"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
 ---
 
 # Back From Broadway
 
 *Original production · opened 17 June 2002 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Run
 
@@ -262,3 +270,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/back-from-broadway-13419): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).

@@ -423,6 +423,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Illusionists- Turn of the Century"
+    url: "https://theillusionistslive.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -431,6 +437,8 @@ sources:
 # The Illusionists- Turn of the Century
 
 *Revival other · opened 25 November 2016 at the Palace Theatre, New York*
+
+**Official website:** [theillusionistslive.com](https://theillusionistslive.com/)
 
 ## Run
 
@@ -613,4 +621,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-illusionists-turn-of-the-century-palace-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-illusionists-turn-of-the-century-508382): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theillusionistslive.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

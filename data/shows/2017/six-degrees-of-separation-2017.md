@@ -733,6 +733,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Six Degrees of Separation"
+    url: "https://sixdegreesbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -744,6 +750,8 @@ sources:
 # Six Degrees of Separation
 
 *Revival play · opened 25 April 2017 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [sixdegreesbroadway.com](https://sixdegreesbroadway.com/)
 
 ## Summary
 
@@ -970,6 +978,7 @@ I read somewhere that everybody on this planet is separated by only six other pe
 - `wikipedia` — [Six Degrees of Separation (play)](https://en.wikipedia.org/wiki/Six_Degrees_of_Separation_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/six-degrees-of-separation-ethel-barrymore-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/six-degrees-of-separation-511243): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://sixdegreesbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

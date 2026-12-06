@@ -441,11 +441,19 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "American Utopia"
+    url: "https://americanutopiabroadway.com/"
+    retrieved: "2026-12-06"
 ---
 
 # American Utopia
 
 *Original musical · opened 17 October 2021 at the St. James Theatre, New York*
+
+**Official website:** [americanutopiabroadway.com](https://americanutopiabroadway.com/)
 
 ## Summary
 
@@ -620,4 +628,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/david-byrnes-american-utopiast-james-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://americanutopiabroadway.com/).
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

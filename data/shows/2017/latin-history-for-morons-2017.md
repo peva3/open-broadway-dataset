@@ -432,6 +432,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Latin History For Morons"
+    url: "https://latinhistorybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -443,6 +449,8 @@ sources:
 # Latin History For Morons
 
 *Revival play · opened 15 November 2017 at the Studio 54, New York*
+
+**Official website:** [latinhistorybroadway.com](https://latinhistorybroadway.com/)
 
 ## Run
 
@@ -612,5 +620,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/latin-history-for-morons-studio-54-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/latin-history-for-morons-515722): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://latinhistorybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

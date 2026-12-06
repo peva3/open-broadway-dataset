@@ -932,11 +932,19 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Coast of Utopia: Part 2 - Shipwreck"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
 ---
 
 # The Coast of Utopia: Part 2 - Shipwreck
 
 *Original play · opened 21 December 2006 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Run
 
@@ -1203,3 +1211,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://lct.org/).

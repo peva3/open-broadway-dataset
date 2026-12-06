@@ -2116,6 +2116,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Motown the Musical"
+    url: "https://motownthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2127,6 +2133,8 @@ sources:
 # Motown the Musical
 
 *Original musical · opened 14 April 2013 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [motownthemusical.com](https://motownthemusical.com/)
 
 ## Run
 
@@ -2574,6 +2582,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/motown-the-musical-493342): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://motownthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

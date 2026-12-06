@@ -764,11 +764,19 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Pretty Woman"
+    url: "https://prettywomanthemusical.com/"
+    retrieved: "2026-12-06"
 ---
 
 # Pretty Woman
 
 *Original musical · opened 16 August 2018 at the Nederlander Theatre, New York*
+
+**Official website:** [prettywomanthemusical.com](https://prettywomanthemusical.com/)
 
 ## Summary
 
@@ -1031,3 +1039,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pretty Woman (musical)](https://en.wikipedia.org/wiki/Pretty_Woman_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pretty-woman-the-musicalnederlander-theatre-2018-2019): production synopsis.
+- `official-site` — [Official website](https://prettywomanthemusical.com/).

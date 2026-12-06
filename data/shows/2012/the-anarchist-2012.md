@@ -381,6 +381,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Anarchist"
+    url: "https://theanarchistbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120616163543/http://theanarchistbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -389,6 +396,8 @@ sources:
 # The Anarchist
 
 *Original play · opened 02 December 2012 at the John Golden Theatre, New York*
+
+**Official website:** [theanarchistbroadway.com](https://theanarchistbroadway.com/) · [archived](https://web.archive.org/web/20120616163543/http://theanarchistbroadway.com:80/)
 
 ## Summary
 
@@ -551,4 +560,5 @@ The play is set in the office of a prison parole review officer who is seen ques
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Anarchist (play)](https://en.wikipedia.org/wiki/The_Anarchist_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-anarchist-493248): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theanarchistbroadway.com/) ([archived](https://web.archive.org/web/20120616163543/http://theanarchistbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

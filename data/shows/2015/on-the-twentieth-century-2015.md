@@ -1464,6 +1464,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "On the Twentieth Century"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1475,6 +1481,8 @@ sources:
 # On the Twentieth Century
 
 *Revival musical · opened 15 March 2015 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1810,6 +1818,7 @@ Lily enters Drawing Room "B" in a sexy negligee, and as Bruce and she begin play
 - `wikipedia` — [On the Twentieth Century](https://en.wikipedia.org/wiki/On_the_Twentieth_Century) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-twentieth-century-497108): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

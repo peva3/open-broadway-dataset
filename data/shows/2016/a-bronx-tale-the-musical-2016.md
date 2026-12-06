@@ -1608,6 +1608,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Bronx Tale: The Musical"
+    url: "https://abronxtalethemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1616,6 +1622,8 @@ sources:
 # A Bronx Tale: The Musical
 
 *Original musical · opened 01 December 2016 at the Longacre Theatre, New York*
+
+**Official website:** [abronxtalethemusical.com](https://abronxtalethemusical.com/)
 
 ## Summary
 
@@ -1966,5 +1974,6 @@ Based on the one-man show that inspired the now classic film, this streetwise mu
 - `wikipedia` — [A Bronx Tale (musical)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-bronx-tale-the-musical-508538): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://abronxtalethemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

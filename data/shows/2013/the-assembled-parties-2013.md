@@ -685,6 +685,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Assembled Parties"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -696,6 +702,8 @@ sources:
 # The Assembled Parties
 
 *Original play · opened 17 April 2013 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -903,6 +911,7 @@ In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish
 - `wikipedia` — [The Assembled Parties](https://en.wikipedia.org/wiki/The_Assembled_Parties) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-assembled-parties-493256): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

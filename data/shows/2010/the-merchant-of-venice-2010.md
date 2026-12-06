@@ -1173,6 +1173,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Merchant of Venice"
+    url: "https://merchantonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20100731151219/http://merchantonbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1184,6 +1191,8 @@ sources:
 # The Merchant of Venice
 
 *Revival play · opened 13 November 2010 at the Broadhurst Theatre, New York*
+
+**Official website:** [merchantonbroadway.com](https://merchantonbroadway.com/) · [archived](https://web.archive.org/web/20100731151219/http://merchantonbroadway.com:80/)
 
 ## Summary
 
@@ -1460,6 +1469,7 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-merchant-of-venice-488573): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://merchantonbroadway.com/) ([archived](https://web.archive.org/web/20100731151219/http://merchantonbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

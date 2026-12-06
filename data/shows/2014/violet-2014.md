@@ -992,6 +992,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Violet"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1003,6 +1009,8 @@ sources:
 # Violet
 
 *Original musical · opened 20 April 2014 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1277,6 +1285,7 @@ The music hall singer, the landlady and the hooker cap the evening with a trio a
 - `wikipedia` — [Violet (musical)](https://en.wikipedia.org/wiki/Violet_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/violet-495831): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

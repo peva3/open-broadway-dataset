@@ -730,6 +730,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Pee-wee Herman Show"
+    url: "https://peewee.com/broadway"
+    archived_url: "https://web.archive.org/web/20100609063238/http://www.peewee.com:80/broadway"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -738,6 +745,8 @@ sources:
 # The Pee-wee Herman Show
 
 *Original play · opened 11 November 2010 at the Stephen Sondheim Theatre, New York*
+
+**Official website:** [peewee.com](https://peewee.com/broadway) · [archived](https://web.archive.org/web/20100609063238/http://www.peewee.com:80/broadway)
 
 ## Run
 
@@ -969,4 +978,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pee-wee-herman-show-stephen-sondheim-theatre-vault-0000013672): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pee-wee-herman-show-488097): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://peewee.com/broadway) ([archived](https://web.archive.org/web/20100609063238/http://www.peewee.com:80/broadway)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

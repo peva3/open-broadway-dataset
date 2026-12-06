@@ -775,6 +775,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Choir Boy"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -786,6 +792,8 @@ sources:
 # Choir Boy
 
 *Original play · opened 08 January 2019 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -1021,6 +1029,7 @@ The day before commencement, Pharus wakes AJ up with his practicing in hopes tha
 - `wikipedia` — [Choir Boy](https://en.wikipedia.org/wiki/Choir_Boy) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/choir-boy-517586): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

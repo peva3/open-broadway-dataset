@@ -179,6 +179,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Alton Brown Live: Eat Your Science"
+    url: "https://altonbrowntour.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -187,6 +193,8 @@ sources:
 # Alton Brown Live: Eat Your Science
 
 *Original play · opened 22 November 2016 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [altonbrowntour.com](https://altonbrowntour.com/)
 
 ## Run
 
@@ -332,4 +340,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/alton-brown-live-eat-your-science-ethel-barrymore-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alton-brown-live-eat-your-science-510322): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://altonbrowntour.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

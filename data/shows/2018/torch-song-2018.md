@@ -614,6 +614,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Torch Song"
+    url: "https://torchsongbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -625,6 +631,8 @@ sources:
 # Torch Song
 
 *Revival play · opened 01 November 2018 at the Helen Hayes Theater, New York*
+
+**Official website:** [torchsongbroadway.com](https://torchsongbroadway.com/)
 
 ## Run
 
@@ -833,6 +841,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/torch-songhelen-hayes-theater-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/torch-song-517943): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://torchsongbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

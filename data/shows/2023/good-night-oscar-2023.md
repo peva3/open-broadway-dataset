@@ -638,6 +638,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Good Night, Oscar"
+    url: "https://goodnightoscar.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -649,6 +655,8 @@ sources:
 # Good Night, Oscar
 
 *Original play · opened 07 April 2023 at the Belasco Theatre, New York*
+
+**Official website:** [goodnightoscar.com](https://goodnightoscar.com/)
 
 ## Run
 
@@ -834,6 +842,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://goodnightoscar.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

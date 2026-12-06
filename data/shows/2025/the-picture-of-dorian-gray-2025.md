@@ -646,6 +646,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Picture of Dorian Gray"
+    url: "https://doriangrayplay.com/"
+    archived_url: "https://web.archive.org/web/20240925200339/http://doriangrayplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -657,6 +664,8 @@ sources:
 # The Picture of Dorian Gray
 
 *Original play · opened 27 March 2025 at the Music Box Theatre, New York*
+
+**Official website:** [doriangrayplay.com](https://doriangrayplay.com/) · [archived](https://web.archive.org/web/20240925200339/http://doriangrayplay.com/)
 
 ## Run
 
@@ -841,6 +850,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://doriangrayplay.com/) ([archived](https://web.archive.org/web/20240925200339/http://doriangrayplay.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

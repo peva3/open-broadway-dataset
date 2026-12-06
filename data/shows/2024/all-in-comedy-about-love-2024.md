@@ -526,6 +526,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "All In: Comedy About Love"
+    url: "https://allinbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -534,6 +540,8 @@ sources:
 # All In: Comedy About Love
 
 *Original production · opened 11 December 2024 at the Hudson Theatre, New York*
+
+**Official website:** [allinbroadway.com](https://allinbroadway.com/)
 
 ## Run
 
@@ -723,4 +731,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/all-in-comedy-about-love-broadway-hudson-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://allinbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

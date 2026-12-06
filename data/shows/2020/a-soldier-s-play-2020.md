@@ -760,6 +760,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Soldier's Play"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -771,6 +777,8 @@ sources:
 # A Soldier's Play
 
 *Original play · opened 21 January 2020 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -994,6 +1002,7 @@ In 1944, on a Louisiana Army base, two shots ring out. A Black sergeant is murde
 - `wikipedia` — [A Soldier's Play](https://en.wikipedia.org/wiki/A_Soldier%27s_Play) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-soldiers-play-523872): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

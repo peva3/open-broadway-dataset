@@ -728,6 +728,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Born Yesterday"
+    url: "https://bornyesterdayonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -739,6 +745,8 @@ sources:
 # Born Yesterday
 
 *Revival play · opened 24 April 2011 at the Cort Theatre, New York*
+
+**Official website:** [bornyesterdayonbroadway.com](https://bornyesterdayonbroadway.com/)
 
 ## Summary
 
@@ -964,6 +972,7 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/born-yesterday-489630): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bornyesterdayonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

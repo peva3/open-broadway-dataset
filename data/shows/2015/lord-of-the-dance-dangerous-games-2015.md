@@ -472,6 +472,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lord of the Dance: Dangerous Games"
+    url: "https://lordofthedance.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -480,6 +486,8 @@ sources:
 # Lord of the Dance: Dangerous Games
 
 *Original other · opened 10 November 2015 at the Lyric Theatre, New York*
+
+**Official website:** [lordofthedance.com](https://lordofthedance.com/)
 
 ## Run
 
@@ -662,4 +670,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/lord-of-the-dance-dangerous-games-lyric-theatre-vault-0000014144): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lord-of-the-dance-dangerous-games-502664): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lordofthedance.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

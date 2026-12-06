@@ -953,6 +953,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Burn the Floor"
+    url: "https://burnthefloor.com/"
+    archived_url: "https://web.archive.org/web/20090831042801/http://www.burnthefloor.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -961,6 +968,8 @@ sources:
 # Burn the Floor
 
 *Original other · opened 02 August 2009 at the Longacre Theatre, New York*
+
+**Official website:** [burnthefloor.com](https://burnthefloor.com/) · [archived](https://web.archive.org/web/20090831042801/http://www.burnthefloor.com:80/)
 
 ## Summary
 
@@ -1212,5 +1221,6 @@ Flags: `no-understudies`
 - `wikipedia` — [Burn the Floor](https://en.wikipedia.org/wiki/Burn_the_Floor) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/burn-the-floor-484014): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://burnthefloor.com/) ([archived](https://web.archive.org/web/20090831042801/http://www.burnthefloor.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

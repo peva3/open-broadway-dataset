@@ -788,6 +788,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Man Who Came to Dinner"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20000511114711/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -799,6 +806,8 @@ sources:
 # The Man Who Came to Dinner
 
 *Revival play · opened 27 July 2000 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20000511114711/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -1034,6 +1043,7 @@ Whiteside now stands, telling Maggie she is free to marry Bert and prepares to r
 - `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-man-who-came-to-dinner-american-airlines-theatre-vault-0000010396): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-who-came-to-dinner-12512): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20000511114711/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

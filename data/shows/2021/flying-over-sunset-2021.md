@@ -799,6 +799,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Flying Over Sunset"
+    url: "https://lct.org/shows/flying-over-sunset"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -810,6 +816,8 @@ sources:
 # Flying Over Sunset
 
 *Return engagement musical · opened 13 December 2021 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/shows/flying-over-sunset)
 
 ## Summary
 
@@ -1063,6 +1071,7 @@ Flags: `return-engagement`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flying Over Sunset](https://en.wikipedia.org/wiki/Flying_Over_Sunset) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022): production synopsis.
+- `official-site` — [Official website](https://lct.org/shows/flying-over-sunset).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

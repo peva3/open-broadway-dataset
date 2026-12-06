@@ -2293,6 +2293,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Pippin"
+    url: "https://pippinthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2304,6 +2310,8 @@ sources:
 # Pippin
 
 *Revival musical · opened 25 April 2013 at the Music Box Theatre, New York*
+
+**Official website:** [pippinthemusical.com](https://pippinthemusical.com/)
 
 ## Summary
 
@@ -2702,6 +2710,7 @@ Widowed farm-owner Catherine finds him on the street, and is genuinely attracted
 - `wikipedia` — [Pippin (musical)](https://en.wikipedia.org/wiki/Pippin_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pippin-music-box-theatre-vault-0000013994): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pippin-493954): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://pippinthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

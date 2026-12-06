@@ -489,6 +489,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bronx Bombers"
+    url: "https://bronxbombersplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -497,6 +503,8 @@ sources:
 # Bronx Bombers
 
 *Original play · opened 06 February 2014 at the Circle in the Square Theatre, New York*
+
+**Official website:** [bronxbombersplay.com](https://bronxbombersplay.com/)
 
 ## Summary
 
@@ -695,4 +703,5 @@ Ruth. Berra. Mantle. DiMaggio. Gehrig. Jeter. The New York Yankees have never ha
 - `wikipedia` — [Bronx Bombers (play)](https://en.wikipedia.org/wiki/Bronx_Bombers_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bronx-bombers-circle-in-the-square-theatre-vault-0000014042): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bronx-bombers-495539): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bronxbombersplay.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

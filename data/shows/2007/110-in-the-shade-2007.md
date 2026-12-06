@@ -1067,6 +1067,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "110 in the Shade"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20070315113311/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1078,6 +1085,8 @@ sources:
 # 110 in the Shade
 
 *Revival musical · opened 09 May 2007 at the Studio 54, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20070315113311/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -1386,6 +1395,7 @@ As twilight approaches, lovers still haunt the picnic grounds. Starbuck is there
 - `wikipedia` — [110 in the Shade](https://en.wikipedia.org/wiki/110_in_the_Shade) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/110-in-the-shade-423558): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20070315113311/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

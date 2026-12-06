@@ -863,6 +863,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Doll's House, Part 2"
+    url: "https://dollshousepart2.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -874,6 +880,8 @@ sources:
 # A Doll's House, Part 2
 
 *Original play · opened 27 April 2017 at the John Golden Theatre, New York*
+
+**Official website:** [dollshousepart2.com](https://dollshousepart2.com/)
 
 ## Summary
 
@@ -1074,6 +1082,7 @@ The play begins with a knock on the door — the same door that was slammed shut
 - `wikipedia` — [A Doll's House, Part 2](https://en.wikipedia.org/wiki/A_Doll%27s_House%2C_Part_2) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-dolls-house-part-2-510743): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://dollshousepart2.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

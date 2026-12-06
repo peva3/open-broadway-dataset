@@ -724,6 +724,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Great Society"
+    url: "https://greatsocietybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -732,6 +738,8 @@ sources:
 # The Great Society
 
 *Revival play · opened 01 October 2019 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [greatsocietybroadway.com](https://greatsocietybroadway.com/)
 
 ## Summary
 
@@ -957,5 +965,6 @@ The successor to Schenkkan's Tony Award winning play All The Way. In the years f
 - `wikipedia` — [The Great Society](https://en.wikipedia.org/wiki/The_Great_Society) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-society-523220): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://greatsocietybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

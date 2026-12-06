@@ -1160,6 +1160,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Grey Gardens"
+    url: "https://greygardensthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1171,6 +1177,8 @@ sources:
 # Grey Gardens
 
 *Original musical · opened 02 November 2006 at the Walter Kerr Theatre, New York*
+
+**Official website:** [greygardensthemusical.com](https://greygardensthemusical.com/)
 
 ## Summary
 
@@ -1455,6 +1463,7 @@ Edith Bouvier Beale and "Little" Edie, the eccentric aunt and cousin of Jacqueli
 - `wikipedia` — [Grey Gardens (musical)](https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/grey-gardens-walter-kerr-theatre-vault-0000010036): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grey-gardens-426592): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://greygardensthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

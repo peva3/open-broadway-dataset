@@ -632,6 +632,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Venus in Fur"
+    url: "https://venusinfurbroadway.com/"
+    archived_url: "https://web.archive.org/web/20120603041503/http://venusinfurbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -640,6 +647,8 @@ sources:
 # Venus in Fur
 
 *Original play · opened 07 February 2012 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [venusinfurbroadway.com](https://venusinfurbroadway.com/) · [archived](https://web.archive.org/web/20120603041503/http://venusinfurbroadway.com:80/)
 
 ## Summary
 
@@ -855,5 +864,6 @@ Thomas Novachek is the writer-director of a new play opening in New York City; t
 - `wikipedia` — [Venus in Fur](https://en.wikipedia.org/wiki/Venus_in_Fur) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/venus-in-fur-samuel-j-friedman-theatre-vault-0000013742): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/venus-in-fur-490533): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://venusinfurbroadway.com/) ([archived](https://web.archive.org/web/20120603041503/http://venusinfurbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

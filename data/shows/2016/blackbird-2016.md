@@ -592,6 +592,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Blackbird"
+    url: "https://blackbirdbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -603,6 +609,8 @@ sources:
 # Blackbird
 
 *Original play · opened 10 March 2016 at the Belasco Theatre, New York*
+
+**Official website:** [blackbirdbroadway.com](https://blackbirdbroadway.com/)
 
 ## Summary
 
@@ -783,6 +791,7 @@ Ray takes Una to the office break room, where the two engage in a long and diffi
 - `wikipedia` — [Blackbird (play)](https://en.wikipedia.org/wiki/Blackbird_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackbird-502795): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://blackbirdbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

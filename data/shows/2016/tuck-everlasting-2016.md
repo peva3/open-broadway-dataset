@@ -1045,6 +1045,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Tuck Everlasting"
+    url: "https://tuckeverlastingmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1056,6 +1062,8 @@ sources:
 # Tuck Everlasting
 
 *Original musical · opened 26 April 2016 at the Broadhurst Theatre, New York*
+
+**Official website:** [tuckeverlastingmusical.com](https://tuckeverlastingmusical.com/)
 
 ## Summary
 
@@ -1348,6 +1356,7 @@ The Man in the Yellow Suit blackmails the Fosters into signing over ownership of
 - `wikipedia` — [Tuck Everlasting (musical)](https://en.wikipedia.org/wiki/Tuck_Everlasting_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tuck-everlasting-501949): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://tuckeverlastingmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

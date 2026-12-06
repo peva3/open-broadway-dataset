@@ -755,6 +755,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jekyll & Hyde"
+    url: "https://jekyllandhydemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -763,6 +769,8 @@ sources:
 # Jekyll & Hyde
 
 *Revival musical · opened 18 April 2013 at the Marquis Theatre, New York*
+
+**Official website:** [jekyllandhydemusical.com](https://jekyllandhydemusical.com/)
 
 ## Summary
 
@@ -1004,4 +1012,5 @@ The majority of the show's story has not changed from production to production, 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jekyll & Hyde (musical)](https://en.wikipedia.org/wiki/Jekyll_%26_Hyde_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jekyll-hyde-marquis-theatre-vault-0000013998): production synopsis.
+- `official-site` — [Official website](https://jekyllandhydemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

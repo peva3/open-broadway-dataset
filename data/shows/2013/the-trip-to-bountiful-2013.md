@@ -995,6 +995,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Trip to Bountiful"
+    url: "https://thetriptobountifulbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1006,6 +1012,8 @@ sources:
 # The Trip to Bountiful
 
 *Revival play · opened 23 April 2013 at the Stephen Sondheim Theatre, New York*
+
+**Official website:** [thetriptobountifulbroadway.com](https://thetriptobountifulbroadway.com/)
 
 ## Summary
 
@@ -1248,6 +1256,7 @@ Carrie Watts dreams of escape from the bustling city and of a return to simpler 
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-trip-to-bountiful-493812): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thetriptobountifulbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

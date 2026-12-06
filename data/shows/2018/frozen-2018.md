@@ -2333,6 +2333,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Frozen"
+    url: "https://frozenthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -2344,6 +2350,8 @@ sources:
 # Frozen
 
 *Original musical · opened 22 March 2018 at the St. James Theatre, New York*
+
+**Official website:** [frozenthemusical.com](https://frozenthemusical.com/)
 
 ## Summary
 
@@ -2768,6 +2776,7 @@ Reaching the ice palace, Anna meets Elsa ("I Can't Lose You"), …
 - `wikipedia` — [Frozen (musical)](https://en.wikipedia.org/wiki/Frozen_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/frozenst-james-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frozen-515657): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://frozenthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

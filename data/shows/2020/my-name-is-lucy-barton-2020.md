@@ -400,6 +400,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "My Name is Lucy Barton"
+    url: "https://lucybartonplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -411,6 +417,8 @@ sources:
 # My Name is Lucy Barton
 
 *Original play · opened 15 January 2020 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [lucybartonplay.com](https://lucybartonplay.com/)
 
 ## Run
 
@@ -587,6 +595,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-name-is-lucy-barton-522382): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lucybartonplay.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

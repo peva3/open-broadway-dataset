@@ -568,6 +568,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Africa"
+    url: "https://manhattantheatreclub.com/shows/2023-24-season/jajas-african-hair-braiding"
+    retrieved: "2026-12-06"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -576,6 +582,8 @@ sources:
 # Africa
 
 *Original musical · opened 03 October 2023 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/shows/2023-24-season/jajas-african-hair-braiding)
 
 ## Run
 
@@ -759,5 +767,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://manhattantheatreclub.com/shows/2023-24-season/jajas-african-hair-braiding).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

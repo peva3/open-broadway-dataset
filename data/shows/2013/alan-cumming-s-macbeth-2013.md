@@ -322,11 +322,19 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Alan Cumming's Macbeth"
+    url: "https://macbethonbroadway.com/"
+    retrieved: "2026-12-06"
 ---
 
 # Alan Cumming's Macbeth
 
 *Original play · opened 21 April 2013 at the Ethel Barrymore Theatre, New York*
+
+**Official website:** [macbethonbroadway.com](https://macbethonbroadway.com/)
 
 ## Run
 
@@ -481,4 +489,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-ethel-barrymore-theatre-vault-0000014000): production synopsis.
+- `official-site` — [Official website](https://macbethonbroadway.com/).
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

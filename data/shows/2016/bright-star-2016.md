@@ -1410,6 +1410,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bright Star"
+    url: "https://brightstarmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1421,6 +1427,8 @@ sources:
 # Bright Star
 
 *Original musical · opened 24 March 2016 at the Cort Theatre, New York*
+
+**Official website:** [brightstarmusical.com](https://brightstarmusical.com/)
 
 ## Summary
 
@@ -1742,6 +1750,7 @@ In Raleigh, Alice requests permission to look through adoption papers drafted du
 - `wikipedia` — [Bright Star (musical)](https://en.wikipedia.org/wiki/Bright_Star_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bright-star-cort-theatre-vault-0000014147): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bright-star-503623): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://brightstarmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

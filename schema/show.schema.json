@@ -485,6 +485,18 @@
             "items": {
               "type": "string"
             }
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          },
+          "archived_url": {
+            "type": "string"
+          },
+          "retrieved": {
+            "type": "string"
           }
         }
       }

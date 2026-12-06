@@ -38,7 +38,7 @@ one-night cameo or walk-on never has to masquerade as a company credit.
 | `recordings` | object[] | Cast recordings and video releases. |
 | `flags` | string[] | Machine-readable state markers (see below). |
 | `gaps` | string[] | Human-readable list of what is still missing and why. |
-| `sources` | object[] | `{id, fields}` entries naming which source supplied which field group. |
+| `sources` | object[] | `{id, fields}` entries naming which source supplied which field group; optional `title`, `url`, `archived_url` and `retrieved` record a source link and archive snapshot. |
 
 ## `venues`
 
@@ -228,6 +228,32 @@ the single production it was read from:
 | `corgis-broadway-weekly` | Fallback weekly grosses 1990–2016. |
 | `tonyawards` | Tony nominations, wins and honorary awards 1947–2026. |
 | `wikipedia` | Summary, plot, awards text. |
+| `official-site` | The production's official website, with an optional Wayback snapshot. |
+
+Most source entries are just an id and the field list:
+
+```yaml
+sources:
+  - id: wikipedia
+    fields: [summary, plot]
+```
+
+When a source has a durable link, the entry may carry extra metadata. The
+`official-site` entry uses this shape:
+
+```yaml
+sources:
+  - id: official-site
+    fields: [website]
+    title: hamiltonbroadway.com
+    url: https://hamiltonbroadway.com/
+    archived_url: https://web.archive.org/web/20160306000000id_/http://hamiltonbroadway.com/
+    retrieved: 2026-12-06
+```
+
+`url` and `archived_url` are optional; `retrieved` records when the link was
+captured. Only the link and archive metadata are stored from an official site,
+not its marketing copy.
 
 The seed is treated as a starting point, not an authority. See
 `docs/SOURCES.md` for coverage, licences and known defects.

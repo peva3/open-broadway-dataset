@@ -1650,6 +1650,12 @@ sources:
   - id: "playbill"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Riverdance"
+    url: "https://riverdance.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1658,6 +1664,8 @@ sources:
 # Riverdance
 
 *Original other · opened 16 March 2000 at the Gershwin Theatre, New York*
+
+**Official website:** [riverdance.com](https://riverdance.com/)
 
 ## Run
 
@@ -1985,4 +1993,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `official-site` — [Official website](https://riverdance.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

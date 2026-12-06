@@ -2565,6 +2565,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Les Miserables"
+    url: "https://lesmis.com/broadway"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2576,6 +2582,8 @@ sources:
 # Les Miserables
 
 *Revival musical · opened 23 March 2014 at the Imperial Theatre, New York*
+
+**Official website:** [lesmis.com](https://lesmis.com/broadway)
 
 ## Summary
 
@@ -3001,6 +3009,7 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/les-miserables-494837): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lesmis.com/broadway).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

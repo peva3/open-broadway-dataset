@@ -703,6 +703,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Waverly Gallery"
+    url: "https://thewaverlygalleryonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -714,6 +720,8 @@ sources:
 # The Waverly Gallery
 
 *Original production · opened 25 October 2018 at the John Golden Theatre, New York*
+
+**Official website:** [thewaverlygalleryonbroadway.com](https://thewaverlygalleryonbroadway.com/)
 
 ## Summary
 
@@ -911,6 +919,7 @@ A feisty Greenwich Village art dealer must give up her beloved gallery due to he
 - `wikipedia` — [The Waverly Gallery](https://en.wikipedia.org/wiki/The_Waverly_Gallery) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-waverly-gallery-518410): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thewaverlygalleryonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

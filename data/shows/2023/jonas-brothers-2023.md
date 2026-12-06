@@ -192,6 +192,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jonas Brothers"
+    url: "https://jonasbrothers.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -200,6 +206,8 @@ sources:
 # Jonas Brothers
 
 *Original production · opened 14 March 2023 at the Marquis Theatre, New York*
+
+**Official website:** [jonasbrothers.com](https://jonasbrothers.com/)
 
 ## Run
 
@@ -343,4 +351,5 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/jonas-brothers-broadway-marquis-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://jonasbrothers.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

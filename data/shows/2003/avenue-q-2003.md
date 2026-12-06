@@ -2953,6 +2953,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Avenue Q"
+    url: "https://avenueq.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2964,6 +2970,8 @@ sources:
 # Avenue Q
 
 *Original musical · opened 31 July 2003 at the John Golden Theatre, New York*
+
+**Official website:** [avenueq.com](https://avenueq.com/)
 
 ## Summary
 
@@ -3300,6 +3308,7 @@ The show is set on a Sesame Street-like "outer-outer borough" of New York City.
 - `wikipedia` — [Avenue Q](https://en.wikipedia.org/wiki/Avenue_Q) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/avenue-q-13502): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://avenueq.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

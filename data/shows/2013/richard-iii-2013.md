@@ -661,6 +661,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Richard III"
+    url: "https://shakespearebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -669,6 +675,8 @@ sources:
 # Richard III
 
 *Revival play · opened 10 November 2013 at the Belasco Theatre, New York*
+
+**Official website:** [shakespearebroadway.com](https://shakespearebroadway.com/)
 
 ## Summary
 
@@ -901,5 +909,6 @@ Flags: `no-box-office`
 - `wikipedia` — [Richard III (play)](https://en.wikipedia.org/wiki/Richard_III_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/richard-iii-belasco-theatre-vault-0000014024): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/richard-iii-494850): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://shakespearebroadway.com/).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

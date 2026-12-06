@@ -1117,6 +1117,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hands on a Hardbody"
+    url: "https://handsonahardbody.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1128,6 +1134,8 @@ sources:
 # Hands on a Hardbody
 
 *Original musical · opened 21 March 2013 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [handsonahardbody.com](https://handsonahardbody.com/)
 
 ## Summary
 
@@ -1409,6 +1417,7 @@ Ten contestants vie for a "hardbody" truck in Longview, Texas. The last contesta
 - `wikipedia` — [Hands on a Hardbody (musical)](https://en.wikipedia.org/wiki/Hands_on_a_Hardbody_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hands-on-a-hardbody-493526): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://handsonahardbody.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

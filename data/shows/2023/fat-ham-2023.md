@@ -639,6 +639,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Fat Ham"
+    url: "https://fathambroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -650,6 +656,8 @@ sources:
 # Fat Ham
 
 *Original play · opened 12 April 2023 at the American Airlines Theatre, New York*
+
+**Official website:** [fathambroadway.com](https://fathambroadway.com/)
 
 ## Run
 
@@ -844,6 +852,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023): production synopsis.
+- `official-site` — [Official website](https://fathambroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

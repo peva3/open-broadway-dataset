@@ -344,6 +344,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Home for the Holidays"
+    url: "https://holidaysonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -352,6 +358,8 @@ sources:
 # Home for the Holidays
 
 *Original musical · opened 21 November 2017 at the August Wilson Theatre, New York*
+
+**Official website:** [holidaysonbroadway.com](https://holidaysonbroadway.com/)
 
 ## Run
 
@@ -524,4 +532,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/home-for-the-holidays-august-wilson-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/home-for-the-holidays-516420): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://holidaysonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

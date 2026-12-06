@@ -1510,6 +1510,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "West Side Story"
+    url: "https://westsidestorybway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1518,6 +1524,8 @@ sources:
 # West Side Story
 
 *Revival musical · opened 20 February 2020 at the Broadway Theatre, New York*
+
+**Official website:** [westsidestorybway.com](https://westsidestorybway.com/)
 
 ## Summary
 
@@ -1873,5 +1881,6 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-storybroadway-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/west-side-story-523117): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://westsidestorybway.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

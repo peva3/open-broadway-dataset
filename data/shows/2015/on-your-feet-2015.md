@@ -2221,6 +2221,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "On Your Feet"
+    url: "https://onyourfeetmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2232,6 +2238,8 @@ sources:
 # On Your Feet
 
 *Original musical · opened 05 November 2015 at the Marquis Theatre, New York*
+
+**Official website:** [onyourfeetmusical.com](https://onyourfeetmusical.com/)
 
 ## Summary
 
@@ -2611,6 +2619,7 @@ Get in the groove with this smash-hit Broadway musical fiesta! Infused with the 
 - `wikipedia` — [On Your Feet](https://en.wikipedia.org/wiki/On_Your_Feet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-your-feet-497820): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://onyourfeetmusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

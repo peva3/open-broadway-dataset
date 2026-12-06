@@ -995,6 +995,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Wonderland"
+    url: "https://wonderlandonbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110612030347/http://www.wonderlandonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1003,6 +1010,8 @@ sources:
 # Wonderland
 
 *Original musical · opened 17 April 2011 at the Marquis Theatre, New York*
+
+**Official website:** [wonderlandonbroadway.com](https://wonderlandonbroadway.com/) · [archived](https://web.archive.org/web/20110612030347/http://www.wonderlandonbroadway.com/)
 
 ## Summary
 
@@ -1297,5 +1306,6 @@ Inside the Hatter's war room, she locks Chloe in the tallest dungeon. She also c
 - `wikipedia` — [Wonderland (musical)](https://en.wikipedia.org/wiki/Wonderland_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wonderland-marquis-theatre-vault-0000013731): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wonderland-488710): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://wonderlandonbroadway.com/) ([archived](https://web.archive.org/web/20110612030347/http://www.wonderlandonbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

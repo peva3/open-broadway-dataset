@@ -817,6 +817,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Other Desert Cities"
+    url: "https://lct.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -828,6 +834,8 @@ sources:
 # Other Desert Cities
 
 *Original play · opened 03 November 2011 at the Booth Theatre, New York*
+
+**Official website:** [lct.org](https://lct.org/)
 
 ## Summary
 
@@ -1064,6 +1072,7 @@ An epilogue reveals Brooke at her memoir's publishing, years after Polly and Lym
 - `wikipedia` — [Other Desert Cities](https://en.wikipedia.org/wiki/Other_Desert_Cities) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/other-desert-cities-490602): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

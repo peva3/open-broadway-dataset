@@ -1270,6 +1270,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Dr. Seuss' How the Grinch Stole Christmas!"
+    url: "https://grinchmusical.com/"
+    archived_url: "https://web.archive.org/web/20071016084036/http://grinchmusical.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1278,6 +1285,8 @@ sources:
 # Dr. Seuss' How the Grinch Stole Christmas!
 
 *Original musical · opened 09 November 2007 at the St. James Theatre, New York*
+
+**Official website:** [grinchmusical.com](https://grinchmusical.com/) · [archived](https://web.archive.org/web/20071016084036/http://grinchmusical.com:80/)
 
 ## Summary
 
@@ -1613,4 +1622,5 @@ Dr. Seuss’s How the Grinch Stole Christmas! is a wonderful, whimsical musical 
 - `wikipedia` — [Dr. Seuss' How the Grinch Stole Christmas! The Musical](https://en.wikipedia.org/wiki/Dr._Seuss%27_How_the_Grinch_Stole_Christmas%21_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-st-james-theatre-vault-0000004169): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dr-seuss-how-the-grinch-stole-christmas-460652): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://grinchmusical.com/) ([archived](https://web.archive.org/web/20071016084036/http://grinchmusical.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

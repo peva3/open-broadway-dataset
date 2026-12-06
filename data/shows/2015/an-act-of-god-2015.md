@@ -448,6 +448,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "An Act of God"
+    url: "https://anactofgod.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -456,6 +462,8 @@ sources:
 # An Act of God
 
 *Original play · opened 28 May 2015 at the Studio 54, New York*
+
+**Official website:** [anactofgod.com](https://anactofgod.com/)
 
 ## Summary
 
@@ -638,5 +646,6 @@ Based on a satirical book and twitter account, An Act of God is a 90- minute con
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-act-of-god-499263): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://anactofgod.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

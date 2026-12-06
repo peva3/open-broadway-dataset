@@ -903,6 +903,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Crucible"
+    url: "https://thecrucibleonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -914,6 +920,8 @@ sources:
 # The Crucible
 
 *Revival play · opened 31 March 2016 at the Walter Kerr Theatre, New York*
+
+**Official website:** [thecrucibleonbroadway.com](https://thecrucibleonbroadway.com/)
 
 ## Summary
 
@@ -1149,6 +1157,7 @@ Hale arrives at the …
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-crucible-502500): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thecrucibleonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

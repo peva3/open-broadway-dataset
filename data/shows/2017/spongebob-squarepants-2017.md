@@ -2329,6 +2329,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "SpongeBob SquarePants"
+    url: "https://spongebobbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -2340,6 +2346,8 @@ sources:
 # SpongeBob SquarePants
 
 *Original musical · opened 04 December 2017 at the Palace Theatre, New York*
+
+**Official website:** [spongebobbroadway.com](https://spongebobbroadway.com/)
 
 ## Summary
 
@@ -2746,6 +2754,7 @@ Patchy again sneaks onstage, telling the audience that pirates are persecuted by
 - `wikipedia` — [SpongeBob SquarePants (musical)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spongebobopening): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spongebob-squarepants-515039): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://spongebobbroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

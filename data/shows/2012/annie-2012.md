@@ -1806,6 +1806,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Annie"
+    url: "https://anniethemusical.com/"
+    archived_url: "https://web.archive.org/web/20120526152847/http://www.anniethemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1817,6 +1824,8 @@ sources:
 # Annie
 
 *Revival musical · opened 08 November 2012 at the Palace Theatre, New York*
+
+**Official website:** [anniethemusical.com](https://anniethemusical.com/) · [archived](https://web.archive.org/web/20120526152847/http://www.anniethemusical.com/)
 
 ## Summary
 
@@ -2218,6 +2227,7 @@ Warbucks …
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-palace-theatre-vault-0000013955): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/annie-492932): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://anniethemusical.com/) ([archived](https://web.archive.org/web/20120526152847/http://www.anniethemusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

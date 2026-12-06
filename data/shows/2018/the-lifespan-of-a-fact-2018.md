@@ -569,6 +569,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Lifespan of a Fact"
+    url: "https://lifespanofafact.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -577,6 +583,8 @@ sources:
 # The Lifespan of a Fact
 
 *Original play · opened 18 October 2018 at the Studio 54, New York*
+
+**Official website:** [lifespanofafact.com](https://lifespanofafact.com/)
 
 ## Run
 
@@ -763,5 +771,6 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lifespan-of-a-fact-518712): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lifespanofafact.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

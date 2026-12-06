@@ -654,6 +654,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Time and the Conways"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -662,6 +668,8 @@ sources:
 # Time and the Conways
 
 *Revival play · opened 10 October 2017 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -894,5 +902,6 @@ Act Three returns us to 1919 and we see how the seeds of the downfall of the Con
 - `wikipedia` — [Time and the Conways](https://en.wikipedia.org/wiki/Time_and_the_Conways) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/time-and-the-conways-american-airlines-theatre-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/time-and-the-conways-514921): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

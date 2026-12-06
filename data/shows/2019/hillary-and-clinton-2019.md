@@ -470,6 +470,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hillary and Clinton"
+    url: "https://hillaryandclintonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -481,6 +487,8 @@ sources:
 # Hillary and Clinton
 
 *Original play · opened 18 April 2019 at the John Golden Theatre, New York*
+
+**Official website:** [hillaryandclintonbroadway.com](https://hillaryandclintonbroadway.com/)
 
 ## Summary
 
@@ -656,6 +664,7 @@ The play takes place in an alternate universe and centers on a woman named Hilla
 - `wikipedia` — [Hillary and Clinton](https://en.wikipedia.org/wiki/Hillary_and_Clinton) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hillary-and-clinton-520344): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hillaryandclintonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -506,6 +506,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Proof"
+    url: "https://proofbroadway.com/"
+    archived_url: "https://web.archive.org/web/20260614002009/https://proofbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -514,6 +521,8 @@ sources:
 # Proof
 
 *Revival play · opened 16 April 2026 at the Booth Theatre, New York*
+
+**Official website:** [proofbroadway.com](https://proofbroadway.com/) · [archived](https://web.archive.org/web/20260614002009/https://proofbroadway.com/)
 
 ## Run
 
@@ -695,5 +704,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/proof-broadway-booth-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://proofbroadway.com/) ([archived](https://web.archive.org/web/20260614002009/https://proofbroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -568,6 +568,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mauritius"
+    url: "https://manhattantheatreclub.com/"
+    archived_url: "https://web.archive.org/web/20070604084737/http://www.manhattantheatreclub.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -579,6 +586,8 @@ sources:
 # Mauritius
 
 *Original play · opened 04 October 2007 at the Biltmore Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/) · [archived](https://web.archive.org/web/20070604084737/http://www.manhattantheatreclub.com:80/)
 
 ## Summary
 
@@ -795,5 +804,6 @@ Following their mother's death, two half-sisters inherit a stamp collection that
 - `wikipedia` — [Mauritius (play)](https://en.wikipedia.org/wiki/Mauritius_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mauritius-biltmore-theatre-vault-0000001513): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mauritius-462265): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/) ([archived](https://web.archive.org/web/20070604084737/http://www.manhattantheatreclub.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

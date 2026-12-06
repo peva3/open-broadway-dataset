@@ -825,6 +825,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "First Date"
+    url: "https://firstdatethemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -833,6 +839,8 @@ sources:
 # First Date
 
 *Original musical · opened 08 August 2013 at the Longacre Theatre, New York*
+
+**Official website:** [firstdatethemusical.com](https://firstdatethemusical.com/)
 
 ## Summary
 
@@ -1094,5 +1102,6 @@ Having overheard Casey talking to herself about wanting a burger, Aaron asks her
 - `wikipedia` — [First Date (musical)](https://en.wikipedia.org/wiki/First_Date_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/first-date-longacre-theatre-vault-0000014004): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/first-date-494334): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://firstdatethemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

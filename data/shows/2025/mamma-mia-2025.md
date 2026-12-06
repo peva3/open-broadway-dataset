@@ -2070,6 +2070,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mamma Mia!"
+    url: "https://mammamiabway.com/"
+    archived_url: "https://web.archive.org/web/20250530235639/https://mammamiabway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2078,6 +2085,8 @@ sources:
 # Mamma Mia!
 
 *Revival musical · opened 14 August 2025 at the Winter Garden Theatre, New York*
+
+**Official website:** [mammamiabway.com](https://mammamiabway.com/) · [archived](https://web.archive.org/web/20250530235639/https://mammamiabway.com/)
 
 ## Run
 
@@ -2524,4 +2533,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/mamma-mia-broadway-winter-garden-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://mammamiabway.com/) ([archived](https://web.archive.org/web/20250530235639/https://mammamiabway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

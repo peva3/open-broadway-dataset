@@ -1966,6 +1966,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Young Frankenstein"
+    url: "https://youngfrankensteinthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1977,6 +1983,8 @@ sources:
 # Young Frankenstein
 
 *Original musical · opened 08 November 2007 at the Hilton Theatre, New York*
+
+**Official website:** [youngfrankensteinthemusical.com](https://youngfrankensteinthemusical.com/)
 
 ## Summary
 
@@ -2368,6 +2376,7 @@ Dr. Frankenstein aims to fulfill his grandfather's legacy by bringing a corpse b
 - `wikipedia` — [Young Frankenstein (musical)](https://en.wikipedia.org/wiki/Young_Frankenstein_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/young-frankenstein-457590): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://youngfrankensteinthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

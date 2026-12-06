@@ -1037,6 +1037,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "All the Way"
+    url: "https://allthewaybroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1048,6 +1054,8 @@ sources:
 # All the Way
 
 *Original play · opened 06 March 2014 at the Neil Simon Theatre, New York*
+
+**Official website:** [allthewaybroadway.com](https://allthewaybroadway.com/)
 
 ## Summary
 
@@ -1300,6 +1308,7 @@ In the second act, the action shifts to Atlantic City, New Jersey, where a battl
 - `wikipedia` — [All the Way (play)](https://en.wikipedia.org/wiki/All_the_Way_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-the-way-495850): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://allthewaybroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

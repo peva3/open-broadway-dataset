@@ -710,6 +710,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Breakfast at Tiffany's"
+    url: "https://breakfastattiffanysonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -718,6 +724,8 @@ sources:
 # Breakfast at Tiffany's
 
 *Original play · opened 20 March 2013 at the Cort Theatre, New York*
+
+**Official website:** [breakfastattiffanysonbroadway.com](https://breakfastattiffanysonbroadway.com/)
 
 ## Summary
 
@@ -959,4 +967,5 @@ No plot summary recorded.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Breakfast at Tiffany's](https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/breakfast-at-tiffanys-493872): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://breakfastattiffanysonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -669,6 +669,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Cat on a Hot Tin Roof"
+    url: "https://catonahottinroofbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -677,6 +683,8 @@ sources:
 # Cat on a Hot Tin Roof
 
 *Revival play · opened 17 January 2013 at the Richard Rodgers Theatre, New York*
+
+**Official website:** [catonahottinroofbroadway.com](https://catonahottinroofbroadway.com/)
 
 ## Summary
 
@@ -897,4 +905,5 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/cat-on-a-hot-tin-roof-richard-rodgers-theatre-vault-0000013984): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cat-on-a-hot-tin-roof-493492): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://catonahottinroofbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

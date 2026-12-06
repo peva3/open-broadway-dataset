@@ -1554,6 +1554,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Prom"
+    url: "https://theprommusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1565,6 +1571,8 @@ sources:
 # The Prom
 
 *Original musical · opened 15 November 2018 at the Longacre Theatre, New York*
+
+**Official website:** [theprommusical.com](https://theprommusical.com/)
 
 ## Summary
 
@@ -1889,6 +1897,7 @@ Following the fake prom, the media frenzy around the whole event increases. The 
 - `wikipedia` — [The Prom (musical)](https://en.wikipedia.org/wiki/The_Prom_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-promlongacre-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-prom-518117): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theprommusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

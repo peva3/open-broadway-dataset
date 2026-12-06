@@ -520,6 +520,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Pitmen Painters"
+    url: "https://manhattantheatreclub.com/"
+    archived_url: "https://web.archive.org/web/20100616211529/http://www.manhattantheatreclub.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -528,6 +535,8 @@ sources:
 # The Pitmen Painters
 
 *Original play · opened 30 September 2010 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/) · [archived](https://web.archive.org/web/20100616211529/http://www.manhattantheatreclub.com:80/)
 
 ## Summary
 
@@ -732,4 +741,5 @@ The Pitmen Painters tells the story of a group of Ashington coal miners who, in 
 - `wikipedia` — [The Pitmen Painters (play)](https://en.wikipedia.org/wiki/The_Pitmen_Painters_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-pitmen-paintersbroadway-samuel-j-friedman-theatre-2010): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pitmen-painters-488091): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/) ([archived](https://web.archive.org/web/20100616211529/http://www.manhattantheatreclub.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

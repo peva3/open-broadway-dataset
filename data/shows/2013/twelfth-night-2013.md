@@ -919,6 +919,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Twelfth Night"
+    url: "https://shakespearebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -930,6 +936,8 @@ sources:
 # Twelfth Night
 
 *Revival play · opened 10 November 2013 at the Belasco Theatre, New York*
+
+**Official website:** [shakespearebroadway.com](https://shakespearebroadway.com/)
 
 ## Summary
 
@@ -1176,6 +1184,7 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/twelfth-night-494842): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://shakespearebroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

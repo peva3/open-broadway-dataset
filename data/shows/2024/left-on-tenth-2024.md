@@ -389,6 +389,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Left on Tenth"
+    url: "https://leftontenthbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -397,6 +403,8 @@ sources:
 # Left on Tenth
 
 *Original play · opened 23 October 2024 at the James Earl Jones Theatre, New York*
+
+**Official website:** [leftontenthbroadway.com](https://leftontenthbroadway.com/)
 
 ## Run
 
@@ -555,4 +563,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/left-on-tenth-broadway-james-earl-jones-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://leftontenthbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

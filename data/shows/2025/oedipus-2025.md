@@ -807,6 +807,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Oedipus"
+    url: "https://oedipustheplay.com/"
+    archived_url: "https://web.archive.org/web/20241219100536/https://oedipustheplay.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -818,6 +825,8 @@ sources:
 # Oedipus
 
 *Original production · opened 13 November 2025 at the Studio 54, New York*
+
+**Official website:** [oedipustheplay.com](https://oedipustheplay.com/) · [archived](https://web.archive.org/web/20241219100536/https://oedipustheplay.com/)
 
 ## Run
 
@@ -1018,6 +1027,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/oedipus-broadway-studio-54-2025): production synopsis.
+- `official-site` — [Official website](https://oedipustheplay.com/) ([archived](https://web.archive.org/web/20241219100536/https://oedipustheplay.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

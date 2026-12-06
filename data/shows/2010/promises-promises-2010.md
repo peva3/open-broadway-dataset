@@ -1531,6 +1531,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Promises, Promises"
+    url: "https://promisespromisesbroadway.com/"
+    archived_url: "https://web.archive.org/web/20100722110102/http://promisespromisesbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1542,6 +1549,8 @@ sources:
 # Promises, Promises
 
 *Revival musical · opened 25 April 2010 at the Broadway Theatre, New York*
+
+**Official website:** [promisespromisesbroadway.com](https://promisespromisesbroadway.com/) · [archived](https://web.archive.org/web/20100722110102/http://promisespromisesbroadway.com:80/)
 
 ## Summary
 
@@ -1893,6 +1902,7 @@ Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing he
 - `wikipedia` — [Promises, Promises (musical)](https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/promises-promises-485290): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://promisespromisesbroadway.com/) ([archived](https://web.archive.org/web/20100722110102/http://promisespromisesbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -660,6 +660,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Beaches, A New Musical"
+    url: "https://beachesthemusical.com/"
+    archived_url: "https://web.archive.org/web/20260607191858/https://beachesthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -668,6 +675,8 @@ sources:
 # Beaches, A New Musical
 
 *Original production · opened 22 April 2026 at the Majestic Theatre, New York*
+
+**Official website:** [beachesthemusical.com](https://beachesthemusical.com/) · [archived](https://web.archive.org/web/20260607191858/https://beachesthemusical.com/)
 
 ## Run
 
@@ -901,5 +910,6 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/beaches-a-new-musical-broadway-majestic-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://beachesthemusical.com/) ([archived](https://web.archive.org/web/20260607191858/https://beachesthemusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

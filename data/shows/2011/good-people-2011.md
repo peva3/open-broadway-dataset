@@ -706,6 +706,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Good People"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -717,6 +723,8 @@ sources:
 # Good People
 
 *Original play · opened 03 March 2011 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -933,6 +941,7 @@ Later, Margie's landlady receives an envelope marked as having Margie's rent ins
 - `wikipedia` — [Good People (play)](https://en.wikipedia.org/wiki/Good_People_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-people-488093): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

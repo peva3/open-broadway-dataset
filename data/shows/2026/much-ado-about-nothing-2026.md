@@ -412,6 +412,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Much Ado About Nothing"
+    url: "https://muchadobroadway.com/"
+    archived_url: "https://web.archive.org/web/20260512230257/https://muchadobroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -420,6 +427,8 @@ sources:
 # Much Ado About Nothing
 
 *Revival play · opened 19 November 2026 at the Winter Garden Theatre, New York*
+
+**Official website:** [muchadobroadway.com](https://muchadobroadway.com/) · [archived](https://web.archive.org/web/20260512230257/https://muchadobroadway.com/)
 
 ## Run
 
@@ -597,4 +606,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-broadway-winter-garden-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://muchadobroadway.com/) ([archived](https://web.archive.org/web/20260512230257/https://muchadobroadway.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

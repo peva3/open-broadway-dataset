@@ -1284,6 +1284,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bye Bye Birdie"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20090528051435/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1292,6 +1299,8 @@ sources:
 # Bye Bye Birdie
 
 *Revival musical · opened 15 October 2009 at the Henry Miller's Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20090528051435/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -1633,4 +1642,5 @@ Despite plans to re-film the broadcast, Rosie and Kim resolve to leave Albert an
 - `wikipedia` — [Bye Bye Birdie](https://en.wikipedia.org/wiki/Bye_Bye_Birdie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bye-bye-birdie-henry-millers-theatre-vault-0000013042): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bye-bye-birdie-483899): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20090528051435/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

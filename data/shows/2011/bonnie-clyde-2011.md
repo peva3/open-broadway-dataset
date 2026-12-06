@@ -1088,6 +1088,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Bonnie & Clyde"
+    url: "https://bonnieandclydebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1099,6 +1105,8 @@ sources:
 # Bonnie & Clyde
 
 *Original musical · opened 01 December 2011 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [bonnieandclydebroadway.com](https://bonnieandclydebroadway.com/)
 
 ## Summary
 
@@ -1390,6 +1398,7 @@ The infamous duo, meanwhile, continues on their robbery spree, growing increasin
 - `wikipedia` — [Bonnie & Clyde (musical)](https://en.wikipedia.org/wiki/Bonnie_%26_Clyde_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bonnie-and-clyde-490509): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://bonnieandclydebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

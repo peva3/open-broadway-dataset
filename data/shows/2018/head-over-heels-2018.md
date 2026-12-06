@@ -1144,6 +1144,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Head Over Heels"
+    url: "https://headoverheelsthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1152,6 +1158,8 @@ sources:
 # Head Over Heels
 
 *Original musical · opened 26 July 2018 at the Hudson Theatre, New York*
+
+**Official website:** [headoverheelsthemusical.com](https://headoverheelsthemusical.com/)
 
 ## Summary
 
@@ -1424,5 +1432,6 @@ A mash-up of posh and punk, Head Over Heels is an unpredictable, Elizabethan rom
 - `wikipedia` — [Head over Heels (musical)](https://en.wikipedia.org/wiki/Head_over_Heels_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/head-over-heelshudson-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/head-over-heels-517717): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://headoverheelsthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

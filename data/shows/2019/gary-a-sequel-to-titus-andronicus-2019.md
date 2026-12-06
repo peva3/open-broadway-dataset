@@ -708,6 +708,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Gary: A Sequel to Titus Andronicus"
+    url: "https://garyonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -719,6 +725,8 @@ sources:
 # Gary: A Sequel to Titus Andronicus
 
 *Original play · opened 21 April 2019 at the Booth Theatre, New York*
+
+**Official website:** [garyonbroadway.com](https://garyonbroadway.com/)
 
 ## Summary
 
@@ -922,6 +930,7 @@ It's the fall of the Roman Empire, and the years of bloody battles are over. The
 - `wikipedia` — [Gary: A Sequel to Titus Andronicus](https://en.wikipedia.org/wiki/Gary%3A_A_Sequel_to_Titus_Andronicus) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gary-a-sequel-to-titus-andronicus-519765): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://garyonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

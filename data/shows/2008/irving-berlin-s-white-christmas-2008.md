@@ -1076,6 +1076,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Irving Berlin's White Christmas"
+    url: "https://whitechristmasthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1084,6 +1090,8 @@ sources:
 # Irving Berlin's White Christmas
 
 *Original musical · opened 23 November 2008 at the Marquis Theatre, New York*
+
+**Official website:** [whitechristmasthemusical.com](https://whitechristmasthemusical.com/)
 
 ## Run
 
@@ -1362,4 +1370,5 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000013710): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irving-berlins-white-christmas-480731): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://whitechristmasthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

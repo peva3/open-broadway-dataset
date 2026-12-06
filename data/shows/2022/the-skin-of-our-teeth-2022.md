@@ -744,6 +744,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Skin of Our Teeth"
+    url: "https://lct.org/shows/skin-our-teeth"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -755,6 +761,8 @@ sources:
 # The Skin of Our Teeth
 
 *Revival play · opened 25 April 2022 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/shows/skin-our-teeth)
 
 ## Run
 
@@ -983,6 +991,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022): production synopsis.
+- `official-site` — [Official website](https://lct.org/shows/skin-our-teeth).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

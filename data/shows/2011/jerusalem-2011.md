@@ -896,6 +896,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Jerusalem"
+    url: "https://jerusalembroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -907,6 +913,8 @@ sources:
 # Jerusalem
 
 *Original play · opened 21 April 2011 at the Music Box Theatre, New York*
+
+**Official website:** [jerusalembroadway.com](https://jerusalembroadway.com/)
 
 ## Summary
 
@@ -1139,6 +1147,7 @@ On St George's Day, morning of the local county fair in Wiltshire, Johnny "Roost
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerusalem (play)](https://en.wikipedia.org/wiki/Jerusalem_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jerusalem-489533): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://jerusalembroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

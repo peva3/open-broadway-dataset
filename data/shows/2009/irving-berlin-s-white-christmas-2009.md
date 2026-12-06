@@ -1333,6 +1333,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Irving Berlin's White Christmas"
+    url: "https://whitechristmasthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1344,6 +1350,8 @@ sources:
 # Irving Berlin's White Christmas
 
 *Revival musical · opened 22 November 2009 at the Marquis Theatre, New York*
+
+**Official website:** [whitechristmasthemusical.com](https://whitechristmasthemusical.com/)
 
 ## Run
 
@@ -1650,6 +1658,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irving-berlins-white-christmas-480731): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://whitechristmasthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

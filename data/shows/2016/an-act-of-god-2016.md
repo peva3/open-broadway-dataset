@@ -473,6 +473,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "An Act of God"
+    url: "https://anactofgod.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -481,6 +487,8 @@ sources:
 # An Act of God
 
 *Revival play · opened 06 June 2016 at the Booth Theatre, New York*
+
+**Official website:** [anactofgod.com](https://anactofgod.com/)
 
 ## Summary
 
@@ -663,4 +671,5 @@ Based on a satirical book and twitter account, An Act of God is a 90- minute con
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/15003): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-act-of-god-506458): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://anactofgod.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

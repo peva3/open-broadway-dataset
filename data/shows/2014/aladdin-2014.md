@@ -5791,6 +5791,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Aladdin"
+    url: "https://aladdinthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -5802,6 +5808,8 @@ sources:
 # Aladdin
 
 *Original musical · opened 20 March 2014 at the New Amsterdam Theatre, New York*
+
+**Official website:** [aladdinthemusical.com](https://aladdinthemusical.com/)
 
 ## Run
 
@@ -6395,6 +6403,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aladdin-495244): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://aladdinthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

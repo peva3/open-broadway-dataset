@@ -437,6 +437,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Heisenberg"
+    url: "https://manhattantheatreclub.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -448,6 +454,8 @@ sources:
 # Heisenberg
 
 *Original play · opened 13 October 2016 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/)
 
 ## Summary
 
@@ -639,5 +647,6 @@ Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet
 - `wikipedia` — [Heisenberg (play)](https://en.wikipedia.org/wiki/Heisenberg_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/heisenberg-samuel-j-friedman-theatre-vault-0000014158): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heisenberg-504820): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manhattantheatreclub.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

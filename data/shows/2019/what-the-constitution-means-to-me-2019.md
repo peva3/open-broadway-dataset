@@ -632,6 +632,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "What the Constitution Means to Me"
+    url: "https://constitutionbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -643,6 +649,8 @@ sources:
 # What the Constitution Means to Me
 
 *Original play · opened 31 March 2019 at the Helen Hayes Theater, New York*
+
+**Official website:** [constitutionbroadway.com](https://constitutionbroadway.com/)
 
 ## Summary
 
@@ -830,6 +838,7 @@ Fifteen-year-old Heidi earned her college tuition by winning constitutional deba
 - `wikipedia` — [What the Constitution Means to Me](https://en.wikipedia.org/wiki/What_the_Constitution_Means_to_Me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-the-constitution-means-to-me-521025): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://constitutionbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

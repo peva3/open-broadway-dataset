@@ -812,6 +812,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "John Proctor is the Villain"
+    url: "https://johnproctoristhevillain.com/"
+    archived_url: "https://web.archive.org/web/20250603154955/https://johnproctoristhevillain.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -823,6 +830,8 @@ sources:
 # John Proctor is the Villain
 
 *Original play · opened 14 April 2025 at the Booth Theatre, New York*
+
+**Official website:** [johnproctoristhevillain.com](https://johnproctoristhevillain.com/) · [archived](https://web.archive.org/web/20250603154955/https://johnproctoristhevillain.com/)
 
 ## Run
 
@@ -1014,6 +1023,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025): production synopsis.
+- `official-site` — [Official website](https://johnproctoristhevillain.com/) ([archived](https://web.archive.org/web/20250603154955/https://johnproctoristhevillain.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

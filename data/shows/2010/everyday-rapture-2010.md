@@ -829,6 +829,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Everyday Rapture"
+    url: "https://roundabouttheatre.org/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -840,6 +846,8 @@ sources:
 # Everyday Rapture
 
 *Original musical · opened 29 April 2010 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/)
 
 ## Summary
 
@@ -1099,6 +1107,7 @@ In Everyday Rapture, Sherie Rene Scott recounts her life as a young woman on a p
 - `wikipedia` — [Everyday Rapture](https://en.wikipedia.org/wiki/Everyday_Rapture) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/everyday-rapture-487670/): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

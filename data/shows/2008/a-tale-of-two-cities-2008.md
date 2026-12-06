@@ -1365,6 +1365,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "A Tale of Two Cities"
+    url: "https://talemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1373,6 +1379,8 @@ sources:
 # A Tale of Two Cities
 
 *Original musical · opened 18 September 2008 at the Al Hirschfeld Theatre, New York*
+
+**Official website:** [talemusical.com](https://talemusical.com/)
 
 ## Summary
 
@@ -1737,5 +1745,6 @@ Act 2 opens with the storming of the Bastille. The Defarges have found the notes
 - `wikipedia` — [A Tale of Two Cities (musical)](https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-tale-of-two-cities-478295): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://talemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

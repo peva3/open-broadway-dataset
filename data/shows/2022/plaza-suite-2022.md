@@ -496,6 +496,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Plaza Suite"
+    url: "https://plazasuitebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -504,6 +510,8 @@ sources:
 # Plaza Suite
 
 *Return engagement play · opened 28 March 2022 at the Hudson Theatre, New York*
+
+**Official website:** [plazasuitebroadway.com](https://plazasuitebroadway.com/)
 
 ## Summary
 
@@ -684,5 +692,6 @@ Flags: `return-engagement`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plaza Suite](https://en.wikipedia.org/wiki/Plaza_Suite) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/plaza-suitehudson-theatre-2021-2022): production synopsis.
+- `official-site` — [Official website](https://plazasuitebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

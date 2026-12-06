@@ -463,6 +463,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Love Letters"
+    url: "https://lovelettersbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -471,6 +477,8 @@ sources:
 # Love Letters
 
 *Revival play · opened 18 September 2014 at the Brooks Atkinson Theatre, New York*
+
+**Official website:** [lovelettersbroadway.com](https://lovelettersbroadway.com/)
 
 ## Summary
 
@@ -646,4 +654,5 @@ Told through a lifetime of letters, we meet Melissa Gardner and Andrew Makepeace
 - `wikipedia` — [Love Letters (play)](https://en.wikipedia.org/wiki/Love_Letters_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/love-letters-brooks-atkinson-theatre-vault-0000014075): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/love-letters-497779): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lovelettersbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

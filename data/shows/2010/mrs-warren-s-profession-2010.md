@@ -554,6 +554,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mrs. Warren's Profession"
+    url: "https://roundabouttheatre.org/"
+    archived_url: "https://web.archive.org/web/20100524123451/http://www.roundabouttheatre.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -562,6 +569,8 @@ sources:
 # Mrs. Warren's Profession
 
 *Revival play · opened 03 October 2010 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/) · [archived](https://web.archive.org/web/20100524123451/http://www.roundabouttheatre.org:80/)
 
 ## Summary
 
@@ -774,4 +783,5 @@ However, her opinion changes when Vivie discovers that her mother continues to o
 - `wikipedia` — [Mrs. Warren's Profession](https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mrs-warrens-profession-american-airlines-theatre-vault-0000013665): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mrs-warrens-profession-488367): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/) ([archived](https://web.archive.org/web/20100524123451/http://www.roundabouttheatre.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

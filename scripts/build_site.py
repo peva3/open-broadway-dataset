@@ -310,6 +310,7 @@ SOURCE_LABELS = {
     "dramanerds": "Drama Nerds",
     "broadwayworld": "BroadwayWorld",
     "variety": "Variety",
+    "official-site": "Official website",
 }
 
 SOURCE_LINKS = {
@@ -505,6 +506,15 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
     weekly = [row for row in as_list(box.get("weekly")) if isinstance(row, dict)]
     wiki = as_dict(show.get("wikipedia"))
     synopsis = as_dict(show.get("synopsis"))
+    sources = [row for row in as_list(show.get("sources")) if isinstance(row, dict)]
+    official_row = next((row for row in sources if as_text(row.get("id")) == "official-site"), {})
+    official: dict[str, Any] | None = None
+    if as_text(official_row.get("url")):
+        official = {
+            "url": as_text(official_row.get("url")),
+            "label": as_text(official_row.get("title")) or as_text(official_row.get("url")),
+            "archived": as_text(official_row.get("archived_url")),
+        }
     opening_year = show_year(show)
 
     search_names: list[str] = []
@@ -548,6 +558,7 @@ def summarize_show(show: dict[str, Any]) -> dict[str, Any]:
         "weeks": len(weekly),
         "wiki": bool(wiki.get("title") or wiki.get("url")),
         "plot": bool(wiki.get("plot") or synopsis.get("text")),
+        "official": official,
         "k": fold(searchable),
         "kt": fold(show.get("title")),
         "ka": fold(" ".join(as_text(alias) for alias in as_list(show.get("aliases")))),
@@ -754,6 +765,16 @@ def grouped_people(
     return "".join(chunks)
 
 
+def official_link_html(official: Any) -> str:
+    if not isinstance(official, dict) or not as_text(official.get("url")):
+        return ""
+    label = as_text(official.get("label")) or "Official website"
+    link = f'<a href="{esc(official.get("url"))}" rel="noopener">{esc(label)}</a>'
+    archived = as_text(official.get("archived"))
+    archive = f' <span>·</span> <a href="{esc(archived)}" rel="noopener">archived</a>' if archived else ""
+    return f'<p class="show-official"><span>Official website</span> {link}{archive}</p>'
+
+
 def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
     root = "../"
     credits = show_credits(show)
@@ -771,6 +792,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
     sources = [row for row in as_list(show.get("sources")) if isinstance(row, dict)]
     title = as_text(show.get("title"))
     year = summary["year"]
+    official = summary.get("official")
     show_type = as_text(show.get("show_type"))
     production_type = as_text(show.get("production_type"))
     status = as_text(show.get("status"))
@@ -961,7 +983,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
         if not source_id:
             continue
         fields = ", ".join(as_text(field) for field in as_list(source.get("fields")))
-        link = SOURCE_LINKS.get(source_id)
+        link = as_text(source.get("url")) or SOURCE_LINKS.get(source_id)
         label = source_label(source_id)
         label_html = f'<a href="{esc(link)}">{esc(label)}</a>' if link else esc(label)
         source_items.append(
@@ -1032,7 +1054,9 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
         if broadway
         else None,
         "description": excerpt(wiki.get("summary") or synopsis.get("text") or "", 250) or None,
-        "sameAs": as_text(wiki.get("url")) or None,
+        "sameAs": ([as_text(wiki.get("url"))] if as_text(wiki.get("url")) else [])
+        + ([official["url"]] if official else [])
+        or None,
         "keywords": ", ".join(
             part for part in [show_type, production_type, *venue_names, "Broadway", "theatre"] if part
         ),
@@ -1073,6 +1097,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
     <div class="show-kicker">{esc(kicker)}</div>
     <h1>{esc(title)}</h1>
     <p class="show-deck">{venue_html} <span class="show-run">· {esc(date_range(opening, closing))}</span></p>
+    {official_link_html(summary.get("official"))}
     <div class="badges">{''.join(badges)}</div>
   </header>
   <div class="detail-grid">

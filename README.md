@@ -110,7 +110,9 @@ source identifies the production by title, date and (where available) theatre.
 ## Website
 
 The public site is a static build of the corpus. It has no server, database or
-JavaScript framework, and it never becomes the source of truth.
+JavaScript framework, and it never becomes the source of truth. Production pages
+link the show’s official website where one is known, with a Wayback Machine
+snapshot when an archived copy exists.
 
 ```bash
 python3 scripts/build_site.py --out site     # ~4 minutes for the full corpus

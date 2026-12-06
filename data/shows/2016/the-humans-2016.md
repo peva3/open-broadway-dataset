@@ -1040,6 +1040,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Humans"
+    url: "https://thehumansonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1051,6 +1057,8 @@ sources:
 # The Humans
 
 *Original play · opened 18 February 2016 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [thehumansonbroadway.com](https://thehumansonbroadway.com/)
 
 ## Summary
 
@@ -1274,6 +1282,7 @@ After a sleepless night, Erik Blake has brought his family from Pennsylvania to 
 - `wikipedia` — [The Humans](https://en.wikipedia.org/wiki/The_Humans) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-humans-503915): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thehumansonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

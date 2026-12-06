@@ -1778,6 +1778,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Fiddler on the Roof"
+    url: "https://fiddlermusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1789,6 +1795,8 @@ sources:
 # Fiddler on the Roof
 
 *Revival musical · opened 20 December 2015 at the Broadway Theatre, New York*
+
+**Official website:** [fiddlermusical.com](https://fiddlermusical.com/)
 
 ## Summary
 
@@ -2147,6 +2155,7 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fiddler-on-the-roof-501123): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://fiddlermusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

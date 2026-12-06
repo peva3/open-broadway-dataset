@@ -788,6 +788,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Iceman Cometh"
+    url: "https://icemanonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -796,6 +802,8 @@ sources:
 # The Iceman Cometh
 
 *Revival play · opened 26 April 2018 at the Bernard B. Jacobs Theatre, New York*
+
+**Official website:** [icemanonbroadway.com](https://icemanonbroadway.com/)
 
 ## Summary
 
@@ -1013,5 +1021,6 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-iceman-cometh-515678): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://icemanonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

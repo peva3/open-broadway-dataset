@@ -2103,6 +2103,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Little Mermaid"
+    url: "https://disney.go.com/theatre/thelittlemermaid"
+    archived_url: "https://web.archive.org/web/20080123094253/http://disney.go.com:80/theatre/thelittlemermaid/#company_broadwaycast_normlewis"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -2114,6 +2121,8 @@ sources:
 # The Little Mermaid
 
 *Original musical · opened 10 January 2008 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [disney.go.com](https://disney.go.com/theatre/thelittlemermaid) · [archived](https://web.archive.org/web/20080123094253/http://disney.go.com:80/theatre/thelittlemermaid/#company_broadwaycast_normlewis)
 
 ## Summary
 
@@ -2545,6 +2554,7 @@ Sebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagu
 - `wikipedia` — [The Little Mermaid (musical)](https://en.wikipedia.org/wiki/The_Little_Mermaid_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-mermaid-456222): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://disney.go.com/theatre/thelittlemermaid) ([archived](https://web.archive.org/web/20080123094253/http://disney.go.com:80/theatre/thelittlemermaid/#company_broadwaycast_normlewis)).
 - `playbill-weekly+corgis-broadway-weekly+ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

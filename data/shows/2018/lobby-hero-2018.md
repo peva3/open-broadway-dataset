@@ -584,6 +584,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Lobby Hero"
+    url: "https://2st.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -595,6 +601,8 @@ sources:
 # Lobby Hero
 
 *Original play · opened 26 March 2018 at the Helen Hayes Theater, New York*
+
+**Official website:** [2st.com](https://2st.com/)
 
 ## Summary
 
@@ -787,6 +795,7 @@ The show follows a security guard in his late 20s, his strict supervisor, and an
 - `wikipedia` — [Lobby Hero](https://en.wikipedia.org/wiki/Lobby_Hero) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lobby-hero-515856): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://2st.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

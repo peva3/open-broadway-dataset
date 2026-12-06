@@ -2131,6 +2131,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Addams Family"
+    url: "https://theaddamsfamilymusical.com/"
+    archived_url: "https://web.archive.org/web/20100108040739/http://www.theaddamsfamilymusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2142,6 +2149,8 @@ sources:
 # The Addams Family
 
 *Original musical · opened 08 April 2010 at the Lunt-Fontanne Theatre, New York*
+
+**Official website:** [theaddamsfamilymusical.com](https://theaddamsfamilymusical.com/) · [archived](https://web.archive.org/web/20100108040739/http://www.theaddamsfamilymusical.com/)
 
 ## Summary
 
@@ -2537,6 +2546,7 @@ The now reunited families then deduce that Pugsley stole the potion so that Wedn
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Addams Family (musical)](https://en.wikipedia.org/wiki/The_Addams_Family_%28musical%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-addams-family-484632): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://theaddamsfamilymusical.com/) ([archived](https://web.archive.org/web/20100108040739/http://www.theaddamsfamilymusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

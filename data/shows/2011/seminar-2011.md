@@ -588,6 +588,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Seminar"
+    url: "https://seminaronbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110703171531/http://www.seminaronbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -596,6 +603,8 @@ sources:
 # Seminar
 
 *Original play · opened 20 November 2011 at the John Golden Theatre, New York*
+
+**Official website:** [seminaronbroadway.com](https://seminaronbroadway.com/) · [archived](https://web.archive.org/web/20110703171531/http://www.seminaronbroadway.com:80/)
 
 ## Summary
 
@@ -776,5 +785,6 @@ Set in present-day New York City, Seminar follows four young writers — Kate, M
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seminar (play)](https://en.wikipedia.org/wiki/Seminar_%28play%29) (CC BY-SA).
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seminar-490651): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://seminaronbroadway.com/) ([archived](https://web.archive.org/web/20110703171531/http://www.seminaronbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

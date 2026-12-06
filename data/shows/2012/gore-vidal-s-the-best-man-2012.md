@@ -1008,6 +1008,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Gore Vidal's The Best Man"
+    url: "https://thebestmanonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1019,6 +1025,8 @@ sources:
 # Gore Vidal's The Best Man
 
 *Revival play · opened 01 April 2012 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [thebestmanonbroadway.com](https://thebestmanonbroadway.com/)
 
 ## Run
 
@@ -1255,6 +1263,7 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gore-vidals-the-best-man-491515): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://thebestmanonbroadway.com/).
 - `ibdb-grosses` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

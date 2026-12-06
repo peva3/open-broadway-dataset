@@ -4510,6 +4510,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Mary Poppins"
+    url: "https://marypoppins.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -4521,6 +4527,8 @@ sources:
 # Mary Poppins
 
 *Original musical · opened 16 November 2006 at the New Amsterdam Theatre, New York*
+
+**Official website:** [marypoppins.com](https://marypoppins.com/)
 
 ## Summary
 
@@ -5119,6 +5127,7 @@ The children return home in high spirits, unaware that things have gone wrong fo
 - `wikipedia` — [Mary Poppins (musical)](https://en.wikipedia.org/wiki/Mary_Poppins_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mary-poppins-408494): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://marypoppins.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

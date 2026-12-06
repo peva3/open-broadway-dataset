@@ -838,6 +838,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "It Ain't Nothin' But the Blues"
+    url: "https://lct.org/"
+    archived_url: "https://web.archive.org/web/19990424161522/http://www.lct.org:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -849,6 +856,8 @@ sources:
 # It Ain't Nothin' But the Blues
 
 *Original revue · opened 26 April 1999 at the Vivian Beaumont Theater, New York*
+
+**Official website:** [lct.org](https://lct.org/) · [archived](https://web.archive.org/web/19990424161522/http://www.lct.org:80/)
 
 ## Summary
 
@@ -1073,6 +1082,7 @@ Traces the sounds and the stories of the blues, from African chants and spiritua
 - `wikipedia` — [It Ain't Nothin' but the Blues](https://en.wikipedia.org/wiki/It_Ain%27t_Nothin%27_but_the_Blues) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/it-aint-nothin-but-the-blues-8379): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://lct.org/) ([archived](https://web.archive.org/web/19990424161522/http://www.lct.org:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

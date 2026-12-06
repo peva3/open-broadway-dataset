@@ -299,6 +299,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Manilow on Broadway"
+    url: "https://manilowonbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -307,6 +313,8 @@ sources:
 # Manilow on Broadway
 
 *Other concert · opened 29 January 2013 at the St. James Theatre, New York*
+
+**Official website:** [manilowonbroadway.com](https://manilowonbroadway.com/)
 
 ## Run
 
@@ -467,4 +475,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/manilow-on-broadway-st-james-theatre-vault-0000013988): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/manilow-on-broadway-493626): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://manilowonbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

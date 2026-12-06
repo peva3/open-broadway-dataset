@@ -748,6 +748,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Swept Away"
+    url: "https://sweptawaymusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -759,6 +765,8 @@ sources:
 # Swept Away
 
 *Original musical · opened 29 October 2024 at the Longacre Theatre, New York*
+
+**Official website:** [sweptawaymusical.com](https://sweptawaymusical.com/)
 
 ## Run
 
@@ -977,6 +985,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/swept-away-broadway-longacre-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://sweptawaymusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

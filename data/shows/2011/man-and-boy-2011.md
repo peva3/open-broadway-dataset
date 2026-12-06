@@ -576,6 +576,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Man and Boy"
+    url: "https://roundabouttheatre.org/broadway/manandboy"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -587,6 +593,8 @@ sources:
 # Man and Boy
 
 *Revival play · opened 09 October 2011 at the American Airlines Theatre, New York*
+
+**Official website:** [roundabouttheatre.org](https://roundabouttheatre.org/broadway/manandboy)
 
 ## Summary
 
@@ -803,5 +811,6 @@ The play is a study of a ruthless, sociopathic businessman: his inability to lov
 - `wikipedia` — [Man and Boy (play)](https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/man-and-boy-american-airlines-theatre-vault-0000013740): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-and-boy-490386): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://roundabouttheatre.org/broadway/manandboy).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

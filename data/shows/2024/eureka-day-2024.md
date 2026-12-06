@@ -471,6 +471,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Eureka Day"
+    url: "https://manhattantheatreclub.com/shows/24-25-season/eureka-day"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -482,6 +488,8 @@ sources:
 # Eureka Day
 
 *Original play · opened 16 December 2024 at the Samuel J. Friedman Theatre, New York*
+
+**Official website:** [manhattantheatreclub.com](https://manhattantheatreclub.com/shows/24-25-season/eureka-day)
 
 ## Run
 
@@ -663,6 +671,7 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/eureka-day-broadway-samuel-j-friedman-theatre-2024): production synopsis.
+- `official-site` — [Official website](https://manhattantheatreclub.com/shows/24-25-season/eureka-day).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

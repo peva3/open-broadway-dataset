@@ -792,6 +792,13 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Wanted"
+    url: "https://wantedmusical.com/"
+    archived_url: "https://web.archive.org/web/20260521082139/https://wantedmusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -800,6 +807,8 @@ sources:
 # Wanted
 
 *Revival musical · opened 08 November 2026 at the James Earl Jones Theatre, New York*
+
+**Official website:** [wantedmusical.com](https://wantedmusical.com/) · [archived](https://web.archive.org/web/20260521082139/https://wantedmusical.com/)
 
 ## Run
 
@@ -1023,4 +1032,5 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill` — [Playbill production page](https://playbill.com/production/wanted-broadway-james-earl-jones-theatre-2026): production synopsis.
+- `official-site` — [Official website](https://wantedmusical.com/) ([archived](https://web.archive.org/web/20260521082139/https://wantedmusical.com/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

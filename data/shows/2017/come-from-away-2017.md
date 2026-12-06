@@ -2521,6 +2521,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Come From Away"
+    url: "https://comefromaway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -2532,6 +2538,8 @@ sources:
 # Come From Away
 
 *Original musical · opened 12 March 2017 at the Gerald Schoenfeld Theatre, New York*
+
+**Official website:** [comefromaway.com](https://comefromaway.com/)
 
 ## Summary
 
@@ -2844,6 +2852,7 @@ Ten years after the attacks, the townspeople and the passengers reunite in Gande
 - `wikipedia` — [Come from Away](https://en.wikipedia.org/wiki/Come_from_Away) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-from-away-510272): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://comefromaway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

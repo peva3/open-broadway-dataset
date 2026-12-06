@@ -819,6 +819,12 @@ sources:
     fields:
       - "credits"
       - "synopsis"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Almost Famous"
+    url: "https://almostfamousthemusical.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -830,6 +836,8 @@ sources:
 # Almost Famous
 
 *Revival musical · opened 03 October 2022 at the Bernard B. Jacobs Theatre, New York*
+
+**Official website:** [almostfamousthemusical.com](https://almostfamousthemusical.com/)
 
 ## Summary
 
@@ -1064,6 +1072,7 @@ The year is 1973 and it’s all happening. Led Zeppelin is king, Richard Nixon i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Almost Famous (musical)](https://en.wikipedia.org/wiki/Almost_Famous_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/almost-famous-broadway-2022): production synopsis.
+- `official-site` — [Official website](https://almostfamousthemusical.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

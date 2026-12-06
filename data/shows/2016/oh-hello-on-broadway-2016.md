@@ -463,6 +463,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Oh, Hello on Broadway"
+    url: "https://ohhellobroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -471,6 +477,8 @@ sources:
 # Oh, Hello on Broadway
 
 *Original play · opened 10 October 2016 at the Lyceum Theatre, New York*
+
+**Official website:** [ohhellobroadway.com](https://ohhellobroadway.com/)
 
 ## Run
 
@@ -643,4 +651,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/oh-hello-on-broadway-lyceum-theatre-2016-2017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-hello-on-broadway-508697): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://ohhellobroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

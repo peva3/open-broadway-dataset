@@ -439,6 +439,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "The Rascals: Once Upon a Dream"
+    url: "https://rascalsbway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -447,6 +453,8 @@ sources:
 # The Rascals: Once Upon a Dream
 
 *Other concert · opened 16 April 2013 at the Richard Rodgers Theatre, New York*
+
+**Official website:** [rascalsbway.com](https://rascalsbway.com/)
 
 ## Run
 
@@ -620,4 +628,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rascals-once-upon-a-dream-494144): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://rascalsbway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

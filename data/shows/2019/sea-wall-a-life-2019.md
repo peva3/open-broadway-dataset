@@ -571,6 +571,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Sea Wall / A Life"
+    url: "https://seawallalife.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -582,6 +588,8 @@ sources:
 # Sea Wall / A Life
 
 *Original play · opened 08 August 2019 at the Hudson Theatre, New York*
+
+**Official website:** [seawallalife.com](https://seawallalife.com/)
 
 ## Run
 
@@ -761,6 +769,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sea-wall-a-life-522289): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://seawallalife.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -423,6 +423,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Hughie"
+    url: "https://hughiebroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -434,6 +440,8 @@ sources:
 # Hughie
 
 *Revival play · opened 25 February 2016 at the Booth Theatre, New York*
+
+**Official website:** [hughiebroadway.com](https://hughiebroadway.com/)
 
 ## Summary
 
@@ -615,6 +623,7 @@ A small-time gambler reminisces about a hotel clerk to the clerk's successor, in
 - `wikipedia` — [Hughie](https://en.wikipedia.org/wiki/Hughie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hughie-booth-theatre-vault-0000014148): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hughie-503441): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://hughiebroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

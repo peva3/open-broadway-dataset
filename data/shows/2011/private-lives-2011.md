@@ -430,6 +430,13 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Private Lives"
+    url: "https://privatelivesbroadway.com/"
+    archived_url: "https://web.archive.org/web/20110927030026/http://www.privatelivesbroadway.com:80/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -438,6 +445,8 @@ sources:
 # Private Lives
 
 *Revival play · opened 17 November 2011 at the Music Box Theatre, New York*
+
+**Official website:** [privatelivesbroadway.com](https://privatelivesbroadway.com/) · [archived](https://web.archive.org/web/20110927030026/http://www.privatelivesbroadway.com:80/)
 
 ## Summary
 
@@ -623,5 +632,6 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-music-box-theatre-vault-0000013744): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/private-lives-490548): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://privatelivesbroadway.com/) ([archived](https://web.archive.org/web/20110927030026/http://www.privatelivesbroadway.com:80/)).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

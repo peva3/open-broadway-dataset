@@ -651,6 +651,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "Forever Tango"
+    url: "https://forevertangobroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -659,6 +665,8 @@ sources:
 # Forever Tango
 
 *Original revue · opened 14 July 2013 at the Walter Kerr Theatre, New York*
+
+**Official website:** [forevertangobroadway.com](https://forevertangobroadway.com/)
 
 ## Run
 
@@ -858,4 +866,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000014017): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forever-tango-494813): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://forevertangobroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

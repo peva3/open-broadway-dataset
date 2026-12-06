@@ -1979,6 +1979,12 @@ sources:
   - id: "ibdb-wayback"
     fields:
       - "credits"
+  - id: "official-site"
+    fields:
+      - "website"
+    title: "How to Succeed in Business Without Really Trying"
+    url: "https://howtosucceedbroadway.com/"
+    retrieved: "2026-12-06"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1990,6 +1996,8 @@ sources:
 # How to Succeed in Business Without Really Trying
 
 *Revival musical · opened 27 March 2011 at the Al Hirschfeld Theatre, New York*
+
+**Official website:** [howtosucceedbroadway.com](https://howtosucceedbroadway.com/)
 
 ## Summary
 
@@ -2345,6 +2353,7 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723): production synopsis.
 - `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/how-to-succeed-in-business-without-really-trying-488364): opening-night credits, orchestra and understudies.
+- `official-site` — [Official website](https://howtosucceedbroadway.com/).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
