@@ -6,7 +6,15 @@ import yaml
 from broadway_charts import playbill_scan
 from broadway_charts.grosses import BoxOffice, Week
 from broadway_charts.playbill_synopsis import Synopsis
-from broadway_charts.obd import Credit, GuestAppearance, Person, Show, Theatre, display_name
+from broadway_charts.obd import (
+    Credit,
+    GuestAppearance,
+    Person,
+    Show,
+    Theatre,
+    dedupe_credits,
+    display_name,
+)
 from broadway_charts.render import file_slug, render_show, slugify
 from broadway_charts.roles import department
 from broadway_charts.wikipedia import WikiMatch
@@ -138,6 +146,15 @@ def test_cast_rows_dedupe_same_person_and_character_across_role_labels():
     ))
     data = front_matter(render_show(show, PEOPLE, THEATRES))
     assert len(data["people"]["cast"]) == 1
+
+
+def test_dedupe_credits_drops_corrupt_person_and_exact_rows():
+    rows = (
+        Credit("80", "Performer", "Ralph"),
+        Credit("7", "Performer", "Ralph"),
+        Credit("7", "Performer", "Ralph"),
+    )
+    assert dedupe_credits(rows) == (Credit("7", "Performer", "Ralph"),)
 
 
 def test_guest_appearances_are_a_separate_limited_bucket():
