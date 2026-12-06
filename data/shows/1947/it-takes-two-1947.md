@@ -93,20 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Renault"
-      performer: "John Forsythe"
-      person_id: "90519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Monk Rathburn"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +197,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # It Takes Two
@@ -241,11 +233,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bee Clark | Vivian Vance |
 | Bill Renault | John Forsythe |
-| Bill Renault | John Forsythe |
 | Comfort Gibson | Temple Texas |
 | Connie Frazier | Martha Scott |
 | Elevator Boy | Robert Edwin |
-| Monk Rathburn | Anthony Ross |
 | Monk Rathburn | Anthony Ross |
 | Mr. Fine | Julius Bing |
 | Mrs. Loosbrock | Reta Shaw |

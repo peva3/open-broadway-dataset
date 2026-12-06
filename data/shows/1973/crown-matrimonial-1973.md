@@ -197,9 +197,6 @@ people:
       name: "Ray Iagnocco"
       person_id: "91545"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Michael Codron"
       person_id: "78543"
@@ -317,6 +314,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -419,7 +419,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Michael Codron |
 
 ## Stage Crew

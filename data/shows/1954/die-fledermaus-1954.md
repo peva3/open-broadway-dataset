@@ -318,13 +318,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Falke"
-      performer: "John Tyers"
-      person_id: "90522"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -426,9 +419,6 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
@@ -516,6 +506,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Die Fledermaus
@@ -550,7 +546,6 @@ No pre-Broadway engagement recorded.
 | Alfredo; Gabriel von Eisenstein [Alternate] | Lloyd Thomas Leech |
 | Blind | Carl Nicholas |
 | Boris | Robert Pagent |
-| Dr. Falke | John Tyers |
 | Dr. Falke | John Tyers |
 | Frank | Stanley Carlson |
 | Frosch | Colee Worth |
@@ -637,7 +632,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

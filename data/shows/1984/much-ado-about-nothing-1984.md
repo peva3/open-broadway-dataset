@@ -401,12 +401,6 @@ people:
       name: "Jeffrey Beecroft"
       person_id: "ibdbp-jeffreybeecroft"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Cynthia Wood"
       person_id: "20244"
@@ -432,12 +426,6 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -913,13 +901,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1058,8 +1050,6 @@ No guest appearances recorded.
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Allan Carr, Cynthia Wood, Dale Duffy, Elizabeth I McCann, James M Nederlander, Nelle Nugent |
 | producer | Cynthia Wood |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1078,11 +1068,9 @@ No guest appearances recorded.
 | Production Manager | Simon Opie |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Vikki Heywood |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Dobbin |
 | company manager | Susan Gustafson |
 | company stage manager | Jane Tamlyn |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
 | music contractor | Mel Rodnon |
 | production manager | Simon Opie |

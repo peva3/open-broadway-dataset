@@ -135,10 +135,6 @@ people:
       name: "Marshall Jamison"
       person_id: "74989"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
       person_id: "28962"
@@ -257,6 +253,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Young and Beautiful
@@ -333,7 +335,6 @@ No music credits recorded.
 | Lighting Designer | Feder |
 | Scenic Design | Eldon Elder |
 | Scenic Designer | Eldon Elder |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Eldon Elder |
 
 ## Producing and Management

@@ -254,6 +254,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Her Tin Soldier

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Penn"
       person_id: "pbp-penn"
       billing: null
@@ -125,9 +118,6 @@ people:
       name: "Steven Baruch"
       person_id: "pbp-stevenbaruch"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
@@ -289,6 +279,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -320,7 +313,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Penn |
 | Performer | Raymond Joseph Teller |
 
@@ -383,7 +375,6 @@ No music credits recorded.
 | advertising | Inc. Attisano Levine |
 | company manager | Daniel Kearns |
 | general manager | Richard Frankel Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Cathy B Blaser |
 | production photographer | Gerry Goodstein |
 
@@ -398,7 +389,6 @@ No orchestra credits recorded.
 | Featured Songs | Yma Sumac |
 | MOFO's Psychic Slides | Emmett Martin |
 | Photographer | Gerry Goodstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

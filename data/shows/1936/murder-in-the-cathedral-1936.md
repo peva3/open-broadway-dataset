@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Singing Chorus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singing Chorus"
       performer: "Alan Wallace"
       person_id: "1951"
       billing: null
@@ -345,9 +338,6 @@ people:
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Popular Price Theatre of the Federal Theatre Project of the WPA"
       person_id: "pbp-popularpricetheatreofthefederaltheatreprojectofthewpa"
@@ -412,6 +402,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Murder in the Cathedral
@@ -471,7 +467,6 @@ No pre-Broadway engagement recorded.
 | Singing Chorus | Leo Nash |
 | Singing Chorus | Leopold Badia |
 | Singing Chorus | Maria LaPorta |
-| Singing Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singing Chorus | Negro Youth Theatre |
 | Singing Chorus | Peter Skrefstad |
 | Singing Chorus | Gilbert and Sullivan Opera Company |
@@ -525,7 +520,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Popular Price Theatre of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

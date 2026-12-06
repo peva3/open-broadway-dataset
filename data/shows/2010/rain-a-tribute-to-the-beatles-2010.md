@@ -637,12 +637,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Rain: A Tribute to the Beatles
@@ -790,7 +790,6 @@ No orchestra credits recorded.
 | Talent Coordinator | Dave Clemmons |
 | Video Design | Darren McCaulley, Mathieu St Arnaud |
 | brand manager | Mark Lewis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

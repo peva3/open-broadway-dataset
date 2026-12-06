@@ -2033,9 +2033,6 @@ people:
       name: "Andrew Treagus"
       person_id: "4811"
   crew:
-    - role: "marketing (us)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Andrew Fenton"
       person_id: "4696"
@@ -6661,13 +6658,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -7196,7 +7197,6 @@ No guest appearances recorded.
 | company manager | Rina L Saltzman |
 | creative consultant | McCabes |
 | dance captain | Janet Rothermel |
-| marketing (us) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
 | press represenative | Boneau  Bryan Brown |
 | production assistant | Jason Trubitt |
@@ -7244,7 +7244,6 @@ No guest appearances recorded.
 | Production Design | Mark Thompson |
 | Rehearsal Pianist | Brad Garside, Paul Loesel, Sue Anschutz |
 | Some songs written with | Stig Anderson |
-| general management | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

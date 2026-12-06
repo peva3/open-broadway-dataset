@@ -339,13 +339,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doc"
-      performer: "William Johnson"
-      person_id: "110960"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Fauna"
       performer: "Ruth Kobart"
@@ -760,7 +753,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-choreographer-02"
+  - id: "tony-1956-choreographer-02-bway-6650"
     award: "tony"
     year: 1956
     category: "Choreographer"
@@ -807,7 +800,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-costume-designer-02"
+  - id: "tony-1956-costume-designer-02-bway-6650"
     award: "tony"
     year: 1956
     category: "Costume Designer"
@@ -826,7 +819,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-director-play-or-musical-02"
+  - id: "tony-1956-director-play-or-musical-02-bway-6650"
     award: "tony"
     year: 1956
     category: "Director [Play or Musical]"
@@ -860,7 +853,7 @@ awards:
     note: "Book and lyrics by Oscar Hammerstein II, music by Richard Rodgers. Produced by Rodgers and Hammerstein"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-scenic-designer-03"
+  - id: "tony-1956-scenic-designer-03-bway-6650"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -907,6 +900,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -952,7 +951,6 @@ No pre-Broadway engagement recorded.
 | Bubbles | Marsha Reynolds |
 | Cho Cho Sen | Pat Creighton |
 | Dizzy | Nicholas Orloff |
-| Doc | William Johnson |
 | Doc | William Johnson |
 | Doc | "ii" William Johnson |
 | Doc | Bill Johnson |
@@ -1126,7 +1124,6 @@ No orchestra credits recorded.
 | Dance Arrangements | John Morris |
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

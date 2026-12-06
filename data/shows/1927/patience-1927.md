@@ -429,9 +429,6 @@ people:
       name: "Clark Robinson"
       person_id: "18727"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Perke Hamberg Productions, Inc."
       person_id: "pbp-perkehambergproductionsinc"
@@ -493,6 +490,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Patience
@@ -615,7 +618,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Perke Hamberg Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

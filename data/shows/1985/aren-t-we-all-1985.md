@@ -326,15 +326,6 @@ people:
       name: "John Roberdeau"
       person_id: "58441"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Cindy Valk"
       person_id: "18271"
@@ -551,12 +542,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Aren't We All?
@@ -695,11 +689,8 @@ No guest appearances recorded.
 | Production Photographer | Martha Swope, Zoë Dominic |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | William Weaver |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Susan Sampliner |
 | assistant stage manager | David Silber |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
 | production stage manager | Warren Crane |
 | stage manager | William Weaver |

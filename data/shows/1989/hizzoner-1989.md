@@ -130,9 +130,6 @@ people:
       name: "John A. Hamelin"
       person_id: "ibdbp-johnahamelin"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Patricia Di Benedetto"
       person_id: "86967"
@@ -149,9 +146,6 @@ people:
       name: "Patricia Di Benedetto"
       person_id: "86967"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Alan R Markinson"
       person_id: "1911"
@@ -285,6 +279,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -374,7 +374,6 @@ No guest appearances recorded.
 | Producer | Unicorn Entertainment, Inc. |
 | executive producer | Patricia Di Benedetto |
 | producer | Inc. Unicorn Entertainment |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -395,7 +394,6 @@ No guest appearances recorded.
 | assistant stage manager | Betsy Nicholson |
 | company manager | Alan R Markinson |
 | general manager | Ralph Roseman |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production assistant | Doug Lange |
 | production photographer | Martha Swope |
 | production stage manager | Michael A Bartuccio |
@@ -413,7 +411,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Pianist | Dennis Buck |
 | Produced in Association with | Warner / Chappell Music, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

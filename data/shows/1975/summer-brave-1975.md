@@ -276,9 +276,6 @@ people:
       name: "The Kennedy Center Xerox American Bicentennial Theatre"
       person_id: "pbp-thekennedycenterxeroxamericanbicentennialtheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to messrs. brown & holt"
       name: "Amos Abrams"
       person_id: "4319"
@@ -396,6 +393,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Summer Brave
@@ -520,7 +523,6 @@ No music credits recorded.
 | assistant to messrs. brown & holt | Amos Abrams |
 | casting | Terry Fay |
 | company manager | David Wyler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Shirley Herz |
 | production stage manager | Dyanne Hochman |
 | stage manager | Jason La Padura |
@@ -537,7 +539,6 @@ No orchestra credits recorded.
 | Produced for the Kennedy Center & Xerox Corporation | Richmond Crinkley, Roger L Stevens |
 | Produced in Association with | Robert V Straus |
 | The Revised Version of the Pulitzer-Prize Winning Comedy "Picnic" By | William Inge |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

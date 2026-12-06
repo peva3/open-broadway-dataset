@@ -738,9 +738,6 @@ people:
       name: "Kathleen Dobbins"
       person_id: "62466"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Bob Boyett"
       person_id: "11941"
@@ -932,6 +929,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Coast of Utopia: Part 2 - Shipwreck
@@ -1123,7 +1123,6 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
 
 ## Stage Crew

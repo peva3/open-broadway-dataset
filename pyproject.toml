@@ -1,5 +1,5 @@
 [project]
-name = "broadway-charts"
+name = "open-broadway-dataset"
 version = "0.1.0"
 description = "Flat-file, open dataset of every Broadway production since Show Boat (1927)"
 requires-python = ">=3.12"
@@ -7,7 +7,6 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff", "pyyaml>=6"]
-web = ["fastapi>=0.115", "sqlalchemy>=2.0", "uvicorn>=0.30", "psycopg[binary]>=3.2"]
 
 [build-system]
 requires = ["setuptools>=68"]

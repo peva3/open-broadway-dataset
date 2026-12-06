@@ -116,9 +116,6 @@ people:
       name: "Robert Kerzman"
       person_id: "94346"
   producers:
-    - role: "producer (co-producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Mike Nichols"
       person_id: "79625"
@@ -215,6 +212,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -303,7 +306,6 @@ No guest appearances recorded.
 | Co-Producer | Vancouver East Cultural Center |
 | Producer | Lewis Allen, Mike Nichols, Vancouver East Cultural Center (Christopher Wootten, executive producer) |
 | producer | Mike Nichols |
-| producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

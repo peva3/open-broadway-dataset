@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Equerry"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Meyer"
       performer: "Arthur Bowyer"
       person_id: "6870"
@@ -207,6 +200,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Crown Prince
@@ -244,7 +243,6 @@ No pre-Broadway engagement recorded.
 | Personal Lackey | Dennis Cleugh |
 | The Crown Prince | Basil Sydney |
 | The Emperor | Henry Stephenson |
-| The Equerry | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Equerry | C. W. Van Voorhis |
 | Vercel | Jerome Lawler |
 

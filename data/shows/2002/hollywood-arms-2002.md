@@ -359,9 +359,6 @@ people:
       name: "Hector Fernandez"
       person_id: "44904"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harold Prince"
       person_id: "43400"
@@ -605,6 +602,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -737,7 +740,6 @@ No guest appearances recorded.
 | Producer | Arielle Tepper, Harold Prince |
 | associate producer | OSTAR Enterprises |
 | producer | Harold Prince |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -781,7 +783,6 @@ No orchestra credits recorded.
 | Based on a Memoir | Carol Burnett |
 | Original Production | The Goodman Theatre |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

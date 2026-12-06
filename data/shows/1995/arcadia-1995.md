@@ -347,9 +347,6 @@ people:
       name: "Charles Bugbee III"
       person_id: "16020"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -732,13 +729,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -867,7 +868,6 @@ No guest appearances recorded.
 | LCT Executive Producer | Bernard Gersten |
 | Original Producer | National Theatre |
 | Producer | Lincoln Center Theater |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -898,9 +898,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Miss Helen McCoy"
-      performer: "Virginia O'Brien"
-      person_id: "107983"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +214,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # How's Your Health
@@ -258,7 +254,6 @@ No pre-Broadway engagement recorded.
 | Francis | John Carmody |
 | Jimmie | Eddie Morgan |
 | Lawrence Satterleigh | Roy Atwell |
-| Miss Helen McCoy | Virginia O'Brien |
 | Miss Helen McCoy | Virginia O'Brien |
 | Miss Mary Hickson | Virginia Eastman |
 | Miss Pusey | Eleanor Shaler |

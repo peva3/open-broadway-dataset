@@ -276,9 +276,6 @@ people:
       name: "Tom Smedes"
       person_id: "105618"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Alexandra Gushin Agosta"
       person_id: "2749"
@@ -509,6 +506,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -645,7 +648,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Alexandra Gushin Agosta |
 | dance captain | Benjamin Howes |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Scott A Moore |
 | press representative | Sam+Rudy+Media+Relations |
 | production stage manager | Martha Donaldson |
@@ -667,7 +669,6 @@ No guest appearances recorded.
 | Music | Jeff Bowen |
 | Originally Presented in 2004 | New York Musical Theatre Festival |
 | Partially Developed at | The Eugene O'Neill Memorial Theatre Center |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

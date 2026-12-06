@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Caroline Lawton"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charley Lawton"
       performer: "Arthur O'Connell"
       person_id: "7210"
@@ -298,6 +291,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -335,7 +334,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bud | John Dutra |
 | C. D. Lawton | Brandon de+Wilde |
-| Caroline Lawton | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Caroline Lawton | Diana van der Vlis |
 | Charley Lawton | Arthur O'Connell |
 | Gordie Eubanks | Charles White |

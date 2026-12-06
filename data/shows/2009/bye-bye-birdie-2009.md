@@ -883,9 +883,6 @@ people:
       name: "Anthony Pearson"
       person_id: "6235"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
@@ -1280,6 +1277,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1507,7 +1511,6 @@ No guest appearances recorded.
 | Executive Producer | Sydney Beers |
 | Producer | Roundabout Theatre Company |
 | executive producer | Sydney Beers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1581,7 +1584,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Mat Eisenstein |
 | Set Design | Andrew Jackness |
 | Vocal and Dance Arrangements | David Chase |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

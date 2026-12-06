@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Blue McAllister"
       person_id: "11905"
       billing: null
@@ -228,9 +221,6 @@ people:
       name: "Mabel A Buell"
       person_id: "70908"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Sepia Guild Players"
       person_id: "pbp-sepiaguildplayers"
@@ -299,6 +289,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Blackbirds of 1933
@@ -344,7 +340,6 @@ No pre-Broadway engagement recorded.
 | Performer | John Mason |
 | Performer | Kathryn Perry |
 | Performer | Lionel Monagas |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Pike Davis' Continental Orchestra |
 | Performer | Worthy &amp; Thompson |
 
@@ -392,7 +387,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Sepia Guild Players, Sepia Guild Players, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

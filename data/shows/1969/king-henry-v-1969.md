@@ -501,12 +501,6 @@ people:
       name: "Thomas Skelton"
       person_id: "104756"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
@@ -607,7 +601,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # King Henry V
@@ -745,8 +742,6 @@ No music credits recorded.
 | Original Producer | The American Shakespeare Theatre |
 | Producer | ANTA, The American National Theatre and Academy |
 | executive producer | Joseph Verner Reed |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

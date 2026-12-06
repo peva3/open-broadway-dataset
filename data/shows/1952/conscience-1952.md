@@ -86,9 +86,6 @@ people:
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Jack Small"
       person_id: "50659"
@@ -165,6 +162,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Conscience
@@ -240,7 +243,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Jack Small |
 
 ## Stage Crew

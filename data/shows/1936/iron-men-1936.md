@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Smallens"
-      performer: "Harry Horner"
-      person_id: "99427"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -331,6 +324,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Iron Men
@@ -391,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Pusher | Josef Draper |
 | Sadie | Jeanne Marlowe |
 | Scratch | Richard Taber |
-| Smallens | Harry Horner |
 | Smallens | Harry Horner |
 | Smith | Meyer Berenson |
 | Taxi Driver | Yale Okun |

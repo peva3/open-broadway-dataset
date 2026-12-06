@@ -171,9 +171,6 @@ people:
       name: "Jim D'Spain"
       person_id: "55466"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -278,6 +275,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The November People
@@ -380,7 +383,6 @@ No music credits recorded.
 | advertising | Inc. Krone-Olim Advertising |
 | casting | Elizabeth R Woodman |
 | company manager | Gail Galvani Bell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley Herz |
 | press representative | William Schelble |
 | production photographer | Bert Andrews |

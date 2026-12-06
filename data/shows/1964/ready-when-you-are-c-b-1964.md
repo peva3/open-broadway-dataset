@@ -156,9 +156,6 @@ people:
       name: "David Black"
       person_id: "21551"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Bob Monroe"
       person_id: "12096"
@@ -266,6 +263,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Ready When You Are, C.B.!
@@ -363,7 +363,6 @@ No music credits recorded.
 | Press Representative for David Black | Ben Kornzweig, Frank Goodman |
 | Production Manager | Ross Bowman |
 | Stage Manager | Doreen Richards |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Paul Solomon |
 | assistant stage manager | Bob Monroe |
 | assistant to mr. armstrong | Robert Darling |

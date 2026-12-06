@@ -377,19 +377,10 @@ people:
       name: "Wayne Herndon"
       person_id: "pbp-wayneherndon"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Dwight Frye"
       person_id: "25977"
@@ -502,6 +493,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Home Sweet Homer
@@ -628,7 +625,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -642,11 +638,9 @@ No guest appearances recorded.
 | Musical Coordinator | Earl Shendell |
 | Press Representative | Ruth Cage |
 | Stage Manager | Gregory A. Hirsch, Gregory Allen Hirsch, Patrick Horrigan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mitch leigh | Sy Mann |
 | casting | Dwight Frye |
 | general manager | Wolsk  Azenberg |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Earl Shendell |
 | press representative | Ruth Cage |
 | stage manager | Patrick Horrigan |

@@ -2441,13 +2441,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2809,7 +2813,6 @@ No guest appearances recorded.
 | Produced in Association with | Center Theatre Group |
 | Synthesizer Programming | Jeff Marder |
 | Technical Supervision | Hudson Theatrical Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

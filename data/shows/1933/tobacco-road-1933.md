@@ -274,6 +274,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tobacco Road
@@ -387,7 +394,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on a Novel by | Erskine Caldwell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

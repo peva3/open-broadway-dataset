@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Volpone"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corbaccio's Servant; Court Attendant"
       performer: "John Davis"
       person_id: "57237"
@@ -258,6 +251,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Volpone
@@ -307,7 +303,6 @@ No pre-Broadway engagement recorded.
 | Mosca | Alfred Lunt |
 | Second Groom | Mark Schweid |
 | Slave to Volpone | John Henry |
-| Volpone | Dudley Digges |
 | Volpone | Dudley Digges |
 | Voltore | Philip Leigh |
 

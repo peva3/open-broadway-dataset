@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Sheriff's Man"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,6 +281,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Tavern
@@ -338,7 +337,6 @@ No pre-Broadway engagement recorded.
 | The Sheriff's Man | Dan Carey |
 | The Sheriff's Man | Jack Williams |
 | The Sheriff's Man | Manuel Duarte |
-| The Sheriff's Man | Jack Williams |
 | The Tavern Keeper | Robert Middlemass |
 | The Tavern Keeper's Son | Ted Newton |
 | The Tavern Keeper's Son | Theodore Newton |

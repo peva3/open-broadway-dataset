@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -492,6 +485,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Meet the People
@@ -552,7 +551,6 @@ No pre-Broadway engagement recorded.
 | Performer | Norman Lawrence |
 | Performer | Patricia Brilhante |
 | Performer | Peggy Ryan |
-| Performer | Jack Williams |
 | Performer | Rafe Eisenberg |
 | Performer | Robert Davis |
 | Performer | Robert Nash |

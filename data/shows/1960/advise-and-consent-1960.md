@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Van Ackerman"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Newsman Three; Senate Clerk"
       performer: "John Boyd"
       person_id: "56945"
@@ -388,10 +381,6 @@ people:
       name: "Franklin Schaffner"
       person_id: "36198"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "John Boxer"
       person_id: "56944"
@@ -444,9 +433,6 @@ people:
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "John Herman"
       person_id: "57709"
@@ -463,9 +449,6 @@ people:
       name: "Theatrical Interests Plan, Inc."
       person_id: "pbp-theatricalinterestsplaninc"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Ben F Stein"
       person_id: "9173"
@@ -600,6 +583,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -669,7 +658,6 @@ No pre-Broadway engagement recorded.
 | Senator, Guard, Page, Aide, etc. | David Elliot |
 | The President of the U.S. | Judson Laire |
 | Van Ackerman | Kevin McCarthy |
-| Van Ackerman | Kevin Mccarthy |
 | Vice President | Tom Shirley |
 | William A. Huntington | Staats Cotsworth |
 | Winthrop | Conrad Bain |
@@ -732,7 +720,6 @@ No music credits recorded.
 | costume designer | John Boxer |
 | hair designer | Ronald De Mann |
 | scenic designer | Rouben Ter Arutunian |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -740,7 +727,6 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Theatrical Interests Plan, Inc. |
 | Producer | Lawrence Carr, Robert Fryer |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fryer |
 | producer (in association with) | John Herman |
 
@@ -766,7 +752,6 @@ No music credits recorded.
 | general manager | Ben F Stein |
 | press representative | Betty Lee Hunt |
 | production associate | Robert Linden |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Ross Bowman |
 
 ## Orchestra

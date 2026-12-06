@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Prof. Vorheese"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Steve Tolman"
       performer: "Allan Davis"
       person_id: "3662"
@@ -193,6 +186,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Skull
@@ -229,7 +228,6 @@ No pre-Broadway engagement recorded.
 | Harry Alsing | Harold De Becker |
 | Jerry Brownell | Harry Nelson |
 | Mary Harris | Camilla Crume |
-| Prof. Vorheese | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Prof. Vorheese | C. W. Van Voorhis |
 
 Roles are alphabetical; the source does not preserve billing order.

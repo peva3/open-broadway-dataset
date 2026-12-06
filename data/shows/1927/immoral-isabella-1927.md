@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lord of the Court, Guard, Page, etc."
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Indian Woman"
       performer: "Blanche Collins"
       person_id: "11757"
@@ -329,6 +322,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Immoral Isabella?
@@ -380,7 +376,6 @@ No pre-Broadway engagement recorded.
 | Lord of the Court, Guard, Page, etc. | Carl Parks |
 | Lord of the Court, Guard, Page, etc. | Howard Allen |
 | Lord of the Court, Guard, Page, etc. | James Lansing |
-| Lord of the Court, Guard, Page, etc. | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lord of the Court, Guard, Page, etc. | Raymond Jones |
 | Lord of the Court, Guard, Page, etc. | Zaphir |
 | Lord of the Court, Guard, Page, etc. | Zola |

@@ -179,9 +179,6 @@ people:
       name: "Robert Fox"
       person_id: "pbp-robertfox"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -381,12 +378,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Corpse!
@@ -486,7 +486,6 @@ No music credits recorded.
 | General Press Representative | Max Eisen |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | R Nelson Barbee |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Myers  Teschner |
 | company manager | Marshall B Purdy |
 | general manager | Brent Peek Productions |

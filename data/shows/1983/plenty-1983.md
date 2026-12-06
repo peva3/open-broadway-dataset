@@ -297,9 +297,6 @@ people:
       name: "Andrew Reese"
       person_id: "4783"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
@@ -572,13 +569,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -697,7 +697,6 @@ No guest appearances recorded.
 | Original Producer | New York Shakespeare Festival |
 | Producer | Joseph Papp |
 | producer | Joseph Papp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -734,7 +733,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope, Susan Cook |
 | music | Nick Bicat |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

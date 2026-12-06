@@ -281,15 +281,6 @@ people:
       name: "Duncan C Weldon"
       person_id: "25925"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
@@ -507,6 +498,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -634,10 +632,7 @@ No music credits recorded.
 | Production Stage Manager | Martin Gold |
 | Production Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | Stage Manager | John Vivian |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
 | production stage manager | Martin Gold |
 | production supervisor | Jeremiah Harris Associates |
@@ -652,7 +647,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

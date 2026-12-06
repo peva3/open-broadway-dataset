@@ -75,10 +75,6 @@ people:
       name: "Roy Gabay"
       person_id: "96533"
   orchestra:
-    - instrument: "bass, cello, vocals"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "electric guitar"
       performer: "Doug Lancio"
       person_id: "25593"
@@ -205,6 +201,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Nanci Griffith on Broadway
@@ -291,7 +293,6 @@ No design credits recorded.
 | Keyboard | James Hooker |
 | Keyboards, Vocals | James Hooker |
 | Percussion | Pat McInerney |
-| bass, cello, vocals | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | drums | Fran Breen |
 | electric guitar | Doug Lancio |
 | guitar, mando, vocals | Lee Satterfield |
@@ -305,7 +306,6 @@ No design credits recorded.
 | --- | --- |
 | Mando | Lee Satterfield |
 | Vocals | James Hooker, Lee Satterfield, Nanci Griffith, Ron de la Vega |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

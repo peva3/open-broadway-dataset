@@ -428,12 +428,6 @@ people:
       name: "Nancy Myers"
       person_id: "83547"
   crew:
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Adam Miller"
       person_id: "807"
@@ -665,13 +659,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -833,12 +831,10 @@ No guest appearances recorded.
 | casting | Janet Foster |
 | company manager | Bobby Driggers |
 | general manager | Roger Alan Gindi |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production photographer | Joan Marcus |
 | production stage manager | Diane DiVita |
 | stage manager | Cynthia Kocher |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -854,7 +850,6 @@ No orchestra credits recorded.
 | Featuring "Ma Rainey's Black Bottom" and "See See Rider" | Ma Rainey |
 | Featuring "Trust No Man" | Lillian Hardeway Henderson |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

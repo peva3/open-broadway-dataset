@@ -393,9 +393,6 @@ people:
       name: "Herbert Brodkin"
       person_id: "46539"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Theatre Company"
       person_id: "pbp-newyorkcitytheatrecompany"
@@ -457,6 +454,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Insect Comedy
@@ -573,7 +576,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

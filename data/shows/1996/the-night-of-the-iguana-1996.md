@@ -388,9 +388,6 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -401,9 +398,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -585,6 +579,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -719,7 +720,6 @@ No music credits recorded.
 | --- | --- |
 | Original Producer | The Goodman Theatre |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -739,7 +739,6 @@ No music credits recorded.
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
 | general manager | Ellen Richard |
@@ -759,7 +758,6 @@ No orchestra credits recorded.
 | Roundabout Artistic Associate | Jim Carnahan |
 | Special Effects Design | Jeff Muskavan |
 | roundabout artistic associate | Jim Carnahan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

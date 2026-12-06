@@ -174,9 +174,6 @@ people:
       name: "Chuck London"
       person_id: "18221"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Porter Van Zandt"
       person_id: "90351"
@@ -193,12 +190,6 @@ people:
       name: "The Circle Repertory Company"
       person_id: "pbp-thecirclerepertorycompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Fred Reinglas"
       person_id: "36607"
@@ -649,13 +640,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -753,7 +747,6 @@ No music credits recorded.
 | Original Producer | The Circle Repertory Company |
 | Producer | Marc Howard, Nancy Cooperstein, Porter Van Zandt |
 | producer | Porter Van Zandt |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -766,10 +759,8 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Bill Miller, Bryan Montiro, Bryant Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
 | Production Stage Manager | Fred Reinglas |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John Weeks |
 | company manager | Mark Andrews |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Fred Reinglas |
 

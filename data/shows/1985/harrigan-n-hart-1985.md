@@ -409,9 +409,6 @@ people:
       name: "Michelle Bruno"
       person_id: "79413"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -428,18 +425,6 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
@@ -703,13 +688,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -846,7 +834,6 @@ No guest appearances recorded.
 | Original Producer | The Goodspeed Opera House |
 | Producer | Arnold Bernhard, Elliot Martin, The Shubert Organization |
 | producer | The Shubert Organization |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -864,15 +851,11 @@ No guest appearances recorded.
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Rita Calabro |
 | casting | Warren Pincus |
 | company manager | Mitzi Harder |
 | dance captain | Michael Gorman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Peter Howard |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mary Porter Hall |
 | stage manager | Marc Schlackman |
 | technical supervisor | Jeremiah Harris Associates |
@@ -912,7 +895,6 @@ No guest appearances recorded.
 | Lyrics | Peter Walker |
 | Music | Max Showalter |
 | Photographer | Martha Swope and Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

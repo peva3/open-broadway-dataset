@@ -236,10 +236,6 @@ people:
       name: "John Bettini"
       person_id: "56902"
     - department: "design"
-      role: "associate costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
       person_id: "10931"
@@ -528,13 +524,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -642,7 +641,6 @@ No guest appearances recorded.
 | Scenic Designer | David Mitchell |
 | Sound Design | Peter Fitzgerald |
 | Sound Designer | Peter Fitzgerald |
-| associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate sound designer | Richard Dunning |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Beverly Emmons |

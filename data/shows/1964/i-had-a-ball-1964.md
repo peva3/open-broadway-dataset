@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Morocco"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gimlet"
       performer: "Al Nesor"
       person_id: "1646"
@@ -783,10 +776,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -853,7 +849,6 @@ No pre-Broadway engagement recorded.
 | Joe The Muzzler (The Alley Gang) | Jack Wakefield |
 | Ma Maloney | Rosetta LeNoire |
 | Ma Maloney (The Alley Gang) | Rosetta LeNoire |
-| Morocco | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Morocco | Morocco |
 | Officer Millhauser | Ted Thurston |
 | Singer | Eugene Edwards |
@@ -997,7 +992,6 @@ No orchestra credits recorded.
 | Music | Jack Lawrence, Stan Freeman |
 | Technical Consultant | Jules Fischer |
 | technical consultant | Jules Fischer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

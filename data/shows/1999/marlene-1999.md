@@ -251,9 +251,6 @@ people:
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -447,13 +444,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -579,7 +580,6 @@ No guest appearances recorded.
 | company manager | Frank Lott |
 | general manager | Albert Poland |
 | marketing | The Karpel Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 | technical supervisor | Neil A Mazzella |
@@ -603,7 +603,6 @@ No guest appearances recorded.
 | English lyrics | Jimmy Phillips, Tommy Connor |
 | Musical Contractor | Michael Keller |
 | Photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

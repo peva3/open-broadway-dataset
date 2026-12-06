@@ -291,12 +291,6 @@ people:
       name: "Randall L Wreghitt"
       person_id: "91297"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -757,13 +751,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -905,8 +903,6 @@ No music credits recorded.
 | assistant company manager | Todd Shotz |
 | associate general manager | David Auster |
 | company manager | Judith Drasner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Bonnie L Becker |
 | stage manager | Kimberly Russell |
@@ -925,7 +921,6 @@ No orchestra credits recorded.
 | Set Design | Vicki Mortimer |
 | Special Effects | Chic Silber |
 | UK Assistant Set Design | Jo Downs |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -87,9 +87,6 @@ people:
       name: "Andrei Hudiakoff"
       person_id: "4626"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Children's Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-childrensunitofthefederaltheatreprojectofthewpa"
@@ -156,6 +153,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Emperor's New Clothes
@@ -225,7 +228,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Children's Unit of the Federal Theatre Project of the WPA, Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

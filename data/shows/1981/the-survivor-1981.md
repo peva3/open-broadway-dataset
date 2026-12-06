@@ -371,12 +371,6 @@ people:
       name: "Buddy Bloom"
       person_id: "13405"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans"
       person_id: "11120"
@@ -488,6 +482,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -625,8 +625,6 @@ No guest appearances recorded.
 | Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Louis D Pietig |
 | Stage Manager | Shari Genser |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Harold Sogard |
 | general manager | Harris Goldman |
 | general press representative | Bill Evans |

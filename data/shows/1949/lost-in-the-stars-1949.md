@@ -969,12 +969,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Lost in the Stars

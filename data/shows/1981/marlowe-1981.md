@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "William Shakespeare"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus"
       performer: "Caryn Richmond"
       person_id: "15225"
@@ -452,9 +445,6 @@ people:
       name: "Raymond Serra"
       person_id: "91795"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alisa Adler"
       person_id: "3572"
@@ -609,6 +599,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -665,7 +661,6 @@ No pre-Broadway engagement recorded.
 | Performer | Kathy Jennings |
 | Queen Elizabeth I | Margaret Warncke |
 | Richard Burbage | John Henry Kurtz |
-| William Shakespeare | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | William Shakespeare | Lennie Del Duca, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -773,7 +768,6 @@ No guest appearances recorded.
 | assistant stage manager | Tony Berk |
 | company manager | Barbara Carrellas |
 | dance captain | Kathy Jennings |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Max Eisen |
 | production associate | Leon Gast |
 | production photographer | Reed Jenkins |

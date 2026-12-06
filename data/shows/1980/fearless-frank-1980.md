@@ -294,12 +294,6 @@ people:
       name: "Michael A Riddell"
       person_id: "78403"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -404,6 +398,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fearless Frank
@@ -530,12 +530,10 @@ No guest appearances recorded.
 | Press Representative | Hunt / Pucci Associates, James Sapp |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Steven Beckler |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ralph Bruneau |
 | casting | Mary Jo Slater |
 | dance captain | Valerie Beaman |
 | general manager | Inc. Theatre Now |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Roger Greenawalt |
 | production stage manager | Larry Forde |
 | stage manager | Steven Beckler |
@@ -557,7 +555,6 @@ No orchestra credits recorded.
 | Photographer | Roger Greenawalt |
 | Produced in Association with | Oscar Lewenstein, Theodore P. Donahue Jr. |
 | costumes supervisor | Carrie F Robbins |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

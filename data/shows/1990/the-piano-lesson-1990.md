@@ -175,10 +175,6 @@ people:
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
       person_id: "18002"
@@ -851,13 +847,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -958,7 +958,6 @@ No guest appearances recorded.
 | Sound Designer | G Thomas Clark |
 | costume designer | Constanza Romero |
 | lighting designer | Christopher Akerlind |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound designer | Tom Clark |
 
 ## Producing and Management
@@ -1007,7 +1006,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Originally Mounted in 1987 | Huntington Theatre Company, Yale Repertory Theatre |
 | Produced in Association with | Huntington Theatre Company, Manhattan+Theatre+Club, The Eugene O'Neill Memorial Theatre Center, The Goodman Theatre, The Old Globe Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

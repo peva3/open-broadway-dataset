@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Orrin Short"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emily Alden; Working Girl"
       performer: "Paula Miller"
       person_id: "88162"
@@ -292,13 +285,6 @@ people:
     - character: "Party Guest"
       performer: "Wendell K Phillips"
       person_id: "109671"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Working Man"
-      performer: "Anthony Ross"
-      person_id: "89513"
       billing: null
       start: null
       end: null
@@ -425,6 +411,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Case of Clyde Griffiths
@@ -466,7 +458,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Samuel Griffiths | Virginia Stevens |
 | Mrs. Samuel Griffiths; Working Girl | Virginia Stevens |
 | Orrin Short | Robert Lewis |
-| Orrin Short | Robert Lewis |
 | Orrin Short | Bob Lewis |
 | Party Guest | Wendell K Phillips |
 | Party Guest | Wendell Phillips |
@@ -491,7 +482,6 @@ No pre-Broadway engagement recorded.
 | Working Man | Grover Burgess |
 | Working Man | John Garfield |
 | Working Man | Jules Garfield |
-| Working Man | Anthony Ross |
 | Working Man | Anthony Ross |
 
 Roles are alphabetical; the source does not preserve billing order.

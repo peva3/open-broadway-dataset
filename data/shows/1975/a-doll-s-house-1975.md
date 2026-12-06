@@ -281,9 +281,6 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -306,9 +303,6 @@ people:
       name: "Gail Merrifield"
       person_id: "37529"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -490,10 +484,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -615,7 +613,6 @@ No music credits recorded.
 | Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -636,7 +633,6 @@ No music credits recorded.
 | Press Representative | Faith Geer |
 | Production Stage Manager | Barnett Epstein |
 | Stage Manager | D W Koehler |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael Chambers |
 | assistant to mr. aronstein | Larry Metzler |
 | assistant to mr. loquasto | Edward Pisoni |

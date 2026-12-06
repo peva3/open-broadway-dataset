@@ -172,9 +172,6 @@ people:
       name: "Stagecraft Studios"
       person_id: "100779"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Negro Theatre Guild"
       person_id: "pbp-thenegrotheatreguild"
@@ -236,6 +233,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # How Come, Lawd?
@@ -319,7 +322,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Negro Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

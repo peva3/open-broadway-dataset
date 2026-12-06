@@ -156,10 +156,6 @@ people:
       name: "Frederick Jackson"
       person_id: "36948"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Harry Dworkin"
       person_id: "43924"
@@ -261,6 +257,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Slightly Scandalous
@@ -338,7 +340,6 @@ No music credits recorded.
 | Costume Designer | Adrian |
 | Scenic Design | Harry Dworkin |
 | Scenic Designer | Harry Dworkin |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Harry Dworkin |
 
 ## Producing and Management

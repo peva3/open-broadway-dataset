@@ -971,9 +971,6 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -2522,13 +2519,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2818,7 +2819,6 @@ No guest appearances recorded.
 | company manager | Sean Free |
 | dance captain | Meg Paul |
 | general manager | Abbie M Strassler |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | John Miller |
 | music copyist | "ii" John Leonard |
 | press representative | Barlow Hartman Public Relations |
@@ -2871,7 +2871,6 @@ No guest appearances recorded.
 | Research/Historian | Gregory Victor |
 | dance supervisor | Stacy Caddell |
 | sax | Scott Kreitzer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

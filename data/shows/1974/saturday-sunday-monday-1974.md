@@ -246,9 +246,6 @@ people:
       name: "Roger Morgan"
       person_id: "95434"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Fritz Holt"
       person_id: "37199"
@@ -391,7 +388,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Saturday Sunday Monday
@@ -489,7 +489,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Barry M Brown, Fritz Holt, S. Spencer Davids |
 | producer | Fritz Holt |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

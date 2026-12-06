@@ -226,9 +226,6 @@ people:
       name: "Susan MacNair"
       person_id: "102138"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
@@ -483,13 +480,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -606,7 +606,6 @@ No music credits recorded.
 | Press Representative | Bill Evans, Susan L Schulman |
 | Production Stage Manager | Anne Keefe |
 | Stage Manager | Steven Shaw |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ron Gubin |
 | general manager | Leonard Soloway |
 | press representative | Susan L Schulman |
@@ -622,7 +621,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Bonnie Timmermann, Thom Mount |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

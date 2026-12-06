@@ -266,9 +266,6 @@ people:
       name: "John Gleason"
       person_id: "57561"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -439,10 +436,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -550,7 +548,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -574,7 +571,6 @@ No orchestra credits recorded.
 | Assistant Manager | James Walsh |
 | Executive Consultant | Harold Clurman |
 | Translated into English verse | Richard Wilbur |
-| theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

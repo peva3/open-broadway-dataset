@@ -344,9 +344,6 @@ people:
       name: "Howard Lindsay"
       person_id: "47471"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Abner D Klipstein"
       person_id: "598"
@@ -675,12 +672,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Detective Story
@@ -812,7 +813,6 @@ No music credits recorded.
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Arthur Hughes, David Gray Jr. |
 | assistant to mr. aronson | Lisa Jalowetz |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
 | production assistant | Miriam Doyle |

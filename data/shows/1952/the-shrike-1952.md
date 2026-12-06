@@ -461,7 +461,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
-  - id: "tony-1952-director-play-or-musical-00"
+  - id: "tony-1952-director-play-or-musical-00-bway-322818"
     award: "tony"
     year: 1952
     category: "Director [Play or Musical]"
@@ -521,13 +521,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -668,7 +671,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Hubert R. Charles |
 | Produced in Association with | Milton Baron |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

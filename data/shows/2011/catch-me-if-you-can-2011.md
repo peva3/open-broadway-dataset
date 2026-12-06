@@ -452,10 +452,6 @@ people:
       name: "Larry Blank"
       person_id: "64649"
     - department: "writing"
-      role: "source material (based on motion picture)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "source material (based on film)"
       name: "Steven Spielberg"
       person_id: "101713"
@@ -796,9 +792,6 @@ people:
       name: "Barbara and Buddy Freitag"
       person_id: "ibdbp-barbaraandbuddyfreitag"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
@@ -1563,13 +1556,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1788,7 +1784,6 @@ No guest appearances recorded.
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | James Lawson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Hartman Group |
 | production assistant | Carly J Price |
 | production photographer | Joan Marcus |
@@ -1841,7 +1836,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Amuse Inc, Barry Feirstein, Cathy Chernoff, Jamie deRoy, Joan Stein, Jon Murray, Kate Lear, Loraine Alterman Boyle, Matthew &amp; Joseph Deitch, Paula Herold, Rainerio J. Reyes, Remmel T. Dickinson, Rodney Rigby, Stephanie P McClelland, The 5th Avenue Theatre |
 | Rehearsal Pianist | Jason Sherbundy, Seth Farber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

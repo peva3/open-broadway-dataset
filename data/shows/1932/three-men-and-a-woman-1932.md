@@ -161,6 +161,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Three Men and a Woman

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Registrar"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Man"
       performer: "Aubrey Dexter"
       person_id: "7563"
@@ -343,6 +336,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Many Waters
@@ -381,7 +380,6 @@ No pre-Broadway engagement recorded.
 | A Man | Aubrey Dexter |
 | A Man; Captain Bovill; Henry Delauney | Aubrey Dexter |
 | A Nurse; A Woman | Marie Bruce |
-| A Registrar | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | A Registrar; A Waiter; Associate | Harold B Meade |
 | A Registrar; Another Old Gentleman; Dr. Hinchcliffe | F. B. J. Sharp |
 | A Waiter | Harold B Meade |

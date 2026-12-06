@@ -799,9 +799,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -2241,13 +2238,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2488,7 +2488,6 @@ No guest appearances recorded.
 | general manager | Ralph Roseman |
 | general press representative | Bill Evans +Associates |
 | music contractor | John Miller |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Zweigbaum |
 | stage manager | Brian Meister |
 
@@ -2530,7 +2529,6 @@ No guest appearances recorded.
 | Sound Effects Programming | Dan Tramon |
 | concertmistress | Belinda Whitney |
 | reed | Bob Steen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -127,9 +127,6 @@ people:
       name: "Sarta Tania Laudani"
       person_id: "ibdbp-sartatanialaudani"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Italian Cultural Institute"
       person_id: "49074"
@@ -202,6 +199,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Il Berretto a Songali
@@ -279,7 +282,6 @@ No music credits recorded.
 | Original Producer | Teatro Stabile di Catania |
 | Producer | Consul General of Italy, Italian Cultural Institute |
 | producer | Italian Cultural Institute |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

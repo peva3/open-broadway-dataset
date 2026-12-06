@@ -407,12 +407,6 @@ people:
       name: "Stanley Kay"
       person_id: "100904"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "promotions"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -567,6 +561,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -720,14 +717,12 @@ No guest appearances recorded.
 | Production Supervisor | Beverley Randolph |
 | Promotions | Marketing Entertainment Group of America, Inc. |
 | Stage Manager | Jerry Cleveland |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
 | dance captain | Sheila D Barker |
 | general manager | Roy A Somlyo |
 | general press representative | Ruth Jaffe |
 | production stage manager | Gwendolyn M Gilliam |
 | production supervisor | Beverley Randolph |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Otts Munderloh |
 | stage manager | Jerry Cleveland |
 

@@ -215,9 +215,6 @@ people:
       name: "Ernest Stern"
       person_id: "31586"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Hall Shelton"
       person_id: "42980"
@@ -285,6 +282,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # King Lear
@@ -381,7 +385,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Hall Shelton |
 | producer | Hall Shelton |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

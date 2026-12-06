@@ -236,6 +236,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -341,7 +347,6 @@ No orchestra credits recorded.
 | Commissioned by | The John F. Kennedy Center for the Performing Arts |
 | First performed as a work in progress at | Vineyard Playhouse |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

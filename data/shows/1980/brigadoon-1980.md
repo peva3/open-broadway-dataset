@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Diane Pennington"
       person_id: "23404"
@@ -928,13 +921,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -980,7 +977,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Bill Badolato |
 | Dancer | Cherie Bower |
 | Dancer | Dale Robbins |
-| Dancer | David Hughes |
 | Dancer | David Hughes |
 | Dancer | Elena Malfitano |
 | Dancer | Eric Nesbitt |
@@ -1150,7 +1146,6 @@ No orchestra credits recorded.
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

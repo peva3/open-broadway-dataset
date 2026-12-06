@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "\"Mistol\" Bottome"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -331,6 +324,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Brother Rat
@@ -365,7 +364,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| "Mistol" Bottome | Ezra Stone |
 | "Mistol" Bottome | Ezra Stone |
 | "Newsreel" Scott | Gerard Lewis |
 | "Tripod" Andrews | Robert E Griffith |

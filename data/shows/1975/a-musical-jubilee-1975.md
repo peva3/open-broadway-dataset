@@ -631,6 +631,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Musical Jubilee
@@ -810,7 +816,6 @@ No orchestra credits recorded.
 | Dance Arrangements and musical continuity | Trude Rittman |
 | Devised by | Charles Burr, Marilyn Clark |
 | Hats | Frank Olive |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

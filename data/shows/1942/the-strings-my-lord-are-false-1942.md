@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jerry Hoare"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Madge"
       performer: "Joan Shepard"
       person_id: "56020"
@@ -316,6 +309,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Strings, My Lord, Are False
@@ -352,7 +351,6 @@ No pre-Broadway engagement recorded.
 | Geordie | Sherman MacGregor |
 | Inspector Steele | Gordon Nelson |
 | Iris Ryan | Ruth Gordon |
-| Jerry Hoare | Philip Bourneuf |
 | Jerry Hoare | Philip Bourneuf |
 | Louis Liebens | Will Lee |
 | Madge | Joan H Shepard |

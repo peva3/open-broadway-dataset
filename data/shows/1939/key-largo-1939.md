@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hunk"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -270,9 +263,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -366,6 +356,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Key Largo
@@ -406,7 +399,6 @@ No pre-Broadway engagement recorded.
 | First Man Tourist | John Fearnley |
 | First Woman Tourist | Norma Millay |
 | Gage | Crahan Denton |
-| Hunk | Karl Malden |
 | Hunk | Karl Malden |
 | Jerry | James Gregory |
 | John Horn | Averell Harris |
@@ -469,7 +461,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

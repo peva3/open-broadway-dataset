@@ -306,9 +306,6 @@ people:
       name: "Leonard Ruskin"
       person_id: "pbp-leonardruskin"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Elias Goldin"
       person_id: "29311"
@@ -391,6 +388,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Cook for Mr. General
@@ -505,7 +508,6 @@ No music credits recorded.
 | Stage Manager | Julian Barry |
 | general manager | Elias Goldin |
 | press representative | Ronald Pace |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Julian Barry |
 
 ## Orchestra

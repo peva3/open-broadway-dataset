@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Naguacu"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barrigua"
       performer: "Dehl Berti"
       person_id: "22793"
@@ -198,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lorenzo Querini"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Naguacu"
       performer: "Junaluska"
       person_id: "pbp-junaluska"
@@ -276,9 +262,6 @@ people:
       name: "Rolf Gerard"
       person_id: "95537"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Walter P. Chrysler, Jr."
       person_id: "pbp-walterpchryslerjr"
@@ -348,6 +331,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Strong Are Lonely
@@ -397,8 +386,6 @@ No pre-Broadway engagement recorded.
 | Jose Bustillos | John Marley |
 | Ladislaus Oros, S.J. | Wesley Addy |
 | Lorenzo Querini | Philip Bourneuf |
-| Lorenzo Querini | Philip Bourneuf |
-| Naguacu | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Naguacu | Junaluska |
 | Rochus Lieberman, S.J. | Earl Montgomery |
 | Sergeant of the Guard | Stuart Vaughan |
@@ -453,7 +440,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Walter P. Chrysler, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

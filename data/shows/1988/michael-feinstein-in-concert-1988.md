@@ -134,9 +134,6 @@ people:
       name: "Peter Kapp"
       person_id: "pbp-peterkapp"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barbara McGurn"
       person_id: "8317"
@@ -308,6 +305,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -408,7 +411,6 @@ No guest appearances recorded.
 | Production Manager | Chip Quigley |
 | Production Stage Manager | Sam Ellis |
 | advertising | Lintas Worldwide |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barbara McGurn |
 | production manager | Chip Quigley |
 | production stage manager | Sam Ellis |
@@ -440,8 +442,6 @@ No guest appearances recorded.
 | Management | C. Winston Simone |
 | Special arrangements | David Spear |
 | Special material | Bruce Vilanch |
-| public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

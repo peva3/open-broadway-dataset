@@ -316,6 +316,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # The School for Scandal
@@ -435,7 +438,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Minuet Arrangement | Vaughn Godfrey |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

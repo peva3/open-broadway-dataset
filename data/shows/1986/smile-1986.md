@@ -691,15 +691,6 @@ people:
       name: "Sidney L Shlenker"
       person_id: "100119"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -905,13 +896,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1103,12 +1098,9 @@ No guest appearances recorded.
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Betsy Nicholson |
 | casting | Albert Tavares |
 | company manager | Roger Gindi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Mike Berkowitz |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |

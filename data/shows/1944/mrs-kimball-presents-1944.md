@@ -189,6 +189,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Mrs. Kimball Presents

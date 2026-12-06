@@ -186,10 +186,6 @@ people:
       name: "Howard Davies"
       person_id: "47389"
     - department: "design"
-      role: "logo designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ashley Martin Davis"
       person_id: "7484"
@@ -276,12 +272,6 @@ people:
       name: "Noel Pearson"
       person_id: "85104"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
@@ -435,12 +425,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Translations
@@ -540,7 +534,6 @@ No music credits recorded.
 | costume designer | Joan Bergin |
 | hair designer | Robert Fama |
 | lighting designer | Chris Parry |
-| logo designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ashley Martin Davis |
 | sound designer | T Richard Fitzgerald |
 | special effects designer | Gregory Meeh |
@@ -567,8 +560,6 @@ No music credits recorded.
 | Production Supervisor | Fred Gallo Jr., John Wolf |
 | Stage Manager | Allison Sommers |
 | Technical Supervisor | Harris Production Services |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathleen Lowe |
 | dialect coach | Brendan Gunn |
 | press representative | Shirley+Herz+Associates |
@@ -587,7 +578,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | Joseph Harris |
 | Special Effects | Gregory Meeh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

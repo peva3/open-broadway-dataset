@@ -284,9 +284,6 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -757,13 +754,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -898,7 +898,6 @@ No music credits recorded.
 | dialect coach | Majella Hurley |
 | fight captain | John Behlmann |
 | general manager | Allan Williams |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Paul Kolnik |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
@@ -916,7 +915,6 @@ No orchestra credits recorded.
 | Originally Produced in London | Background Productions |
 | Production Staff | Actors' Equity Association |
 | logo and artwork design | Frank Verlizzo |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

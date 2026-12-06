@@ -520,13 +520,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Edwin Mills"
-      person_id: "76450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Mask"
       performer: "Harry Peterson"
       person_id: "44299"
@@ -537,13 +530,6 @@ people:
     - character: "Singer"
       performer: "Joseph Scandur"
       person_id: "59998"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mask"
-      performer: "Robert Sidney"
-      person_id: "99439"
       billing: null
       start: null
       end: null
@@ -823,6 +809,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Boys from Syracuse
@@ -884,7 +877,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Lee Tannen |
 | Dancer | Libby Bennett |
 | Dancer | Lita Lede |
-| Dancer | Edwin Mills |
 | Dancer | Micky Alvarez |
 | Dancer | Mildred Solly |
 | Dancer | Beau Tilden |
@@ -919,7 +911,6 @@ No pre-Broadway engagement recorded.
 | Luce | Wynn Murray |
 | Luciana | Marcy Wescott |
 | Mask | Harry Peterson |
-| Mask | Robert Sidney |
 | Mask | Robert Sidney |
 | Merchant of Ephesus; Tailor | Clifford Dunstan |
 | Merchant of Syracuse | Byron Shores |

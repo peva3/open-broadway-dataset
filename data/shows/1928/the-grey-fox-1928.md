@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Oliverotto Da Ferma"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Captain Savelli"
       performer: "Alfred Webster"
       person_id: "3074"
@@ -262,6 +255,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Grey Fox
@@ -302,7 +301,6 @@ No pre-Broadway engagement recorded.
 | Francesco Vettori | J M Kerrigan |
 | Jeffro | Warren Hymer |
 | Niccolo Machiavelli | Henry Hull |
-| Oliverotto Da Ferma | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Oliverotto Da Ferma | Norman St. Clair Hales |
 | Oliverotto Da Ferma | N. St. Clair Hales |
 | Ottaviano | Martin Berkeley |

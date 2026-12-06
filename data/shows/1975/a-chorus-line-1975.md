@@ -1069,9 +1069,6 @@ people:
       name: "Abe Jacob"
       person_id: "562"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -5331,13 +5328,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -5778,7 +5779,6 @@ No guest appearances recorded.
 | executive producer of nysf | Jason Steven Cohen |
 | producer | Joseph Papp |
 | producer (in association with) | Inc. Plum Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -5868,7 +5868,6 @@ No guest appearances recorded.
 | Sound Supervisor | Otts Munderloh |
 | associate to miss aldredge | Bill Kellard |
 | rehearsal pianist | Nick Archer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

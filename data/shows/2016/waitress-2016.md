@@ -973,9 +973,6 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "BJ Holt"
       person_id: "8000"
@@ -2664,13 +2661,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2962,7 +2963,6 @@ No guest appearances recorded.
 | Production Stage Manager | Becky Fleming, Thomas J Gates |
 | Production Supervisor | Thomas J Gates |
 | Stage Manager | Becky Fleming, Matthew Lacey, Rebecca Azenberg, Sherry Cohen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Telsey + Company |
 | company manager | Eduardo Castro |
 | general manager | BJ Holt |

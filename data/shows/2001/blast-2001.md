@@ -444,13 +444,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Trey Alligood III"
-      person_id: "106151"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Wesley Bullock"
       person_id: "109743"
       billing: null
@@ -467,13 +460,6 @@ people:
     - character: "Performer"
       performer: "Alan \"Otto\" Compton"
       person_id: "pbp-alanottocompton"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Jim Moore"
-      person_id: "55521"
       billing: null
       start: null
       end: null
@@ -650,9 +636,6 @@ people:
       name: "Nancy Thun"
       person_id: "83600"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Cook Group Incorporated"
       person_id: "19662"
@@ -681,9 +664,6 @@ people:
       name: "Dodger Theatricals"
       person_id: "23694"
   crew:
-    - role: "production supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -979,6 +959,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1024,7 +1010,6 @@ No pre-Broadway engagement recorded.
 | Performer | Tim Heasley |
 | Performer | Trevor Lee Gooch |
 | Performer | Trey Alligood III |
-| Performer | Trey Alligood III |
 | Performer | Wesley Bullock |
 | Performer | Westley Morehead |
 | Performer | Bradley Kerr Green |
@@ -1055,7 +1040,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jennifer Ross |
 | Performer | Jeremiah Todd Huber |
 | Performer | Jesus Cantu Jr. |
-| Performer | Jim Moore |
 | Performer | Jim Moore |
 | Performer | "ii" Jim Moore |
 | Performer | Jodina Rosario Carey |
@@ -1148,7 +1132,6 @@ No guest appearances recorded.
 | Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Dodger Theatricals, Matt Olin |
 | Producer | Cook Group Incorporated, Star of Indiana |
 | associate producer | Donnie Vandoren |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Cook Group Incorporated |
 
 ## Stage Crew
@@ -1176,7 +1159,6 @@ No guest appearances recorded.
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | William Coiner |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Victor Lukas |
 
 ## Orchestra
@@ -1190,7 +1172,6 @@ No orchestra credits recorded.
 | Special Effects | Flying by Foy |
 | Technical Supervision | Tech Production Services, Inc. |
 | Tour Direction | Big League Theatricals, Dodger Touring Limited |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

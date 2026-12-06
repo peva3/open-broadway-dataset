@@ -114,9 +114,6 @@ people:
       name: "Maximilian Schulz"
       person_id: "77460"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Players from Abroad"
       person_id: "ibdbp-theplayersfromabroad"
@@ -183,6 +180,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Finden Sie, dass Constance sich richtig verhaelt?
@@ -255,7 +255,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Players from Abroad |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -236,12 +236,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Barbara Cook's Broadway!
@@ -355,7 +358,6 @@ No design credits recorded.
 | Musical Arrangements | Wally Harper |
 | Photographer | Rahav Segev |
 | Pianist | Wally Harper |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

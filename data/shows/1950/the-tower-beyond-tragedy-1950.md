@@ -303,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Orestes"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -334,10 +327,6 @@ people:
       role: "Director"
       name: "Robert Ross"
       person_id: "94755"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Wolfgang Roth"
@@ -429,6 +418,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Tower Beyond Tragedy
@@ -476,7 +471,6 @@ No pre-Broadway engagement recorded.
 | Electra | Marian Seldes |
 | King's Guard | Victor Thorley |
 | Leucippe | Ludi Claire |
-| Orestes | Alfred Ryder |
 | Orestes | Alfred Ryder |
 | Queen's Guard | Eric Fleming |
 | The King's Guard | Harvey Korman |
@@ -532,7 +526,6 @@ No music credits recorded.
 | Costume Designer | Castillo |
 | Scenic Design | Wolfgang Roth |
 | Scenic Designer | Wolfgang Roth |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Wolfgang Roth |
 
 ## Producing and Management

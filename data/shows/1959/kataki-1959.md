@@ -246,7 +246,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Kataki

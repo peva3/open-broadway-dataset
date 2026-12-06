@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Robert Ewen"
-      performer: "Edmond O'Brien"
-      person_id: "89518"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -275,6 +268,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Leave Her To Heaven
@@ -324,7 +320,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Henstridge | Esther Mitchell |
 | Mrs. Lake | Bettina Cerf |
 | Mrs. Williams | Margaret Moffat |
-| Robert Ewen | Edmond O'Brien |
 | Robert Ewen | Edmond O'Brien |
 | Rogers | Lowell Gilmore |
 | Second Officer | William Packer |

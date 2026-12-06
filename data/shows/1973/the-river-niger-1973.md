@@ -280,9 +280,6 @@ people:
       name: "Shirley Prendergast"
       person_id: "99946"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders)"
       person_id: "ibdbp-thenegroensemblecompanydouglasturnerwardroberthooksandgerald"
@@ -457,10 +454,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -572,7 +572,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

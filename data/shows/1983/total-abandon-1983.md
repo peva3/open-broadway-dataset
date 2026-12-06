@@ -213,12 +213,6 @@ people:
       name: "Tommy DeMaio"
       person_id: "105720"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "David LeShay"
       person_id: "21971"
@@ -342,6 +336,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -454,10 +454,8 @@ No guest appearances recorded.
 | Production Coordinator | Mary Nealon, Mary T Nealon |
 | Production Stage Manager | Ruth E Rinklin |
 | Stage Manager | Mark Schorr |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David LeShay |
 | production coordinator | Mary T Nealon |
 | production photographer | Martha Swope |
@@ -477,7 +475,6 @@ No orchestra credits recorded.
 | Poster Design | Frank Verlizzo |
 | Speech Consultant | Tim Monich |
 | speech consultant | Timothy Monich |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

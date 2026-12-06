@@ -229,12 +229,6 @@ people:
       name: "Arla Sorkin Manson"
       person_id: "6554"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -337,6 +331,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -448,8 +448,6 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Wendy Chapin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Bell |
 | general manager | James Walsh |
 | general press representative | Jeffrey Richards Associates |
@@ -465,7 +463,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | World Premiere | Hartford Stage |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

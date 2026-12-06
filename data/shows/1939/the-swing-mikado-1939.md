@@ -814,9 +814,6 @@ people:
       name: "Oscar Ryan"
       person_id: "86263"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
@@ -900,6 +897,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Swing Mikado
@@ -1089,7 +1092,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA, The Marolin Corporation |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

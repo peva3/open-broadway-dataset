@@ -464,13 +464,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "William Squire"
       person_id: "111524"
@@ -1542,10 +1535,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1586,7 +1583,6 @@ No pre-Broadway engagement recorded.
 | A Lady; Singer | Leesa Troy |
 | A Page | Leland Mayforth |
 | A Page | Peter De Visé |
-| Arthur | Richard Burton |
 | Arthur | Richard Burton |
 | Arthur | "ii" Richard Burton |
 | Clarius; Dancer | Richard Kuch |

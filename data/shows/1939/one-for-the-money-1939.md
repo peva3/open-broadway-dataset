@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Alfred Drake"
       person_id: "2918"
@@ -462,6 +455,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # One for the Money
@@ -516,7 +515,6 @@ No pre-Broadway engagement recorded.
 | Mr. Fuller; Orson Welles; Reporter; Singer; The Brother; The Groom; The Manager | Alfred Drake |
 | Mr. Lippencott | Philip Bourneuf |
 | Officer in charge of Bureaus of Missing Persons | Don Loper |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Ray Kavanaugh and His Orchestra |
 | Secretary | Nadine Gae |
 | Singer | Alfred Drake |

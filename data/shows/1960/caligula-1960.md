@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cherae"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patrician"
       performer: "Alfred Leberfeld"
       person_id: "3001"
@@ -524,6 +517,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -568,7 +568,6 @@ No pre-Broadway engagement recorded.
 | Caesonia | Colleen Dewhurst |
 | Caligula | Kenneth Haigh |
 | Cassius | James O'Rear |
-| Cherae | Philip Bourneuf |
 | Cherae | Philip Bourneuf |
 | Darling | Sorrell Booke |
 | Guard | Gene Pellegrini |

@@ -515,12 +515,6 @@ people:
       name: "James Cresson"
       person_id: "51372"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Graciela Daniele"
       person_id: "41747"
@@ -930,10 +924,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1128,13 +1126,11 @@ No guest appearances recorded.
 | Press Representative | Cheryl Sue Dolby, Harriett Trachtenberg |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Craig Jacobs, Paul Phillips, Robert Corpora |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Nick Malekos |
 | associate to general managers | Nancy Simmons |
 | casting consultant | Michael Shurtleff |
 | dance captain | Graciela Daniele |
 | general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Mel Rodnon |
 | music preparation | Mathilde Pincus |
 | production stage manager | Phil Friedman |
@@ -1156,7 +1152,6 @@ No orchestra credits recorded.
 | Managerial Associate | Frank Scardino |
 | Music | John Kander |
 | Produced in Association with | Ira Bernstein, Joseph Harris, Martin Richards |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

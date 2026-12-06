@@ -482,9 +482,6 @@ people:
       name: "Gregory Meeh"
       person_id: "41991"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Joseph Harris"
       person_id: "59656"
@@ -510,12 +507,6 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Harris Production Services"
       person_id: "43656"
@@ -1214,13 +1205,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1379,7 +1374,6 @@ No guest appearances recorded.
 | associate producer | PW Productions Ltd |
 | producer | Noel Pearson |
 | producer (in association with) | Joseph Harris |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1397,8 +1391,6 @@ No guest appearances recorded.
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Judith Binus |
 | Technical Supervisor | Harris Production Services |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Victoria Stevenson |
 | fight captain | John Lantz |
 | general manager | Joseph Harris |
@@ -1435,7 +1427,6 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | associate to joseph harris | Nancy Simmons |
 | rehearsal pianist | Constantine Kitsopoulos |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

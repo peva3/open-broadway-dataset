@@ -577,12 +577,13 @@ sources:
       - "discovery"
       - "venues"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Last Five Years

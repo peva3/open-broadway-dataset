@@ -211,9 +211,6 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -295,6 +292,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Golden Boy
@@ -388,7 +392,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

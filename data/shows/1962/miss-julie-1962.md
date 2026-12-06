@@ -87,9 +87,6 @@ people:
       name: "Gunnar Gelbort"
       person_id: "42165"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Roger L Stevens"
       person_id: "95407"
@@ -162,6 +159,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Miss Julie
@@ -236,7 +239,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Royal Dramatic Theatre of Sweden, Seattle World's Fair Performing Arts Division |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Roger L Stevens |
 
 ## Stage Crew

@@ -262,15 +262,6 @@ people:
       name: "ANTA"
       person_id: "ibdbp-anta"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -468,6 +459,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -592,11 +590,8 @@ No guest appearances recorded.
 | Sound Consultant | Otts Munderloh |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
 | general manager | Roy A Somlyo |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 | technical supervisor | Inc. Theatrical Services |
@@ -612,7 +607,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | Gerry Roberts, Herbert Kendall, R. K. Theatres, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

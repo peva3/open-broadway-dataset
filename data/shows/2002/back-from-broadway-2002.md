@@ -139,6 +139,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Back From Broadway
@@ -221,7 +227,6 @@ No orchestra credits recorded.
 | Book | Hershey Felder, James Barbour |
 | Featured Songs | Frederick Loewe, Frédéric Chopin, George Gershwin, Jerry Bock, Ludwig van+Beethoven, Richard Rodgers |
 | Featured Songs with Lyrics | Alan Jay Lerner, Oscar Hammerstein II, Sheldon Harnick |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -449,10 +449,6 @@ people:
       name: "Herbert Ross"
       person_id: "46704"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
@@ -584,6 +580,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -724,7 +727,6 @@ No guest appearances recorded.
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

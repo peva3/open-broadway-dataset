@@ -177,20 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Holofernes"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Berowne"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -236,9 +222,6 @@ people:
       name: "Robert Fletcher"
       person_id: "94108"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Drama Company"
       person_id: "ibdbp-newyorkcitydramacompany"
@@ -317,6 +300,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love's Labour's Lost
@@ -348,13 +334,11 @@ No pre-Broadway engagement recorded.
 | Attendant | Albert Duclos |
 | Attendant | Richard Astor |
 | Berowne | Kevin McCarthy |
-| Berowne | Kevin Mccarthy |
 | Boyet | Earl Montgomery |
 | Costard | Paul Ballantyne |
 | Don Adriano de Armado | Joseph Schildkraut |
 | Dull | Frederick Hubbard Gwynne |
 | Dumain | Paul Sparer |
-| Holofernes | Philip Bourneuf |
 | Holofernes | Philip Bourneuf |
 | Jacquenetta | Priscilla Morrill |
 | Katherine | Jan Farrand |
@@ -411,7 +395,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Drama Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

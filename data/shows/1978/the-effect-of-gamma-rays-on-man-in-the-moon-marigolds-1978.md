@@ -276,7 +276,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Effect of Gamma Rays on Man-in-the-Moon Marigolds

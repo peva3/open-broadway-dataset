@@ -542,12 +542,6 @@ people:
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -772,13 +766,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -940,8 +938,6 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

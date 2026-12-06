@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chu-Yin"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Corporal; Boatswain; Chorus"
       performer: "William Edmonson"
       person_id: "110559"
@@ -584,6 +577,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marco Millions
@@ -655,7 +654,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Max Leavitt |
 | Chorus | Nadine Miles |
 | Christian Traveller | Philip Leigh |
-| Chu-Yin | Dudley Digges |
 | Chu-Yin | Dudley Digges |
 | Donata | Natalie Browning |
 | Ghazan, Kaan of Persia; Tedaldo | Morris Carnovsky |

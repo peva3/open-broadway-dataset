@@ -138,9 +138,6 @@ people:
       name: "Julian Casey"
       person_id: "61058"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Presenter"
       name: "Dramatic Workshop of the New School at the President Theatre"
       person_id: "pbp-dramaticworkshopofthenewschoolatthepresidenttheatre"
@@ -213,6 +210,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Millionairess
@@ -298,7 +301,6 @@ No music credits recorded.
 | --- | --- |
 | Presenter | Dramatic Workshop of the New School at the President Theatre |
 | Producer | Dramatic Workshop of The New School |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

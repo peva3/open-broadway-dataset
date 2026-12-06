@@ -379,6 +379,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Devour the Snow
@@ -516,7 +522,6 @@ No orchestra credits recorded.
 | Technical Coordinator | Arthur P Siccardi |
 | dialect consultant | Nora Dunfee |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

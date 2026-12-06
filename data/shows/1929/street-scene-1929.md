@@ -493,9 +493,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "William A. Brady, Ltd."
       person_id: "pbp-williamabradyltd"
@@ -601,7 +598,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Street Scene
@@ -736,7 +736,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | William A. Brady, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

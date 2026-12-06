@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Oreste"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Berto; Renzo"
       performer: "Ed Kovens"
@@ -262,9 +255,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "John Wulp"
       person_id: "58865"
@@ -401,6 +391,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -446,7 +442,6 @@ No pre-Broadway engagement recorded.
 | Francine | Laurel Cronin |
 | Little Tom | Richard Zavaglia |
 | Oreste | William Daprato |
-| Oreste | Daniel Keyes |
 | Oreste | Daniel Keyes |
 | Performer | Louise Lipman |
 | Performer | Robert Iammarino |
@@ -515,7 +510,6 @@ No music credits recorded.
 | Original Producer | Playwrights Horizons |
 | Producer | Hinks Shimberg, John Wulp, Richard Horner, Roger Berlind |
 | producer | John Wulp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

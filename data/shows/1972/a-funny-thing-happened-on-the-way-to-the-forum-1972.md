@@ -391,12 +391,6 @@ people:
       name: "Larry Blyden"
       person_id: "64651"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Eugene Wolsk"
       person_id: "32479"
@@ -585,6 +579,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -740,11 +741,9 @@ No guest appearances recorded.
 | Production Assistant | Richard Pardy |
 | Production Associate | Jose Véga |
 | Stage Manager | Scott Jackson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Harriett Trachtenberg |
 | assistant stage manager | Patrick Spohn |
 | general manager | Eugene Wolsk |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Henry Luhrman |
 | production assistant | Richard Pardy |
 | production associate | Jose Véga |

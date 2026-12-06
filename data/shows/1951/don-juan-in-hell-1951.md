@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Statue"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,6 +206,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -247,7 +246,6 @@ No pre-Broadway engagement recorded.
 | Devil | Charles Laughton |
 | Don Juan | Charles Boyer |
 | Donna Ana | Agnes Moorehead |
-| The Statue | Cedric Hardwicke |
 | The Statue | Cedric Hardwicke |
 
 Roles are alphabetical; the source does not preserve billing order.

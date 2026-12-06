@@ -35,10 +35,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "composer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "Composer"
       name: "Godard"
       person_id: "pbp-godard"
@@ -79,9 +75,6 @@ people:
       name: "Sergei Soudeikine"
       person_id: "99304"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American Ballet Company"
       person_id: "pbp-theamericanballetcompany"
@@ -145,6 +138,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Reminiscence
@@ -190,7 +189,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Godard |
-| composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 
@@ -214,7 +212,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The American Ballet Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

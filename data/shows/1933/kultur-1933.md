@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Professor Koerner"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,6 +210,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Kultur
@@ -260,7 +256,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Koerner | Madeline Grey |
 | Olga | Charlotte Reynolds |
 | Professor Brunner | Bennett Southard |
-| Professor Koerner | Charles Coburn |
 | Professor Koerner | Charles Coburn |
 | Schmid | Hans Hansen |
 | Von Zuder | Lester Alden |

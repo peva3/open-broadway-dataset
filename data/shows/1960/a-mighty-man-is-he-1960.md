@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jennifer Grant"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Edwards"
       performer: "Claude Allister"
       person_id: "18750"
@@ -277,6 +270,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Mighty Man Is He
@@ -311,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Elizabeth Talbot | Kimetha Laurie |
 | Frederick McMahon | Gene Blakely |
 | Jason Smith | Doug Lambert |
-| Jennifer Grant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Jennifer Grant | Diana van der Vlis |
 | Phyllis Clyde | Polly Rowles |
 | Rachel Krupp | Nancy Cushman |

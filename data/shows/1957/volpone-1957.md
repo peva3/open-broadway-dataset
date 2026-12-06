@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Judge"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief of Police"
       performer: "Dominique Rozan"
       person_id: "23893"
@@ -167,9 +160,6 @@ people:
       name: "André Barsacq"
       person_id: "4836"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -291,7 +281,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Volpone
@@ -332,7 +325,6 @@ No pre-Broadway engagement recorded.
 | Judge | Simone Valère |
 | Leone | Jean Juillard |
 | Mosca | Jean Desailly |
-| The Judge | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Judge | Beauchamp |
 | Volpone | Pierre Bertin |
 | Voltore | Gabriel Cattand |
@@ -382,7 +374,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

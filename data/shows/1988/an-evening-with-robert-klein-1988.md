@@ -62,9 +62,6 @@ people:
       name: "Paul Libin"
       person_id: "87782"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
@@ -152,6 +149,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # An Evening With Robert Klein
@@ -218,7 +221,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

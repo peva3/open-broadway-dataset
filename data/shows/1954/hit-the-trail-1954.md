@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Murph"
-      performer: "Robert Wright"
-      person_id: "95018"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John Michael King"
       person_id: "58158"
@@ -564,6 +557,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hit the Trail
@@ -612,7 +611,6 @@ No pre-Broadway engagement recorded.
 | Lucy Vernay | Eileen Shawley |
 | Lucy Vernay | Irra Petina |
 | Miller | Charles G Martin |
-| Murph | Robert Wright |
 | Murph | Robert Wright |
 | Murph | "ii" Robert Wright |
 | Singer | Dolores Micheline |

@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Anthony Newfield"
-      person_id: "6221"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Servant/Guard"
       performer: "Robert Thompson"
       person_id: "94894"
@@ -512,9 +505,6 @@ people:
       name: "Robert Etter"
       person_id: "94068"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -522,9 +512,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -815,13 +802,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -886,7 +877,6 @@ No pre-Broadway engagement recorded.
 | Tartuffe | Henry Goodman |
 | Unnamed role | Jeffrey Carlson |
 | Unnamed role | John Bedford Lloyd |
-| Unnamed role | Anthony Newfield |
 | Unnamed role | Anthony Newfield |
 | Unnamed role | Joe Delafield |
 | Valère | Jeffrey Carlson |
@@ -982,7 +972,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -998,7 +987,6 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Kevin Bertolacci |
 | Technical Supervisor | Steve Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | dialect coach | Elizabeth Smith |
 | fight captain | Erik Steele |
@@ -1020,7 +1008,6 @@ No orchestra credits recorded.
 | Original Music | Mark Bennett |
 | Photographer | Joan Marcus |
 | Translator | Richard Wilbur |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

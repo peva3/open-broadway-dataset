@@ -11,12 +11,18 @@ from __future__ import annotations
 import csv
 import re
 import unicodedata
+from collections.abc import Iterable
 from dataclasses import dataclass
 from datetime import date
 from pathlib import Path
 from urllib.parse import unquote
 
 REQUIRED_FILES = ("shows.csv", "person.csv", "role.csv", "theatres.csv", "shows_roles_link.csv")
+
+# The seed's person row 80 is a malformed organisation record ("Ltd. 101
+# Productions ...") whose URL is empty. It leaks into thousands of credits as a
+# performer, producer and theatre owner, so it is dropped at load time.
+CORRUPT_PERSON_IDS = frozenset({"80"})
 
 _APOSTROPHE_START = re.compile(r"(^|[\s'-])([a-z])")
 
@@ -142,6 +148,8 @@ class Dataset:
                 )
             )
 
+        people.pop("80", None)
+
         shows: dict[str, Show] = {}
         for row in _rows(directory / "shows.csv"):
             shows[row["id"]] = Show(
@@ -161,10 +169,25 @@ class Dataset:
                 never_opened=row["show_never_opened"] == "1",
                 pre_broadway=row["pre_broadway"] == "1",
                 other_titles=row["other_titles"].strip(),
-                credits=tuple(credits.get(row["id"], ())),
+                credits=dedupe_credits(credits.get(row["id"], ())),
             )
 
         return cls(shows=shows, people=people, theatres=theatres)
+
+
+def dedupe_credits(credits: Iterable[Credit]) -> tuple[Credit, ...]:
+    """Drop corrupt seed rows and exact duplicates, preserving source order."""
+    seen: set[tuple[str, str, str]] = set()
+    kept: list[Credit] = []
+    for credit in credits:
+        if credit.person_id in CORRUPT_PERSON_IDS:
+            continue
+        key = (credit.person_id, credit.role, credit.character)
+        if key in seen:
+            continue
+        seen.add(key)
+        kept.append(credit)
+    return tuple(kept)
 
 
 def display_name(row: dict[str, str]) -> str:

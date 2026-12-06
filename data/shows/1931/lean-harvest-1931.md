@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard"
-      performer: "Edwin Mills"
-      person_id: "76450"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,6 +280,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lean Harvest
@@ -339,7 +338,6 @@ No pre-Broadway engagement recorded.
 | Nigel | Leslie Banks |
 | Philip Downes | Nigel Bruce |
 | Porteous | Joaquin Souther |
-| Richard | Edwin Mills |
 | Richard | Edwin Mills |
 | Steven | Leonard Mudie |
 | Tommy | Warren Mills |

@@ -73,9 +73,6 @@ people:
       name: "Gian Carlo Menotti"
       person_id: "40410"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Edith Luytens"
       person_id: "27130"
@@ -157,6 +154,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -236,7 +239,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Drama Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Edith Luytens |
 
 ## Stage Crew

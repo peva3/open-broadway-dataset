@@ -205,9 +205,6 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Jolson Theatre Musical Comedy Company"
       person_id: "pbp-jolsontheatremusicalcomedycompany"
@@ -269,6 +266,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Count of Luxembourg
@@ -355,7 +358,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Jolson Theatre Musical Comedy Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

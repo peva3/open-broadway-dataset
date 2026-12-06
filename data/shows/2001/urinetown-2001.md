@@ -555,9 +555,6 @@ people:
       name: "Dodger Theatricals"
       person_id: "23694"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1989,13 +1986,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2204,7 +2205,6 @@ No guest appearances recorded.
 | casting | Laura Stanczyk |
 | company manager | Marc Borsak |
 | fight captain | Peter Reardon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Dodger Marketing |
 | music preparation | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |

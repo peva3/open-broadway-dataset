@@ -191,9 +191,6 @@ people:
       name: "Fritz Leiber"
       person_id: "37203"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Chicago Civic Shakespeare Society"
       person_id: "pbp-chicagocivicshakespearesociety"
@@ -258,6 +255,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Hamlet
@@ -347,7 +348,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Chicago Civic Shakespeare Society |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -221,6 +221,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marriage Is for Single People

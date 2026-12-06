@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Al Moore"
       person_id: "1642"
       billing: null
@@ -263,6 +256,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rhapsody in Black
@@ -304,7 +303,6 @@ No pre-Broadway engagement recorded.
 | Performer | Ethel Waters |
 | Performer | Joseph Steel |
 | Performer | Avis Andrews |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Pike Davis' Orchestra |
 | Performer | Berry Brothers |
 | Performer | Samuel Gray |

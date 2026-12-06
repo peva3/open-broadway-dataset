@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Three Baggage Men"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alfred Parrot"
       person_id: "3026"
@@ -830,9 +823,6 @@ people:
       name: "Barbier"
       person_id: "pbp-barbier"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
@@ -901,6 +891,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Broadway Nights
@@ -1029,7 +1025,6 @@ No pre-Broadway engagement recorded.
 | The Gambler | Archie Foulk |
 | The Girl Friend | Lillian Lane |
 | The Sultan's Dancers | Dolores, Eddy and Douglas |
-| Three Baggage Men | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Three Baggage Men | King, King & King |
 | Three Baggage Men | King, King and King |
 | Two Porters | Martin Brothers |
@@ -1084,7 +1079,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

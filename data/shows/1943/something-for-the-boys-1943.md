@@ -535,13 +535,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "David Mann"
-      person_id: "22032"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer; Performer"
       performer: "Remi Martell"
       person_id: "92103"
@@ -954,6 +947,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Something for the Boys
@@ -998,7 +997,6 @@ No pre-Broadway engagement recorded.
 | Dancer | William Weber |
 | Dancer | Bob Davis |
 | Dancer | Albert Gaeta |
-| Dancer | David Mann |
 | Dancer | David Mann |
 | Dancer | Dody Goodman |
 | Dancer | Dolores Goodman |
@@ -1194,7 +1192,6 @@ No orchestra credits recorded.
 | Direction of Book | Herbert Fields |
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

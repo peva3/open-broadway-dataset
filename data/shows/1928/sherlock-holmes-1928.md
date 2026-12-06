@@ -213,9 +213,6 @@ people:
       name: "Clifford Brook"
       person_id: "19058"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Chamberlain Brown Cosmopolitan Artists"
       person_id: "pbp-chamberlainbrowncosmopolitanartists"
@@ -281,6 +278,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sherlock Holmes
@@ -371,7 +374,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Chamberlain Brown Cosmopolitan Artists |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

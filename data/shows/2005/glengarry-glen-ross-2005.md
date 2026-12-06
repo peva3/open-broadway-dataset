@@ -232,9 +232,6 @@ people:
       name: "Aaron Spivey"
       person_id: "504"
   producers:
-    - role: "producer (by special arrangement with )"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Barry Weisbord"
       person_id: "8607"
@@ -844,13 +841,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -961,7 +962,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Barry Weisbord, Bob Boyett, Boyett Ostar Productions, CJM Productions, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie McClelland, Stephanie P McClelland, ZenDog Productions |
 | producer | Barry Weisbord |
-| producer (by special arrangement with ) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangment) | Roundabout Theatre Company |
 
 ## Stage Crew
@@ -1003,7 +1003,6 @@ No orchestra credits recorded.
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Herbert Goldsmith |
 | Set Design | Santo Loquasto |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

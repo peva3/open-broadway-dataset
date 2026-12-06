@@ -151,9 +151,6 @@ people:
       name: "Santo Loquasto"
       person_id: "98591"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Joseph Nederlander"
       person_id: "59880"
@@ -302,7 +299,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | producer | Joseph Nederlander |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -178,9 +178,6 @@ people:
       name: "George Jenkins"
       person_id: "38939"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -300,6 +297,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -393,7 +396,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -423,7 +425,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the Novel by | William March |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

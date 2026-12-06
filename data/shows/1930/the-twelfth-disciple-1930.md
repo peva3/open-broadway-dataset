@@ -189,10 +189,6 @@ people:
   standbys: []
   creative:
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Mary Parmly Koues Sachs"
       person_id: "pbp-maryparmlykouessachs"
@@ -237,9 +233,6 @@ people:
       name: "Mrs. George C. Smith"
       person_id: "pbp-mrsgeorgecsmith"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
@@ -309,6 +302,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Twelfth Disciple
@@ -402,7 +401,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Walter Hartwig |
 | producer | Walter Hartwig |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

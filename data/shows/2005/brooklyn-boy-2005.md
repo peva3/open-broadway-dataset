@@ -300,9 +300,6 @@ people:
       name: "Cricket S Myers"
       person_id: "20033"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
@@ -553,12 +550,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Brooklyn Boy
@@ -680,7 +680,7 @@ No music credits recorded.
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, South Coast Repertory |
+| producer (in association with) | South Coast Repertory |
 
 ## Stage Crew
 
@@ -726,7 +726,6 @@ No orchestra credits recorded.
 | Original Music | Michael Roth |
 | Photographer | Joan Marcus |
 | Set Design | Ralph Funicello |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

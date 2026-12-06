@@ -333,7 +333,7 @@ awards:
     note: "by Morton Wishengrad. Produced by the Playwrights Company and Gilbert Miller"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-01"
+  - id: "tony-1958-scenic-designer-01-bway-322951"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -381,6 +381,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

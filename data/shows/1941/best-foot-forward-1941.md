@@ -597,13 +597,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Boy"
-      performer: "Eugene Martin"
-      person_id: "80682"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Boy; Ensemble"
       performer: "Billy Parsons"
       person_id: "11597"
@@ -818,6 +811,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Best Foot Forward
@@ -929,7 +925,6 @@ No pre-Broadway engagement recorded.
 | Singing Boy | Eugene Martin |
 | Singing Boy | Harvey Gould |
 | Singing Boy | John Balian |
-| Singing Boy | Eugene Martin |
 | Singing Girl | Betty McCloskey |
 | Singing Girl | Carol Horton |
 | Singing Girl | Eileen Barton |

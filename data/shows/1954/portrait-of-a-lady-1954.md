@@ -135,10 +135,6 @@ people:
       name: "José Quintero"
       person_id: "60421"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
       person_id: "15567"
@@ -306,6 +302,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Portrait of a Lady
@@ -383,7 +385,6 @@ No music credits recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Cecil Beaton |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -209,12 +209,6 @@ people:
       name: "Richard Fitzgerald"
       person_id: "92720"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -228,12 +222,6 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Anita Ross"
       person_id: "5152"
@@ -532,12 +520,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Sunshine Boys
@@ -639,8 +631,6 @@ No music credits recorded.
 | Original Producer | The Coconut Grove Playhouse |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -656,11 +646,9 @@ No music credits recorded.
 | Production Stage Manager | Anita Ross |
 | Production Supervisor | Mitchell Erickson |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
 | casting | Deborah Brown |
 | company manager | Rick Shulman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | SpringerChicoine Public Relations |
 | production stage manager | Anita Ross |
 | technical supervisor | Arthur Siccardi |
@@ -671,9 +659,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

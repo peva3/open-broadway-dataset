@@ -691,12 +691,6 @@ people:
       name: "Susan A White"
       person_id: "102020"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Hal Luftig"
       person_id: "42913"
@@ -728,9 +722,6 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -1777,13 +1768,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1972,10 +1966,8 @@ No guest appearances recorded.
 | Original Producer | Center Theatre Group |
 | Producer | Margo Lion, Pamela Koslow |
 | associate producer | Peggy Hill Rosenkranz |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Margo Lion |
 | producer (in association with) | Hal Luftig |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2003,7 +1995,6 @@ No guest appearances recorded.
 | casting | Stanley Soble |
 | company manager | Susan Gustafson |
 | dance captain | Ken Roberson |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
 | press associate | Carol R Fineman |
 | press representative | Richard Kornberg +Associates |
@@ -2034,7 +2025,6 @@ No guest appearances recorded.
 | Music Adapation | Luther Henderson |
 | Produced in Association with | 126 Second Avenue Corporation, Hal Luftig, Herb Alpert, Jujamcyn Theaters, PolyGram Diversified Entertainment, Rodger Hess, TV Asahi |
 | Puppet Design | Barbara Pollitt |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

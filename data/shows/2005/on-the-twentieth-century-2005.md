@@ -582,10 +582,6 @@ people:
       name: "Rachelle Rak"
       person_id: "90894"
     - department: "design"
-      role: "make-up designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jeff Croiter"
       person_id: "54159"
@@ -691,9 +687,6 @@ people:
       name: "The Actors'+Fund of+America"
       person_id: "103664"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Alissa Zulvergold"
       person_id: "3618"
@@ -1049,6 +1042,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On the Twentieth Century
@@ -1211,7 +1211,6 @@ No guest appearances recorded.
 | costume designer | Rob Bevenger |
 | hair and wig designer | Jon Jordan |
 | lighting designer | Jeff Croiter |
-| make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Weimer |
 | sound designer | Scott Stauffer |
 
@@ -1243,7 +1242,6 @@ No guest appearances recorded.
 | Production Stage Manager | Bernita Robinson |
 | Props Design | David Masenheimer, Jerry Marshall |
 | Stage Manager | Alex Lyu Volckhausen, Alexis Gitman, Alissa Zulvergold, Amber Wedin, Bradley Crews, David Sugarman, Dawn O'Conner, James Valletti, Janet Friedman, Justin Scribner, Kerry B. Riffle, Marci Glotzer, Marti McIntosh, Michael Pule, Michael Wilhoite, Rachel Wolff, Rina L Saltzman, Samuel-Moses Jones, Sarah Tschirpke, Sherry Cohen, Stephen Gruse, Townsend Teague |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jason Truitt |
 | casting consultant | Mark Simon |
 | music preparation | DJ Thacker |

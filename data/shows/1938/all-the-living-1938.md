@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Alec Jenkins"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -393,6 +386,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # All the Living
@@ -421,7 +420,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alec Jenkins | Alfred Ryder |
 | Alec Jenkins | Alfred Ryder |
 | Ann Stalling, R.N. | Elizabeth Young |
 | David Grosh, M.D. | Joaquin Souther |

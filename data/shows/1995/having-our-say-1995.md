@@ -203,9 +203,6 @@ people:
       name: "David J. Lander"
       person_id: "ibdbp-davidjlander"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Inc. Dreyfuss/james Productions"
       person_id: "25840"
@@ -222,9 +219,6 @@ people:
       name: "McCarter Theatre"
       person_id: "pbp-mccartertheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -620,13 +614,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -735,7 +733,6 @@ No guest appearances recorded.
 | Producer | Camille O. Cosby, Judith Rutherford James |
 | producer | Judith Rutherford James |
 | producer (in association with) | Inc. Dreyfuss/james Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -752,7 +749,6 @@ No guest appearances recorded.
 | Technical Supervisor | Gene O'Donovan |
 | advertising | Inc. Serino Coyne |
 | company manager | Lisa M Poyer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Martin Gold |
 | stage manager | Ed DeShae |
@@ -769,7 +765,6 @@ No orchestra credits recorded.
 | Adapted from the book by | A. Elizabeth Delany, Amy Hill Hearth, Sarah L. Delany |
 | In Association with | Dreyfuss/James Productions, Inc. |
 | Slides Produced by | Eriksson Design, Inc |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -544,10 +544,6 @@ people:
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Dale Stetson"
       person_id: "20545"
@@ -632,6 +628,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Here Goes the Bride
@@ -769,7 +771,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Dale Stetson |
 | Scenic Designer | Dale Stetson |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Dale Stetson |
 
 ## Producing and Management

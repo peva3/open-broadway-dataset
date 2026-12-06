@@ -202,12 +202,6 @@ people:
       name: "Charles H Duggan"
       person_id: "16399"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -334,6 +328,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -453,8 +454,6 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Kim Sellon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Franklin Keysar |
 | stage manager | Judith Binus |
 
@@ -468,7 +467,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Collins' Evening Gown | Nolan Miller |
 | Produced by arrangement with / Originally produced in September, 1990 at the Aldwich Theatre by | Michael Codron |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

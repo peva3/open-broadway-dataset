@@ -384,9 +384,6 @@ people:
       name: "Frederick De Mann"
       person_id: "36902"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -1092,13 +1089,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1258,7 +1259,6 @@ No music credits recorded.
 | company manager | Shawn M Fertitta |
 | general manager | James Triner |
 | general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Amy Jacobs |
 | production manager | Gene O'Donovan |
 | production photographer | Joan Marcus |
@@ -1276,7 +1276,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Production Management | Aurora Productions, Gene O'Donovan |
 | production management | Aurora Productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

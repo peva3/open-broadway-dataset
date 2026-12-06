@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Alba Solís"
       person_id: "1986"
@@ -610,6 +603,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -662,7 +662,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Antonio Cervila Jr. |
 | Dancer | Lorena Yácono |
 | Dancer | Luis Pereyra |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Nelson |
 | Dancer | Norma Pereyra |
 | Dancer | Roberto Herrera |
@@ -771,7 +770,6 @@ No guest appearances recorded.
 | Lighting Consultant | Marcelo Cuervo |
 | Scenery Conception | Claudio Segovia, Hector Orezzoli |
 | Tour Manager | Carlos Rivadulla |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -197,9 +197,6 @@ people:
       name: "M Schmidt"
       person_id: "70809"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
@@ -311,6 +308,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # David's Crown
@@ -402,7 +405,6 @@ No guest appearances recorded.
 | Original Producer | Habimah |
 | Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
 | producer | Incorporated |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

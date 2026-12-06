@@ -234,9 +234,6 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -493,10 +490,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -618,7 +618,6 @@ No music credits recorded.
 | assistant to miss greenwood | David Charles |
 | assistant to mr. jampolis | Carole Lee Carroll |
 | company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Warren Knowlton |
 | press representative | Marilynn LeVine |
 | production stage manager | Ben Janney |
@@ -633,7 +632,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Management Assistant | Veronica Claypool |
 | management assistant | Veronica Claypool |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

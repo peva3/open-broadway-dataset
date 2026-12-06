@@ -681,10 +681,6 @@ people:
       name: "Norman Jewison"
       person_id: "pbp-normanjewison"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
@@ -878,6 +874,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Here's Love
@@ -1059,7 +1062,6 @@ No guest appearances recorded.
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
 | lighting designer | Tharon Musser |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hassan"
-      performer: "Fred Williams"
-      person_id: "36713"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -287,6 +280,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -326,7 +322,6 @@ No pre-Broadway engagement recorded.
 | Freund | Paul Mann |
 | Ghoulos | Joseph Anthony |
 | Glubb | Zero Mostel |
-| Hassan | Fred Williams |
 | Hassan | Fred Williams |
 | Lili Engel | Gusti Huber |
 | Lipton | Fred Stewart |

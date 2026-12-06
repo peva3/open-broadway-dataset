@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Carr"
-      performer: "John Wood"
-      person_id: "82765"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "James Joyce"
       performer: "John Bott"
@@ -415,10 +408,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -459,7 +456,6 @@ No pre-Broadway engagement recorded.
 | Gwendolen Carr | Kate McGregor Stewart |
 | Gwendolen Carr | Meg Wynn Owen |
 | Henry Carr | David Dukes |
-| Henry Carr | John Wood |
 | Henry Carr | John Wood |
 | James Joyce | Edward Earle |
 | James Joyce | James Booth |

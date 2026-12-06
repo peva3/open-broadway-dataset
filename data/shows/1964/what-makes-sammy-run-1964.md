@@ -602,9 +602,6 @@ people:
       name: "Cates Brothers"
       person_id: "15297"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. senn and miss pond"
       name: "David Reppa"
       person_id: "22196"
@@ -798,6 +795,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -986,7 +989,6 @@ No guest appearances recorded.
 | Production Manager | George Thorn |
 | Production Supervisor | Robert Weiner |
 | Stage Manager | Robert Maxwell |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Via |
 | assistant to mr. senn and miss pond | David Reppa |
 | company manager | Leonard Mulhern |

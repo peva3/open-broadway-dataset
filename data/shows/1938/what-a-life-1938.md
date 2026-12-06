@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Aldrich"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -341,6 +334,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # What a Life
@@ -379,7 +378,6 @@ No pre-Broadway engagement recorded.
 | Bill | Eddie Bracken |
 | George Bigelow | James Corner |
 | Gertie | Elena Salvatore |
-| Henry Aldrich | Ezra Stone |
 | Henry Aldrich | Ezra Stone |
 | Mary | Butterfly McQueen |
 | Miss Eggleston | Maidel Turner |

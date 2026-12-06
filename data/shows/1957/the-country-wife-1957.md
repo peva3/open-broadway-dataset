@@ -182,14 +182,6 @@ people:
       name: "George Devine"
       person_id: "38603"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
@@ -206,9 +198,6 @@ people:
       name: "Motley"
       person_id: "pbp-motley"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Don LaSusa"
       person_id: "24016"
@@ -330,7 +319,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1958-costume-designer-02"
+  - id: "tony-1958-costume-designer-02-bway-323499"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -397,10 +386,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -493,8 +485,6 @@ No guest appearances recorded.
 | Costume Designer | Motley |
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -504,7 +494,6 @@ No guest appearances recorded.
 | Producer | Daniel Blum, Malcolm Wells, The Playwrights' Company |
 | associate producer | Don LaSusa |
 | producer | Malcolm Wells |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

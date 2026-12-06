@@ -1060,6 +1060,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1302,7 +1308,6 @@ No guest appearances recorded.
 | Produced in Association with | Bob Boyett |
 | Set Design | Bob Crowley, Scott Pask |
 | Voice, Speech Consultant | Elizabeth Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Fresh Produce Productions |
 | voice and speech consultant | Elizabeth Smith |
 

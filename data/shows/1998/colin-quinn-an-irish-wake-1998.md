@@ -112,9 +112,6 @@ people:
       name: "Jeremy Steinberg"
       person_id: "pbp-jeremysteinberg"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Anne Marie Paolucci"
       person_id: "5865"
@@ -217,6 +214,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -307,7 +308,6 @@ No music credits recorded.
 | Press Representative | John Wimbs |
 | advertising | Grey Entertainment & Media |
 | company manager | Bob Reilly |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Fourfront |
 | marketing | Inc. Fourfront |
 | production supervisor | Anne Marie Paolucci |

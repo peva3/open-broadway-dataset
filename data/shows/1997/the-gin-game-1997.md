@@ -167,9 +167,6 @@ people:
       name: "Richard Fitzgerald"
       person_id: "92720"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -180,12 +177,6 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Anita Ross"
       person_id: "5152"
@@ -518,13 +509,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -621,7 +616,6 @@ No music credits recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -637,9 +631,7 @@ No music credits recorded.
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Anita Ross |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | SpringerChicoine Public Relations |
 | production stage manager | Mitchell Erickson |
 | stage manager | Anita Ross |
@@ -651,9 +643,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

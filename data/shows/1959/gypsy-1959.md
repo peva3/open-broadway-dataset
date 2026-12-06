@@ -1146,6 +1146,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1409,7 +1416,6 @@ No orchestra credits recorded.
 | Rehearsal Pianist | John Kander |
 | associate to mr. mielziner | John Harvey |
 | rehearsal pianist | John Kander |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

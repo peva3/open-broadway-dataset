@@ -148,9 +148,6 @@ people:
       name: "Anna Hill Johnstone"
       person_id: "5570"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -221,6 +218,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # All Summer Long
@@ -311,7 +314,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

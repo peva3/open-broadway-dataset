@@ -374,9 +374,6 @@ people:
       name: "George Platt"
       person_id: "39251"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bill Weston"
       person_id: "11318"
@@ -481,6 +478,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Come on Strong
@@ -616,7 +619,6 @@ No music credits recorded.
 | Press Associate | Leo Stern, Walter Alford |
 | Production Supervisor | David M Pardoll |
 | Stage Manager | Bill Weston |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Warren Lyons |
 | general press representative | James D Proctor |
 | press assistant | Louise Weiner |

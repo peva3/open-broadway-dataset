@@ -524,9 +524,6 @@ people:
       name: "Jon Collins"
       person_id: "59017"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Jeffrey Richards"
       person_id: "54338"
@@ -880,13 +877,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1050,7 +1051,6 @@ No guest appearances recorded.
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
 | producer | Jeffrey Richards |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1107,7 +1107,6 @@ No guest appearances recorded.
 | Subsequently Presented in April 2010 at | The Public Theater |
 | World Premiere Presented in January 2008 by | Center Theatre Group, The Public Theater |
 | development (developed in association with) | Les Freres Corbusier |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

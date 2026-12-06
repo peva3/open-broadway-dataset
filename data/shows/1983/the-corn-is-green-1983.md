@@ -384,9 +384,6 @@ people:
       name: "André Douglas"
       person_id: "pbp-andredouglas"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "M Bufman"
       person_id: "70583"
@@ -397,12 +394,6 @@ people:
       name: "M Bufman"
       person_id: "70583"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alexander Morr"
       person_id: "2675"
@@ -552,6 +543,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -685,7 +682,6 @@ No guest appearances recorded.
 | Executive Producer | M Bufman |
 | Producer | Elizabeth Theatre Group |
 | executive producer | M Bufman |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -704,11 +700,9 @@ No guest appearances recorded.
 | Technical Supervisor | Jeremiah J Harris |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Connie Roderick |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | G Warren McClane |
 | general manager | Alexander Morr |
 | national press representative | Charles Cinnamon |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
 | production stage manager | Charles Blackwell |
 | stage manager | Henry Velez |

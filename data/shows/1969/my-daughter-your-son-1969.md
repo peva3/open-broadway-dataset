@@ -190,9 +190,6 @@ people:
       name: "Chandler Warren"
       person_id: "15800"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
@@ -289,6 +286,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # My Daughter, Your Son
@@ -390,7 +393,6 @@ No music credits recorded.
 | Production Assistant | Jonathan Galente |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | William C Poore |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate press representative | Marcia Katz |
 | general manager | Elias Goldin |
 | general press representative | Nat Dorfman |

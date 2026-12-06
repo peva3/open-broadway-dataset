@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "June"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mary Ann Miller"
       performer: "Audrey Elliott"
       person_id: "7612"
@@ -362,10 +355,6 @@ people:
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
@@ -450,6 +439,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Orchids Preferred
@@ -502,7 +497,6 @@ No pre-Broadway engagement recorded.
 | Henry Warrenton | Jack Clifford |
 | Hortense Chatfield | Frew Donald |
 | July | Jules Walton |
-| June | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | June | Joanne |
 | Lillian Mahoney | Benay Venuta |
 | Margie | Margie Conradi |
@@ -563,7 +557,6 @@ No guest appearances recorded.
 | Costume Designer | Jenkins |
 | Scenic Design | Frederick Fox |
 | Scenic Designer | Frederick Fox |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management

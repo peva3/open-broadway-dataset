@@ -126,9 +126,6 @@ people:
       name: "W S Gilbert"
       person_id: "108590"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
@@ -193,6 +190,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Mikado
@@ -271,7 +272,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | D'Oyly Carte Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

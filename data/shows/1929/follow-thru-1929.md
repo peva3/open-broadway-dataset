@@ -737,13 +737,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady"
-      performer: "Irene Warner"
-      person_id: "48580"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gentleman"
       performer: "Jerry White"
       person_id: "55047"
@@ -1004,6 +997,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Follow Thru
@@ -1116,7 +1115,6 @@ No pre-Broadway engagement recorded.
 | Lady | Ethel Lawrence |
 | Lady | Hilda Burkhart |
 | Lady | Irene Hamlin |
-| Lady | Irene Warner |
 | Lady | Irene Warner |
 | Lady | Anita Pam |
 | Lady | Jane Brown |

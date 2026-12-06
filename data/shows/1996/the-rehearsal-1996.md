@@ -275,9 +275,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -285,9 +282,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -507,12 +501,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Rehearsal
@@ -625,7 +623,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -644,7 +641,6 @@ No music credits recorded.
 | Roundabout Casting | Jim Carnahan |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Julie Baldauff |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Denys Baker |
 | general manager | Ellen Richard |
 | press representative | Boneau  Bryan Brown |
@@ -663,7 +659,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Roundabout Artistic Associate | Jim Carnahan |
 | Translator | Jeremy Sams |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

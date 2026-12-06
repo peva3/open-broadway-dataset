@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Native Porter"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ballister"
       performer: "Barton MacLane"
       person_id: "8640"
@@ -228,6 +221,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hangman's Whip
@@ -265,7 +264,6 @@ No pre-Broadway engagement recorded.
 | Kurt von Eltz | Ian Keith |
 | M'Bala | Malongo |
 | Native Porter | Tom Jetter |
-| Native Porter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Native Porter | Masamba |
 | Prin | Montagu Love |
 

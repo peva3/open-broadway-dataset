@@ -417,9 +417,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
@@ -651,12 +648,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # After The Fall
@@ -814,7 +814,6 @@ No music credits recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Andrea O Saraffian, Andrea Saraffian |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
@@ -835,7 +834,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | J Steven White |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

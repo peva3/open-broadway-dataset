@@ -329,9 +329,6 @@ people:
       name: "Amanda Junquera"
       person_id: "4180"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -543,6 +540,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -674,7 +674,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -702,7 +701,6 @@ No orchestra credits recorded.
 | Book Adaptor | Maurice Valency |
 | Mask Design | Michael Curry |
 | Technical | Mitch Christenson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -733,9 +733,6 @@ people:
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
@@ -847,6 +844,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sing Out, Sweet Land!
@@ -1014,7 +1017,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

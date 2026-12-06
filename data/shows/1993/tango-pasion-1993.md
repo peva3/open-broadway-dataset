@@ -350,12 +350,6 @@ people:
       name: "Norman Rothstein"
       person_id: "ibdbp-normanrothstein"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Alicia Cruzado"
       person_id: "3523"
@@ -565,12 +559,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Tango Pasion
@@ -698,10 +695,8 @@ No guest appearances recorded.
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | Technical Supervisor | Val Medina |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |
 | dance captain | Alicia Cruzado |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | production coordinator | Percy Gibson |
 | production stage manager | Joe Lorden |
@@ -733,7 +728,6 @@ No guest appearances recorded.
 | Originally presented | The Coconut Grove Playhouse |
 | Synthesizer | Juan Zunini |
 | Technical | Val Medina |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

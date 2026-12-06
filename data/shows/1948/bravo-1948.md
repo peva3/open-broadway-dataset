@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kurt Heger"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -338,12 +331,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Bravo!
@@ -378,7 +374,6 @@ No pre-Broadway engagement recorded.
 | Jeffrey Crandall | Frank Conroy |
 | Jimmy Flint | Arthur Havel |
 | Kurt Heger | Kevin McCarthy |
-| Kurt Heger | Kevin Mccarthy |
 | Lew Gilbert | Morton Havel |
 | Lisa Kemper | Christiane Grautoff |
 | Martin Link | Edgar Stehli |

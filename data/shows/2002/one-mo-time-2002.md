@@ -296,9 +296,6 @@ people:
       name: "The Williamstown Theatre Festival (Michael Ritchie, Producer)"
       person_id: "ibdbp-thewilliamstowntheatrefestivalmichaelritchieproducer"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -516,6 +513,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -666,7 +669,6 @@ No guest appearances recorded.
 | dance captain | Enga Davis |
 | general manager | Albert Poland |
 | marketing | The Walton Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Carol Rosegg |
 | production stage manager | Grayson Meritt |
 | stage manager | Leila Knox |
@@ -695,7 +697,6 @@ No guest appearances recorded.
 | In Association with | Bob Boyett |
 | Music Performed by | The New Orleans Blue Serenaders |
 | Photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

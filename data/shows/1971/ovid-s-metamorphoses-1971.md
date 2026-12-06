@@ -140,10 +140,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "composer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "lyricist"
       name: "Arnold Weinstein"
       person_id: "6753"
@@ -340,7 +336,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ovid's Metamorphoses
@@ -405,7 +404,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | The True Brethren (Camp, Grinage, Pickford, Ross) |
 | Lyricist | Arnold Weinstein |
-| composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lyricist | Arnold Weinstein |
 
 ## Direction and Choreography

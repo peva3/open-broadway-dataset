@@ -43,9 +43,6 @@ people:
       name: "Eliot Feld"
       person_id: "29374"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -169,7 +166,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Shubert Organization |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

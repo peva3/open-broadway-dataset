@@ -161,9 +161,6 @@ people:
       name: "Christian Berard"
       person_id: "17806"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "La Compagnie Dramatique Francaise de Tourness"
       person_id: "pbp-lacompagniedramatiquefrancaisedetourness"
@@ -225,6 +222,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # L'Ecole Des Femmes
@@ -309,7 +312,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | La Compagnie Dramatique Francaise de Tourness |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

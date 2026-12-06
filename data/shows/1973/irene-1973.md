@@ -722,9 +722,6 @@ people:
       name: "Albert W Selden"
       person_id: "2276"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production associate"
       name: "Constance Montgomery"
       person_id: "19595"
@@ -1102,10 +1099,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1353,7 +1353,6 @@ No guest appearances recorded.
 | press representative | Henry Luhrman |
 | production associate | Constance Montgomery |
 | production coordinator | Maggie Minskoff |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | James Gelb |
 | stage manager | Robert Schear |
 

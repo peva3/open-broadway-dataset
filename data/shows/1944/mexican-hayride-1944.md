@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Augustus, Jr."
-      performer: "Eric Roberts"
-      person_id: "31236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Eric Schepard"
       person_id: "31245"
@@ -1163,6 +1156,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mexican Hayride
@@ -1203,7 +1202,6 @@ No pre-Broadway engagement recorded.
 | 3rd Merchant | Ben Hernandez |
 | 4th Merchant; Picador | Jerry Sylvon |
 | 5th Merchant | Bobby Lane |
-| Augustus, Jr. | Eric Roberts |
 | Augustus, Jr. | Eric Roberts |
 | Billy | Bill Callahan |
 | Carol | Arthur Gondra |

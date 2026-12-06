@@ -171,9 +171,6 @@ people:
       name: "Brian Lynch"
       person_id: "12898"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Strada Entertainment Trust"
       person_id: "101790"
@@ -343,6 +340,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -443,7 +446,6 @@ No music credits recorded.
 | Original Producer | The Theatre of Comedy Company |
 | Producer | Don Taffner, Donald Taffner, Paul Elliott, Strada Entertainment Trust |
 | producer | Strada Entertainment Trust |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -478,7 +480,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Pre-Broadway Production Presented at | The Coconut Grove Playhouse |
 | Set Supervision | Michael Anania |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

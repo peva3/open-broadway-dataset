@@ -107,9 +107,6 @@ people:
       name: "Charles Friedman"
       person_id: "16313"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Lenox Hill Players"
       person_id: "pbp-thelenoxhillplayers"
@@ -171,6 +168,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Rutherford & Son
@@ -242,7 +242,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Lenox Hill Players |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

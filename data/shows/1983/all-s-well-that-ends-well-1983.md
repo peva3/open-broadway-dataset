@@ -439,12 +439,6 @@ people:
       name: "Beverly Emmons"
       person_id: "10931"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
@@ -491,12 +485,6 @@ people:
       name: "Mutual Benefit Productions"
       person_id: "ibdbp-mutualbenefitproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Jane Tamlyn"
       person_id: "52773"
@@ -810,13 +798,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -957,8 +949,6 @@ No guest appearances recorded.
 | Original Producer | The Royal Shakespeare Company |
 | Producer | ABC Video Enterprises, Inc., Elizabeth I McCann, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), MGM / UA Home Entertainment Group, Inc., MGM/United Artists Home Entertainment Group, Inc., Mutual Benefit Productions, Nelle Nugent, Rhoda R. Herrick, Roger Berlind, Roger S. Berlind, The Mutual Benefit Companies, The Shubert Organization |
 | producer | Nelle Nugent |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -975,10 +965,8 @@ No guest appearances recorded.
 | Production Coordinator | Mary T Nealon |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Jane Tamlyn |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Simon Dodson |
 | company manager | Jane Tamlyn |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Joshua Ellis |
 | music contractor | Mel Rodnon |
 | production coordinator | Mary T Nealon |
@@ -1001,7 +989,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Sound Supervision | T Richard Fitzgerald |
 | music | Richard Weinstock |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

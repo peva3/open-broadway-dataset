@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Seth"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Maestro\" Ciccolini"
       performer: "Aristides de Leoni"
       person_id: "6550"
@@ -348,6 +341,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Hook-up
@@ -403,7 +402,6 @@ No pre-Broadway engagement recorded.
 | Radio Engineer | Charles Engel |
 | Roper | Peter Powers |
 | Ruby | Georgette Harvey |
-| Seth | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Seth | C. Jay Straight, Jr. |
 | Tappin | Percy Helton |
 | Virginia Bryce | Helen Lynd |

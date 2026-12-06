@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Uncle Ithaca"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Aunt Felicity; Cardigan; Leona; Rainbow Jones"
       performer: "Fay Reed"
@@ -315,6 +308,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rainbow Jones
@@ -352,7 +351,6 @@ No pre-Broadway engagement recorded.
 | Joey Miller | Peter Kastner |
 | Leona | Peggy Hagen Lamprey |
 | Rainbow Jones | Ruby Persson |
-| Uncle Ithaca | Daniel Keyes |
 | Uncle Ithaca | Daniel Keyes |
 
 Roles are alphabetical; the source does not preserve billing order.

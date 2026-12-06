@@ -256,6 +256,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Seagull
@@ -368,7 +375,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translation | Stark Young |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

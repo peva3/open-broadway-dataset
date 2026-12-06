@@ -464,7 +464,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Death of a Salesman
@@ -599,7 +602,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Inge Morath |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

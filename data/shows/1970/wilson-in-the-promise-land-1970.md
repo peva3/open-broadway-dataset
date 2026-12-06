@@ -278,9 +278,6 @@ people:
       name: "Roger Morgan"
       person_id: "95434"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Executive Producer"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -368,6 +365,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Wilson in the Promise Land
@@ -472,7 +475,6 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
 | Producer | ANTA, The American National Theatre and Academy, Trinity Square Repertory Company, Trinity Square Repertory Company (Adrian Hall, Director) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

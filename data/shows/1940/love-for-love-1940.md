@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Foresight"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Address During Intermission; Angelica; Epilogue"
       performer: "Cornelia Otis Skinner"
       person_id: "19808"
@@ -347,6 +340,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love for Love
@@ -384,7 +383,6 @@ No pre-Broadway engagement recorded.
 | Ben | Bobby Clark |
 | Buckram | A G Andrews |
 | Buckram | Albert G Andrews |
-| Foresight | Dudley Digges |
 | Foresight | Dudley Digges |
 | Jeremy | Romney Brent |
 | Miss Prue | Dorothy Gish |

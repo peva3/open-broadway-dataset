@@ -265,9 +265,6 @@ people:
       name: "Bobby H Grayson"
       person_id: "12285"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -278,9 +275,6 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Brig Berney"
       person_id: "12997"
@@ -416,6 +410,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -532,7 +532,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -546,7 +545,6 @@ No guest appearances recorded.
 | Production Stage Manager | Suzanne Prueter |
 | casting | Elizabeth R Woodman |
 | company manager | Brig Berney |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production manager | Rhys Williams |
 | production stage manager | Suzanne Prueter |
@@ -561,7 +559,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Artistic Advisor | Michael Langham |
 | Founder and Artistic Advisor | Tony Randall |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

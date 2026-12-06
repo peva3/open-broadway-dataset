@@ -1076,10 +1076,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1336,7 +1339,6 @@ No orchestra credits recorded.
 | Music | Jule Styne |
 | Theatre sound and acoustical facilities engineered | Richard H. Ranger |
 | costumes | Irene Sharaff |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

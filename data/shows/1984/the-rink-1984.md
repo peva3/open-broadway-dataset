@@ -430,9 +430,6 @@ people:
       name: "Robin Ullman"
       person_id: "95185"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -936,13 +933,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1117,7 +1118,6 @@ No guest appearances recorded.
 | Press Representative | William Schelble |
 | Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tom Capps |
 | assistant to mr. larkin | William Barclay |
 | assistant to mr. munderloh | Kurt Fischer |

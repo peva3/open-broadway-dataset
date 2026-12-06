@@ -330,9 +330,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Christopher"
       person_id: "4348"
@@ -543,13 +540,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -695,7 +695,6 @@ No guest appearances recorded.
 | Stage Manager | Brendan Smith |
 | Technical Supervisor | Steve Beers |
 | Vocal Coach | Kate Wilson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -715,7 +714,6 @@ No orchestra credits recorded.
 | --- | --- |
 | First Presented in July 2001 | The Williamstown Theatre Festival |
 | Original Music | Tom Kochan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

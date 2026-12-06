@@ -132,10 +132,6 @@ people:
       name: "Jules Pfeiffer"
       person_id: "60883"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Johanson"
       person_id: "pbp-johanson"
@@ -208,6 +204,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Maid in the Ozarks
@@ -280,7 +282,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Johanson |
 | Scenic Designer | Johanson |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

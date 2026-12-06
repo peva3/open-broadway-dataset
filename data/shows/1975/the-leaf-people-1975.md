@@ -361,9 +361,6 @@ people:
       name: "Roger Jay"
       person_id: "95401"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -510,6 +507,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Leaf People
@@ -630,7 +633,6 @@ No music credits recorded.
 | Associate Producer | Bernard Gersten |
 | Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -25,7 +25,7 @@ from .bestplays import title_key as bp_key
 from .dramanerds import choose as choose_dramanerds
 from .dramanerds import load as load_dramanerds
 from .grosses import BoxOffice, load_corgis, load_playbill, match, merge
-from .obd import Dataset, Show
+from .obd import Dataset, Show, dedupe_credits
 from .playbill import fetch_range
 from .playbill_synopsis import fetch_many as fetch_synopses
 from .playbill_synopsis import cached as cached_synopsis
@@ -216,10 +216,6 @@ def main(argv: list[str] | None = None) -> int:
     box.add_argument("--delay", type=float, default=0.15)
     box.add_argument("--workers", type=int, default=4)
 
-    exported = sub.add_parser("export-web", help="export the relational store as JSON")
-    exported.add_argument("--database", default="sqlite:///data/broadway.db")
-    exported.add_argument("--out", type=Path, default=Path("data/export"))
-
     stats = sub.add_parser("stats", help="report coverage of the seed dataset")
     stats.add_argument("--data", type=Path, default=Path("data/raw/obd"))
     stats.add_argument("--min-year", type=int, default=1927)
@@ -237,8 +233,6 @@ def main(argv: list[str] | None = None) -> int:
         return _playbill_awards(args)
     if args.command == "playbill-synopsis":
         return _playbill_synopsis(args)
-    if args.command == "export-web":
-        return _export_web(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
@@ -247,22 +241,6 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "vault":
         return _vault(dataset, args)
     return _stats(dataset, args.min_year)
-
-
-def _export_web(args) -> int:
-    from sqlalchemy import create_engine
-    from sqlalchemy.orm import Session
-
-    from .web.export import export
-
-    engine = create_engine(args.database)
-    with Session(engine) as session:
-        counts = export(session, args.out)
-    print(
-        f"exported {counts['productions']} productions, {counts['people']} people, "
-        f"{counts['venues']} venues to {args.out}"
-    )
-    return 0
 
 
 def _selected(dataset: Dataset, min_year: int) -> list[Show]:
@@ -281,10 +259,10 @@ def _selected(dataset: Dataset, min_year: int) -> list[Show]:
 
 
 def _folder(show: Show, box_office: BoxOffice | None) -> str:
-    if show.never_opened:
-        return "undated"
     if show.opening_year:
         return str(show.opening_year)
+    if show.never_opened:
+        return "undated"
     if box_office:
         return str(box_office.first_week.year)
     return "undated"
@@ -532,6 +510,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
             slug = f"{slug}-{show.id}"
         used.add((str(directory), slug))
         directory.mkdir(parents=True, exist_ok=True)
+        show.credits = dedupe_credits(show.credits)
         (directory / f"{slug}.md").write_text(
             render_show(
                 show,

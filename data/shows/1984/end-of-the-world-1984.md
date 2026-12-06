@@ -208,10 +208,6 @@ people:
       name: "Ruth Mitchell"
       person_id: "97326"
     - department: "design"
-      role: "projection consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Clarke Dunham"
       person_id: "18736"
@@ -286,9 +282,6 @@ people:
       name: "Michael Frazier"
       person_id: "78674"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Becky Flora"
       person_id: "8977"
@@ -462,6 +455,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -567,7 +566,6 @@ No guest appearances recorded.
 | costume designer | William Ivey Long |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
-| projection consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Clarke Dunham |
 | sound designer | Rob Gorton |
 
@@ -590,7 +588,6 @@ No guest appearances recorded.
 | Press Representative | Becky Flora |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Steven Kelley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
 | general manager | Howard Haines |

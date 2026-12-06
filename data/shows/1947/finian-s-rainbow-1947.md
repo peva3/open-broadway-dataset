@@ -506,13 +506,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "1st Sharecropper"
-      performer: "Alan Gilbert"
-      person_id: "1823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Howard"
       performer: "William Greaves"
       person_id: "110705"
@@ -600,13 +593,6 @@ people:
     - character: "John; Singer"
       performer: "Roland Skinner"
       person_id: "95519"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Henry"
-      performer: "Augustus Smith Jr."
-      person_id: "7745"
       billing: null
       start: null
       end: null
@@ -1359,13 +1345,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1404,7 +1394,6 @@ No pre-Broadway engagement recorded.
 | 1st Deputy | Michael Ellis |
 | 1st Geologist; Dancer | Lucas Aco |
 | 1st Passion Pilgrim Gospeleer | Jerry Laws |
-| 1st Sharecropper | Alan Gilbert |
 | 1st Sharecropper | Alan Gilbert |
 | 2nd Deputy | Robert Eric Carlson |
 | 2nd Deputy; 2nd Sharecropper | Robert Eric Carlson |
@@ -1458,7 +1447,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Nathaniel Dickerson |
 | Ensemble/Other Roles | Norma Jane Marlowe |
 | Finian McLonergan | Albert Sharpe |
-| Henry | Augustus Smith Jr. |
 | Henry | Augustus Smith Jr. |
 | Howard | William Greaves |
 | Jane | Jane Earle |
@@ -1655,7 +1643,6 @@ No orchestra credits recorded.
 | Lyrics | EY Harburg |
 | Music | Burton Lane |
 | Musical Contractor | Philip Palmer |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

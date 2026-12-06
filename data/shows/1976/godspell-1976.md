@@ -268,12 +268,6 @@ people:
       name: "Darrell Jonas"
       person_id: "ibdbp-darrelljonas"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Bob Skerry"
       person_id: "12152"
@@ -460,6 +454,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -595,10 +596,8 @@ No guest appearances recorded.
 | Production Coordinator | Bob Skerry, Ron Bunker |
 | Production Supervisor | Nina Faso |
 | Stage Manager | Michael J Frank |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Kitty Rea |
 | company manager | Gail Galvani Bell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Gifford / Wallace |
 | musical coordinator | Earl Shendell |
 | press | Tom Trenkle |
@@ -635,7 +634,6 @@ No guest appearances recorded.
 | New Lyrics | Stephen Schwartz |
 | Opened May 17, 1971 | Cherry Lane Theatre |
 | Photographer | Sy Friedman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

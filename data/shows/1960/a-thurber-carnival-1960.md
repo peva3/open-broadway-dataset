@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jeanette Gaines"
       performer: "Alice Ghostley"
       person_id: "3278"
@@ -378,6 +371,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Thurber Carnival
@@ -425,7 +424,6 @@ No pre-Broadway engagement recorded.
 | Miss Bagley; Red Fox | Margo Lungreen |
 | Mrs. Mitty | Peggy Cass |
 | Performer | Tom Ewell |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Preble | Paul Ford |
 | Red Fox | Margo Lungreen |
 | Unnamed role | Eddie Mayehoff |

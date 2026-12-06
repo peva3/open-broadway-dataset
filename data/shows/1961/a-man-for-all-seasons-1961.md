@@ -271,10 +271,6 @@ people:
       name: "Louis A Lotito"
       person_id: "68977"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
@@ -303,9 +299,6 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
@@ -566,10 +559,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -692,7 +689,6 @@ No music credits recorded.
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
 | lighting designer | Paul Morrison |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -700,7 +696,6 @@ No music credits recorded.
 | --- | --- |
 | Presenter | The American National Theatre and Academy |
 | Producer | Robert Whitehead, Roger L Stevens |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Whitehead |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
@@ -733,7 +728,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced by Arrangement with | H.M. Tennent, Ltd. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

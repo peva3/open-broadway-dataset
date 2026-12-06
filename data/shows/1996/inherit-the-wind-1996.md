@@ -625,9 +625,6 @@ people:
       name: "David M Schulman"
       person_id: "22019"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -638,9 +635,6 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -896,13 +890,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1067,7 +1065,6 @@ No music credits recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1085,7 +1082,6 @@ No music credits recorded.
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | casting | Deborah Brown |
 | company manager | David R Richards |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Hare |
 | production supervisor | Maureen F Gibson |
@@ -1101,7 +1097,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | General Management | Niko Companies, Ltd. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

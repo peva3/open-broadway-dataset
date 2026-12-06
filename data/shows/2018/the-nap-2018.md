@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eleanor Lavery"
-      performer: "Heather Lind"
-      person_id: "44873"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony DanLino; MC"
       performer: "Max Gordon Moore"
       person_id: "77338"
@@ -539,6 +532,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -575,7 +575,6 @@ No pre-Broadway engagement recorded.
 | Bobby Spokes | John Ellison+Conlee |
 | Danny Killeen | Thomas Jay Ryan |
 | Dylan Spokes | Ben Schnetzer |
-| Eleanor Lavery | Heather Lind |
 | Eleanor Lavery | Heather Lind |
 | MC | Max Gordon Moore |
 | Mohammad Butt | Bhavesh Patel |

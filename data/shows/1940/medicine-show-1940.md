@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jackson"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pete"
       performer: "Peter Frye"
       person_id: "pbp-peterfrye"
@@ -243,13 +236,6 @@ people:
     - character: "Joe"
       performer: "Harry J Lessin"
       person_id: "44088"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. Young"
-      performer: "Alfred Ryder"
-      person_id: "90486"
       billing: null
       start: null
       end: null
@@ -378,6 +364,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Medicine Show
@@ -421,11 +413,9 @@ No pre-Broadway engagement recorded.
 | Dr. Mackenzie | William Hansen |
 | Dr. White | Bram Nossen |
 | Dr. Young | Alfred Ryder |
-| Dr. Young | Alfred Ryder |
 | Eli | Leigh Whipper |
 | Ellie | Sara Floyd |
 | Hall | Coburn Goodwin |
-| Jackson | Philip Bourneuf |
 | Jackson | Philip Bourneuf |
 | Joe | Harry J Lessin |
 | Joe | Harry Lessin |

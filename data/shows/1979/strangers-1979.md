@@ -337,6 +337,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Strangers
@@ -470,7 +473,6 @@ No orchestra credits recorded.
 | The Role of Dorothy Based On | Dorothy Thompson |
 | The Role of Sinclair Based On | Sinclair Lewis |
 | associate to messrs. harris and bernstein | Nancy Simmons |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

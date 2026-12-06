@@ -1512,7 +1512,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-costume-designer-01"
+  - id: "tony-1957-costume-designer-01-bway-6138"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -1589,7 +1589,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-05"
+  - id: "tony-1957-scenic-designer-05-bway-6138"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -1730,10 +1730,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

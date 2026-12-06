@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andre Vauquin"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -340,6 +333,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Assassin
@@ -378,7 +374,6 @@ No pre-Broadway engagement recorded.
 | A Lieutenant | Bill Weyse |
 | A Woman | Florence Robinson |
 | Admiral Marcel Vespery | Roger De+Koven |
-| Andre Vauquin | Karl Malden |
 | Andre Vauquin | Karl Malden |
 | Charles Gannerac | Ralph Stantley |
 | Christine Theodore | Frances Chaney |

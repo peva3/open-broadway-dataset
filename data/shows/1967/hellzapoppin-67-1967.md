@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Betty Madigan"
       person_id: "10719"
       billing: null
@@ -246,7 +239,6 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Jackie Alloway |
 | Performer | Johnny Melfi |
 | Performer | Luba Lisa |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 

@@ -369,7 +369,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
-  - id: "tony-1965-director-play-00"
+  - id: "tony-1965-director-play-00-bway-11548"
     award: "tony"
     year: 1965
     category: "Director (Play)"
@@ -401,7 +401,7 @@ awards:
     note: "by Neil Simon. Produced by Saint-Subber"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
-  - id: "tony-1965-scenic-designer-00"
+  - id: "tony-1965-scenic-designer-00-bway-11548"
     award: "tony"
     year: 1965
     category: "Scenic Designer"
@@ -458,10 +458,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

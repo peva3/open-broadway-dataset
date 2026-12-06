@@ -576,13 +576,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Roy Miller"
-      person_id: "96585"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -720,6 +713,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mlle. Modiste
@@ -805,7 +804,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pearl Saunders |
 | Ensemble | Peggy Guilbert |
 | Ensemble | Ralph Hoyt |
-| Ensemble | Roy Miller |
 | Ensemble | Roy Miller |
 | Ensemble | Ruth Sharpe |
 | Ensemble | Sally Galbreaith |

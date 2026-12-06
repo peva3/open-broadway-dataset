@@ -104,9 +104,6 @@ people:
       name: "Kate Elliott"
       person_id: "62027"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Inc. Serino Coyne"
       person_id: "99323"
@@ -195,6 +192,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -284,7 +288,6 @@ No music credits recorded.
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | advertising | Inc. Serino Coyne |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | The Publicity Office |
 
 ## Orchestra
@@ -299,7 +302,6 @@ No orchestra credits recorded.
 | Originally Presented in New York | Terri B. Childs, Timothy Childs |
 | Proceeds Benefit | Coalition for the Homeless, Food for Survival |
 | Proceeds Benefit the September 11th Campaign of | The Entertainment Community Fund |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

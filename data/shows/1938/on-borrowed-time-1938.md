@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julian Northrup"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pud"
       performer: "Peter Holden"
       person_id: "pbp-peterholden"
@@ -261,6 +254,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On Borrowed Time
@@ -297,7 +296,6 @@ No pre-Broadway engagement recorded.
 | Boy in Tree | Dick Van Patten |
 | Demetria Riffle | Jean Adair |
 | Dr. Evans | Clyde Franklin |
-| Julian Northrup | Dudley Digges |
 | Julian Northrup | Dudley Digges |
 | Marcia Giles | Margaret O'Donnell |
 | Mr. Brink | Frank Conroy |

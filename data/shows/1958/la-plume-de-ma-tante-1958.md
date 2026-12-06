@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Pupil"
       performer: "Anna Stroppini"
       person_id: "5709"
@@ -934,10 +927,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1017,7 +1013,6 @@ No pre-Broadway engagement recorded.
 | Performer | Edmond Varrato |
 | Performer | Genevieve Zanetti |
 | Performer | Jill Hougham |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nancy Baron |
 | Performer | Pamela Austin |
 | Swing (general understudy) | C K Alexander |
@@ -1152,7 +1147,6 @@ No guest appearances recorded.
 | Written and Devised by | Robert Dhéry |
 | costumes (gowns) | Jacques Estérel |
 | lyrics (english) | Ross Parker |
-| speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

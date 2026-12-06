@@ -301,9 +301,6 @@ people:
       name: "Broadway+Across+America"
       person_id: "13039"
   crew:
-    - role: "stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -505,6 +502,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -654,7 +657,6 @@ No guest appearances recorded.
 | production manager | Juniper Street Productions |
 | production photographer | Scott Suchman |
 | production stage manager | Gregg N Kirsopp |
-| stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -685,7 +687,6 @@ No guest appearances recorded.
 | Photographer | Scott Suchman |
 | Portrait Photography | Carmelita Watkinson |
 | Produced in Association with | Signature Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "James Thompson"
-      person_id: "89523"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -273,6 +266,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Messin' Around
@@ -320,7 +319,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bamboo McCarver |
 | Ensemble | Monette Moore |
 | Ensemble | Paul Floyd |
-| Ensemble | James Thompson |
 | Ensemble | Queenie Price |
 
 Roles are alphabetical; the source does not preserve billing order.

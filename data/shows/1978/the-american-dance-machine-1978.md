@@ -515,9 +515,6 @@ people:
       name: "Rolande Guizart"
       person_id: "pbp-rolandeguizart"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lee Theodore"
       person_id: "65748"
@@ -726,6 +723,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The American Dance Machine
@@ -869,7 +872,6 @@ No guest appearances recorded.
 | Original Producer | The American Dance Machine |
 | Producer | Gloria Hope Sher, Gloria Sher, Lee Theodore, Louis K Sher |
 | producer | Lee Theodore |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -404,12 +404,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Stand-Up Tragedy
@@ -545,7 +548,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Further Developed and Produced at | Hartford Stage |
 | Originally Developed and Produced at | Center Theatre Group |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialty Dancers"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe Winston"
       performer: "Arthur Havel"
       person_id: "7056"
@@ -358,10 +351,6 @@ people:
       name: "Russell Markert"
       person_id: "96977"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
@@ -449,6 +438,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Just a Minute
@@ -506,7 +501,6 @@ No pre-Broadway engagement recorded.
 | Specialty Dancers | Thompson |
 | Specialty Dancers | Ebony Steppers |
 | Specialty Dancers | Helen Howell |
-| Specialty Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty Dancers | Walker |
 | Specialty Dancers | 16 Russell Market Girls |
 | Specialty Dancers; Stage Director | Burt Harger |
@@ -559,7 +553,6 @@ No guest appearances recorded.
 | Costume Designer | Mahieu |
 | Scenic Design | P Dodd Ackerman |
 | Scenic Designer | P Dodd Ackerman |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management

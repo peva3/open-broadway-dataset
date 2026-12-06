@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mr. Burgess"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss Proserpine Garnett"
       performer: "Allison Mackie"
       person_id: "3874"
@@ -197,9 +190,6 @@ people:
       name: "Paul Gallo"
       person_id: "87618"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Kenyon Festival Theater"
       person_id: "63537"
@@ -372,6 +362,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -414,7 +410,6 @@ No pre-Broadway engagement recorded.
 | Maria | Mary Jay |
 | Miss Proserpine Garnett | Allison Mackie |
 | Miss Proserpine Garnett | Jane Curtin |
-| Mr. Burgess | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mr. Burgess | Ronald Bishop |
 | The Reverend Alexander Mill | John Gilliss |
 | The Reverend James Mavor Morell | Ron Parady |
@@ -475,7 +470,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Kenyon Festival Theater |
 
 ## Stage Crew
@@ -501,7 +495,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Kenyon Festival Theater |
 | Speech and Vocal Consultant | Richard Ericson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

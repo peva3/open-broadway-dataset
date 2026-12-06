@@ -823,10 +823,6 @@ people:
       name: "Henry Creamer"
       person_id: "46064"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Brooks Costume Company"
       person_id: "13092"
@@ -911,6 +907,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Deep Harlem
@@ -1088,7 +1090,6 @@ No guest appearances recorded.
 | Scenic Design | Mallard H. Frane's Sons |
 | Scenic Designer | Mallard H. Frane's Sons |
 | costume designer | Brooks Costume Company |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -640,9 +640,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Daryl T Dodson"
       person_id: "21370"
@@ -772,6 +769,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -963,7 +967,6 @@ No guest appearances recorded.
 | assistant stage manager | Nate Barnett |
 | company manager | Daryl T Dodson |
 | dance captain | Sharon Brooks |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
 | music contractor | Jack Jeffers |
 | press representative | Maria Somma |

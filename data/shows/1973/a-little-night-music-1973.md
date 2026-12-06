@@ -878,10 +878,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1077,7 +1081,6 @@ No guest appearances recorded.
 | Produced in association with | Ruth Mitchell |
 | Sound | Jack Mann |
 | Suggested by the film "Smiles of a Summer Night" | Ingmar Bergman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

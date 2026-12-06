@@ -171,10 +171,6 @@ people:
       name: "Angela Flynn"
       person_id: "pbp-angelaflynn"
     - department: "design"
-      role: "assistant sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
@@ -283,9 +279,6 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
@@ -408,6 +401,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -507,7 +506,6 @@ No music credits recorded.
 | assistant costume designer | Joe McFate |
 | assistant lighting designer | Martin Vreeland |
 | assistant scenic designer | David Kutos |
-| assistant sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | costume designer | Alvin Colt |
 | lighting designer | Howell Binkley |
 | scenic designer | John Arnone |
@@ -538,7 +536,6 @@ No music credits recorded.
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
 | company manager | Kathy Lowe |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Debuskey |
 | production stage manager | Bob Borod |
 | stage manager | Ira Mont |
@@ -552,7 +549,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

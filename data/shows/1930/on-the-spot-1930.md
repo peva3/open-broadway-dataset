@@ -160,9 +160,6 @@ people:
       name: "Carol Reed"
       person_id: "14808"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Edgar Wallace"
       person_id: "26960"
@@ -243,6 +240,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On the Spot
@@ -328,7 +328,6 @@ No design credits recorded.
 | --- | --- |
 | Associated Producer | Edgar Wallace, Lee Ephraim |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Edgar Wallace |
 
 ## Stage Crew

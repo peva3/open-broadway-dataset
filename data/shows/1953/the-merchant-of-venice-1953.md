@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Antonio"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of Venice; Prince of Aragon"
       performer: "Robert Fletcher"
       person_id: "94108"
@@ -312,9 +305,6 @@ people:
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Drama Company"
       person_id: "ibdbp-newyorkcitydramacompany"
@@ -390,6 +380,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Merchant of Venice
@@ -424,7 +417,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Antonio | Philip Bourneuf |
 | Antonio | Philip Bourneuf |
 | Balthazar | Albert Duclos |
 | Bassanio | Paul Stevens |
@@ -503,7 +495,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Drama Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -408,9 +408,6 @@ people:
       name: "Severn Sandt"
       person_id: "99361"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -728,13 +725,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -889,7 +889,6 @@ No guest appearances recorded.
 | Technical Supervisor | Jeremiah Harris Associates |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Mary Ellen Allison |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mitchell A Weiss |
 | general manager | Albert Poland |
 | general press representative | Shirley+Herz+Associates |
@@ -924,7 +923,6 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | Subsequently Developed and Produced at | American Stage Festival |
 | Subsequently Produced | Musical Theatre Works, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

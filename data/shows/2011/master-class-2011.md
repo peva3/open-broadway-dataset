@@ -292,9 +292,6 @@ people:
       name: "Veronika Vorel"
       person_id: "pbp-veronikavorel"
   producers:
-    - role: "presenter (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Maberry Theatricals"
       person_id: "71156"
@@ -562,13 +559,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -695,7 +696,6 @@ No guest appearances recorded.
 | MTC Executive Producer | Barry Grove |
 | Producer | Maberry Theatricals, Manhattan+Theatre+Club |
 | artistic producer | Mandy Greenfield |
-| presenter (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Maberry Theatricals |
 
 ## Stage Crew
@@ -737,7 +737,6 @@ No orchestra credits recorded.
 | Originally Commissioned by | The Circle Repertory Company |
 | Photographer | Joan Marcus |
 | Produced by the Kennedy Center from March 25 - April 18, 2010 | The John F. Kennedy Center for the Performing Arts |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

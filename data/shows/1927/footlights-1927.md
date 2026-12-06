@@ -301,10 +301,6 @@ people:
       name: "Bunny Weldon"
       person_id: "13479"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "August Vimnera Studios"
       person_id: "7677"
@@ -321,9 +317,6 @@ people:
       name: "August Vimnera Studios"
       person_id: "7677"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Tom Cat, Inc."
       person_id: "pbp-thetomcatinc"
@@ -385,6 +378,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Footlights
@@ -484,7 +483,6 @@ No guest appearances recorded.
 | Costume Designer | Mahieu |
 | Scenic Design | August Vimnera Studios |
 | Scenic Designer | August Vimnera Studios |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | August Vimnera Studios |
 
 ## Producing and Management
@@ -492,7 +490,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Tom Cat, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -902,9 +902,6 @@ people:
       name: "Bonnie Comley"
       person_id: "12408"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
@@ -1741,13 +1738,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2001,7 +2002,6 @@ No guest appearances recorded.
 | company manager | Ken Davenport |
 | dance captain | Pamela Remler |
 | dialect coach | Timothy Monich |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Hugh Hysell Communications |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |
@@ -2060,7 +2060,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Jim Laev |
 | Suggested by the Memoirs of | Gypsy Rose Lee |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

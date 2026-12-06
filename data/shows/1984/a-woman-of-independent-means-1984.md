@@ -143,9 +143,6 @@ people:
       name: "John Roberdeau"
       person_id: "58441"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Buckley  Urbanski"
       person_id: "13363"
@@ -274,6 +271,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -379,7 +382,6 @@ No guest appearances recorded.
 | Production Associate | Karen Leahy |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Joanne Dalsass |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Bell |
 | general manager | Buckley  Urbanski |
 | general press representative | Cindy Valk |
@@ -398,7 +400,6 @@ No orchestra credits recorded.
 | Based on the novel | Elizabeth Forsythe Hailey |
 | Produced in Association with | Della Koenig, Sandra Moss, Warren Cowan |
 | theatre operator | The Messrs Nederlander |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

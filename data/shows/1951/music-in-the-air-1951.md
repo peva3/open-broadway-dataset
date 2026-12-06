@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Zoo Attendant"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Woman"
       performer: "Biruta Ramoska"
       person_id: "11668"
@@ -602,6 +595,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -684,7 +683,6 @@ No pre-Broadway engagement recorded.
 | Woman | Rosemary Kuhlmann |
 | Woman | Sheila Mathews |
 | Woman | Shelia Mathews |
-| Zoo Attendant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Zoo Attendant | Waldorf |
 
 Roles are alphabetical; the source does not preserve billing order.

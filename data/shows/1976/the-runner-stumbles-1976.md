@@ -208,9 +208,6 @@ people:
       name: "Willard Morgan"
       person_id: "110115"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Bert Andrews"
       person_id: "9814"
@@ -303,6 +300,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Runner Stumbles
@@ -412,7 +415,6 @@ No music credits recorded.
 | Production Stage Manager | Peggy Peterson |
 | advertising | Inc. Krone-Olim Advertising |
 | assistant stage manager | David Lile |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Howard Atlee |
 | production photographer | Bert Andrews |
 | production stage manager | Peggy Peterson |

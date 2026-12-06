@@ -322,10 +322,6 @@ people:
       name: "Joe Darion"
       person_id: "56286"
     - department: "writing"
-      role: "source material (suggested by life and works)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Dale Wasserman"
       person_id: "20547"
@@ -520,7 +516,11 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Man of La Mancha

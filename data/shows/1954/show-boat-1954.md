@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Adelaide Boatner"
       person_id: "886"
       billing: null
@@ -941,9 +934,6 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
@@ -1019,6 +1009,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Show Boat
@@ -1099,7 +1096,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Louise Hawthorne |
 | Ensemble | Madeline Porter |
 | Ensemble | Mareda Gaither |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Barbara Sohmers |
 | Ensemble | Peg Shirley |
 | Ensemble | Adelaide Boatner |
@@ -1226,7 +1222,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

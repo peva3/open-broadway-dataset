@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Burgess"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -194,7 +187,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Candida
@@ -231,7 +227,6 @@ No pre-Broadway engagement recorded.
 | Candida | Katharine Cornell |
 | Eugene Marchbanks | Marlon Brando |
 | Miss Proserpine Garnett | Mildred Natwick |
-| Mr. Burgess | Cedric Hardwicke |
 | Mr. Burgess | Cedric Hardwicke |
 | The Reverend Alexander Mill | Oliver Cliff |
 | The Reverend James Mavor Morell | Wesley Addy |

@@ -1,106 +1,137 @@
-# Broadway Charts
+# Open Broadway Dataset
 
-An open, visual timeline of every Broadway production since *Show Boat* (1927):
-a Wikipedia/IMDb-style database of shows, built as a flat-file dataset first and
-a highly visual infographic site second. The reference point for the visual
-language is [usefulcharts.com](https://usefulcharts.com/) — dense, legible,
-chart-first, not a generic web app.
+An open, versioned dataset of every Broadway production since *Show Boat*
+opened on 27 December 1927 — one Markdown file per production, with structured
+credits, run dates, venues, awards, weekly box office, plot text and explicit
+source provenance.
 
-**Status:** data build. 7,360 productions are indexed: 7,178 from the seed
-(including undated never-opened projects), 182 runs discovered in weekly
-box-office reports since 2021, and 25 later runs folded back into seed records
-that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
-article (2,314 with a plot section), a further 652 carry a Playbill
-synopsis, 1,932 have a weekly box-office series (1948–1961 supplied by
-Variety's printed reports), 2,191 have structured award records (Tony and other
-New York award bodies), and 7,081 carry cast credits (2,554 with understudies or
-swings).
-The front end comes after the dataset is populated.
+The dataset is the product. It is designed to be read in git, queried with
+plain Python, imported into a database, or rendered into a website. A companion
+read API and frontend are maintained separately and consume this corpus; nothing
+here depends on them.
+
+## What is here
+
+- `data/shows/<opening-year>/<slug>.md` — 7,360 production records.
+- `data/scripts/` — public-domain play texts, stored separately from production
+  metadata (see `docs/SCRIPTS.md`).
+- `schema/show.schema.json` — the schema v4 contract for every production file.
+- `src/broadway_charts/` — the Python pipeline that fetches sources, resolves
+  identities and renders the corpus.
+- `scripts/` — reproducible source-fetch and cache-build entry points.
+- `docs/SOURCES.md` — every source, its licence, limits, measured yield and
+  rejected alternatives.
+- `research/` — provisional source leads that are not yet part of the corpus.
+- `TODO.md` — what is done, what is measured, and what remains.
+
+`data/raw/` and `data/cache/` are fetched, checksum-pinned or regenerable, and
+are not committed. The Markdown corpus is the canonical published artifact.
+
+## Current status
+
+Built 6 December 2026. All 7,360 records parse against schema v4.
+
+| Datatype | Coverage |
+| --- | ---: |
+| Productions | 7,360 |
+| Opening years | 1927–2026 |
+| Closing date | 7,006 |
+| Performance count | 6,964 |
+| Verified New York venue | 7,208 |
+| Cast credits | 7,081 productions / 173,229 rows |
+| Creative credits | 7,229 / 128,767 rows |
+| Producers | 7,115 / 33,570 rows |
+| Crew | 4,282 / 73,724 rows |
+| Orchestra | 938 / 14,140 rows |
+| Understudies or swings | 2,555 / 23,678 rows |
+| Replacements | 1,058 / 12,230 rows |
+| Total credit rows | 459,338 |
+| Distinct person ids in credits | 102,081 |
+| Award records | 2,191 productions / 15,843 rows |
+| Weekly box-office series | 1,932 productions / 63,721 weeks |
+| Wikipedia article | 3,561 |
+| Plot or synopsis | 2,966 |
+| Never opened | 47 |
+| No opening date | 45 |
+
+Credit depth is deliberately uneven and the files say so. Playbill is the modern
+credit spine; archived IBDB pages cover 6,153 productions; pre-1950 understudy,
+orchestra and crew rosters are largely absent from the sources that survive.
+The measured ceiling and the remaining gaps by decade are documented in
+[`docs/SOURCES.md`](docs/SOURCES.md) and [`TODO.md`](TODO.md).
 
 ## Quick start
 
 ```bash
-python3 scripts/fetch_sources.py        # download + verify the seed extract and grosses
+python3 scripts/fetch_sources.py        # download and verify the seed extract
 python3 -m pytest                       # pipeline tests
+
 PYTHONPATH=src python3 -m broadway_charts stats
-PYTHONPATH=src python3 -m broadway_charts enrich     # resolve Wikipedia articles (cached)
-PYTHONPATH=src python3 -m broadway_charts boxoffice  # Playbill weekly grosses, 1985→present
-PYTHONPATH=src python3 -m broadway_charts awards     # Tony nominations and wins, 1947→present
-PYTHONPATH=src python3 -m broadway_charts vault      # Playbill cast, understudies and production credits
 PYTHONPATH=src python3 -m broadway_charts generate --min-year 1927
-PYTHONPATH=src python3 -m broadway_charts export-web  # static JSON export of the read store
 ```
 
-The generated data lives in `data/shows/<year>/<slug>.md`, one file per
-production.
-Public-domain scripts are kept separately in
-`data/scripts/<year>/<slug>.md` (see `docs/SCRIPTS.md`), so a full play never
-inflates the production record. `data/raw/` is fetched, checksum-pinned and never committed.
-Enrichment caches live in `data/cache/` and are also gitignored, so a rerun is
-cheap.
+A single record can be rendered with `--id`, but a full run is the reproducible
+operation. The renderer is conservative: it fills a missing bucket only when the
+source identifies the production by title, date and (where available) theatre.
 
-## Web application
+## File format
 
-The read API and frontend are a separate layer; Markdown remains the seed and
-export format.
+Each production file has YAML front matter followed by a human-readable body.
+The front matter is the machine-readable contract. It carries:
 
-```bash
-# everything (PostgreSQL, API, web)
-docker compose up --build
-
-# or locally
-python3 -m pip install -e ".[web]"
-PYTHONPATH=src python3 -m broadway_charts.web.importer --database sqlite:///data/broadway.db
-PYTHONPATH=src uvicorn broadway_charts.web.app:create_app --factory --port 8000
-cd web && npm install && npm run dev
-```
-
-The API is at `http://localhost:8000` (OpenAPI at `/docs`); the app is at
-`http://localhost:3000`. Visual direction and page rules live in
-[`DESIGN.md`](DESIGN.md).
-
-## What a data file contains
-
-YAML front matter (`schema_version: 4`) is the machine-readable contract. Every
-field is present even when no source has supplied a value, so later passes can
-fill gaps without changing the schema:
-
-- identity, dates, counts, runtime, revival status
-- `venues.broadway` and a separate `venues.pre_broadway` block — a non-New-York
-  tryout house is never presented as the Broadway run
+- identity, aliases, show type, production type and revival status
+- preview, opening and closing dates; preview and performance counts
+- `venues.broadway` and a separate `venues.pre_broadway` block, so a tryout house
+  is never presented as the Broadway run
 - cast by character, plus understudies, swings, standbys, creative team,
   producers, crew, orchestra and replacements
-- `box_office` totals plus the full weekly series (gross, attendance, capacity,
-  performances)
-- Wikipedia summary, plot and awards text with article attribution
-- Award records: ceremony year, award body, category, result, recipient, linked
-  production and person ids
-- source material, adaptations, recordings, flags, gaps and sources
+- weekly box office (gross, attendance, capacity, performances) and totals
+- Wikipedia summary and plot, plus a Playbill synopsis where available
+- award records with ceremony year, awarding body, category, result, recipient
+  and linked production/person ids
+- source material, adaptations, recordings, flags, gaps and `sources:`
 
-The body repeats the same data as human-readable tables: run dates, cast by
-character, understudies/swings, music, direction, design, producing, crew,
-orchestra, box office, Tony Awards, adaptations, plot, data gaps and sources. A
-missing section always says so and is listed under **Data gaps** — a blank is
-never allowed to look like a zero.
-
-## Documentation
-
-- [DEEPDIVE.md](DEEPDIVE.md) — architecture, data flow, decisions
-- [TODO.md](TODO.md) — chunked build plan and progress
-- [docs/SOURCES.md](docs/SOURCES.md) — every data source, its licence and limits
-- [CONTRIBUTING.md](CONTRIBUTING.md) — how changes are made here
+The body repeats the same data as tables and prose. A missing section says so
+and is listed under **Data gaps**; a blank is never allowed to look like a zero.
 
 ## Scope
 
-- **In:** Broadway productions in New York, opening on or after 1927-12-27.
+- **In:** Broadway productions in New York opening on or after 1927-12-27.
 - **Secondary:** pre-Broadway previews, tryouts and workshops, recorded in
-  `venues.pre_broadway` when a source names a venue outside New York.
-- **Out for now:** Off-Broadway (a separate corpus later), tours as first-class
-  records, and non-English-language productions on Broadway.
+  `venues.pre_broadway` when a source names an out-of-town venue.
+- **Out for now:** Off-Broadway, tours as first-class records, and productions
+  that never reached a New York house.
+
+## Data quality
+
+Known limitations are recorded rather than hidden:
+
+- The seed (Open Broadway Data, IBDB-derived, circa 2020) has tryout venues,
+  duplicate person ids and no understudies. Corrections and later sources are
+  layered on top; entity merging is conservative.
+- A malformed seed organisation row (person id 80) and exact duplicate credits
+  are removed at load time. Multi-instrument orchestra credits are retained.
+- Award ids are unique per production, including shared ceremony records.
+- Front-matter `sources:` lists the sources that actually contributed fields.
+  The body repeats them with links.
+- Attendance and gross are not present for every week, especially Variety's
+  printed 1948–1961 reports. A week with a null gross is not a missing week.
+- Some fields are schema placeholders that no source has populated yet
+  (`swings`, `standbys`, `guest_appearances`, `tours`, adaptations, recordings).
+
+## Documentation
+
+- [`docs/SOURCES.md`](docs/SOURCES.md) — source inventory, licences, measured
+  yields, rejected sources and the coverage ceiling.
+- [`docs/SCHEMA.md`](docs/SCHEMA.md) — field-by-field schema notes.
+- [`DEEPDIVE.md`](DEEPDIVE.md) — architecture and dated decisions.
+- [`TODO.md`](TODO.md) — build phases and outstanding validation.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to propose a correction.
 
 ## Licence
 
-Code: MIT (see [LICENSE](LICENSE)). Data: compiled from several sources whose
-terms differ (Open Broadway Data/IBDB, Wikipedia, CORGIS); there is no single
-blanket licence. Every generated file lists its sources under `sources:`. See
-[docs/SOURCES.md](docs/SOURCES.md) before redistributing the data files.
+Code is MIT (see [`LICENSE`](LICENSE)). The data is compiled from sources with
+different terms — Open Broadway Data/IBDB, Wikipedia (CC BY-SA), Playbill,
+Variety scans, the Tony Awards and others. There is no single blanket licence for
+the data. Every file lists its sources under `sources:`; read
+[`docs/SOURCES.md`](docs/SOURCES.md) before redistributing.

@@ -297,7 +297,7 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
 ---
 
 # Long Story Short

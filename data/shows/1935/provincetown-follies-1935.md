@@ -169,9 +169,6 @@ people:
       name: "Mary Read"
       person_id: "76199"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Greenwich Musical Guild, Inc."
       person_id: "pbp-greenwichmusicalguildinc"
@@ -233,6 +230,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Provincetown Follies
@@ -312,7 +315,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Greenwich Musical Guild, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -250,9 +250,6 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Kim Sellon"
       person_id: "63820"
@@ -415,6 +412,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -531,7 +535,6 @@ No music credits recorded.
 | casting | Linda Wright |
 | company manager | Kim Sellon |
 | general manager | Marc Routh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Steve Shevett |
 | production stage manager | William H Lang |
 

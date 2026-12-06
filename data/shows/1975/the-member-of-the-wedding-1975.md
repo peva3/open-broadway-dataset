@@ -262,9 +262,6 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
@@ -361,6 +358,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Member of the Wedding
@@ -464,7 +467,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New Phoenix Repertory Co. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -265,12 +265,6 @@ people:
       name: "Roger Berlind"
       person_id: "95353"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -718,13 +712,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -856,8 +853,6 @@ No music credits recorded.
 | assistant stage manager | Tyrone Wilson |
 | casting | Johnson Liff  Zerman |
 | company manager | Mitzi Harder |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Zoë Dominic |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
@@ -875,7 +870,6 @@ No orchestra credits recorded.
 | Miss Smith's Costumes | Anthony Powell |
 | Originally Produced in London | The Globe Theatre |
 | Photographer | Zoë Dominic |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

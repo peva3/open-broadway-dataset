@@ -194,9 +194,6 @@ people:
       name: "Gerry Leddy"
       person_id: "40115"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
@@ -207,9 +204,6 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
@@ -529,13 +523,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,7 +633,6 @@ No music credits recorded.
 | Original Producer | Center Theatre Group |
 | Producer | Emanuel Azenberg |
 | producer | Emanuel Azenberg |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -649,7 +645,6 @@ No music credits recorded.
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Arlene Grayson |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | general manager | Jose Véga |
 | general press representative | Bill Evans |

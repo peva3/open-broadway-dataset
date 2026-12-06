@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sassy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mildred Tynan"
       performer: "Betty Field"
       person_id: "10582"
@@ -319,6 +312,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Ladies of the Corridor
@@ -363,7 +362,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Nichols | Frances Starr |
 | Paul Osgood | Walter Matthau |
 | Robert Ames | Clement Brace |
-| Sassy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sassy | Tassle |
 | Tom Linscott | Donald McKee |
 

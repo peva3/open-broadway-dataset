@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cassandra"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Talthybius"
       performer: "Colfax Sanderson"
       person_id: "19295"
@@ -133,10 +126,6 @@ people:
       role: "Composer"
       name: "Wallingford Riegger"
       person_id: "108864"
-    - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "writing"
       role: "Writer"
       name: "Euripides"
@@ -249,6 +238,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Trojan Incident
@@ -281,7 +276,6 @@ No pre-Broadway engagement recorded.
 | Andromache | Jane Taylor |
 | Astyanax | Peggy Romano |
 | Attendant | Willie Kaufman |
-| Cassandra | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Cassandra | Tamiris |
 | First Soldier | Edward Segal |
 | Hecuba | Isabel Bonner |

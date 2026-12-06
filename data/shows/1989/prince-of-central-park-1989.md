@@ -516,9 +516,6 @@ people:
       name: "Alan Francis"
       person_id: "pbp-alanfrancis"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Belle M Deitch"
       person_id: "9089"
@@ -544,12 +541,6 @@ people:
       name: "Jan McArt's Cabaret Theatre"
       person_id: "pbp-janmcartscabarettheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Elissa Meyers"
       person_id: "29458"
@@ -691,6 +682,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -850,7 +847,6 @@ No guest appearances recorded.
 | associate producer | Belle M Deitch |
 | executive producer | Karen Poindexter |
 | producer | Jan McArt |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -872,10 +868,8 @@ No guest appearances recorded.
 | assistant stage manager | Michael A Clarke |
 | casting | Elissa Meyers |
 | company manager | Richard Berg |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley+Herz+Associates |
 | music contractor | Jim Young |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Steven Ehrenberg |
 | promotions | Rachel Hirshfeld |
 | stage manager | Susan Whelan |
@@ -896,7 +890,6 @@ No orchestra credits recorded.
 | Lyrics | Gloria Nissenson |
 | Music | Don Sebesky |
 | Subsequently Produced | The Al Hirschfeld Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

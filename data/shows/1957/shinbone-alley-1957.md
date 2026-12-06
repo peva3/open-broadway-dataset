@@ -557,10 +557,6 @@ people:
       name: "Arthur Mitchell"
       person_id: "7192"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "production designer"
       name: "Eldon Elder"
       person_id: "28962"
@@ -705,7 +701,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1958-costume-designer-02"
+  - id: "tony-1958-costume-designer-02-bway-7118"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -755,6 +751,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -905,7 +907,6 @@ No guest appearances recorded.
 | Hair Designer | Ernest Adler |
 | Lighting Design | Tharon Musser |
 | Lighting Designer | Tharon Musser |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
 | production designer | Eldon Elder |
 

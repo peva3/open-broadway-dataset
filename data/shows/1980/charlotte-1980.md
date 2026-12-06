@@ -232,6 +232,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Charlotte
@@ -345,7 +351,6 @@ No orchestra credits recorded.
 | Produced in Association with | Marlene Mancini |
 | Silhouettes | Jane Eakin |
 | Translator | Herbert Berghof, Uta Hagen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

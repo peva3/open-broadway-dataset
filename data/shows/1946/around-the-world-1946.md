@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Hand Balancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rolling Globe Lady"
       performer: "Adelaide Corsi"
       person_id: "888"
@@ -911,6 +904,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Around the World
@@ -994,7 +993,6 @@ No pre-Broadway engagement recorded.
 | Foot Jugglers | The Three Kanasawa |
 | Groom (Clown) | Larry Laurence |
 | Groom; Passepartout | Larry Laurence |
-| Hand Balancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Hand Balancer | Ishikawa |
 | High Priest; Minister; Singer | Arthur Cohen |
 | Jail Guard; Kimona Man; Singer | Allan Lowell |

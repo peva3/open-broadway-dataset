@@ -99,9 +99,6 @@ people:
       name: "Teresa Deevy"
       person_id: "103441"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Abbey Theatre"
       person_id: "103659"
@@ -173,6 +170,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Katie Roche
@@ -247,7 +250,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | The Abbey Theatre, The Abbey Theatre of Dublin |
 | producer | The Abbey Theatre |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

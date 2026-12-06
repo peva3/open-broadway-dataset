@@ -464,9 +464,6 @@ people:
       name: "Masarone"
       person_id: "76420"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ashton Springer"
       person_id: "7500"
@@ -661,10 +658,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -814,7 +814,6 @@ No guest appearances recorded.
 | Producer | Ashton Springer, Frank C Pierson, Michael P Price |
 | associate producer | Donald Tick |
 | producer | Ashton Springer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

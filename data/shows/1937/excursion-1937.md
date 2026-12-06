@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Woods"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Passenger"
       performer: "William Redfield"
       person_id: "111368"
@@ -397,6 +390,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Excursion
@@ -461,7 +457,6 @@ No pre-Broadway engagement recorded.
 | Stevens | Fred Stewart |
 | Tessie | Sylvia Leigh |
 | Tony | Joseph Olney |
-| Woods | Anthony Ross |
 | Woods | Anthony Ross |
 
 Roles are alphabetical; the source does not preserve billing order.

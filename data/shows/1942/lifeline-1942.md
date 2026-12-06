@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Casey"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +204,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lifeline
@@ -241,7 +237,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 'Oppy Parker | Victor R Beecroft |
 | Captain J. McGrath | Rhys Williams |
-| Casey | Dudley Digges |
 | Casey | Dudley Digges |
 | Dennis Comber | George Keane |
 | Ed Murgess | Edward A Hunt |

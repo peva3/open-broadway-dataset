@@ -456,12 +456,6 @@ people:
       name: "Allen M Shore"
       person_id: "3792"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Bert Andrews"
       person_id: "9814"
@@ -587,6 +581,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -741,11 +742,9 @@ No guest appearances recorded.
 | Production Stage Manager | Larry Forde |
 | Production Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | Stage Manager | Mark Rubinsky |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Clifford Schwartz |
 | casting | Stuart Howard Associates |
 | dance captain | Robin Kersey |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | "Red" Seymour Press |
 | production photographer | Bert Andrews |
 | production stage manager | Larry Forde |
@@ -766,7 +765,6 @@ No orchestra credits recorded.
 | Music | Michael Valenti |
 | Photographer | Bert Andrews |
 | Produced in association with | Marty Feinberg, Schellie Archbold |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

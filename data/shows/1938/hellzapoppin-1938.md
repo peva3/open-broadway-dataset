@@ -418,9 +418,6 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "C P Greneker"
       person_id: "13812"
@@ -720,6 +717,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hellzapoppin
@@ -915,7 +918,6 @@ No guest appearances recorded.
 | General Press Representative | CP Greneker, Claude Greneker |
 | Stage Manager | Milton Stern |
 | assistant stage manager | Fuzzy Lentz |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | C P Greneker |
 | stage manager | Milton Stern |
 
@@ -933,7 +935,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Oscar Hammerstein II |
 | Lyrics | Charles Tobias, Sammy Fain |
 | Music | Charles Tobias, Sammy Fain |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

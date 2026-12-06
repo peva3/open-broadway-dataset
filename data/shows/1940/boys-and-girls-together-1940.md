@@ -910,6 +910,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Boys and Girls Together
@@ -1124,7 +1127,6 @@ No orchestra credits recorded.
 | Music | Sammy Fain |
 | Set Design | Oden Waller |
 | Talk | Ed Wynn, Pat C Flick |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

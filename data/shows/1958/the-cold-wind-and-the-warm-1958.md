@@ -191,10 +191,6 @@ people:
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
@@ -347,6 +343,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -440,7 +442,6 @@ No music credits recorded.
 | Lighting Designer | Feder |
 | Scenic Design | Boris Aronson |
 | Scenic Designer | Boris Aronson |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management

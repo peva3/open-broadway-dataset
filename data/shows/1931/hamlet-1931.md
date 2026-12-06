@@ -352,9 +352,6 @@ people:
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York Producing Association, Inc."
       person_id: "pbp-newyorkproducingassociationinc"
@@ -419,6 +416,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Hamlet
@@ -531,7 +532,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York Producing Association, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

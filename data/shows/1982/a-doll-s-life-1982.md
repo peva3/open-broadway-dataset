@@ -561,9 +561,6 @@ people:
       name: "Sidney L Shlenker"
       person_id: "100119"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Arthur Masella"
       person_id: "7174"
@@ -774,13 +771,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -953,7 +954,6 @@ No guest appearances recorded.
 | Production Coordinator | Arthur Masella |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Steven Kelley |
 | casting | Joanna Merlin |
 | dance captain | "ii" David Evans |

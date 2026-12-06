@@ -512,10 +512,6 @@ people:
       name: "Maria Calabrese"
       person_id: "73060"
     - department: "design"
-      role: "associate costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "associate scenic designer"
       name: "Chad Owens"
       person_id: "15775"
@@ -778,9 +774,6 @@ people:
       name: "SFX Entertainment, Inc."
       person_id: "ibdbp-sfxentertainmentinc"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Anthony Galde"
       person_id: "6170"
@@ -875,10 +868,6 @@ people:
       name: "Toby Simkin"
       person_id: "105198"
   orchestra:
-    - instrument: "trumpet"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "bass"
       performer: "Bill Holcomb"
       person_id: "11160"
@@ -1344,13 +1333,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1531,7 +1523,6 @@ No guest appearances recorded.
 | assistant scenic designer | Randall K Richards |
 | assistant to the costume designer | Kyle O'Connor |
 | assistant to the lighting designer | Mickey Smith |
-| associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Philip S Rosenberg |
 | associate projection designer | Chelsea Pennebaker |
 | associate scenic designer | Chad Owens |
@@ -1583,7 +1574,6 @@ No guest appearances recorded.
 | casting | Dave Clemmons |
 | dance captain | Anthony Galde |
 | fight captain | Matt Bogart |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Norman Zagier |
 | musical coordinator | John Miller |
 | production manager | Peter Fulbright |
@@ -1615,7 +1605,6 @@ No guest appearances recorded.
 | percussion | Roger Squitero |
 | piano | Jeff Lams |
 | trombone | Birch Johnson |
-| trumpet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | violin | Carol Sharar |
 | woodwinds | Charlie Pillow |
 
@@ -1634,7 +1623,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Eddie Rabin |
 | Special Effects | Chic Silber |
 | Technical Supervision | Tech Production Services, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

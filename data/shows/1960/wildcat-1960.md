@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tattoo"
-      performer: "Bill Walker"
-      person_id: "11313"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Matt"
       performer: "Charles Braswell"
       person_id: "16004"
@@ -673,7 +666,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Wildcat
@@ -752,7 +748,6 @@ No pre-Broadway engagement recorded.
 | Singer | Jeanne Steel |
 | Singer | Lee Green |
 | Sookie | Don Tomkins |
-| Tattoo | Bill Walker |
 | Tattoo | Bill Walker |
 | Wildcat Jackson | Lucille Ball |
 

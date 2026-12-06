@@ -505,9 +505,6 @@ people:
       name: "Robert Fama"
       person_id: "94086"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -521,9 +518,6 @@ people:
       name: "National Actors Theatre (Tony Randall, Founder and Artistic Director)"
       person_id: "ibdbp-nationalactorstheatretonyrandallfounderandartisticdirector"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Erich Hamner"
       person_id: "31318"
@@ -664,6 +658,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -809,7 +809,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre, National Actors Theatre (Tony Randall, Founder and Artistic Director) |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -826,7 +825,6 @@ No guest appearances recorded.
 | advertising | Ziff Marketing |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Mitchell Erickson |
 | production supervisor | Glen Gardali |
@@ -844,7 +842,6 @@ No orchestra credits recorded.
 | Henri Paillardin | Erich Hamner |
 | Music | Larry Delinger |
 | Translated from L'H&ocirc;tel du Libre Echange | John Mortimer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

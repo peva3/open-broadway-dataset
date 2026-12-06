@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gregory Jaried"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -208,6 +201,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Devil Takes a Bride
@@ -237,7 +233,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | George Rensley Quimby | Louis Hector |
-| Gregory Jaried | Anthony Ross |
 | Gregory Jaried | Anthony Ross |
 | Herbert Vanick Clauson | J Arthur Young |
 | Hermes Bilby | Philip Wood |

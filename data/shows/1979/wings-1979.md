@@ -213,9 +213,6 @@ people:
       name: "Steve Atha"
       person_id: "101472"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Claus Von Bulow"
       person_id: "18888"
@@ -434,10 +431,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -540,7 +541,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Claus Von Bulow |
 
 ## Stage Crew
@@ -576,7 +576,6 @@ No orchestra credits recorded.
 | Originally produced on the stage | Yale Repertory Theatre |
 | Produced for the Kennedy Center | Roger L Stevens |
 | Produced in Association with | Claus Von Bulow |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

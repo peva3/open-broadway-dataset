@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chang"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +245,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Thunder Rock
@@ -290,7 +289,6 @@ No pre-Broadway engagement recorded.
 | Briggs | Art Smith |
 | Captain Joshua | Morris Carnovsky |
 | Cassidy | Phil Brown |
-| Chang | Robert Lewis |
 | Chang | Robert Lewis |
 | Charleston | Luther Adler |
 | Dr. Stefan Kurtz | Lee J Cobb |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Muggsie"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Albert Allen"
       person_id: "1996"
@@ -457,6 +450,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # To Quito and Back
@@ -527,7 +526,6 @@ No pre-Broadway engagement recorded.
 | Lola Hobbs | Sylvia Sidney |
 | Manuella | Natalia Danesi |
 | Maria | Virginia Gregori |
-| Muggsie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Muggsie | Himself |
 | Officer | Walter Armin |
 | Railway Official | Joseph Monneret De Villard |

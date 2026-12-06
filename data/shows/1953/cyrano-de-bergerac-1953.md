@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brisaille"
       performer: "Albert Whitley"
       person_id: "2285"
@@ -509,9 +502,6 @@ people:
       name: "Emeline Roche"
       person_id: "30546"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Theatre Company"
       person_id: "pbp-newyorkcitytheatrecompany"
@@ -587,6 +577,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Cyrano de Bergerac
@@ -662,7 +659,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Honey Waldman |
 | Ensemble | Jill McAnney |
 | Ensemble | Lily Lodge |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Muriel Dooley |
 | Ensemble | Roberta MacDonald |
 | Ensemble | Louise de la Parra |
@@ -728,7 +724,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

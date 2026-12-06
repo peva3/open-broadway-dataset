@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Older Draftsman"
-      performer: "Elliot Sullivan"
-      person_id: "90498"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,9 +262,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
@@ -383,6 +373,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Great God Brown
@@ -429,7 +425,6 @@ No pre-Broadway engagement recorded.
 | Mr. Brown | Patrick Hines |
 | Mrs. Anthony | Patricia Ripley |
 | Mrs. Brown | Sasha Von Scherler |
-| Older Draftsman | Elliot Sullivan |
 | Older Draftsman | Elliot Sullivan |
 | Policeman | Tom Bellin |
 | Second Son | Murray Levy |
@@ -489,7 +484,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | APA, Association of Producing Artists (Ellis Rabb, Artistic Director), The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

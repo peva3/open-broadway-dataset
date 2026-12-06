@@ -323,12 +323,6 @@ people:
       name: "Nancy Palmatier"
       person_id: "83559"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (originally premiered on june 18, 2011)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
@@ -721,12 +715,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Chinglish
@@ -852,8 +849,6 @@ No music credits recorded.
 | Producer | Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David &amp; Barbara Stoller, Heni Koenigsberg, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
 | associate producer | Jeremy Scott Blaustein |
 | producer | JAM Theatricals |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (originally premiered on june 18, 2011) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -905,7 +900,6 @@ No orchestra credits recorded.
 | Stephen Pucci is appearing with the permission of | Actors' Equity Association |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | cultural advisor | Ken Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translator (mandarin chinese) | Candace Chong |
 
 ## Box Office

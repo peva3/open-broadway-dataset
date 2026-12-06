@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sportin' Life"
       performer: "Avon Long"
       person_id: "7851"
@@ -478,6 +471,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Porgy and Bess
@@ -530,7 +529,6 @@ No pre-Broadway engagement recorded.
 | Crab Man | William Woolfolk |
 | Crown | Warren Coleman |
 | Detective | Gibbs Penrose |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | The Eva Jessye Choir (Eva Jessye, Choral Conductor) |
 | Ensemble | The Eva Jessye Choir |
 | Frazier | J Rosamond Johnson |

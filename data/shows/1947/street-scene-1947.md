@@ -430,7 +430,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1947-costume-designer-00"
+  - id: "tony-1947-costume-designer-00-bway-7329"
     award: "tony"
     year: 1947
     category: "Costume Designer"
@@ -498,6 +498,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

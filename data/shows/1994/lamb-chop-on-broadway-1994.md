@@ -298,6 +298,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lamb Chop on Broadway
@@ -422,7 +428,6 @@ No orchestra credits recorded.
 | Lyrics | Rob Battan |
 | Music | Stormy Sacks |
 | Puppet Characters & Costumes Created | Pat Brymer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

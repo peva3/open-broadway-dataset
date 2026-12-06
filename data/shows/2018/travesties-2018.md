@@ -315,9 +315,6 @@ people:
       name: "Chris Cronin"
       person_id: "17689"
   producers:
-    - role: "producer (originally produced by)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -708,13 +705,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -843,7 +844,6 @@ No music credits recorded.
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 | producer (in association with) | Sonia Friedman Productions |
-| producer (originally produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

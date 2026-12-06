@@ -997,9 +997,6 @@ people:
       name: "101 Productions, Ltd."
       person_id: "pbp-101productionsltd"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1802,13 +1799,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2084,7 +2085,6 @@ No guest appearances recorded.
 | Production Supervisor | Peter Lawrence |
 | Stage Manager | Charles Underhill, Mary Kathryn Flynt, Rachel Wolff, Scott Rowen |
 | Vocal Coach | Deborah Hecht |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Derric Nolte |
 | associate company manager | Roseanna M Sharrow |
 | casting | Patrick Goodwin C.S.A. |

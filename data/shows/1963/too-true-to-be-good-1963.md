@@ -107,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Elder"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sergeant Fielding"
-      performer: "Ray Middleton"
-      person_id: "99438"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Colonel Tallboys; Sergeant Fielding; The Burglar"
       performer: "Ramon Bieri"
@@ -332,6 +318,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -374,9 +367,7 @@ No pre-Broadway engagement recorded.
 | Private Meek | Charles Gerald |
 | Private Meek | David Wayne |
 | Sergeant Fielding | Ray Middleton |
-| Sergeant Fielding | Ray Middleton |
 | The Burglar | Robert Preston |
-| The Elder | Cedric Hardwicke |
 | The Elder | Cedric Hardwicke |
 | The Nurse | Eileen Heckart |
 | The Patient | Glynis Johns |

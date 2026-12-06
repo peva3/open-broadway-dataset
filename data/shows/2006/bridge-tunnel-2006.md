@@ -143,9 +143,6 @@ people:
       name: "The Culture Project"
       person_id: "103726"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Aurora Productions"
       person_id: "7773"
@@ -397,6 +394,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -495,7 +495,6 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Nancy Richards |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Paul Kolnik |
 | production stage manager | Beverly Jenkins |
 | technical supervisor | Aurora Productions |

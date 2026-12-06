@@ -521,9 +521,6 @@ people:
       name: "Bob Laden"
       person_id: "12061"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
@@ -631,6 +628,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -773,7 +776,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -801,7 +803,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Visuals | Lucie D Grosvenor |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

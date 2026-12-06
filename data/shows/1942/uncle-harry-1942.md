@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ben"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,6 +311,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Uncle Harry
@@ -348,7 +344,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Man | Joseph Schildkraut |
 | Albert | A P Kaye |
-| Ben | Karl Malden |
 | Ben | Karl Malden |
 | Blake | Ralph Theodore |
 | D'Arcy | John McGovern |
@@ -434,9 +429,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

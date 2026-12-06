@@ -261,7 +261,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1957-costume-designer-02"
+  - id: "tony-1957-costume-designer-02-bway-321269"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -306,6 +306,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

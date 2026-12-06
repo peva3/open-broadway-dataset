@@ -583,13 +583,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frieda Hatzfeld"
-      performer: "Natalie Hall"
-      person_id: "83813"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ernst Weber"
       performer: "Nicholas Joy"
       person_id: "84581"
@@ -1184,6 +1177,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Music in the Air
@@ -1264,7 +1263,6 @@ No pre-Broadway engagement recorded.
 | Frau Lena Baum | Belle Spelvin |
 | Frau Schreimann | Lydia Van Gilder |
 | Frieda Hatzfeld | Desiree Tabor |
-| Frieda Hatzfeld | Natalie Hall |
 | Frieda Hatzfeld | Natalie Hall |
 | Gusterl | William Torpey |
 | Hans | Edward Hayes |

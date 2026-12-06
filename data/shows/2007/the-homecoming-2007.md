@@ -330,9 +330,6 @@ people:
       name: "Ronald Frankel / David Jaroslawicz"
       person_id: "ibdbp-ronaldfrankeldavidjaroslawicz"
   crew:
-    - role: "special promotions"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -775,13 +772,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -932,7 +933,6 @@ No music credits recorded.
 | production assistant | Sean M Thorne |
 | production photographer | Scott Landis |
 | production stage manager | Roy Harris |
-| special promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Denise Yaney |
 | technical supervisor | Neil A Mazzella |
 
@@ -949,7 +949,6 @@ No orchestra credits recorded.
 | Photographer | Scott Landis |
 | Produced in Association with | Joseph Piacentile |
 | Set Design | Eugene Lee |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

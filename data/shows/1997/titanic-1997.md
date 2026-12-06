@@ -1138,12 +1138,6 @@ people:
       name: "Dodger Endemol Theatricals"
       person_id: "23690"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Aurora Productions"
       person_id: "7773"
@@ -2487,13 +2481,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2824,11 +2822,9 @@ No guest appearances recorded.
 | assistant to mr. gallo | Maura Sheridan |
 | assistant to mr. laing | Michael Zecker |
 | associate general manager | Robert C Strickstein |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
 | dance captain | Peter Kapetan |
 | dialect coach | Deborah Hecht |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | moving light programmer | Paul J Sonnleitner |
 | music preparation | Peter R Miller |
@@ -2884,7 +2880,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Matthew Sklar, Nicholas Archer |
 | Story and Book | Peter Stone |
 | on-stage trio | David Rossmer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swing Dancer"
       performer: "Adrian Bailey"
       person_id: "1153"
@@ -355,9 +348,6 @@ people:
       name: "Abe Jacob"
       person_id: "562"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Tom Mallow"
       person_id: "105496"
@@ -673,12 +663,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Your Arms Too Short to Box With God
@@ -730,7 +724,6 @@ No pre-Broadway engagement recorded.
 | Performer | Linda E Young |
 | Performer | Linda Morton |
 | Performer | Marilynn Winbush |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Quincella Swyningan |
 | Performer | Ralph Farrington |
 | Performer | Ray Stephens |
@@ -807,7 +800,6 @@ No guest appearances recorded.
 | Original Producer | Urban Arts Theatre |
 | Producer | Tom Mallow |
 | producer | Tom Mallow |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -867,7 +859,6 @@ No guest appearances recorded.
 | Produced in Association with | James Janek |
 | Technical Consultant | Bob Hungerford |
 | technical consultant | Bob Hungerford |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

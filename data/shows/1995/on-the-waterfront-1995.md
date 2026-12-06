@@ -499,9 +499,6 @@ people:
       name: "TDI Inc"
       person_id: "pbp-tdiinc"
   crew:
-    - role: "national press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press assistant"
       name: "Bill Klemm"
       person_id: "11179"
@@ -643,6 +640,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -806,7 +809,6 @@ No guest appearances recorded.
 | company manager | Mitchell Weiss |
 | general manager | Charlotte W Wilcox |
 | musical coordinator | William Meade |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press assistant | Bill Klemm |
 | production stage manager | Franklin Keysar |
 | production supervisor | Maureen F Gibson |
@@ -823,7 +825,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | Alan Schuster, Fred H. Krones, Hugh Hayes |
 | Stunt and Fight Coordinator | Michael Giansanti |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

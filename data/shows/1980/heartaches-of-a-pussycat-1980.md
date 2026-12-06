@@ -387,7 +387,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Heartaches of a Pussycat
@@ -524,7 +527,6 @@ No orchestra credits recorded.
 | Dramatized | Geneviève Serreau, James Lord |
 | Mask Design | Rostislav Doboujinsky |
 | Original Lighting | André Diot |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

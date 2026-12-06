@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Taxi Durante"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Betty Thayer"
       performer: "Barbara Bement"
       person_id: "8134"
@@ -214,6 +207,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Technique
@@ -251,7 +247,6 @@ No pre-Broadway engagement recorded.
 | Minnie Lou Sanborn | Letitia Marshall |
 | Nancy Faulkner | Beulah Koelsch |
 | Philip Thayer | James W Chapman |
-| Taxi Durante | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Taxi Durante | Paul R. B. Pierson |
 | Tom Faulkner | Philip N Ober |
 | Tom Faulkner | Philip Ober |

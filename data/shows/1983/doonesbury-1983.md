@@ -589,12 +589,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Doonesbury
@@ -758,7 +761,6 @@ No guest appearances recorded.
 | puppets | Edward G Christie |
 | rights holder | Universal Press Syndicate |
 | theatre operator | The Nederlander Organization |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

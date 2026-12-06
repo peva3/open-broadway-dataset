@@ -314,9 +314,6 @@ people:
       name: "Gary Harris"
       person_id: "37712"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Arthur Whitelaw"
       person_id: "7390"
@@ -603,10 +600,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -729,7 +729,6 @@ No guest appearances recorded.
 | Producer | Arthur Whitelaw, Miriam Bienstock |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Lita Starr |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

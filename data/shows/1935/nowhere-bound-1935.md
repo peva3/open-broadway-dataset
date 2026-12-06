@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Grasso"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pat"
       performer: "Donald Beddoe"
       person_id: "84"
@@ -362,6 +355,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Nowhere Bound
@@ -401,7 +400,6 @@ No pre-Broadway engagement recorded.
 | Dobbs | John Alexander |
 | Federal Official | W W Shuttleworth |
 | Federal Official | Walter W Shuttleworth |
-| Grasso | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Grasso | Joseph Monneret De Villard |
 | Guzik | Alexander Danaroff |
 | Ilona | Clara Mahr |

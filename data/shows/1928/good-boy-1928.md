@@ -597,13 +597,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Manhattan"
-      performer: "Milton Douglas"
-      person_id: "82783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Landlady; Chorus"
       performer: "Muriel Greel"
       person_id: "82935"
@@ -656,13 +649,6 @@ people:
     - character: "Movie Doorman; Theatre Doorman; Chorus"
       performer: "Neil Stone"
       person_id: "84169"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Bellboy"
-      performer: "Arthur Sullivan"
-      person_id: "100344"
       billing: null
       start: null
       end: null
@@ -844,6 +830,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Good Boy
@@ -945,7 +937,6 @@ No pre-Broadway engagement recorded.
 | License Clerk; Chorus | Bob Abbott |
 | Ma Meakin | Effie Shannon |
 | Manhattan | Milton Douglas |
-| Manhattan | Milton Douglas |
 | Miss Badger; Chorus | Virginia Case |
 | Movie Doorman; Theatre Doorman; Chorus | Neil Stone |
 | Old Lady | Elsie Percival |
@@ -955,7 +946,6 @@ No pre-Broadway engagement recorded.
 | Pawnbroker; Chorus | Morris Tepper |
 | Policeman | Dick Neely |
 | Policeman; Chorus | Richard Neely |
-| Second Bellboy | Arthur Sullivan |
 | Second Bellboy | Arthur Sullivan |
 | Street Cleaner; Chorus | Howard Raymond |
 | Theatre Treasurer | William Metz |

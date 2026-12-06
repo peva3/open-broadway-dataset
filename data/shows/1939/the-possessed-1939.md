@@ -267,9 +267,6 @@ people:
       name: "M Dobujinsky"
       person_id: "70621"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Chekhov Theatre Productions, Inc."
       person_id: "pbp-chekhovtheatreproductionsinc"
@@ -335,6 +332,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Possessed
@@ -435,7 +438,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Chekhov Theatre Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -101,13 +101,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Vanessa Williams"
-      person_id: "106718"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Leslie Rodriguez Kritzer"
       person_id: "pbp-leslierodriguezkritzer"
       billing: null
@@ -451,9 +444,6 @@ people:
       name: "Jeremy Cunningham"
       person_id: "54722"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
@@ -885,13 +875,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,7 +920,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Tom Wopat |
-| Performer | Vanessa Williams |
 | Performer | Vanessa Williams |
 | Performer | Erin Mackey |
 | Performer | Euan Morton |
@@ -1053,7 +1045,6 @@ No guest appearances recorded.
 | Executive Producer | Sydney Beers |
 | Producer | Roundabout Theatre Company |
 | executive producer | Sydney Beers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1116,7 +1107,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Andy Einhorn |
 | Set Design | Beowulf Boritt |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

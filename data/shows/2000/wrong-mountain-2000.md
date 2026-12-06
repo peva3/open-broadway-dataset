@@ -346,9 +346,6 @@ people:
       name: "Michael Creason"
       person_id: "78555"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lauren Mitchell"
       person_id: "65083"
@@ -556,6 +553,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -679,7 +682,6 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Matt Olin |
 | Producer | American Conservatory Theatre, American Conservatory Theatre of San Francisco, Dodger Theatricals, Lauren Mitchell, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lauren Mitchell |
 
 ## Stage Crew
@@ -716,7 +718,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

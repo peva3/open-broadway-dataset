@@ -770,12 +770,6 @@ people:
       name: "Magic Promotions & Theatricals"
       person_id: "ibdbp-magicpromotionstheatricals"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. billington"
       name: "Benjamin Pearcy"
       person_id: "9435"
@@ -1117,6 +1111,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1332,13 +1333,11 @@ No guest appearances recorded.
 | Production Stage Manager | Thomas P Carr |
 | Production Supervisor | Jerry Herman |
 | Stage Manager | Jim Semmelman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | John Salvatore |
 | assistant to mr. billington | Benjamin Pearcy |
 | casting | Mark Reiner |
 | company manager | Brig Berney |
 | dance captain | Bill Bateman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Dennis Crowley |
 | production stage manager | Thomas P Carr |
 | production supervisor | Jerry Herman |
@@ -1384,7 +1383,6 @@ No guest appearances recorded.
 | Scenic Supervision | Rosaria Sinisi |
 | reed | Frank Santigata |
 | scenic supervisor | Rosaria Sinisi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

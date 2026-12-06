@@ -1577,13 +1577,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1809,7 +1813,6 @@ No orchestra credits recorded.
 | Music | Cy Coleman |
 | Produced in Association With | Irvin Feld, Kenneth Feld, Michael Scharf |
 | Produced in Association with | Steven A. Greenberg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

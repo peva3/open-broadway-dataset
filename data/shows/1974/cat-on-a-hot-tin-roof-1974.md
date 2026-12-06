@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sookey"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child"
       performer: "Amy Borress"
       person_id: "4341"
@@ -280,12 +273,6 @@ people:
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -450,10 +437,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -506,7 +497,6 @@ No pre-Broadway engagement recorded.
 | Maggie | Caroline McWilliams |
 | Maggie | Elizabeth Ashley |
 | Rev. Tooker | Wyman Pendleton |
-| Sookey | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sookey | Sarallen |
 | Unnamed role | Michael Zaslow |
 
@@ -566,8 +556,6 @@ No music credits recorded.
 | --- | --- |
 | Original Producer | The American Shakespeare Theatre |
 | Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -597,7 +585,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

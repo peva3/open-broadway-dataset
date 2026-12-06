@@ -112,12 +112,6 @@ people:
       name: "Laurel Ann Wilson"
       person_id: "65048"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Daniel Kearns"
       person_id: "20964"
@@ -238,6 +232,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -340,8 +340,6 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Koji Okamura |
 | company manager | Daniel Kearns |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
 | stage manager | Lisa Ledwich |
 

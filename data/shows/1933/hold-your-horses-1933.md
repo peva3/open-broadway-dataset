@@ -933,6 +933,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hold Your Horses
@@ -1143,7 +1149,6 @@ No orchestra credits recorded.
 | Music | Arthur Swanstrom, Ben Oakland, Louis Alter, Owen Murphy, Robert A Simon, Robert Russell Bennett |
 | Produced Under the Supervision of | John Shubert |
 | With Many Nonsensical Moments by | Joe Cook |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

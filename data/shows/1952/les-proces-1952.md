@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Le Brigadier"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mademoiselle Burstner"
       performer: "Anne Carrère"
       person_id: "5790"
@@ -210,9 +203,6 @@ people:
       name: "Félix Labisse"
       person_id: "37253"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -277,6 +267,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Les Proces
@@ -316,7 +309,6 @@ No pre-Broadway engagement recorded.
 | La Laveuse | Marie Hélène Dasté |
 | La Laveuse | Marie-Hélène Dasté Dasté |
 | Le Bourreau | Jacques Dacqmine |
-| Le Brigadier | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Le Brigadier | Beauchamp |
 | Le Directeur-Adjoint | Gabriel Cattand |
 | Le Juge D'Instruction | Charles Mahieu |
@@ -365,7 +357,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

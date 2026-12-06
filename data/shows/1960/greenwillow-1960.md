@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Micah Briggs"
-      performer: "Ian Tucker"
-      person_id: "47964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Jack Leigh"
       person_id: "50413"
@@ -929,10 +922,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -996,7 +992,6 @@ No pre-Broadway engagement recorded.
 | Maidy | Elaine Swann |
 | Martha Briggs | Lynn Brinker |
 | Micah Briggs | Edmund Gaynes |
-| Micah Briggs | Ian Tucker |
 | Micah Briggs | Ian Tucker |
 | Mr. Preebs; Singing ensemble | Jordon Howard |
 | Mrs. Hasty; Singing Ensemble | Maggie Task |

@@ -253,12 +253,6 @@ people:
       name: "Peter M Ehrhardt"
       person_id: "89306"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ashton Springer"
       person_id: "7500"
@@ -415,7 +409,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Going Up
@@ -526,10 +523,8 @@ No guest appearances recorded.
 | Associate Producer | James L. D. Roser |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Ashton Springer, Stephens-Weitzenhoffer Productions, William Callahan |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ashton Springer |
 | producer (in association with) | Irwin Meyer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -570,7 +565,6 @@ No orchestra credits recorded.
 | Music | Louis A Hirsch |
 | Produced in Association with | Irwin Meyer, Stephen R. Friedman |
 | Special Consultant | Alfred Simon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

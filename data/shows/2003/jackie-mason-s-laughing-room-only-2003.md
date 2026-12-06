@@ -541,6 +541,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -728,7 +734,6 @@ No guest appearances recorded.
 | Music | Doug Katsaros |
 | Music Copying | David Wolfson, Howard Levitsky, Jody Jarowey, Steven M Alper |
 | Photographer | Bill Milne |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

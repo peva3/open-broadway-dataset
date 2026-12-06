@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eugene Breckenridge"
-      performer: "Donald Gallaher"
-      person_id: "76446"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -218,7 +211,6 @@ No pre-Broadway engagement recorded.
 | Betty Davis | Barbara Beals |
 | Doctor Norris | Alf Helton |
 | Doris Urquehart | Doris Packer |
-| Eugene Breckenridge | Donald Gallaher |
 | Eugene Breckenridge | Donald Gallaher |
 | George Davis | Robert Ober |
 | Helen | Alice Campbell |

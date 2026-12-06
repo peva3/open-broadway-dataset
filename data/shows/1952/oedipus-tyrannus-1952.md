@@ -200,10 +200,6 @@ people:
       name: "Katina Paxinou"
       person_id: "62779"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Sophocles"
       person_id: "pbp-sophocles"
@@ -336,6 +332,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Oedipus Tyrannus

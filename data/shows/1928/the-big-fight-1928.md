@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Snowball"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill"
       performer: "Alan Allyn"
       person_id: "1745"
@@ -434,6 +427,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Big Fight
@@ -500,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Sniffy Joyce | Eddie Mann |
 | Sniffy Joyce | Edward Mann |
 | Snowball | Henry Clark |
-| Snowball | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Snowball | E. J. Le Saint |
 | Snowball | Edward J. Le Saint |
 | Steve Logan | Jack Roseleigh |

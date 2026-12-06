@@ -668,9 +668,6 @@ people:
       name: "Michael Lucyk"
       person_id: "78916"
   producers:
-    - role: "producer (by special arrangement)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Paula Stone"
       person_id: "88184"
@@ -801,6 +798,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sweethearts
@@ -971,7 +974,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Michael Sloane, Paula Stone |
 | producer | Paula Stone |
-| producer (by special arrangement) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

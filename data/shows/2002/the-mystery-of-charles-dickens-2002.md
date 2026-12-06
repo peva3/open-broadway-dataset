@@ -93,12 +93,6 @@ people:
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -267,12 +261,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Mystery of Charles Dickens
@@ -358,11 +355,9 @@ No music credits recorded.
 | Production Supervisor | Elliot Bertoni, Jarid Sumner, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark D Shacket |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Dodger Marketing |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Frank Hartenstein |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -375,7 +370,6 @@ No orchestra credits recorded.
 | Based on Characters from Novels by | Charles Dickens |
 | Commissioned by | ACT Productions, ATG Entertainment |
 | Design | Christopher Woods |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

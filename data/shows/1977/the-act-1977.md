@@ -129,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dan Connors"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of The Boys"
       performer: "Wayne Cilento"
       person_id: "109592"
@@ -313,9 +306,6 @@ people:
       name: "Sydney Guilaroff"
       person_id: "pbp-sydneyguilaroff"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -530,6 +520,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -570,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Boy | Wayne Cilento |
 | Boy | Roger Minami |
 | Charley Price | Mark Goddard |
-| Dan Connors | Barry Nelson |
 | Dan Connors | Barry Nelson |
 | Dance Alternate | Brad Witsger |
 | Dance Alternate | Claudia Asbury |
@@ -657,7 +653,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Feuer &amp; Martin |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 
 ## Stage Crew
@@ -694,7 +689,6 @@ No orchestra credits recorded.
 | Lyrics | Fred Ebb |
 | Music | John Kander |
 | Presented | The Shubert Organization |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

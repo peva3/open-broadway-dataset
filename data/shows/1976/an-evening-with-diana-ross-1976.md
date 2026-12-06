@@ -163,12 +163,6 @@ people:
       name: "Danny O'Donovan"
       person_id: "21196"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press"
       name: "Bud Westman"
       person_id: "13392"
@@ -277,6 +271,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # An Evening With Diana Ross
@@ -380,8 +380,6 @@ No guest appearances recorded.
 | Stage Manager | Michael Coyte |
 | advertising | Matthew Serino |
 | company manager | David Wyler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press | Bud Westman |
 | sound consultant | Trevor Jordan |
 | stage manager | Michael Coyte |

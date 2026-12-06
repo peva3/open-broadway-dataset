@@ -624,10 +624,6 @@ people:
       name: "Leo Ornstein"
       person_id: "pbp-leoornstein"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "bookwriter"
       name: "Michael Cacoyannis"
       person_id: "78515"
@@ -668,9 +664,6 @@ people:
       name: "Norman Bel Geddes"
       person_id: "85359"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Philadelphia Theatre Association, Inc."
       person_id: "pbp-philadelphiatheatreassociationinc"
@@ -752,6 +745,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lysistrata
@@ -911,7 +910,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Philadelphia Theatre Association, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -439,10 +439,7 @@ people:
       role: "costume designer"
       name: "Stanley Simmons"
       person_id: "100957"
-  producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  producers: []
   crew: []
   orchestra: []
   replacements: []
@@ -630,9 +627,7 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No producing and management credits recorded.
 
 ## Stage Crew
 

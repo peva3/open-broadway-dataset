@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Lord Chancellor"
       performer: "Florenz Ames"
       person_id: "34329"
@@ -152,9 +145,6 @@ people:
       name: "RH Burnside"
       person_id: "90787"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -219,6 +209,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Iolanthe
@@ -249,7 +245,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Celia | Mary Roche |
 | Earl of Mountararat | Robert Pitkin |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Boston Opera Company Ensemble |
 | Fleta | Marie Valdez |
 | Iolanthe | Margaret Roy |
@@ -298,7 +293,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

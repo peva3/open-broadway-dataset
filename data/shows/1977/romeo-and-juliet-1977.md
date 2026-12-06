@@ -446,16 +446,10 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "James Bernardi"
       person_id: "51218"
@@ -569,6 +563,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Romeo and Juliet
@@ -708,7 +709,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -722,7 +722,6 @@ No guest appearances recorded.
 | Press Representative | David Roggensack, Susan L Schulman |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Lynn Kressel |
 | circle in the square general press representative | Merle Debuskey |
 | company manager | William Conn |
@@ -745,7 +744,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Textual Advisor | Diana Maddox |
 | music | Jonathan Sanborn |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

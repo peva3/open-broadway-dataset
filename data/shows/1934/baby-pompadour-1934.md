@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "General Sancho Guiterrez"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Calloway"
       performer: "A M Putnam"
       person_id: "284"
@@ -263,6 +256,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Baby Pompadour
@@ -299,7 +298,6 @@ No pre-Broadway engagement recorded.
 | E. Silas Buchanan | Herbert Rawlinson |
 | Elmer Tweed; Jeffries | Maurice Manson |
 | Ferdinand Dike | Robert Lowe |
-| General Sancho Guiterrez | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | General Sancho Guiterrez | Joseph Monneret De Villard |
 | Genevieve | Lillian Brown |
 | George Armstrong | Scott Kolk |

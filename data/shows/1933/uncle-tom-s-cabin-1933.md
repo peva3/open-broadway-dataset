@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Alice MacKenzie"
       person_id: "3367"
       billing: null
@@ -595,6 +588,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Uncle Tom's Cabin
@@ -642,7 +641,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Amy Groesbeck |
 | Ensemble | Janice O'Connell |
 | Ensemble | Kathleen Lockhart |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Nancy Levering |
 | Ensemble | Oswald Hering |
 | Ensemble | Oswald Marshall |

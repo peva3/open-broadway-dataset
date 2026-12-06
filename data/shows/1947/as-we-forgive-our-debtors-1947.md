@@ -177,9 +177,6 @@ people:
       name: "Herbert Brodkin"
       person_id: "46539"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "José Ferrer"
       person_id: "60417"
@@ -247,6 +244,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # As We Forgive Our Debtors
@@ -334,7 +337,6 @@ No music credits recorded.
 | Original Producer | The Experimental Theatre, Inc. |
 | Producer | José Ferrer |
 | producer | José Ferrer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

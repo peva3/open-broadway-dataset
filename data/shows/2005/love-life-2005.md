@@ -90,9 +90,6 @@ people:
       name: "James McMullan"
       person_id: "51906"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "lct musical theatre associate producer"
       name: "Ira Weitzman"
       person_id: "48377"
@@ -290,6 +287,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -372,7 +375,6 @@ No guest appearances recorded.
 | LCT Musical Theater Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -421,7 +423,6 @@ No guest appearances recorded.
 | --- | --- |
 | Lighting Consultant | Michael Spadaro |
 | lct management assistant | Beth Dembrow |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

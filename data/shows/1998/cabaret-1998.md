@@ -1254,9 +1254,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Barbara Crompton"
       person_id: "8189"
@@ -3708,13 +3705,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4044,7 +4045,6 @@ No guest appearances recorded.
 | Roundabout Company Manager | Denys Baker, Peilin Chou |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Jon Krause |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jenny Dewar |
 | casting | Pat McCorkle |
 | company manager | Barbara Crompton |

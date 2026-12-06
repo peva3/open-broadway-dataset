@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mimi Chester"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Josie Huggins"
       performer: "Blanche Ring"
       person_id: "11846"
@@ -513,6 +506,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Right This Way
@@ -583,7 +582,6 @@ No pre-Broadway engagement recorded.
 | Leland | Hugh Ellsworth |
 | Lissa | Leona Stephens |
 | Lissa; Peasant Vendor | Leona Stephens |
-| Mimi Chester | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mimi Chester | Tamara |
 | Phil Doane | Henry Arthur |
 | Rich Traveler | Jack Gilchrist |

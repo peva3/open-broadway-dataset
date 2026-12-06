@@ -527,13 +527,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Archie Beaton"
-      performer: "Elliot Sullivan"
-      person_id: "90498"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Mary Thompson"
       person_id: "76299"
@@ -667,9 +660,6 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Lowal Corp"
       person_id: "69687"
@@ -731,7 +721,7 @@ synopsis:
   source: "playbill"
   url: "https://playbill.com/production/brigadoon-adelphi-theatre-vault-0000003746"
 awards:
-  - id: "tony-1958-scenic-designer-04"
+  - id: "tony-1958-scenic-designer-04-bway-3690"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -784,6 +774,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -822,7 +819,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andrew MacLaren | Russell Gaige |
 | Angus McGuffie | Guy Gordon |
-| Archie Beaton | Elliot Sullivan |
 | Archie Beaton | Elliot Sullivan |
 | Bagpiper | Duncan MacGaskill |
 | Charlie Dalrymple | Robert Rounseville |
@@ -953,7 +949,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Lowal Corp |
 
 ## Stage Crew

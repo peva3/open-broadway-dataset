@@ -591,12 +591,6 @@ people:
       name: "Lorin E Price"
       person_id: "68667"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press assistant"
       name: "Abby Quinn Hirsch"
       person_id: "542"
@@ -806,10 +800,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -994,8 +991,6 @@ No guest appearances recorded.
 | assistant stage manager | Lee Welling |
 | assistant to mr. layton | Wakefield Poole |
 | casting | Carol Capelletti |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press assistant | Abby Quinn Hirsch |
 | press representative | Martin Shwartz |
 | production assistant | Paula Lorge |

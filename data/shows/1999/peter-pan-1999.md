@@ -523,15 +523,6 @@ people:
       name: "La Mirada Theatre for the Performing Arts"
       person_id: "pbp-lamiradatheatrefortheperformingarts"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "national press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate general manager"
       name: "David Auster"
       person_id: "21510"
@@ -804,13 +795,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -993,14 +988,11 @@ No guest appearances recorded.
 | Production Stage Manager | Michael McEowen |
 | Stage Manager | Michael McEowen |
 | Technical Supervisor | David Benken |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Gina Farina |
 | associate general manager | David Auster |
 | casting | Julia Flores |
 | company manager | Robert Tevyaw |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McEowen |
 | technical supervisor | David Benken |
 
@@ -1019,7 +1011,6 @@ No orchestra credits recorded.
 | Flying Illusionist | Paul Rubin |
 | Lyrics | Carolyn Leigh |
 | Special Effects | ZFX, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

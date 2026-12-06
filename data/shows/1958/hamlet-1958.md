@@ -495,6 +495,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Hamlet
@@ -647,7 +651,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Musical Accompaniment | Gordon Jacob |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

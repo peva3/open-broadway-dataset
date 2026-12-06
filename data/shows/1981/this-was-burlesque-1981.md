@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ann Corio"
       person_id: "5227"
       billing: null
@@ -356,6 +349,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # This Was Burlesque
@@ -403,7 +402,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jerry Kurland |
 | Performer | Lili Chanel |
 | Performer | Marilyn Simon |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Phil Ford |
 | Performer | "Patrick" The All American Stripper |
 

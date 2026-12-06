@@ -167,9 +167,6 @@ people:
       name: "Rollo Lloyd"
       person_id: "95552"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Barbour, Conrad &amp; Bryant"
       person_id: "pbp-barbourconradampbryant"
@@ -231,6 +228,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Arabian
@@ -311,7 +314,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Barbour, Conrad &amp; Bryant |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

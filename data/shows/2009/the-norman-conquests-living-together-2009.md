@@ -551,6 +551,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -713,7 +719,6 @@ No orchestra credits recorded.
 | Video Design | Duncan McLean |
 | dialect consultant | Elizabeth A Smith |
 | general management (uk) | Diane Benjamin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -207,10 +207,6 @@ people:
       name: "Theodore Antoniou"
       person_id: "104111"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Sophocles"
       person_id: "pbp-sophocles"
@@ -247,9 +243,6 @@ people:
       name: "Dionysis Fotopoulos"
       person_id: "23636"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Greek National Theatre"
       person_id: "41868"
@@ -326,6 +319,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Oedipus Rex
@@ -430,7 +429,6 @@ No guest appearances recorded.
 | Original Producer | Greek National Theatre |
 | Producer | Mel Howard, World Festival Corporation |
 | producer | Mel Howard |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Greek National Theatre |
 
 ## Stage Crew

@@ -74,9 +74,6 @@ people:
       name: "Robert Mengel"
       person_id: "94535"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Barbara Dubbs"
       person_id: "8201"
@@ -181,6 +178,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Victor Borge Holiday Show on Broadway
@@ -251,7 +255,6 @@ No direction and choreography credits recorded.
 | Assistant to the Producer | Barbara Dubbs |
 | Producer | Music Fair Productions, Inc. |
 | assistant to the producer | Barbara Dubbs |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -281,7 +284,6 @@ No orchestra credits recorded.
 | Book | Victor Borge |
 | Exclusive Representation | Gurtman &amp; Murtha Associates |
 | Tour Manager | Ronald Borge |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

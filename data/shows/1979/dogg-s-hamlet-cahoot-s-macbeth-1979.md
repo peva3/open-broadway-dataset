@@ -229,9 +229,6 @@ people:
       name: "Howard Eaton"
       person_id: "47395"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "James Ware"
       person_id: "52276"
@@ -358,6 +355,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dogg's Hamlet, Cahoot's Macbeth
@@ -457,7 +460,6 @@ No music credits recorded.
 | Associate Producer | James Ware |
 | Producer | Inter-Action's British American Repertory Company |
 | associate producer | James Ware |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -488,7 +490,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Design | Norman Coates |
 | Public Relations | Seymour Krawitz &amp; Co. |
-| public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Paul B Berkowsky |
 
 ## Box Office

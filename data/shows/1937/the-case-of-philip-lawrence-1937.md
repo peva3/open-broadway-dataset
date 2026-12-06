@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Racy Green"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martha \"Mom\" Robbins"
       performer: "Alberta Perkins"
       person_id: "2319"
@@ -308,9 +301,6 @@ people:
       name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
@@ -372,6 +362,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Case of Philip Lawrence
@@ -429,7 +425,6 @@ No pre-Broadway engagement recorded.
 | Nancy | Fraulein Alford |
 | Phil Lawrence | Maurice Ellis |
 | Prosecuting Attorney | Bertram Miller |
-| Racy Green | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Racy Green | Gerald De La Fontaine |
 | Rev. Stowe | J Louis Johnson |
 | Second Bodyguard | Walter Duke |
@@ -473,7 +468,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Braxton"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tiny"
       performer: "Brent Jennings"
       person_id: "12757"
@@ -385,10 +378,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -423,7 +419,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Braxton | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Braxton | Howard E. Rollins, Jr. |
 | Eldridge | Richard Gant |
 | Father | Frank Adu |
@@ -523,7 +518,6 @@ No orchestra credits recorded.
 | Produced In Association with | The Shubert Organization |
 | Produced in Association with | Ron Dante |
 | Special Movement Consultant | John Parks |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

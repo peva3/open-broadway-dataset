@@ -293,9 +293,6 @@ people:
       name: "Rose Bogdanoff"
       person_id: "96060"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "T Edward Hambleton"
       person_id: "102772"
@@ -367,6 +364,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Great Campaign
@@ -479,7 +482,6 @@ No music credits recorded.
 | Original Producer | The Experimental Theatre, Inc. |
 | Producer | T Edward Hambleton |
 | producer | T Edward Hambleton |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

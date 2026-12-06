@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Centurion"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The 2nd Money Changer; The Beggar"
       performer: "Joseph Wiseman"
       person_id: "60114"
@@ -335,9 +328,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -403,6 +393,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Journey to Jerusalem
@@ -460,7 +453,6 @@ No pre-Broadway engagement recorded.
 | The 2nd Money Changer; The Beggar | Joseph Wiseman |
 | The Beggar | Joseph Wiseman |
 | The Centurion | Karl Malden |
-| The Centurion | Karl Malden |
 | The Dove Woman | Juliet Talbot |
 | The Fruit Seller | Joseph Blanton |
 | The Greek Woman | Fay Baker |
@@ -517,7 +509,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -351,10 +351,6 @@ people:
       name: "Jean Giraudoux"
       person_id: "53568"
     - department: "direction"
-      role: "director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -598,13 +594,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -715,7 +714,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Alfred De Liagre, Jr. |
-| director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

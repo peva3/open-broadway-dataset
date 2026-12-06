@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Servant"
       performer: "Andre Schlesser"
       person_id: "4554"
@@ -233,9 +226,6 @@ people:
       name: "Leon Gischia"
       person_id: "66211"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -327,6 +317,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marie Tudor
@@ -376,7 +372,6 @@ No pre-Broadway engagement recorded.
 | Master Eneas Dulverton | Georges Riquier |
 | Servant | Andre Schlesser |
 | Simone Renard | Philippe Noiret |
-| Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -428,7 +423,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

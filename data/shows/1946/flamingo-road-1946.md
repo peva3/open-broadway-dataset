@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dan Curtis"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,6 +281,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Flamingo Road
@@ -321,7 +320,6 @@ No pre-Broadway engagement recorded.
 | Another Girl | Sally Carthage |
 | Boatright | Olvester Polk |
 | Burrell Lassen | Tom Morrison |
-| Dan Curtis | Philip Bourneuf |
 | Dan Curtis | Philip Bourneuf |
 | Fielding Carlisle | Lauren Gilbert |
 | Goldie | Martha Jensen |

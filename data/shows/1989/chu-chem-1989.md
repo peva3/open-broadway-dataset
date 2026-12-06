@@ -633,12 +633,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Chu Chem
@@ -823,7 +826,6 @@ No guest appearances recorded.
 | Music | Mitch Leigh |
 | Photographer | Carol Rosegg, Martha Swope and Associates |
 | Wind Synthesizer | William Meade |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

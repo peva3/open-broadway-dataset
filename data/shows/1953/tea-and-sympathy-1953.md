@@ -168,9 +168,6 @@ people:
       name: "Anna Hill Johnstone"
       person_id: "5570"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Mary K Frank"
       person_id: "75937"
@@ -339,10 +336,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -439,7 +439,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mary K Frank |
 
 ## Stage Crew

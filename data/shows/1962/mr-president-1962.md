@@ -1030,6 +1030,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1279,7 +1285,6 @@ No orchestra credits recorded.
 | Musical Underscoring | Jay Blackton |
 | Orchestra Supervisor | Sol Gusikoff |
 | copyist | Tom Brown |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

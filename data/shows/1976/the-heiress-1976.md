@@ -248,12 +248,6 @@ people:
       name: "The Kennedy Center Xerox Corporation"
       person_id: "pbp-thekennedycenterxeroxcorporation"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -371,7 +365,11 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Heiress
@@ -487,9 +485,7 @@ No music credits recorded.
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Stage Manager | Joe Lorden |
 | Technical Supervisor | Mitch Miller |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Joe Lorden |
 | technical supervisor | Mitch Miller |
 
@@ -502,7 +498,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on the novel "Washington Square" | Henry James |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

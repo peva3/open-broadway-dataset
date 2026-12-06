@@ -100,10 +100,6 @@ people:
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
@@ -228,6 +224,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # You Touched Me
@@ -296,7 +298,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -330,7 +331,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From A Story By | D. H. Lawrence |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

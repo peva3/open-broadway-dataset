@@ -191,10 +191,6 @@ people:
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
@@ -310,6 +306,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Three Sisters
@@ -395,7 +398,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

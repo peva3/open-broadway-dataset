@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Decker"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mike Decker"
       performer: "Douglass Watson"
       person_id: "25774"
@@ -154,9 +147,6 @@ people:
       name: "Ben Edwards"
       person_id: "9169"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -253,6 +243,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sunday Breakfast
@@ -283,7 +279,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A State Trooper | Jim Nolan |
 | Anne Decker | Cloris Leachman |
-| George Decker | Anthony Ross |
 | George Decker | Anthony Ross |
 | Martha Decker | Margaret Feury |
 | Mary Jo Decker | Jada Rowland |
@@ -335,7 +330,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -358,9 +352,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

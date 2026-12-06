@@ -227,9 +227,6 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -396,12 +393,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Fools
@@ -519,7 +519,6 @@ No guest appearances recorded.
 | Sound Consultant | Thomas Morse |
 | Stage Manager | Cathy B Blaser |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeff Abbott |
 | associate general manager | Bruce Birkenhead |
 | casting | TNI Casting |

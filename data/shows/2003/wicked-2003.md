@@ -3318,9 +3318,6 @@ people:
       name: "Universal Pictures"
       person_id: "106438"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "second assistant stage manager"
       name: "Andrew Neal"
       person_id: "4769"
@@ -11339,13 +11336,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -12234,7 +12235,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Susan Sampliner |
 | dance captain | Jonathan Warren |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation supervisor | Miller Music Services |
 | musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |

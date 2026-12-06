@@ -611,6 +611,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # I Remember Mama
@@ -803,7 +809,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Technical Coordinator | Arthur P Siccardi |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

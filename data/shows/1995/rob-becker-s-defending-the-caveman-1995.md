@@ -81,12 +81,6 @@ people:
       name: "Contemporary Productions, Inc."
       person_id: "ibdbp-contemporaryproductionsinc"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Jason Lindhorst"
       person_id: "53151"
@@ -738,6 +732,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -815,9 +815,7 @@ No design credits recorded.
 | Company Manager | Todd Grove |
 | General Press Representative | Merle Frimark |
 | Production Stage Manager | Jason Lindhorst |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Todd Grove |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jason Lindhorst |
 
 ## Orchestra

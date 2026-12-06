@@ -239,10 +239,6 @@ people:
       name: "Kenyon Nicholson"
       person_id: "63539"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -343,6 +339,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Out West of Eighth
@@ -432,7 +434,6 @@ No direction and choreography credits recorded.
 | Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management

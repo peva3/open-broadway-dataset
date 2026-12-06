@@ -492,13 +492,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Rose"
-      person_id: "69708"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps de Ballet; Ensemble"
       performer: "Jane Shore"
       person_id: "52756"
@@ -630,9 +623,6 @@ people:
       name: "Robin Ironside"
       person_id: "95142"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
@@ -744,6 +734,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Midsummer Night's Dream
@@ -823,7 +820,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ivan Baptie |
 | Ensemble | Jeremy Geidt |
 | Ensemble | Kenneth Melville |
-| Ensemble | David Rose |
 | Ensemble | Michael Hayes |
 | Ensemble | Barbara Leigh Hunt |
 | Ensemble | Rosemary Moore |
@@ -901,7 +897,6 @@ No guest appearances recorded.
 | Original Producer | The Old Vic Theatre |
 | Presenter | S Hurok |
 | presenter | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
 ## Stage Crew

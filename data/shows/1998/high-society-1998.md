@@ -585,9 +585,6 @@ people:
       name: "Matthew Anderson"
       person_id: "ibdbp-matthewanderson"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Bill Haber"
       person_id: "11140"
@@ -1207,13 +1204,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1388,7 +1389,6 @@ No guest appearances recorded.
 | associate producer | Kevin C Whitman |
 | producer | Dodger Endemol Theatricals |
 | producer (in association with) | Bill Haber |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1476,7 +1476,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Rehearsal Pianist | Glen Kelly, Paul Ford |
 | Set Design | Loy Arcenas |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

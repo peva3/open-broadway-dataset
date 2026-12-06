@@ -141,9 +141,6 @@ people:
       name: "Sean O'Casey"
       person_id: "99162"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Abbey Theatre"
       person_id: "103659"
@@ -214,6 +211,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Plough and the Stars
@@ -294,7 +297,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | The Abbey Theatre, The Abbey Theatre of Dublin |
 | producer | The Abbey Theatre |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

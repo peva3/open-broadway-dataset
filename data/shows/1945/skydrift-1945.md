@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Robert A. Kane"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -187,10 +180,6 @@ people:
       role: "Director"
       name: "Roy Hargrave"
       person_id: "96546"
-    - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "Scenic Design"
       name: "Motley"
@@ -272,6 +261,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Skydrift
@@ -317,7 +312,6 @@ No pre-Broadway engagement recorded.
 | Private Nickie Bucelli | Carl Specht |
 | Private Paul Rennard | Paul Crabtree |
 | Sergeant Robert A. Kane | Alfred Ryder |
-| Sergeant Robert A. Kane | Alfred Ryder |
 | Waiter | David Stewart |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -354,7 +348,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

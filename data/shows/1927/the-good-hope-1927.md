@@ -176,9 +176,6 @@ people:
       name: "Hermann Heijermans"
       person_id: "46862"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
@@ -243,6 +240,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Good Hope
@@ -329,7 +332,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Civic Repertory Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

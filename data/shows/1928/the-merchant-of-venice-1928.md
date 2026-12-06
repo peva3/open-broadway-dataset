@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shylock"
-      performer: "George Arliss"
-      person_id: "82712"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Old Gobbo; Tubal"
       performer: "Henry Morrell"
       person_id: "46289"
@@ -297,7 +290,6 @@ No pre-Broadway engagement recorded.
 | Portia | Peggy Wood |
 | Prince of Morocco | David Leonard |
 | Salarino | Sydney Booth |
-| Shylock | George Arliss |
 | Shylock | George Arliss |
 | Solanio | Hardie Albright |
 | Stephano | Alan Willey |

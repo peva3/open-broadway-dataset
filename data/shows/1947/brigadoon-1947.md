@@ -464,13 +464,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Hayes Gordon"
-      person_id: "90507"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Sword Dancer"
       performer: "Roland Guerard"
       person_id: "95499"
@@ -509,20 +502,6 @@ people:
     - character: "MacGregor; Singer"
       performer: "Earl Redding"
       person_id: "26424"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Stanley Simmons"
-      person_id: "100957"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Archie Beaton"
-      performer: "Elliot Sullivan"
-      person_id: "90498"
       billing: null
       start: null
       end: null
@@ -983,13 +962,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1028,11 +1010,9 @@ No pre-Broadway engagement recorded.
 | Andrew MacLaren | Edward Cullen |
 | Angus McGuffie | Walter Scheff |
 | Archie Beaton | Elliot Sullivan |
-| Archie Beaton | Elliot Sullivan |
 | Bagpiper | James MacFadden |
 | Bagpiper | Arthur Horn |
 | Charlie Dalrymple | Lee Sullivan |
-| Dancer | Stanley Simmons |
 | Dancer | Stanley Simmons |
 | Dancer | William Weber |
 | Dancer | Charles McCraw |
@@ -1091,7 +1071,6 @@ No pre-Broadway engagement recorded.
 | Singer | Mark Kramer |
 | Singer | Michael Raymond |
 | Singer | Paul Valin |
-| Singer | Hayes Gordon |
 | Singer | Robert Lussier |
 | Singer | Shirley Robbins |
 | Singer; Stuart Dalrymple | Delbert Anderson |

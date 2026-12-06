@@ -457,13 +457,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vocal Ensemble"
-      performer: "Frank Whitmore"
-      person_id: "99422"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Desiree Artot"
       performer: "Anne Marie Biggs"
@@ -779,6 +772,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -874,7 +873,6 @@ No pre-Broadway engagement recorded.
 | Vocal Ensemble | Maryde Buscher |
 | Vocal Ensemble | Barbara Weaver |
 | Vocal Ensemble | Bernie Koveler |
-| Vocal Ensemble | Frank Whitmore |
 | Vocal Ensemble | Marydee Buscher |
 
 Roles are alphabetical; the source does not preserve billing order.

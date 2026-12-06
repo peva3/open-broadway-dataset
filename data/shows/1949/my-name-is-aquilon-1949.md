@@ -125,10 +125,6 @@ people:
       name: "Robert B Sinclair"
       person_id: "93721"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
@@ -221,6 +217,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # My Name Is Aquilon
@@ -294,7 +296,6 @@ No music credits recorded.
 | Costume Designer | Castillo, Valentina |
 | Scenic Design | Stewart Chaney |
 | Scenic Designer | Stewart Chaney |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management

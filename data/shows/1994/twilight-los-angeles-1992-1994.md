@@ -158,9 +158,6 @@ people:
       name: "Julie Overskei"
       person_id: "ibdbp-julieoverskei"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Jo Lynne Worley"
       person_id: "55796"
@@ -533,13 +530,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -639,7 +640,6 @@ No guest appearances recorded.
 | Producer | Benjamin Mordecai, Center Theatre Group, Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director), George C Wolfe, Laura Rafaty, Mark Taper Forum, New York Shakespeare Festival, Ric Wanetik, The Joseph Papp Public Theater, The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer) |
 | producer | Ric Wanetik |
 | producer (in association with) | Jo Lynne Worley |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -675,7 +675,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conception | Anna Deavere Smith |
 | Video Design | batwin + robin productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

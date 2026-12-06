@@ -928,6 +928,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1185,7 +1191,6 @@ No guest appearances recorded.
 | Music | Tom Kitt |
 | Music Copying | Emily Grishman Music Preparation |
 | comapny manager | Brig Berney |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

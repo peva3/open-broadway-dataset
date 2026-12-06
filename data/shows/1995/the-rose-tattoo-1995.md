@@ -377,9 +377,6 @@ people:
       name: "John Aitchison"
       person_id: "56750"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Consulting Producer"
       name: "Paul Libin"
       person_id: "87782"
@@ -387,9 +384,6 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -603,13 +597,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -741,7 +739,6 @@ No music credits recorded.
 | --- | --- |
 | Consulting Producer | Paul Libin |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -755,7 +752,6 @@ No music credits recorded.
 | General Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Peggy Peterson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Hare |
 | casting | Amy Schecter |
 | circle in the square general manager | Don Roe |

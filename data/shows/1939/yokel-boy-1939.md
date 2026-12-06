@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Minute Man from Lexington"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yokel Girl"
       performer: "Alice Malteur"
       person_id: "3372"
@@ -735,6 +728,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yokel Boy
@@ -801,7 +800,6 @@ No pre-Broadway engagement recorded.
 | Minute Man from Lexington | Harold Woodward |
 | Minute Man from Lexington | Joseph Peterson |
 | Minute Man from Lexington | Louis Salmon |
-| Minute Man from Lexington | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Minute Man from Lexington | Phil Crosbie |
 | Minute Man from Lexington | Roy Johnston |
 | Minute Man from Lexington | James L. A. Burrell |

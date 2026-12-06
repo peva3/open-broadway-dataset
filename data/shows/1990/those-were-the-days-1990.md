@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Orchestra"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Bruce Adler"
       person_id: "13115"
@@ -650,13 +643,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -687,7 +683,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Orchestra | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Stuart Zagnit |
 | Performer | Bruce Adler |
 | Performer | Eleanor Reissa |

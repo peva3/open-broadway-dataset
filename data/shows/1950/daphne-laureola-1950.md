@@ -171,10 +171,6 @@ people:
       name: "Murray MacDonald"
       person_id: "83048"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -339,6 +335,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -429,7 +431,6 @@ No guest appearances recorded.
 | Lighting Designer | Ralph Alswang |
 | Scenic Design | Roger K Furse, Roger Ramsdell |
 | Scenic Designer | Roger Furse, Roger Ramsdell |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 | scenic designer | Roger Ramsdell |
 

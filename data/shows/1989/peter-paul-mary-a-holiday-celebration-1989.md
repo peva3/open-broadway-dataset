@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bassist"
       performer: "Dick Kniss"
       person_id: "23488"
@@ -91,9 +84,6 @@ people:
       name: "Robert Mengel"
       person_id: "94535"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Ken Fritz"
       person_id: "63158"
@@ -189,6 +179,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Peter, Paul & Mary "A Holiday Celebration"
@@ -218,7 +212,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bassist | Dick Kniss |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | New York Choral Society and Orchestra |
 | Performer | Peter, Paul &amp; Mary |
 
@@ -262,7 +255,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Music Fair Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ken Fritz |
 
 ## Stage Crew
@@ -292,7 +284,6 @@ No orchestra credits recorded.
 | Graphics | George Leavitt, Milton Glaser |
 | Produced in Association with | Ken Fritz |
 | Sound Engineer | Dave Tkachuk |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

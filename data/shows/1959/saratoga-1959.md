@@ -443,13 +443,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Editor; M. Begué; Mr. Gould"
       performer: "Truman Gaige"
       person_id: "106273"
@@ -823,6 +816,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -910,7 +909,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Oran Osburn |
 | Ensemble | Beatrice Bushkin |
 | Ensemble | Paul Dixon |
-| Ensemble | John Ford |
 | Ensemble; Fabric Salesman | Barney Johnston |
 | Ensemble; Haberdashery Clerk | Frank Green |
 | Ensemble; Léon; The Drapery Man | Mark Zeller |

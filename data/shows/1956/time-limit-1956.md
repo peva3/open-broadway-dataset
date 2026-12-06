@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sentry"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Capt. Gus Jablonski"
       performer: "Alfred Sander"
       person_id: "3049"
@@ -238,9 +231,6 @@ people:
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
@@ -338,6 +328,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Time Limit!
@@ -383,7 +379,6 @@ No pre-Broadway engagement recorded.
 | Prisoner of War | John Horrigan |
 | Prisoner of War | Paul Carr |
 | Prisoner of War | Robert Dowdell |
-| Sentry | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | T/Sgt. Charles Baker | Frank Aletter |
 | WAC Corporal Jean Evans | Allyn Ann McLerie |
 | WAC Corporal Jean Evans | Allyn McLerie |
@@ -434,7 +429,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -458,7 +452,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

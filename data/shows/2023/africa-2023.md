@@ -564,10 +564,11 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

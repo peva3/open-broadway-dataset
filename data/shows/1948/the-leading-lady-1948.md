@@ -191,10 +191,6 @@ people:
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -290,6 +286,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Leading Lady
@@ -374,7 +376,6 @@ No music credits recorded.
 | Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management

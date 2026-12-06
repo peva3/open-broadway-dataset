@@ -195,9 +195,6 @@ people:
       name: "Reginald Denham"
       person_id: "92035"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Charles Dillingham"
       person_id: "16177"
@@ -270,6 +267,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Suspense
@@ -362,7 +365,6 @@ No design credits recorded.
 | Associated Producer | Hutter &amp; MacGregor of London |
 | Producer | Charles Dillingham |
 | producer | Charles Dillingham |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

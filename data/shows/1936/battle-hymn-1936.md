@@ -615,9 +615,6 @@ people:
       name: "Howard Bay"
       person_id: "47356"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
@@ -679,6 +676,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Battle Hymn
@@ -826,7 +829,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

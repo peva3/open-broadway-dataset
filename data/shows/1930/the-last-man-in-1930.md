@@ -106,17 +106,10 @@ people:
       name: "W B Maxwell"
       person_id: "108336"
     - department: "direction"
-      role: "director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Rev. Robert M. Gibson"
       person_id: "pbp-revrobertmgibson"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
@@ -181,6 +174,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Last Man In
@@ -242,7 +238,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Rev. Robert M. Gibson |
-| director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
@@ -254,7 +249,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | Walter Hartwig |
 | producer | Walter Hartwig |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

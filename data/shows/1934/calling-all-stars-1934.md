@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"I've Nothing to Offer\" Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Al Bernie"
       person_id: "1542"
@@ -1012,6 +1005,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Calling All Stars
@@ -1061,7 +1060,6 @@ No pre-Broadway engagement recorded.
 | "I'd Like to Dunk You in My Coffee" Performer | Mitzi Mayfair |
 | "I'm Stepping Out of the Picture" Performer | Gertrude Niesen |
 | "I'm Stepping Out of the Picture" Performer; "Just Mention Joe" Performer | Gertrude Niesen |
-| "I've Nothing to Offer" Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "I've Nothing to Offer" Dancer | Patricia Bowman |
 | "I've Nothing to Offer" Dancer; "Just Mention Joe" Dancer | Patricia Bowman |
 | "I've Nothing to Offer" Performer; "My Old Hoss" Performer; "Straw Hat in the Rain" Performer | Everett Marshall |

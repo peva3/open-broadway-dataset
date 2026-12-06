@@ -1119,9 +1119,6 @@ people:
       name: "Bonnie Comley"
       person_id: "12408"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -2409,13 +2406,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2731,7 +2732,6 @@ No guest appearances recorded.
 | company manager | Bruce Klinger |
 | dance captain | Thomas Titone |
 | dialect coach | Kate Wilson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Barlow Hartman Public Relations |
 | moving light programmer | David Arch |
 | music copyist | Emily Grishman Music Preparation |

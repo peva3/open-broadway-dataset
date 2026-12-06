@@ -213,13 +213,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lazar Wolf"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Rick Friesen"
       person_id: "93322"
@@ -797,6 +790,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fiddler on the Roof
@@ -860,7 +860,6 @@ No pre-Broadway engagement recorded.
 | Grandma Tzeitel; Yussel | Duane Bodin |
 | Hodel | Christopher Callen |
 | Label | Tog Richards |
-| Lazar Wolf | Paul Lipson |
 | Lazar Wolf | Paul Lipson |
 | Mendel | Paul A Corman |
 | Mirala | Maureen Sadusk |
@@ -1013,7 +1012,6 @@ No orchestra credits recorded.
 | Lyrics | Sheldon Harnick |
 | Music | Jerry Bock |
 | Produced in Association with | Theatre Now, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

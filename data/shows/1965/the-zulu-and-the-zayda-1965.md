@@ -327,10 +327,6 @@ people:
       name: "Dore Schary"
       person_id: "24571"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "settings/lighting"
       name: "Jean Eckart"
       person_id: "53529"
@@ -461,6 +457,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Zulu and the Zayda
@@ -580,7 +582,6 @@ No guest appearances recorded.
 | Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jean Eckart |
 
 ## Producing and Management

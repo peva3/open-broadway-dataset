@@ -847,9 +847,6 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (additional)"
       name: "Scott Rudin"
       person_id: "99051"
@@ -869,12 +866,6 @@ people:
       name: "Wiley Hausam"
       person_id: "109858"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -1284,13 +1275,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1503,7 +1498,6 @@ No guest appearances recorded.
 | Public Theater/NYSF Artistic Producer | Rosemarie Tichler |
 | Public Theater/NYSF Producer | George C Wolfe |
 | nysf associate producer | Wiley Hausam |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (additional) | Scott Rudin |
 
 ## Stage Crew
@@ -1530,7 +1524,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | associate company manager | Percy Gibson |
 | company manager | Julie Crosby |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
@@ -1540,7 +1533,6 @@ No guest appearances recorded.
 | production manager | Peter Fulbright |
 | production supervisor | Bonnie Panson |
 | stage manager | Kenneth J McGee |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1576,7 +1568,6 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg, Lois Greenfield, Michal Daniel |
 | music | Leonard Bernstein |
 | rehearsal pianist | Matthew Sklar |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

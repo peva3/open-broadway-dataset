@@ -172,9 +172,6 @@ people:
       name: "Louis Kennel"
       person_id: "69152"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American Plays and Players, Inc."
       person_id: "pbp-americanplaysandplayersinc"
@@ -237,6 +234,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Little Black Book
@@ -320,7 +323,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Plays and Players, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

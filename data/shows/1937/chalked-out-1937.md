@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patsy"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -356,6 +349,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Chalked Out
@@ -402,7 +401,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Stone | Mabel Montgomery |
 | Officer Black | Frank Lindsay |
 | Officer Carter | Tom Tully |
-| Patsy | David Hughes |
 | Patsy | David Hughes |
 | Pop | Frank Jaquet |
 | Principal Keeper (P.K.) | Leo Kennedy |

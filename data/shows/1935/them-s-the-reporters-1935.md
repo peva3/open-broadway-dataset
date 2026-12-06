@@ -116,9 +116,6 @@ people:
       name: "Karl Amend"
       person_id: "61876"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Fourth Estate Productions, Inc."
       person_id: "pbp-fourthestateproductionsinc"
@@ -180,6 +177,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Them's the Reporters
@@ -254,7 +257,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Fourth Estate Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

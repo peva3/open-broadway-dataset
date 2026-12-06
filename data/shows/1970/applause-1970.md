@@ -762,9 +762,6 @@ people:
       name: "Lawrence Kasha"
       person_id: "65327"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Bonnie Walker"
       person_id: "12453"
@@ -1260,10 +1257,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1486,7 +1487,6 @@ No guest appearances recorded.
 | Production Associate | Phyllis Dukore |
 | Production Stage Manager | Donald Christy, Robert L Borod, Terence J. Little, Terence Little |
 | Stage Manager | Donald Christy, Lanier Davis |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Howard Kahl |
 | assistant to miss musser | Ken Billington |
 | assistant to mr. aghayan | Harry Curtis |

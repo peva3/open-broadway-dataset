@@ -569,9 +569,6 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement)"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -1798,13 +1795,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1984,7 +1985,6 @@ No guest appearances recorded.
 | NYSF Executive Producer | Joey Parnes |
 | Producer | George C Wolfe, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | nysf associate producer | Wiley Hausam |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | The Shubert Organization |
 
 ## Stage Crew
@@ -2043,7 +2043,6 @@ No guest appearances recorded.
 | Rehearsal Drummer | Leroy Clouden |
 | Rehearsal Pianist | Lafayette Harris |
 | nysf artistic associate | Kevin Kline |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

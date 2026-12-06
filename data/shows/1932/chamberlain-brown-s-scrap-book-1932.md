@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialty Dancers"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Knickerbocker"
       performer: "Almira Sessions"
       person_id: "3997"
@@ -723,6 +716,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Chamberlain Brown's Scrap Book
@@ -820,7 +819,6 @@ No pre-Broadway engagement recorded.
 | Phil | Francis Lyman |
 | Pianist | Paul Taubman |
 | Sir Francis Leveson | Pierre Watkins |
-| Specialty Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty Dancers | 3 Flashes of Lightning |
 | Spirit of Dramatic Stock; The Noises | Peter Smallwood |
 | Station Announcer | Jonathan Hole |

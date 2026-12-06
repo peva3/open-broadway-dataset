@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marishka Tarasov"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Reporter"
       performer: "Al Downing"
       person_id: "1561"
@@ -311,10 +304,6 @@ people:
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -402,6 +391,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Free For All
@@ -446,7 +441,6 @@ No pre-Broadway engagement recorded.
 | Joan Summer | Dorris Groday |
 | Joe Butler | David Hutcheson |
 | Marie Sinnot | Lilian Bond |
-| Marishka Tarasov | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Marishka Tarasov | Tamara |
 | Michael Byrne | Peter Higgins |
 | Miner | Clair Kramer |
@@ -504,7 +498,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management

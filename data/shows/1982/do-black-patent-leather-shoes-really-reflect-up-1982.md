@@ -351,12 +351,6 @@ people:
       name: "Daniel A. Golman"
       person_id: "pbp-danielagolman"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Alan Coleridge"
       person_id: "1787"
@@ -506,6 +500,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -653,8 +653,6 @@ No guest appearances recorded.
 | assistant stage manager | Carol Estey |
 | casting | Alan Coleridge |
 | company manager | Bruce Birkenhead |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | John Monaco |
 | production photographer | Martha Swope |
 | production stage manager | Mortimer Halpern |

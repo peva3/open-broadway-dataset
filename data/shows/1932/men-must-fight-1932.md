@@ -155,9 +155,6 @@ people:
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Joseph P. Bickerton, Jr."
       person_id: "pbp-josephpbickertonjr"
@@ -222,6 +219,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Men Must Fight
@@ -307,7 +310,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Joseph P. Bickerton, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

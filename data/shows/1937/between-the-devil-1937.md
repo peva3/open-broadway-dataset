@@ -420,10 +420,6 @@ people:
       name: "John Hayden"
       person_id: "57677"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Albert R Johnson"
       person_id: "2202"
@@ -444,9 +440,6 @@ people:
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
@@ -526,6 +519,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Between the Devil
@@ -648,7 +647,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Albert R Johnson |
 | Scenic Designer | Albert R Johnson |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Albert R Johnson |
 
 ## Producing and Management
@@ -656,7 +654,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

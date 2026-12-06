@@ -353,9 +353,6 @@ people:
       name: "Ben Edwards"
       person_id: "9169"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -480,7 +477,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-scenic-designer-02"
+  - id: "tony-1956-scenic-designer-02-bway-322922"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -499,7 +496,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-stage-technician-01"
+  - id: "tony-1956-stage-technician-01-bway-322922"
     award: "tony"
     year: 1956
     category: "Stage Technician"
@@ -560,10 +557,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -684,7 +684,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

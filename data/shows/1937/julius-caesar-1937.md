@@ -329,6 +329,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # Julius Caesar

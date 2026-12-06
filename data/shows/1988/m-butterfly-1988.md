@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Kurogo"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Kurogo"
       performer: "Alec Mapa"
       person_id: "2394"
       billing: null
@@ -463,9 +456,6 @@ people:
       name: "David Geffen"
       person_id: "21762"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barry Kearsley"
       person_id: "8549"
@@ -1411,13 +1401,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1463,7 +1457,6 @@ No pre-Broadway engagement recorded.
 | Judge; M. Toulon; Man #1 | George N Martin |
 | Kurogo | Chris Odo |
 | Kurogo | Alec Mapa |
-| Kurogo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Kurogo | Jamie H. J. Guan |
 | M. Toulon | Tom Klunis |
 | Rene Gallimard | John Lithgow |
@@ -1590,7 +1583,6 @@ No guest appearances recorded.
 | assistant to ms. ishioka | Susan O'Donnell |
 | assistant to phillips | Brian Nason |
 | casting | Meg Simon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | musical coordinator | John Miller |
 | production associate | June Reimer |
@@ -1614,7 +1606,6 @@ No guest appearances recorded.
 | --- | --- |
 | Lute | Lucia Hwong |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

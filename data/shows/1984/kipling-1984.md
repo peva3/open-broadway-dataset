@@ -82,9 +82,6 @@ people:
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roy A Somlyo"
       person_id: "96474"
@@ -92,12 +89,6 @@ people:
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Jodi Moss"
       person_id: "56193"
@@ -210,12 +201,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Kipling
@@ -288,7 +282,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Roy A Somlyo |
 | producer | Roy A Somlyo |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -300,9 +293,7 @@ No music credits recorded.
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Keith Waggoner |
 | Technical Supervisor | Joseph Monaco |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jodi Moss |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas A Kelly |
 | stage manager | Keith Waggoner |
 | technical supervisor | Joseph Monaco |
@@ -318,7 +309,6 @@ No orchestra credits recorded.
 | Produced by arrangement with | Astramead Ltd., Freeshooter Productions Ltd. |
 | Technical Coordinator | Arthur P Siccardi |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

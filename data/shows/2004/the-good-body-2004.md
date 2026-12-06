@@ -162,9 +162,6 @@ people:
       name: "Elizabeth Gaines"
       person_id: "29574"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harriet Newman Leve"
       person_id: "43578"
@@ -375,6 +372,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -468,7 +471,6 @@ No music credits recorded.
 | Producer | East of Doheny, Harriet Newman Leve, The Araca Group |
 | associate producer | Laura Wagner |
 | producer | Harriet Newman Leve |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -517,7 +519,6 @@ No orchestra credits recorded.
 | Video Design | Wendall K Harrington |
 | original workshop | Seattle Repertory Theatre |
 | performance consultant | Carol Fox Prescott |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

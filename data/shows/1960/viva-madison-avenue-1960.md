@@ -163,10 +163,6 @@ people:
       name: "Aaron Frankel"
       person_id: "471"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
@@ -276,6 +272,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Viva Madison Avenue!
@@ -357,7 +359,6 @@ No music credits recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Frank Thompson |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

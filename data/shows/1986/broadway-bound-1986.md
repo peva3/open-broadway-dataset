@@ -329,15 +329,6 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -1017,12 +1008,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Broadway Bound
@@ -1159,11 +1154,8 @@ No music credits recorded.
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Henry Velez |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leslie Butler |
 | general press representative | Bill Evans +Associates |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Lawrence |
 | stage manager | Henry Velez |
 | technical supervisor | Inc. Theatrical Services |
@@ -1178,7 +1170,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | consultant | Jose Véga |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

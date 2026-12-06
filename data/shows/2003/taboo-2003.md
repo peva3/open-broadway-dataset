@@ -633,12 +633,6 @@ people:
       name: "Jennifer LeBeau"
       person_id: "pbp-jenniferlebeau"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
@@ -1189,13 +1183,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1412,8 +1409,6 @@ No guest appearances recorded.
 | dance captain | James Tabeek |
 | dialect coach | Stephen Gabis |
 | fight captain | Asa Somers |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
@@ -1461,7 +1456,6 @@ No guest appearances recorded.
 | Production Staff | Actors' Equity Association |
 | Set Design | Tim Goodchild |
 | book revisions | Charles Busch |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Helena"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Oberon"
       performer: "Alan Howard"
       person_id: "1843"
@@ -278,9 +271,6 @@ people:
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "David Merrick Arts Foundation"
       person_id: "pbp-davidmerrickartsfoundation"
@@ -480,10 +470,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -526,7 +520,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martin Best |
 | Ensemble | Robin Weatherall |
 | Francis Flute | Glynne Lewis |
-| Helena | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Helena | Frances de la Tour |
 | Hermia | Mary Rutherford |
 | Hippolyta; Titania | Sara Kestelman |
@@ -592,7 +585,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | David Merrick Arts Foundation, The Royal Shakespeare Company, The Royal Shakespeare Company (Trevor Nunn, Artistic Director) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -371,9 +371,6 @@ people:
       name: "Roz Goldberg"
       person_id: "96687"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
@@ -594,12 +591,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Irena's Vow
@@ -743,7 +743,6 @@ No music credits recorded.
 | Production Supervisor | Theatrical Services, Inc. |
 | Stage Manager | Michael Joseph Ormond |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Penny Daulton |
 | general manager | Leonard Soloway |
 | general press representative | OM Co |
@@ -761,7 +760,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Inspired by the Life of | Irena Gut Opdyke |
 | Original Music | Quentin Chiappetta |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

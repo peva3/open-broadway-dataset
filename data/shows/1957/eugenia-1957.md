@@ -157,9 +157,6 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
@@ -224,7 +221,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1957-scenic-designer-05"
+  - id: "tony-1957-scenic-designer-05-bway-321283"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -274,6 +271,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -361,7 +364,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | John C Wilson |
 | producer | John C Wilson |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

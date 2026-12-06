@@ -783,13 +783,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -970,8 +973,6 @@ No orchestra credits recorded.
 | Presented by Arrangement with | The University of the South, Sewanee, Tennessee |
 | Set Design | Robert Brill |
 | Set Design Assistant | Erica Hemminger, Michael Byrnes |
-| presented by arrangement with | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

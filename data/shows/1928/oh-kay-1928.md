@@ -514,9 +514,6 @@ people:
       person_id: "13092"
   producers:
     - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
       name: "Messrs Shubert"
       person_id: "78339"
     - role: "producer"
@@ -595,6 +592,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Oh, Kay!
@@ -738,7 +738,7 @@ No guest appearances recorded.
 | Associated Producer | JJ Shubert, Lee Shubert |
 | Producer | Alex A Aarons, Vinton Freedley |
 | producer | Vinton Freedley |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Messrs Shubert |
+| producer (in association with) | Messrs Shubert |
 
 ## Stage Crew
 

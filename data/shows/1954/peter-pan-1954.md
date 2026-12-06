@@ -122,13 +122,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tootles"
-      performer: "Ian Tucker"
-      person_id: "47964"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mullins"
       performer: "James White"
       person_id: "52295"
@@ -602,10 +595,6 @@ people:
       name: "Robert Tucker"
       person_id: "94909"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
@@ -853,6 +842,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -939,7 +935,6 @@ No pre-Broadway engagement recorded.
 | Slightly | David Bean |
 | Tiger Lily | Sondra Lee |
 | Tinkerbell | Jaye Rubanoff |
-| Tootles | Ian Tucker |
 | Tootles | Ian Tucker |
 | Wendy (Grown Up) | Sally Brophy |
 | Wendy (Grown-Up) | Sally Brophy |
@@ -1029,7 +1024,6 @@ No guest appearances recorded.
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Peter Larkin |
 | Scenic Designer | Peter Larkin |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Peter Larkin |
 

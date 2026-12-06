@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Malcom"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pete"
       performer: "Arthur Aylsworth"
       person_id: "6831"
@@ -114,9 +107,6 @@ people:
       name: "John Willard"
       person_id: "58836"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -185,6 +175,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sisters
@@ -217,7 +213,6 @@ No pre-Broadway engagement recorded.
 | Dick | Leonard Doyle |
 | Gwendolyn | Roberta Arnold |
 | Larry | Wilfred Lytell |
-| Malcom | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Malcom | C. W. Van Voorhis |
 | Mary | Millicent Hanley |
 | Performer | Arthur Aylesworth |
@@ -257,7 +252,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

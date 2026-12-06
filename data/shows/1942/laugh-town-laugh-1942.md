@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Volga Singer"
       performer: "Andrew Gregorioff"
       person_id: "4709"
@@ -333,6 +326,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Laugh, Town, Laugh!
@@ -378,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jerry Brannon |
 | Performer | Anne Graham |
 | Performer | Kenneth S Davidson |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Red Donahue |
 | Performer | Señor Wences |
 | Performer | Carmen Amaya Gypsy Flamenco Troupe |

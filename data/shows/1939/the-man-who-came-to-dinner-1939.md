@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sandy"
-      performer: "Michael Harvey"
-      person_id: "90531"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Lawrence Tibbett"
       person_id: "65393"
@@ -559,6 +552,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Man Who Came to Dinner
@@ -626,7 +626,6 @@ No pre-Broadway engagement recorded.
 | Professor Metz | LeRoi Operti |
 | Radio Technician | Rodney Stewart |
 | Richard Stanley | Gordon Merrick |
-| Sandy | Michael Harvey |
 | Sandy | Michael Harvey |
 | Sarah | Priestly Morrison |
 | Sarah | Mrs. Priestly Morrison |

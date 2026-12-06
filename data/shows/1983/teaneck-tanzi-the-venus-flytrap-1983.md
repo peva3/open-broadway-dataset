@@ -282,12 +282,6 @@ people:
       name: "Kenneth-Mark Productions"
       person_id: "pbp-kennethmarkproductions"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -415,6 +409,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -539,9 +539,7 @@ No guest appearances recorded.
 | Production Stage Manager | Kate Pollock |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Paul Schneeberger |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
 | general press representative | Jacksina and Freedman |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "First Gypsy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pericanta"
       performer: "A G Alonso"
       person_id: "189"
@@ -272,6 +265,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Road to Happiness
@@ -312,7 +308,6 @@ No pre-Broadway engagement recorded.
 | Cayetana | C Fernandez |
 | Damian | L Manrique |
 | Faquirre | L Garcia Ortega |
-| First Gypsy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | First Gypsy; Leandra | M. Del C. Gil |
 | Ignacia | L Alvarez |
 | Lorenzo | L. Perez de Leon |

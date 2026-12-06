@@ -698,12 +698,6 @@ people:
       name: "Jerome Minskoff"
       person_id: "54828"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to ms. winters"
       name: "\"ii\" Alan Muraoka"
       person_id: "1893"
@@ -883,12 +877,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Three Musketeers
@@ -1089,10 +1087,8 @@ No guest appearances recorded.
 | assistant to joseph harris | Nancy Simmons |
 | assistant to mr. wittop | Elizabeth Shelton |
 | assistant to ms. winters | "ii" Alan Muraoka |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
 | dance captain | De Dwight Baxter |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jacksina and Freedman |
 | music contractor | "Red" Seymour Press |
 | production assistant | Jonathan Stuart Cerullo |
@@ -1120,7 +1116,6 @@ No orchestra credits recorded.
 | New book | Mark Bramble |
 | Photographer | Martha Swope |
 | book revisions | Mark Bramble |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

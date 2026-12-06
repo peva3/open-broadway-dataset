@@ -127,10 +127,6 @@ people:
       name: "Dimitri Mitropoulos"
       person_id: "23589"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Sophocles"
       person_id: "pbp-sophocles"
@@ -237,15 +233,6 @@ people:
       name: "Duncan C Weldon"
       person_id: "25925"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -610,13 +597,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -734,9 +725,6 @@ No guest appearances recorded.
 | advertising | Grey Entertainment & Media |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Bob Reilly |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert I Cohen |
 | production supervisor | Larry Morley |
 | stage manager | Emily N Wells |
@@ -753,7 +741,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus, T Charles Erickson |
 | Set Design | Johan Engels |
 | This new version opened on September 11, 1997 at | Chichester Festival Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

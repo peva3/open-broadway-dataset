@@ -337,9 +337,6 @@ people:
       name: "DLT Entertainment, Ltd"
       person_id: "ibdbp-dltentertainmentltd"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "marketing consultant"
       name: "Margery Singer"
       person_id: "72795"
@@ -729,13 +726,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -879,7 +880,6 @@ No guest appearances recorded.
 | Stage Manager | Tom Capps |
 | advertising | Inc. Serino Coyne |
 | company manager | Richard Biederman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | production manager | Peter Fulbright |
 | production supervisor | Steven Beckler |

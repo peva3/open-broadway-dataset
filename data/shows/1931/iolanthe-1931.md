@@ -353,13 +353,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Willis"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of Fairies, Dukes, Marquises, Earls, Viscou"
       performer: "Charlotte LaRose"
       person_id: "17334"
@@ -430,9 +423,6 @@ people:
       name: "Eaves Costume Company"
       person_id: "26502"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Civic Light Opera Company"
       person_id: "pbp-theciviclightoperacompany"
@@ -494,6 +484,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Iolanthe
@@ -567,7 +560,6 @@ No pre-Broadway engagement recorded.
 | Lord Tolloler | Howard Marsh |
 | Phyllis | Vivian Hart |
 | Private Willis | Herbert Waterous |
-| Private Willis | Herbert Waterous |
 | Queen of the Fairies | Vera Ross |
 | Strephon | Joseph Macaulay |
 | Strephon | Joseph Macauley |
@@ -615,7 +607,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Civic Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

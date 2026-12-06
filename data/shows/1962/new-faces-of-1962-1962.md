@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Charles Barlow"
       person_id: "15948"
       billing: null
@@ -609,6 +602,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # New Faces of 1962
@@ -671,7 +670,6 @@ No pre-Broadway engagement recorded.
 | Performer | María Nieves |
 | Performer | Michael Fesco |
 | Performer | Mickey Wayland |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Patti Karr |
 | Performer | RG Brown |
 

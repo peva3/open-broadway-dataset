@@ -441,10 +441,6 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Costume Design"
       name: "Brooks"
       person_id: "82660"
@@ -516,6 +512,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Naughty Marietta
@@ -635,7 +638,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Brooks |
 | Costume Designer | Brooks |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -738,10 +738,6 @@ people:
       name: "Howard Jeffrey"
       person_id: "47444"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
       person_id: "2867"
@@ -1282,10 +1278,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1497,7 +1497,6 @@ No guest appearances recorded.
 | assistant to the designers (costumes) | Patton Campbell |
 | assistant to the designers (scenery) | Peter Harvey |
 | hair designer | Ronald De Mann |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | poster designer | Fay Gage |
 | settings/costume/lighting | Jean Eckart |
 | settings/costumes/lighting | William Eckart |

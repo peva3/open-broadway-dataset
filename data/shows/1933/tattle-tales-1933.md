@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Misses \"Tattle Tales\""
       performer: "Barbara Near"
       person_id: "8338"
@@ -606,6 +599,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tattle Tales
@@ -688,7 +687,6 @@ No pre-Broadway engagement recorded.
 | The Official Mr. "Eh Eh" | Ray Mayer |
 | The Sneak | Don Cumming |
 | The Wife | Betty Nylander |
-| Unnamed role | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 

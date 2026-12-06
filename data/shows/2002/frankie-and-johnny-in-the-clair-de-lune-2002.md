@@ -593,13 +593,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -745,7 +749,6 @@ No orchestra credits recorded.
 | Originally Produced on June 2, 1987 | Manhattan+Theatre+Club |
 | Photographer | Joan Marcus |
 | Produced Off-Broadway in 1987 | Jujamcyn Theaters, Margo Lion, Richard Frankel, Steven Baruch, Tom Viertel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

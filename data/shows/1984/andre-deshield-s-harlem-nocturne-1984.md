@@ -103,9 +103,6 @@ people:
       name: "Susan A White"
       person_id: "102020"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Alecia Parker"
       person_id: "2406"
@@ -272,7 +269,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | Alecia Parker |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | La+Mama Experimental+Theatre+Club |
 
 ## Stage Crew

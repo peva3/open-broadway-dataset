@@ -575,9 +575,6 @@ people:
       name: "Ted Mather"
       person_id: "103246"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -594,12 +591,6 @@ people:
       name: "Robert Fox Ltd"
       person_id: "94120"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -1088,13 +1079,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1264,7 +1259,6 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Gatchell &amp; Neufeld, Ltd. |
 | Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
 
 ## Stage Crew
@@ -1283,13 +1277,11 @@ No guest appearances recorded.
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jake Bell, Ruth E Rinklin, Zane Weiner |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Tom Domenici |
 | casting | Johnson Liff  Zerman |
 | dance captain | Karen Babcock |
 | dialect coach | Cindia Huppeler |
 | general press representative | Bill Evans +Associates |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Zane Weiner |
 | technical supervisor | Inc. Theatrical Services |
@@ -1342,7 +1334,6 @@ No guest appearances recorded.
 | Music | Benny Andersson, Björn Ulvaeus |
 | Photographer | Martha Swope and Associates |
 | book revisions | Richard Nelson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

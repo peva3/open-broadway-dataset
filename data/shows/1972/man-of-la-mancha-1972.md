@@ -372,10 +372,6 @@ people:
       name: "Joseph Klein"
       person_id: "59735"
     - department: "writing"
-      role: "source material (suggested by life and works)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Dale Wasserman"
       person_id: "20547"
@@ -436,9 +432,6 @@ people:
       name: "Patton Campbell"
       person_id: "87378"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
@@ -540,6 +533,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Man of La Mancha
@@ -676,7 +676,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Albert Selden, Albert W Selden, Hal James |
 | producer | Albert W Selden |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

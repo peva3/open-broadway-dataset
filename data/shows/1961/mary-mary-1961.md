@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bob McKellaway"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "William Biff McGuire"
       person_id: "110256"
@@ -296,10 +289,6 @@ people:
       role: "Helen Hayes Theatre Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
-    - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
@@ -498,6 +487,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -533,7 +528,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bob McKellaway | Barry Nelson |
 | Bob McKellaway | Barry Nelson |
 | Dirk Winsten | Michael Rennie |
 | Mary McKellaway | Barbara Bel Geddes |
@@ -611,7 +605,6 @@ No music credits recorded.
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
 | costume designer | Theoni V Aldredge |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
 

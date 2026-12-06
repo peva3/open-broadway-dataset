@@ -322,9 +322,6 @@ people:
       name: "Michael Creason"
       person_id: "78555"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -332,9 +329,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Becky Garrett"
       person_id: "8979"
@@ -532,6 +526,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -659,7 +660,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -673,7 +673,6 @@ No music credits recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Becky Garrett |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Chou |
 | press representative | Boneau  Bryan Brown |
 | production manager | Michael Curry |
@@ -690,7 +689,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Joan Marcus |
 | Set Design | David Gallo |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

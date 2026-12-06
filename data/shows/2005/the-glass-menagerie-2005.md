@@ -513,6 +513,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -675,7 +682,6 @@ No orchestra credits recorded.
 | Photographer | Paul Kolnik |
 | Presented by Special Arrangement with | The University of the South, Sewanee, Tennessee |
 | logo & design | Frank Verlizzo |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

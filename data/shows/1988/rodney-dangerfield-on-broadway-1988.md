@@ -72,9 +72,6 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "James Pentecost"
       person_id: "52023"
@@ -161,6 +158,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rodney Dangerfield On Broadway!
@@ -238,7 +241,6 @@ No direction and choreography credits recorded.
 | General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | James Pentecost |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Joey Parnes |
 | general press representative | Jeffrey Richards Associates |
 | stage manager | James Pentecost |
@@ -252,7 +254,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Steven A Cohen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -170,12 +170,6 @@ people:
       name: "Sheila Tronn Cooper"
       person_id: "99657"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Becky Flora"
       person_id: "8977"
@@ -271,6 +265,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Trick
@@ -372,9 +372,7 @@ No music credits recorded.
 | House Manager | Daniel Melnick |
 | Press Representative | Beatrice Da Silva, Becky Flora, Glen Gary |
 | Production Stage Manager | Thomas A Kelly, Tom Kelly |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John Barrett |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | house manager | Daniel Melnick |
 | press representative | Becky Flora |
 | production stage manager | Tom Kelly |

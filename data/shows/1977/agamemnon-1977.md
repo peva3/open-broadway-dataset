@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Chorus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Beverly Wideman"
       person_id: "10977"
       billing: null
@@ -560,7 +553,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Agamemnon
@@ -610,7 +606,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Joseph Neal |
 | Chorus | Justin Rashid |
 | Chorus | Kathleen Harris |
-| Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chorus | Mimi Locadio |
 | Chorus | Natalie Gray |
 | Chorus | Onni Johnson |
@@ -734,7 +729,6 @@ No music credits recorded.
 | Music | Elizabeth Swados |
 | Photographer | George E Joseph |
 | Using fragments of the original Greek and the translation | Edith Hamilton |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -297,7 +297,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1958-scenic-designer-05"
+  - id: "tony-1958-scenic-designer-05-bway-321286"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -343,6 +343,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

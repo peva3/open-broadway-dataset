@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Children's Choir"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Andrew Makay"
       person_id: "4757"
@@ -1162,6 +1155,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1210,7 +1210,6 @@ No pre-Broadway engagement recorded.
 | Butler; Gad | Glenn Sneed |
 | Children's Choir | The Carolabbe Chorus |
 | Children's Choir | La Petite Musicale |
-| Children's Choir | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Children's Choir [Alternate] | The Carolabbe Chorus |
 | Children's Choir [Alternate] | La Petite Musicale |
 | Children's Choir [Alternate] | Long Island Performing Arts Center Choir |
@@ -1425,7 +1424,6 @@ No guest appearances recorded.
 | Music | Andrew Lloyd+Webber |
 | Production Administrator | Alexander Fraser |
 | Set Design Assistant | Richard Jaris |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

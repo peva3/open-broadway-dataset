@@ -284,9 +284,6 @@ people:
       name: "Carole Shorenstein Hays"
       person_id: "14881"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Joshua Ellis"
       person_id: "60351"
@@ -1017,13 +1014,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1150,7 +1151,6 @@ No music credits recorded.
 | Stage Manager | Terrence J Witter |
 | Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Spier  BBDO |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Lisa M Poyer |
 | general manager | Robert Kamlot |
 | general press representative | Joshua Ellis |
@@ -1169,7 +1169,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in Association with | Yale Repertory Theatre |
 | World Premiere | Yale Repertory Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -51,9 +51,6 @@ people:
       name: "Giuseppe Sterni"
       person_id: "40698"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Italian Teatro d'Arte"
       person_id: "pbp-theitalianteatrodarte"
@@ -122,6 +119,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Ghosts
@@ -190,7 +190,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Italian Teatro d'Arte |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

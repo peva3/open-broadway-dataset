@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Victor Hallam"
-      performer: "Alan Baxter"
-      person_id: "90485"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Paul Hallam"
       performer: "Royal Beal"
       person_id: "pbp-royalbeal"
@@ -239,6 +232,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Hallams
@@ -277,7 +276,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Hallam | Ethel Griffies |
 | Paul Hallam | Beal |
 | Paul Hallam | Royal Beal |
-| Victor Hallam | Alan Baxter |
 | Victor Hallam | Alan Baxter |
 | Walter Hallam | Matt Briggs |
 

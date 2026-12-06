@@ -83,10 +83,6 @@ people:
       name: "Charles Hopkins"
       person_id: "82668"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Frederick W. Jones III"
       person_id: "pbp-frederickwjonesiii"
@@ -170,6 +166,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Unknown Warrior
@@ -235,7 +237,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Frederick W. Jones III |
 | Scenic Designer | Frederick W. Jones III |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

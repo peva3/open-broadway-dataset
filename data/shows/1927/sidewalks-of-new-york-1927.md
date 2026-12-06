@@ -604,13 +604,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Moe Zimmermann"
-      performer: "Joe Smith"
-      person_id: "56513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -776,6 +769,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sidewalks of New York
@@ -869,7 +868,6 @@ No pre-Broadway engagement recorded.
 | Mickey O'Brien | Dick Keene |
 | Miss Brown | Carolyn Nolte |
 | Miss Smith | Woodey Lee Wilson |
-| Moe Zimmermann | Joe Smith |
 | Moe Zimmermann | Joe Smith |
 | Monk | Lester Hope |
 | Mrs. Brewster | Winifred Harris |

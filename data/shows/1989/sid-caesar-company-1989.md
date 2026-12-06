@@ -175,9 +175,6 @@ people:
       name: "Robert Courson"
       person_id: "93919"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Darwall von Mayrhauser"
       person_id: "21356"
@@ -280,6 +277,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -389,7 +389,6 @@ No guest appearances recorded.
 | casting | Helen Taylor |
 | company manager | Marcia Goldberg |
 | general manager | Darwall von Mayrhauser |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frank Hartenstein |
 
 ## Orchestra
@@ -403,7 +402,6 @@ No orchestra credits recorded.
 | Featured Songs | Martin Charnin |
 | In Association with | Larry Spellman |
 | Originally Presented at the Village Gate | Art D'Lugoff |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

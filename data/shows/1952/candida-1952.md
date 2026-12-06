@@ -89,10 +89,6 @@ people:
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -236,6 +232,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -314,7 +316,6 @@ No music credits recorded.
 | Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management

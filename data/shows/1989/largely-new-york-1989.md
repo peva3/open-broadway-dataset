@@ -318,9 +318,6 @@ people:
       name: "The Walt Disney Studios"
       person_id: "ibdbp-thewaltdisneystudios"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Anna Jo Gender"
       person_id: "5580"
@@ -654,13 +651,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -793,7 +793,6 @@ No music credits recorded.
 | company manager | Dana Sherman |
 | dance captain | Lori Vadino |
 | general manager | Inc. Fremont Associates |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Susan West |
 | production photographer | Bob Marshak |
 | production stage manager | Nancy Harrington |
@@ -812,7 +811,6 @@ No orchestra credits recorded.
 | Original Steps and Routines | Leon Chesney, Margaret Eginton, Steve Clemente |
 | Photographer | Bob Marshak, Joan Marcus |
 | Video Design | Dennis Diamond, Video Studios |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

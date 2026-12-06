@@ -686,12 +686,6 @@ people:
       name: "Spencer Mosse"
       person_id: "100687"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lee Guber"
       person_id: "65622"
@@ -702,9 +696,6 @@ people:
       name: "Shelly Gross"
       person_id: "99733"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. colt"
       name: "Ben Benson"
       person_id: "9138"
@@ -948,6 +939,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1144,8 +1141,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Lee Guber, Shelly Gross |
 | producer | Lee Guber |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1172,7 +1167,6 @@ No guest appearances recorded.
 | company manager | Milton M Pollack |
 | dance captain | Linda Lee MacArthur |
 | general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestra personnel manager | Earl Shendell |
 | press representative | Milly Schoenbaum |
 | production photographer | Martha Swope |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Barometer Salesman"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2nd Customer"
       performer: "Agnew Horine"
       person_id: "1399"
@@ -365,6 +358,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Kibitzer
@@ -405,7 +404,6 @@ No pre-Broadway engagement recorded.
 | 2nd Customer | Agnew Horine |
 | 2nd Kibitzer | Rex Boyd |
 | 2nd Neighbor | Beatrice Bayard |
-| A Barometer Salesman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | A Barometer Salesman | Travis "Weather"  Hoke |
 | A Butcher | Fred M Mitchell |
 | An Officer | George Spelvin |

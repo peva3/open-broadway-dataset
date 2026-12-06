@@ -276,13 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pooh-Bah"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus of School Girls, Nobles, Guards and Coolies; Lady of the Mikado's Suite"
       performer: "Marynia Apel"
       person_id: "76408"
@@ -385,9 +378,6 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Civic Light Opera Company"
       person_id: "pbp-theciviclightoperacompany"
@@ -452,6 +442,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Mikado
@@ -527,7 +521,6 @@ No pre-Broadway engagement recorded.
 | Pish-Tush | Allen Waterous |
 | Pitti-Sing | Ethel Clark |
 | Pooh-Bah | Herbert Waterous |
-| Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
 | The Mikado's Bodyguard | Frank Murray |
 | The Mikado's Bodyguard | Richard Scharff |
@@ -567,7 +560,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Civic Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

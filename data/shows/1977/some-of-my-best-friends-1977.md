@@ -345,6 +345,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Some of My Best Friends
@@ -474,7 +480,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Graphics | Saul Bass |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

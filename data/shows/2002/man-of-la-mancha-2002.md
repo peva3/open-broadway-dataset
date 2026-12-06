@@ -427,10 +427,6 @@ people:
       name: "Carlyle W. Hall, Sr."
       person_id: "ibdbp-carlylewhallsr"
     - department: "writing"
-      role: "source material (suggested by life and works)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Dale Wasserman"
       person_id: "20547"
@@ -643,9 +639,6 @@ people:
       name: "Nancy Nagel Gibbs"
       person_id: "83548"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate company manager"
       name: "Amy Merlino"
       person_id: "4406"
@@ -1294,13 +1287,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1514,7 +1511,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Penelope Daulton |
 | fight captain | Richard Montoya |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |
 | press representative | The Publicity Office |
@@ -1570,7 +1566,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Cherie Rosen, John Mulcahy |
 | Tympani | Michael Hinton |
 | costume assistant | Rachel Attridge |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -404,9 +404,6 @@ people:
       name: "Tom Morse"
       person_id: "105525"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
@@ -414,9 +411,6 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -1069,13 +1063,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1216,7 +1213,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Emanuel Azenberg |
 | producer | Emanuel Azenberg |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1231,7 +1227,6 @@ No music credits recorded.
 | Production Stage Manager | Henry Velez |
 | Stage Manager | Charles Blackwell, Henry Velez, Jane E Cooper, Martin Herzer |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joyce O'Brien |
 | casting | Meg Simon |
 | company manager | Leslie Butler |

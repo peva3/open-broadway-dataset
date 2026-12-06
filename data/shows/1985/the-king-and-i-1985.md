@@ -788,12 +788,6 @@ people:
       name: "The Mitch Leigh Company"
       person_id: "pbp-themitchleighcompany"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -1096,13 +1090,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1313,12 +1311,10 @@ No guest appearances recorded.
 | Production Stage Manager | Kenneth L Peck |
 | Production Supervisor | Conwell S. Worthington II, Conwell Worthington II |
 | Stage Manager | Charles Reif, John M Galo |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. leigh | Shelley Nadell |
 | casting | Mark Reiner |
 | company manager | Abbie M Strassler |
 | general manager | Manny Kladitis |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Martin Grupp |
 | press representative | Joshua Ellis |
 | production stage manager | Kenneth L Peck |
@@ -1338,7 +1334,6 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
 | the king of siam | Yul Brynner |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -81,10 +81,7 @@ people:
       role: "sound designer"
       name: "Mark Fiore"
       person_id: "74628"
-  producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  producers: []
   crew:
     - role: "company manager"
       name: "Adam Siegel"
@@ -238,9 +235,7 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No producing and management credits recorded.
 
 ## Stage Crew
 

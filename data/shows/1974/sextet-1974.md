@@ -225,9 +225,6 @@ people:
       name: "Lawrence E. Sokol"
       person_id: "pbp-lawrenceesokol"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bob Burland"
       person_id: "11950"
@@ -311,6 +308,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sextet
@@ -424,7 +427,6 @@ No guest appearances recorded.
 | Production Stage Manager | May Muth |
 | Stage Manager | Bob Burland |
 | general manager | James Walsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | May Muth |
 | stage manager | Bob Burland |
 

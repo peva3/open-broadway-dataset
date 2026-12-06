@@ -370,9 +370,6 @@ people:
       name: "Susan Chute"
       person_id: "102059"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -383,9 +380,6 @@ people:
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -528,6 +522,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -660,7 +661,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -674,7 +674,6 @@ No guest appearances recorded.
 | Production Supervisor | Bonnie Panson |
 | Stage Manager | Glen Gardali, John M Atherlay |
 | casting | Georgianne Walken |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | James Harker |
 | production supervisor | Bonnie Panson |
@@ -692,7 +691,6 @@ No orchestra credits recorded.
 | Translator | David French |
 | speech consultant | Robert Williams |
 | technical advisor | Christopher C Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

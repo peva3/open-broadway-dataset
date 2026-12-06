@@ -343,9 +343,6 @@ people:
       name: "Barry Grove"
       person_id: "8536"
   crew:
-    - role: "marketing consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
@@ -540,6 +537,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -697,7 +700,6 @@ No guest appearances recorded.
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
 | general manager | Harold Wolpert |
-| marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultants | Group |
 | mtc production manager | Ryan McMahon |
 | press associate | Aaron Meier |
@@ -732,7 +734,6 @@ No orchestra credits recorded.
 | Ron | Brian Kerwin |
 | Sherman | Jere Burns |
 | fight consultant | Brent Langdon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

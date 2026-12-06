@@ -163,20 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain George McNab"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard Banning"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "1st Corporal; 1st Portuguese Mechanic"
       performer: "John Triggs"
       person_id: "58698"
@@ -221,9 +207,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -285,6 +268,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Flight to the West
@@ -320,7 +306,6 @@ No pre-Broadway engagement recorded.
 | August Himmelreich | Rudolph Weiss |
 | Captain Arthur Hawkes | Grandon Rhodes |
 | Captain George McNab | Karl Malden |
-| Captain George McNab | Karl Malden |
 | Charles Nathan | Hugh Marlowe |
 | Colonel Archibald Gage | James Seeley |
 | Count Paul Vasilich Vronoff | Boris Marshalov |
@@ -333,7 +318,6 @@ No pre-Broadway engagement recorded.
 | Louise Frayn | Constance McKay |
 | Marie Dickensen | Lydia St Clair |
 | Richard Banning | Kevin McCarthy |
-| Richard Banning | Kevin Mccarthy |
 | Thomas Hickey | Paul Mann |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -375,7 +359,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

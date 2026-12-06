@@ -499,13 +499,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Stanley Simmons"
-      person_id: "100957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Amarilla; Dancer"
       performer: "Thelma Tadlock"
       person_id: "104070"
@@ -1247,13 +1240,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1295,7 +1292,6 @@ No pre-Broadway engagement recorded.
 | Amarilla; Dancer | Thelma Tadlock |
 | Commissioner O'Brien | T J Halligan |
 | Commissioner O'Brien | Reed Allyn |
-| Dancer | Stanley Simmons |
 | Dancer | Stanley Simmons |
 | Dancer | Bonnie Brae |
 | Dancer | Buzz Miller |
@@ -1497,7 +1493,6 @@ No orchestra credits recorded.
 | Music | Richard Rodgers |
 | Produced in Association with | Anthony B Farrell |
 | Production Crew | Emil Katzka |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

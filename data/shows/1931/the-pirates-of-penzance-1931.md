@@ -346,13 +346,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ruth"
       performer: "Anne Yago"
       person_id: "5949"
@@ -493,6 +486,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Pirates of Penzance
@@ -574,7 +571,6 @@ No pre-Broadway engagement recorded.
 | Performer | Frank Moulan |
 | Performer | Georgina Dieter |
 | Performer | Anne Yago |
-| Richard | Herbert Waterous |
 | Richard | Herbert Waterous |
 | Ruth | Anne Yago |
 | Samuel | Sano Marco |

@@ -313,9 +313,6 @@ people:
       name: "Zachary G Borovay"
       person_id: "112474"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Mark Kaufman"
       person_id: "74684"
@@ -323,9 +320,6 @@ people:
       name: "Unique Features"
       person_id: "106428"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "website and online marketing"
       name: "Art Meets Commerce"
       person_id: "6792"
@@ -573,7 +567,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | executive producer | Mark Kaufman |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Unique Features |
 
 ## Stage Crew
@@ -587,7 +580,6 @@ No guest appearances recorded.
 | casting | Telsey + Company |
 | company manager | Heidi Neven |
 | dance captain | Callie Carter |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Hillary Knox |
 | musical coordinator | John Miller |
 | press representative | The Hartman Group |
@@ -613,9 +605,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

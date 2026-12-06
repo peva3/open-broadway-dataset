@@ -164,9 +164,6 @@ people:
       name: "Richard Myers"
       person_id: "92998"
   crew:
-    - role: "assistant to mr. preminger"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Charles Washburn"
       person_id: "17126"
@@ -265,6 +262,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Margin for Error
@@ -364,7 +364,6 @@ No music credits recorded.
 | Stage Manager | Edwin Gordon |
 | assistant stage manager | William Mendrek |
 | assistant to mr. oenslager | Isaac Benesch |
-| assistant to mr. preminger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate press representative | Frank Goodman |
 | company manager | Raymond Broeder |
 | press representative | Charles Washburn |

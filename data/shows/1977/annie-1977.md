@@ -1054,9 +1054,6 @@ people:
       name: "Ted Azar"
       person_id: "103171"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Icarus Productions"
       person_id: "47976"
@@ -1088,9 +1085,6 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -2438,13 +2432,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2706,7 +2704,6 @@ No guest appearances recorded.
 | Producer | Alvin Nederlander Associates, Inc., Icarus Productions, Irwin Meyer, Lewis Allen, Mike Nichols, Stephen R. Friedman, The John F. Kennedy Center for the Performing Arts |
 | producer | Icarus Productions |
 | producer (in association with) | Peter Crane |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2735,7 +2732,6 @@ No guest appearances recorded.
 | casting | Peter Cereghetti |
 | company manager | Drew Murphy |
 | dance captain | Mary Jane Houdina |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David Powers |
 | music preparation | Thomas P Brown |
 | production photographer | Martha Swope |

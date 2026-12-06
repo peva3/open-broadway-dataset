@@ -84,9 +84,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -350,12 +347,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Whoopi Goldberg
@@ -436,7 +437,6 @@ No direction and choreography credits recorded.
 | Production Supervisor | Mike Nichols |
 | Stage Manager | Lisa Hogarty, Martin Herzer |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Max Allentuck |
 | general manager | Robert Kamlot |
 | general press representative | Bill Evans +Associates |

@@ -479,13 +479,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Brian Macdonald"
-      person_id: "12903"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bobbie Storey"
       person_id: "12231"
       billing: null
@@ -673,6 +666,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Earl Carroll's Vanities [1928]
@@ -715,7 +714,6 @@ No pre-Broadway engagement recorded.
 | Performer | Bobby Storey |
 | Performer | Bonnie Blackwood |
 | Performer | Brian MacDonald |
-| Performer | Brian Macdonald |
 | Performer | Catherine Clark |
 | Performer | Dana Merrill |
 | Performer | Diana White |

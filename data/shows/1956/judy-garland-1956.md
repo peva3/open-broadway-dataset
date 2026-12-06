@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alan King"
       person_id: "1859"
       billing: null
@@ -297,6 +290,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Judy Garland
@@ -348,7 +347,6 @@ No pre-Broadway engagement recorded.
 | Performer | Judy Garland |
 | Performer | Lance Avant |
 | Performer | Meurisse Duree |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Pat Gorman |
 | Performer | Bert May |
 | Performer | Pompoff, Thedy and Family |

@@ -63,9 +63,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Friends in Deed"
       person_id: "pbp-friendsindeed"
@@ -127,6 +124,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Mike Nichols and Elaine May: Together Again on Broadway
@@ -191,7 +191,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Friends in Deed |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

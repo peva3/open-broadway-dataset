@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sobieschyk"
-      performer: "David Graham"
-      person_id: "21787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marine"
       performer: "Royal Rompel"
       person_id: "pbp-royalrompel"
@@ -342,6 +335,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lower North
@@ -395,7 +394,6 @@ No pre-Broadway engagement recorded.
 | Phyllis | Cora Smith |
 | Pratzell | Rusty Lane |
 | Ruby | Blanche Faye |
-| Sobieschyk | David Graham |
 | Sobieschyk | David Graham |
 | Spadoni | Robert Myers |
 | The Marine Sergeant | John Conway |

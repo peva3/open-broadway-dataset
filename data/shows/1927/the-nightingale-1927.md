@@ -630,9 +630,6 @@ people:
       name: "George Barbier"
       person_id: "38341"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -705,6 +702,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Nightingale
@@ -858,7 +858,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

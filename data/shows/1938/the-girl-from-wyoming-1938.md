@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marcy Desmond"
-      performer: "George Petrie"
-      person_id: "90503"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -295,6 +288,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Girl from Wyoming
@@ -339,7 +335,6 @@ No pre-Broadway engagement recorded.
 | Cow Hand | Alfred Brower |
 | Cow Hand | Jack Riley |
 | Cow Hand | Norman Barcliff |
-| Marcy Desmond | George Petrie |
 | Marcy Desmond | George Petrie |
 | Mrs. Longwood | Nellie Thorne |
 | Pedro | James Russo |

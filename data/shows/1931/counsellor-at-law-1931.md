@@ -275,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Susskind"
-      performer: "Lester Salkow"
-      person_id: "76472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "John Garfield"
       person_id: "57526"
@@ -417,6 +410,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Counsellor-at-Law
@@ -465,7 +464,6 @@ No pre-Broadway engagement recorded.
 | George Simon | Paul Muni |
 | Goldie Rindskopf | Angela Jacobs |
 | Harry Becker | Martin Wolfson |
-| Henry Susskind | Lester Salkow |
 | Henry Susskind | Lester Salkow |
 | Herbert Howard Weinberg | Marvin Kline |
 | Johann Breitstein | John M Qualen |

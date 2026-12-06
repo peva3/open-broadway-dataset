@@ -275,9 +275,6 @@ people:
       name: "Ray Cooney"
       person_id: "91493"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -443,7 +440,11 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Whose Life is it Anyway?
@@ -576,7 +577,6 @@ No music credits recorded.
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
 | casting | Barry Moss |
 | company manager | Max Allentuck |
@@ -598,7 +598,6 @@ No orchestra credits recorded.
 | Cover Art | Frank Verlizzo |
 | Photographer | Martha Swope |
 | Produced by Arrangement with | Mermaid Theatre Trust |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

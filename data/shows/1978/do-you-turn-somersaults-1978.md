@@ -117,12 +117,6 @@ people:
       name: "Ken Billington"
       person_id: "63139"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Cheryl Crawford"
       person_id: "17495"
@@ -236,6 +230,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Do You Turn Somersaults?
@@ -316,8 +316,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The John F. Kennedy Center for the Performing Arts |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Cheryl Crawford |
 
 ## Stage Crew

@@ -223,15 +223,6 @@ people:
       name: "Barry Potashnick"
       person_id: "pbp-barrypotashnick"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Andrew Bloch"
       person_id: "4649"
@@ -318,6 +309,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Murder Among Friends
@@ -426,11 +423,8 @@ No music credits recorded.
 | General Manager | Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Production Supervisor | Pat Tolson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Andrew Bloch |
 | company manager | James Mennen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Pat Tolson |
 
 ## Orchestra

@@ -326,12 +326,6 @@ people:
       name: "Jay Pearlman"
       person_id: "pbp-jaypearlman"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Consulting Producer"
       name: "Paul Libin"
       person_id: "87782"
@@ -342,9 +336,6 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barbara Hipkiss"
       person_id: "8253"
@@ -488,6 +479,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -615,8 +612,6 @@ No music credits recorded.
 | Consulting Producer | Paul Libin |
 | Original Producer | Center Theatre Group |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -627,7 +622,6 @@ No music credits recorded.
 | Company Manager | Gordon G Forbes |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | William Hare, Wm. Hare |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barbara Hipkiss |
 | company manager | Gordon G Forbes |
 | general press representative | Jeffrey Richards Associates |
@@ -642,7 +636,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Subsequently Produced | The Long Wharf Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

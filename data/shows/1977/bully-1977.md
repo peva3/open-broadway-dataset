@@ -118,9 +118,6 @@ people:
       name: "Four Star International"
       person_id: "pbp-fourstarinternational"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Faith Geer"
       person_id: "33381"
@@ -237,6 +234,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bully
@@ -331,7 +334,6 @@ No music credits recorded.
 | advertising | Matthew Serino |
 | assistant stage manager | Leanna Lenhart |
 | company manager | Jo Rosner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Faith Geer |
 | production photographer | Marque Neal Jr. |
 | production stage manager | Martha Knight |
@@ -351,7 +353,6 @@ No music credits recorded.
 | Manager | Jo Rosner |
 | Photographer | Ken Howard, Marque Neal Jr. |
 | Produced in Association with | Kathleen Raitt |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Amelia Gentry"
       person_id: "4255"
       billing: null
@@ -514,13 +507,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "The Kim Loo Sisters"
       person_id: "pbp-thekimloosisters"
       billing: null
@@ -705,6 +691,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # George White's Scandals [1939]
@@ -791,7 +783,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Carroll |
 | Performer | Mary Francis |
 | Performer | Mary King |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Miriam Franklin |
 | Performer | Barbara Lenton |
 | Performer | Myra Weldon |
@@ -801,7 +792,6 @@ No pre-Broadway engagement recorded.
 | Performer | Peggy Kirk |
 | Performer | Phyllis Dawn |
 | Performer | Prudence Hayes |
-| Performer | Jack Williams |
 | Performer | Ben Blue |
 | Performer | Raymond Middleton |
 | Performer | Rhoda Long |

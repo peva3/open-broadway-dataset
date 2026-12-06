@@ -514,9 +514,6 @@ people:
       name: "Marco Montedoro"
       person_id: "72204"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The New Opera Company"
       person_id: "pbp-thenewoperacompany"
@@ -578,6 +575,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # La Vie Parisienne
@@ -714,7 +717,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The New Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

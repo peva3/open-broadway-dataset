@@ -339,9 +339,6 @@ people:
       name: "Gene Persson"
       person_id: "38016"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
@@ -864,13 +861,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1029,7 +1030,6 @@ No guest appearances recorded.
 | assistant to mr. ronan | Joan Curcio |
 | casting | Jay Binder |
 | company manager | Amy Beth Jacobs |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Richards Group |
 | moving lights programmer | Doug Gentile |
 | music preparation | Emily Grishman |
@@ -1062,7 +1062,6 @@ No guest appearances recorded.
 | Lyrics | Clark Gesner |
 | Music | Clark Gesner |
 | Photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

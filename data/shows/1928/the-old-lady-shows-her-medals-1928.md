@@ -164,6 +164,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Old Lady Shows Her Medals

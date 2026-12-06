@@ -145,10 +145,6 @@ people:
       name: "Patrick Mason"
       person_id: "87224"
     - department: "design"
-      role: "logo designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Dave Nolan"
       person_id: "21432"
@@ -213,9 +209,6 @@ people:
       name: "Michael Baldassari"
       person_id: "78436"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Joseph Harris"
       person_id: "59656"
@@ -232,12 +225,6 @@ people:
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Harris Production Services"
       person_id: "43656"
@@ -360,6 +347,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -448,7 +441,6 @@ No music credits recorded.
 | Sound Designer | Dave Nolan, T Richard Fitzgerald |
 | associate lighting designer | Michael Baldassari |
 | lighting designer | Mick Hughes |
-| logo designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joe Vanek |
 | sound designer | Dave Nolan |
 
@@ -460,7 +452,6 @@ No music credits recorded.
 | Producer | Noel Pearson, The Shubert Organization |
 | producer | Noel Pearson |
 | producer (in association with) | Joseph Harris |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -475,8 +466,6 @@ No music credits recorded.
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Judith Binus |
 | Technical Supervisor | Harris Production Services |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
 | general press representative | Sam Rudy |
 | production stage manager | Sally Jacobs |
@@ -493,7 +482,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Joseph Harris |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

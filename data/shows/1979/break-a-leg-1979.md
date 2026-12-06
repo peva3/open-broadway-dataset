@@ -245,12 +245,6 @@ people:
       name: "Kenneth D Laub"
       person_id: "63322"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -352,6 +346,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Break a Leg
@@ -467,8 +467,6 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | casting | Feuer  Ritzer |
 | company manager | James G Mennen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Claire Nichtern |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |

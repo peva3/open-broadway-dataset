@@ -436,9 +436,6 @@ people:
       name: "Leslie Hurry"
       person_id: "66703"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
@@ -562,6 +559,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # King Richard II
@@ -688,7 +691,6 @@ No guest appearances recorded.
 | --- | --- |
 | Original Producer | The Old Vic Theatre |
 | Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
 ## Stage Crew

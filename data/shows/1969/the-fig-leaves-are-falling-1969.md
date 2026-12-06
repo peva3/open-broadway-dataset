@@ -268,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry Stone"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Gelb; Queen Victoria"
       performer: "Frank DeSal"
       person_id: "35375"
@@ -643,10 +636,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -705,7 +701,6 @@ No pre-Broadway engagement recorded.
 | Dancer; Marty | Patrick Spohn |
 | Dancer; Tough Guy | Lathan Sanford |
 | Grace; Singer | Mara Landi |
-| Harry Stone | Barry Nelson |
 | Harry Stone | Barry Nelson |
 | Hodgekins | Joe McGrath |
 | Hodgekins; Singer | Joe McGrath |

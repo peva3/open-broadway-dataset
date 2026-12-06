@@ -40,11 +40,7 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative:
-    - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  creative: []
   producers:
     - role: "producer"
       name: "Arthur Lesser"
@@ -124,6 +120,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Maurice Chevalier in an evening of Songs and Impressions
@@ -178,9 +177,7 @@ No direction and choreography credits recorded.
 
 ## Design
 
-| Role | Person |
-| --- | --- |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No design credits recorded.
 
 ## Producing and Management
 

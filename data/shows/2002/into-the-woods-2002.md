@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Witch"
-      performer: "Vanessa Williams"
-      person_id: "106718"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Linda Mugleston"
       person_id: "67801"
@@ -686,9 +679,6 @@ people:
       name: "Elizabeth Niemczyk"
       person_id: "29696"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Joop Van+Den+Ende"
       person_id: "59240"
@@ -723,9 +713,6 @@ people:
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -1583,13 +1570,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1654,7 +1645,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Erin Dilly |
 | Unnamed role | Linda Mugleston |
 | Unnamed role | Nora Mae Lyng |
-| Witch | Vanessa Williams |
 | Witch | Vanessa Williams |
 | Wolf | Christopher Sieber |
 | Wolf | Gregg Edelman |
@@ -1786,7 +1776,6 @@ No guest appearances recorded.
 | Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | Producer | Dodger Theatricals, Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams / AEG Live, TheatreDreams, Inc. |
 | associate producer | Lauren Mitchell |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Joop Van+Den+Ende |
 
 ## Stage Crew
@@ -1826,7 +1815,6 @@ No guest appearances recorded.
 | production photographer | Joan Marcus |
 | production supervisor | Beverley Randolph |
 | stage manager | Lisa Dawn Cave |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1875,7 +1863,6 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | Special Effects Assistant | Patrick Boyd, Vivien Leone |
 | concert mistress | Marilyn Reynolds |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

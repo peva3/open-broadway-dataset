@@ -135,10 +135,6 @@ people:
       name: "A E Matthews"
       person_id: "171"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Nicholas Yellenti"
       person_id: "84631"
@@ -215,6 +211,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Happy Husband
@@ -291,7 +290,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Nicholas Yellenti |
 | Scenic Designer | Yellenti |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

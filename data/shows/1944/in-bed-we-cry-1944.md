@@ -167,10 +167,6 @@ people:
       name: "John C Wilson"
       person_id: "57054"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Joseph B Platt"
       person_id: "59400"
@@ -262,6 +258,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # In Bed We Cry
@@ -340,7 +342,6 @@ No music credits recorded.
 | Costume Designer | Adrian |
 | Scenic Design | Joseph B Platt |
 | Scenic Designer | Joseph B Platt |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph B Platt |
 
 ## Producing and Management

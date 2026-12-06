@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alfred Sandor"
       person_id: "3050"
       billing: null
@@ -277,6 +270,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On an Open Roof
@@ -312,7 +311,6 @@ No pre-Broadway engagement recorded.
 | Otto Vidor | Alfred Sandor |
 | Performer | Ted D'Arms |
 | Performer | Alfred Sandor |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Suzy Escobar | Pamela Fraser |
 | Vera Vidor | Ellen Siccama |
 

@@ -317,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Townsperson"
-      performer: "Paul Davis"
-      person_id: "87543"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -552,6 +545,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -626,7 +622,6 @@ No pre-Broadway engagement recorded.
 | Townsperson | Mary Rogan |
 | Townsperson | Olive Dunbar |
 | Townsperson | Paul Anderson |
-| Townsperson | Paul Davis |
 | Townsperson | Paul Davis |
 | William Dudgeon | Louis Lytton |
 

@@ -244,9 +244,6 @@ people:
       name: "Douglas J Cuomo"
       person_id: "25697"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -254,9 +251,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -399,6 +393,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -507,7 +507,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -520,7 +519,6 @@ No music credits recorded.
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
 | Technical Supervisor | Sam Gossard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Kathy J Faul |
@@ -538,7 +536,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Roundabout Artistic Associate | Gloria Muzio |
 | roundabout artistic associate | Gloria Muzio |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

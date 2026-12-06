@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harold Ryan"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Wanda June"
       performer: "Ellen Dano"
@@ -331,7 +324,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Happy Birthday, Wanda June
@@ -366,7 +362,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dr. Norbert Woodly | Keith Charles |
 | Harold Ryan | Kevin McCarthy |
-| Harold Ryan | Kevin Mccarthy |
 | Herb Shuttle | Nicolas Coster |
 | Looseleaf Harper | William Hickey |
 | Looseleaf Harper | Jess Osuna |

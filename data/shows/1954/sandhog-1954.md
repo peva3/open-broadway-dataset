@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ring Leader"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sheela Cavanaugh"
       performer: "Alice Ghostley"
       person_id: "3278"
@@ -312,9 +305,6 @@ people:
       name: "Ralph Holmes"
       person_id: "91084"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement with )"
       name: "Rachel Productions"
       person_id: "90866"
@@ -402,6 +392,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sandhog
@@ -444,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Night Shift Foreman | David Hooks |
 | Policeman | Robert DeCormier |
 | Red | Muriel Manings |
-| Ring Leader | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ring Leader | Yuriko |
 | Sam on the Stick | Leon Bibb |
 | Sandhog | Elliot Freeman |
@@ -511,7 +506,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with ) | Rachel Productions |
 
 ## Stage Crew

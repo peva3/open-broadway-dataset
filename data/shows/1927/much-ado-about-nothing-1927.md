@@ -184,9 +184,6 @@ people:
       name: "Richard Boleslavsky"
       person_id: "92538"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Four American Laboratory Theatre Company"
       person_id: "pbp-thefouramericanlaboratorytheatrecompany"
@@ -251,6 +248,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Much Ado About Nothing
@@ -339,7 +340,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Four American Laboratory Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

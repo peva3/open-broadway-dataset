@@ -450,10 +450,6 @@ people:
       name: "Marcus Slayter"
       person_id: "72235"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Fredericks Studios"
       person_id: "37108"
@@ -541,6 +537,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yeah Man
@@ -659,7 +661,6 @@ No guest appearances recorded.
 | Costume Designer | Brooks |
 | Scenic Design | Fredericks Studios |
 | Scenic Designer | Fredericks Studios |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Fredericks Studios |
 
 ## Producing and Management

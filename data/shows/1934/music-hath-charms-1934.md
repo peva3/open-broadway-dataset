@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Alfred Russ"
       person_id: "3044"
       billing: null
@@ -679,9 +672,6 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
@@ -754,6 +744,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Music Hath Charms
@@ -836,7 +832,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lucille Osborne |
 | Ensemble | Marial Mosher |
 | Ensemble | Marie Ferguson |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Miriam Curtis |
 | Ensemble | Barbara Williams |
 | Ensemble | Ralph Hunsecker |
@@ -918,7 +913,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

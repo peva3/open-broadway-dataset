@@ -342,12 +342,6 @@ people:
       name: "Gladys Rackmil"
       person_id: "40857"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amos Abrams"
       person_id: "4319"
@@ -519,10 +513,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -659,11 +656,9 @@ No guest appearances recorded.
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Charles Collins |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amos Abrams |
 | company manager | Sam Pagliaro |
 | dance captain | Bonnie Walker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley Herz |
 | production photographer | Martha Swope |
 | production stage manager | Frank Hartenstein |

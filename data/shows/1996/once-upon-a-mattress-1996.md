@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Ann Brown"
       person_id: "5203"
       billing: null
@@ -644,9 +637,6 @@ people:
       name: "JR Conklin"
       person_id: "49976"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Executive Producer"
       name: "David, Strong, Warner, Inc."
       person_id: "pbp-davidstrongwarnerinc"
@@ -666,9 +656,6 @@ people:
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to ms. gennaro"
       name: "Bill Badolato"
       person_id: "11029"
@@ -1164,6 +1151,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1210,7 +1204,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jason Opsahl |
 | Ensemble | Jennifer Smith |
 | Ensemble | Maria Calabrese |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Pascale Faye |
 | Ensemble | Sebastian LaCause |
 | Ensemble | Aixa M. Rosario Medina |
@@ -1365,7 +1358,6 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | David, Strong, Warner, Inc., Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | Producer | Dodger Productions, Joop Van+Den+Ende, The+Dodgers |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1400,7 +1392,6 @@ No guest appearances recorded.
 | casting | Jay Binder |
 | company manager | Marcia Goldberg |
 | dance captain | Thomas Titone |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | musical coordinator | John Miller |
 | press associate | Susanne Tighe |
@@ -1444,7 +1435,6 @@ No guest appearances recorded.
 | Music | Mary Rodgers |
 | Music Coordinator | John Miller |
 | Princess Pratfall Coordinator | Rick Sordelet |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

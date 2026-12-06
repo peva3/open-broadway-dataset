@@ -447,10 +447,6 @@ people:
       name: "Allie Ross"
       person_id: "3849"
     - department: "design"
-      role: "electrical effects designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Theatrical Art Studios"
       person_id: "104000"
@@ -531,6 +527,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Bomboola
@@ -651,7 +650,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Lili |
 | Scenic Design | Beaumont Studios, Theatrical Art Studios |
-| electrical effects designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Theatrical Art Studios |
 
 ## Producing and Management

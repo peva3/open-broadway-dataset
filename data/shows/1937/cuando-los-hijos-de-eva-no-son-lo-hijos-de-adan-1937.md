@@ -112,6 +112,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Cuando Los Hijos de Eva no son Lo Hijos de Adan

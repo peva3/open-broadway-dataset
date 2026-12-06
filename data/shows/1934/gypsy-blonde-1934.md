@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Helene Ecklund"
       person_id: "45783"
@@ -441,6 +434,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Gypsy Blonde
@@ -498,7 +497,6 @@ No pre-Broadway engagement recorded.
 | Singer | Vera Beaumont |
 | Singer | Virginia Vallance |
 | Singer | Beulah Blake |
-| Singer | Elizabeth Kerr |
 | Singer | Elizabeth Kerr |
 | Singer | Evelyn Wycoff |
 | Singer | Helen Barricklow |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bill Irwin"
       person_id: "11166"
       billing: null
@@ -111,9 +104,6 @@ people:
       name: "Tom Morse"
       person_id: "105525"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Daniel F Kearns"
       person_id: "20913"
@@ -306,6 +296,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -351,7 +348,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Performer | Bill Irwin |
 | Performer | David Shiner |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | The Red Clay Ramblers |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -401,7 +397,6 @@ No direction and choreography credits recorded.
 | Original Producer | Dori Berinstein, James B Freydberg, Jeffrey Ash, Kenneth Feld |
 | Producer | Pachyderm Entertainment, Pachyderm Entertainment (Kenneth Feld, James B. Freydberg, Dori Berinstein) |
 | associate producer | Daniel F Kearns |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | James B Freydberg |
 
 ## Stage Crew
@@ -432,7 +427,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Creator | Bill Irwin, David Shiner |
 | Flying Effects | Flying by Foy |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

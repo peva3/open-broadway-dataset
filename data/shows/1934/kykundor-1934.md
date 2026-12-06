@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chief Burah"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Witch Doctor"
       performer: "Abdul Essen"
       person_id: "549"
@@ -222,6 +215,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Kykundor
@@ -253,7 +249,6 @@ No pre-Broadway engagement recorded.
 | Agunda Dancer | Matta |
 | Bride | Musu Esmai |
 | Bridegroom | Asadata Dafora |
-| Chief Burah | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chief Burah | Tuguese |
 | Drummer | Uno Eno |
 | Drummer | Exebro Ejiho |

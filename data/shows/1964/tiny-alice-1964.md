@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julian"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Ray Reinhardt"
       person_id: "91604"
@@ -176,9 +169,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theater 1965"
       person_id: "pbp-theater1965"
@@ -186,9 +176,6 @@ people:
       name: "Theater 1965 (Richard Barr, Clinton Wilder)"
       person_id: "ibdbp-theater1965richardbarrclintonwilder"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Alix Jeffry"
       person_id: "3628"
@@ -388,6 +375,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -427,7 +420,6 @@ No pre-Broadway engagement recorded.
 | Butler | John Heffernan |
 | Cardinal | Wyman Pendleton |
 | Cardinal | Eric Berry |
-| Julian | John Gielgud |
 | Julian | John Gielgud |
 | Lawyer | William Hutt |
 | Lawyer | James Karen |
@@ -481,7 +473,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theater 1965, Theater 1965 (Richard Barr, Clinton Wilder) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -495,7 +486,6 @@ No music credits recorded.
 | Press Representative | Warren Pincus |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Arthur Pepine |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joseph Cali |
 | company manager | Michael Kasdan |
 | general manager | Michael Goldreyer |

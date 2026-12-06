@@ -223,18 +223,6 @@ people:
       name: "ANTA"
       person_id: "ibdbp-anta"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
@@ -527,13 +515,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -647,12 +638,8 @@ No music credits recorded.
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
 | Technical Supervisor | Jeremiah Harris Associates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mary Susan Gregson |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Susie Cordon |
 | stage manager | Laura deBuys |
 | technical supervisor | Jeremiah Harris Associates |
@@ -668,7 +655,6 @@ No orchestra credits recorded.
 | Based on the book <i>Alan Turing, The Enigma</i> | Andrew Hodges |
 | Produced by Arrangement with | Michael Redington, Triumph Theatre Productions, LTD. |
 | Sound Effects | Peter John Still |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

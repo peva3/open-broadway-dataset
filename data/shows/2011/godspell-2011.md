@@ -547,9 +547,6 @@ people:
       name: "Michael McClernon"
       person_id: "78957"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Colleen Danaher"
       person_id: "19350"
@@ -953,6 +950,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1144,7 +1148,6 @@ No guest appearances recorded.
 | casting | Telsey + Company |
 | company manager | Ryan Lympus |
 | dance captain | Julia Mattison |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
 | press representative | The Publicity Office |
 | production stage manager | David O'Brien |
@@ -1180,7 +1183,6 @@ No guest appearances recorded.
 | Production Staff | Circle in the Square Theatre School |
 | Special Effects Design | Chic Silber |
 | Synthesizer Programming | Randy Cohen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | website | Davenport Theatrical Enterprises |
 
 ## Box Office

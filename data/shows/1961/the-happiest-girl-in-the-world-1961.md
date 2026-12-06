@@ -618,14 +618,6 @@ people:
       name: "Robert DeCormier"
       person_id: "93973"
     - department: "writing"
-      role: "source material (based on play)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
-      role: "source material (based on stories)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "bookwriter"
       name: "Fred Saidy"
       person_id: "36625"
@@ -661,10 +653,6 @@ people:
       role: "Assistant. to the Choreographer"
       name: "Arthur Partington"
       person_id: "7227"
-    - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "assistant to the costume designer"
       name: "Frank Spencer"
@@ -872,10 +860,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1052,7 +1043,6 @@ No guest appearances recorded.
 | assistant to the costume designer | Frank Spencer |
 | costume designer | Robert Fletcher |
 | hair designer | Ronald De Mann |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jean Eckart |
 
 ## Producing and Management
@@ -1103,7 +1093,6 @@ No orchestra credits recorded.
 | Music | Jacques Offenbach |
 | Musical Research | Jay Gorney |
 | Story by | EY Harburg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

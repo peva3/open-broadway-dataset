@@ -173,9 +173,6 @@ people:
       name: "Thomas Skelton"
       person_id: "104756"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -439,6 +436,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -542,7 +545,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Robert Whitehead, Roger L Stevens |
 | producer | Robert Whitehead |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -591,7 +593,6 @@ No guest appearances recorded.
 | --- | --- |
 | Cover Photo | John Bryson |
 | Produced in Association with | Center Theatre Group |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Sloan"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -148,10 +141,6 @@ people:
       role: "Director"
       name: "Moss Hart"
       person_id: "81986"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -380,6 +369,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -424,7 +419,6 @@ No pre-Broadway engagement recorded.
 | Miss Lowell | Jane Middleton |
 | Owen Turner | Philip Ober |
 | Peter Sloan | Barry Nelson |
-| Peter Sloan | Barry Nelson |
 | Sidney Black | Sam Levene |
 | Stella Livingston | Phyllis Povah |
 | Sven | S Oakland |
@@ -465,7 +459,6 @@ No music credits recorded.
 | Fur Designer | Maximilian |
 | Scenic Design | Frederick Fox |
 | Scenic Designer | Frederick Fox |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management

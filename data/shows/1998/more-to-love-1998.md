@@ -345,6 +345,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -476,7 +482,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | Set Design | David Gallo |
 | Songs | Michael Pagano, Rob Bartlett |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

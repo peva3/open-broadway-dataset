@@ -255,9 +255,6 @@ people:
       name: "Michael Costain"
       person_id: "ibdbp-michaelcostain"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Consulting Producer"
       name: "Paul Libin"
       person_id: "87782"
@@ -265,9 +262,6 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -423,6 +417,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -538,7 +539,6 @@ No guest appearances recorded.
 | --- | --- |
 | Consulting Producer | Paul Libin |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -556,7 +556,6 @@ No guest appearances recorded.
 | Properties | Vera Aman |
 | Stage Manager | Cheryl Zoldowski |
 | Vocal Coach | Andrea Haring |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Schecter |
 | circle in the square general manager | Don Roe |
 | company manager | Gordon G Forbes |
@@ -576,7 +575,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Jean-Claude van Itallie |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

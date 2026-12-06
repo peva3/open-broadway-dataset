@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "The Show Boat Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Show Boat Ensemble"
       performer: "Amy Jo Phillips"
       person_id: "4382"
       billing: null
@@ -1333,9 +1326,6 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Andrew Fenton"
       person_id: "4696"
@@ -2819,13 +2809,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2941,7 +2935,6 @@ No pre-Broadway engagement recorded.
 | The Show Boat Ensemble | Lorna Hampson |
 | The Show Boat Ensemble | Lorraine Foreman |
 | The Show Boat Ensemble | Michel La Flèche |
-| The Show Boat Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Show Boat Ensemble | Pamela Harley |
 | The Show Boat Ensemble | Panchali Null |
 | The Show Boat Ensemble | Richard L Hobson |
@@ -3173,7 +3166,6 @@ No guest appearances recorded.
 | Production Stage Manager | Craig Jacobs, Randall Buck |
 | Stage Manager | Betsy Nicholson, Peter Wolf |
 | Technical Supervisor | Robert Whelan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant dance captain | Louise St Cyr |
 | assistant stage manager | Andrew Fenton |
 | assistant to mr. prince | Ruth Mitchell |
@@ -3250,7 +3242,6 @@ No guest appearances recorded.
 | Production Consultant | Pat Thomas |
 | Special Effects | Gregory Meeh |
 | production consultant | Pat Thomas |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

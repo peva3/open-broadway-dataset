@@ -200,9 +200,6 @@ people:
       name: "Neil Austin"
       person_id: "84098"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Charles Whitehead"
       person_id: "17153"
@@ -243,9 +240,6 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -893,13 +887,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1005,7 +1003,6 @@ No guest appearances recorded.
 | associate producer | Charles Whitehead |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Julian Schlossberg |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1026,7 +1023,6 @@ No guest appearances recorded.
 | advertising | Grey Advertising |
 | company manager | Victoria Stevenson |
 | general manager | Steven M Levy |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production manager | Arthur Siccardi |
 | production stage manager | Matthew Silver |
@@ -1043,7 +1039,6 @@ No orchestra credits recorded.
 | Original Music | Paddy Cunneen |
 | Photographer | Carol Rosegg |
 | Special Effects | Gregory Meeh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

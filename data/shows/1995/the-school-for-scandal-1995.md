@@ -421,15 +421,6 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by special arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "John Miller Stephany"
       person_id: "58166"
@@ -446,9 +437,6 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -596,12 +584,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The School for Scandal
@@ -739,9 +731,6 @@ No guest appearances recorded.
 | Producer | National Actors Theatre |
 | associate producer | John Miller Stephany |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (by special arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -755,7 +744,6 @@ No guest appearances recorded.
 | Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Richard Costabile |
 | company manager | David R Richards |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Maureen F Gibson |
 | production supervisor | Arthur Siccardi |
@@ -772,7 +760,6 @@ No orchestra credits recorded.
 | Produced by Special Arrangement with | The Acting Company |
 | Produced in Association with | Great Lakes Theater Festival |
 | Voice, Speech and Period Movement | Cindia Huppeler |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

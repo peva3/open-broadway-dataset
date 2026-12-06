@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jackie Thibodeaux"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Adam Heller"
       person_id: "786"
@@ -610,9 +603,6 @@ people:
       name: "Jason Strangfeld"
       person_id: "53194"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
@@ -683,9 +673,6 @@ people:
       name: "Jeffrey Sine"
       person_id: "54351"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -1274,13 +1261,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1325,7 +1316,6 @@ No pre-Broadway engagement recorded.
 | Grandpa Gellman | Donald Grody |
 | Grandpa Gellman | Reathel Bean |
 | Jackie Thibodeaux | Chevon Rutty |
-| Jackie Thibodeaux | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Jackie Thibodeaux | Leon G. Thomas III |
 | Joe Thibodeaux | Marcus Carl Franklin |
 | Mr. Stopnick | Larry Keith |
@@ -1461,7 +1451,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, HBO, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jeffrey Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
 | producer | Frederick Zollo |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1488,7 +1477,6 @@ No guest appearances recorded.
 | casting | Jordan Thaler |
 | general manager | Stuart Thompson Productions |
 | general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music copyist | Steven Alper |
 | musical coordinator | John Miller |
 | press associate | Amy Jacobs |
@@ -1521,7 +1509,6 @@ No guest appearances recorded.
 | Lyrics | Tony Kushner |
 | Music | Jeanine Tesori |
 | Photographer | Michal Daniel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

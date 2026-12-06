@@ -265,9 +265,6 @@ people:
       name: "May Kirshner"
       person_id: "77696"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "David Gray Jr."
       person_id: "21791"
@@ -454,13 +451,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -578,7 +578,6 @@ No guest appearances recorded.
 | Stage Manager | David Gray Jr., William McFadden |
 | assistant stage manager | Norman Roland |
 | assistant to mr. fox | Margery Quitzau |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Warren P Munsell |
 | press representative | William Fields |
 | production stage manager | David Gray Jr. |

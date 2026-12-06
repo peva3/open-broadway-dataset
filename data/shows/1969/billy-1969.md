@@ -531,12 +531,6 @@ people:
       name: "Bruce W Stark"
       person_id: "13259"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "David Powers"
       person_id: "22154"
@@ -725,10 +719,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -902,11 +899,9 @@ No guest appearances recorded.
 | Press Representative | David Powers |
 | Production Stage Manager | Frank Rembach |
 | Stage Manager | Tom Porter |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pascual Vaquer |
 | assistant to ming cho lee | Marjorie Kellogg |
 | company manager | Peter Neufeld |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Lee Solters |
 | orchestra personnel manager | Martin Grupp |
 | press representative | David Powers |

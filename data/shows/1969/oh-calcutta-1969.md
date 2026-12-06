@@ -379,9 +379,6 @@ people:
       name: "Barbara Platoff"
       person_id: "ibdbp-barbaraplatoff"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production associate"
       name: "Bill Liberman"
       person_id: "11191"
@@ -513,6 +510,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Oh! Calcutta!
@@ -662,7 +666,6 @@ No guest appearances recorded.
 | assistant stage manager | Janet Beroza |
 | assistant to mr. tilton | Eoin Sprott |
 | dance captain | Mel Auston |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Louise Weiner Ment |
 | production associate | Bill Liberman |
 | production supervisor | Michael Thoma |

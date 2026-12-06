@@ -616,9 +616,6 @@ people:
       name: "Tom Hardcastle"
       person_id: "105431"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Helen Nickerson"
       person_id: "45489"
@@ -820,10 +817,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -993,7 +993,6 @@ No guest appearances recorded.
 | Producer | David Merrick Arts Foundation |
 | assistant to the producer | Helen Nickerson |
 | associate producer | Samuel Liff |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

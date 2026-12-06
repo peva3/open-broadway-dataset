@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Nancy; Sarah"
       performer: "Augusta Dabney"
@@ -178,12 +171,6 @@ people:
       name: "Clinton Wilder"
       person_id: "19179"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
@@ -417,10 +404,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -456,7 +446,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Charlie | William Prince |
-| Charlie | Barry Nelson |
 | Charlie | Barry Nelson |
 | Leslie | Frank Langella |
 | Leslie | Allen Williams |
@@ -532,9 +521,7 @@ No music credits recorded.
 | assistant general manager | Michael O'Rand |
 | assistant to mr. tilton | Elizabeth Holloway |
 | general manager | Michael Kasdan |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Maria Cristina Pucci |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mark Wright |
 | stage manager | Charles Kindl |
 
@@ -547,7 +534,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Friedman-Abeles |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

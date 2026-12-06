@@ -577,9 +577,6 @@ people:
       name: "Eaves"
       person_id: "ibdbp-eaves"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Civic Light Opera Company"
       person_id: "pbp-theciviclightoperacompany"
@@ -641,6 +638,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Trial by Jury
@@ -783,7 +786,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Civic Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -588,9 +588,6 @@ people:
       name: "Romaine Green"
       person_id: "95573"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "John Bowab"
       person_id: "56939"
@@ -881,7 +878,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
-  - id: "tony-1966-scenic-designer-03"
+  - id: "tony-1966-scenic-designer-03-bway-7427"
     award: "tony"
     year: 1966
     category: "Scenic Designer"
@@ -939,10 +936,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1122,7 +1123,6 @@ No guest appearances recorded.
 | Associate Producer | John Bowab |
 | Producer | Fryer Carr &amp; Harris Inc |
 | associate producer | John Bowab |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

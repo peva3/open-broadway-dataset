@@ -944,9 +944,6 @@ people:
       name: "Martin Pakledinaz"
       person_id: "75332"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
@@ -963,9 +960,6 @@ people:
       name: "Jon Maas"
       person_id: "59045"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -3523,13 +3517,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3765,7 +3763,6 @@ No guest appearances recorded.
 | Producer | David Merrick |
 | assistant to the producer | Jon Maas |
 | producer | David Merrick |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -3783,7 +3780,6 @@ No guest appearances recorded.
 | Production Carpenter | Theodore Van Bemmel |
 | Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Neufeld |
 | casting | Feuer  Ritzer |
 | company manager | Louise M Bayer |
@@ -3810,7 +3806,6 @@ No guest appearances recorded.
 | Lead Ins and Crossovers | Bradford Ropes, Mark Bramble, Michael Stewart |
 | Lyrics | Al Dubin |
 | Music | Harry Warren |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

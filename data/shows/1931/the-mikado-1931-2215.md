@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pooh-Bah"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -140,9 +133,6 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Civic Light Opera Company"
       person_id: "pbp-theciviclightoperacompany"
@@ -207,6 +197,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Mikado
@@ -249,7 +243,6 @@ No pre-Broadway engagement recorded.
 | Pish-Tush | Allen Waterous |
 | Pitti-Sing | Ethel Clarke |
 | Pooh-Bah | Herbert Waterous |
-| Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
 | Yum-Yum | Hizi Koyke |
 
@@ -287,7 +280,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Civic Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -118,9 +118,6 @@ people:
       name: "Elfi Von Kantzow"
       person_id: "29283"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Donald Flamm"
       person_id: "24239"
@@ -198,6 +195,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -278,7 +281,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Donald Flamm |
 | producer | Donald Flamm |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

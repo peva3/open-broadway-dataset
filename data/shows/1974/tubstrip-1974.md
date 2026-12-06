@@ -157,9 +157,6 @@ people:
       name: "Edward I Byers"
       person_id: "27990"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Mark Segal"
       person_id: "74797"
@@ -244,6 +241,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tubstrip
@@ -331,7 +334,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | K. G. Prods Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mark Segal |
 
 ## Stage Crew

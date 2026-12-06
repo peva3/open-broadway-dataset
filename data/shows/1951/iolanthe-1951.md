@@ -228,9 +228,6 @@ people:
       name: "Peggy Morrison"
       person_id: "88638"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
@@ -295,6 +292,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Iolanthe
@@ -387,7 +390,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | D'Oyly Carte Opera Company, SM Chartock |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

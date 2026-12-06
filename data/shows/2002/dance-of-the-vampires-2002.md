@@ -897,12 +897,6 @@ people:
       name: "William Carrick"
       person_id: "pbp-williamcarrick"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to michael reed"
       name: "Adrian Werum"
       person_id: "1181"
@@ -1365,6 +1359,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1621,7 +1622,6 @@ No guest appearances recorded.
 | dance captain | Heather McFadden |
 | dialect coach | Claudia Hill Sparks |
 | fight captain | Timothy Warmen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Hugh Hysell Communications |
 | moving light programmer | David Arch |
 | music preparation | Donald Oliver |
@@ -1631,7 +1631,6 @@ No guest appearances recorded.
 | production supervisor | Bonnie Panson |
 | promotions | Scott Walton |
 | stage manager | Michael J Passaro |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

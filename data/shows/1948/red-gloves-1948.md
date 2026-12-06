@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Reich"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johanna"
       performer: "Anna Karen"
       person_id: "5584"
@@ -353,6 +346,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -402,7 +401,6 @@ No pre-Broadway engagement recorded.
 | Marochek | Jesse White |
 | Marochek | "ii" Jesse White |
 | Munster | Horace McMahon |
-| Reich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Reich | J. Anthony La Penna |
 | The Prince | Francis Compton |
 

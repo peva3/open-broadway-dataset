@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Andrew Undershaft"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -244,6 +237,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Major Barbara
@@ -279,7 +276,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Adolphus Cusins | Eliot Cabot |
 | Adolphus Cusins | Elliot Cabot |
-| Andrew Undershaft | Dudley Digges |
 | Andrew Undershaft | Dudley Digges |
 | Barbara Undershaft | Winifred Lenihan |
 | Bill Walker | Percy Waram |

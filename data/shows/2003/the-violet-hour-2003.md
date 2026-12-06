@@ -311,9 +311,6 @@ people:
       name: "Tom Watson"
       person_id: "105667"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
@@ -523,12 +520,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Violet Hour
@@ -651,7 +651,6 @@ No music credits recorded.
 | --- | --- |
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

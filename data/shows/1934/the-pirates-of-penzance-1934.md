@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kate"
       performer: "Frances Baviello"
       person_id: "34543"
@@ -328,13 +321,6 @@ people:
     - character: "Ensemble"
       performer: "Charlotte LaRose"
       person_id: "17334"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard"
-      performer: "Herbert Waterous"
-      person_id: "82734"
       billing: null
       start: null
       end: null
@@ -609,6 +595,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Pirates of Penzance
@@ -662,7 +655,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Eleanor Manning |
 | Ensemble | Elinor Gilmore |
 | Ensemble | Elizabeth Kerr |
-| Ensemble | Elizabeth Kerr |
 | Ensemble | Francis Clarke |
 | Ensemble | Frank Benedict |
 | Ensemble | Frank Clarke |
@@ -704,7 +696,6 @@ No pre-Broadway engagement recorded.
 | Major General Stanley | Frank Moulan |
 | Major General Stanley | John Cherry |
 | Major-General Stanley | John Cherry |
-| Richard | Herbert Waterous |
 | Richard | Herbert Waterous |
 | Ruth | Vera Ross |
 | Samuel | Allen Waterous |

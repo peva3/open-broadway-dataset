@@ -229,9 +229,6 @@ people:
       name: "Rob Milburn"
       person_id: "93612"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Fox Theatricals"
       person_id: "34476"
@@ -432,12 +429,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Rise and Fall of Little Voice
@@ -546,7 +547,6 @@ No guest appearances recorded.
 | associate producer | Fox Theatricals |
 | producer | Leonard Soloway |
 | producer (in association with) | Matt Garfield |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -580,7 +580,6 @@ No orchestra credits recorded.
 | Originally produced in the United States | Steppenwolf Theatre Company |
 | Produced in association with | Matt Garfield |
 | Special Effects | Gregory Meeh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

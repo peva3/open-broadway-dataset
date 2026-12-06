@@ -249,9 +249,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Byron Goldman"
       person_id: "13634"
@@ -426,10 +423,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -539,7 +539,6 @@ No music credits recorded.
 | producer | David Merrick |
 | producer (by arrangement with) | Martin Rosen |
 | producer (in association with) | Byron Goldman |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

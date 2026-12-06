@@ -935,9 +935,6 @@ people:
       name: "Gina Scherr"
       person_id: "40603"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Sydney Beers"
       person_id: "102516"
@@ -2196,13 +2193,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2462,7 +2463,6 @@ No guest appearances recorded.
 | Executive Producer | Sydney Beers |
 | Producer | Roundabout Theatre Company |
 | executive producer | Sydney Beers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2540,7 +2540,6 @@ No guest appearances recorded.
 | New Book | John Weidman, Timothy Crouse |
 | Original Book | Guy Bolton, P G Wodehouse |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

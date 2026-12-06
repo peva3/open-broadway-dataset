@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tango Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alvera Gomez"
       person_id: "4079"
@@ -702,13 +695,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Anita Gordon"
-      person_id: "5118"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tango Dancer"
       performer: "Neville"
       person_id: "pbp-neville"
@@ -879,6 +865,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # My Princess
@@ -958,7 +950,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jack Irwin |
 | Ensemble | Anita Furman |
 | Ensemble | Anita Gordon |
-| Ensemble | Anita Gordon |
 | Ensemble | Jane Alden |
 | Ensemble | Jean Spiro |
 | Ensemble | Jeanette Creagan |
@@ -1002,7 +993,6 @@ No pre-Broadway engagement recorded.
 | Polly Carter | Miriam Wootton |
 | Richotto | John Emerson Haynes |
 | Street Singer | Frank Pandolphi |
-| Tango Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tango Dancer | Amerique |
 | Tango Dancer | Mlle. Amerique |
 | Tango Dancer | Neville |

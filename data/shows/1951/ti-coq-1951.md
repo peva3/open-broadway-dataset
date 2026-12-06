@@ -140,10 +140,6 @@ people:
       name: "Fridolin"
       person_id: "37156"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Jean Fournier De Belleval"
       person_id: "pbp-jeanfournierdebelleval"
@@ -160,9 +156,6 @@ people:
       name: "Jean Fournier De Belleval"
       person_id: "pbp-jeanfournierdebelleval"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Fridolin Prods"
       person_id: "37157"
@@ -230,6 +223,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ti-Coq
@@ -306,7 +305,6 @@ No guest appearances recorded.
 | Costume Designer | Jean Fournier De Belleval |
 | Scenic Design | Jean Fournier De Belleval |
 | Scenic Designer | Jean Fournier De Belleval |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -314,7 +312,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Fridolin Prods, Gratien Gélinas |
 | producer | Fridolin Prods |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

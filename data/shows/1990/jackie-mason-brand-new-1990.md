@@ -78,9 +78,6 @@ people:
       name: "Bruce Cameron"
       person_id: "13138"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Jyll Rosenfeld"
       person_id: "61634"
@@ -376,6 +373,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -451,7 +454,6 @@ No music credits recorded.
 | Executive Producer | Jyll Rosenfeld |
 | Producer | Old Friends Group, Inc. |
 | executive producer | Jyll Rosenfeld |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -479,7 +481,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Neil Peter Jampolis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

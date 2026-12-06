@@ -766,6 +766,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -970,7 +976,6 @@ No guest appearances recorded.
 | Production Design | Rouben Ter Arutunian |
 | Staff Associate | Carol Capelletti, Warren Lyons |
 | staff associate | Sylvia Schwartz |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

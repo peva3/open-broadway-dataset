@@ -478,9 +478,6 @@ people:
       name: "Christina Ruales Desrosiers"
       person_id: "pbp-christinarualesdesrosiers"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Marsha Garces Williams"
       person_id: "74943"
@@ -1024,13 +1021,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1179,7 +1180,6 @@ No guest appearances recorded.
 | Producer | Carole Shorenstein Hays, Kelly Gonda, Marsha Garces Williams, Moving Theatre, National Theatre, Stuart Thompson, The Alley Theatre, The Royal National Theatre (Trevor Nunn, Director) |
 | associate producer | Phyllis Wattis |
 | producer | Marsha Garces Williams |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

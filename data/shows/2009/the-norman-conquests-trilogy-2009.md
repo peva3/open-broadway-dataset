@@ -476,7 +476,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | dialect consultant | Elizabeth A Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George White's Dancing Beauty"
       performer: "Alice Jordan"
       person_id: "3325"
@@ -514,10 +507,6 @@ people:
       name: "George White"
       person_id: "39604"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
@@ -718,6 +707,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # George White's Music Hall Varieties [1932]
@@ -799,7 +794,6 @@ No pre-Broadway engagement recorded.
 | Mr. Smyler | Bert Lahr |
 | Mrs. Smyler | Betty Kean |
 | Performer | Eleanor Powell |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Unnamed role | Eleanor Powell |
 | Unnamed role | Joseph Donatella |
 | Unnamed role | The Four Mullen Sisters |
@@ -879,7 +873,6 @@ No guest appearances recorded.
 | Scenic Design | Dazian's, Inc. |
 | Scenic Designer | Dazian |
 | costume designer | Charles Le Maire |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

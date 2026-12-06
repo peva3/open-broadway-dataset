@@ -387,13 +387,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Michael Roberts"
-      person_id: "79117"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Michelle Newton"
       person_id: "79438"
@@ -1090,6 +1083,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1222,7 +1218,6 @@ No pre-Broadway engagement recorded.
 | Singer | Arthur Hammond |
 | Singer | Mary Ann Tomlinson |
 | Singer | Michael O'Carolan |
-| Singer | Michael Roberts |
 | Singer | Michael Roberts |
 | Singer | Muriel Birckhead |
 | Singer | Robert Baird |

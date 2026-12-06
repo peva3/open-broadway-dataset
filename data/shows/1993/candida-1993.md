@@ -202,9 +202,6 @@ people:
       name: "Amy Appleyard"
       person_id: "4332"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -212,9 +209,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -379,6 +373,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -486,7 +486,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -501,7 +500,6 @@ No music credits recorded.
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Technical Supervisor | Sam Gossard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Kathy J Faul |
 | casting | McCorkleCole Casting |
 | dialect coach | Tim Monich |
@@ -519,7 +517,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Roundabout Artistic Associate | Gloria Muzio |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -137,9 +137,6 @@ people:
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Leo Bulgakov Theatre Associates, Inc."
       person_id: "pbp-leobulgakovtheatreassociatesinc"
@@ -204,6 +201,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Seagull
@@ -284,7 +285,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Leo Bulgakov Theatre Associates, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -681,9 +681,6 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Al Parinello"
       person_id: "1652"
@@ -1178,13 +1175,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1379,7 +1379,6 @@ No guest appearances recorded.
 | Executive Producer | Sydney Beers |
 | Producer | Roundabout Theatre Company |
 | executive producer | Sydney Beers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Al Parinello |
 
 ## Stage Crew

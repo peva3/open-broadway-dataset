@@ -138,10 +138,6 @@ people:
       name: "Louisa May Alcott"
       person_id: "69326"
     - department: "direction"
-      role: "director (staging)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Staging"
       name: "William A. Brady, Jr."
       person_id: "pbp-williamabradyjr"
@@ -218,6 +214,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Little Women
@@ -288,7 +290,6 @@ No music credits recorded.
 | --- | --- |
 | Director | William A. Brady, Jr. |
 | Staging | William A. Brady, Jr. |
-| director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

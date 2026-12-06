@@ -81,9 +81,6 @@ people:
       name: "Robert Randolph"
       person_id: "94704"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Bernard Delfont"
       person_id: "9581"
@@ -190,6 +187,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Good Evening
@@ -262,7 +266,6 @@ No music credits recorded.
 | Producer | Alexander H Cohen, Bernard Delfont |
 | assistant to the producer | Julie Hughes |
 | producer | Bernard Delfont |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -291,7 +294,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Film Sequences Directed by | Joe McGrath |
 | Produced in Association with | Hemdale, Ltd. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

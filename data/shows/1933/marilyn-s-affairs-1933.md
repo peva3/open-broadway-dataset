@@ -132,10 +132,6 @@ people:
       name: "Arthur Ebenhack"
       person_id: "6969"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Vail Scenic Construction Co."
       person_id: "pbp-vailscenicconstructionco"
@@ -208,6 +204,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marilyn's Affairs
@@ -280,7 +282,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Vail Scenic Construction Co. |
 | Scenic Designer | Vail Scenic Construction Co. |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

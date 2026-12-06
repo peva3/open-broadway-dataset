@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Adrian Bailey"
       person_id: "1153"
       billing: null
@@ -342,10 +335,6 @@ people:
       name: "Terry M. Lilly"
       person_id: "pbp-terrymlilly"
   orchestra:
-    - instrument: "keyboards"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "horns"
       performer: "Bob Fortunato"
       person_id: "11991"
@@ -513,6 +502,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -569,7 +565,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mabel Robinson |
 | Performer | Marilynn Winbush |
 | Performer | Michael Gray |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Salome Bey |
 | Performer | Sharon Brooks |
 | Performer | Sharon K Brooks |
@@ -657,7 +652,6 @@ No guest appearances recorded.
 | drums | Howard Grate |
 | guitar | Van J Gibbs |
 | horns | Bob Fortunato |
-| keyboards | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | percussion | Howard Hirsch |
 | reeds | Pat Perrone |
 

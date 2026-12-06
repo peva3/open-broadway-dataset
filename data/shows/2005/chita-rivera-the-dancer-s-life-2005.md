@@ -523,9 +523,6 @@ people:
       name: "Michael Milton"
       person_id: "78990"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -867,6 +864,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1058,7 +1061,6 @@ No guest appearances recorded.
 | company manager | Judi Wilfore |
 | dance captain | Madeleine Kelly |
 | general manager | Alan Wasser Associates |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Thomas Celner |
 | music copyist | Kaye Houston Music |
 | musical coordinator | Michael Keller |
@@ -1109,7 +1111,6 @@ No guest appearances recorded.
 | Regional Production | The Old Globe Theatre |
 | biographical research | Patrick Pacheco |
 | musical concepts | Mark Hummel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

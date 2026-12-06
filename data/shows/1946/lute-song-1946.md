@@ -317,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Si-Tchun"
-      performer: "Nancy Davis"
-      person_id: "83455"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Messenger"
       performer: "Jack Amoroso"
       person_id: "50045"
@@ -498,10 +491,6 @@ people:
       role: "Lyricist"
       name: "Bernard Hanighen"
       person_id: "9611"
-    - department: "writing"
-      role: "source material (based on play)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "writing"
       role: "Book Writer"
       name: "Sidney Howard"
@@ -688,6 +677,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lute Song
@@ -766,7 +761,6 @@ No pre-Broadway engagement recorded.
 | Priest of Amida Buddha | Tom Emlyn Williams |
 | Prince Nieou | McKay Morris |
 | Princess Nieou-Chi | Helen Craig |
-| Si-Tchun | Nancy Davis |
 | Si-Tchun | Nancy Davis |
 | Si-Tchun | "ii" Nancy Davis |
 | Tchao-Ou-Niang | Mary Martin |
@@ -869,7 +863,6 @@ No orchestra credits recorded.
 | Book | Sidney Howard, Will Irwin |
 | Lyrics | Bernard Hanighen |
 | Music | Raymond Scott |
-| costumes (additional) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Arthur Hopkins |
 | theatre owner | The Shubert Organization |
 

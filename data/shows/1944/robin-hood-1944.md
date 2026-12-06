@@ -425,10 +425,6 @@ people:
       name: "RH Burnside"
       person_id: "90787"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Studios"
       person_id: "106436"
@@ -530,6 +526,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Robin Hood
@@ -649,7 +651,6 @@ No guest appearances recorded.
 | Costume Designer | Veronica |
 | Scenic Design | United Studios |
 | Scenic Designer | United Studios |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Studios |
 
 ## Producing and Management

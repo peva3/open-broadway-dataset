@@ -265,10 +265,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "music arranger"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "composer"
       name: "Claibe Richardson"
       person_id: "18307"
@@ -483,6 +479,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Grass Harp
@@ -581,7 +584,6 @@ No guest appearances recorded.
 | dance/incidental music | John Berkman |
 | incidental music by | John Berkman |
 | music arrangements | j Ver Planck |
-| music arranger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestrator (additional orchestrations) | Robert Russell Bennett |
 
 ## Direction and Choreography

@@ -444,9 +444,6 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
@@ -639,6 +636,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -785,7 +788,6 @@ No guest appearances recorded.
 | MTC Executive Producer | Barry Grove |
 | Original Producer | The Goodman Theatre |
 | Producer | Manhattan+Theatre+Club |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

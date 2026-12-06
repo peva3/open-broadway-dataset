@@ -153,9 +153,6 @@ people:
       name: "Josh Bender Dubiel"
       person_id: "60286"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Delphi Productions"
       person_id: "22899"
@@ -811,13 +808,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -913,7 +913,7 @@ No music credits recorded.
 | For their aid in the development of this play, the producers wish to thank | Tectonic Theater Project |
 | Producer | Anthony D Marshall, Charlene Marshall, David Richenthal, Delphi Productions |
 | producer | Delphi Productions |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Playwrights Horizons |
+| producer (in association with) | Playwrights Horizons |
 
 ## Stage Crew
 
@@ -946,7 +946,6 @@ No orchestra credits recorded.
 | Consultant/Translator | Jeffrey Schneider |
 | In Association with | Playwrights Horizons |
 | artistic consultant | Susan Lyons |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

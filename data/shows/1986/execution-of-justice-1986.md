@@ -455,9 +455,6 @@ people:
       name: "Tom Morse"
       person_id: "105525"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Marjorie Osterman"
       person_id: "74467"
@@ -474,9 +471,6 @@ people:
       name: "Lester Osterman"
       person_id: "66856"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Allan Francis"
       person_id: "3667"
@@ -660,12 +654,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Execution of Justice
@@ -802,7 +799,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Lester Osterman, Lester Osterman Jr., Marjorie Osterman, Mortimer Caplin |
 | producer | Marjorie Osterman |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -820,7 +816,6 @@ No music credits recorded.
 | assistant stage manager | Elise Warner |
 | casting | Johnson Liff Associates |
 | general manager | Allan Francis |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Gerry Goodstein |
 | production stage manager | Frank Marino |
 | stage manager | Fredric Hanson |
@@ -837,7 +832,6 @@ No orchestra credits recorded.
 | Photographer | Gerry Goodstein |
 | Produced in association with | Norton &amp; Stark, Inc. |
 | Professional premiere | Actors Theatre of Louisville |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

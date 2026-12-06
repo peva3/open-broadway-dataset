@@ -297,9 +297,6 @@ people:
       name: "David Bullard"
       person_id: "21571"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
@@ -614,13 +611,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -741,7 +742,6 @@ No music credits recorded.
 | Producer | Daryl Roth, Ray Larsen, Roger Berlind |
 | producer | Daryl Roth |
 | producer (in association with) | Robert G Bartner |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -782,7 +782,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Robert Brill |
 | outreach coordinator | Charles Rice Gonzales |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

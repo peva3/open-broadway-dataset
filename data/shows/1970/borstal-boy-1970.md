@@ -515,9 +515,6 @@ people:
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Joyce Sloane"
       person_id: "60559"
@@ -830,10 +827,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -993,7 +993,6 @@ No music credits recorded.
 | assistant to the producer | Margery Tseng |
 | associate producer | Joyce Sloane |
 | producer | Michael McAloney |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

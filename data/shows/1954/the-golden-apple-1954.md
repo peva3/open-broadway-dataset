@@ -562,9 +562,6 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Hope Abelson"
       person_id: "47223"
@@ -816,7 +813,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Golden Apple
@@ -986,7 +986,6 @@ No guest appearances recorded.
 | assistant to the producer | Hope Abelson |
 | producer | The Phoenix Theatre |
 | producer (in association with) | Norris Houghton |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

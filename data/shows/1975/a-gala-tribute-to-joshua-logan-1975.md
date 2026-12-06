@@ -472,9 +472,6 @@ people:
       name: "Abe Jacob"
       person_id: "562"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Friends of the Theatre &amp; Music Collection of the Museum of the City of New York"
       person_id: "pbp-friendsofthetheatreampmusiccollectionofthemuseumofthecityofn"
@@ -536,6 +533,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Gala Tribute to Joshua Logan
@@ -666,7 +669,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

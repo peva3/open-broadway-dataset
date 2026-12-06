@@ -360,9 +360,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
@@ -442,6 +439,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Penny Wars
@@ -558,7 +561,6 @@ No music credits recorded.
 | Associate Producer | Samuel Liff |
 | Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

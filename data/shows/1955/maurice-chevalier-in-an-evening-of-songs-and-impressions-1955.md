@@ -120,6 +120,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Maurice Chevalier in an evening of Songs and Impressions

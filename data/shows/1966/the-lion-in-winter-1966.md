@@ -220,9 +220,6 @@ people:
       name: "Alan King"
       person_id: "1859"
   crew:
-    - role: "assistant general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Fred Golden"
       person_id: "36413"
@@ -374,6 +371,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -492,7 +496,6 @@ No guest appearances recorded.
 | Production Manager | Jose Véga |
 | Stage Manager | Roger Johnson Jr. |
 | advertising | Fred Golden |
-| assistant general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ty McConnell |
 | assistant to mr. armstrong | Larry Reehling |
 | assistant to mr. willman | Janet O'Morrison |

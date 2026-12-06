@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Cornelius Jones Jr."
-      person_id: "19820"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Laurent LeClaire"
       performer: "Craig Bierko"
       person_id: "19953"
@@ -1043,13 +1036,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1089,7 +1086,6 @@ No pre-Broadway engagement recorded.
 | Camille Raquin | Norbert Leo Butz |
 | Ensemble | Ted L Levy |
 | Ensemble | Timothy J Alex |
-| Ensemble | Cornelius Jones Jr. |
 | Ensemble | Cornelius Jones Jr. |
 | Ensemble | Davis Kirby |
 | Ensemble | Dylis Croman |
@@ -1304,7 +1300,6 @@ No guest appearances recorded.
 | Reed | Charles Goold, Dave Schumacher, Jerry Weldon, Jonathan Levine |
 | Set Design | Thomas Lynch |
 | reed | Jerry Weldon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -707,12 +707,6 @@ people:
       name: "Marvin A Krauss"
       person_id: "75455"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Gary M Zabinski"
       person_id: "37736"
@@ -1132,13 +1126,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1342,13 +1339,11 @@ No guest appearances recorded.
 | Vocal Coach | Ron Melrose, Ronald Melrose |
 | advertising | LeDonne  Wilner |
 | assistant stage manager | Robert B Gould |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nina Skriloff |
 | dance captain | Jennifer Rymer |
 | general manager | Joey Parnes |
 | general press representative | Shirley+Herz+Associates |
 | musical coordinator | John Monaco |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter B Mumford |
 | stage manager | Gary M Zabinski |
 | vocal coach | Ronald Melrose |
@@ -1400,7 +1395,6 @@ No guest appearances recorded.
 | Stunts | Kevin Weldon |
 | Synthesizer | Ron Melrose, Tim Stella |
 | synthesizer | Tim Stella |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

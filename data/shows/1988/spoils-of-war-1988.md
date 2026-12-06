@@ -237,12 +237,6 @@ people:
       name: "Joel Reynolds"
       person_id: "56605"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ed Mirvish"
       person_id: "26601"
@@ -253,12 +247,6 @@ people:
       name: "David Mirvish"
       person_id: "22070"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "J Anthony Magner"
       person_id: "49251"
@@ -443,13 +431,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -553,8 +544,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | David Mirvish, Ed Mirvish |
 | producer | Ed Mirvish |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -575,8 +564,6 @@ No music credits recorded.
 | assistant company manager | Wendy Orshan |
 | casting | Meg Simon |
 | company manager | J Anthony Magner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Susan Cook |
 | production stage manager | Pamela Edington |
 | stage manager | James Harker |

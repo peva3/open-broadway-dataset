@@ -229,9 +229,6 @@ people:
       name: "Burry Fredrik"
       person_id: "13535"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Audrey Koran"
       person_id: "7626"
@@ -435,13 +432,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -556,7 +556,6 @@ No music credits recorded.
 | Production Stage Manager | Robert Corpora |
 | Stage Manager | Audrey Koran |
 | Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Edward Earle |
 | general manager | Frank Scardino |
 | general press representative | Shirley+Herz+Associates |
@@ -579,7 +578,6 @@ No orchestra credits recorded.
 | Produced in Association with | Leon Becker |
 | Set Decoration | Michael Sharp |
 | theatre operator | The Messrs Nederlander |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

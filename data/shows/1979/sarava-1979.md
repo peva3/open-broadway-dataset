@@ -652,6 +652,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -843,7 +849,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Dom Salvador |
 | Lyrics | N Richard Nash |
 | Music | Mitch Leigh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

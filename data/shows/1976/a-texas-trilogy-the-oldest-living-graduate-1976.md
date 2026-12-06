@@ -237,9 +237,6 @@ people:
       name: "Steve Atha"
       person_id: "101472"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Doris Blum"
       person_id: "24626"
@@ -424,7 +421,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Texas Trilogy: The Oldest Living Graduate
@@ -527,7 +527,6 @@ No music credits recorded.
 | Producer | Robert Whitehead, Roger L Stevens |
 | assistant to the producer | Doris Blum |
 | producer | Robert Whitehead |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

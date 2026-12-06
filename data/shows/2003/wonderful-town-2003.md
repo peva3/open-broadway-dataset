@@ -853,9 +853,6 @@ people:
       name: "Daniel M Posener"
       person_id: "20989"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -1779,13 +1776,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2041,7 +2042,6 @@ No guest appearances recorded.
 | general manager | BJ Holt |
 | moving light programmer | Josh Weitzman |
 | musical coordinator | "Red" Seymour Press |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production assistant | Rachel Zack |
 | production photographer | Paul Kolnik |
 | production stage manager | Peter Hanson |
@@ -2074,7 +2074,6 @@ No guest appearances recorded.
 | Lyrics | Adolph Green, Betty Comden |
 | Music | Leonard Bernstein |
 | Photographer | Paul Kolnik |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

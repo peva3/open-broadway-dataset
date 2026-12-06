@@ -429,12 +429,6 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
@@ -561,6 +555,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Skin of Our Teeth
@@ -693,9 +694,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Scott / Bloom Productions, Ltd. |
 | Producer | Ken Marsolais |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ken Marsolais |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -190,9 +190,6 @@ people:
       name: "Paul Levine"
       person_id: "87780"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Burnham Callaghan Associates"
       person_id: "13515"
@@ -311,6 +308,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -417,7 +420,6 @@ No music credits recorded.
 | Production Stage Manager | Frank Marino |
 | Production Supervisor | Jeremiah Harris, Jeremiah J Harris |
 | Stage Manager | John Actman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Laura Gleason |
 | general manager | Inc. Theatre Now |
 | general press representative | Burnham Callaghan Associates |

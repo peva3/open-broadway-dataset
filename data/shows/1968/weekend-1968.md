@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Senator Mac Gruder"
-      performer: "John Forsythe"
-      person_id: "90519"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Hampton"
       performer: "Graham Brown"
       person_id: "pbp-grahambrown"
@@ -422,6 +415,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -475,7 +474,6 @@ No pre-Broadway engagement recorded.
 | Roger | John Marriott |
 | Second Photographer | Robert Lawson |
 | Senator Andrews | Staats Cotsworth |
-| Senator Mac Gruder | John Forsythe |
 | Senator Mac Gruder | John Forsythe |
 
 Roles are alphabetical; the source does not preserve billing order.

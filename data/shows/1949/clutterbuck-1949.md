@@ -100,10 +100,6 @@ people:
       name: "Norris Houghton"
       person_id: "85540"
     - department: "design"
-      role: "make-up designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
@@ -336,6 +332,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -411,7 +413,6 @@ No music credits recorded.
 | Make-up Designer | Charles of the Ritz |
 | Scenic Design | Samuel Leve |
 | Scenic Designer | Samuel Leve |
-| make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Samuel Leve |
 
 ## Producing and Management

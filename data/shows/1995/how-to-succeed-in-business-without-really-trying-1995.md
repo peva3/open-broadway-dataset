@@ -702,12 +702,6 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Dodger Theatricals"
       person_id: "23694"
@@ -1584,13 +1578,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1797,9 +1795,7 @@ No guest appearances recorded.
 | Producer | Dodger Productions, Kardana Productions, The John F. Kennedy Center for the Performing Arts, The Nederlander Organization, The+Dodgers |
 | Producer, Kardana Productions | Kardana Productions |
 | associate producer | Whistlin' Dixie |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Dodger Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1875,7 +1871,6 @@ No guest appearances recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Video Design | batwin + robin productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -62,9 +62,6 @@ people:
       name: "Allen Branton"
       person_id: "pbp-allenbranton"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Marty Callner"
       person_id: "pbp-martycallner"
@@ -152,6 +149,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Robin Williams: Live on Broadway
@@ -224,7 +227,6 @@ No music credits recorded.
 | Executive Producer/Manager | David Steinberg |
 | Presenter | Metropolitan Entertainment Group, The Comedy Garden |
 | Producer | Home Box Office, Inc., Marty Callner, Randall Gladstein |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -243,7 +245,6 @@ No orchestra credits recorded.
 | Production and Set Design | Jim Day, Steven A Cohen |
 | Script Coordinator | Steve Nation |
 | Script Supervisor | Jeffrey R. Rudeen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -587,10 +587,6 @@ people:
       name: "Charles Weidman"
       person_id: "17134"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
@@ -690,6 +686,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jackpot
@@ -837,7 +839,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Raymond Sovey, Robert Edmond Jones |
 | Scenic Designer | Raymond Sovey, Robert Edmond Jones |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management

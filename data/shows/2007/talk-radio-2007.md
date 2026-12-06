@@ -353,9 +353,6 @@ people:
       name: "Ben Krall"
       person_id: "9236"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Irving Welzer"
       person_id: "48814"
@@ -811,13 +808,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -946,7 +947,6 @@ No music credits recorded.
 | Original Producer | Portland Center for Visual Arts |
 | Producer | Francis Finlay, Herb Blodgett, Irving Welzer, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Mary Lu Roffe / Mort Swinsky, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri B. Childs, Timothy Childs |
 | producer | Irving Welzer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -993,7 +993,6 @@ No orchestra credits recorded.
 | Original New York Production by | New York Shakespeare Festival |
 | Presented in Association with | Atlantic Theater Company |
 | creator | Tad Savinar |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

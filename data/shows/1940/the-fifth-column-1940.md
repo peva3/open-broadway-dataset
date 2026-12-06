@@ -264,9 +264,6 @@ people:
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
@@ -336,6 +333,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Fifth Column
@@ -434,7 +437,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

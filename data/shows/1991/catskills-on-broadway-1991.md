@@ -205,12 +205,6 @@ people:
       name: "Sandra B. Greenblatt"
       person_id: "pbp-sandrabgreenblatt"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to ms. harrington"
       name: "Craig McMeekin"
       person_id: "19980"
@@ -686,12 +680,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Catskills on Broadway
@@ -810,11 +807,9 @@ No direction and choreography credits recorded.
 | Production Supervisor | Larry Arrick |
 | Stage Manager | David O'Brien |
 | Technical Supervisor | Roy Sears |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. harrington | Craig McMeekin |
 | company manager | Kathleen Lowe |
 | creative consultant | Richard Vos |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley+Herz+Associates |
 | production photographer | Martha Swope |
 | production stage manager | Martin Gold |
@@ -841,7 +836,6 @@ No direction and choreography credits recorded.
 | Opening musical sequence arranged by | Donald Pippin |
 | Photographer | Martha Swope |
 | Technical | Roy Sears |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sherlock Holmes"
-      performer: "John Wood"
-      person_id: "82765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Patrick Horgan"
       person_id: "87200"
@@ -513,12 +506,6 @@ people:
       name: "Peter Fitzgerald"
       person_id: "89144"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with rst governors)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
@@ -544,9 +531,6 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press assistant"
       name: "Anne Obert Weinberg"
       person_id: "5892"
@@ -941,10 +925,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -999,7 +986,6 @@ No pre-Broadway engagement recorded.
 | Madge Larrabee | Barbara Leigh Hunt |
 | Parsons | Arthur Blake |
 | Professor Moriarty | Philip Locke |
-| Sherlock Holmes | John Wood |
 | Sherlock Holmes | John Wood |
 | Sidney Prince | Trevor Peacock |
 | Sir Edward Leighton | John Keston |
@@ -1118,8 +1104,6 @@ No guest appearances recorded.
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Adela Holzer, Eddie Kulukundis, James M Nederlander, The John F. Kennedy Center for the Performing Arts, The Shubert Organization, Victor Lurie |
 | producer | James M Nederlander |
-| producer (by arrangement with rst governors) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1141,7 +1125,6 @@ No guest appearances recorded.
 | casting | John Handy |
 | company manager | Susan Gustafson |
 | general manager | Nelle Nugent |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press assistant | Anne Obert Weinberg |
 | press representative | Marilynn LeVine |
 | production stage manager | George Rondo |

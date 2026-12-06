@@ -1713,9 +1713,6 @@ people:
       name: "GFO"
       person_id: "ibdbp-gfo"
   crew:
-    - role: "promotions"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate company manager"
       name: "Aliza Wassner"
       person_id: "3635"
@@ -4942,13 +4939,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -5421,7 +5422,6 @@ No guest appearances recorded.
 | press representative | Don Summa |
 | production photographer | Paul Kolnik |
 | production stage manager | Frank Lombardi |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -5482,7 +5482,6 @@ No guest appearances recorded.
 | consultant | John Waters |
 | exclusive tour direction | "i" On The Road |
 | glockenspiel (onstage) | Joel Vig |
-| technical supervision | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

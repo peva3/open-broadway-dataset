@@ -394,9 +394,6 @@ people:
       name: "Gordon Olson"
       person_id: "41332"
   producers:
-    - role: "producer (2009 original presenter)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
@@ -893,13 +890,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1036,7 +1036,6 @@ No guest appearances recorded.
 | Original Producer | The Royal Court Theatre |
 | Producer | 1001 Nights / Stephanie P. McClelland, 1001 Nights Productions, Adam Blanshay, Alice Tulchin, Beverly Bartner / Alice Tulchin, Broadway+Across+America, Carole L. Haber, Carole L. Haber / Richard Willis, Dede Harris, Dede Harris / Rupert Gavin, Incidental Colman Tod, Jacki Barlia Florin, Jacki Florin / Adam Blanshay, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Royal Court Theatre Productions, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
 | producer | Stuart Thompson |
-| producer (2009 original presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1084,7 +1083,6 @@ No orchestra credits recorded.
 | Production Management | Aurora Productions |
 | Set Design | Ultz |
 | U.K. General Management | Sonia Friedman Productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

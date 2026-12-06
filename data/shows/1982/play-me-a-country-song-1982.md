@@ -438,6 +438,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -592,7 +598,6 @@ No orchestra credits recorded.
 | Lyrics | Harry Manfredini, John R. Briggs |
 | Music | Harry Manfredini, John R. Briggs |
 | Photographer | Ken Howard |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pepita Padilla"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Adelaide Kaiser"
       person_id: "905"
@@ -871,6 +864,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Great Day
@@ -989,7 +988,6 @@ No pre-Broadway engagement recorded.
 | Lantern Man | Hugh Chilvers |
 | Lijah | Lois Deppe |
 | Mazie Brown | Maude Eburne |
-| Pepita Padilla | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Pepita Padilla | Vannessi |
 | Pepita Padilla | Vanessi |
 | Pete | Frank Daley |

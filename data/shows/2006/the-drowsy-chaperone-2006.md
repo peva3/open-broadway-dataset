@@ -747,12 +747,6 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Angela Pupello"
       person_id: "4983"
@@ -2203,13 +2197,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2449,8 +2447,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Seth Marquette |
 | dance captain | Angela Pupello |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Hillary Knox |
 | music preparation | Ltd. Hotstave |
 | musical coordinator | John Miller |
@@ -2493,7 +2489,6 @@ No guest appearances recorded.
 | Music | Greg Morrison, Lisa Lambert |
 | Music Copying | Anixter Rice Music Services |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

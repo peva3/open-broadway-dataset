@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Third Premier Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Night"
       performer: "Adele Jergens"
       person_id: "1004"
@@ -913,6 +906,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Star and Garter
@@ -1043,7 +1042,6 @@ No pre-Broadway engagement recorded.
 | The Dancer; The Evening Breeze | Leticia |
 | The Girl on the Police Gazette | Gypsy Rose Lee |
 | The Sultan | Glenn Marlin |
-| Third Premier Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Third Premier Dancer | Marlin |
 
 Roles are alphabetical; the source does not preserve billing order.

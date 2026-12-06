@@ -408,13 +408,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Commissioner Frobisher"
-      performer: "Irwin Corey"
-      person_id: "90450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer Blandings; Singer"
       performer: "Betty George"
       person_id: "10608"
@@ -467,13 +460,6 @@ people:
     - character: "Officer O'Brien; Singer"
       performer: "Bert Sheldon"
       person_id: "9915"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Officer Clabber"
-      performer: "Claude Stroud"
-      person_id: "90492"
       billing: null
       start: null
       end: null
@@ -679,6 +665,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -712,7 +704,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Butch | Bill Hogue |
 | Butch; Singer | Bill Hogue |
-| Commissioner Frobisher | Irwin Corey |
 | Commissioner Frobisher | Irwin Corey |
 | Dancer | Carol Lee |
 | Dancer | Cece Eames |
@@ -751,7 +742,6 @@ No pre-Broadway engagement recorded.
 | Mary Brooks | Barbara Nunn |
 | Mrs. Frobisher | Nina Varela |
 | Officer Blandings; Singer | Betty George |
-| Officer Clabber | Claude Stroud |
 | Officer Clabber | Claude Stroud |
 | Officer Jonesy | Dorothy Keller |
 | Officer O'Brien; Singer | Bert Sheldon |

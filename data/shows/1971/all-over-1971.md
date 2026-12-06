@@ -201,9 +201,6 @@ people:
       name: "Richard Nelson"
       person_id: "93005"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Jack Custer"
       person_id: "50173"
@@ -350,10 +347,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -453,7 +453,6 @@ No music credits recorded.
 | Assistant to the Producer | Jack Custer |
 | Producer | Theater 1971, Theater 1971 (Edward Albee, Richard Barr, Clinton Wilder) |
 | assistant to the producer | Jack Custer |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

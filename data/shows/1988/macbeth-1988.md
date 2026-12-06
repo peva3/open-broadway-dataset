@@ -464,9 +464,6 @@ people:
       name: "Susan A White"
       person_id: "102020"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Garth H Drabinsky"
       person_id: "37663"
@@ -483,12 +480,6 @@ people:
       name: "Melinda Howard"
       person_id: "78077"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alecia Parker"
       person_id: "2406"
@@ -686,13 +677,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -832,7 +827,6 @@ No direction and choreography credits recorded.
 | Producer | Barry &amp; Fran Weissler, Garth Drabinsky |
 | associate producer | Melinda Howard |
 | producer | Garth H Drabinsky |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -848,13 +842,11 @@ No direction and choreography credits recorded.
 | Production Stage Manager | James Harker |
 | Stage Manager | Amy Pell |
 | Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the fight captain | Bruce Gooch |
 | casting | Pat McCorkle |
 | company manager | Michael Gill |
 | fight captain | Thomas Schall |
 | general manager | Alecia Parker |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Robert C Ragsdale |
 | production stage manager | James Harker |
 | stage manager | Amy Pell |
@@ -871,7 +863,6 @@ No orchestra credits recorded.
 | Additional Direction | Zoe Caldwell |
 | Photographer | Henry Grossman, Robert C Ragsdale |
 | Produced by arrangement with | The Baltimore Center for the Performing Arts, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gittel Klinger"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aya"
       performer: "Ada Tal"
       person_id: "730"
@@ -182,9 +175,6 @@ people:
       name: "Yossel Bergner"
       person_id: "112318"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Little Theater Inc"
       person_id: "68111"
@@ -260,6 +250,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Each Had Six Wings
@@ -290,7 +286,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aya | Ada Tal |
 | Dr. Stern | Nachum Buchman |
-| Gittel Klinger | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Gittel Klinger | Batami |
 | Glick | Haim Amitai |
 | Hersheler | Itzchak Bareket |
@@ -346,7 +341,6 @@ No music credits recorded.
 | Original Producer | The National Theatre of Israel |
 | Producer | Little Theater Inc |
 | producer | Little Theater Inc |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

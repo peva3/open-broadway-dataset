@@ -118,9 +118,6 @@ people:
       name: "Samuel Ruskin Golding"
       person_id: "98411"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Drama Associates, Inc."
       person_id: "pbp-thedramaassociatesinc"
@@ -182,6 +179,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Divorce a la Carte
@@ -254,7 +257,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Drama Associates, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

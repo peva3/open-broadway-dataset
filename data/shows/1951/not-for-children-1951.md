@@ -156,10 +156,6 @@ people:
       name: "Elmer Rice"
       person_id: "30168"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
@@ -180,9 +176,6 @@ people:
       name: "Mainbocher"
       person_id: "pbp-mainbocher"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -253,6 +246,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Not for Children
@@ -334,7 +333,6 @@ No direction and choreography credits recorded.
 | Costume Designer | Mainbocher |
 | Scenic Design | John Root |
 | Scenic Designer | John Root |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
 ## Producing and Management
@@ -342,7 +340,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

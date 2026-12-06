@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nina Hopkins"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,6 +203,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lady Alone
@@ -244,7 +240,6 @@ No pre-Broadway engagement recorded.
 | Kathryn Peters | Dorothy Overend |
 | Messenger | Spencer Bentley |
 | Mrs. Virginia Lane | Louise Galloway |
-| Nina Hopkins | Alice Brady |
 | Nina Hopkins | Alice Brady |
 | Paul Forsythe | Edward H Wever |
 | Regan | William Leith |

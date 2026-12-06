@@ -32,13 +32,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alexander Asro"
       person_id: "2575"
       billing: null
@@ -889,6 +882,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Leave It to Me!
@@ -1002,7 +1002,6 @@ No pre-Broadway engagement recorded.
 | Performer | Maurice Kelly |
 | Performer | Mildred Chenaval |
 | Performer | Mildred Fenton |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Roy Ross |
 | Performer | Ruth Bond |
 | Performer | Ruth Daye |

@@ -320,7 +320,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1949-scenic-designer-00"
+  - id: "tony-1949-scenic-designer-00-bway-322740"
     award: "tony"
     year: 1949
     category: "Scenic Designer"
@@ -384,6 +384,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"

@@ -436,10 +436,6 @@ people:
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "John Hawkins"
       person_id: "57675"
@@ -557,6 +553,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Connecticut Yankee
@@ -684,7 +686,6 @@ No guest appearances recorded.
 | Costume Designer | John F. Hawkins, Jr. |
 | Scenic Design | John F. Hawkins, Jr., John Hawkins |
 | Scenic Designer | John F. Hawkins, Jr. |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Hawkins |
 
 ## Producing and Management

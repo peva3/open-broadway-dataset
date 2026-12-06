@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Esther Marrow"
-      person_id: "90565"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Blade"
       performer: "Danny Strayhorn"
       person_id: "21210"
@@ -453,9 +446,6 @@ people:
       name: "Larry Kalish"
       person_id: "pbp-larrykalish"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Carolyn Greer"
       person_id: "15014"
@@ -587,6 +577,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -634,7 +630,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | PL Brown |
 | Ensemble | Paul Binotto |
 | Ensemble | Paul Harman |
-| Ensemble | Esther Marrow |
 | Ensemble | Sharon K Brooks |
 | Grandma | Mabel King |
 | Joe | Robert Stoeckle |
@@ -746,7 +741,6 @@ No guest appearances recorded.
 | casting | June Archibald |
 | company manager | John Larson |
 | dance captain | Steiv Semien |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Rudy Stevenson |
 | production photographer | Michael Morse |
 | production stage manager | Jack Gianino |
@@ -767,7 +761,6 @@ No orchestra credits recorded.
 | Music | Micki Grant |
 | Photographer | Michael Morse |
 | Scenery and Visuals | Charles E Hoefler |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

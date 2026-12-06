@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Claudia Jacomo"
       person_id: "18846"
@@ -481,12 +474,6 @@ people:
       name: "Dino Cuzzoni"
       person_id: "23608"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Irving Siders"
       person_id: "48805"
@@ -610,6 +597,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -648,7 +641,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Garcia de Aragão |
 | Ensemble | Iole Fernandes |
 | Ensemble | Lucelita Barros |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Monica Gonçalves |
 | Ensemble | Ondina Lopes |
 | Ensemble | Maria Elza de Jesus |
@@ -754,10 +746,8 @@ No guest appearances recorded.
 | General Manager | Irving Siders, Marvin A Krauss |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | Production Coordinator | Randall Buck |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathryn Frawley |
 | general manager | Irving Siders |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production coordinator | Randall Buck |
 
 ## Orchestra
@@ -769,7 +759,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | technical consultant | Mario Ruffa |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

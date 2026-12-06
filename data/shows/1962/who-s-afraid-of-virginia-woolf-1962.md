@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Arthur Hill"
       person_id: "7063"
@@ -508,10 +501,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -549,7 +546,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | George | James Karen |
-| George | Arthur Hill |
 | George | Arthur Hill |
 | George | Shepperd Strudwick |
 | Honey | Melinda Dillon |

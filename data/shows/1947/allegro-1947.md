@@ -44,13 +44,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jarman"
-      performer: "Bill Bradley"
-      person_id: "11051"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Philosophy Professor"
       performer: "Blake Ritter"
       person_id: "11715"
@@ -730,13 +723,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bicycle Boy"
-      performer: "Stanley Simmons"
-      person_id: "100957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Buckley; Coach; Singer"
       performer: "Wilson Smith"
       person_id: "111897"
@@ -1264,6 +1250,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1306,7 +1299,6 @@ No pre-Broadway engagement recorded.
 | Bertram Woolhaven; Friend of Joey | Ray Harrison |
 | Beulah | Gloria Wills |
 | Bicycle Boy | Stanley Simmons |
-| Bicycle Boy | Stanley Simmons |
 | Bicycle Boy | "ii" Stanley Simmons |
 | Biology Professor; Principal; Singer | Robert Byrn |
 | Brook Lansdale | Stephen Chase |
@@ -1346,7 +1338,6 @@ No pre-Broadway engagement recorded.
 | Greek Professor | Raymond Keast |
 | Greek Professor; Singer | Raymond Keast |
 | Hazel | Kathryn Lee |
-| Jarman | Bill Bradley |
 | Jarman | Bill Bradley |
 | Jennie Brinker | Roberta Jonay |
 | Joseph Taylor, Jr. | John Battles |

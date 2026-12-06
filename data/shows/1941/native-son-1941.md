@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Buckley, D.A."
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack"
       performer: "James Flash Riley"
       person_id: "51517"
@@ -374,7 +367,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Native Son
@@ -417,7 +413,6 @@ No pre-Broadway engagement recorded.
 | A Reporter | John Berry |
 | Bigger Thomas | Canada Lee |
 | Britten | Everett Sloane |
-| Buckley, D.A. | Philip Bourneuf |
 | Buckley, D.A. | Philip Bourneuf |
 | Buddy Thomas | Lloyd Warren |
 | Clara | Rena Mitchell |

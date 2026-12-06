@@ -203,9 +203,6 @@ people:
       name: "Duane Wilder"
       person_id: "25872"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Ben Rosenberg"
       person_id: "9282"
@@ -321,6 +318,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -431,7 +435,6 @@ No music credits recorded.
 | General Manager | Victor Samrock |
 | Press Representative | David P Rothenberg, David Rothenberg |
 | Production Stage Manager | John Drew Devereaux |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
 | press representative | David Rothenberg |

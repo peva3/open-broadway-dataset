@@ -111,6 +111,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "bestplays"
+    fields:
+      - "credits"
 ---
 
 # The Second Little Show

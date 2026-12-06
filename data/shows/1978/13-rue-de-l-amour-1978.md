@@ -194,9 +194,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
@@ -293,6 +290,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # 13 Rue de l'Amour
@@ -385,7 +388,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -415,7 +417,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | Edward Allen Feilbert, Eric Mawby Green |
 | Translator | Edward Allen Feilbert, Eric Mawby Green |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

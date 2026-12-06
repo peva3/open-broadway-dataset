@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alan Shackner"
       person_id: "1928"
       billing: null
@@ -368,6 +361,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -409,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joel Kaye |
 | Performer | Merna Barry |
 | Performer | Mickey Katz |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barry Sisters |
 | Performer | Patsy Abbott |
 | Performer | Phil Foster |

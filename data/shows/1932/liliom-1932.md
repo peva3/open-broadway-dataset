@@ -253,9 +253,6 @@ people:
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
@@ -320,6 +317,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Liliom
@@ -418,7 +421,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Civic Repertory Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

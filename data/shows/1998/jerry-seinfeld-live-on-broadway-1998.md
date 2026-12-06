@@ -73,9 +73,6 @@ people:
       name: "HBO"
       person_id: "ibdbp-hbo"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Bob Reilly"
       person_id: "12125"
@@ -164,6 +161,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -241,7 +245,6 @@ No design credits recorded.
 | General Press Representative | Merle Frimark Associates |
 | Press Representative | Merle Frimark, Twilla C. Duncan |
 | company manager | Bob Reilly |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Frimark Associates |
 
 ## Orchestra
@@ -255,7 +258,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Publicist for Jerry Seinfeld | Elizabeth Clark |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

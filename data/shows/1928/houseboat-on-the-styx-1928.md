@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Eve"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Specialty Dancer"
       performer: "Al Jordan"
       person_id: "1611"
@@ -392,6 +385,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Houseboat on the Styx
@@ -430,7 +426,6 @@ No pre-Broadway engagement recorded.
 | Cleopatra | Alice MacKenzie |
 | Columbus; Napoleon | Johnny Fields |
 | Delilah | Helene Arden |
-| Eve | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Eve | Maurine |
 | George Washington; Noah | Clifford Heckinger |
 | Helen of Troy | Georgia Gwynne |

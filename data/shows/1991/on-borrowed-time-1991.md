@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Betty"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Marcia Giles"
       performer: "Alice Haining"
       person_id: "3292"
@@ -327,9 +320,6 @@ people:
       name: "Michael Costain"
       person_id: "ibdbp-michaelcostain"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
@@ -521,6 +511,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -560,7 +556,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Betty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Betty | Marilyn |
 | Boy in Tree | Matt White |
 | Demetria Riffle | Bette Henritze |
@@ -646,7 +641,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

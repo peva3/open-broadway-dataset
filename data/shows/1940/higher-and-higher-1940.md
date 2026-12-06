@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialty Girl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dottie"
       performer: "Billie Worth"
       person_id: "11441"
@@ -520,13 +513,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Higher and Higher Specialty Boy"
-      performer: "Michael Moore"
-      person_id: "79000"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cop; Cop; Singing Boy"
       performer: "Richard Moore"
       person_id: "92990"
@@ -817,6 +803,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Higher and Higher
@@ -873,7 +865,6 @@ No pre-Broadway engagement recorded.
 | Higher and Higher Specialty Boy | Jack Seymour |
 | Higher and Higher Specialty Boy | Louis Hightower |
 | Higher and Higher Specialty Boy | Michael Moore |
-| Higher and Higher Specialty Boy | Michael Moore |
 | Higher and Higher Specialty Boy; The Cat; The Cat | Ted Adair |
 | Higher and Higher Specialty Girl | Vera Ellen |
 | Higher and Higher Specialty Girl | Eleanor Eberle |
@@ -929,7 +920,6 @@ No pre-Broadway engagement recorded.
 | Specialty Girl | Jane Ball |
 | Specialty Girl | June Allyson |
 | Specialty Girl | Kay Picture |
-| Specialty Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty Girl | Miriam Franklin |
 | Specialty Girl | Ronnie Cunningham |
 | The Cat | Ted Adair |

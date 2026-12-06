@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tweedledum"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mushrooms"
       performer: "Brenda Braxton"
       person_id: "12704"
@@ -426,9 +419,6 @@ people:
       name: "Urban Arts Theatre (Anita MacShane, Producing Director)"
       person_id: "ibdbp-urbanartstheatreanitamacshaneproducingdirector"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Alpert  LeVine"
       person_id: "4025"
@@ -529,6 +519,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # But Never Jam Today
@@ -585,7 +582,6 @@ No pre-Broadway engagement recorded.
 | The Mad Hatter; The Two of Spades; Tweedledum | Jai Oscar St. John |
 | The Queen of Hearts; The White Queen | Charlene Harris |
 | The White Queen | Charlene Harris |
-| Tweedledum | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | White Rabbit/Cheshire Cat/Mock Turtle | Jeffrey Anderson Gunter |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -674,7 +670,6 @@ No guest appearances recorded.
 | Stage Manager | Robert Charles |
 | assistant stage manager | Gerard Campbell |
 | company manager | James Kimo Gerald |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Alpert  LeVine |
 | production photographer | Martha Swope |
 | production stage manager | Robert L Borod |
@@ -695,7 +690,6 @@ No orchestra credits recorded.
 | Music | Bert Keyes, Bob Larimer |
 | Photographer | Martha Swope |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

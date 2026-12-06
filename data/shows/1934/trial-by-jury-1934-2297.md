@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Defendant"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Learned Judge"
       performer: "Sydney Granville"
       person_id: "102540"
@@ -214,6 +207,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Trial by Jury
@@ -247,7 +246,6 @@ No pre-Broadway engagement recorded.
 | First Bridesmaid | Kathleen Frances |
 | Foreman of the Jury | Frank Steward |
 | Plaintiff | Doreen Denny |
-| The Defendant | Robert Wilson |
 | The Defendant | Robert Wilson |
 | The Defendent | Robert Wilson |
 | The Learned Judge | Sydney Granville |

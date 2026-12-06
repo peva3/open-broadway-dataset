@@ -327,9 +327,6 @@ people:
       name: "Jeremy Grody"
       person_id: "54728"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -337,9 +334,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -540,6 +534,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -672,7 +673,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -687,7 +687,6 @@ No guest appearances recorded.
 | Production Supervisor | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Technical Supervisor | Larry Morley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
 | dialect coach | Deborah Hecht |
@@ -707,7 +706,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Roundabout Artistic Associate | Gloria Muzio |
 | roundabout artistic associate | Gloria Muzio |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John Worthing, J.P."
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -240,6 +233,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Importance of Being Earnest
@@ -278,7 +278,6 @@ No pre-Broadway engagement recorded.
 | Cecily Cardew | Jane Baxter |
 | Footman | Donald Bain |
 | Honorable Gwendolyn Fairfax | Pamela Brown |
-| John Worthing, J.P. | John Gielgud |
 | John Worthing, J.P. | John Gielgud |
 | Lady Bracknell | Margaret Rutherford |
 | Lane | Richard Wordsworth |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Inspector Lestrade"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Diana Saunders"
       person_id: "23317"
@@ -545,10 +538,6 @@ people:
       name: "Arthur Wagner"
       person_id: "7374"
     - department: "writing"
-      role: "source material (based on stories)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "bookwriter"
       name: "Jerome Coopersmith"
       person_id: "54789"
@@ -584,10 +573,6 @@ people:
       role: "Assistant to the Director"
       name: "Shirley Rich"
       person_id: "99948"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "hair designer"
       name: "D Rusty Bonaccorso"
@@ -907,7 +892,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
-  - id: "tony-1965-scenic-designer-00"
+  - id: "tony-1965-scenic-designer-00-bway-3359"
     award: "tony"
     year: 1965
     category: "Scenic Designer"
@@ -951,6 +936,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1010,7 +1001,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Johl |
 | Ensemble | Sara Lee Barber |
 | Ensemble; Tavern Singer | Gwen Lewis |
-| Inspector Lestrade | Daniel Keyes |
 | Inspector Lestrade | Daniel Keyes |
 | Irene Adler | Inga Swenson |
 | Macipper | Mark Jude Sheil |
@@ -1133,7 +1123,6 @@ No guest appearances recorded.
 | Make-Up Designer | Dick Smith |
 | Production Designer | Oliver Smith |
 | Special Makeup by | Dick Smith |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
 | make-up designer | Dick Smith |

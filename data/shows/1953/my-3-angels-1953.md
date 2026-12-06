@@ -334,6 +334,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # My 3 Angels
@@ -459,7 +462,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Based on "La Cuisine des Anges" | Albert Husson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

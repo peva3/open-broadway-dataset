@@ -326,9 +326,6 @@ people:
       name: "James Kaliardos"
       person_id: "ibdbp-jameskaliardos"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -336,9 +333,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Andrea J Testani"
       person_id: "4585"
@@ -530,6 +524,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -663,7 +663,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -680,7 +679,6 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Bradley McCormick |
 | Technical Supervisor | Steve Beers |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Andrea J Testani |
@@ -698,7 +696,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | Douglas J Cuomo |
 | Production Photography | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

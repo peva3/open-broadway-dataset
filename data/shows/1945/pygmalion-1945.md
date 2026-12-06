@@ -193,10 +193,6 @@ people:
       name: "Cedric Hardwicke"
       person_id: "100346"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -217,9 +213,6 @@ people:
       name: "Motley"
       person_id: "pbp-motley"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theatre Incorporated"
       person_id: "pbp-theatreincorporated"
@@ -350,6 +343,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pygmalion
@@ -442,7 +442,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -450,7 +449,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theatre Incorporated |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -256,9 +256,6 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
@@ -389,7 +386,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Rules of the Game
@@ -494,7 +494,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New Phoenix Repertory Co. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

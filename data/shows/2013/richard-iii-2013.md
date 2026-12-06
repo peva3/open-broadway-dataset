@@ -654,10 +654,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -850,7 +854,6 @@ No guest appearances recorded.
 | lute, theorbo, cittern | Arngeir Hauksson |
 | shawm, dulcian, curtal, sopranino rauschpfeife, recorder | Priscilla Herreid |
 | shawm, dulcian, curtal, soprano rauschpfeife, recorder | Emily Baines |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

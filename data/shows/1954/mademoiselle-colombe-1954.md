@@ -160,10 +160,6 @@ people:
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "production designer"
       name: "Boris Aronson"
       person_id: "12475"
@@ -311,6 +307,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mademoiselle Colombe
@@ -388,7 +390,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Hair and Wig Design | Ronald Demann |
 | Hair and Wig Designer | Ronald Demann |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair and wig designer | Ronald De Mann |
 | production designer | Boris Aronson |
 

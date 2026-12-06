@@ -152,9 +152,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Dwight Frye"
       person_id: "25977"
@@ -280,6 +277,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -369,7 +372,6 @@ No music credits recorded.
 | Producer | Frederick Brisson |
 | assistant to the producer | Dwight Frye |
 | producer | Frederick Brisson |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -142,9 +142,6 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Michael Myerberg"
       person_id: "79007"
@@ -251,6 +248,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # How the Other Half Loves
@@ -338,7 +341,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Eddie Kulukundis, Michael Myerberg, Peter Bridge |
 | producer | Michael Myerberg |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

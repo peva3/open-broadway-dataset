@@ -70,9 +70,6 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The+Dodgers"
       person_id: "103739"
@@ -80,9 +77,6 @@ people:
       name: "Dodger Theatricals"
       person_id: "23694"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -188,6 +182,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mandy Patinkin in Concert
@@ -257,7 +257,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Dodger Theatricals, The+Dodgers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -271,7 +270,6 @@ No direction and choreography credits recorded.
 | Tour Marketing / Press Representation | Catherine Major |
 | Tour Marketing/Press Representation | Catherine Major |
 | advertising | Inc. Serino Coyne |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Dodger Marketing |
 | production photographer | Randee St Nicholas |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mink Eye"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Billie Bob Russell"
       performer: "Alexander Gray"
       person_id: "2628"
@@ -732,6 +725,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # John Henry
@@ -834,7 +833,6 @@ No pre-Broadway engagement recorded.
 | Julie Anne's Mamma | Henrietta Lovelace |
 | Julie Anne's Papa | George Jones Jr. |
 | Man Named Sam | Joseph Attles |
-| Mink Eye | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mink Eye; Nud | J. De Witt Spencer |
 | Old Aunt Dinah | Minto Cato |
 | Pimps' Quartette | Louis Gilbert |

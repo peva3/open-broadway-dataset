@@ -583,13 +583,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frank Butler"
-      performer: "Ray Middleton"
-      person_id: "99438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Milton Watson"
       person_id: "80158"
@@ -1649,6 +1642,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1747,7 +1747,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Timothy Gardner | Pete Civello |
 | First Waiter | Clyde Turner |
 | Foster Wilson; Mr. Ernest Henderson | Art Barnett |
-| Frank Butler | Ray Middleton |
 | Frank Butler | Ray Middleton |
 | Freddie | Robert Dixon |
 | Girl in Pink | Christina Lind |

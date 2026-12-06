@@ -932,9 +932,6 @@ people:
       name: "The Public Theater"
       person_id: "103884"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate company manager"
       name: "Adam J Miller"
       person_id: "788"
@@ -2006,13 +2003,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2299,7 +2300,6 @@ No guest appearances recorded.
 | casting | Megan Larche |
 | company manager | Susan Bell |
 | general manager | Alan Wasser Associates |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
@@ -2364,7 +2364,6 @@ No guest appearances recorded.
 | Production Staff | Actors' Equity Association |
 | Reed 3 | Rick Heckman |
 | Rehearsal Pianist | John O'Neill |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

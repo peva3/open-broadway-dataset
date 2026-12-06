@@ -154,9 +154,6 @@ people:
       name: "Michael Lieberman"
       person_id: "78901"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Little Theater Inc"
       person_id: "68111"
@@ -232,6 +229,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Children of the Shadows
@@ -317,7 +320,6 @@ No guest appearances recorded.
 | Original Producer | The National Theatre of Israel |
 | Producer | Little Theater Inc |
 | producer | Little Theater Inc |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

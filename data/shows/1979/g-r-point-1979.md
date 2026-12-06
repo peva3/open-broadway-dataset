@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Deacon"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mama-San"
       performer: "Arlene Quiyou"
       person_id: "6581"
@@ -203,9 +196,6 @@ people:
       name: "Donald Warfield"
       person_id: "24398"
   crew:
-    - role: "assistant stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -303,6 +293,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # G. R. Point
@@ -337,7 +333,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Deacon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Deacon | Howard E. Rollins, Jr. |
 | Johnston | Elliot Berk |
 | Johnston | Paul Espel |
@@ -409,7 +404,6 @@ No music credits recorded.
 | Sound Consultant | Jude Quintiere |
 | Technical Supervisor | Joe Golden |
 | advertising | Ash  LeDonne |
-| assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Harris Goldman |
 | general press representative | Milly Schoenbaum |
 | production stage manager | Michael J Frank |

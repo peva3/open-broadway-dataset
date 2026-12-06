@@ -823,9 +823,6 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roger Berlind"
       person_id: "95353"
@@ -836,9 +833,6 @@ people:
       name: "PACE Theatrical Group, Inc."
       person_id: "pbp-pacetheatricalgroupinc"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "synthesizer programmer"
       name: "Andrew Barrett"
       person_id: "4643"
@@ -1734,13 +1728,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1949,7 +1947,6 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | PACE Theatrical Group, Inc. |
 | Producer | Roger Berlind |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Roger Berlind |
 
 ## Stage Crew
@@ -1982,7 +1979,6 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Carl Pasbjerg |
 | dialect coach | KC Ligon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Beverley Randolph |
@@ -2037,7 +2033,6 @@ No guest appearances recorded.
 | assistant (to mr. kaczorowski) | Philip S Rosenberg |
 | magic consultant | Mike Makman |
 | special effects assistant | Elaine J McCarthy |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

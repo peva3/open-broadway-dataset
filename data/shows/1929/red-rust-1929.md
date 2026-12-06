@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Petrossian"
-      performer: "Elliot Sullivan"
-      person_id: "90498"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -362,6 +355,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Red Rust
@@ -410,7 +409,6 @@ No pre-Broadway engagement recorded.
 | Nina | Gale Sondergaard |
 | Olga | Ruth Chorpenning |
 | Peddler | George F Shoemaker |
-| Petrossian | Elliot Sullivan |
 | Petrossian | Elliot Sullivan |
 | Pimples | Lee Strasberg |
 | Piotr | Lutha Adler |

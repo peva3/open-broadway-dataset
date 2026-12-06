@@ -544,6 +544,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Education of H*Y*M*A*N K*A*P*L*A*N

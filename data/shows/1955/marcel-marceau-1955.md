@@ -63,9 +63,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Phoenix Theatre Company"
       person_id: "pbp-thephoenixtheatrecompany"
@@ -153,6 +150,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marcel Marceau
@@ -217,7 +220,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Jean de Rigault, Ronald A. Wilford Associates, Inc., The Phoenix Theatre Company |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

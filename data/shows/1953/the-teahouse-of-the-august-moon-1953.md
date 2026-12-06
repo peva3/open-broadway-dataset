@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Capt. Fisby"
-      performer: "John Forsythe"
-      person_id: "90519"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ladies League for Democratic Action; Old Woman's Daughter"
       performer: "Mara Kim"
       person_id: "71955"
@@ -527,7 +520,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
-  - id: "tony-1954-scenic-designer-00"
+  - id: "tony-1954-scenic-designer-00-bway-322854"
     award: "tony"
     year: 1954
     category: "Scenic Designer"
@@ -600,10 +593,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -640,7 +636,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ancient Man | Kame Ishikawa |
-| Capt. Fisby | John Forsythe |
 | Capt. Fisby | John Forsythe |
 | Capt. McLean | Larry Gates |
 | Col. Wainright Purdy III | Paul Ford |
@@ -774,7 +769,6 @@ No orchestra credits recorded.
 | Based on the novel by | Vernon J Sneider |
 | Miss Niki\'s dance | Yuki Shimoda |
 | Produced in association with | George Schaefer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

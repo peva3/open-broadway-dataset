@@ -307,7 +307,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Cold Storage
@@ -429,7 +432,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Presented in April 1977 | American Place Theatre |
 | Produced in Association with | Irene Miller |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

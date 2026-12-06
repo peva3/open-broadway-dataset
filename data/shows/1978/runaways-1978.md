@@ -439,9 +439,6 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -740,10 +737,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -888,7 +888,6 @@ No guest appearances recorded.
 | Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | producer | Joseph Papp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -943,7 +942,6 @@ No guest appearances recorded.
 | Music | Elizabeth Swados |
 | Photographer | Martha Swope |
 | Trap Set, Triangle, Glass and Ratchet | David Sawyer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

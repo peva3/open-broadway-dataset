@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Ellen Martin"
-      person_id: "29970"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Ernie Preston"
       person_id: "31648"
@@ -708,6 +701,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -787,7 +783,6 @@ No pre-Broadway engagement recorded.
 | Singer | Don McKay |
 | Singer | Douglas Luther |
 | Singer | Ed Gombos |
-| Singer | Ellen Martin |
 | Singer | Ellen Martin |
 | Singer | Janie Janvier |
 | Singer | Anne Humphrey |

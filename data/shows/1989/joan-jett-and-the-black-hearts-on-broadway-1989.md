@@ -187,6 +187,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Joan Jett and the Black Hearts on Broadway
@@ -292,7 +295,6 @@ No direction and choreography credits recorded.
 | Tour Manager | Elliot Saltzman |
 | drummer | Uptown Horns |
 | public relations | Ren Grevatt Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

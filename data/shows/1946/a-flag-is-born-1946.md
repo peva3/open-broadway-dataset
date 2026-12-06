@@ -228,9 +228,6 @@ people:
       name: "John Boyt"
       person_id: "56949"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American League for a Free Palestine"
       person_id: "pbp-americanleagueforafreepalestine"
@@ -304,6 +301,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Flag is Born
@@ -405,7 +409,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American League for a Free Palestine |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

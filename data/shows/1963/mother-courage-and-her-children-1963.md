@@ -293,10 +293,6 @@ people:
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ming Cho Lee"
       person_id: "80250"
@@ -475,6 +471,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -586,7 +589,6 @@ No guest appearances recorded.
 | Lighting Designer | Tharon Musser |
 | Scenic Design | Ming Cho Lee |
 | Scenic Designer | Ming Cho Lee |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | Ming Cho Lee |
 

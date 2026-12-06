@@ -307,9 +307,6 @@ people:
       name: "Michael Baldassari"
       person_id: "78436"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Bill Kenwright"
       person_id: "11177"
@@ -323,9 +320,6 @@ people:
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Harris Production Services"
       person_id: "43656"
@@ -1018,13 +1012,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1146,7 +1144,6 @@ No music credits recorded.
 | Producer | Noel Pearson |
 | producer | Noel Pearson |
 | producer (in association with) | Bill Kenwright |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1162,7 +1159,6 @@ No music credits recorded.
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Hillary Blanken |
 | Technical Supervisor | Harris Production Services |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nancy Simmons |
 | general manager | Joseph Harris |
 | general press representative | Shirley+Herz+Associates |
@@ -1180,7 +1176,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Bill Kenwright, Joseph Harris |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

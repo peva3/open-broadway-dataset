@@ -79,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Woman"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "The Husband"
-      performer: "Mark Smith"
-      person_id: "82779"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,6 +172,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love, Honor and Betray
@@ -217,9 +206,7 @@ No pre-Broadway engagement recorded.
 | The Chauffeur | George Brent |
 | The Doctor | Wilton Lackaye |
 | The Husband | Mark Smith |
-| The Husband | Mark Smith |
 | The Lover | Clark Gable |
-| The Woman | Alice Brady |
 | The Woman | Alice Brady |
 | The Young Girl | Glenda Farrell |
 | The Young Man | Robert Williams |

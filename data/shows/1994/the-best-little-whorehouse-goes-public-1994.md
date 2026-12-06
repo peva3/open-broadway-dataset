@@ -714,9 +714,6 @@ people:
       name: "Carl D White"
       person_id: "14251"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -1124,13 +1121,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1342,7 +1343,6 @@ No guest appearances recorded.
 | assistant to mr. mackie | Scott Traugott |
 | casting | Amy Schecter |
 | company manager | Lauren Singer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Peter R Miller |
 | musical coordinator | "Red" Seymour Press |
 | press representative | Jeffrey Richards Associates |
@@ -1385,7 +1385,6 @@ No guest appearances recorded.
 | Lyrics | Carol Hall |
 | Music | Carol Hall |
 | Video Design | batwin + robin productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

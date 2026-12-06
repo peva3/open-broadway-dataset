@@ -105,9 +105,6 @@ people:
       name: "Don Gregory"
       person_id: "23978"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Alexander Fraser"
       person_id: "2620"
@@ -260,6 +257,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -358,7 +361,6 @@ No direction and choreography credits recorded.
 | Technical Supervisor | Peter Fulbright |
 | advertising | Linda Lehman |
 | company manager | David Auster |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Leanne Schanzer Promotions |
 | press representative | Bill Evans +Associates |
 | production coordinator | Alexander Fraser |
@@ -379,7 +381,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Promotional Assistance | Grey Entertainment, Inc. |
 | Stand-by Pianist | David Gross |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

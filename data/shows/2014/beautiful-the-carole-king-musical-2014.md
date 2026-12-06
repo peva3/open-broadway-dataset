@@ -870,18 +870,6 @@ people:
       name: "BarLor Productions"
       person_id: "ibdbp-barlorproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Claire Trempe"
       person_id: "18418"
@@ -3354,13 +3342,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3640,16 +3632,12 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Jon Krause, Peter Hanson |
 | Stage Manager | Douglas Lyons, Jon Krause, Stacey Zaloga |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Claire Trempe |
 | assistant stage manager | Stacey Zaloga |
 | casting | Stephen Kopel C.S.A. |
 | company manager | Scott M Ellis |
 | dance captain | Sara Sheperd |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | interactive marketing | Situation Interactive |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
 | press representative | OM Co |
 | production manager | Juniper Street Productions |
@@ -3709,7 +3697,6 @@ No guest appearances recorded.
 | Shirelle | Alysha Deslorieux, Ashley Blanchet, Carly Hughes, Rashidra Scott |
 | Words and Music | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
 | music licensing (by arrangement with) | SonyATV+Music+Publishing |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

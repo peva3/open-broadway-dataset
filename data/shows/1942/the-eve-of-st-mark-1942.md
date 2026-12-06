@@ -212,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Glinka"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,9 +269,6 @@ people:
       name: "Toni Ward"
       person_id: "105819"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -383,6 +373,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Eve of St. Mark
@@ -428,7 +424,6 @@ No pre-Broadway engagement recorded.
 | Pepita | Joven E Rola |
 | Peter Feller | Stanley G Wood |
 | Private Francis Marion | James Monks |
-| Private Glinka | Martin Ritt |
 | Private Glinka | Martin Ritt |
 | Private Quizz West | William Prince |
 | Private Shevlin | David Pressman |
@@ -490,7 +485,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

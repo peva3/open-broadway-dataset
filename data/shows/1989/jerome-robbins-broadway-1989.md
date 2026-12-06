@@ -1817,9 +1817,6 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Byron Goldman"
       person_id: "13634"
@@ -1839,12 +1836,6 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant general manager"
       name: "Abby Evans"
       person_id: "534"
@@ -3077,13 +3068,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3474,7 +3469,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Byron Goldman, Emanuel Azenberg, Roger Berlind, Suntory International Corporation, The Shubert Organization |
 | producer | Byron Goldman |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -3508,8 +3502,6 @@ No guest appearances recorded.
 | company manager | Brian Dunbar |
 | dance captain | George Russell |
 | general manager | Leonard Soloway |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Beverley Randolph |
 | production supervisor | Charles Blackwell |
 | stage manager | Jim Woolley |
@@ -3592,7 +3584,6 @@ No guest appearances recorded.
 | Music continuity | Scott Frankel |
 | Photographer | Martha Swope and Associates |
 | Produced in Association with | PACE Theatrical Group, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

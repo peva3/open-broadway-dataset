@@ -590,9 +590,6 @@ people:
       name: "Mark Bennett"
       person_id: "74580"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -1185,13 +1182,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1366,7 +1367,6 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Adam Epstein |
 | Producer | Elizabeth I McCann, James M Nederlander, Nathaniel Kramer, Roger Berlind, Roundabout Theatre Company, Roy Gabay, The Roundabout Theatre Company |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1408,7 +1408,6 @@ No orchestra credits recorded.
 | Produced in Association with | Old Ivy Productions |
 | Roundabout Artistic Associate | Jim Carnahan |
 | management assistant | Cheryl Dennis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

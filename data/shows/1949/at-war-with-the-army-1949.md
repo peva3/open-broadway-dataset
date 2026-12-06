@@ -149,20 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Lieutenant Davenport"
-      performer: "Kenneth Forbes"
-      person_id: "89527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "First Sergeant Robert Johnson"
-      performer: "Gary Merrill"
-      person_id: "90501"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Lieutenant William Terray"
       performer: "Ty Perry"
       person_id: "pbp-typerry"
@@ -332,6 +318,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -376,13 +368,11 @@ No pre-Broadway engagement recorded.
 | First Lieutenant William Terray | "i" Ty Perry |
 | First Lieutenant William Terray | Ty Perry |
 | First Sergeant Robert Johnson | Gary Merrill |
-| First Sergeant Robert Johnson | Gary Merrill |
 | Helen Palmer | Sally Gracie |
 | Millie | Maxine Stuart |
 | Mrs. Caldwell | Sara Seegar |
 | Private First Class Alvin Hawkins | William Lanteau |
 | Private Jack Edwards | Bernard Kates |
-| Second Lieutenant Davenport | Kenneth Forbes |
 | Second Lieutenant Davenport | Kenneth Forbes |
 | Staff Sergeant Krieger | Jerry Jarrett |
 | Staff Sergeant McVay | Mike Kellin |

@@ -114,9 +114,6 @@ people:
       name: "The Really Useful Theatre Company Ltd."
       person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Jeff Lee"
       person_id: "54195"
@@ -524,13 +521,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -626,7 +626,6 @@ No music credits recorded.
 | Stage Manager | Michael McEowen |
 | Technical Supervisor | Theatrical Services, Inc. |
 | advertising | Inc. Serino Coyne |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Jeff Lee |
 | stage manager | Michael McEowen |
@@ -643,7 +642,6 @@ No orchestra credits recorded.
 | Originally Produced in London | Bob Swash |
 | Production Design | Bruno Santini |
 | Sound Tape | Kevin Malpass |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

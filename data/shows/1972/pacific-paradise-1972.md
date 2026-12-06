@@ -505,9 +505,6 @@ people:
       name: "Jack Regas"
       person_id: "50595"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Irving Sudrow"
       person_id: "48811"
@@ -583,6 +580,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pacific Paradise
@@ -714,7 +717,6 @@ No design credits recorded.
 | Original Producer | New Zealand Maori Co., Ltd |
 | Producer | Irving Sudrow |
 | producer | Irving Sudrow |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

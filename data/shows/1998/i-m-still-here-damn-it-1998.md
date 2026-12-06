@@ -60,12 +60,6 @@ people:
       name: "Arielle Tepper"
       person_id: "pbp-arielletepper"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "sound consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "marketing"
       name: "Inc. Fourfront"
       person_id: "34472"
@@ -254,12 +248,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # I'm Still Here...Damn It!
@@ -337,12 +331,10 @@ No design credits recorded.
 | Sound Consultant | Nelson &amp; O'Reilly Productions |
 | advertising | Inc. Spotco |
 | company manager | James Lawson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
 | press representative | The Publicity Office |
 | production manager | Jerry Wortman |
 | production supervisor | Gene O'Donovan |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -364,7 +356,6 @@ No design credits recorded.
 | Lighting Consultant | Allen Branton |
 | Scenic Consultant | Paul Holt |
 | scenic consultant | Paul Holt |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

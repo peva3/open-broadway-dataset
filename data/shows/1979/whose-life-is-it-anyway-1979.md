@@ -267,9 +267,6 @@ people:
       name: "Ray Cooney"
       person_id: "91493"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -505,10 +502,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -647,7 +648,6 @@ No music credits recorded.
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dianne Trulock |
 | assistant to mr. nederlander | Stewart F Lane |
 | casting | Barry Moss |

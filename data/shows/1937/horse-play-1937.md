@@ -43,9 +43,6 @@ people:
       name: "Dorothy Hailparn"
       person_id: "25123"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
@@ -114,6 +111,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Horse Play
@@ -175,7 +175,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

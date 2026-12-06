@@ -699,9 +699,6 @@ people:
       name: "Frank Productions, Inc."
       person_id: "pbp-frankproductionsinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Bert Andrews"
       person_id: "9814"
@@ -905,10 +902,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1103,7 +1103,6 @@ No guest appearances recorded.
 | Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Elizabeth Caldwell |
 | Stage Manager | Wade Miller |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Roger Franklin |
 | casting consultant | Esther Feinerman |
 | dance captain | Bert Michaels |

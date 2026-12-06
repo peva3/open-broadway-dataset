@@ -106,9 +106,6 @@ people:
       name: "FC Coppicus"
       person_id: "33319"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Metropolitan Musical Bureau, Inc."
       person_id: "pbp-metropolitanmusicalbureauinc"
@@ -170,6 +167,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Jooss Ballet
@@ -242,7 +242,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Metropolitan Musical Bureau, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

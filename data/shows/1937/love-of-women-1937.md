@@ -127,9 +127,6 @@ people:
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Milton Shubert"
       person_id: "80139"
@@ -197,6 +194,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love of Women
@@ -273,7 +276,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Milton Shubert |
 
 ## Stage Crew

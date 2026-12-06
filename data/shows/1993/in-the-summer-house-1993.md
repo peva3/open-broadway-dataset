@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Alta Gracia"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Molly"
       performer: "Alina Arenal"
       person_id: "3551"
@@ -554,12 +547,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # In the Summer House
@@ -589,7 +586,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alta Gracia | Lisa Benavides |
-| Alta Gracia | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Alta Gracia | Carmen De La Paz |
 | Arturo | Arturo Vera |
 | Chauffeur | James Puig |
@@ -713,9 +709,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

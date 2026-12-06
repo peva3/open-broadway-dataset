@@ -279,9 +279,6 @@ people:
       name: "Ted Azar"
       person_id: "103171"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Inc. Worldvision Enterprises"
       person_id: "112123"
@@ -429,7 +426,8 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
 ---
 
 # Rodgers & Hart
@@ -538,7 +536,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lester Osterman Productions |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Inc. Worldvision Enterprises |
 
 ## Stage Crew
@@ -582,7 +579,6 @@ No guest appearances recorded.
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
 | Produced in association with | Worldvision Enterprises, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

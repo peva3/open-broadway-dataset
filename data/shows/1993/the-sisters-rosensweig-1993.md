@@ -414,9 +414,6 @@ people:
       name: "Antonio Soddu"
       person_id: "6380"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -1126,13 +1123,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1269,7 +1269,6 @@ No music credits recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1304,7 +1303,6 @@ No orchestra credits recorded.
 | --- | --- |
 | "Scarlet Pimpernel" song | William Finn |
 | First performed in workshop in association with Lincoln Center | Seattle Repertory Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

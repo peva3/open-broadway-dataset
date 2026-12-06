@@ -541,13 +541,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Ensemble"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Jack Warren Konzal"
       person_id: "pbp-jackwarrenkonzal"
@@ -913,6 +906,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Me And Juliet
@@ -1016,7 +1015,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Larry Laurence |
 | Singing Ensemble | Michael King |
 | Singing Ensemble | Barbara Lee Smith |
-| Singing Ensemble | John Ford |
 | Singing Ensemble | Richard Hermany |
 | Singing Ensemble | Adele Castle |
 | Singing Ensemble | Georgia Reed |

@@ -140,9 +140,6 @@ people:
       name: "Oleg Cassini"
       person_id: "85710"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Otto Preminger"
       person_id: "86374"
@@ -263,6 +260,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Critic's Choice
@@ -351,7 +354,6 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Theatrical Interests Plan, Inc. |
 | Producer | Otto Preminger |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Otto Preminger |
 
 ## Stage Crew

@@ -177,10 +177,6 @@ people:
       name: "Henry Kaplan"
       person_id: "46213"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
@@ -413,10 +409,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -516,7 +515,6 @@ No music credits recorded.
 | Scenic Design | Robert Randolph |
 | Scenic Designer | Robert Randolph |
 | costume designer | Theoni V Aldredge |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | Robert Randolph |
 

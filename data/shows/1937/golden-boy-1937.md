@@ -191,20 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roxy Gottleib"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sam"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barker"
       performer: "Karl Malden"
       person_id: "90527"
@@ -364,6 +350,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Golden Boy
@@ -413,8 +406,6 @@ No pre-Broadway engagement recorded.
 | Mr. Carp | Lee J Cobb |
 | Pepper White | Harry Bratsburg |
 | Roxy Gottleib | Robert Lewis |
-| Roxy Gottleib | Robert Lewis |
-| Sam | Martin Ritt |
 | Sam | Martin Ritt |
 | Siggie | John Garfield |
 | Siggie | Jules Garfield |

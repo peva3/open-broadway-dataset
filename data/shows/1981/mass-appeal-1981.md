@@ -170,9 +170,6 @@ people:
       name: "Susan A White"
       person_id: "102020"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Lynne Meadow"
       person_id: "70508"
@@ -201,12 +198,6 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Brent Peek"
       person_id: "12761"
@@ -594,13 +585,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -701,7 +695,6 @@ No music credits recorded.
 | producer | Nelle Nugent |
 | producer (by arrangement with) | Pearl Tisman Minsky |
 | producer (in association with) | Lynne Meadow |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -715,10 +708,8 @@ No music credits recorded.
 | Production Coordinator | Brent Peek |
 | Production Stage Manager | William Dodds |
 | Stage Manager | William Chance |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Veronica Claypool |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David LeShay |
 | production coordinator | Brent Peek |
 | production photographer | Martha Swope |
@@ -738,7 +729,6 @@ No music credits recorded.
 | Photographer | Kenn Duncan, Martha Swope |
 | Produced by Arrangement with | Ken Berman, Pearl Tisman Minsky |
 | Produced in Association with | Barry Grove, Lynne Meadow, Warner Theatre Productions, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

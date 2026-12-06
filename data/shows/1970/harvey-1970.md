@@ -237,9 +237,6 @@ people:
       name: "James Tilton"
       person_id: "52223"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Executive Producer"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -360,10 +357,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -468,7 +468,6 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | Alfred De Liagre, Jr. |
 | Producer | ANTA, Alfred De Liagre, Jr., The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

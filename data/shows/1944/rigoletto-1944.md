@@ -136,9 +136,6 @@ people:
       name: "Mario Valle"
       person_id: "73940"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
@@ -206,6 +203,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rigoletto
@@ -289,7 +292,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | Fortune Gallo |
 | producer | Fortune Gallo |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

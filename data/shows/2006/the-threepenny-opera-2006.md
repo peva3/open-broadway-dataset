@@ -438,16 +438,10 @@ people:
       name: "Chantel Miller"
       person_id: "15814"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Allyn Bard Rathus"
       person_id: "3895"
@@ -732,6 +726,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -885,7 +882,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -901,7 +897,6 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jon Krause |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Allyn Bard Rathus |
 | company manager | Nichole Larson |
 | moving light programmer | Victor Seastone |
@@ -939,7 +934,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | book revisions (translation) | Wallace Shawn |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

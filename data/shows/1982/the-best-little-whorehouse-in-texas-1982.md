@@ -607,9 +607,6 @@ people:
       name: "Danny Kreitzberg"
       person_id: "21184"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -802,6 +799,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -985,7 +989,6 @@ No guest appearances recorded.
 | assistant to the general manager | John Traub |
 | company manager | Leonard A Mulhern |
 | dance captain | Patti D'Beck |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Paul Phillips |
 | stage manager | Gerry Burkhardt |
@@ -1011,7 +1014,6 @@ No guest appearances recorded.
 | Produced in Association with | Universal Theatrical Group |
 | Rio Grande Band - The Fiddler | Marty Laster |
 | Set Dressing | Suri Bieler |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -160,10 +160,6 @@ people:
       name: "Guthrie McClintic"
       person_id: "42299"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
@@ -247,6 +243,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -333,7 +335,6 @@ No music credits recorded.
 | Costume Designer | Castillo |
 | Scenic Design | Ben Edwards |
 | Scenic Designer | Ben Edwards |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management

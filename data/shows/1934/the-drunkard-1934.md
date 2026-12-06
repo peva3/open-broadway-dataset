@@ -198,9 +198,6 @@ people:
       name: "Franklyn Geramia Ambrose"
       person_id: "36220"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Fifty-fifth Street Group, Inc."
       person_id: "pbp-fiftyfifthstreetgroupinc"
@@ -265,6 +262,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Drunkard
@@ -356,7 +359,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Fifty-fifth Street Group, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

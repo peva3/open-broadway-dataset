@@ -170,20 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Al Hartman"
-      performer: "Grant Richards"
-      person_id: "90505"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Second Man"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -295,6 +281,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # They Should Have Stood in Bed
@@ -325,7 +317,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Policeman | Robert Williams |
 | Al Hartman | Grant Richards |
-| Al Hartman | Grant Richards |
 | Announcer | Randolph Preston |
 | Barney Snedeker | Jack Gilford |
 | First Man | George Matthews |
@@ -341,7 +332,6 @@ No pre-Broadway engagement recorded.
 | Peggy Chatfield | Katherine Meskill |
 | Referee | Arnold Spector |
 | Sam Simpkins | Sanford Meisner |
-| Second Man | Martin Ritt |
 | Second Man | Martin Ritt |
 | Third Man | Norman Budd |
 | Vivian Lowe | Florence Sundstrom |

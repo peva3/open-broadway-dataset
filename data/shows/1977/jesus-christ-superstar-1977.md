@@ -426,6 +426,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jesus Christ Superstar
@@ -574,7 +581,6 @@ No orchestra credits recorded.
 | Originally Produced On Broadway | MCA, Inc. |
 | Originally Produced On Broadway In Association | David Land |
 | Originally produced on Broadway | Robert Stigwood |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | wardobe supervisor | Joan Lucas |
 
 ## Box Office

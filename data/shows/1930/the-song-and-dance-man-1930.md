@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Crowley"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -222,6 +215,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Song and Dance Man
@@ -256,7 +252,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Anna | Harriet Keen |
 | Charles B. Nelson | Robert Middlemass |
-| Crowley | Jack Williams |
 | Crowley | Jack Williams |
 | Curtis | Harry Lillford |
 | Freddie | Manuel Duarte |

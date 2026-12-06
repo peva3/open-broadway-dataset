@@ -467,6 +467,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -603,7 +609,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Adapted From "Auprès de Ma Blonde" | Marcel Achard |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

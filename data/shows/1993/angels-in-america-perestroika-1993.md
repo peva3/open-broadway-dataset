@@ -505,9 +505,6 @@ people:
       name: "The Baruch-Frankel-Viertel Group"
       person_id: "ibdbp-thebaruchfrankelviertelgroup"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -864,10 +861,14 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1030,7 +1031,6 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Stanley Soble |
 | company manager | Lisa M Poyer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Mary K Klinger |
 | stage manager | Maximo Torres |
@@ -1048,7 +1048,6 @@ No orchestra credits recorded.
 | Original Music | Anthony Davis |
 | Produced in Association with | Herb Alpert, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Special Effects | Gregory Meeh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

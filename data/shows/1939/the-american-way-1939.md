@@ -1759,13 +1759,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Michael Harvey"
-      person_id: "90531"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Child; Mary Hewitt, Age 10; Mary Hewitt, Age 10"
       performer: "Claire Howard"
       person_id: "18361"
@@ -1888,13 +1881,6 @@ people:
     - character: "A Political Speaker; A Political Speaker"
       performer: "Robert Rhodes"
       person_id: "94728"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
-      performer: "Eric Roberts"
-      person_id: "31236"
       billing: null
       start: null
       end: null
@@ -2181,6 +2167,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The American Way
@@ -2245,7 +2237,6 @@ No pre-Broadway engagement recorded.
 | Child | Danny Hood |
 | Child | Dickie Van Patten |
 | Child | Donald O'Day |
-| Child | Eric Roberts |
 | Child | Eric Roberts |
 | Child | Alice Fitzsimmons |
 | Child | Gene Douglas |
@@ -2396,7 +2387,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peggy Wells |
 | Ensemble | Peter Johnson |
 | Ensemble | Philip Pollard |
-| Ensemble | Michael Harvey |
 | Ensemble | Ray Santos |
 | Ensemble | Remi Martel |
 | Ensemble | Remi Martell |

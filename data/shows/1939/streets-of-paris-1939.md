@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Rendezvous in Paris\" Featured performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Avec Les Bettes Noires"
       performer: "Aina Constant"
       person_id: "1503"
@@ -937,9 +930,6 @@ people:
       name: "Edward Duryea Dowling"
       person_id: "27831"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Olsen  Johnson"
       person_id: "86048"
@@ -1039,6 +1029,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Streets of Paris
@@ -1099,7 +1095,6 @@ No pre-Broadway engagement recorded.
 | "Rendezvous in Paris" Ensemble; Apache; Monsieur; Un Depute | Henning Irgens |
 | "Rendezvous in Paris" Ensemble; Avec le Chien; Une Beaute | Margaret Hall |
 | "Rendezvous in Paris" Ensemble; Avec les Vieux; Une Beaute | Nancy Lewis |
-| "Rendezvous in Paris" Featured performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "Rendezvous in Paris" Featured performer | Monsieur "Think A Drink" Hoffman |
 | "Rendezvous Time in Paris" Waiter; Monsieur; Un Depute | Mischa Pompianov |
 | "Rouge" | Maxine Martin |
@@ -1229,7 +1224,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Olsen  Johnson |
 
 ## Stage Crew

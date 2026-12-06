@@ -124,9 +124,6 @@ people:
       name: "Alfred Henri White"
       person_id: "2966"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Algeo Production Co., Inc."
       person_id: "pbp-algeoproductioncoinc"
@@ -188,6 +185,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Pressing Business
@@ -259,7 +259,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Algeo Production Co., Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

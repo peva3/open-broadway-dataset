@@ -378,9 +378,6 @@ people:
       name: "Eric Sanders"
       person_id: "31241"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -840,13 +837,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -994,7 +994,6 @@ No music credits recorded.
 | company manager | Michael Lonergan |
 | dialect coach | Deborah Hecht |
 | general manager | Laura Heller |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Irene Gandy |
 | production manager | Peter Fulbright |
 | production stage manager | Katherine Lee Boyer |
@@ -1011,7 +1010,6 @@ No orchestra credits recorded.
 | Based on the novel | Elizabeth von Arnim |
 | Original Music | John Gromada |
 | Photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

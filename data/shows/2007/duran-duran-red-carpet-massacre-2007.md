@@ -261,6 +261,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Duran Duran: Red Carpet Massacre
@@ -370,7 +377,6 @@ No guest appearances recorded.
 | backing vocals | Anna Ross |
 | band manager | Wendy Laister |
 | guiatars | Dom Brown |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | tour manager | Chris Rowley |
 
 ## Box Office

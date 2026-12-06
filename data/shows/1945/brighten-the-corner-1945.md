@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Neil Carson"
-      performer: "George Petrie"
-      person_id: "90503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer Robertson"
       performer: "Robert F Simon"
       person_id: "94080"
@@ -208,6 +201,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Brighten the Corner
@@ -240,7 +236,6 @@ No pre-Broadway engagement recorded.
 | Dell Marshall | Lenore Lonergan |
 | Jeffrey Q. Talbot | Charles Butterworth |
 | Jeri Carson | Phyllis Avery |
-| Neil Carson | George Petrie |
 | Neil Carson | George Petrie |
 | Officer Robertson | Robert F Simon |
 | Officer Robertson | Robert Simon |

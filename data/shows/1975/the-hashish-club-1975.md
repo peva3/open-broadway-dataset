@@ -143,9 +143,6 @@ people:
       name: "Terrence Shank"
       person_id: "103497"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Robert Vandergriff"
       person_id: "94924"
@@ -217,6 +214,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Hashish Club
@@ -306,7 +309,6 @@ No music credits recorded.
 | Press Representative | Betty Lee Hunt Associates, Inc., Stanley F. Kaminsky |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Robert Vandergriff |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Vandergriff |
 
 ## Orchestra

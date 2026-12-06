@@ -730,10 +730,6 @@ people:
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
@@ -964,7 +960,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-costume-designer-02"
+  - id: "tony-1957-costume-designer-02-bway-5574"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -1052,10 +1048,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1241,7 +1241,6 @@ No guest appearances recorded.
 | Scenic Designer | William and Jean Eckart |
 | assistant costume designer | Stanley Simmons |
 | costume designer | Alvin Colt |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jean Eckart |
 
 ## Producing and Management

@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Patrick Cullen"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Secretary; Redpenny"
       performer: "Charles Romano"
       person_id: "16910"
@@ -270,6 +263,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Doctor's Dilemma
@@ -317,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Minnie Tinwell | Phyllis Connard |
 | Redpenny | Charles Romano |
 | Sir Colenson Ridgeon | Baliol Holloway |
-| Sir Patrick Cullen | Dudley Digges |
 | Sir Patrick Cullen | Dudley Digges |
 | Sir Ralph Bloomfield Bonington | Ernest Cossart |
 | The Newspaper Man | Sanford Meisner |

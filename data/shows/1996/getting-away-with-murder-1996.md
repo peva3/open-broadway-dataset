@@ -501,6 +501,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -665,7 +672,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Special Effects | Gregory Meeh |
 | World Premiere | The Old Globe Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

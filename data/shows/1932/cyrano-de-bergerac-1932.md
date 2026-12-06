@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Citizen's Son"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Intellectual/Precieuses"
       performer: "Alice Dalton"
       person_id: "3217"
@@ -618,6 +611,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Cyrano de Bergerac
@@ -691,7 +691,6 @@ No pre-Broadway engagement recorded.
 | Carbon de Castel Jaloux | C Norman Hammond |
 | Christian De Neuvillette | John D Seymour |
 | Christian De Neuvillette | John Davenport Seymour |
-| Citizen's Son | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Citizen's Son | Robert B. Mantell, Jr. |
 | Cuigy | Joe De Santis |
 | Cuigy | Joseph V. De Santis |

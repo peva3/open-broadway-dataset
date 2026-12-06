@@ -207,10 +207,6 @@ people:
       name: "Ann Noyes"
       person_id: "5377"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Edward Gilbert"
       person_id: "27913"
@@ -357,6 +353,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Solid Gold Cadillac
@@ -451,7 +453,6 @@ No music credits recorded.
 | Sound Design | Masque Sound Engineering Company |
 | Sound Designer | Masque Sound Engineering Company |
 | scenic designer | Edward Gilbert |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

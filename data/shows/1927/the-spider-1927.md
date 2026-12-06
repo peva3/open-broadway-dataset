@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Skating Marvels of The Century"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Officer Casey"
       performer: "Alfred Goldie"
       person_id: "2945"
@@ -422,6 +415,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Spider
@@ -480,7 +479,6 @@ No pre-Broadway engagement recorded.
 | The Manager | Wm. E. Morris |
 | The Reporter | Murray Alper |
 | The Sergeant | John O Hewitt |
-| The Skating Marvels of The Century | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Skating Marvels of the Century | Mack &amp; La Rue |
 | The Skating Marvels of The Century (The Show) | Mack & La Rue |
 | Tommy | H Yano |

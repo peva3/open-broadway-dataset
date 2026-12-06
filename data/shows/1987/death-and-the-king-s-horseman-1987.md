@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Vanessa Williams"
-      person_id: "106718"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Elesin"
       performer: "Arthur French"
@@ -628,6 +621,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -677,7 +676,6 @@ No pre-Broadway engagement recorded.
 | Elesin | Earle Hyman |
 | Elesin | Arthur French |
 | Ensemble | Sylvia Best |
-| Ensemble | Vanessa Williams |
 | Ensemble | Vanessa Williams |
 | Ensemble | Wilhelmena T Taylor |
 | Ensemble | Byron Utley |
@@ -803,9 +801,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -84,9 +84,6 @@ people:
       name: "N Altman"
       person_id: "83240"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
@@ -157,6 +154,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Dybbuk
@@ -233,7 +236,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
 | producer | Incorporated |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

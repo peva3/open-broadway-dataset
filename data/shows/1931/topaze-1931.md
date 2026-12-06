@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Muche"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Le Maitre D'Hotel"
       performer: "Daniel Lorys"
       person_id: "20987"
@@ -228,6 +221,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "bestplays"
+    fields:
+      - "credits"
 ---
 
 # Topaze
@@ -267,7 +266,6 @@ No pre-Broadway engagement recorded.
 | L'Agent | Gaston Robet |
 | Le Maitre D'Hotel | Daniel Lorys |
 | Le Noble Vieillard | Robert Charlys |
-| Muche | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Muche | Berger |
 | Pitart-Vergniolles | Le Petit Jacques |
 | Roger de Berville | Maurice Remy |

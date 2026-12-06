@@ -51,10 +51,6 @@ people:
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Designer"
       name: "Derain"
       person_id: "pbp-derain"
@@ -63,9 +59,6 @@ people:
       name: "Derain"
       person_id: "pbp-derain"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American Ballet Company"
       person_id: "pbp-theamericanballetcompany"
@@ -129,6 +122,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dreams
@@ -189,14 +188,12 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | Derain |
 | Scenic Designer | Derain |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Producer | The American Ballet Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

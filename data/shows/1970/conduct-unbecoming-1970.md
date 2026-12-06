@@ -362,9 +362,6 @@ people:
       name: "Nobuko Morris"
       person_id: "85073"
   crew:
-    - role: "production assistant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
@@ -529,6 +526,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -680,7 +683,6 @@ No music credits recorded.
 | general manager | Victor Samrock |
 | general press representative | Lee Solters |
 | press representative | Ted Goldsmith |
-| production assistant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Frederic de Wilde |
 | production supervisor | Paul Morrison |
 | stage manager | Howard Fischer |

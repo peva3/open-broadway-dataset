@@ -338,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Captain"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -470,6 +463,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Gambling
@@ -507,7 +506,6 @@ No pre-Broadway engagement recorded.
 | Braddock | Douglas MacPherson |
 | Brennan | Charles Johnson |
 | Buddy | William Gillard |
-| Captain | Jack Williams |
 | Captain | Jack Williams |
 | Carlysle | Neil Stone |
 | Chief | Edward F Nannary |

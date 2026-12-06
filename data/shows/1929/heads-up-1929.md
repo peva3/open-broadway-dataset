@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Bob"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peggy Pratt"
       performer: "Alice Boulden"
       person_id: "3162"
@@ -227,10 +220,6 @@ people:
       name: "George Hale"
       person_id: "38857"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -318,6 +307,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Heads Up
@@ -348,7 +343,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Skippy" Dugan | Victor Moore |
 | Betty Boyd | Betty Starbuck |
-| Bob | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Bob | Atlas & La Mar |
 | Bob; Harry | Atlas and La Mar |
 | Captain Denny | Robert Gleckler |
@@ -408,7 +402,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management

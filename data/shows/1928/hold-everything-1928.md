@@ -588,10 +588,6 @@ people:
       name: "Sam Rose"
       person_id: "98182"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
@@ -709,6 +705,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hold Everything
@@ -859,7 +861,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Henry Dreyfuss |
 | Scenic Designer | Henry Dreyfuss |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Henry Dreyfuss |
 
 ## Producing and Management

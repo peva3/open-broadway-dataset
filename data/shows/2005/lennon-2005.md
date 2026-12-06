@@ -473,9 +473,6 @@ people:
       name: "Jeffrey Sine"
       person_id: "54351"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -811,6 +808,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1005,7 +1009,6 @@ No guest appearances recorded.
 | dance captain | Marcy Harriell |
 | dialect coach | Stephen Gabis |
 | general manager | Maggie Edelman |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production assistant | Roseanna M Sharrow |
 | production manager | Arthur Siccardi |
@@ -1053,7 +1056,6 @@ No guest appearances recorded.
 | assistant special effects | Aaron Waitz |
 | music copying | Emily Grishman Music Preparation |
 | special effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

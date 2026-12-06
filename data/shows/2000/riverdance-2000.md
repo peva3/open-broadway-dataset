@@ -1647,6 +1647,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1939,8 +1942,6 @@ No guest appearances recorded.
 | Riverdance Orchestra | Athena Tergis, Cathal Synnott, Ivan Goff |
 | Special written verse | Theo Dorgan |
 | Uilleann pipes/low whistles | John O'Brien |
-| consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

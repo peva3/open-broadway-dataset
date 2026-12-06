@@ -622,9 +622,6 @@ people:
       name: "Keith Caggiano"
       person_id: "62966"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Michael Speyer"
       person_id: "79193"
@@ -991,12 +988,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Wonderland
@@ -1174,7 +1175,6 @@ No guest appearances recorded.
 | associate producer | Stageventures 2010 Limited Partnership |
 | executive producer | William Franzblau |
 | producer | Michael Speyer |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

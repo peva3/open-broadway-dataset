@@ -606,15 +606,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -972,13 +963,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1161,11 +1155,8 @@ No guest appearances recorded.
 | Stage Manager | Jim Woolley |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitman |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | James G Mennen |
 | dance captain | Steven Boockvor |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Ted Sommer |
 | production photographer | Martha Swope |
 | production stage manager | Peter Lawrence |
@@ -1207,7 +1198,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Written in collaboration with | Martin Charnin |
 | consultant | Rachel Robinson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

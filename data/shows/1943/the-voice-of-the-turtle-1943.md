@@ -158,9 +158,6 @@ people:
       name: "William Richardson"
       person_id: "111392"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -269,6 +266,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Voice of the Turtle
@@ -361,7 +364,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Alfred De Liagre, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -385,9 +387,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

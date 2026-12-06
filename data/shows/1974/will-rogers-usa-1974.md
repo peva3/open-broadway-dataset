@@ -70,9 +70,6 @@ people:
       name: "Eldon Elder"
       person_id: "28962"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "George Spota"
       person_id: "39428"
@@ -157,6 +154,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Will Rogers' USA
@@ -232,7 +232,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | George Spota |
 | producer | George Spota |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

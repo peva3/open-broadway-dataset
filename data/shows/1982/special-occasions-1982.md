@@ -155,9 +155,6 @@ people:
       name: "Dasha Epstein"
       person_id: "21373"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Kate Pollock"
       person_id: "62110"
@@ -256,6 +253,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Special Occasions
@@ -354,7 +357,6 @@ No music credits recorded.
 | Production Assistant | Thomas P Santopietro |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | general press representative | Milly Schoenbaum |
 | press associate | Warren Knowlton |

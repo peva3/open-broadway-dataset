@@ -236,9 +236,6 @@ people:
       name: "Ben Edwards"
       person_id: "9169"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
@@ -246,9 +243,6 @@ people:
       name: "Elliot Martin"
       person_id: "30057"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -392,6 +386,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -498,7 +498,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Elliot Martin |
 | producer | Elliot Martin |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -513,7 +512,6 @@ No music credits recorded.
 | Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Mitch Erickson, Mitchell Erickson |
 | Stage Manager | John Handy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Marjorie Martin |
 | company manager | Malcolm Allen |
 | general manager | Leonard A Mulhern |

@@ -179,10 +179,6 @@ people:
       name: "Larry Blyden"
       person_id: "64651"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
@@ -340,6 +336,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Harold
@@ -428,7 +430,6 @@ No music credits recorded.
 | Sound Designer | Masque Sound Engineering Company |
 | costume designer | Frank Thompson |
 | scenic designer | Ben Edwards |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

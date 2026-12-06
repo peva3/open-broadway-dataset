@@ -531,9 +531,6 @@ people:
       name: "Theater 1969 (Edward Albee, Richard Barr, Charles Woodward)"
       person_id: "ibdbp-theater1969edwardalbeerichardbarrcharleswoodward"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Bruce Blaine"
       person_id: "13128"
@@ -679,6 +676,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Front Page
@@ -840,7 +844,6 @@ No music credits recorded.
 | General Press Representative | Howard Atlee, John Springer Associates, Louise Weiner |
 | Press Representative | David Roggensack, Stanley F Kamkinsky |
 | Production Stage Manager | Elissa Lane |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Blaine |
 | general manager | George Thorn |
 | general press representative | Howard Atlee |

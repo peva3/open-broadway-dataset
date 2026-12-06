@@ -485,13 +485,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Irene Warner"
-      person_id: "48580"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -552,10 +545,6 @@ people:
       role: "Choreographer"
       name: "Bobby Connolly"
       person_id: "12262"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -643,6 +632,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Good News
@@ -707,7 +702,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Andreas Irving |
 | Ensemble | Herbert Rothwell |
 | Ensemble | Irene Hamlin |
-| Ensemble | Irene Warner |
 | Ensemble | Irene Warner |
 | Ensemble | Irving Carter |
 | Ensemble | Jack Boggs |
@@ -783,7 +777,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -810,7 +803,6 @@ No orchestra credits recorded.
 | Music | Ray Henderson |
 | The Band Leader | George Olsen |
 | The College Band | George Olson's Band |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

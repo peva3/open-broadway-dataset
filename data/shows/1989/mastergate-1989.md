@@ -320,9 +320,6 @@ people:
       name: "Tom Watson"
       person_id: "105667"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Dorsie Hecht"
       person_id: "25518"
@@ -342,9 +339,6 @@ people:
       name: "Dorsie Hecht"
       person_id: "25518"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Cathy B Blaser"
       person_id: "15512"
@@ -527,12 +521,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Mastergate
@@ -652,7 +649,6 @@ No music credits recorded.
 | Producer | Eugene V Wolsk, Gene Wolsk |
 | assistant to the producer | Dorsie Hecht |
 | producer | Gene Wolsk |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -665,7 +661,6 @@ No music credits recorded.
 | Press Representative | Bruce Campbell |
 | Production Stage Manager | Cathy B Blaser |
 | Stage Manager | Pat Sosnow |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Steven Suskin |
 | general press representative | Merle Debuskey |
@@ -682,7 +677,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Video Design | Dennis Diamond |
 | Video Music | Glen Roven |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

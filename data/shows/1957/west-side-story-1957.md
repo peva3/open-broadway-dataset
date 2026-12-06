@@ -1438,7 +1438,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-04"
+  - id: "tony-1958-scenic-designer-04-bway-7785"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -1504,10 +1504,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

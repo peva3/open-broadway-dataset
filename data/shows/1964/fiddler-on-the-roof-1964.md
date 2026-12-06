@@ -227,13 +227,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Avram"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sima"
       performer: "Peff Modelski"
       person_id: "88446"
@@ -2166,7 +2159,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
-  - id: "tony-1965-scenic-designer-01"
+  - id: "tony-1965-scenic-designer-01-bway-4488"
     award: "tony"
     year: 1965
     category: "Scenic Designer"
@@ -2269,10 +2262,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2309,7 +2306,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anya | Roberta Senn |
-| Avram | Paul Lipson |
 | Avram | Paul Lipson |
 | Bielke | Linda Ross |
 | Chaim | Lorenzo Bianco |

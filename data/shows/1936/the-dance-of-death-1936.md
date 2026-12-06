@@ -63,9 +63,6 @@ people:
       name: "Alfred Kreymborg"
       person_id: "2992"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Poetic Division of the WPA Federal Theatre Project"
       person_id: "pbp-poeticdivisionofthewpafederaltheatreproject"
@@ -132,6 +129,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Dance of Death
@@ -196,7 +199,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA, Poetic Division of the WPA Federal Theatre Project |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

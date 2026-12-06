@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carl Randolph"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,6 +290,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Sun Field
@@ -329,7 +325,6 @@ No pre-Broadway engagement recorded.
 | Bell Captain | Regis Joyce |
 | Bessie | Georgia Burke |
 | Bill Doyle | Robert Lynn |
-| Carl Randolph | Karl Malden |
 | Carl Randolph | Karl Malden |
 | George Wallace | Donald Randolph |
 | Hugh Coler | Richard H Gordon |

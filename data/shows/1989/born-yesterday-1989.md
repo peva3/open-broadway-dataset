@@ -274,9 +274,6 @@ people:
       name: "Lia Vollack"
       person_id: "67100"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "A Joseph Tandet"
       person_id: "244"
@@ -308,9 +305,6 @@ people:
       name: "The Cleveland Play House"
       person_id: "ibdbp-theclevelandplayhouse"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
@@ -538,6 +532,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -657,7 +657,6 @@ No music credits recorded.
 | Producer | A Joseph Tandet, Cleveland Play House, Columbia Artists Management, Jay H Fuchs, The Cleveland Play House, The Columbia Concerts Corporation |
 | associate producer | Martha Wilson |
 | producer | A Joseph Tandet |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -675,7 +674,6 @@ No music credits recorded.
 | advertising | Inc. Attisano Levine |
 | casting | Michael Doyle Fender |
 | company manager | Douglas C Baker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Don Walters |
 | production supervisor | John Tillinger |
@@ -691,7 +689,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Little Prince Productions, Ltd. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

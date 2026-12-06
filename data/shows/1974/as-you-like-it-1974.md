@@ -293,9 +293,6 @@ people:
       name: "Robert Ornbo"
       person_id: "94623"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Diana Shumlin"
       person_id: "23320"
@@ -379,6 +376,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # As You Like It
@@ -482,7 +486,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Diana Shumlin |
 
 ## Stage Crew

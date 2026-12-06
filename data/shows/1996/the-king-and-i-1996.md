@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Little Eva"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Interpreter"
       performer: "Alan Muraoka"
       person_id: "1892"
@@ -1133,12 +1126,6 @@ people:
       name: "Jason P Krueger"
       person_id: "53169"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Hal Luftig"
       person_id: "42913"
@@ -1182,9 +1169,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Aurora Productions"
       person_id: "7773"
@@ -2558,13 +2542,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2647,7 +2635,6 @@ No pre-Broadway engagement recorded.
 | Guard (ballet) | Andrew Pacho |
 | Guard (ballet) | Shawn Ku |
 | Lady Thiang | Taewon Kim |
-| Little Eva | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Louis Leonowens | Ryan Hopkins |
 | Lun Tha | Jose Llana |
 | Performer | Susan Kikuchi |
@@ -2868,9 +2855,7 @@ No guest appearances recorded.
 | Executive Producer | David, Strong, Warner, Inc., Dodger Productions |
 | Producer | Dodger Productions, James M Nederlander, John Frost, Perseus Productions, The Adelaide Festival Centre, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | associate producer | Hal Luftig |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Perseus Productions |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2906,7 +2891,6 @@ No guest appearances recorded.
 | company manager | Sandra Carlson |
 | dance captain | Susan Kikuchi |
 | dialect coach | Deborah Hecht |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Dodger Marketing |
 | marketing consultant | Margery Singer |
 | music preparation | Miller Music Services |
@@ -2964,7 +2948,6 @@ No guest appearances recorded.
 | Produced in Association with | The Rodgers and Hammerstein Theatre Library |
 | Rehearsal Pianist | Antony Geralis, Cherie Rosen |
 | Synthesizer Programming | Dan Tramon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

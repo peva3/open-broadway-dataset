@@ -816,15 +816,6 @@ people:
       name: "Carole J Shorenstein"
       person_id: "14867"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
@@ -976,6 +967,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1195,12 +1193,9 @@ No guest appearances recorded.
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Bethe Ward |
 | Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Jay Alexander |
 | casting | Johnson Liff Associates |
 | company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Paul MacKay |
 | production photographer | Martha Swope |
 | production stage manager | Sam Stickler |

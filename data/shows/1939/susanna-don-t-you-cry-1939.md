@@ -611,13 +611,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bradley"
-      performer: "Frank Chamberlin"
-      person_id: "99420"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Minstrel; Stage Doorman"
       performer: "Peter Chambers"
       person_id: "89064"
@@ -731,12 +724,6 @@ people:
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American Lyric Theatre"
       person_id: "pbp-americanlyrictheatre"
@@ -801,6 +788,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Susanna, Don't You Cry
@@ -831,7 +824,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Young Composer | Richard Clark |
 | Angie | Avis Andrews |
-| Bradley | Frank Chamberlin |
 | Bradley | Frank Chamberlin |
 | Brian Tolliver | Lansing Hatfield |
 | Brian Tolliver | Ralph Magelsson |
@@ -967,8 +959,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Lyric Theatre, American Lyric Theatre (Robert Edmond Jones, Managing Director) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

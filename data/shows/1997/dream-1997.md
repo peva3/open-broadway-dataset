@@ -515,9 +515,6 @@ people:
       name: "Elisa Sterling"
       person_id: "pbp-elisasterling"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Diane DiVita"
       person_id: "23367"
@@ -927,6 +924,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1111,7 +1114,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Brett Alan Sommer |
 | Technical Supervisor | Harris Production Services |
 | advertising | Inc. Serino Coyne |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Joka Kops |
 | general manager | Ralph Roseman |
 | general press representative | Susan L Schulman |
@@ -1169,7 +1171,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | David Gursky |
 | Special Musical Arrangements | The John Pizzarelli Trio |
 | rehearsal pianist | David Gursky |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

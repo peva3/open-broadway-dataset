@@ -717,9 +717,6 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant dance captain"
       name: "Ashley Amber"
       person_id: "7463"
@@ -1959,13 +1956,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2213,7 +2214,6 @@ No guest appearances recorded.
 | company manager | Bruce Klinger |
 | dance captain | David Eggers |
 | general manager | Ltd. 101 Productions |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Josh Weitzman |
 | music copyist | Larry Abel |
 | musical coordinator | John Monaco |
@@ -2284,7 +2284,6 @@ No guest appearances recorded.
 | creative associate to mr. holmes | Teressa Esposito |
 | house contractor | Charles Gordon |
 | rehearsal pianist | Paul Ford |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

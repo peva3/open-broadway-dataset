@@ -567,13 +567,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -741,7 +745,6 @@ No orchestra credits recorded.
 | --- | --- |
 | First Presented on June 4, 2004 | The Dublin Gate Theatre, The Royal Court Theatre |
 | Produced by Special Arrangement with | Debra Black, Roger Berlind, Scott Rudin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Child"
-      performer: "George Royston Jr."
-      person_id: "39339"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maria"
       performer: "Georgia Burke"
       person_id: "39694"
@@ -757,6 +750,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Porgy and Bess
@@ -795,7 +794,6 @@ No pre-Broadway engagement recorded.
 | Annie | Catherine Ayers |
 | Bess | Urylee Leonardos |
 | Bess | Leontyne Price |
-| Child | George Royston Jr. |
 | Child | George Royston Jr. |
 | Child | Jacqueline Barnes |
 | Clara | Helen Colbert |

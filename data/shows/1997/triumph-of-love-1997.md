@@ -474,12 +474,6 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Andy Shearer"
       person_id: "4905"
@@ -896,13 +890,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1091,7 +1089,6 @@ No guest appearances recorded.
 | assistant stage manager | Cori Gardner |
 | casting | Jay Binder |
 | company manager | David Auster |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Kim Grethen |
 | music preparation | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
@@ -1100,7 +1097,6 @@ No guest appearances recorded.
 | production manager | Peter Fulbright |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Gary Mickelson |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1137,7 +1133,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced In Association with | Alex Hitz, PACE Theatrical Group, Inc., The RFBV Group |
 | Promotion | Keith Hurd |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

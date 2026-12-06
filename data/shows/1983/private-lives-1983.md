@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Elyot Chase"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Elyot Chase"
       performer: "John Cullum"
@@ -203,16 +196,10 @@ people:
       name: "Michael Kriston"
       person_id: "78864"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Elizabeth Theatre Group"
       person_id: "pbp-elizabeththeatregroup"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alexander Morr"
       person_id: "2675"
@@ -384,6 +371,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -421,7 +415,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Amanda Prynne | Elizabeth Taylor |
-| Elyot Chase | Richard Burton |
 | Elyot Chase | Richard Burton |
 | Louise | Helena Carroll |
 | Sybil Chase | Judith McGilligan |
@@ -488,7 +481,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Elizabeth Theatre Group |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -508,7 +500,6 @@ No guest appearances recorded.
 | casting | Shirley Rich |
 | company manager | Michael Lonergan |
 | general manager | Alexander Morr |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Charles Cinnamon |
 | production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |

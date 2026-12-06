@@ -256,9 +256,6 @@ people:
       name: "David Watson"
       person_id: "22406"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Young Vic"
       person_id: "112326"
@@ -469,7 +466,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Scapino
@@ -595,7 +595,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Young Vic |
 
 ## Stage Crew
@@ -628,7 +627,6 @@ No orchestra credits recorded.
 | Adapted from the 1671 Commedia dell'Arte play <i>Les Fourberies de Scapin</i> by | Molière |
 | Book Adaptor | Frank Dunlop, Jim Dale |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

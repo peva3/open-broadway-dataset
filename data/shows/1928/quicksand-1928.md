@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Roger Spencer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chuey"
       performer: "Allen Atwell"
       person_id: "3737"
@@ -230,6 +223,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Quicksand
@@ -271,7 +270,6 @@ No pre-Broadway engagement recorded.
 | Policeman | Fred Raymond |
 | Robert Clayton | Robert Ames |
 | Roberts | Stanley Andrews |
-| Roger Spencer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Roger Spencer | C. W. Van Voorhis |
 | Tony Angelo | Herbert Lindholm |
 

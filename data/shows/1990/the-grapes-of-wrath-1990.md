@@ -600,9 +600,6 @@ people:
       name: "The Steppenwolf Theatre Company"
       person_id: "ibdbp-thesteppenwolftheatrecompany"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -1157,13 +1154,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1343,7 +1344,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | company manager | Mitchell A Weiss |
 | general manager | Albert Poland |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Malcolm Ewen |
 | production supervisor | Arthur Siccardi |
 | stage manager | Robyn Karen Taylor |
@@ -1375,7 +1375,6 @@ No guest appearances recorded.
 | Produced in May 1989 | LaJolla Playhouse |
 | Produced with permission of | Elaine Anderson |
 | fiddle | Miriam Sturm |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

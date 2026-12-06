@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mrs. Gonzales"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pete"
       performer: "Al Downing"
       person_id: "1561"
@@ -751,6 +744,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Panama Hattie
@@ -827,7 +826,6 @@ No pre-Broadway engagement recorded.
 | Mac | Eppy Pearson |
 | Mike | Jack Donahue |
 | Mildred Hunter | Elaine Shepard |
-| Mrs. Gonzales | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mrs. Gonzales | Conchita |
 | Nick Bullett | James Dunn |
 | Pete | Al Downing |

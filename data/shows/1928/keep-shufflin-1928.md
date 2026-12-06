@@ -528,10 +528,6 @@ people:
       name: "Clarence Robinson"
       person_id: "18647"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
@@ -615,6 +611,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Keep Shufflin'
@@ -747,7 +749,6 @@ No guest appearances recorded.
 | Costume Design | Hilarie Mahieu &amp; Co. |
 | Scenic Design | Karl O Amend |
 | Scenic Designer | Karl O Amend |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management

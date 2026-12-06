@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Iphigenia"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Akiko Kanda"
       person_id: "1522"
@@ -194,13 +187,6 @@ people:
     - character: "Ensemble"
       performer: "Robert Powell"
       person_id: "94677"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Gardner"
-      person_id: "76465"
       billing: null
       start: null
       end: null
@@ -464,6 +450,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Martha Graham and her Dance Company
@@ -507,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lois Schlossberg |
 | Ensemble | Marnie Thomas |
 | Ensemble | Mary Hinkson |
-| Ensemble | James Gardner |
 | Ensemble | Matt Turney |
 | Ensemble | Nancy Stevens |
 | Ensemble | Robert Powell |
@@ -518,7 +509,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; One of "The Furies" | Marnie Thomas |
 | Ensemble; One of "The Furies" | Nancy Stevens |
 | Helen of Troy | Ethel Winter |
-| Iphigenia | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Iphigenia | Yuriko |
 | King Hades; Paris | Gene McDonald |
 | One of "The Furies" | Carol Payne |

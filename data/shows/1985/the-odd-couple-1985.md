@@ -238,9 +238,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Brian Dunbar"
       person_id: "12843"
@@ -548,6 +545,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -666,7 +670,6 @@ No music credits recorded.
 | Sound Consultant | Tom Morse |
 | Stage Manager | Bonnie Panson, Steven Shaw |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Brian Dunbar |
 | casting | Meg Simon |
 | company manager | Noel Gilmore |
@@ -686,7 +689,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

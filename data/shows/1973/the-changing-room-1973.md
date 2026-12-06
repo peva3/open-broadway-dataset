@@ -304,9 +304,6 @@ people:
       name: "Ronald Wallace"
       person_id: "95820"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Isobel Robins"
       person_id: "49051"
@@ -565,10 +562,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -684,7 +684,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Charles Bowden, Isobel Robins, Lee Reynolds |
 | producer | Isobel Robins |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -147,12 +147,6 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Gino Giglio"
       person_id: "40644"
@@ -241,6 +235,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Doug Henning & His World of Magic
@@ -338,10 +336,8 @@ No guest appearances recorded.
 | Press Representative | Michael Alpert Public Relations |
 | Stage Manager | Michael McGiveney |
 | Tour General Manager | Steve Kirsner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | musical coordinator | Jim Steinmeyer |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | John Zimmerman |
 | stage manager | Michael McGiveney |
 

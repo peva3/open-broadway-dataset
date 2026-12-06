@@ -498,7 +498,11 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton under the Direction of the Marquis de Sade

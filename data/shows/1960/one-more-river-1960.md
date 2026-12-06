@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sewell"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -275,6 +268,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -315,7 +311,6 @@ No pre-Broadway engagement recorded.
 | Mick | Buck Kartalian |
 | Pompey | Harry Guardino |
 | Ross | Thomas Hawley |
-| Sewell | Alfred Ryder |
 | Sewell | Alfred Ryder |
 | Smitty | Don Gantry |
 | Trim | Lance Taylor |

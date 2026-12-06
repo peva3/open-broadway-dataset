@@ -120,10 +120,6 @@ people:
       name: "A N Langley"
       person_id: "298"
     - department: "direction"
-      role: "director (staging)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -205,6 +201,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Walrus and the Carpenter
@@ -269,7 +271,6 @@ No music credits recorded.
 | --- | --- |
 | Director | Alfred De Liagre |
 | Staging | Alfred De Liagre, Jr. |
-| director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

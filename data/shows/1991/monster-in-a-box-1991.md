@@ -86,9 +86,6 @@ people:
       name: "Gregory Mosher"
       person_id: "41996"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -192,7 +189,7 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
 ---
 
 # Monster in a Box
@@ -263,7 +260,6 @@ No design credits recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

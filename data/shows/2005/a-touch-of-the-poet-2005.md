@@ -363,9 +363,6 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -576,13 +573,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -734,7 +734,6 @@ No guest appearances recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Rachel S McCutchen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nichole Larson |
 | dialect coach | Stephen Gabis |
 | press representative | Boneau  Bryan Brown |
@@ -756,7 +755,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Santo Loquasto |
 | Uilleann Pipes | David Power |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | uilleann pipes | David Powers |
 
 ## Box Office

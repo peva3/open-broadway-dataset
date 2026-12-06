@@ -457,12 +457,6 @@ people:
       name: "Jeffrey Sine"
       person_id: "54351"
   crew:
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -923,13 +917,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1101,8 +1099,6 @@ No guest appearances recorded.
 | automated lighting programmer | Richard Tyndall |
 | company manager | Penelope Daulton |
 | general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Juniper Street Productions |
 | production photographer | Paul Kolnik |
@@ -1144,7 +1140,6 @@ No guest appearances recorded.
 | Music Coordinator | John Miller |
 | flying effects | Inc. Zfx |
 | management associate | Connie Yung |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

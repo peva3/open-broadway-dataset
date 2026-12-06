@@ -63,9 +63,6 @@ people:
       name: "Paul Tchelichew"
       person_id: "88041"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Jolson Theatre Musical Comedy Company"
       person_id: "pbp-jolsontheatremusicalcomedycompany"
@@ -136,6 +133,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Serenade
@@ -207,7 +210,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Jolson Theatre Musical Comedy Company, The American Ballet Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

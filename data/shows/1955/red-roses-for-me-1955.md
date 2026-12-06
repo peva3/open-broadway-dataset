@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ayamonn Breydon"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sammy; Third Railwayman"
       performer: "David McDaniel"
       person_id: "22050"
@@ -301,10 +294,6 @@ people:
       role: "Choreographer"
       name: "Anna Sokolow"
       person_id: "5696"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -438,6 +427,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -476,7 +471,6 @@ No pre-Broadway engagement recorded.
 | Another Girl | Eve Beck |
 | Another Lounger | Jeff Duncan |
 | Ayamonn Breydon | Kevin McCarthy |
-| Ayamonn Breydon | Kevin Mccarthy |
 | Brennan o' the Moor | E G Marshall |
 | Brennan o' the Moor | EG Marshall |
 | Dowzard | Jock McGraw |
@@ -547,7 +541,6 @@ No guest appearances recorded.
 | Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
 | Scenic Designer | Howard Bay |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
 
 ## Producing and Management

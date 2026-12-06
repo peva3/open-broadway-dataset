@@ -118,10 +118,6 @@ people:
       name: "Elmer Rice"
       person_id: "30168"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
@@ -150,9 +146,6 @@ people:
       name: "Howard Bay"
       person_id: "47356"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -219,6 +212,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Grand Tour
@@ -293,7 +292,6 @@ No music credits recorded.
 | Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
 | Scenic Designer | Howard Bay |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -301,7 +299,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -627,15 +627,6 @@ people:
       name: "Barbara Freitag"
       person_id: "8222"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music copyist"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -988,13 +979,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1207,10 +1201,7 @@ No guest appearances recorded.
 | dance captain | Chad L Schiro |
 | fight captain | Justin Greer |
 | general manager | Leonard Soloway Prods |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music copyist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Paul Kolnik |
 | production supervisor | Jeffrey M Markowitz |
 | stage manager | Heather Fields |
@@ -1243,7 +1234,6 @@ No guest appearances recorded.
 | Originally Presented at | The Coconut Grove Playhouse |
 | Production Photography | Paul Kolnik |
 | fiddle | Antoine Silverman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

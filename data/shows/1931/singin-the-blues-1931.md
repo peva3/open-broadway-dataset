@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chorus at the Magnolia Club"
       performer: "Amy Bates"
       person_id: "4336"
@@ -438,10 +431,6 @@ people:
       name: "Sammy Lee"
       person_id: "98282"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -529,6 +518,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Singin' the Blues
@@ -595,7 +590,6 @@ No pre-Broadway engagement recorded.
 | Officer Frank | James Stark |
 | Performer | Wen Talbert's Choir |
 | Performer | Four Flash Devils |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Bruce Johnson's Washboard Serenaders |
 | Performer | Eubie Blake and His Orchestra |
 | Rocky | Johnny Reid |
@@ -650,7 +644,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management

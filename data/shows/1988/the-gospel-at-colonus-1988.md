@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Choragos"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Creon"
       performer: "Carl Williams Jr."
       person_id: "14412"
@@ -296,15 +289,6 @@ people:
       name: "Michael Chybowski"
       person_id: "78536"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Fifth Avenue Productions"
       person_id: "33756"
@@ -336,18 +320,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "assistant stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Douglas C Baker"
       person_id: "25641"
@@ -541,6 +513,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -582,7 +561,6 @@ No pre-Broadway engagement recorded.
 | Antigone | Isabell Monk |
 | Antigone | Pamela Poitier |
 | Choragos | Martin Jacox |
-| Choragos | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Choragos | J. J. Farley and the Soul Stirrers |
 | Chorus | The Institutional Radio Choir |
 | Creon | Carl Williams Jr. |
@@ -661,10 +639,7 @@ No guest appearances recorded.
 | Executive Producer | David, Strong, Warner, Inc. |
 | Original Producer | Brooklyn Academy of Music |
 | Producer | Dodger Productions, Fifth Avenue Productions, Liza Lorwin, Louis Busch Hager, Playhouse Square Center, The+Dodgers |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fifth Avenue Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -679,11 +654,7 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Glazer |
 | Production Supervisor | Neil Mazzella |
 | Stage Manager | Susan Green |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Douglas C Baker |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Peter Glazer |
 | stage manager | Susan Green |
 
@@ -714,7 +685,6 @@ No guest appearances recorded.
 | Production and Set Design | Alison Yerxa |
 | Sophocles' "Oedipus Rex" and "Antigone" adapted by | Dudley Fitts |
 | Sophocles' "Oedipus at Colonus" and "Antigone" adapted by | Robert Fitzgerald |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

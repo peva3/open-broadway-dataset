@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mat Burke"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Postman; First Longshoreman"
       performer: "Arthur O'Connell"
       person_id: "7210"
@@ -246,6 +239,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -292,7 +291,6 @@ No pre-Broadway engagement recorded.
 | Larry | Jerry Paris |
 | Marthy Owen | Grace Valentine |
 | Mat Burke | Kevin McCarthy |
-| Mat Burke | Kevin Mccarthy |
 | Sailor | Lou Gilbert |
 
 Roles are alphabetical; the source does not preserve billing order.

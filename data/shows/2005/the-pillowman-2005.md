@@ -324,9 +324,6 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Joyce Schweickert"
       person_id: "60556"
@@ -379,9 +376,6 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -910,13 +904,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1045,7 +1042,6 @@ No guest appearances recorded.
 | Producer | Arielle Tepper, Bob Boyett, Boyett Ostar Productions, Debra Black, Dede Harris, Jon Avnet, Joyce Schweickert, Morton Swinsky, National Theatre, Ostar Productions, Robert Fox, Roy Furman, Stephanie McClelland, Stephanie P McClelland |
 | producer | Morton Swinsky |
 | producer (in association with) | Joyce Schweickert |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original) | Britain |
 
 ## Stage Crew
@@ -1070,7 +1066,6 @@ No guest appearances recorded.
 | associate general manager | Maggie Edelman |
 | company manager | Leslie A Glassburn |
 | fight captain | Rick Holmes |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Arthur Siccardi |
 | production photographer | Joan Marcus |
@@ -1085,7 +1080,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | J Steven White |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

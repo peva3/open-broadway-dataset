@@ -170,9 +170,6 @@ people:
       name: "David Langworthy"
       person_id: "21958"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
@@ -394,6 +391,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -505,7 +508,6 @@ No music credits recorded.
 | assistant to mr. billington | John McKernon |
 | casting | John Lyons |
 | company manager | Marion Finkler |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David Powers |
 | production stage manager | Ed Aldridge |
 | stage manager | Noel Stern |

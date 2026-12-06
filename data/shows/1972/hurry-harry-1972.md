@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Harrison Fairchild IV"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Melina"
       performer: "Donna Liggitt Forbes"
       person_id: "24457"
@@ -388,6 +381,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hurry, Harry
@@ -422,7 +421,6 @@ No pre-Broadway engagement recorded.
 | Chorus Boy; Exodus; Grand Lama; Native No. 1; Stavos; Winston; Writer | Robert Darnell |
 | Chorus Boy; Genesis; Marco; Native No. 5; Not-So-Grand Lama; Writer | Jack Landron |
 | Gypsy; Helena; Native No. 4; Not-So-Grand Lama; Writer | Randee Heller |
-| Harrison Fairchild IV | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Harrison Fairchild IV | Samuel D. Ratcliffe |
 | Mama; Native No. 3; Not-So-Grand Lama; Patience Fairchild; Star; Writer | Liz Sheridan |
 | Melina | Donna Liggitt Forbes |

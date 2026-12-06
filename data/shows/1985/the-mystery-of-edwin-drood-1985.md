@@ -776,9 +776,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jason Steven Cohen"
       person_id: "53192"
@@ -795,9 +792,6 @@ people:
       name: "Jason Steven Cohen"
       person_id: "53192"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "nysf production manager"
       name: "Andrew Mihok"
       person_id: "4766"
@@ -1998,13 +1992,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2217,7 +2215,6 @@ No guest appearances recorded.
 | Producer | Joseph Papp |
 | associate producer | Jason Steven Cohen |
 | producer | Joseph Papp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2245,7 +2242,6 @@ No guest appearances recorded.
 | Production Stage Manager | James Harker |
 | Stage Manager | Robin Herskowitz |
 | Vocal Coach | Marge Rivingston, Marjorie Rivingston |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Susan Sampliner |
 | assistant stage manager | Michele Pigliavento |
 | company manager | Bob MacDonald |
@@ -2288,7 +2284,6 @@ No guest appearances recorded.
 | Orchestra Contractor | Seymour Red Press |
 | Photographer | Martha Swope |
 | Suggested by the unfinished novel <i>The Mystery of Edwin Drood</i> | Charles Dickens |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

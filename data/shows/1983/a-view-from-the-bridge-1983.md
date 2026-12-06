@@ -258,9 +258,6 @@ people:
       name: "Ronald Wallace"
       person_id: "95820"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Barbara Livitz"
       person_id: "8294"
@@ -289,12 +286,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -568,13 +559,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -688,7 +683,6 @@ No music credits recorded.
 | associate producer | Barbara Livitz |
 | executive producer | M Bufman |
 | producer | Sidney Shlenker |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -707,10 +701,8 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | assistant stage manager | Barbara Schneider |
 | casting | Deborah Brown |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Helen Meier |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Charles Cinnamon |
 | production photographer | Martha Swope |
 | production stage manager | James Harker |
@@ -727,7 +719,6 @@ No orchestra credits recorded.
 | Dialect Consultant | Tim Monich |
 | Photographer | Martha Swope |
 | dialect consultant | Tim Monich |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

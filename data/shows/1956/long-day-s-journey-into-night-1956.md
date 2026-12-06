@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Tyrone, Jr."
-      performer: "Jason Robards Jr."
-      person_id: "53181"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Edmund Tyrone; James Tyrone, Jr."
       performer: "Albert Morgenstern"
@@ -150,10 +143,6 @@ people:
       role: "Managing Director for the Helen Hayes Theatre"
       name: "Louis A Lotito"
       person_id: "68977"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -480,10 +469,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -525,7 +518,6 @@ No pre-Broadway engagement recorded.
 | Edmund Tyrone | Albert Morgenstern |
 | James Tyrone | Ford Rainey |
 | James Tyrone | Fredric March |
-| James Tyrone, Jr. | Jason Robards Jr. |
 | James Tyrone, Jr. | Jason Robards Jr. |
 | Mary Cavan Tyrone | Florence Eldridge |
 | Mary Cavan Tyrone | Ruth Nelson |
@@ -575,7 +567,6 @@ No music credits recorded.
 | Lighting Designer | Tharon Musser |
 | Scenic Design | David Hays |
 | Scenic Designer | David Hays |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | David Hays |
 

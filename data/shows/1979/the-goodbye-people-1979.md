@@ -129,9 +129,6 @@ people:
       name: "Jennifer Tipton"
       person_id: "54612"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jamie Rosenfield"
       person_id: "52359"
@@ -154,9 +151,6 @@ people:
       name: "Solari Theatre Ensemble"
       person_id: "pbp-solaritheatreensemble"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Arne Lewis"
       person_id: "6681"
@@ -257,6 +251,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Goodbye People
@@ -344,7 +344,6 @@ No music credits recorded.
 | Producer | Joseph Kipness, Maurice Rosenfield |
 | associate producer | Jamie Rosenfield |
 | producer | Maurice Rosenfield |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -360,7 +359,6 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | company manager | Gary Gunas |
 | general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Becky Flora |
 | production photographer | Arne Lewis |
 | stage manager | Fritz Holt |
@@ -374,7 +372,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Arne Lewis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

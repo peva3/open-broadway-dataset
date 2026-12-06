@@ -289,9 +289,6 @@ people:
       name: "Tom Morse"
       person_id: "105525"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -311,9 +308,6 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Berg  Birkenhead"
       person_id: "9534"
@@ -564,6 +558,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -690,7 +690,6 @@ No guest appearances recorded.
 | Original Producer | Manhattan+Theatre+Club |
 | Producer | Dasha Epstein, Emanuel Azenberg, Roger Berlind, The Shubert Organization |
 | producer | The Shubert Organization |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -710,7 +709,6 @@ No guest appearances recorded.
 | general manager | Berg  Birkenhead |
 | general press representative | Bill Evans +Associates |
 | musical coordinator | "Red" Seymour Press |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Scott Glenn |
 | stage manager | Linnea Sundsten |
 | technical supervisor | Inc. Theatrical Services |
@@ -733,7 +731,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope and Associates |
 | Pianist | Luther Henderson |
 | Vocal and Musical Concepts | Jeffrey Gutcheon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

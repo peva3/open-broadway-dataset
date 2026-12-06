@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Musician"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -202,9 +195,6 @@ people:
       name: "Mildred Trebor"
       person_id: "79910"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
@@ -301,6 +291,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Legend of Lovers
@@ -329,7 +325,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Musician | Richard Burton |
 | A Musician | Richard Burton |
 | A Third Actress | Jennifer Raine |
 | An Actor | Chaddock Munro |
@@ -391,7 +386,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. H.m. Tennent |
 
 ## Stage Crew

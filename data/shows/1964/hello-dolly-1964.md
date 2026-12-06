@@ -2180,10 +2180,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2636,7 +2640,6 @@ No orchestra credits recorded.
 | Special Assistant | Marge Champion |
 | Suggested by <i>The Matchmaker</i> | Thornton Wilder |
 | staff associate | Juliet Taylor |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

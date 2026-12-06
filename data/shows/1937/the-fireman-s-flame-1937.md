@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Adolphus Vanderpool"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Policeman; Red Heart and Blue Bird Volunteers"
       performer: "Lee Burke"
       person_id: "65579"
@@ -400,6 +393,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Fireman's Flame
@@ -428,7 +427,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Adolphus Vanderpool | Philip Bourneuf |
 | Adolphus Vanderpool | Philip Bourneuf |
 | Bedlington | Sellwyn Myers |
 | Bowery B'hoy | Bruce Gordon |

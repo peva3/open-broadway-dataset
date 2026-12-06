@@ -112,14 +112,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "composer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
-      role: "conductor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "Conductor"
       name: "Samuel L. M. Barlow"
       person_id: "pbp-samuellmbarlow"
@@ -147,10 +139,6 @@ people:
       role: "Director"
       name: "Bretaigne Windust"
       person_id: "12773"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Lee Simonson"
@@ -260,6 +248,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Amphitryon 38
@@ -324,8 +318,6 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Samuel L. M. Barlow |
 | Conductor | Samuel L. M. Barlow |
-| composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| conductor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 
@@ -342,7 +334,6 @@ No guest appearances recorded.
 | Costume Designer | Valentina |
 | Scenic Design | Lee Simonson |
 | Scenic Designer | Lee Simonson |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
@@ -372,7 +363,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music | Samuel L. M. Barlow |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

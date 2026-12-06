@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sid Sawyer"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -278,6 +271,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tom Sawyer
@@ -322,7 +321,6 @@ No pre-Broadway engagement recorded.
 | Muff Potter | Melvin Fox |
 | Reverend Sprague | Richard Enbach |
 | Sheriff Jones | Arthur de Angelis |
-| Sid Sawyer | Ezra Stone |
 | Sid Sawyer | Ezra Stone |
 | Tom Sawyer | Preston Dawson Jr. |
 | Walter Potter | William Lovejoy |

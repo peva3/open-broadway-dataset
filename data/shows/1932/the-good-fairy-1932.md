@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lu"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Sporum"
       performer: "Charles A Francis"
       person_id: "15858"
@@ -208,6 +201,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Good Fairy
@@ -246,7 +245,6 @@ No pre-Broadway engagement recorded.
 | Karoline | Hilda Plowright |
 | Konrad | Robert T Haines |
 | Law Clerk | John Lynds |
-| Lu | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lu | Ada May |
 | The Head Waiter | John Eldredge |
 | Underwaiter | Salo Douday |

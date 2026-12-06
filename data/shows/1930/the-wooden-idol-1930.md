@@ -134,17 +134,10 @@ people:
       name: "Leonard White"
       person_id: "66469"
     - department: "direction"
-      role: "director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Mrs. J. Glenwood Jones"
       person_id: "pbp-mrsjglenwoodjones"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
@@ -209,6 +202,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Wooden Idol
@@ -274,7 +270,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Mrs. J. Glenwood Jones |
-| director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
@@ -286,7 +281,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | Walter Hartwig |
 | producer | Walter Hartwig |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

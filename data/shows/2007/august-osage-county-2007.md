@@ -674,9 +674,6 @@ people:
       name: "Debra Black / Daryl Roth"
       person_id: "ibdbp-debrablackdarylroth"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting (new york)"
       name: "Amy Schecter"
       person_id: "4431"
@@ -1663,13 +1660,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1875,7 +1876,6 @@ No guest appearances recorded.
 | dialect coach | Cecilie O'Reilly |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
 | production photographer | Joan Marcus |
 | production stage manager | Deb Styler |

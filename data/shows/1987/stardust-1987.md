@@ -295,9 +295,6 @@ people:
       name: "William H. Kessler, Jr."
       person_id: "ibdbp-williamhkesslerjr"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
@@ -516,12 +513,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Stardust
@@ -654,7 +654,6 @@ No guest appearances recorded.
 | advertising | Inc. Attisano Levine |
 | casting | Warren Pincus |
 | dance captain | Deborah Graham |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Henry Luhrman Associates |
 | production photographer | Martha Swope |
 | production stage manager | Hare |
@@ -688,7 +687,6 @@ No guest appearances recorded.
 | orchestra contractor | Bill Meade |
 | rehearsal pianist | Dennis Buck |
 | technical coordinator | Richard Siegel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

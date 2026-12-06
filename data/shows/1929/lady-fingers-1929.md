@@ -359,13 +359,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mortimer Quayle"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -438,14 +431,6 @@ people:
       role: "Director"
       name: "Edgar J MacGregor"
       person_id: "26915"
-    - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "Scenic Design"
       name: "Ward and Harvey Studios"
@@ -532,6 +517,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lady Fingers
@@ -600,7 +591,6 @@ No pre-Broadway engagement recorded.
 | Masters | Robert Fleming |
 | Molly Maloney | Marjorie White |
 | Mortimer Quayle | Herbert Waterous |
-| Mortimer Quayle | Herbert Waterous |
 | Mrs. Wright | Esther Muir |
 | Nash | Edwin Walter |
 | Policeman | Jack Dugan |
@@ -653,8 +643,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Ward and Harvey Studios |
 | Scenic Designer | Ward and Harvey Studios |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

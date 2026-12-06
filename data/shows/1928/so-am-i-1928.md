@@ -115,9 +115,6 @@ people:
       name: "Marion Gering"
       person_id: "74063"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Schiffer"
       person_id: "pbp-schiffer"
@@ -186,6 +183,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # So Am I
@@ -268,7 +271,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Schiffer, Shifrin |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

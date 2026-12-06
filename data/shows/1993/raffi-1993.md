@@ -347,6 +347,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Raffi
@@ -469,7 +475,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Presented | James L Nederlander, James M Nederlander |
 | Video | John Love, Milton Lage, New Vision Communications |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

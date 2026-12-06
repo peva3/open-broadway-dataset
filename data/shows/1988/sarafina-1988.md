@@ -428,9 +428,6 @@ people:
       name: "Tom Sorce"
       person_id: "105622"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Lucille Lortel"
       person_id: "69913"
@@ -1119,13 +1116,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1267,7 +1267,6 @@ No guest appearances recorded.
 | LCT Executive Producer | Bernard Gersten |
 | Original Producer | The Committed Artists |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lucille Lortel |
 | producer (original producer) | The Committed Artists |
 
@@ -1330,7 +1329,6 @@ No guest appearances recorded.
 | Produced in Association with | Lucille Lortel, The Shubert Organization |
 | Production Consultant | Duma Ndlovu |
 | production consultant | Duma Ndlovu |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

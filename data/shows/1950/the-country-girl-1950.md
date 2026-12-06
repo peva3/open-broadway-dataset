@@ -399,7 +399,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
-  - id: "tony-1951-scenic-designer-00"
+  - id: "tony-1951-scenic-designer-00-bway-322787"
     award: "tony"
     year: 1951
     category: "Scenic Designer"
@@ -443,6 +443,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -581,7 +587,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lee Shubert |
 
 ## Box Office

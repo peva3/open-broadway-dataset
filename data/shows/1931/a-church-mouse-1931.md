@@ -127,9 +127,6 @@ people:
       name: "Livingston Platt"
       person_id: "68124"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "William A. Brady, Ltd."
       person_id: "pbp-williamabradyltd"
@@ -191,6 +188,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Church Mouse
@@ -267,7 +270,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | William A. Brady, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

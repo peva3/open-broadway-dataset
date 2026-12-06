@@ -133,10 +133,6 @@ people:
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
       person_id: "87378"
@@ -240,6 +236,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Agatha Sue, I Love You
@@ -318,7 +320,6 @@ No music credits recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Patton Campbell |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

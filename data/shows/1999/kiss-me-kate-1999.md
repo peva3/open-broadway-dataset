@@ -919,12 +919,6 @@ people:
       name: "Edwin W Schloss"
       person_id: "28604"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -2352,13 +2346,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2633,8 +2631,6 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Ron Gubin |
 | dance captain | Carol Lee Meadows |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Josh Weitzman |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
@@ -2693,7 +2689,6 @@ No guest appearances recorded.
 | Special Effects Associate | Bill McComb |
 | Uncredited contributions | John Guare |
 | concertmistress | Suzanne Ornstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

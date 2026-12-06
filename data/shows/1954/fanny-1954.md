@@ -1136,6 +1136,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1413,7 +1419,6 @@ No orchestra credits recorded.
 | Music | Harold J Rome |
 | Musical Continuity | Trude Rittman |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre operator | Magoro Operating Corporation |
 | theatre owner | The Shubert Organization |
 

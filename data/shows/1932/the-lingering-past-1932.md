@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ben Morland"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Miss White"
       performer: "Anna Ray"
       person_id: "5677"
@@ -182,9 +175,6 @@ people:
       name: "George Segare"
       person_id: "39387"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Seven Arts Guild Players"
       person_id: "pbp-sevenartsguildplayers"
@@ -246,6 +236,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Lingering Past
@@ -274,7 +270,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ben Morland | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ben Morland | Frank J. Marshall, Jr. |
 | Bobby Watt | Robert Emory |
 | Clara Smith | Henrietta Appleby |
@@ -330,7 +325,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Seven Arts Guild Players |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

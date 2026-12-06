@@ -120,9 +120,6 @@ people:
       name: "Roland Petit"
       person_id: "95513"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Ballet National de Marseille"
       person_id: "pbp-theballetnationaldemarseille"
@@ -184,6 +181,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Coppelia
@@ -258,7 +258,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Ballet National de Marseille |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -1193,13 +1193,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1454,7 +1458,6 @@ No guest appearances recorded.
 | Music | Jerry Bock |
 | Produced in Association with | A. Deshe, C. Itoh &amp; Co. Ltd, Tokyo Broadcasting System Intl., Inc. |
 | Sholom Aleichem's stories used by special permission of | Arnold Perl |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

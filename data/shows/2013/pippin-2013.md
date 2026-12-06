@@ -725,9 +725,6 @@ people:
       name: "Jonathan Spencer"
       person_id: "59203"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Alecia Parker"
       person_id: "2406"
@@ -2289,13 +2286,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2530,7 +2531,6 @@ No guest appearances recorded.
 | associate producer | James L Simon |
 | executive producer | Alecia Parker |
 | producer | Barry Weissler |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2616,7 +2616,6 @@ No guest appearances recorded.
 | circus creator | Gypsy Snider |
 | design supervisor | Edward Pierce |
 | flying effects | Inc. Zfx |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

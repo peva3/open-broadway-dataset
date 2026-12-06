@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Scipio"
       performer: "Akili Prince"
       person_id: "1523"
@@ -872,12 +865,6 @@ people:
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Virginia Hymes"
       person_id: "107909"
@@ -1062,6 +1049,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1157,7 +1150,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lou Ann Pickett |
 | Ensemble | Louise Coleman |
 | Ensemble | Marenda Perry |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Barbara Mahajan |
 | Ensemble | Myles Gregory Savage |
 | Ensemble | Noelle Richards |
@@ -1268,8 +1260,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Radio City Music Hall Productions, Sherwin M. Goldman Productions |
 | associate producer | Virginia Hymes |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

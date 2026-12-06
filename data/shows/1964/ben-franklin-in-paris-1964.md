@@ -525,10 +525,6 @@ people:
       name: "Michael Kidd"
       person_id: "78848"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jack Brown"
       person_id: "50103"
@@ -746,6 +742,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -896,7 +898,6 @@ No guest appearances recorded.
 | Lighting Designer | Jack Brown |
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jack Brown |
 
 ## Producing and Management

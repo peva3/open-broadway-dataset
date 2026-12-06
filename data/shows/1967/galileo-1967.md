@@ -302,9 +302,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -390,7 +387,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Galileo
@@ -500,7 +500,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

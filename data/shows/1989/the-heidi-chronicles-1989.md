@@ -378,9 +378,6 @@ people:
       name: "Randy Houston Mercer"
       person_id: "91372"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James Walsh"
       person_id: "52272"
@@ -397,9 +394,6 @@ people:
       name: "Playwrights Horizons"
       person_id: "90253"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Carl Mulert"
       person_id: "14346"
@@ -1162,13 +1156,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1302,7 +1300,6 @@ No music credits recorded.
 | First Producer | Playwrights Horizons |
 | Producer | James Walsh, Suntory International Corporation, The Shubert Organization |
 | producer | James Walsh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1325,7 +1322,6 @@ No music credits recorded.
 | assistant to ms. von mayrhauser | Connie Singer |
 | casting | Daniel Swee |
 | company manager | Florie Seery |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production coordinator | Carl Mulert |
 | production photographer | Gerry Goodstein |
 | production stage manager | Roy Harris |

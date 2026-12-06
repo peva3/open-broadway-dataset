@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Harry Crosby III"
       person_id: "43871"
       billing: null
@@ -145,12 +138,6 @@ people:
       name: "William Loeb"
       person_id: "pbp-williamloeb"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Caroline Shott"
       person_id: "14963"
@@ -243,6 +230,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bing Crosby on Broadway
@@ -277,7 +270,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joe Bushkin Quartet |
 | Performer | Kathryn Crosby |
 | Performer | Mary Frances Crosby |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Rosemary Clooney |
 | Performer | The Billy Byers Orchestra |
 | Performer | Billy Byers Orchestra |
@@ -332,8 +324,6 @@ No music credits recorded.
 | General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Music Contractor | Gene Orloff |
 | Production Stage Manager | Robert V Straus |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Marilynn LeVine |
 | music contractor | Gene Orloff |
 | production photographer | Caroline Shott |

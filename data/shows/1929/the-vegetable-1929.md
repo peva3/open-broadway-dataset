@@ -149,9 +149,9 @@ people:
       name: "Lee Strasberg"
       person_id: "65741"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+    - role: "Producer"
+      name: "Lenox Hill Players"
+      person_id: "pbp-lenoxhillplayers"
     - role: "Producer"
       name: "The Lenox Hill Players"
       person_id: "pbp-thelenoxhillplayers"
@@ -217,6 +217,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "bestplays"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Vegetable
@@ -297,8 +306,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Lenox Hill Players |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Producer | Lenox Hill Players, The Lenox Hill Players |
 
 ## Stage Crew
 
@@ -346,4 +354,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Vegetable](https://en.wikipedia.org/wiki/The_Vegetable) (CC BY-SA).
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192810000unse): cast, production credit or director from the season's play list.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vegetable-10885): opening-night credits, orchestra and understudies.

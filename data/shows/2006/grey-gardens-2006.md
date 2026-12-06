@@ -510,9 +510,6 @@ people:
       name: "Randall L. Wreghitt / Mort Swinsky"
       person_id: "ibdbp-randalllwreghittmortswinsky"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -1156,13 +1153,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1352,7 +1353,6 @@ No guest appearances recorded.
 | company manager | Mark D Shacket |
 | dialect coach | Deborah Hecht |
 | general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
 | production manager | Juniper Street Productions |
 | production photographer | Joan Marcus |
@@ -1395,7 +1395,6 @@ No guest appearances recorded.
 | Music | Scott Frankel |
 | Music Coordinator | John Miller |
 | Music Copying | Emily Grishman Music Preparation |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

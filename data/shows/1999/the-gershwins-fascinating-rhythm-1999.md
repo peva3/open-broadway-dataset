@@ -424,9 +424,6 @@ people:
       name: "Kenneth L Schutz"
       person_id: "63381"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Inc. Columbia Artist Theatricals"
       person_id: "19391"
@@ -452,9 +449,6 @@ people:
       name: "Columbia Artist Theatricals, Inc."
       person_id: "ibdbp-columbiaartisttheatricalsinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -718,12 +712,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Gershwins' Fascinating Rhythm
@@ -855,7 +852,6 @@ No guest appearances recorded.
 | Producer | Columbia Artist Theatricals, Inc., Manny Kladitis, Music Makers, Inc., The Columbia Concerts Corporation |
 | associate producer | Jerry Frankel |
 | producer | Inc. Columbia Artist Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -876,7 +872,6 @@ No guest appearances recorded.
 | Production Supervisor | Fred Gallo Jr. |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Fred Gallo Jr. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tracy Burns |
 | casting | Inc. Bernard Telsey Casting |
 | general manager | Carl Pasbjerg |
@@ -925,7 +920,6 @@ No guest appearances recorded.
 | reed 1 | Dennis Anderson |
 | reed 2 | Edward Salkin |
 | reed 3 | Frank Santagata |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

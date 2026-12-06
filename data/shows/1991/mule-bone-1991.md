@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bootsie"
-      performer: "Vanessa Williams"
-      person_id: "106718"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Dave Carter; Jim; Lum Boger; Tony Taylor"
       performer: "Guy Davis"
@@ -575,9 +568,6 @@ people:
       name: "Susan A White"
       person_id: "102020"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -773,12 +763,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Mule Bone
@@ -811,7 +804,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bootsie | Vanessa Williams |
 | Bootsie | Vanessa Williams |
 | Bootsie | Vanessa A. Williams |
 | Daisy | Akosua Busia |
@@ -940,7 +932,6 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -975,8 +966,6 @@ No orchestra credits recorded.
 | Dances Staged | Dianne McIntyre |
 | Movement Consultant | Guy Davis |
 | Prologue and Epilogue | George Houston Bass |
-| consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -180,9 +180,6 @@ people:
       name: "Gianfranco Padovani"
       person_id: "pbp-gianfrancopadovani"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Arthur Cantor"
       person_id: "6901"
@@ -268,6 +265,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Venetian Twins
@@ -362,7 +365,6 @@ No guest appearances recorded.
 | Original Producer | The Theatre of Genoa |
 | Producer | Arthur Cantor, Zenon R. Mocarski, Inc. |
 | producer | Arthur Cantor |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

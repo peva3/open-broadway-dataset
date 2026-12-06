@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Flannagan"
-      performer: "John Glendinning"
-      person_id: "82761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Clifford Cothren"
       person_id: "19065"
@@ -267,10 +260,6 @@ people:
       role: "Director"
       name: "José Ferrer"
       person_id: "60417"
-    - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -433,6 +422,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Twentieth Century
@@ -471,7 +466,6 @@ No pre-Broadway engagement recorded.
 | First Beard | Werner Klemperer |
 | First Beard (Cristus) | Werner Klemperer |
 | First Detective | Paul Lilly |
-| Flannagan | John Glendinning |
 | Flannagan | John Glendinning |
 | George Smith | Robert Carroll |
 | Grover Lockwood | Ralph Bunker |
@@ -540,7 +534,6 @@ No music credits recorded.
 | Sound Designer | Masque Sound Engineering Company |
 | costume designer | Noel Taylor |
 | scenic designer | Wolfgang Roth |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -577,7 +570,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on a play | Charles Bruce Millholland |
 | Lily Garland's costumes conceived | Gloria Swanson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

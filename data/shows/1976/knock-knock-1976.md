@@ -184,9 +184,6 @@ people:
       name: "George Hansen"
       person_id: "pbp-georgehansen"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harry Rigby"
       person_id: "44342"
@@ -422,10 +419,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -527,7 +527,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Harry Rigby, Terry Allen Kramer |
 | producer | Harry Rigby |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

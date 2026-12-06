@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Marianne"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max"
       performer: "Bob Merritt"
       person_id: "12092"
@@ -320,9 +313,6 @@ people:
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Jack H Skirball"
       person_id: "50296"
@@ -462,7 +452,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jacobowsky and the Colonel
@@ -503,7 +496,6 @@ No pre-Broadway engagement recorded.
 | Gendarme | Burton Tripp |
 | Gestapo Official | Harold Vermilyea |
 | Madame Bouffier | Hilda Vaughn |
-| Marianne | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Marianne | Annabella |
 | Max | Bob Merritt |
 | Monsieur Serouille; Senator Brisson | Donald Cameron |
@@ -569,7 +561,6 @@ No guest appearances recorded.
 | --- | --- |
 | Associated Producer | Jack H Skirball |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jack H Skirball |
 
 ## Stage Crew
@@ -601,7 +592,6 @@ No orchestra credits recorded.
 | Lighting Consultant | Hans Sondheimer |
 | Production Design | Stewart Chaney |
 | costumes supervisor | Emeline Roche |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -401,9 +401,6 @@ people:
       name: "William Hammerstein"
       person_id: "110796"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
@@ -554,6 +551,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -698,7 +701,6 @@ No music credits recorded.
 | Press Assistant | Louise Weiner |
 | Production Supervisor | David M Pardoll, David Pardoll |
 | Stage Manager | Paul Leaf |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Peter Levin |
 | assistant to mr. aronson | Lisa Jalowetz |
 | assistant to mr. kanin | Joan Suny |

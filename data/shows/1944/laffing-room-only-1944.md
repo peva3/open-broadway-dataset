@@ -1266,6 +1266,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Laffing Room Only
@@ -1534,7 +1540,6 @@ No orchestra credits recorded.
 | Direction of Comedy | Edward Cline |
 | Lyrics | Burton Lane |
 | Music | Burton Lane |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

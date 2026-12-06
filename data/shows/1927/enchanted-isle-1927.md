@@ -378,10 +378,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "composer (additional music)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "musical director"
       name: "Charles Berton"
       person_id: "15977"
@@ -450,9 +446,6 @@ people:
       name: "St Germain"
       person_id: "100726"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American Allied Arts, Inc."
       person_id: "ibdbp-americanalliedartsinc"
@@ -514,6 +507,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Enchanted Isle
@@ -615,7 +614,6 @@ No guest appearances recorded.
 | Music Orchestrations | Charles Berton |
 | Musical Director | Charles Berton |
 | Orchestrator | Charles Berton |
-| composer (additional music) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical director | Charles Berton |
 
 ## Direction and Choreography
@@ -640,7 +638,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Allied Arts, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

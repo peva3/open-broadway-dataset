@@ -153,9 +153,6 @@ people:
       name: "Iris W Keitel"
       person_id: "48639"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "David LeShay"
       person_id: "21971"
@@ -291,6 +288,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -395,7 +398,6 @@ No music credits recorded.
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | James Bernardi |
 | Stage Manager | Laura deBuys |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robin Klein |
 | general manager | Leonard Soloway |
 | general press representative | David LeShay |
@@ -416,7 +418,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Subsequently Produced | The Goodman Theatre |
 | Visual Effects | Chuck London Media |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

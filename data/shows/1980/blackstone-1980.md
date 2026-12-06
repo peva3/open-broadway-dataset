@@ -266,9 +266,6 @@ people:
       name: "Columbia Artist Theatricals, Inc."
       person_id: "ibdbp-columbiaartisttheatricalsinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Alpert  LeVine"
       person_id: "4025"
@@ -448,12 +445,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Blackstone!
@@ -570,7 +570,6 @@ No guest appearances recorded.
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Sam Clester |
 | Production Supervisor | Jackie Schrock |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Nimmer |
 | company manager | Hans Hortig |
 | general manager | Inc. Theatre Now |
@@ -595,7 +594,6 @@ No orchestra credits recorded.
 | Manager | Hans Hortig |
 | Photographer | Ken Howard |
 | magic (direction) | Charles Reynolds |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

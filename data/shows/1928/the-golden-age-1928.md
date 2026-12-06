@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Mechanician"
-      performer: "Donald Gallaher"
-      person_id: "76446"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chief Silver Cloud"
       performer: "George F Marion"
       person_id: "38695"
@@ -211,6 +204,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Golden Age
@@ -251,7 +250,6 @@ No pre-Broadway engagement recorded.
 | Little Cliff | Warren McCullom |
 | Margaret Barnes | Selene Johnson |
 | Peggy Barnes | Leila Frost |
-| The Mechanician | Donald Gallaher |
 | The Mechanician | Donald Gallaher |
 | The Pilot | Walton Butterfield |
 | The Stranger | Warren William |

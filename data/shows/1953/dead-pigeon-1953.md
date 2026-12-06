@@ -76,10 +76,6 @@ people:
       name: "Harald Bromley"
       person_id: "43151"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
@@ -160,6 +156,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dead Pigeon
@@ -224,7 +226,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

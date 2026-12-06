@@ -197,9 +197,6 @@ people:
       name: "David Young"
       person_id: "22448"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -407,13 +404,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -521,7 +518,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Carol Hanzel |
 | company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bill Evans +Associates |
 | production stage manager | Martin Gold |
 | stage manager | Kenneth J Davis |

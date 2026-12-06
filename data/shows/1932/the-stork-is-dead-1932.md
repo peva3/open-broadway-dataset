@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lucien Bridier"
-      performer: "Mark Smith"
-      person_id: "82779"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -223,7 +216,6 @@ No pre-Broadway engagement recorded.
 | Hortense | Phyllis Holden |
 | Jerome | Robert Vivian |
 | Lola Faubert | Ninon Bunyea |
-| Lucien Bridier | Mark Smith |
 | Lucien Bridier | Mark Smith |
 | Madame Bridier | Nana Bryant |
 | Madelaine | Eva Farrell |

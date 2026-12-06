@@ -174,12 +174,6 @@ people:
       name: "Warner Theatre Productions, Inc. / Claire Nichtern"
       person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -319,12 +313,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Beyond Therapy
@@ -430,10 +427,8 @@ No music credits recorded.
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Trey Hunt |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mary Colquhoun |
 | company manager | Roger Gindi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | musical coordinator | Jack Feldman |
 | production stage manager | Craig Jacobs |

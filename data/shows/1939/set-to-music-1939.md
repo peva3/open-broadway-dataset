@@ -304,20 +304,6 @@ people:
       end: null
       note: null
     - character: "Unnamed role"
-      performer: "Hugh French"
-      person_id: "47667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Hugh French"
-      person_id: "47667"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Ruby Green"
       person_id: "96725"
       billing: null
@@ -341,13 +327,6 @@ people:
     - character: "Unnamed role"
       performer: "Angus Menzies"
       person_id: "5056"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
-      performer: "Eva Otega"
-      person_id: "32657"
       billing: null
       start: null
       end: null
@@ -528,6 +507,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Set to Music
@@ -601,9 +586,6 @@ No pre-Broadway engagement recorded.
 | Society Woman's Friend | Rosemary Lomax |
 | Tiger Plon Plon | Leonard Gibson |
 | Unnamed role | Eva Otega |
-| Unnamed role | Eva Otega |
-| Unnamed role | Hugh French |
-| Unnamed role | Hugh French |
 | Unnamed role | Hugh French |
 | Unnamed role | Angus Menzies |
 | Unnamed role | Anthony Pelissier |

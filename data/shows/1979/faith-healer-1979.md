@@ -151,9 +151,6 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Ben Rosenberg"
       person_id: "9282"
@@ -274,7 +271,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Faith Healer
@@ -376,7 +376,6 @@ No music credits recorded.
 | Press Representative | David LeShay, Rima Corben |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | John Handy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
 | general press representative | Milly Schoenbaum |
@@ -395,7 +394,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Poster Design | Gilbert Lesser |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

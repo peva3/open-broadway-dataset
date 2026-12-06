@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Carmen and Rolando"
       person_id: "14647"
       billing: null
@@ -264,6 +257,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tidbits of 1946
@@ -302,7 +301,6 @@ No pre-Broadway engagement recorded.
 | Performer | Josephine Boyer |
 | Performer | Joshua Shelley |
 | Performer | Lee Trent |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Muriel Gaines |
 | Performer | Robert Marshall |
 | Performer | Candido |

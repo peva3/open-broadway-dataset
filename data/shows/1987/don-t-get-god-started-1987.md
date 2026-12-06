@@ -490,12 +490,6 @@ people:
       name: "Bernard Parker"
       person_id: "9660"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production associate"
       name: "Alan N Lichtenstein"
       person_id: "1895"
@@ -669,6 +663,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -828,9 +828,7 @@ No guest appearances recorded.
 | Music Contractor | John Monaco |
 | Production Associate | Alan N Lichtenstein |
 | Production Stage Manager | Keeth Wallace |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Louis Mellini |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathryn Frawley |
 | general manager | Joey Parnes |
 | general press representative | Jeffrey Richards Associates |
@@ -851,7 +849,6 @@ No orchestra credits recorded.
 | Music | Marvin Winans |
 | Story and Idea Development | Barry Hankerson, Ron Milner |
 | artistic consultant | Woodie King Jr. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

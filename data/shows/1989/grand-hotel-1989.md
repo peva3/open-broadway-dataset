@@ -857,9 +857,6 @@ people:
       name: "Kim Poster"
       person_id: "63814"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "David Wolfe"
       person_id: "22432"
@@ -2268,13 +2265,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2500,7 +2501,6 @@ No guest appearances recorded.
 | Stage Manager | Bruce Lumpkin, David Wolfe, Robert Kellogg |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Jeff Capitola |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nina Skriloff |
 | dialect coach | Lilene Mansell |
 | general manager | Joey Parnes |

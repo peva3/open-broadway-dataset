@@ -456,9 +456,6 @@ people:
       name: "Abe Feder"
       person_id: "99410"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harry Moses"
       person_id: "44258"
@@ -531,6 +528,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Four Saints in Three Acts
@@ -660,7 +664,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Harry Moses |
 | producer | Harry Moses |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Stationmaster"
       performer: "Adam Petroski"
       person_id: "815"
@@ -781,10 +774,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -828,7 +825,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Wayne Stevenson Hayes |
 | Dancer | Michael Harrison |
 | Dancer | Michael Oiwake |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Oba-Ya |
 | Dancer; William | Harold Pierson |
 | Drummer | Babafumi Akunyun |

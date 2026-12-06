@@ -370,9 +370,6 @@ people:
       name: "M Solotaroff"
       person_id: "70822"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Jewish Workers' Art Theatre"
       person_id: "pbp-jewishworkersarttheatre"
@@ -434,6 +431,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Recruits
@@ -548,7 +551,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Jewish Workers' Art Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Al White Beauties"
       person_id: "1707"
       billing: null
@@ -336,9 +329,6 @@ people:
       name: "Frank W Stevens"
       person_id: "36063"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
@@ -408,6 +398,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Keep 'em Laughing
@@ -466,7 +462,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jack Cole |
 | Performer | Jack Tyler |
 | Performer | Kitty Mattern |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Miriam LaVelle |
 | Performer | Paul Hartman |
 | Performer | Peggy French |
@@ -516,7 +511,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

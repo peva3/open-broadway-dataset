@@ -472,10 +472,6 @@ people:
       name: "Jack Haskell"
       person_id: "50316"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
@@ -567,6 +563,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Chee-Chee
@@ -700,7 +702,6 @@ No guest appearances recorded.
 | Scenic Design | John F. Hawkins, Jr. |
 | Scenic Designer | John F. Hawkins, Jr. |
 | costume designer | John Booth Jr. |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

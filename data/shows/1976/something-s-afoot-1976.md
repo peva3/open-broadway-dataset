@@ -317,9 +317,6 @@ people:
       name: "Richard Winkler"
       person_id: "93268"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "John Mason Kirby"
       person_id: "58076"
@@ -336,9 +333,6 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "musical coordinator"
       name: "Earl Shendell"
       person_id: "26438"
@@ -473,6 +467,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Something's Afoot
@@ -589,7 +589,6 @@ No guest appearances recorded.
 | Original Producer | The Goodspeed Opera House |
 | Producer | Dasha Epstein, Emanuel Azenberg, John Mason Kirby |
 | producer | John Mason Kirby |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -610,7 +609,6 @@ No guest appearances recorded.
 | company manager | Robert Frissell |
 | dance captain | Sal Mistretta |
 | general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation supervisor | Mathilde Pincus |
 | musical coordinator | Earl Shendell |
 | press representative | Harriett Trachtenberg |
@@ -634,7 +632,6 @@ No guest appearances recorded.
 | Lyrics | Davis Vos, James McDonald, Robert Gerlach |
 | Music | Davis Vos, James McDonald, Robert Gerlach |
 | Photographer | Ken Howard |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

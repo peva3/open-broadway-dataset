@@ -684,9 +684,6 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Producers Theatre"
       person_id: "103880"
@@ -763,7 +760,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-director-play-or-musical-03"
+  - id: "tony-1956-director-play-or-musical-03-bway-321248"
     award: "tony"
     year: 1956
     category: "Director [Play or Musical]"
@@ -807,6 +804,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -972,7 +975,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | The Producers Theatre |
 | producer | The Producers Theatre |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

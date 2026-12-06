@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Frieda"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gnessia"
       performer: "Ada Tal"
       person_id: "730"
@@ -292,10 +285,6 @@ people:
       name: "S Ansky"
       person_id: "97585"
     - department: "direction"
-      role: "choreographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "director"
       name: "I Vakhtangov"
       person_id: "47879"
@@ -324,9 +313,6 @@ people:
       name: "N Altman"
       person_id: "83240"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Little Theater Inc"
       person_id: "68111"
@@ -414,6 +400,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Dybbuk
@@ -457,7 +449,6 @@ No pre-Broadway engagement recorded.
 | Dresl; Gnessia | Judith Kronenfeld |
 | Dwossia | Niura Shein |
 | Elke | Yael Druyanof |
-| Frieda | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Frieda | Batami |
 | Gittel; Gnessia [Alternate] | Ada Tal |
 | Gnessia | Ada Tal |
@@ -509,7 +500,6 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Michedelov |
 | Director | Eugene Vakhtangov, I Vakhtangov |
-| choreographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | I Vakhtangov |
 
 ## Design
@@ -527,7 +517,6 @@ No guest appearances recorded.
 | Original Producer | The National Theatre of Israel |
 | Producer | America-Israel Cultural Foundation, Little Theater Inc |
 | producer | Little Theater Inc |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

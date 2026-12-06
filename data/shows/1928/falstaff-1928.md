@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sheriff"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nym"
       performer: "Arthur Shaw"
       person_id: "7295"
@@ -296,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir John Falstaff"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mistress Ford"
       performer: "Ivah Wills Coburn"
       person_id: "49089"
@@ -430,6 +416,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Falstaff
@@ -497,8 +489,6 @@ No pre-Broadway engagement recorded.
 | Prince Hal, Later King Henry the Fifth | John Davenport Seymour |
 | Robert Shallow | Frank Peters |
 | Robin | Marie Simpson |
-| Sheriff | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Sir John Falstaff | Charles Coburn |
 | Sir John Falstaff | Charles Coburn |
 | Wart | Ernest Coan |
 

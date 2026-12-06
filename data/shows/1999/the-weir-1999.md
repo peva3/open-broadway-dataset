@@ -178,9 +178,6 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "James D Stern"
       person_id: "51385"
@@ -601,12 +598,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Weir
@@ -706,7 +707,6 @@ No music credits recorded.
 | Producer | ATG Entertainment, Ambassador Theatre Group, Jujamcyn Theaters, Manhattan+Theatre+Club, Marc Routh, Richard Frankel, Steven Baruch, The Turnstyle Group, Thomas Viertel, Tom Viertel |
 | associate producer | James D Stern |
 | producer | Thomas Viertel |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -749,7 +749,6 @@ No orchestra credits recorded.
 | Jujamcyn Theaters President | Rocco Landesman |
 | Photographer | Ivan Kynl |
 | Special Effects | Bill McComb, Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -224,9 +224,6 @@ people:
       name: "Antonio Soddu"
       person_id: "6380"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Consulting Producer"
       name: "Paul Libin"
       person_id: "87782"
@@ -234,9 +231,6 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Alex Scott"
       person_id: "2545"
@@ -396,6 +390,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -504,7 +504,6 @@ No guest appearances recorded.
 | --- | --- |
 | Consulting Producer | Paul Libin |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -519,7 +518,6 @@ No guest appearances recorded.
 | Production Stage Manager | Wm. Hare |
 | advertising | The Golden Group |
 | assistant stage manager | Alex Scott |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Elrod |
 | general press representative | Merle Debuskey |
 | press representative | Susan Chicoine |

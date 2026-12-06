@@ -165,6 +165,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # Monteith & Rand
@@ -262,7 +265,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Production Consultant | Arthur P Siccardi |
 | production consultant | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

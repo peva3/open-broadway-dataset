@@ -194,9 +194,6 @@ people:
       name: "Rob Milburn"
       person_id: "93612"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Constance Towers"
       person_id: "19612"
@@ -442,13 +439,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -553,7 +553,6 @@ No guest appearances recorded.
 | Producer | Robert L. Sachter, Robert Whitehead, Roger L Stevens, The American National Theatre and Academy |
 | associate producer | Constance Towers |
 | producer | Robert Whitehead |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -585,7 +584,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | The premiere production of | The Broadway Alliance |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

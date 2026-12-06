@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Player King"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Player Queen"
       performer: "Anne Carrère"
       person_id: "5790"
@@ -356,6 +349,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hamlet
@@ -408,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Marcellus; Priest | Régis Outin |
 | Ophelia | Simone Valère |
 | Osric | Jean Pierre Granval |
-| Player King | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Player King | Beauchamp |
 | Player Queen | Anne Carrère |
 | Polonius | Pierre Bertin |

@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill"
-      performer: "John Driver"
-      person_id: "57315"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Donna"
       performer: "Marilu Henner"
       person_id: "73808"
@@ -508,12 +501,6 @@ people:
       name: "Linda Scoullar"
       person_id: "67820"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Edward H Davis"
       person_id: "27936"
@@ -975,10 +962,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1014,7 +1005,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bill | John Driver |
 | Bill | John Driver |
 | Donna | Marilu Henner |
 | Father | Jack Naughton |
@@ -1153,9 +1143,7 @@ No guest appearances recorded.
 | company manager | Leo K Cohen |
 | dance captain | John Mineo |
 | general manager | Edward H Davis |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Harriett Trachtenberg |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | T Schuyler Smith |
 | stage manager | Stacy McAdams |
 

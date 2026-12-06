@@ -111,9 +111,6 @@ people:
       name: "L Armstead Edwards"
       person_id: "64300"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "music contractor"
       name: "Earl Shendell"
       person_id: "26438"
@@ -194,6 +191,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Patti La Belle on Broadway
@@ -281,7 +281,6 @@ No guest appearances recorded.
 | Production Manager | Marc Silag |
 | advertising | Tract Advertising |
 | company manager | Peter H Russell |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Earl Shendell |
 | production manager | Marc Silag |
 

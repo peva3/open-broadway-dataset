@@ -208,9 +208,6 @@ people:
       name: "Howard P. Effron"
       person_id: "pbp-howardpeffron"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -297,6 +294,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Manny
@@ -403,7 +406,6 @@ No music credits recorded.
 | Production Stage Manager | Gary Stein |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Paul Guskin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
 | production associate | Joseph Peck |
 | production stage manager | Gary Stein |

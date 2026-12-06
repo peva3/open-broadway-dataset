@@ -553,15 +553,6 @@ people:
       name: "Jerome Minskoff"
       person_id: "54828"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barry Kearsley"
       person_id: "8549"
@@ -966,13 +957,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1151,13 +1145,10 @@ No guest appearances recorded.
 | Stage Manager | Barry Kearsley, Perry Cline |
 | Synthesizer Programmer | Jeffrey Halpern, Myles Chase, Peter Phillips, Teese Gohl |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
 | casting | Howard Feuer |
 | company manager | Steven H David |
 | dance captain | Valarie Pettiford |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope Studio |
 | production stage manager | Phil Friedman |
@@ -1228,7 +1219,6 @@ No guest appearances recorded.
 | Featuring songs with lyrics (original) "Just a Gigolo" | Julius Brammer |
 | Photographer | Martha Swope and Associates |
 | Produced in association with | Jonathan Farkas |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

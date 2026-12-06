@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Okinawan/American"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Seiko"
       performer: "Alvin Lum"
       person_id: "4103"
@@ -794,6 +787,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -880,7 +879,6 @@ No pre-Broadway engagement recorded.
 | Okinawan/American | Kenneth Urmston |
 | Okinawan/American | Kirk Norman |
 | Okinawan/American | Marjory Edson |
-| Okinawan/American | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Okinawan/American | Barbara Coggin |
 | Okinawan/American | Paul Charles |
 | Okinawan/American | Richard Nieves |

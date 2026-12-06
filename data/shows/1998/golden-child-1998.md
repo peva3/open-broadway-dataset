@@ -327,12 +327,6 @@ people:
       name: "Ted Sullivan"
       person_id: "103288"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Talia Shire"
       person_id: "102958"
@@ -641,13 +635,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -775,9 +772,7 @@ No guest appearances recorded.
 | Associate Producer | Singapore Repertory Theatre |
 | Original Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Producer | Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, Talia Shire Schwartzman, The John F. Kennedy Center for the Performing Arts |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Talia Shire |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -817,7 +812,6 @@ No orchestra credits recorded.
 | Movement Consultant | Jamie H. J. Guan |
 | Produced in Association with | American Conservatory Theatre, South Coast Repertory, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Voice and Speech | Deborah Hecht |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

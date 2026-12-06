@@ -283,9 +283,6 @@ people:
       name: "Charles Coes"
       person_id: "16096"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lucky VIII"
       person_id: "69989"
@@ -882,13 +879,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1011,7 +1012,6 @@ No guest appearances recorded.
 | Producer | Charles E. Stone, Charlie Stone, Deborah Barrera, GFOUR Productions, INFINITY Stages, JAM Theatricals, Jeffrey Richards, Jerry Frankel, John N. Hart Jr., Lou Spisto / Lucky VIII, Louis G. Spisto, Lucky VIII, MaryBeth O'Connor, Mauro Taylor, Michael Palitz, Rebecca Gold, Scott H. Mauro, Scott M. Delman, Will Trice |
 | associate producer | Maximilian Traber |
 | producer | Lucky VIII |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1055,7 +1055,6 @@ No orchestra credits recorded.
 | Music | Nico Muhly |
 | Original Production | American Repertory Theater |
 | Presented by special arrangement with | The University of the South, Sewanee, Tennessee |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

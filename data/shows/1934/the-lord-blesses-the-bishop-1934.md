@@ -123,9 +123,6 @@ people:
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Glen N. W. McNaughton"
       person_id: "pbp-glennwmcnaughton"
@@ -187,6 +184,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Lord Blesses the Bishop
@@ -263,7 +266,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Glen N. W. McNaughton |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

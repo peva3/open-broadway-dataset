@@ -66,9 +66,6 @@ people:
       name: "SFX Entertainment, Inc."
       person_id: "ibdbp-sfxentertainmentinc"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Ellis Island Entertainment"
       person_id: "30102"
@@ -175,6 +172,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -256,7 +259,6 @@ No design credits recorded.
 | Production Supervisor | Ellis Island Entertainment, Sam Ellis |
 | advertising | Grey Entertainment & Media |
 | general manager | Inc. Maria Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Michel Quesnel |
 | production supervisor | Ellis Island Entertainment |
 
@@ -271,7 +273,6 @@ No orchestra credits recorded.
 | Music Coordinator | Bill Hayes |
 | Personal Manager | Lévon Sayan |
 | Produced by Arrangement with | Lévon Sayan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

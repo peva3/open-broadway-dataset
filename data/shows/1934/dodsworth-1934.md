@@ -452,6 +452,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dodsworth
@@ -591,7 +597,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the novel by | Sinclair Lewis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

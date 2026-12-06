@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Stephanie"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Debutante"
       performer: "Aida Conkey"
       person_id: "1416"
@@ -816,6 +809,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Roberta
@@ -924,7 +923,6 @@ No pre-Broadway engagement recorded.
 | Sidonie | Berenice Alaire |
 | Singer at Cafe Russe | George Djimos |
 | Sophie Teale | Helen Gray |
-| Stephanie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Stephanie | Tamara |
 | The Bartender | William Torpey |
 | The Buyer | Gretchen Sherman |

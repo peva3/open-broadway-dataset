@@ -470,10 +470,6 @@ people:
       name: "Lehman Engel"
       person_id: "65787"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Playwright"
       name: "Euripides"
       person_id: "pbp-euripides"
@@ -490,9 +486,6 @@ people:
       name: "Felicia Sorel"
       person_id: "33588"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Experimental Theatre, Inc."
       person_id: "pbp-theexperimentaltheatreinc"
@@ -575,7 +568,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Trojan Women
@@ -709,7 +705,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Experimental Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

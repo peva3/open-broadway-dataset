@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mephistopheles"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Altmeyer; One of the Voices"
       performer: "Herbert Biberman"
       person_id: "46530"
@@ -350,10 +343,6 @@ people:
       role: "Composer"
       name: "Wolfgang Zeller"
       person_id: "112086"
-    - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "writing"
       role: "Writer"
       name: "Johann Wolfgang von Goethe"
@@ -435,6 +424,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Faust
@@ -495,7 +490,6 @@ No pre-Broadway engagement recorded.
 | Lilith; Voice of the Ignis Fatuus; One of the Voices | Rita Vale |
 | Margaret | Helen Chandler |
 | Martha | Helen Westley |
-| Mephistopheles | Dudley Digges |
 | Mephistopheles | Dudley Digges |
 | One of the Voices | Douglass Montgomery |
 | One of the Voices | Herbert J Biberman |

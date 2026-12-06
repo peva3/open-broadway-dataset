@@ -436,9 +436,6 @@ people:
       name: "MaryAnn D Smith"
       person_id: "76366"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Gregory Mosher"
       person_id: "41996"
@@ -989,13 +986,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1140,7 +1140,6 @@ No guest appearances recorded.
 | Original Producer | Playwrights Horizons |
 | Producer | Arielle Tepper, Gregory Mosher |
 | producer | Gregory Mosher |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1200,7 +1199,6 @@ No guest appearances recorded.
 | Synthesizer/Harmonium | Virginia Pike |
 | cellist | Daniel Barrett |
 | synthesizer/harmonium | Virginia Pike |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

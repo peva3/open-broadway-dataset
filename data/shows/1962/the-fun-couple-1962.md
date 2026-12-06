@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ben Piazza"
       person_id: "9270"
       billing: null
@@ -304,6 +297,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Fun Couple
@@ -341,7 +340,6 @@ No pre-Broadway engagement recorded.
 | Performer | Dyan Cannon |
 | Performer | Jane Fonda |
 | Performer | Mary Mercier |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Ben Piazza |
 | Richard Dexter Wade, Jr. | Ivor Francis |
 | Tish Stanford | Jane Fonda |

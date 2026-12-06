@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Allison Metcalf"
       person_id: "3877"
@@ -1198,9 +1191,6 @@ people:
       name: "Patrik D Moreton"
       person_id: "87283"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Alecia Parker"
       person_id: "2406"
@@ -1223,12 +1213,6 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
-    - role: "national press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -2672,13 +2656,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2725,7 +2713,6 @@ No pre-Broadway engagement recorded.
 | Dream Mooner; Ensemble; Straight A | Patrick Boyd |
 | Ensemble | Allison Metcalf |
 | Ensemble | Melissa Bell Chait |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Ned Hannah |
 | Ensemble | Patrick Boyd |
 | Ensemble | H. Hylan Scott, II |
@@ -2974,7 +2961,7 @@ No guest appearances recorded.
 | Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, TV Asahi |
+| producer (in association with) | TV Asahi |
 
 ## Stage Crew
 
@@ -3005,9 +2992,7 @@ No guest appearances recorded.
 | company manager | Scott A Moore |
 | dance captain | Brian Loeffler |
 | general manager | Charlotte W Wilcox |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Carol Rosegg |
 | production stage manager | Paul J Smith |
 | production supervisor | Tommy Tune |
@@ -3048,7 +3033,6 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg |
 | Produced in Association with | PACE Theatrical Group, Inc., TV Asahi |
 | dance arrangements | John McDaniel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

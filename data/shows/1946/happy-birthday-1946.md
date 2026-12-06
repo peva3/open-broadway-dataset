@@ -418,7 +418,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1947/category/any/show/any/"
-  - id: "tony-1947-costume-designer-00"
+  - id: "tony-1947-costume-designer-00-bway-9170"
     award: "tony"
     year: 1947
     category: "Costume Designer"
@@ -468,6 +468,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -626,7 +632,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Richard Rodgers |
 | Featured Songs with Lyrics | James Livingston, Oscar Hammerstein II |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -171,9 +171,6 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Allen Williams"
       person_id: "3831"
@@ -347,10 +344,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -466,7 +467,6 @@ No music credits recorded.
 | assistant to mr. ritman | Carole Lee Carroll |
 | assistant to ms. nugent | Susan Gustafson |
 | general manager | Nelle Nugent |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Marilynn LeVine |
 | production associate | Richard Lehmann |
 | production photographer | Martha Swope |

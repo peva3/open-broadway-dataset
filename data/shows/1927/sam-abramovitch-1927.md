@@ -412,6 +412,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "bestplays"
+    fields:
+      - "credits"
 ---
 
 # Sam Abramovitch

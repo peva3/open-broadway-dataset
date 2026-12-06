@@ -209,15 +209,6 @@ people:
       name: "FDM Productions"
       person_id: "33352"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -317,6 +308,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -423,11 +420,8 @@ No music credits recorded.
 | General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Franklin Keysar |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robin Kevrick |
 | casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Gerry Goodstein |
 | production stage manager | Franklin Keysar |
 
@@ -442,7 +436,6 @@ No orchestra credits recorded.
 | Graphic Artist | Gilbert Lesser |
 | Photographer | Gerry Goodstein |
 | World Premiere Presented October 21, 1980 at | The Long Wharf Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

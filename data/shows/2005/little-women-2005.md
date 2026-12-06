@@ -572,12 +572,6 @@ people:
       name: "Theatre Previews at Duke"
       person_id: "pbp-theatrepreviewsatduke"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Amy Merlino"
       person_id: "4406"
@@ -1036,13 +1030,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1224,7 +1222,6 @@ No guest appearances recorded.
 | Production Supervisor | Beverley Randolph |
 | Stage Manager | Scott Taylor Rollison |
 | Technical Supervisor | Larry Morley, William J. Craven |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Janice Anderson |
 | assistant stage manager | Joe Bowerman |
 | casting | Barry Moss |
@@ -1233,7 +1230,6 @@ No guest appearances recorded.
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production assistant | James Valletti |
 | production photographer | Joan Marcus |
 | production supervisor | Beverley Randolph |
@@ -1280,7 +1276,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Set Design | Derek McLane |
 | logo artwork | Frank Verlizzo |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

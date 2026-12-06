@@ -360,13 +360,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "David Kresser Jr."
-      person_id: "21935"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Jo Ann Ogawa"
       person_id: "55743"
       billing: null
@@ -735,6 +728,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Pajama Game
@@ -780,7 +780,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Vicki Frederick |
 | Dancer | Cameron Mason |
 | Dancer | Chester Walker |
-| Dancer | David Kresser Jr. |
 | Dancer | David Kresser Jr. |
 | Dancer | Eileen Casey |
 | Dancer | Hank Brunjes |

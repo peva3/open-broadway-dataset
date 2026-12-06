@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Kenneth Gardner"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Celeste"
       performer: "Andree Corday"
       person_id: "4617"
@@ -185,6 +178,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Divorce Me, Dear
@@ -218,7 +217,6 @@ No pre-Broadway engagement recorded.
 | Cheever | Robert Vivian |
 | Eleanore Lawrence | Anne Sutherland |
 | Geoffrey Lawrence | Richie Ling |
-| Kenneth Gardner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Kenneth Gardner | G. P. Huntley, Jr. |
 | Mary Adams | Francesca Bruning |
 | Peter Vare | Violet Heming |

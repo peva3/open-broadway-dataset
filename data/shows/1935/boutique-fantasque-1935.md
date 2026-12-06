@@ -51,10 +51,6 @@ people:
       name: "Léonide Massine"
       person_id: "70543"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Designer"
       name: "Derain"
       person_id: "pbp-derain"
@@ -132,6 +128,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Boutique Fantasque
@@ -192,7 +194,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | Derain |
 | Scenic Designer | Derain |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

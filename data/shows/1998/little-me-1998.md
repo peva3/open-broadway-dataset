@@ -616,9 +616,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1023,13 +1020,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1223,7 +1223,6 @@ No guest appearances recorded.
 | Production Stage Manager | Perry Cline |
 | Stage Manager | David Sugarman |
 | Synthesizer Programmer | Bruce Samuels |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Chou |
 | dance captain | Joey Pizzi |
 | music copyist | Emily Grishman Music Preparation |
@@ -1267,7 +1266,6 @@ No guest appearances recorded.
 | Rehearsal Drummer | Raymond Grappone |
 | Rehearsal Pianist | David Krane, Robert Berman |
 | Roundabout Artistic Associate | Jim Carnahan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

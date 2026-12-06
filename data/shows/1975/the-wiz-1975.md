@@ -848,9 +848,6 @@ people:
       name: "Ken Harper"
       person_id: "63160"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "musical coordinator"
       name: "Earl Shendell"
       person_id: "26438"
@@ -1420,10 +1417,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1686,7 +1687,6 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Susan Bell |
 | general manager | Eugene V Wolsk |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Earl Shendell |
 | press | Elizabeth Rodman |
 | press representative | Sandra Manley |

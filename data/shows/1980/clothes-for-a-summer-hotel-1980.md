@@ -358,9 +358,6 @@ people:
       name: "Elliot Martin"
       person_id: "30057"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "John Handy"
       person_id: "57653"
@@ -478,6 +475,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Clothes for a Summer Hotel
@@ -617,7 +620,6 @@ No guest appearances recorded.
 | Press Representative | Clarence Allsopp, James Sapp, Jim Sapp |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | John Handy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Scott Palmer |
 | casting | Marjorie Martin |
 | company manager | John Larson |
@@ -637,7 +639,6 @@ No orchestra credits recorded.
 | Dance Consultant | Anna Sokolow |
 | Dance Coordinator | Weyman Thompson |
 | Produced in Association With | Columbia Pictures, Donald Cecil |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

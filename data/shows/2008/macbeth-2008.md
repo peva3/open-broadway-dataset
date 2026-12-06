@@ -814,13 +814,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1000,7 +1004,6 @@ No orchestra credits recorded.
 | Production Staff | Actors' Equity Association |
 | Set Design | Anthony Ward |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella, Sam Ellis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

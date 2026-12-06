@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Clitterhouse, M.R.C.P."
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,6 +242,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Amazing Dr. Clitterhouse
@@ -290,7 +289,6 @@ No pre-Broadway engagement recorded.
 | Chief Inspector Charles | Edward Fielding |
 | Constable | Ralph Sumpter |
 | Daisy | Muriel Hutchison |
-| Dr. Clitterhouse, M.R.C.P. | Cedric Hardwicke |
 | Dr. Clitterhouse, M.R.C.P. | Cedric Hardwicke |
 | Nurse Ann | Helen Trenholme |
 | Sergeant Bates | Stephen Fox |

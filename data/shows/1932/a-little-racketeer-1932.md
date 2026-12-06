@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Yo Hay Tong"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Show Girl"
       performer: "Agatha Phillips"
       person_id: "1268"
@@ -485,9 +478,6 @@ people:
       name: "Alison McLellan Hunter"
       person_id: "pbp-alisonmclellanhunter"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -555,6 +545,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Little Racketeer
@@ -631,7 +627,6 @@ No pre-Broadway engagement recorded.
 | Specialty Dancer | Tommy Wonder |
 | Specialty Dancer | Betty Wonder |
 | The Ghost Priest | Khalil Oglou Mazini |
-| Yo Hay Tong | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Yo Hay Tong | Yo-Hay-Tong |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -685,7 +680,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

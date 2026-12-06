@@ -141,9 +141,6 @@ people:
       name: "Dennis Parichy"
       person_id: "23065"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Morton Gottlieb"
       person_id: "81933"
@@ -169,9 +166,6 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting consultant"
       name: "David Tochterman"
       person_id: "22348"
@@ -310,6 +304,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -400,7 +400,6 @@ No music credits recorded.
 | associate producer | Richard Seader |
 | producer | Morton Gottlieb |
 | producer (in association with) | Sally Sears |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -415,7 +414,6 @@ No music credits recorded.
 | Production Associate | Dennis Aspland |
 | Production Stage Manager | Duane F Mazey, Duane Mazey |
 | Stage Manager | Warren Crane |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | David Tochterman |
 | general manager | Sylrich Management |
 | general press representative | Milly Schoenbaum |
@@ -436,7 +434,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Sally Sears |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

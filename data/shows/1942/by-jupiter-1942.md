@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "First Camp Follower"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Barbara Heath"
       person_id: "8249"
@@ -444,13 +437,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -641,6 +627,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # By Jupiter
@@ -704,7 +693,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Olga Suarez |
 | Ensemble | Ray Koby |
 | Ensemble | Robert Wilson |
-| Ensemble | Robert Wilson |
 | Ensemble | Ruth Brady |
 | Ensemble; Fifth Camp Follower | Rosemary Sankey |
 | Ensemble; First Boy | Don Liberto |
@@ -713,7 +701,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Second Camp Follower | Ruth Brady |
 | Ensemble; Third Boy | William Vaux |
 | Fifth Camp Follower | Rosemary Sankey |
-| First Camp Follower | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | First Camp Follower; Minerva | Vera Ellen |
 | First Sentry | Martha Burnett |
 | Fourth Camp Follower | Joyce Ring |

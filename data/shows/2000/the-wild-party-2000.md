@@ -572,9 +572,6 @@ people:
       name: "The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer)"
       person_id: "ibdbp-thejosephpapppublictheaternewyorkshakespearefestivalgeorgecw"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Adrian Bailey"
       person_id: "1153"
@@ -1126,13 +1123,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1337,7 +1338,6 @@ No guest appearances recorded.
 | associate general manager | Ron Gubin |
 | company manager | Charles Underhill |
 | dance captain | Adrian Bailey |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Karpel Group |
 | moving light programmer | Richard Tyndall |
 | music copyist | Emily Grishman Music Preparation |
@@ -1382,7 +1382,6 @@ No guest appearances recorded.
 | Lyrics | Michael John LaChiusa |
 | Music | Michael John LaChiusa |
 | Music Copying | Emily Grishman Music Preparation |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

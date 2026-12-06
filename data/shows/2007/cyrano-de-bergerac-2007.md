@@ -685,9 +685,6 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Alexandra Gushin"
       person_id: "2748"
@@ -973,13 +970,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1176,7 +1177,6 @@ No guest appearances recorded.
 | company manager | Alexandra Gushin |
 | dialect and voice coach | Deborah Hecht |
 | fight captain | Carman Lacivita |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production photographer | Carol Rosegg |
 | production stage manager | Marybeth Abel |
@@ -1205,7 +1205,6 @@ No guest appearances recorded.
 | Translator | Anthony Burgess |
 | cellist | Fred Rose |
 | management associate | Abigail Rose Solomon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

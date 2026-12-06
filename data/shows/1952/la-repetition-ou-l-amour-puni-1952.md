@@ -124,9 +124,6 @@ people:
       name: "Jean Denis Malclés"
       person_id: "53822"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -191,6 +188,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # La Repetition ou L'Amour Puni
@@ -269,7 +272,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

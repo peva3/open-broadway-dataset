@@ -518,9 +518,6 @@ people:
       name: "D Rusty Bonaccorso"
       person_id: "20367"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Monty Shaff"
       person_id: "81760"
@@ -626,6 +623,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pousse-Café
@@ -770,7 +773,6 @@ No guest appearances recorded.
 | Associate Producer | Monty Shaff |
 | Producer | Guy de la Passardiere |
 | associate producer | Monty Shaff |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

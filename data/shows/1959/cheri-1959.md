@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Franchette"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Prince Guido Ceste"
       performer: "Angelo Del Rossi"
       person_id: "5021"
@@ -378,6 +371,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Chéri
@@ -412,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Coco | Lili Darvas |
 | Count Anthime Berthellmy | Jerome Collamore |
 | Edmée | Joan Gray |
-| Franchette | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Frédérick Peloux | Horst Buchholz |
 | Léa de Lonval | Kim Stanley |
 | Madame Lili | Jane Moultrie |
@@ -505,7 +500,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant | Judd Mathison |
 | Based on the novels "Chéri" and "The Last of Chéri " by | Colette |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

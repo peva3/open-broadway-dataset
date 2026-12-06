@@ -83,10 +83,6 @@ people:
       name: "Jean Louis Barrault"
       person_id: "53829"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Geneviève Soubirou"
       person_id: "38145"
@@ -115,15 +111,6 @@ people:
       name: "Mason Arvold"
       person_id: "76426"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Le Treteau de Paris"
       person_id: "pbp-letreteaudeparis"
@@ -131,12 +118,6 @@ people:
       name: "Compagnie Renaud-Barrault"
       person_id: "pbp-compagnierenaudbarrault"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Marilynn LeVine"
       person_id: "73889"
@@ -214,6 +195,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Des Journees Entieres Dans le Arbres
@@ -283,7 +270,6 @@ No music credits recorded.
 | Scenic Designer | Atelier du Theatre d'Orsay |
 | Settings Supervisor | Mason Arvold |
 | Settings supervised by | Mason Arvold |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Geneviève Soubirou |
 
 ## Producing and Management
@@ -292,9 +278,6 @@ No music credits recorded.
 | --- | --- |
 | Original Producer | Compagnie Renaud-Barrault |
 | Producer | Le Treteau de Paris |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -304,8 +287,6 @@ No music credits recorded.
 | General Manager | McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Stage Manager | Dominique Ehlinger |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Marilynn LeVine |
 
 ## Orchestra
@@ -326,7 +307,6 @@ No orchestra credits recorded.
 | Subsequently Revised and Performed on October 15, 1975 | Théâtre d'Orsay |
 | costumes supervisor | Mason Arvold |
 | lighting supervisor | Martin Aronstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

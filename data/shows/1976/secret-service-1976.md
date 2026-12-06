@@ -321,9 +321,6 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
@@ -451,7 +448,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Secret Service
@@ -565,7 +565,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

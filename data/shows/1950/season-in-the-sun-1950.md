@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur Dodd"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Will Quigley"
       performer: "Charles P Thompson"
       person_id: "16819"
@@ -405,7 +398,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1951-scenic-designer-00"
+  - id: "tony-1951-scenic-designer-00-bway-322781"
     award: "tony"
     year: 1951
     category: "Scenic Designer"
@@ -447,6 +440,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -482,7 +481,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Unidentified Woman | Maggie Gould |
-| Arthur Dodd | Anthony Ross |
 | Arthur Dodd | Anthony Ross |
 | Billy Crane | Eugene Steiner |
 | Charles Farber | George Ives |
@@ -566,7 +564,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

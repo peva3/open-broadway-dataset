@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialty"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Albertina Rexroth"
       person_id: "2327"
@@ -507,9 +500,6 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -577,6 +567,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Luckee Girl
@@ -655,7 +651,6 @@ No pre-Broadway engagement recorded.
 | One of four Diplomats | Lenny Nelson |
 | Paul Pechard | Harry Puck |
 | Pontaves | Frank Lalor |
-| Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty | Rasche |
 | Specialty | Ayres |
 | Specialty | Malinoff |
@@ -712,7 +707,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

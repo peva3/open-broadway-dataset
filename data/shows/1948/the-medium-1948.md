@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mrs. Gobineau"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Monica"
       performer: "Evelyn Keller"
       person_id: "32916"
@@ -163,9 +156,6 @@ people:
       name: "Horace Armistead"
       person_id: "47264"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Edith Luytens"
       person_id: "27130"
@@ -251,6 +241,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -296,7 +292,6 @@ No pre-Broadway engagement recorded.
 | Monica; Mrs. Gobineau | Derna de  Lys |
 | Mr. Gobineau | Paul King |
 | Mrs. Gobineau | Maria D'Attili |
-| Mrs. Gobineau | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mrs. Nolan | Virginia Beeler |
 | Toby | Leo Coleman |
 | Tobya mute | Leo Coleman |
@@ -344,7 +339,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Drama Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Edith Luytens |
 
 ## Stage Crew

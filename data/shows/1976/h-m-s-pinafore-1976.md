@@ -324,9 +324,6 @@ people:
       name: "Disley Jones"
       person_id: "23643"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
@@ -438,6 +435,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # H.M.S. Pinafore
@@ -551,7 +552,6 @@ No guest appearances recorded.
 | --- | --- |
 | Original Producer | D'Oyly Carte Opera Company |
 | Producer | James M Nederlander |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

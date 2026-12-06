@@ -414,10 +414,6 @@ people:
       name: "Bob Scheerer"
       person_id: "12141"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
       person_id: "88638"
@@ -667,12 +663,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Tickets, Please!
@@ -795,7 +794,6 @@ No guest appearances recorded.
 | Sound Designer | Masque Sound Engineering Company |
 | costume designer | Peggy Morrison |
 | scenic designer | Ralph Alswang |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -237,9 +237,6 @@ people:
       name: "Lester Polakov"
       person_id: "66863"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theatre of Michigan Company"
       person_id: "pbp-theatreofmichigancompany"
@@ -372,6 +369,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -475,7 +478,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | George C Scott, Theatre of Michigan Company, Theodore Mann |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

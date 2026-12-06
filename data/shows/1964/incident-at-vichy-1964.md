@@ -283,9 +283,6 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -344,7 +341,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1965-scenic-designer-01"
+  - id: "tony-1965-scenic-designer-01-bway-321511"
     award: "tony"
     year: 1965
     category: "Scenic Designer"
@@ -388,6 +385,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -501,7 +504,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -525,7 +527,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Manager | James Walsh |
 | Executive Consultant | Harold Clurman |
-| theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

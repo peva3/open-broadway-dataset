@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Chorus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
       performer: "Agnes Kiley"
       person_id: "1334"
       billing: null
@@ -361,9 +354,6 @@ people:
       name: "Harry Puck"
       person_id: "44320"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -431,6 +421,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Madcap
@@ -481,7 +477,6 @@ No pre-Broadway engagement recorded.
 | Chorus | Maria Paris |
 | Chorus | Marian Grozan |
 | Chorus | Marie Price |
-| Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chorus | Olga Grannis |
 | Chorus | Sally Saunders |
 | Chorus | Bert Winnek |
@@ -541,7 +536,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

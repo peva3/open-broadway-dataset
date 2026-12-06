@@ -346,13 +346,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Abou Ben Atom"
-      performer: "Irwin Corey"
-      person_id: "90450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clayfoot Trowbridge; Evans"
       performer: "Rowan Tudor"
       person_id: "96440"
@@ -824,6 +817,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -862,7 +858,6 @@ No pre-Broadway engagement recorded.
 | A March of Time Voice; Arab; Lincoln Puppet Singing Voice; Quimsy | Stanley Carlson |
 | A Radio Voice | Edgar Thompson |
 | A Radio Voice; Hastings; Singer | Edgar F Thompson |
-| Abou Ben Atom | Irwin Corey |
 | Abou Ben Atom | Irwin Corey |
 | Arab | Andy Aprea |
 | Arab | Anthony Tudor |

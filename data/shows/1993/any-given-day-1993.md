@@ -240,12 +240,6 @@ people:
       name: "David Young"
       person_id: "22448"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Brian Kaufman"
       person_id: "12885"
@@ -384,6 +378,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -499,10 +499,8 @@ No music credits recorded.
 | Production Stage Manager | Pamela Singer |
 | Sound Consultant | Tom Morse |
 | Stage Manager | Brian A Kaufman, Brian Kaufman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Elizabeth M Blitzer |
 | casting | Pat McCorkle |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Kevin P McAnarney |
 | press representative | Keith Sherman +Associates |
 | production stage manager | Pamela Singer |
@@ -514,9 +512,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

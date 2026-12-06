@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Priscilla Nash"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drunk; Tom"
       performer: "John Farrell"
       person_id: "57434"
@@ -275,6 +268,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -312,7 +311,6 @@ No pre-Broadway engagement recorded.
 | Hilary | Eddie Dowling |
 | Joe | Joseph Laurner |
 | Lizzie Shaw | Joan McCracken |
-| Priscilla Nash | Elizabeth Kerr |
 | Priscilla Nash | Elizabeth Kerr |
 | Timothy Spangle | Herbert Evers |
 | Tom | John Farrell |

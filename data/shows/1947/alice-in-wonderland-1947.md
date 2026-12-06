@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "White Knight"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "White Queen"
       performer: "Eva LeGallienne"
       person_id: "32624"
@@ -679,6 +672,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Alice in Wonderland
@@ -771,7 +770,6 @@ No pre-Broadway engagement recorded.
 | Singer | Eloise Roehm |
 | Singer | Rae Len |
 | Three of Clubs | John Behney |
-| White Knight | Philip Bourneuf |
 | White Knight | Philip Bourneuf |
 | White Queen | Eva Le Gallienne |
 | White Queen | Eva LeGallienne |

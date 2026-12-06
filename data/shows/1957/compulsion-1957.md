@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Billy Straus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Myra Seligman"
       performer: "Barbara Loden"
       person_id: "8297"
@@ -380,13 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "McNamara"
-      performer: "Elliot Sullivan"
-      person_id: "90498"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -565,7 +551,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1958-scenic-designer-05"
+  - id: "tony-1958-scenic-designer-05-bway-322946"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -614,6 +600,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -659,7 +651,6 @@ No pre-Broadway engagement recorded.
 | Al; Jonathan Wilk | Michael Constantine |
 | Artie Straus | Roddy McDowall |
 | Aunt Bertha | Dorothy Raymond |
-| Billy Straus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Billy Straus | Luchino Solito de Solis |
 | Charles Kessler | Ben Astar |
 | Charles Kessler; Dr. Allman | Ben Astar |
@@ -683,7 +674,6 @@ No pre-Broadway engagement recorded.
 | Lyman | James Ray |
 | Lyman; Raphael Goetz | James Ray |
 | Max Steiner | Stefan Gierasch |
-| McNamara | Elliot Sullivan |
 | McNamara | Elliot Sullivan |
 | Mike Prager | John Marley |
 | Milt Lewis | D J Sullivan |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Elisheva and Michael"
       person_id: "29455"
       billing: null
@@ -198,6 +191,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The New Music Hall of Israel
@@ -231,7 +227,6 @@ No pre-Broadway engagement recorded.
 | Performer | Elisheva and Michael |
 | Performer | Geula Gill |
 | Performer | Karmon Dancers |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Almonznimo |
 | Performer | Boas |
 

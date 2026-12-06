@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ship Figurehead"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gepetto"
       performer: "Allan Frank"
       person_id: "3668"
@@ -364,9 +357,6 @@ people:
       name: "Moe Hack"
       person_id: "81456"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
@@ -428,6 +418,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pinocchio
@@ -480,7 +476,6 @@ No pre-Broadway engagement recorded.
 | Puppeteer | Ernest Moore |
 | Rag Doll | Helen Galuback |
 | Ringmaster | David Manning |
-| Ship Figurehead | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ship Figurehead | Christiani |
 | The Cat; The Maestro | Sam Lewis |
 | The Fireman | Sherman Dirkson |
@@ -545,7 +540,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

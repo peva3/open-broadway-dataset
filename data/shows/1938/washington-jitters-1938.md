@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harvey Upp"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Manager; Radio Announcer"
       performer: "Erik Walz"
       person_id: "31352"
@@ -310,9 +303,6 @@ people:
       name: "Lawrence L Goldwasser"
       person_id: "65335"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Guild"
       person_id: "103933"
@@ -376,6 +366,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Washington Jitters
@@ -414,7 +411,6 @@ No pre-Broadway engagement recorded.
 | Footman | Charles Gordon |
 | Footman | John Huntington |
 | Hamilton Dill | Forrest Orr |
-| Harvey Upp | Anthony Ross |
 | Harvey Upp | Anthony Ross |
 | Henry Hogg | Fred Stewart |
 | Hostess | Norma Chambers |
@@ -478,7 +474,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | The Theatre Guild |
 | producer | Guild |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -316,9 +316,6 @@ people:
       name: "Billie Holiday Theatre"
       person_id: "11381"
   crew:
-    - role: "assistant company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "David Blackwell"
       person_id: "21552"
@@ -432,6 +429,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -561,7 +564,6 @@ No guest appearances recorded.
 | Production Stage Manager | Ed Cambridge |
 | Stage Manager | David Blackwell |
 | advertising | Lawrence Weiner And Associates |
-| assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mary Card |
 | general manager | Inc. Theatre Management Associates |
 | general press representative | Jacksina and Freedman |
@@ -580,7 +582,6 @@ No orchestra credits recorded.
 | Photographer | Marcus De Voe |
 | Produced in Association with | Spirit Will Productions, Inc., Zaida Coles Edle |
 | theatre operator | The Messrs Nederlander |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

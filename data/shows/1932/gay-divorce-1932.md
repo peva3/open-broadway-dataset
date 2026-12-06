@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Teddy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Barbara"
       performer: "Betty Starbuck"
       person_id: "10821"
@@ -423,6 +416,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Gay Divorce
@@ -477,7 +476,6 @@ No pre-Broadway engagement recorded.
 | Porter | Martin Cravath |
 | Robert | Taylor Gordon |
 | Sonia | Sonia B Fitch |
-| Teddy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Teddy | G. P. Huntley, Jr. |
 | Tonetti | Erik Rhodes |
 | Vivian | Helen Allen |
@@ -563,7 +561,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | costumes (supervision) | Raymond Sovey |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

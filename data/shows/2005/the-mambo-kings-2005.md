@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Evalina Montoya"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Desi Arnaz"
       performer: "Allen Hidalgo"
       person_id: "3774"
@@ -255,7 +248,6 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Cesar Castillo | Esai Morales |
 | Desi Arnaz | Allen Hidalgo |
 | Dolores | Cote de Pablo |
-| Evalina Montoya | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Fernando Perez | David Alan Grier |
 | Maria Flores | Natalia Zisa |
 | Nestor Castillo | Jamie Camil |

@@ -243,7 +243,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bosoms and Neglect
@@ -360,7 +363,6 @@ No orchestra credits recorded.
 | Production Crew | Lynn Pecktal |
 | Technical Coordinator | Arthur P Siccardi |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

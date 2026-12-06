@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Duffy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Governor Alfred E. Smith"
       performer: "Alan Bunce"
       person_id: "1775"
@@ -673,10 +666,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -717,7 +713,6 @@ No pre-Broadway engagement recorded.
 | Anna Roosevelt | Roni Dengel |
 | Daly | Jerry Crews |
 | Doctor Bennet | James Reese |
-| Duffy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Edward | James Earl Jones |
 | Eleanor Roosevelt | Grace Albertson |
 | Eleanor Roosevelt | Mary Fickett |

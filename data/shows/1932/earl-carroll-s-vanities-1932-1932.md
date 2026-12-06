@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"The Oriental Express\" Performers"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Tall One"
       performer: "Agatha Hoff"
       person_id: "1265"
@@ -882,6 +875,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Earl Carroll's Vanities [1932]
@@ -917,7 +916,6 @@ No pre-Broadway engagement recorded.
 | "Take Me Away" Performer | Josephine Huston |
 | "The Inebriate" Performer; John in "The Centenarian"; McPherson; Sidney; The Engineer; The Judge | Will Fyffe |
 | "The Midshipmen" Performer; "The Oriental Express" Performer | The Celebrated Helen Jackson Girls |
-| "The Oriental Express" Performers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "The Raven" Performer; "The Soul of the Danube" Performer | Harriet Hoctor |
 | "The Soul of the Danube" Performer | Harriet Hoctor |
 | Andre | André Randall |

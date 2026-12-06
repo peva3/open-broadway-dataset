@@ -194,9 +194,6 @@ people:
       name: "Paul Gallo"
       person_id: "87618"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Mike Nichols"
       person_id: "79625"
@@ -213,9 +210,6 @@ people:
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -409,12 +403,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Grown Ups
@@ -508,7 +505,6 @@ No music credits recorded.
 | Producer | Emanuel Azenberg, Mike Nichols |
 | producer | Mike Nichols |
 | producer (in association with) | Wayne M Rogers |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -522,7 +518,6 @@ No music credits recorded.
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Wayne Carson |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | company manager | Linda Cohen |
 | general manager | Jose Véga |

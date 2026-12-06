@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Arnaut Brothers"
       person_id: "6677"
       billing: null
@@ -162,6 +155,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Sir Harry Lauder
@@ -195,7 +191,6 @@ No pre-Broadway engagement recorded.
 | Performer | Don Julian |
 | Performer | Fitzgerald  Hoag |
 | Performer | Arnaut Brothers |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Eno Troupe of Japanese Jugglers |
 | Performer | Fitzgerald &amp; Hoag |
 | Performer | Sir Harry Lauder |

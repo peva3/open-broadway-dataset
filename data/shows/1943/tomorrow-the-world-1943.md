@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tommy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frieda"
       performer: "Edith Angold"
       person_id: "26991"
@@ -279,6 +272,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tomorrow the World
@@ -323,7 +322,6 @@ No pre-Broadway engagement recorded.
 | Patricia Frame | Joan Shepard |
 | Patricia Frame | Joyce Van+Patten |
 | Patricia Frame | Nancy Nugent |
-| Tommy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tommy | Paul Porter Jr. |
 | Unnamed role | Conrad Nagel |
 | Unnamed role | Dorothy Sands |

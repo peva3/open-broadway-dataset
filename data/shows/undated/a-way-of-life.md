@@ -78,10 +78,6 @@ people:
       name: "Harold Stone"
       person_id: "43444"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
@@ -223,7 +219,6 @@ No music credits recorded.
 | --- | --- |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

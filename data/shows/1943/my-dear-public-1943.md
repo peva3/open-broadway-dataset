@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialty"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Anne Middleton"
       person_id: "5880"
@@ -648,6 +641,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # My Dear Public
@@ -725,7 +724,6 @@ No pre-Broadway engagement recorded.
 | Specialty | Lee Varrett |
 | Specialty | Louise Rose |
 | Specialty | Marlynn Arden |
-| Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty | Monica Boyer |
 | Specialty | Helene and her Violin |
 | Tapps | George Tapps |

@@ -134,9 +134,6 @@ people:
       name: "Leigh Hutty"
       person_id: "65806"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
@@ -207,6 +204,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # House of Shadows
@@ -282,7 +282,6 @@ No design credits recorded.
 | Associate Producer | John H. Del Bondio |
 | Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

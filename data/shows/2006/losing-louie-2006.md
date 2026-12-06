@@ -123,10 +123,6 @@ people:
   standbys: []
   creative:
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "dramaturg"
       name: "Aaron Leichter"
       person_id: "488"
@@ -311,9 +307,6 @@ people:
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement)"
       name: "James L Nederlander"
       person_id: "51770"
@@ -524,6 +517,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -647,7 +646,6 @@ No music credits recorded.
 | Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club |
 | West End Production Producer | Michael Codron |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | James L Nederlander |
 
 ## Stage Crew

@@ -183,9 +183,6 @@ people:
       name: "Irving Squires"
       person_id: "48807"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Bill Hofstetter"
       person_id: "11158"
@@ -330,7 +327,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Shirley MacLaine on Broadway
@@ -441,7 +441,6 @@ No guest appearances recorded.
 | advertising | Bill Hofstetter |
 | company manager | Steve Marquard |
 | dance captain | Mark Reina |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Earl Shendell |
 | press assistant | Will Pharls |
 | press associate | Patt Dale |

@@ -359,9 +359,6 @@ people:
       name: "Pia Gilbert"
       person_id: "90133"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Elliot Martin"
       person_id: "30057"
@@ -449,6 +446,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Murderous Angels
@@ -564,7 +567,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Elliot Martin |
 
 ## Stage Crew

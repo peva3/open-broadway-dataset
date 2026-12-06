@@ -164,13 +164,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francesco"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fiametta"
       performer: "Doreen Denny"
       person_id: "24575"
@@ -258,9 +251,6 @@ people:
       name: "Charles Ricketts"
       person_id: "16900"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
@@ -325,6 +315,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gondoliers
@@ -369,7 +365,6 @@ No pre-Broadway engagement recorded.
 | Don Alhambra Del Bolero | Sydney Granville |
 | Fiametta | Doreen Denny |
 | Fiametta | Ann Drummond Grant |
-| Francesco | Robert Wilson |
 | Francesco | Robert Wilson |
 | Gianetta | Sylvia Cecil |
 | Gianetta | Muriel Dickson |
@@ -426,7 +421,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | D'Oyly Carte Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

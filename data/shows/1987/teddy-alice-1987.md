@@ -537,9 +537,6 @@ people:
       name: "Alan E Schubert"
       person_id: "1804"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Hinks Shimberg"
       person_id: "47078"
@@ -562,9 +559,6 @@ people:
       name: "Wilmor Four"
       person_id: "111867"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "creative consultant"
       name: "Alan Jay Lerner"
       person_id: "1849"
@@ -689,6 +683,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Teddy & Alice
@@ -849,7 +847,6 @@ No guest appearances recorded.
 | associate producer | Wilmor Four |
 | producer | Hinks Shimberg |
 | producer (in association with) | Jon Cutler |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -865,7 +862,6 @@ No guest appearances recorded.
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | Marc Schlackman |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John C McNamara |
 | casting | Myers  Teschner |
 | company manager | G Warren McClane |

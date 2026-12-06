@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Slat Stout"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cy Allen"
       performer: "Fred DeCordova"
       person_id: "36376"
@@ -357,6 +350,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Elmer the Great
@@ -417,7 +416,6 @@ No pre-Broadway engagement recorded.
 | Oscar | D J Hamilton |
 | Pinky Doyle | Ted Newton |
 | Sarah | Kate Morgan |
-| Slat Stout | Jack Williams |
 | Slat Stout | Jack Williams |
 
 Roles are alphabetical; the source does not preserve billing order.

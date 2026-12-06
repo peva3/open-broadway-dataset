@@ -224,9 +224,6 @@ people:
       name: "Bernard Brannigan"
       person_id: "9569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Brannigan-Eisler Performing Arts International"
       person_id: "pbp-branniganeislerperformingartsinternational"
@@ -350,6 +347,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Siamsa
@@ -441,7 +444,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Brannigan-Eisler Performing Arts International |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

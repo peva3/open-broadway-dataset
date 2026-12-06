@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Donovan"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,6 +203,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Vermont
@@ -241,7 +237,6 @@ No pre-Broadway engagement recorded.
 | Al Farley | Mark Sullivan |
 | Ann Carter | Phyllis Povah |
 | Charles Carter | Frank Rowan |
-| Donovan | Jack Williams |
 | Donovan | Jack Williams |
 | Hanson | Ted Newton |
 | Hanson | Theodore Newton |

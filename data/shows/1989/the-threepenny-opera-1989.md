@@ -574,7 +574,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | orchestra contractor | Michael Feldman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | translation | Michael Feingold |
 
 ## Box Office

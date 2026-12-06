@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Azuri"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sergeant DuBassac"
       performer: "Antonio Rovano"
       person_id: "6378"
@@ -585,6 +578,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Desert Song
@@ -621,7 +620,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ahmed | Keith Gingles |
 | Ali Ben Ali | George Burnson |
-| Azuri | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Azuri | Clarissa |
 | Benjamin Kidd | Jack Goode |
 | Captain Paul Fontaine | Wilton Clary |

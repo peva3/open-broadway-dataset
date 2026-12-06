@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Don Emerson"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Juliet; Martha"
       performer: "Jean Arley"
@@ -168,10 +161,6 @@ people:
       role: "Director"
       name: "Ezra Stone"
       person_id: "99419"
-    - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "costume designer"
       name: "Guy Kent"
@@ -295,6 +284,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Wake Up, Darling
@@ -324,7 +319,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Deerfield Prescott | Russell Nype |
-| Don Emerson | Barry Nelson |
 | Don Emerson | Barry Nelson |
 | First Policeman | Robert Downing |
 | Gloria | Grace Raynor |
@@ -380,7 +374,6 @@ No guest appearances recorded.
 | Scenic Design | Ballou |
 | Scenic Designer | Ballou |
 | costume designer | Guy Kent |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Madison Clevenger"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr Miller"
       performer: "Howard A Roberts"
       person_id: "47344"
@@ -296,6 +289,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Ghost of Yankee Doodle
@@ -331,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Dr Miller | Howard A Roberts |
 | Dr. Miller | Howard Roberts |
 | Ellen | Clementine Torell |
-| James Madison Clevenger | Dudley Digges |
 | James Madison Clevenger | Dudley Digges |
 | Joan Garrison | Barbara Robbins |
 | John Garrison | Frank Conroy |

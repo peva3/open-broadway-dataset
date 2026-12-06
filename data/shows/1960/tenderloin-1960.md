@@ -415,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Dorothy"
       performer: "Dorothy Frank"
       person_id: "25089"
@@ -1018,10 +1011,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1127,7 +1124,6 @@ No pre-Broadway engagement recorded.
 | Singer | Maria Graziano |
 | Singer | Michael Roberts |
 | Singer | Patsy Peterson |
-| Singer | John Ford |
 | Singer | Stokely Gray |
 | Singer; Young Man | Dargan Montgomery |
 | Tommy | Ron Husmann |

@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Crawford"
-      performer: "Alan Baxter"
-      person_id: "90485"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dr. Wren; Mr. Smith"
       performer: "Sanford Meisner"
       person_id: "98576"
@@ -427,7 +420,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Men in White
@@ -467,7 +463,6 @@ No pre-Broadway engagement recorded.
 | Barbara Dennin | Phoebe Brand |
 | Dorothy Smith | Mab Maynard |
 | Dr. Bradley | Walter Coy |
-| Dr. Crawford | Alan Baxter |
 | Dr. Crawford | Alan Baxter |
 | Dr. Cunningham | Russell Collins |
 | Dr. Ferguson | Alexander Kirkland |
@@ -565,9 +560,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

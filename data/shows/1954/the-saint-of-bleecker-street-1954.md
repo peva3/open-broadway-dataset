@@ -720,10 +720,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -914,7 +917,6 @@ No orchestra credits recorded.
 | Musical Contractor | Bernard Eichenbaum |
 | Orchestra | Equinox Symphony Orchestra |
 | orchestra contractor | Bernard Eichenbaum |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

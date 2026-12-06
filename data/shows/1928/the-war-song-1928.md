@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Priv. Chickopopolis"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Brinkerhoff"
       performer: "Herman Lehmann"
       person_id: "14165"
@@ -275,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "An M.P."
-      performer: "Charles Peters"
-      person_id: "82669"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -379,6 +365,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The War Song
@@ -408,7 +400,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An M.P. | Charles Peters |
-| An M.P. | Charles Peters |
 | Bob Elkins | Edward Leiter |
 | Brinkerhoff | Herman Lehmann |
 | Brinkerhoff | Capt. Herman Lehmann |
@@ -431,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Mrs. James Perkins | Patricia Kenny |
 | Mrs. Rosen | Clara Langsner |
 | Priv. Chickopopolis | HC Warren |
-| Priv. Chickopopolis | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Priv. Chickopopolis | T. F. Benson |
 | Priv. Harris Winters | Joseph Latham |
 | Priv. Higgenbotham | Peter K Hawley |

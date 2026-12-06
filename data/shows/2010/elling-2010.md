@@ -554,6 +554,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -716,7 +722,6 @@ No orchestra credits recorded.
 | Produced by Howard Panter for ATG | ATG Entertainment |
 | Produced in Association with | Bob Boyett |
 | Production Management | Aurora Productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

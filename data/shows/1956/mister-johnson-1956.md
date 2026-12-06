@@ -395,10 +395,6 @@ people:
       name: "Robert Lewis"
       person_id: "94419"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "assistant to the costume designer"
       name: "Betty Coe Armstrong"
       person_id: "10540"
@@ -550,7 +546,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mister Johnson
@@ -673,7 +672,6 @@ No music credits recorded.
 | Scenic Designer | William and Jean Eckart |
 | assistant to the costume designer | Betty Coe Armstrong |
 | assistant to the scenic designer | Ralph Holmes |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

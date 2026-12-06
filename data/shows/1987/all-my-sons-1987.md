@@ -209,9 +209,6 @@ people:
       name: "Ronald Wallace"
       person_id: "95820"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Charles Patsos"
       person_id: "16824"
@@ -231,9 +228,6 @@ people:
       name: "Severn Sandt"
       person_id: "99361"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Armen Kachaturian"
       person_id: "6658"
@@ -447,13 +441,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -556,7 +554,6 @@ No music credits recorded.
 | Producer | Jay H Fuchs, Steven Warnick |
 | producer | Steven Warnick |
 | producer (in association with) | Charles Patsos |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -571,7 +568,6 @@ No music credits recorded.
 | Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stacey Fleischer |
 | casting | Deborah Brown Casting |
 | company manager | Michael Gill |
@@ -592,7 +588,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Armen Kachaturian, T Charles Erickson |
 | Produced in association with | Charles Patsos |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

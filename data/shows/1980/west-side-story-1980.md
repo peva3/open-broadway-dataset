@@ -723,9 +723,6 @@ people:
       name: "Gladys Rackmil"
       person_id: "40857"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
@@ -1079,13 +1076,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1296,7 +1297,6 @@ No guest appearances recorded.
 | company manager | Michael Lonergan |
 | dance captain | Richard Caceres |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Paul Gemignani |
 | production photographer | Martha Swope |
 | production stage manager | Patrick Horrigan |

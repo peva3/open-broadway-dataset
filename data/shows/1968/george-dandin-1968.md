@@ -167,9 +167,6 @@ people:
       name: "René Allio"
       person_id: "92258"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Compagnie du Théâtre de la Cité de Villeurbanne"
       person_id: "pbp-compagniedutheatredelacitedevilleurbanne"
@@ -239,6 +236,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # George Dandin
@@ -324,7 +327,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Compagnie du Théâtre de la Cité de Villeurbanne |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

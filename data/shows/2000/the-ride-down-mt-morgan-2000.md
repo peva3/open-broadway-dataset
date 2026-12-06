@@ -298,9 +298,6 @@ people:
       name: "Catherine D Mardis"
       person_id: "15353"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Spring Sirkin"
       person_id: "100712"
@@ -646,13 +643,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -775,7 +776,6 @@ No guest appearances recorded.
 | The Public Theater Producer | George C Wolfe |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
 | producer | Spring Sirkin |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -831,7 +831,6 @@ No guest appearances recorded.
 | Pianist | Glen Pearson |
 | World premiere presented at Wyndham's Theatre, London, England in 1991 | Robert Fox Ltd |
 | pianist | Glen Pearson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

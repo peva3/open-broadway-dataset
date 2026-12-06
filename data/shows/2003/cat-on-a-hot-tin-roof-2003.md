@@ -354,9 +354,6 @@ people:
       name: "William Lewis"
       person_id: "111072"
   producers:
-    - role: "producer (by special arrangement)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Bill Kenwright"
       person_id: "11177"
@@ -710,13 +707,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -849,7 +850,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Bill Kenwright |
 | producer | Bill Kenwright |
-| producer (by special arrangement) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

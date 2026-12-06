@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Jap"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "American"
       performer: "Bertram Thorne"
       person_id: "10095"
@@ -179,9 +172,6 @@ people:
       name: "Watson Barratt"
       person_id: "109569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Arch Selwyn"
       person_id: "6442"
@@ -249,6 +239,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Foreigners
@@ -287,7 +283,6 @@ No pre-Broadway engagement recorded.
 | German | George Macready |
 | Irishman | Damian O'Flynn |
 | Italian | Aristides Carlos de Leon |
-| Jap | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Jap | Yoshiwara |
 | Russian | Ivan Triesault |
 | Spaniard | George Beban Jr. |
@@ -333,7 +328,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Arch Selwyn |
 
 ## Stage Crew

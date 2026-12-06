@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Epicure Mammon"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -273,9 +266,6 @@ people:
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Theatre Company"
       person_id: "pbp-newyorkcitytheatrecompany"
@@ -340,6 +330,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Alchemist
@@ -396,7 +392,6 @@ No pre-Broadway engagement recorded.
 | Parson | Will Kuluva |
 | Pertinax Surly | Robert Carroll |
 | Sir Epicure Mammon | Ezra Stone |
-| Sir Epicure Mammon | Ezra Stone |
 | Subtle | George Coulouris |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -445,7 +440,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

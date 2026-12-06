@@ -643,7 +643,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-05"
+  - id: "tony-1957-scenic-designer-05-bway-322928"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -724,10 +724,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -906,7 +910,6 @@ No orchestra credits recorded.
 | Based On The Novel by | Patrick Dennis |
 | Miss Russell\'s clothes | Travis Banton |
 | Production Design | Oliver Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

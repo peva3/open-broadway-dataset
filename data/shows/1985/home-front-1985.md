@@ -200,9 +200,6 @@ people:
       name: "The Hampstead Theatre"
       person_id: "pbp-thehampsteadtheatre"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dialect coach"
       name: "Barrett Heins"
       person_id: "8492"
@@ -330,6 +327,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -441,7 +444,6 @@ No music credits recorded.
 | Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Donald Walters |
 | Stage Manager | Charles Kindl |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. fallabella | Richard Schurkamp |
 | dialect coach | Barrett Heins |
 | general manager | Michael Kasdan |
@@ -460,7 +462,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

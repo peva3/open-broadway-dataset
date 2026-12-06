@@ -483,6 +483,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Norman Conquests: Round and Round the Garden
@@ -643,7 +649,6 @@ No orchestra credits recorded.
 | US General Management | Frankel Green Theatrical Management |
 | Video Design | Duncan McLean |
 | dialect consultant | Elizabeth A Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

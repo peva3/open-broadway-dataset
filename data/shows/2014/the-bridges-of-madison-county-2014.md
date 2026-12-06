@@ -1105,13 +1105,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1330,7 +1333,6 @@ No guest appearances recorded.
 | Prop Supervisor | Kathy FabianPropstar |
 | World premiere production presented in August 2013 by | The Williamstown Theatre Festival |
 | music and lyrics | Jason Robert Brown |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

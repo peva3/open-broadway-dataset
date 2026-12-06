@@ -587,9 +587,6 @@ people:
       person_id: "105797"
   producers:
     - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
       name: "David Land"
       person_id: "21952"
     - role: "producer"
@@ -629,12 +626,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to ms. dolan"
       name: "Danajean Cicerchi"
       person_id: "20826"
@@ -1396,13 +1387,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1580,7 +1575,7 @@ No guest appearances recorded.
 | Producer | Gail Berman, Melvyn J. Estrin, Sidney Shlenker, Susan R. Rose, Zev Buffman, Zev Bufman |
 | associate producer | "i" The Rose |
 | producer | Sidney Shlenker |
-| producer (by arrangement with) | David Land, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (by arrangement with) | David Land |
 
 ## Stage Crew
 
@@ -1606,9 +1601,7 @@ No guest appearances recorded.
 | casting | Meg Simon |
 | company manager | Helen V Meier |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestra personnel manager | Earl Shendell |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
 
@@ -1627,8 +1620,6 @@ No orchestra credits recorded.
 | Originally Directed at Ford's Theatre in the U.S. | James D. Waring |
 | Photographer | Martha Swope and Associates |
 | Produced by Arrangement with | David Land, The Robert Stigwood Organization Ltd. |
-| copyist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

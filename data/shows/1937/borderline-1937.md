@@ -122,6 +122,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "variety"
+    fields:
+      - "cast"
 ---
 
 # Borderline

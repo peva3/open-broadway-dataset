@@ -2299,10 +2299,6 @@ people:
       name: "Mark Musters"
       person_id: "ibdbp-markmusters"
   orchestra:
-    - instrument: "clarinet/flute"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "flute/clarinet"
       performer: "Alva Hunt"
       person_id: "4071"
@@ -6741,13 +6737,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -7327,7 +7327,6 @@ No guest appearances recorded.
 | bass trombone/tuba | Paul Faulise |
 | bassoon | Marc Goldberg |
 | cello | Caryl Paisner |
-| clarinet/flute | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | concert master | Belinda Whitney |
 | drums | John Redsecker |
 | flute | Katherine Fink |

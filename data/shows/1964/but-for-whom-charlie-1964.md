@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Seymour Rosenthal"
-      performer: "Jason Robards Jr."
-      person_id: "53181"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,9 +175,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -278,6 +268,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # But For Whom Charlie
@@ -313,7 +309,6 @@ No pre-Broadway engagement recorded.
 | Gillian Prosper | Salome Jens |
 | Harry Lorch | Michael Stroud |
 | Naomi Sanders | Patricia Roe |
-| Seymour Rosenthal | Jason Robards Jr. |
 | Seymour Rosenthal | Jason Robards Jr. |
 | Sheila Maloney | Mariclare Costello |
 | Sheila Maloney | Barbara Loden |
@@ -366,7 +361,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -457,12 +457,6 @@ people:
       name: "Aaron Sporer"
       person_id: "505"
   producers:
-    - role: "producer (world premiere)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (subsequent presenter)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
@@ -1457,13 +1451,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1630,8 +1628,6 @@ No guest appearances recorded.
 | Producer | Barbara Whitman, Carole Rothman, David Stone, Ellen Richard, James L Nederlander, Patrick Catullo, Second Stage Theater, Second Stage Theatre (Carole Rothman, Ellen Richard) |
 | World Premiere Producer | Second Stage Theater |
 | producer | Barbara Whitman |
-| producer (subsequent presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1702,7 +1698,6 @@ No guest appearances recorded.
 | Set Design | Mark Wendland |
 | Subsequently Produced | Arena Stage |
 | interactive | Situation Marketing |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

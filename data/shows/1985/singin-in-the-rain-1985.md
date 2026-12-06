@@ -585,10 +585,6 @@ people:
       name: "Stanley Donen"
       person_id: "100861"
     - department: "design"
-      role: "projection consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "make-up designer"
       name: "Ann Belsky"
       person_id: "5196"
@@ -708,9 +704,6 @@ people:
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Amy Pell"
       person_id: "4416"
@@ -1253,13 +1246,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1438,7 +1434,6 @@ No guest appearances recorded.
 | hair designer | Paul Huntley |
 | lighting designer | Jennifer Tipton |
 | make-up designer | Ann Belsky |
-| projection consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Santo Loquasto |
 | sound designer | Inc. Sound Associates |
 
@@ -1470,7 +1465,6 @@ No guest appearances recorded.
 | advertising | Jon Wilner |
 | assistant company manager | Jill Hurwitz |
 | assistant stage manager | Amy Pell |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven Suskin |
 | general press representative | Shirley+Herz+Associates |
 | music contractor | Mel Rodnon |

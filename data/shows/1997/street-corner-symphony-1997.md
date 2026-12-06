@@ -325,15 +325,6 @@ people:
       name: "Sharleen Cooper Cohen"
       person_id: "99511"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -568,6 +559,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -716,13 +713,10 @@ No guest appearances recorded.
 | Technical Supervisor | Arthur Siccardi, Neil Mazzella |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | CJay Hardy |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Dave Harris |
 | dance captain | Debra Walton |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Nancy Richards |
 | musical coordinator | "Red" Seymour Press |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Jimmie Lee Smith |
 | technical supervisor | Arthur Siccardi |
@@ -749,7 +743,6 @@ No guest appearances recorded.
 | Special Photography | Patrick Demarchelier |
 | Synthesizer | Lon Hoyt, Ronald Metcalfe |
 | Technical Supervision | Arthur P Siccardi, Neil A Mazzella |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

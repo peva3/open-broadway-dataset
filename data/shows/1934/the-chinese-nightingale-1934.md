@@ -255,9 +255,6 @@ people:
       name: "Sergei Soudeikine"
       person_id: "99304"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American Children's Theatre"
       person_id: "pbp-theamericanchildrenstheatre"
@@ -319,6 +316,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Chinese Nightingale
@@ -414,7 +417,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The American Children's Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

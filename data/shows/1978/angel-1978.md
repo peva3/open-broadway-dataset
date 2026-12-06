@@ -59,13 +59,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Maguire"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eugene Gant"
       performer: "Dennis Cooley"
       person_id: "23017"
@@ -385,9 +378,6 @@ people:
       name: "Northstage"
       person_id: "pbp-northstage"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -543,10 +533,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -586,7 +579,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ben Gant | Joel Higgins |
 | Ben Gant | Paul Myrvold |
-| Dr. Maguire | Daniel Keyes |
 | Dr. Maguire | Daniel Keyes |
 | Eliza Gant | Frances Sternhagen |
 | Eliza Gant | Ann Gardner |
@@ -695,7 +687,6 @@ No guest appearances recorded.
 | Press Representative | Leo Stern |
 | Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Myrvold |
 | casting | Lynda Watson |
 | company manager | Charles Willard |

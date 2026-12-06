@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Corps de Ballet"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Corps de Ballet"
       performer: "Adrienne Kann"
       person_id: "1227"
       billing: null
@@ -1192,20 +1185,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Boy in the Ensemble"
-      performer: "David King"
-      person_id: "21920"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy in the Ensemble"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl in the Ensemble"
       performer: "Emily Marsh"
       person_id: "30741"
@@ -1640,6 +1619,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Great Waltz
@@ -1688,7 +1673,6 @@ No pre-Broadway engagement recorded.
 | Boy in the Ensemble | Albert Amato |
 | Boy in the Ensemble | Dave Sachs |
 | Boy in the Ensemble | David King |
-| Boy in the Ensemble | David King |
 | Boy in the Ensemble | Donald Lee |
 | Boy in the Ensemble | Eugene DePrussing |
 | Boy in the Ensemble | Frank Floyd |
@@ -1716,7 +1700,6 @@ No pre-Broadway engagement recorded.
 | Boy in the Ensemble | Neil Collins |
 | Boy in the Ensemble | Pat O'Brien |
 | Boy in the Ensemble | Philip Man |
-| Boy in the Ensemble | Robert Lewis |
 | Boy in the Ensemble | Robert Lewis |
 | Boy in the Ensemble | Roderick Deane |
 | Boy in the Ensemble | Roger Carr |
@@ -1751,7 +1734,6 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Martha Coy |
 | Corps de Ballet | Mary Manners |
 | Corps de Ballet | Mary Wilkinson |
-| Corps de Ballet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Corps de Ballet | Nona Otero |
 | Corps de Ballet | Nora Puntin |
 | Corps de Ballet | Patti Heaton |

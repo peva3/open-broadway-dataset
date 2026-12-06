@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry, Prince of Wales"
-      performer: "Edmond O'Brien"
-      person_id: "89518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bullcalf; Ensemble; Second Carrier"
       performer: "Alfred Paschall"
       person_id: "3027"
@@ -458,6 +451,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # King Henry IV, Part I
@@ -509,7 +505,6 @@ No pre-Broadway engagement recorded.
 | Francis; Justice Silence | Henry Jones |
 | Gadshill | Donald Arbury |
 | Henry Percy | Wesley Addy |
-| Henry, Prince of Wales | Edmond O'Brien |
 | Henry, Prince of Wales | Edmond O'Brien |
 | John of Lancaster | William Prince |
 | Justice Shallow | George Graham |

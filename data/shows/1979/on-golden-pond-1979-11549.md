@@ -123,9 +123,6 @@ people:
       name: "Craig Miller"
       person_id: "19981"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Budd Block"
       person_id: "13395"
@@ -237,6 +234,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On Golden Pond
@@ -322,7 +326,6 @@ No music credits recorded.
 | Producer | Frank Gero, Frederick M Zollo, Frederick Zollo, Mark Gero, Nicholas Paleologos |
 | producer | Frederick M Zollo |
 | producer (in association with) | Budd Block |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

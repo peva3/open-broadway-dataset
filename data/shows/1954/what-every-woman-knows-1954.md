@@ -387,13 +387,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "David Wylie"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maggie Wylie"
       performer: "Helen Hayes"
       person_id: "pbp-helenhayes"
@@ -450,9 +443,6 @@ people:
       name: "Feder"
       person_id: "pbp-feder"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Theatre Company"
       person_id: "pbp-newyorkcitytheatrecompany"
@@ -528,6 +518,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # What Every Woman Knows
@@ -567,7 +563,6 @@ No pre-Broadway engagement recorded.
 | Bagpiper | James Roche |
 | Charles Venables | John Cromwell |
 | Comtesse de la Briere | Viola Roache |
-| David Wylie | Philip Bourneuf |
 | David Wylie | Philip Bourneuf |
 | Ensemble | Ted Theoharous |
 | Ensemble | Tom Brannum |
@@ -657,7 +652,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -346,9 +346,6 @@ people:
       name: "Robert Fama"
       person_id: "94086"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -359,9 +356,6 @@ people:
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bob Borod"
       person_id: "11940"
@@ -520,6 +514,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -648,7 +648,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -665,7 +664,6 @@ No guest appearances recorded.
 | assistant stage manager | David John O'Brien |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production supervisor | Bonnie Panson |
 | stage manager | Bob Borod |
@@ -680,7 +678,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Technical | Christopher C Smith |
 | technical advisor | Christopher C Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

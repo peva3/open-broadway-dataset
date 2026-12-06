@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julian Berniers"
-      performer: "Jason Robards Jr."
-      person_id: "53181"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Albertine Prine; Anna Berniers; Carrie Berniers"
       performer: "Sarah Cunningham"
@@ -454,6 +447,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -509,7 +505,6 @@ No pre-Broadway engagement recorded.
 | Carrie Berniers | Sarah Cunningham |
 | Gus | Charles McRae |
 | Henry Simpson | Percy Rodrigues |
-| Julian Berniers | Jason Robards Jr. |
 | Julian Berniers | Jason Robards Jr. |
 | Julian Berniers | Ryan McDonald |
 | Lily Berniers | Ellen Weston |

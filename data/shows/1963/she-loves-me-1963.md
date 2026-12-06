@@ -365,10 +365,6 @@ people:
       name: "Carol Haney"
       person_id: "14733"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "settings/lighting"
       name: "Jean Eckart"
       person_id: "53529"
@@ -591,6 +587,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -718,7 +721,6 @@ No guest appearances recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Patricia Zipprodt |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jean Eckart |
 
 ## Producing and Management

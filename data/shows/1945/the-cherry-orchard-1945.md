@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Her dog"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Epikhodov, Semen Panteleevich"
       performer: "A P Kaye"
       person_id: "302"
@@ -201,10 +194,6 @@ people:
       name: "Eva LeGallienne"
       person_id: "32624"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
@@ -279,6 +268,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Cherry Orchard
@@ -323,7 +316,6 @@ No pre-Broadway engagement recorded.
 | Epikhodov, Semen Panteleevich | A P Kaye |
 | Firs | Horace Sinclair |
 | Gayev, Leonid Andreyevich | Joseph Schildkraut |
-| Her dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lopakhin, Ermolai Alekseevich | John Melvin Bleifer |
 | Postal Official | Jack Lynds |
 | Postal Official | John Lynds |
@@ -365,7 +357,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Motley |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

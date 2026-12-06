@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Corps du Ballet member"
       performer: "Adrienne Toner"
       person_id: "1240"
@@ -1004,13 +997,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Joseph Meyer"
-      person_id: "99436"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "May Muth"
       person_id: "77741"
       billing: null
@@ -1174,9 +1160,6 @@ people:
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Center Theatre"
       person_id: "pbp-thecentertheatre"
@@ -1288,6 +1271,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Virginia
@@ -1401,14 +1390,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Martha Adamson |
 | Ensemble | Max Benson |
 | Ensemble | May Muth |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Morrie Siegel |
 | Ensemble | Nelson Ames |
 | Ensemble | Norman Jackson |
 | Ensemble | Ranolds Dupler |
 | Ensemble | Robert Landine |
 | Ensemble | Rosa Rubenstein |
-| Ensemble | Joseph Meyer |
 | Ensemble | Edward Gallaway |
 | Ensemble | John Barry |
 | Ensemble | Tatyanna |
@@ -1519,7 +1506,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Center Theatre, The Center Theatre (John Kenneth Hyatt, Managing Director) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

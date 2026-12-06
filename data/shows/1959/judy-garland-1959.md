@@ -366,9 +366,6 @@ people:
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate to the producer"
       name: "Jack McClendon"
       person_id: "50479"
@@ -472,6 +469,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Judy Garland
@@ -598,7 +601,6 @@ No guest appearances recorded.
 | Associate to the Producer | Jack McClendon |
 | Producer | Sid Luft, Sidney Luft, The Children's Asthma Research Institute and Hospital |
 | associate to the producer | Jack McClendon |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Sidney Luft |
 
 ## Stage Crew

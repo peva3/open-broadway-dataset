@@ -178,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Irwin Corey"
-      person_id: "90450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Finale\" Performer; \"Shoes\" Performer; \"We'll Swing It Through!\" Performer; \"Well, Well!\" Performer; At Life With Father; At the Automat; Diane; Nurse; Switchboard Operator; The Dancer in \"Opening\"; The Deer; The Girl in \"Yes, Sir, I've Made A Date\""
       performer: "Diane Davis"
       person_id: "23361"
@@ -488,6 +481,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # New Faces of 1943
@@ -545,7 +544,6 @@ No pre-Broadway engagement recorded.
 | Performer | Irwin Corey |
 | Performer | Ann Robinson |
 | Performer | Laura Deane Dutton |
-| Performer | Irwin Corey |
 | Performer | Robert Weil |
 | The Dancer in "Opening" | Ilsa Kevin |
 | The Donkey | Kent Edwards |

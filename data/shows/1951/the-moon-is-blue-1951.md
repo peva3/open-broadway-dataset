@@ -58,13 +58,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Donald Gresham"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -604,6 +597,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -640,7 +636,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | David Slater | Donald Cook |
-| Donald Gresham | Barry Nelson |
 | Donald Gresham | Barry Nelson |
 | Michael O'Neill | Ralph Dunn |
 | Patty O'Neill | Barbara Bel Geddes |

@@ -87,13 +87,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Bobstay"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,6 +179,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # H.M.S. Pinafore
@@ -220,7 +217,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Bill Bobstay | Herbert Waterous |
 | Bill Bobstay | Herbert Waterous |
 | Captain Corcoran | John Eaton |
 | Cousin Hebe | Dean Dickens |

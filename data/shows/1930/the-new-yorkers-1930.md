@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Warings Pennsylvanians"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Adele Kay"
       person_id: "1009"
@@ -989,6 +982,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The New Yorkers
@@ -1122,7 +1121,6 @@ No pre-Broadway engagement recorded.
 | Warings Pennsylvanians | James J Gilliland |
 | Warings Pennsylvanians | James R McClintock |
 | Warings Pennsylvanians | Arthur Horn |
-| Warings Pennsylvanians | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Warings Pennsylvanians | Nelson A Keller |
 | Warings Pennsylvanians | Paul Sterrett |
 | Warings Pennsylvanians | Scott F Bates |

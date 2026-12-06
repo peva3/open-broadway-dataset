@@ -367,9 +367,6 @@ people:
       name: "Aura Sound Design, Ltd."
       person_id: "ibdbp-aurasounddesignltd"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "ICT Productions"
       person_id: "47887"
@@ -410,12 +407,6 @@ people:
       name: "Ambassador Theatre Group"
       person_id: "ibdbp-ambassadortheatregroup"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
@@ -944,13 +935,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1095,7 +1090,6 @@ No music credits recorded.
 | Producer | ACT Productions, ATG Entertainment, Ambassador Theatre Group, Dede Harris, Morton Swinsky, Nederlander Presentations Inc, USA OSTAR Theatricals, Waxman Williams Entertainment |
 | associate producer | ICT Productions |
 | producer | USA OSTAR Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1119,8 +1113,6 @@ No music credits recorded.
 | associate general manager | David Auster |
 | casting | Jim Carnahan |
 | company manager | Barbara Crompton |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production assistant | Kelly McGrath |
 | production photographer | Joan Marcus |
@@ -1139,7 +1131,6 @@ No orchestra credits recorded.
 | Dialectician | Elizabeth Smith |
 | Photographer | Joan Marcus |
 | dialectician | Elizabeth Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

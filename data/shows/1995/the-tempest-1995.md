@@ -449,9 +449,6 @@ people:
       name: "Edward Pierce"
       person_id: "28208"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "nysf executive producer"
       name: "Joey Parnes"
       person_id: "56665"
@@ -773,12 +770,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Tempest
@@ -925,7 +926,6 @@ No guest appearances recorded.
 | nysf artistic producer | Rosemarie Tichler |
 | nysf associate producer | Kevin Kline |
 | nysf executive producer | Joey Parnes |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -979,7 +979,6 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg, Michal Daniel |
 | Puppet Design | Barbara Pollitt |
 | Sword Consultant | J Steven White |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

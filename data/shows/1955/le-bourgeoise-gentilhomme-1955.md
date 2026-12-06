@@ -247,9 +247,6 @@ people:
       name: "Jean Meyer"
       person_id: "53671"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -412,7 +409,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

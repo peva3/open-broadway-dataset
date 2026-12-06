@@ -227,15 +227,6 @@ people:
       name: "Leslie Butler"
       person_id: "66662"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -353,6 +344,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -467,12 +464,9 @@ No music credits recorded.
 | Production Stage Manager | William Buxton, William D. Buxton, Jr. |
 | Stage Manager | Steven Shaw |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Brian Dunbar |
 | general manager | Leonard Soloway |
 | general press representative | Bill Evans +Associates |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | William Buxton |
 | stage manager | Steven Shaw |
 | technical supervisor | Inc. Theatrical Services |
@@ -487,7 +481,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Literary Manager | Ginger Montel |
 | Photographer | Martha Swope and Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

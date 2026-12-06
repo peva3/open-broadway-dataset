@@ -1297,9 +1297,6 @@ people:
       name: "Jason Lyons"
       person_id: "53155"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Joop Van+Den+Ende"
       person_id: "59240"
@@ -3299,13 +3296,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3644,7 +3645,6 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Matt Olin |
 | Producer | Dodger Theatricals, Joop Van+Den+Ende, Stage Holding, The+Dodgers |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Joop Van+Den+Ende |
 
 ## Stage Crew

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Farm-Hand"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Doctor"
       performer: "Charles E Maxwell"
       person_id: "16230"
@@ -305,6 +298,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # They Knew What They Wanted
@@ -346,7 +342,6 @@ No pre-Broadway engagement recorded.
 | Farm-Hand | David Beale |
 | Farm-Hand | Elena Salvatore |
 | Farm-Hand | Marvis Butler |
-| Farm-Hand | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Farm-Hand | Nanon Kiam |
 | Farm-Hand | Norma Green |
 | Farm-Hand | Shirley Osborne |

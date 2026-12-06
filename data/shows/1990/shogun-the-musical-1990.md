@@ -633,9 +633,6 @@ people:
       name: "Lloyd Phillips"
       person_id: "pbp-lloydphillips"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "synthesizer programmer"
       name: "Andrew Barrett"
       person_id: "4643"
@@ -935,13 +932,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1144,7 +1144,6 @@ No guest appearances recorded.
 | Technical Supervisor | Harris Production Services |
 | advertising | LeDonne  Wilner |
 | assistant general manager | Kathleen Griffin |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robb Lady |
 | dance captain (co-dance captain) | "i" Jason Ma |
 | fight captain | Eric Chan |
@@ -1204,7 +1203,6 @@ No guest appearances recorded.
 | Taiko Drummer | Jason Ma, Lee Lobenhofer, Leslie Ishii, Marc Oka |
 | The Courtier of Osaka | Darren Lee |
 | Third Samurai Guard | Owen Johnston |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

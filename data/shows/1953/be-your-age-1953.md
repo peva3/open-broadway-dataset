@@ -178,10 +178,6 @@ people:
       name: "Samuel J Friedman"
       person_id: "98353"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -308,6 +304,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -393,7 +395,6 @@ No music credits recorded.
 | Costume Designer | Jocelyn |
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management

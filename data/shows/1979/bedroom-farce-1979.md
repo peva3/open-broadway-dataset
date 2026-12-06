@@ -241,9 +241,6 @@ people:
       name: "Peter Radmore"
       person_id: "89391"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Frank Milton"
       person_id: "35778"
@@ -520,10 +517,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -628,7 +629,6 @@ No music credits recorded.
 | Original Producer | National Theatre |
 | Producer | Frank Milton, George W George, Whitehead-Stevens |
 | producer | Frank Milton |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

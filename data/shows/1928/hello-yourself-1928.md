@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Tub\" Washburn"
       performer: "Al Nord"
       person_id: "1649"
@@ -733,6 +726,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hello Yourself!!!!
@@ -817,7 +816,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Arthur Horn |
 | Ensemble | Margaret Knight |
 | Ensemble | Marion Obert |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Nelson A Keller |
 | Ensemble | Nita Rosso |
 | Ensemble | Norma Daly |

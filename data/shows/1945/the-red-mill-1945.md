@@ -781,6 +781,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Red Mill
@@ -980,7 +986,6 @@ No orchestra credits recorded.
 | Music | Victor Herbert |
 | Orchestra Under the Direction Of | Edward Ward |
 | lyrics (additional) | Forman Brown |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

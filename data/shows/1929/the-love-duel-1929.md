@@ -119,10 +119,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "composer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "Composer"
       name: "Maurice Nitke Quartette"
       person_id: "pbp-mauricenitkequartette"
@@ -244,6 +240,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Love Duel
@@ -304,7 +306,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Maurice Nitke Quartette |
-| composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 

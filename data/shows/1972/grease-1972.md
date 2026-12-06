@@ -720,12 +720,6 @@ people:
       name: "Barbara Jean Block"
       person_id: "pbp-barbarajeanblock"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Betty Lee Hunt"
       person_id: "10692"
@@ -1288,10 +1282,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1551,7 +1549,6 @@ No guest appearances recorded.
 | Production Assistant | Carolyn Ciplet |
 | Production Stage Manager | Gigi Cascio, Joe Calvan, Lynne Guerra, T Schuyler Smith |
 | Stage Manager | A. Robert Altshuler, Michael Martorella, Paul Bengston, Steven Beckler, T Schuyler Smith |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Harriett Trachtenberg |
 | assistant stage manager | Greg Zadikov |
 | assistant to miss robbins | David James |
@@ -1563,7 +1560,6 @@ No guest appearances recorded.
 | press associate | Henry Luhrman |
 | press representative | Maria Pucci |
 | production assistant | Carolyn Ciplet |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | T Schuyler Smith |
 
 ## Orchestra

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Aunt Judy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Mayor of Kiowa"
       performer: "Alfred Dalrymple"
       person_id: "2904"
@@ -432,6 +425,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Carry Nation
@@ -467,7 +466,6 @@ No pre-Broadway engagement recorded.
 | A Brute | Clarence E Smith |
 | A Salesperson | Kenneth Berry |
 | A Whiskey Drinker | Leslie Hunt |
-| Aunt Judy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Aunt Judy | Fannie Belle De Knight |
 | Carry Nation | Esther Dale |
 | Chairman | Robert Allen |

@@ -639,6 +639,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Very Warm for May
@@ -815,7 +821,6 @@ No orchestra credits recorded.
 | Direction of Book | Oscar Hammerstein II |
 | Lyrics | Oscar Hammerstein II |
 | Music | Jerome Kern |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

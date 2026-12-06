@@ -320,7 +320,8 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
 ---
 
 # Alan Cumming's Macbeth

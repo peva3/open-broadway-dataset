@@ -291,9 +291,6 @@ people:
       name: "Cynthia Demand"
       person_id: "20196"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
@@ -325,12 +322,6 @@ people:
       name: "Raymond L. Gaspard"
       person_id: "ibdbp-raymondlgaspard"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barbara Reo"
       person_id: "8362"
@@ -580,13 +571,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -703,7 +697,6 @@ No music credits recorded.
 | Original Producer | Hartford Stage, The Royal Court Theatre |
 | Producer | Diana Bliss, Frank Gero, Frederick Zollo, Karl Sydow, Ray Gaspard, Raymond L. Gaspard, Woji Gero |
 | producer | Frederick Zollo |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -716,10 +709,8 @@ No music credits recorded.
 | Press Representative | Chris Boneau and Associates |
 | Production Stage Manager | Fredric H Orner |
 | Stage Manager | Barbara Reo |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Julie Mossberg |
 | general manager | Gindi Theatrical Management |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Fredric H Orner |
 | stage manager | Barbara Reo |
 
@@ -736,7 +727,6 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | Produced under the auspices of | The Broadway Alliance |
 | dialect consultant | Elizabeth Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

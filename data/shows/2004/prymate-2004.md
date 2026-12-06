@@ -240,9 +240,6 @@ people:
       name: "Stephen Boulmetis"
       person_id: "101207"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Debra Black"
       person_id: "22723"
@@ -268,12 +265,6 @@ people:
       name: "Florida State University School of Theatre"
       person_id: "pbp-floridastateuniversityschooloftheatre"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Andrea O Saraffian"
       person_id: "4598"
@@ -413,12 +404,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Prymate
@@ -528,7 +522,6 @@ No guest appearances recorded.
 | associate producer | Steven W Wallace |
 | producer | Leonard Soloway |
 | producer (in association with) | Debra Black |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -542,9 +535,7 @@ No guest appearances recorded.
 | Press Representative | Dennis Crowley, Glenna Freedman, Jim Mannino, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Andrea O Saraffian, Andrea Saraffian |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rob Wallner |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Paul Kolnik |
 | stage manager | Andrea O Saraffian |
 
@@ -567,7 +558,6 @@ No orchestra credits recorded.
 | logo art | Frank Verlizzo |
 | primate behavioral specialist | Garon Michael |
 | tattoo artist | Randy Mercer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

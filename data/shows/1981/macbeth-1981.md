@@ -416,12 +416,6 @@ people:
       name: "Richard Fitzgerald"
       person_id: "92720"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Richmond Crinkley"
       person_id: "pbp-richmondcrinkley"
@@ -435,12 +429,6 @@ people:
       name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
       person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Esquire Jauchem"
       person_id: "31710"
@@ -633,6 +621,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -762,8 +757,6 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | McCann &amp; Nugent Productions, Inc. |
 | Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -778,13 +771,11 @@ No guest appearances recorded.
 | Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Nancy Finn, Nancy T Finn |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jean Passanante |
 | assistant stage manager | Esquire Jauchem |
 | casting | Johnson Liff Associates |
 | company manager | Mario De Maria |
 | fight captain | Randy Kovitz |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Roger Greenawalt |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Nancy Finn |
@@ -814,7 +805,6 @@ No guest appearances recorded.
 | Special Effects | Chic Silber |
 | Technical Coordinator | Jack Lines |
 | technical coordinator | Jack Lines |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

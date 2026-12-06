@@ -219,23 +219,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred Finch"
-      performer: "George Petrie"
-      person_id: "90503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Flora"
       performer: "Shelley Winters"
       person_id: "99724"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Bellhop"
-      performer: "Kenneth Forbes"
-      person_id: "89527"
       billing: null
       start: null
       end: null
@@ -341,6 +327,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Night Before Christmas
@@ -371,7 +360,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aspinwall | William David |
 | Bellhop | Kenneth Forbes |
-| Bellhop | Kenneth Forbes |
 | Bigelow | John Ravold |
 | Byron Schofield | Herbert Nelson |
 | Casualty | Frank Greigenhofer Jr. |
@@ -379,7 +367,6 @@ No pre-Broadway engagement recorded.
 | Endicott | St Clair Bayfield |
 | Flora | Shelley Winter |
 | Flora | Shelley Winters |
-| Fred Finch | George Petrie |
 | Fred Finch | George Petrie |
 | Fuss-Budget | John Junior |
 | Gentleman in Black | Charles Furcolowe |

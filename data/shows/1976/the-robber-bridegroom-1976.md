@@ -318,12 +318,6 @@ people:
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
@@ -656,10 +650,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -792,8 +790,6 @@ No guest appearances recorded.
 | Stage Manager | Bethe Ward |
 | advertising | Mike Mones |
 | casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sandra Manley |
 | production stage manager | Mary Porter Hall |
 | stage manager | Bethe Ward |

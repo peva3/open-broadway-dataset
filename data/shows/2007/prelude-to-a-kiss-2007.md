@@ -411,9 +411,6 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -616,12 +613,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Prelude to a Kiss
@@ -779,7 +779,6 @@ No music credits recorded.
 | Roundabout General Manager | Sydney Beers |
 | Roundabout Technical Supervisor | Steve Beers |
 | Stage Manager | Jonathan Donahue |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mele Nagler |
 | company manager | Nichole Jennino |
 | general press representative | Boneau  Bryan Brown |
@@ -800,7 +799,6 @@ No orchestra credits recorded.
 | Fight Consultant | J Steven White |
 | Original Music | John Gromada |
 | Set Design | Santo Loquasto |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -289,18 +289,6 @@ people:
       name: "Margaret Webster"
       person_id: "72713"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
-      role: "make-up designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "wig designer"
       name: "Alfred Barris"
       person_id: "2867"
@@ -475,6 +463,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Tempest
@@ -588,10 +583,7 @@ No music credits recorded.
 | Scenic Designer | Motley |
 | Wig Design | Alfred Barris |
 | Wig Designer | Alfred Barris |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Moe Hack |
-| make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | wig designer | Alfred Barris |
 
 ## Producing and Management
@@ -627,7 +619,6 @@ No orchestra credits recorded.
 | Based on a Production Idea by | Eva LeGallienne |
 | Interpretation | Margaret Webster |
 | Original Music | David Diamond |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

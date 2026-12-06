@@ -590,12 +590,6 @@ people:
       name: "Robert Cherin"
       person_id: "93875"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Kenneth Porter"
       person_id: "63421"
@@ -710,6 +704,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hello, Dolly!
@@ -879,11 +880,9 @@ No guest appearances recorded.
 | Production Stage Manager | Kenneth Porter |
 | Production Supervisor | Mitch Miller |
 | Stage Manager | Robert Vandergriff |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Maxon |
 | dance captain | Ron Crofoot |
 | general manager | Norman E Rothstein |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kenneth Porter |
 | production supervisor | Mitch Miller |
 | stage manager | Robert Vandergriff |

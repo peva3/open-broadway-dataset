@@ -228,9 +228,6 @@ people:
       name: "Ronald Demann"
       person_id: "95743"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Actors Studio"
       person_id: "103662"
@@ -362,6 +359,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -468,7 +471,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Actors Studio |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -501,8 +503,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced by Arrangement with | Circle in the Square |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

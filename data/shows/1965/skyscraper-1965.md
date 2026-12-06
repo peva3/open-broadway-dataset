@@ -725,7 +725,7 @@ awards:
     note: "Book by Peter Stone, music by James Van Heusen, lyrics by Sammy Cahn. Produced by Cy Feuer and Ernest M. Martin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
-  - id: "tony-1966-scenic-designer-03"
+  - id: "tony-1966-scenic-designer-03-bway-7201"
     award: "tony"
     year: 1966
     category: "Scenic Designer"
@@ -768,6 +768,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

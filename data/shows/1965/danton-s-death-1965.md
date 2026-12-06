@@ -295,9 +295,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
       person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
@@ -370,6 +367,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Danton's Death
@@ -475,7 +475,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

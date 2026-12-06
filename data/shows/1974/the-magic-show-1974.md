@@ -508,12 +508,6 @@ people:
       name: "Jo Marie Wakefield"
       person_id: "55767"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. chapman"
       name: "Frank J Boros"
       person_id: "35593"
@@ -798,6 +792,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -984,7 +984,6 @@ No guest appearances recorded.
 | Production Assistant | Darrell Jonas, Sam Christensen, Walter Wood |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | John Actman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jay Fox |
 | assistant to mr. chapman | Frank J Boros |
 | assistant to mr. henning | Glen Priest |
@@ -992,7 +991,6 @@ No guest appearances recorded.
 | assistant to mr. ramone | Hank Cattaneo |
 | casting | Otto  Windsor |
 | company manager | Gary Gunas |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Gifford / Wallace |
 | production assistant | Walter Wood |
 | production photographer | Kenn Duncan |

@@ -409,13 +409,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sam Cooper"
-      performer: "Ray Middleton"
-      person_id: "99438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Mother"
       performer: "Wana Allison"
       person_id: "109385"
@@ -433,13 +426,6 @@ people:
     - character: "Singer"
       performer: "Dorthea Berthelsen"
       person_id: "pbp-dortheaberthelsen"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "One of the Speedy Pair"
-      performer: "Bill Bradley"
-      person_id: "11051"
       billing: null
       start: null
       end: null
@@ -622,13 +608,6 @@ people:
     - character: "A Go-Getter; Singer; Slade"
       performer: "Larry Robbins"
       person_id: "64783"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Stanley Simmons"
-      person_id: "100957"
       billing: null
       start: null
       end: null
@@ -1038,6 +1017,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1099,7 +1085,6 @@ No pre-Broadway engagement recorded.
 | Correspondent | Jean Kinsella |
 | Correspondent; Dancer; Hep Cat; One of the Flighty Pair | Jean Kinsella |
 | Dancer | Stanley Simmons |
-| Dancer | Stanley Simmons |
 | Dancer | Wana Allison |
 | Dancer | Janet Gaylord |
 | Dancer | Arthur Partington |
@@ -1150,8 +1135,6 @@ No pre-Broadway engagement recorded.
 | One of the Quartette | John Diggs |
 | One of the Quartette | Joseph James |
 | One of the Speedy Pair | Bill Bradley |
-| One of the Speedy Pair | Bill Bradley |
-| Sam Cooper | Ray Middleton |
 | Sam Cooper | Ray Middleton |
 | Singer | David Collyer |
 | Singer | Dorothea Berthelson |
@@ -1263,7 +1246,6 @@ No orchestra credits recorded.
 | Music | Kurt Weill |
 | Orchestra Manager | Morris Stonzek |
 | orchestra manager | Morris Stonzek |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

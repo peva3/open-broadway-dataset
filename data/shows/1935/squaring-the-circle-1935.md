@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sashka"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emilian Tonkonogov"
       performer: "Albert Van Dekker"
       person_id: "2267"
@@ -173,9 +166,6 @@ people:
       name: "Edward Mendelsohn"
       person_id: "28137"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Tri-Art"
       person_id: "pbp-triart"
@@ -237,6 +227,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Squaring the Circle
@@ -274,7 +270,6 @@ No pre-Broadway engagement recorded.
 | Martova | Mildred Todd |
 | Nikonorov | Joe Bates Smith |
 | Rabinovitch | George Heller |
-| Sashka | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sashka | Sashka |
 | Stchepkina | Cyrilla Dorne |
 | Tonya Kuznetzova | Fraye Gilbert |
@@ -315,7 +310,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Tri-Art |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

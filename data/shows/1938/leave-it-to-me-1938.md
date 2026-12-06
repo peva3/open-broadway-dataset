@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Colette"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble/Other Roles"
       performer: "Adele Jergens"
       person_id: "1004"
@@ -954,6 +947,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Leave It to Me!
@@ -992,7 +992,6 @@ No pre-Broadway engagement recorded.
 | British Ambassador | J Colville Dunn |
 | Buckley Joyce Thomas | William Gaxton |
 | Chauffeur | James W Carr |
-| Colette | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Colette; Colette | Tamara |
 | Decorator; Italian Ambassador; One of The Buccaneers | Thomas Jafollo |
 | Decorator; One of The Buccaneers | Michael J Forbes |

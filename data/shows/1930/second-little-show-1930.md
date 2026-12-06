@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Al Trahan"
       person_id: "1694"
       billing: null
@@ -274,6 +267,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Second Little Show
@@ -316,7 +315,6 @@ No pre-Broadway engagement recorded.
 | Performer | Kay Hamill |
 | Performer | Kay Lazell |
 | Performer | Kay Lazelle |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Ned Wever |
 | Performer | Ruth Tester |
 | Performer | Tashamira |

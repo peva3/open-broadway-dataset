@@ -338,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur"
-      performer: "Richard Harris"
-      person_id: "92797"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Nimue"
       performer: "Jeanne Caryl"
       person_id: "53944"
@@ -840,13 +833,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -884,7 +881,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arthur | Richard Harris |
 | Arthur | Richard Harris |
 | Dap; Ensemble | Robert Molnar |
 | Ensemble | Steve Osborn |

@@ -205,9 +205,6 @@ people:
       name: "John D Quaglia"
       person_id: "57215"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Tommy Valando"
       person_id: "105773"
@@ -233,9 +230,6 @@ people:
       name: "Hartford Stage"
       person_id: "pbp-hartfordstage"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -356,6 +350,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -454,7 +454,6 @@ No music credits recorded.
 | Original Producer | Hartford Stage |
 | Producer | Emanuel Azenberg, Max Allentuck, Ron Dante, Tommy Valando, Warner Theatre Productions, Inc., Wayne M Rogers |
 | producer | Tommy Valando |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -469,7 +468,6 @@ No music credits recorded.
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Bill McIntyre |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marilyn Szatmary |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans +Associates |
@@ -488,7 +486,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Initially presented as a staged reading at | The Eugene O'Neill Memorial Theatre Center |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

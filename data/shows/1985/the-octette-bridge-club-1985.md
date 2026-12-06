@@ -226,12 +226,6 @@ people:
       name: "Lou Kramer"
       person_id: "68900"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Gerry Goodstein"
       person_id: "40109"
@@ -423,12 +417,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Octette Bridge Club
@@ -546,12 +543,10 @@ No music credits recorded.
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Lynne Guerra |
 | Technical Supervisor | Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Hans Hortig |
 | dialect coach | Tim Monich |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Gerry Goodstein |
 | production stage manager | Steve Beckler |
 | stage manager | Lynne Guerra |

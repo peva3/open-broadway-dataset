@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Speciality Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Saturday Night\" dancer"
       performer: "Albertina Vitak"
       person_id: "2328"
@@ -605,10 +598,6 @@ people:
       name: "John Fallon"
       person_id: "pbp-johnfallon"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Costume Design"
       name: "Kiviette"
       person_id: "pbp-kiviette"
@@ -711,6 +700,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Walk a Little Faster
@@ -803,7 +798,6 @@ No pre-Broadway engagement recorded.
 | Speciality Dancer | Margarete Slattery |
 | Speciality Dancer | Marguerite Slattery |
 | Speciality Dancer | Melva Cornell |
-| Speciality Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Speciality Dancer | Molly Peck |
 | Speciality Dancer | Barbara Williams |
 | Speciality Dancer | Nona O'Tera |
@@ -858,7 +852,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Kiviette |
 | Costume Designer | Kiviette |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -1138,13 +1138,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1353,7 +1356,6 @@ No guest appearances recorded.
 | Pianist | Allen Cohen, Paul Ford, Rod Derefinko |
 | Technical Coordinator | Arthur P Siccardi |
 | pianist | Rod Derefinko |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

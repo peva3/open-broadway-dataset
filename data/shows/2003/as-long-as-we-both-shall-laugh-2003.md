@@ -142,9 +142,6 @@ people:
       name: "Fitz Patton"
       person_id: "33792"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Grant Niman"
       person_id: "41819"
@@ -355,6 +352,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -447,7 +451,6 @@ No music credits recorded.
 | Creative Producer | David Hirschi |
 | Producer | Roundabout Theatre Company |
 | associate producer | Grant Niman |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

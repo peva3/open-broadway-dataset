@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Andree Lorrain"
       person_id: "4619"
       billing: null
@@ -682,6 +675,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Folies Bergere
@@ -743,7 +739,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lime Trio |
 | Performer | Lucienne and Ashour |
 | Performer | Michele Magnin |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Dare |
 | Performer | Lorraine |
 | Performer | Wayne |

@@ -35,9 +35,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Henry Fownes"
       person_id: "46126"
@@ -112,6 +109,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Les Ballets Africains
@@ -171,7 +171,6 @@ No design credits recorded.
 | Original Producer | National Ensemble of the Republic of Guinea |
 | Producer | Henry Fownes, Joseph Cates |
 | producer | Henry Fownes |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

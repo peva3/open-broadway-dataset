@@ -303,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred Bernard"
-      performer: "Milton Douglas"
-      person_id: "82783"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Francisco Torres"
       person_id: "35122"
@@ -445,6 +438,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Summer Wives
@@ -494,7 +493,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Turner |
 | Ensemble | Roslyn Kay |
 | Ensemble | Saul Daniel |
-| Fred Bernard | Milton Douglas |
 | Fred Bernard | Milton Douglas |
 | Gertie | Linda Lee Hill |
 | Helen La Mott | Miriam Battista |

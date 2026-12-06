@@ -233,9 +233,6 @@ people:
       name: "Saint Subber"
       person_id: "ibdbp-saintsubber"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "BD Kranz"
       person_id: "7987"
@@ -366,6 +363,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Grass Harp
@@ -482,7 +485,6 @@ No guest appearances recorded.
 | Production Stage Manager | BD Kranz, Ben Kranz |
 | assistant stage manager | Jules Racine |
 | assistant to cecil beaton | Stephen Tichacek |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Madelin Blitzstein |
 | press representative | Dorothy Ross |
 | production stage manager | BD Kranz |
@@ -504,7 +506,6 @@ No guest appearances recorded.
 | From the Novel | Truman Capote |
 | Produced in Association with | Rita Allen |
 | Production Crew | Ellen Newald |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

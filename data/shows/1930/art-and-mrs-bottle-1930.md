@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Michael Bottle"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Parlormaid"
       performer: "Elise Breton"
       person_id: "29414"
@@ -185,6 +178,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Art and Mrs. Bottle
@@ -218,7 +217,6 @@ No pre-Broadway engagement recorded.
 | George Bottle | Walter Kingsford |
 | Judy Bottle | Katharine Hepburn |
 | Max Lightly | Leon Quartermaine |
-| Michael Bottle | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Michael Bottle | G. P. Huntley, Jr. |
 | Parlormaid | Elise Breton |
 | Sonia Tippet | Joyce Carey |

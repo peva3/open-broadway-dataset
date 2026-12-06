@@ -216,12 +216,6 @@ people:
       name: "Ted Snowdon"
       person_id: "103282"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -375,6 +369,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -497,8 +497,6 @@ No music credits recorded.
 | casting | Tracy Lilienfield |
 | casting (additional casting) | Deborah Brown Casting |
 | company manager | Nina Skriloff |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Shyrl Ponder |
 | production stage manager | Arthur Gaffin |
 | production supervisor | Thomas Ware |
@@ -510,9 +508,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

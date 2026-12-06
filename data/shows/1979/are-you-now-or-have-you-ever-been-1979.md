@@ -215,10 +215,6 @@ people:
       name: "John Bettenbender"
       person_id: "56901"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Kathryn M Pinner"
       person_id: "62653"
@@ -271,9 +267,6 @@ people:
       name: "Rutgers Theatre Company"
       person_id: "97026"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Don Peterson"
       person_id: "24068"
@@ -359,6 +352,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Are You Now or Have You Ever Been
@@ -450,7 +450,6 @@ No music credits recorded.
 | Scenic Designer | Joseph F. Miklojcik Jr. |
 | costume designer | Vicki Rita McLaughlin |
 | lighting designer | Kathryn M Pinner |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -474,7 +473,6 @@ No music credits recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Press Representative | Fred Hoot |
 | Stage Manager | Don Peterson |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Don Peterson |
 
 ## Orchestra

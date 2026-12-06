@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "William Crawford Gorgas"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roger P. Ames"
       performer: "Gilbert Herman"
       person_id: "86"
@@ -149,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brinkerhof"
-      performer: "Whitner Bissell"
-      person_id: "109799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "William Crawford Gorgas"
       performer: "Cpl. Fred Cotton"
       person_id: "pbp-cplfredcotton"
@@ -163,23 +149,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Walter Reed"
-      performer: "Gary Merrill"
-      person_id: "90501"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Busch"
       performer: "Louis Nye"
       person_id: "69212"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "McClelland"
-      performer: "Robert Rose"
-      person_id: "94753"
       billing: null
       start: null
       end: null
@@ -381,6 +353,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yellow Jack
@@ -420,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Aristides Agramonte | Grant Richards |
 | Aristides Agramonte (Member of the American Yellow Fever Commission in ) | Pvt. Grant Richards |
 | Brinkerhof | Whitner Bissell |
-| Brinkerhof | Whitner Bissell |
 | Brinkerhof (Private, M.C., U.S.A) | Pvt. Whitner Bissell |
 | Busch | Louis Neistadt |
 | Busch | Louis Nye |
@@ -435,7 +412,6 @@ No pre-Broadway engagement recorded.
 | Major Cartwright | Pitt Herbert |
 | Major Cartwright | Pfc. Pitt Herbert |
 | McClelland | Robert Rose |
-| McClelland | Robert Rose |
 | McClelland (Private, M.C., U.S.A) | Pfc. Robert Rose |
 | Miss Blake | Olive Deering |
 | O'Hara | John Forsythe |
@@ -444,9 +420,7 @@ No pre-Broadway engagement recorded.
 | Roger P. Ames | Gilbert Herman |
 | Roger P. Ames (Asst. Surgeon, M.C., U.S.A.) | 2nd Lt. Gilbert Herman |
 | Walter Reed | Gary Merrill |
-| Walter Reed | Gary Merrill |
 | Walter Reed (Major, M.C., U.S.A.) | Cpl. Gary Merrill |
-| William Crawford Gorgas | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | William Crawford Gorgas | Cpl. Fred Cotton |
 | William H. Dean | Don Hanmer |
 | William H. Dean (Private, U.S.A.) | Pfc. Donald Hanmer |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pochet"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Yvonne"
       performer: "Anne Carrère"
       person_id: "5790"
@@ -211,9 +204,6 @@ people:
       name: "Jean Denis Malclés"
       person_id: "53822"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -307,6 +297,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Occupe-toi d'Amelie
@@ -353,7 +349,6 @@ No pre-Broadway engagement recorded.
 | Marcel Courbois | Jean Desailly |
 | Mouilletu | Jean Louis Barrault |
 | Palmyre | Simone Matil |
-| Pochet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Pochet | Beauchamp |
 | Valcreuse | Jean François Calvé |
 | Van Putzeboum | Charles Mahieu |
@@ -402,7 +397,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Ministry of Foreign Affairs of the French Government, S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

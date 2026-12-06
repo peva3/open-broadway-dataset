@@ -340,6 +340,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Azuma Kabuki Dancers and Musicians
@@ -511,7 +517,6 @@ No music credits recorded.
 | bell | Tomisaburo Wakayama |
 | costume consultant | Michi Weglyn |
 | samisen | Katsutoji Kineya |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

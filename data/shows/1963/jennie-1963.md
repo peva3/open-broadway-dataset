@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Guardian"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Adolph Sambogna"
       person_id: "1135"
@@ -717,6 +710,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jennie
@@ -754,7 +753,6 @@ No pre-Broadway engagement recorded.
 | A Eunuch | Martin Ambrose |
 | A Eunuch; Dancing Ensemble | Blair Hammond |
 | A Eunuch; Deputy; Singing Ensemble | Martin Ambrose |
-| A Guardian | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | A Guardian; Dancing Ensemble | Adolph Sambogna |
 | A Guardian; Dancing Ensemble; Dong Foo; Shine Boy | Robert Murray |
 | A Guardian; Dancing Ensemble; Lu Wong | Gerald Teijelo |

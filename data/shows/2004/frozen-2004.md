@@ -277,9 +277,6 @@ people:
       name: "Eric Cornwell"
       person_id: "31135"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Frederick Zollo"
       person_id: "37103"
@@ -356,9 +353,6 @@ people:
       name: "Mort Swinsky"
       person_id: "ibdbp-mortswinsky"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "BD White"
       person_id: "7989"
@@ -683,13 +677,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -814,7 +812,6 @@ No guest appearances recorded.
 | Producer | Beth Smith, Darren Bagert, Frederick Zollo, Hal Newman, Harold Newman, Jeffrey A. Sine, Jeffrey Sine, Jim Baldassare, Lorie Cowen Levy, MCC Theater, Marianne Mills, Michael Filerman, Mort Swinsky, Morton Swinsky, Nicholas Paleologos, Peggy Hill, Roy Gabay, Ruth Hendel, Spring Sirkin, Thompson H. Rogers |
 | associate producer | Mary Fusco |
 | producer | Frederick Zollo |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -838,7 +835,6 @@ No guest appearances recorded.
 | company manager | Kim Sellon |
 | dialect coach | Stephen Gabis |
 | general manager | Roy Gabay |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production manager | BD White |
 | production photographer | Joan Marcus |
@@ -854,7 +850,6 @@ No orchestra credits recorded.
 | --- | --- |
 | MCC Literary Manager | Stephen Willems |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

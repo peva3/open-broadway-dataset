@@ -2163,13 +2163,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2496,7 +2499,6 @@ No guest appearances recorded.
 | Featured Songs with Lyrics ("There'll Be Some Changes Made") | Billy Higgins |
 | Featured Songs with Lyrics ("Who's Sorry Now?") | Bert Kalmar, Ted Snyder |
 | Synthesizer | Ethyl Will, Jon Werking, Seth Farber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

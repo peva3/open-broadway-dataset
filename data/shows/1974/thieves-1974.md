@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe Kaminsky"
-      performer: "Irwin Corey"
-      person_id: "90450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Harry; Perez"
       performer: "Pierre Epstein"
       person_id: "90168"
@@ -285,9 +278,6 @@ people:
       name: "Richard Scanga"
       person_id: "93122"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Bud Coffey"
       person_id: "13371"
@@ -418,6 +408,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Thieves
@@ -457,7 +454,6 @@ No pre-Broadway engagement recorded.
 | Flo | Alice Drummond |
 | Gordon | David Spielberg |
 | Harry; Perez | Pierre Epstein |
-| Joe Kaminsky | Irwin Corey |
 | Joe Kaminsky | Irwin Corey |
 | Johnny MacDonald | William Hickey |
 | Martin Cramer | Richard Mulligan |
@@ -545,7 +541,6 @@ No music credits recorded.
 | Press Representative | Leo Stern, Merle Debuskey, Susan L Schulman |
 | Production Stage Manager | Bud Coffey, Paul Bengston |
 | Stage Manager | Donald Christy, Robert Corpora |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | James Walsh |
 | press representative | Leo Stern |
 | production stage manager | Bud Coffey |

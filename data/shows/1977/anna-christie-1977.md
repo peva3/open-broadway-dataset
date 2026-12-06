@@ -440,10 +440,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -593,7 +597,6 @@ No orchestra credits recorded.
 | Poster Design | James McMullan |
 | Produced by Arrangement with | Edward L Schuman, Gabriel Katzka |
 | Technical Staff | Joseph Monaco |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

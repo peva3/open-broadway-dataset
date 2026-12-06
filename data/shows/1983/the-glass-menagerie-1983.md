@@ -286,9 +286,6 @@ people:
       name: "Ray Larsen"
       person_id: "pbp-raylarsen"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -459,6 +456,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -587,7 +591,6 @@ No guest appearances recorded.
 | Production Coordinator | Mary Nealon, Mary T Nealon |
 | Production Stage Manager | William Chance |
 | Stage Manager | Bonnie Panson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
 | general manager | McCann  Nugent |
 | general press representative | Solters  Roskin |
@@ -607,7 +610,6 @@ No orchestra credits recorded.
 | Poster Design | Gilbert Lesser |
 | Voice and Dialect Consultant | Cindia Huppeler |
 | glass figurines | The Glass Garden |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | voice and dialect consultant | Cindia Huppeler |
 
 ## Box Office

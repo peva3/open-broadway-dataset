@@ -312,16 +312,10 @@ people:
       name: "David Brooks"
       person_id: "21565"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Alex Scott"
       person_id: "2545"
@@ -505,6 +499,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -629,7 +630,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -644,7 +644,6 @@ No music credits recorded.
 | Production Stage Manager | Wm. Hare |
 | advertising | The Golden Group |
 | assistant stage manager | Alex Scott |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Elrod |
 | general press representative | Merle Debuskey |
 | press representative | Susan Chicoine |
@@ -660,7 +659,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Translator | John Wood |
 | Voice and Speech Consultant | KC Ligon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

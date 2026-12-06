@@ -534,9 +534,6 @@ people:
       name: "Nicholas Paleologos"
       person_id: "pbp-nicholaspaleologos"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1473,13 +1470,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1652,7 +1653,6 @@ No guest appearances recorded.
 | casting | Stanley Soble |
 | company manager | Lisa M Poyer |
 | dialect coach | Deborah Hecht |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Mary K Klinger |
 | production supervisor | Gene O'Donovan |
@@ -1670,7 +1670,6 @@ No orchestra credits recorded.
 | Original Music | Anthony Davis |
 | Produced in Association with | Herb Alpert, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Special Effects | Gregory Meeh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

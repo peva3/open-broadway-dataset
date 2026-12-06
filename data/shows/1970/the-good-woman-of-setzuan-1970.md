@@ -408,9 +408,6 @@ people:
       name: "John Gleason"
       person_id: "57561"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
       person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
@@ -489,6 +486,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Good Woman of Setzuan
@@ -612,7 +615,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

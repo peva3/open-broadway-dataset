@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe Kovarsky"
-      performer: "Alan Baxter"
-      person_id: "90485"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Vincent"
       performer: "Elliot Fisher"
       person_id: "30052"
@@ -299,6 +292,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Black Pit
@@ -336,7 +335,6 @@ No pre-Broadway engagement recorded.
 | Blind Jimmie; Tex | Harold Johnsrud |
 | Hansy McCulloh | Howard Da Silva |
 | Iola | Millicent Green |
-| Joe Kovarsky | Alan Baxter |
 | Joe Kovarsky | Alan Baxter |
 | Josaf Anetsky; Justice of the Peace; Pop; Schnabelt | Royal C. Stout |
 | Justice of the Peace | C. Stout |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bassist"
       performer: "Dick Kniss"
       person_id: "23488"
@@ -80,9 +73,6 @@ people:
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Nederlander Organization"
       person_id: "103852"
@@ -96,9 +86,6 @@ people:
       name: "Minskoff Organization"
       person_id: "80349"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Shelley Belusar"
       person_id: "99707"
@@ -175,6 +162,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Peter, Paul & Mary "From Bleecker to Broadway"
@@ -204,7 +195,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bassist | Dick Kniss |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Peter, Paul &amp; Mary |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -247,7 +237,6 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Producer | Guber / Gross Productions, Minskoff Organization, The Nederlander Organization |
 | producer | The Nederlander Organization |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -259,7 +248,6 @@ No direction and choreography credits recorded.
 | Production Manager | Shelley Belusar |
 | advertising | Tract Advertising |
 | company manager | Stephen Arnold |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Shelley Belusar |
 
 ## Orchestra

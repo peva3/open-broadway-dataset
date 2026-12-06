@@ -115,10 +115,6 @@ people:
   standbys: []
   creative:
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Louis LaRusso II"
       person_id: "pbp-louislarussoii"
@@ -385,10 +381,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

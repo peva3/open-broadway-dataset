@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Capt. James"
-      performer: "John Barnes"
-      person_id: "82758"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fat Man"
       performer: "Ralph W Chambers"
       person_id: "91214"
@@ -382,6 +375,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The More the Merrier
@@ -419,7 +418,6 @@ No pre-Broadway engagement recorded.
 | Al Goblin | Teddy Hart |
 | Bugs Saunders | Grace McDonald |
 | Bus Driver | Scott Moore |
-| Capt. James | John Barnes |
 | Capt. James | John Barnes |
 | Crivers | Robert Gray |
 | Daniel Finch | Frank Albertson |

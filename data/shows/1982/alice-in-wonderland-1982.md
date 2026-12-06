@@ -649,15 +649,6 @@ people:
       name: "Anthony D Marshall"
       person_id: "6155"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -847,13 +838,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1040,15 +1034,12 @@ No guest appearances recorded.
 | Production Stage Manager | Alan Hall |
 | Special Casting Consultant | Shirley Rich |
 | Stage Manager | Ruth E Rinklin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Skip Harris |
 | casting | Johnson Liff Associates |
 | company manager | Steven Suskin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David LeShay |
 | music contractor | "Red" Seymour Press |
 | production coordinator | Mary T Nealon |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
 
@@ -1069,7 +1060,6 @@ No orchestra credits recorded.
 | Produced in Association with | WNET 13 |
 | Puppet Design | The Puppet People |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

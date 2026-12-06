@@ -296,9 +296,6 @@ people:
       name: "Charles Coes"
       person_id: "16096"
   producers:
-    - role: "producer (originally commissioned & produced by)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement with)"
       name: "Nelle NugentWendy Federman"
       person_id: "84248"
@@ -698,12 +695,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Time Stands Still
@@ -833,7 +834,6 @@ No guest appearances recorded.
 | MTC Executive Producer | Barry Grove |
 | Producer | Bud Martin, Manhattan+Theatre+Club, Mari Nakachi, Max Cooper, Nelle Nugent, Susanne Adamski, Ted Snowdon, Wendy Federman |
 | producer (by special arrangement with) | Nelle NugentWendy Federman |
-| producer (originally commissioned & produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -878,7 +878,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Nelle Nugent, Wendy Federman |
 | Produced in Association with | Elisabeth Morten, Jack M. Dalgleish, Joe Sirola, Sharon A. Carr |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

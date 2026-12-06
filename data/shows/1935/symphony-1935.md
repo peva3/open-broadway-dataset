@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Arlova"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baranoff"
       performer: "Adia Kuznetzoff"
       person_id: "1089"
@@ -320,6 +313,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Symphony
@@ -352,7 +348,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arlova | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Arlova | Batami |
 | Arthur | Fred De Cordova |
 | Arthur | Fred DeCordova |

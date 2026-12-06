@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Abner"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Ensemble"
       performer: "Aleen Stewart"
       person_id: "2410"
@@ -789,6 +782,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Louisiana Purchase
@@ -826,7 +825,6 @@ No pre-Broadway engagement recorded.
 | A Buccaneer | James Phillips |
 | A Buccaneer | John Panter |
 | A Buccaneer; Sam Liebowitz | John Eliot |
-| Abner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Abner | Nicodemus |
 | Alphonse | Charles La+Torre |
 | Beatrice | Carol Bruce |

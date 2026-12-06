@@ -114,9 +114,6 @@ people:
       name: "Howard Bay"
       person_id: "47356"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
@@ -178,6 +175,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Power
@@ -255,7 +258,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

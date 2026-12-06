@@ -449,9 +449,6 @@ people:
       name: "Freestyle"
       person_id: "pbp-freestyle"
   crew:
-    - role: "publicity"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Bradford Olson"
       person_id: "12602"
@@ -541,6 +538,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The 24 Hour Plays 2007
@@ -669,7 +672,6 @@ No music credits recorded.
 | assistant stage manager | Michael Alifanz |
 | casting consultant | Karen Kayser Benson |
 | production supervisor | Bradford Olson |
-| publicity | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Jennifer Marik |
 
 ## Orchestra

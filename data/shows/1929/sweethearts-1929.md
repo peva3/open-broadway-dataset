@@ -569,13 +569,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Roy Miller"
-      person_id: "96585"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Liane"
       performer: "Genevieve Naegele"
       person_id: "38117"
@@ -725,6 +718,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sweethearts
@@ -811,7 +810,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nell McCormick |
 | Ensemble | Pearl Saunders |
 | Ensemble | Peggy Guilbert |
-| Ensemble | Roy Miller |
 | Ensemble | Roy Miller |
 | Ensemble | Ruth Sharpe |
 | Ensemble | Bernie Sager |

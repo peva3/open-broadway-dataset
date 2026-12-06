@@ -195,9 +195,6 @@ people:
       name: "Howard Bay"
       person_id: "47356"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Phyllis Anderson"
       person_id: "89997"
@@ -413,13 +410,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -518,7 +519,6 @@ No music credits recorded.
 | Associate Producer | Phyllis Anderson |
 | Producer | The Theatre Guild |
 | associate producer | Phyllis Anderson |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

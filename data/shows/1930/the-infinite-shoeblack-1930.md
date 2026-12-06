@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Egyptian Waiter"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A French Girl"
       performer: "Anne Linwood"
       person_id: "5856"
@@ -287,6 +280,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Infinite Shoeblack
@@ -330,7 +326,6 @@ No pre-Broadway engagement recorded.
 | Brig. General Driver | Walter Plinge |
 | Capt. Chesney | Robert Harrigan |
 | Dr. Ralston | Norman MacOwan |
-| Egyptian Waiter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Egyptian Waiter | Taeb-Boucari |
 | Lizzie | Molly McIntyre |
 | Mary | Helen Menken |

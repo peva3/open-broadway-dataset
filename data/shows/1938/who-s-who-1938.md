@@ -380,10 +380,6 @@ people:
       name: "Everett Marcy"
       person_id: "33068"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
       person_id: "11564"
@@ -469,6 +465,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Who's Who
@@ -576,7 +578,6 @@ No direction and choreography credits recorded.
 | Scenic Design | Mercedes |
 | Scenic Designer | Mercedes |
 | costume designer | Billy Livingston |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

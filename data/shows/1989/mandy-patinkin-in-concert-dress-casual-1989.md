@@ -65,9 +65,6 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Brian A Kaufman"
       person_id: "12792"
@@ -213,12 +210,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Mandy Patinkin in Concert: Dress Casual
@@ -298,7 +298,6 @@ No direction and choreography credits recorded.
 | Press Representative | Jim Baldassare |
 | Production Stage Manager | Brian A Kaufman |
 | advertising | LeDonne  Wilner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PMK Public Relations |
 | production photographer | Peter Cunningham |
 | production stage manager | Brian A Kaufman |

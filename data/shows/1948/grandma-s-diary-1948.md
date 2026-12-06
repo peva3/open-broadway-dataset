@@ -80,13 +80,6 @@ people:
       end: null
       note: null
     - character: "Harrison"
-      performer: "Augustus Smith Jr."
-      person_id: "7745"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Harrison"
       performer: "Augustus Smith"
       person_id: "7743"
       billing: null
@@ -210,6 +203,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Grandma's Diary
@@ -243,7 +239,6 @@ No pre-Broadway engagement recorded.
 | Cary | George Neise |
 | Gaines | Robert Griffin |
 | Harrison | Augustus Smith |
-| Harrison | Augustus Smith Jr. |
 | Harrison | Augustus Smith Jr. |
 | Linda | Gertrude Rozan |
 | Peter | Herbert Evers |

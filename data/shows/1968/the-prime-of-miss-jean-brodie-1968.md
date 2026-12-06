@@ -376,9 +376,6 @@ people:
       name: "Malcolm Wells"
       person_id: "71793"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production assistant"
       name: "Doris Blum"
       person_id: "24626"
@@ -549,6 +546,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -712,7 +715,6 @@ No guest appearances recorded.
 | general manager | Oscar E Olesen |
 | press representative | Seymour Krawitz |
 | production assistant | Doris Blum |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Harry Young |
 | second assistant stage manager | Jim Oyster |
 

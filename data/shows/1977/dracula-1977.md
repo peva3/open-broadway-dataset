@@ -337,12 +337,6 @@ people:
       name: "Elizabeth Ireland McCann"
       person_id: "29623"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "sound consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Ben Janney"
       person_id: "9220"
@@ -646,10 +640,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -790,7 +788,6 @@ No music credits recorded.
 | Production Supervisor | Ben Janney |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | Bill Dodds, William Dodds |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tandy Cronyn |
 | casting | Terry Fay |
 | company manager | Susan Gustafson |
@@ -798,7 +795,6 @@ No music credits recorded.
 | production photographer | Martha Swope |
 | production stage manager | Charles Kindl |
 | production supervisor | Ben Janney |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Bill Dodds |
 
 ## Orchestra
@@ -825,7 +821,6 @@ No music credits recorded.
 | Special Effects | Chic Silber |
 | costumes supervisor | John David Ridge |
 | management assistant | Victoria Heslin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

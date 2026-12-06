@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Alan Baxter"
-      person_id: "90485"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grainger"
       performer: "Charles Rann Kennedy"
       person_id: "16879"
@@ -191,6 +184,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lone Valley
@@ -222,7 +218,6 @@ No pre-Broadway engagement recorded.
 | Ella | Virginia Tracy |
 | Grainger | Charles Kennedy |
 | Grainger | Charles Rann Kennedy |
-| Joe | Alan Baxter |
 | Joe | Alan Baxter |
 | Lasly | Ian Wolfe |
 | Lottie | Mab Maynard |

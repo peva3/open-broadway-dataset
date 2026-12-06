@@ -339,6 +339,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # Whistling in the Dark

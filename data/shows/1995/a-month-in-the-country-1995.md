@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Katya"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Aleksei Nikolaevich Belyaev"
       performer: "Alessandro Nivola"
       person_id: "2438"
@@ -386,9 +379,6 @@ people:
       name: "Robert Perdziola"
       person_id: "ibdbp-robertperdziola"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Duncan C Weldon"
       person_id: "25925"
@@ -399,9 +389,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -640,13 +627,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -692,7 +682,6 @@ No pre-Broadway engagement recorded.
 | Ignaty Illich Shpigelsky | F Murray Abraham |
 | Ignaty Illyich Shpichelsky | F Murray Abraham |
 | Katia | Patricia T. A. Ageheim |
-| Katya | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Kolia | Benjamin N Ungar |
 | Kolya | Paul F Dano |
 | Kolya | Benjamin N Ungar |
@@ -775,7 +764,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Duncan C Weldon |
 
 ## Stage Crew
@@ -790,7 +778,6 @@ No music credits recorded.
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Charles Kindl |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Denys Baker |
 | general press representative | Boneau  Bryan Brown |
@@ -810,7 +797,6 @@ No orchestra credits recorded.
 | Roundabout Artistic Associate | Jim Carnahan |
 | Translator | Richard Freeborn |
 | roundabout artistic associate | Jim Carnahan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

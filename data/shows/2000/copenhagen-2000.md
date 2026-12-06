@@ -196,9 +196,6 @@ people:
       person_id: "pbp-jordanpankin"
   producers:
     - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
       name: "Lee Dean"
       person_id: "65601"
     - role: "producer"
@@ -709,13 +706,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -817,7 +818,7 @@ No music credits recorded.
 | --- | --- |
 | Producer | Byron Goldman, Elizabeth I McCann, Elizabeth Ireland McCann, James M Nederlander, Jon B Platt, Ray Larsen, Roger Berlind, Scott Nederlander, Scott Rudin |
 | producer | Scott Rudin |
-| producer (by arrangement with) | Lee Dean, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (by arrangement with) | Lee Dean |
 
 ## Stage Crew
 
@@ -850,7 +851,6 @@ No orchestra credits recorded.
 | Management Associate | Gretchen Wagner |
 | Photographer | Joan Marcus |
 | Produced By Arrangement with | Lee Dean, Michael Codron, National Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

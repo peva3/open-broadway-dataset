@@ -451,13 +451,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Anita Gordon"
-      person_id: "5118"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Grace Wright"
       person_id: "pbp-gracewright"
       billing: null
@@ -629,6 +622,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Polly
@@ -691,7 +690,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Howard Rand |
 | Ensemble | Hubert Hilton |
 | Ensemble | Jack Norman |
-| Ensemble | Anita Gordon |
 | Ensemble | Anita Gordon |
 | Ensemble | Jessie Madison |
 | Ensemble | Jimmy Lee |

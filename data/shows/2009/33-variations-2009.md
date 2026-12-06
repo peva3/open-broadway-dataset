@@ -383,12 +383,6 @@ people:
       name: "Adam Larsen"
       person_id: "802"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (premiered at)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
@@ -887,13 +881,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1039,8 +1037,6 @@ No guest appearances recorded.
 | Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Goldberg / Mills, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions, Willis / True Love Productions |
 | Tectonic Theater Project Senior Producer | Jeff LaHoste |
 | producer | Barbara Whitman |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (premiered at) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (subsequent production) | The+La+Jolla+Playhouse |
 
 ## Stage Crew
@@ -1084,7 +1080,6 @@ No orchestra credits recorded.
 | Music Consultant | Michael Friedman |
 | Produced in 2008 by | LaJolla Playhouse |
 | music consultant | Michael Friedman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

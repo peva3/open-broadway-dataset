@@ -106,9 +106,6 @@ people:
       name: "Cleon Throckmorton"
       person_id: "19001"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Comic Artist, Inc."
       person_id: "pbp-thecomicartistinc"
@@ -170,6 +167,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Comic Artist
@@ -243,7 +246,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Comic Artist, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

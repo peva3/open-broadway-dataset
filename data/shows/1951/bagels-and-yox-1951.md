@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Audrey Barfoot"
       person_id: "7591"
       billing: null
@@ -358,6 +351,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -407,7 +406,6 @@ No pre-Broadway engagement recorded.
 | Performer | Marty Drake |
 | Performer | Mary Forrest |
 | Performer | Audrey Barfoot |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Murray Barton |
 | Performer | Patrice Helene |
 | Performer | Paul Barton |

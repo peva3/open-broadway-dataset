@@ -178,10 +178,6 @@ people:
       name: "BH Barry"
       person_id: "7994"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Loren Sherman"
       person_id: "68543"
@@ -301,6 +297,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Romeo and Juliet
@@ -392,7 +395,6 @@ No guest appearances recorded.
 | Scenic Design | Loren Sherman |
 | Scenic Designer | Loren Sherman |
 | costume designer | Ruth Morley |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Loren Sherman |
 
 ## Producing and Management
@@ -421,7 +423,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | music | Jonathan Sanborn |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

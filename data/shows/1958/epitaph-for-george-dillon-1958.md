@@ -238,9 +238,6 @@ people:
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
@@ -378,6 +375,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Epitaph for George Dillon
@@ -483,7 +486,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Bernard Miller, David Merrick, Joshua Logan, Norman Twain |
 | producer | David Merrick |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

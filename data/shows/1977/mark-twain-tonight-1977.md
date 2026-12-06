@@ -66,9 +66,6 @@ people:
       name: "Dasha Epstein"
       person_id: "21373"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Bennett Thomson"
       person_id: "9482"
@@ -182,6 +179,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mark Twain Tonight!
@@ -265,7 +268,6 @@ No design credits recorded.
 | Production Assistant | Karen Wood, Mary Jo Slater |
 | Production Associate | Cathy B Blaser, Cathy Blaser |
 | Production Supervisor | Bennett Thomson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Earl Shendell |
 | press assistant | Kevin Ottem |
 | press associate | Susan Bell |
@@ -284,7 +286,6 @@ No orchestra credits recorded.
 | --- | --- |
 | From the Writings of | Mark Twain |
 | Manager | Jose Véga |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

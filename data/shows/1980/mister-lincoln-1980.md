@@ -188,6 +188,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mister Lincoln
@@ -286,7 +292,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lighting Supervisor | Richard Winkler |
 | lighting supervisor | Richard Winkler |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lester Osterman |
 
 ## Box Office

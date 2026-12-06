@@ -408,6 +408,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # John Brown's Body
@@ -543,7 +549,6 @@ No orchestra credits recorded.
 | National Tour Coordinator and Eastern Representative | Julian Olney |
 | Sound Effects | Walter Schumann |
 | Western Presentation Division | Dorothy Olney |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

@@ -47,9 +47,6 @@ people:
       name: "Ira Silberstein"
       person_id: "48372"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theatre of Youth of the Federal Theatre Project"
       person_id: "pbp-theatreofyouthofthefederaltheatreproject"
@@ -118,6 +115,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Flight
@@ -186,7 +186,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theatre of Youth of the Federal Theatre Project |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -50,9 +50,6 @@ people:
       name: "Jerry Rockwood"
       person_id: "55011"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Arthur Shafman International, Ltd."
       person_id: "pbp-arthurshafmaninternationalltd"
@@ -114,6 +111,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # A Condition of Shadows
@@ -175,7 +175,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Arthur Shafman International, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

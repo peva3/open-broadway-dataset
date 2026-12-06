@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Mark Lillard"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mark Lillard"
       performer: "Danny Hess"
       person_id: "21175"
       billing: null
@@ -328,6 +321,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -361,7 +360,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Billy Spencer | Jeffrey Marcus |
 | Mark Lillard | Danny Hess |
-| Mark Lillard | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mark Lillard | John P. Navin, Jr. |
 | Shawn Haley | Mark Patton |
 | Shawn Haley | Neill Barry |
@@ -453,7 +451,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Developed by | American Stage Festival |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

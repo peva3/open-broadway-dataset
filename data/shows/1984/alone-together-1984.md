@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Butler"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "George Butler"
       performer: "George Guidall"
@@ -184,9 +177,6 @@ people:
       name: "Arden Fingerhut"
       person_id: "6499"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lynne Peyser"
       person_id: "70513"
@@ -200,12 +190,6 @@ people:
       name: "The Whole Theatre Company"
       person_id: "pbp-thewholetheatrecompany"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
@@ -369,6 +353,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -403,7 +393,6 @@ No pre-Broadway engagement recorded.
 | Elliott Butler | Kevin O'Rourke |
 | George Butler | George Guidall |
 | George Butler | Kevin McCarthy |
-| George Butler | Kevin Mccarthy |
 | Helene Butler | Tudi Wiggins |
 | Helene Butler | Janis Paige |
 | Janie Johnson | Alexandra Gersten |
@@ -462,7 +451,6 @@ No music credits recorded.
 | Original Producer | The Whole Theatre Company |
 | Producer | Arnold Mittelman, Lynne Peyser |
 | producer | Lynne Peyser |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -478,8 +466,6 @@ No music credits recorded.
 | advertising | Inc. Attisano Levine |
 | casting | Stuart Howard Associates |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Mark Rubinsky |
 | technical supervisor | Jeremiah J Harris |

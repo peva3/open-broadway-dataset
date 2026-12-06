@@ -490,7 +490,11 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Waiting for Godot
@@ -658,7 +662,6 @@ No orchestra credits recorded.
 | action coordinator | Christian Kelly Sordelet |
 | dialect consultant | Elizabeth A Smith |
 | digital outreach & website | Kyle Yong |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -64,9 +64,6 @@ people:
       name: "Chartwell Communications Inc"
       person_id: "17420"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barbara Schwei"
       person_id: "8382"
@@ -202,6 +199,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -284,7 +287,6 @@ No direction and choreography credits recorded.
 | Press Representative | Barbara Schwei, Les Schecter |
 | Production Stage Manager | Lynne Guerra |
 | Production Supervisor | Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Dorothy Finn |
 | general manager | Norman E Rothstein |
 | press assistant | Timothy Fisher |
@@ -301,7 +303,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Theatre Now, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

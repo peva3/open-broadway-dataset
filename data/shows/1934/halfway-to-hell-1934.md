@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Edward Brant"
-      performer: "Grant Richards"
-      person_id: "90505"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -233,6 +226,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Halfway to Hell
@@ -265,7 +261,6 @@ No pre-Broadway engagement recorded.
 | Captain Zebulon Brant | Carlton Macy |
 | Christopher Brant | Mitchell Harris |
 | Dr. Potter | Austin Fairman |
-| Edward Brant | Grant Richards |
 | Edward Brant | Grant Richards |
 | Elsie Brant | Ann Mason |
 | Gabe Jarvis | John Regan |

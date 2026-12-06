@@ -1167,6 +1167,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1435,8 +1441,6 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg, Joan Marcus |
 | Technical Supervision | Teckeneally, Inc. |
 | music consultant | Van Dyke Parks |
-| music copying | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

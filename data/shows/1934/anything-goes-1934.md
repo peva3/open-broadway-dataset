@@ -674,10 +674,6 @@ people:
       name: "Howard Lindsay"
       person_id: "47471"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
@@ -774,6 +770,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Anything Goes
@@ -934,7 +936,6 @@ No guest appearances recorded.
 | --- | --- |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
@@ -969,7 +970,6 @@ No orchestra credits recorded.
 | Lyrics | Cole Porter |
 | Music | Cole Porter |
 | Revised Book | Howard Lindsay, Russel Crouse |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

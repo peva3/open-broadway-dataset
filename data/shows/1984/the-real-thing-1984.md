@@ -392,12 +392,6 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting (additional casting)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -1118,13 +1112,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1274,10 +1272,8 @@ No music credits recorded.
 | Production Stage Manager | Alan Hall |
 | Production Supervisor | Martin Herzer |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Cooper |
 | casting | DAVID RUBIN |
-| casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jose Véga |
 | general press representative | Bill Evans |
 | press representative | Sandra Manley |
@@ -1296,7 +1292,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Speech Consultant | Kristin Linklater, Nora Dunfee |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

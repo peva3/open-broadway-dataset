@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "First Reporter"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Messenger Boy"
       performer: "Charles Powers"
       person_id: "16847"
@@ -298,6 +291,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Midnight
@@ -335,7 +334,6 @@ No pre-Broadway engagement recorded.
 | Edgar Ingersoll | Frederick Sullivan |
 | Edward Weldon | Frederick Perry |
 | Elizabeth McGrath | Maud Allan |
-| First Reporter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | First Reporter | Tom H. A. Lewis |
 | Gar Boni | Jack La Rue |
 | Joe Biggers | Harold Vermilyea |

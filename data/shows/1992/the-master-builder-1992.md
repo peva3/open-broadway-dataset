@@ -241,9 +241,6 @@ people:
       name: "Robert Fama"
       person_id: "94086"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -257,9 +254,6 @@ people:
       name: "National Actors Theatre (Tony Randall, Founder and Artistic Director)"
       person_id: "ibdbp-nationalactorstheatretonyrandallfounderandartisticdirector"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Erich Hamner"
       person_id: "31318"
@@ -394,6 +388,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -504,7 +504,6 @@ No music credits recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre, National Actors Theatre (Tony Randall, Founder and Artistic Director) |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -519,7 +518,6 @@ No music credits recorded.
 | Stage Manager | Joe McGuire |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Glen Gardali |
 | stage manager | Joe McGuire |
@@ -533,7 +531,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Johan Fillinger |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

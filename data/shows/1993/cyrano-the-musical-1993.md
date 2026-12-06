@@ -560,18 +560,6 @@ people:
       name: "Robin De Levita"
       person_id: "95128"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "fight captain"
       name: "Bjorn Johnson"
       person_id: "11675"
@@ -1036,6 +1024,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1231,13 +1225,9 @@ No guest appearances recorded.
 | Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | David John O'Brien, David O'Brien |
 | Technical Supervisor | Roy Sears |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | dance captain | Tom Polum |
 | fight captain | Bjorn Johnson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Bob Borod |
 | stage manager | David John O'Brien |
 | technical supervisor | Roy Sears |
@@ -1298,7 +1288,6 @@ No guest appearances recorded.
 | Special Effects | Gregory Meeh |
 | Valvert | Adam Pelty |
 | concert mistress | Belinda Whitney |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

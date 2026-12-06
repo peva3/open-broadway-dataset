@@ -242,9 +242,6 @@ people:
       name: "George Phillips"
       person_id: "39244"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Jewish Theatre Project of the Federal Theatre Project of the WPA"
       person_id: "pbp-jewishtheatreprojectofthefederaltheatreprojectofthewpa"
@@ -309,6 +306,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Professor Mamlock
@@ -406,7 +409,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Jewish Theatre Project of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

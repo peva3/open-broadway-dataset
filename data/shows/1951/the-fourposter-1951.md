@@ -117,9 +117,6 @@ people:
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -424,7 +421,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1952-director-play-or-musical-00"
+  - id: "tony-1952-director-play-or-musical-00-bway-322807"
     award: "tony"
     year: 1952
     category: "Director [Play or Musical]"
@@ -485,6 +482,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -572,7 +575,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

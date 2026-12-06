@@ -302,10 +302,6 @@ people:
       name: "Jesse Berger"
       person_id: "pbp-jesseberger"
     - department: "design"
-      role: "associate costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "hair and wig designer"
       name: "Bobby H Grayson"
       person_id: "12285"
@@ -452,9 +448,6 @@ people:
       name: "Jeffrey Richards/Michael B. Rothfeld"
       person_id: "ibdbp-jeffreyrichardsmichaelbrothfeld"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Albert Poland"
       person_id: "2197"
@@ -763,13 +756,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -891,7 +888,6 @@ No guest appearances recorded.
 | Sound Design | David Van+Tieghem |
 | Sound Designer | David Van+Tieghem |
 | assistant lighting designer | Burke J Wilmore |
-| associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Chad McArver |
 | associate scenic designer | Jesse Poleshuck |
 | associate sound designer | Jill DuBoff |
@@ -930,7 +926,6 @@ No guest appearances recorded.
 | company manager | Rick Shulman |
 | dialect coach | Kate Wilson |
 | general manager | Albert Poland |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
 | production photographer | Peter Cunningham |
 | production stage manager | Jane Grey |
@@ -947,7 +942,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | David Van+Tieghem |
 | Photographer | Peter Cunningham |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

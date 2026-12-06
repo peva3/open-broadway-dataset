@@ -298,9 +298,6 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Boyett Ostar Productions"
       person_id: "12551"
@@ -638,13 +635,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -767,7 +767,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Amy Nederlander, Arielle Tepper, Bob Boyett, Boyett Ostar Productions, Eric Falkenstein, Jean Doumanian, National Theatre, Nederlander Presentations Inc, Ostar Productions, Roy Furman, Stephanie McClelland, Stephanie P McClelland |
 | producer | Boyett Ostar Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

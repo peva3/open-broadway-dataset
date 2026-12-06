@@ -587,18 +587,6 @@ people:
       name: "The Royal Shakespeare Company (Terry Hands, Artistic Director)"
       person_id: "ibdbp-theroyalshakespearecompanyterryhandsartisticdirector"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music contractor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Ed Fitzgerald"
       person_id: "26559"
@@ -860,12 +848,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Carrie
@@ -1045,13 +1037,9 @@ No guest appearances recorded.
 | Production Photographer | Peter Cunningham |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino, Jeremy Sturt |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ed Fitzgerald |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Michael Lonergan |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PMK Public Relations |
-| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Simon Opie |
 | production photographer | Peter Cunningham |
 | production stage manager | Joe Lorden |
@@ -1089,7 +1077,6 @@ No guest appearances recorded.
 | Produced in Association with | Martin Barandes, Whitecap Productions, Inc. |
 | Pyrotechnician | Sebastian Schulherr |
 | Tenor Sax | Kenneth Dybisz, Robert Steen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

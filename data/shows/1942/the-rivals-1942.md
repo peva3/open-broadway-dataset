@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Lucius O'Trigger"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -173,9 +166,6 @@ people:
       name: "Watson Barratt"
       person_id: "109569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
@@ -240,6 +230,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Rivals
@@ -287,7 +283,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Malaprop | Mary Boland |
 | Sir Anthony Absolute | Walter Hampden |
 | Sir Lucius O'Trigger | Philip Bourneuf |
-| Sir Lucius O'Trigger | Philip Bourneuf |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -330,7 +325,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

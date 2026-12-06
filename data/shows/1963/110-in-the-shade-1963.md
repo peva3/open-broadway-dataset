@@ -559,10 +559,6 @@ people:
       name: "Mavis Ray"
       person_id: "77282"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "hair designer"
       name: "Michel Kazan"
       person_id: "79349"
@@ -840,10 +836,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1004,7 +1004,6 @@ No guest appearances recorded.
 | Lighting Designer | John Harvey |
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Michel Kazan |
 
 ## Producing and Management

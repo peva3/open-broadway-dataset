@@ -502,6 +502,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # We Interrupt This Program...
@@ -662,7 +668,6 @@ No orchestra credits recorded.
 | Audio Production | Dan Aron |
 | Produced in association with | ABC Entertainment |
 | Project Development | Richard Hummler |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

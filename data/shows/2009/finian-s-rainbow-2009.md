@@ -799,9 +799,6 @@ people:
       name: "Jorie Mars Malan"
       person_id: "59291"
   producers:
-    - role: "producer (2009 production)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Gail Lawrence"
       person_id: "37527"
@@ -1564,13 +1561,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1781,7 +1782,6 @@ No guest appearances recorded.
 | associate producer | Gail Lawrence |
 | executive producer | Nicole Kastrinos |
 | producer | Jack Viertel |
-| producer (2009 production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Kevin Spirtas |
 
 ## Stage Crew
@@ -1879,7 +1879,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Mark Mitchell |
 | Technical Supervision | Hudson Theatrical Associates, Neil A Mazzella |
 | magic & illusions consultant | Matthew Holtzclaw |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

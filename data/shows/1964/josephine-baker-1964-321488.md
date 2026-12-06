@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Aviv Dancers"
       person_id: "7844"
       billing: null
@@ -199,6 +192,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Josephine Baker
@@ -231,7 +230,6 @@ No pre-Broadway engagement recorded.
 | Performer | Geoffrey Holder |
 | Performer | Josephine Baker |
 | Performer | Aviv Dancers |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | The Larl Becham Trio |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -133,9 +133,6 @@ people:
       name: "Tom Gould"
       person_id: "105413"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Anne Strickland Squadron"
       person_id: "5922"
@@ -267,6 +264,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -360,7 +363,6 @@ No guest appearances recorded.
 | Associate Producer | AMAS Musical Theatre, Inc. |
 | Producer | Anne Strickland Squadron, Eric Krebs |
 | producer | Anne Strickland Squadron |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -395,7 +397,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics ("Nobody Knows You When You're Down and Out") | James Cox |
 | Featured Songs with Lyrics ("Ol' Man River") | Oscar Hammerstein II |
 | Production Conception | Crossroads Theatre Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

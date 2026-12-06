@@ -315,10 +315,6 @@ people:
       name: "Katherine Dunham"
       person_id: "62242"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -414,6 +410,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Carib Song
@@ -525,7 +527,6 @@ No guest appearances recorded.
 | Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management

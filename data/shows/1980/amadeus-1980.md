@@ -731,9 +731,6 @@ people:
       name: "Roger S. Berlind"
       person_id: "ibdbp-rogersberlind"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -1941,13 +1938,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2173,7 +2174,6 @@ No guest appearances recorded.
 | assistant stage manager | Richard Jay Alexander |
 | casting | Johnson Liff Associates |
 | company manager | Susan Gustafson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Merle Debuskey |
 | production coordinator | Brent Peek |
 | production photographer | Zoë Dominic |
@@ -2192,7 +2192,6 @@ No orchestra credits recorded.
 | Speech Consultant | Tim Monich |
 | World Premiere | National Theatre |
 | speech consultant | Timothy Monich |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

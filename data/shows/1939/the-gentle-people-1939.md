@@ -121,20 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Magruder"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Polack"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,6 +262,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gentle People
@@ -314,9 +306,7 @@ No pre-Broadway engagement recorded.
 | Judge | Grover Burgess |
 | Lammanawitz | Lee J Cobb |
 | Magruder | Karl Malden |
-| Magruder | Karl Malden |
 | Philip Anagnos | Roman Bohnen |
-| Polack | Martin Ritt |
 | Polack | Martin Ritt |
 | Stella Goodman | Sylvia Sidney |
 

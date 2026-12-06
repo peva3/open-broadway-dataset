@@ -130,9 +130,6 @@ people:
       name: "James Bailey"
       person_id: "51191"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Ltd. H.m. Tennent"
       person_id: "42811"
@@ -283,6 +280,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -368,7 +371,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. H.m. Tennent |
 
 ## Stage Crew
@@ -401,7 +403,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Katherine Hepburn's Dresses | Pierre Balmain |
 | Produced In Association With | H.M. Tennent, Ltd. |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shuberts |
 
 ## Box Office

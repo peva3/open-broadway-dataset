@@ -433,10 +433,6 @@ people:
       role: "Music Orchestrator"
       name: "Eddie Sauter"
       person_id: "26814"
-    - department: "writing"
-      role: "source material (based on the comic strip)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Carl Jablonski"
@@ -697,6 +693,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

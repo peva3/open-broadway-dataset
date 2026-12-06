@@ -280,9 +280,6 @@ people:
       name: "John A Leonard"
       person_id: "56723"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
@@ -311,9 +308,6 @@ people:
       name: "Sylvia Brennick"
       person_id: "102613"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "vocal coach"
       name: "Clive Vinson"
       person_id: "19191"
@@ -805,13 +799,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -932,7 +930,6 @@ No guest appearances recorded.
 | Producer | Elizabeth I McCann, James M Nederlander, Jerome Minskoff, Stephen Graham, The Shubert Organization |
 | associate producer | Sylvia Brennick |
 | producer | James M Nederlander |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jonathan Farkas |
 
 ## Stage Crew
@@ -947,7 +944,6 @@ No guest appearances recorded.
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Paul Mills Holmes |
 | Vocal Coach | Clive Vinson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
 | company manager | Jane Tamlyn |
 | general manager | Next Wave Management |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sir Gaston"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sir Harold"
       performer: "Carl Bixby"
       person_id: "14230"
@@ -152,6 +145,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Prison Bars
@@ -183,7 +179,6 @@ No pre-Broadway engagement recorded.
 | Lady Edithe | Octavia Hicks |
 | Performer | Nat Nazarro Jr. |
 | Richard Coeur de Lion | Horace Canning |
-| Sir Gaston | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sir Gaston | O. J. Gude, Jr. |
 | Sir Harold | Carl Bixby |
 

@@ -149,9 +149,6 @@ people:
       name: "Will Duke"
       person_id: "109946"
   producers:
-    - role: "producer (originally produced by)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (producer for complicite)"
       name: "Judith Dimant"
       person_id: "60682"
@@ -489,12 +486,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Encounter
@@ -583,7 +584,6 @@ No music credits recorded.
 | Producer | Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette &amp; Manny Klausner |
 | Producer for Complicite | Judith Dimant |
 | producer | Tom Viertel |
-| producer (originally produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (producer for complicite) | Judith Dimant |
 
 ## Stage Crew

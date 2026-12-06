@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Manon"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Burley"
       performer: "Albert Chapman"
       person_id: "2045"
@@ -1064,6 +1057,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bitter Sweet
@@ -1196,7 +1195,6 @@ No pre-Broadway engagement recorded.
 | Lieutenant Tranisch | Louis E Miller |
 | Lord Edgar James | Richard Thorpe |
 | Lotte | Zoe Gordon |
-| Manon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Manon (La Crevette) | Mireille |
 | Mr. Vale | Leslie Bannister |
 | Mrs. Millick; Chorus | Isabel Ohmead |

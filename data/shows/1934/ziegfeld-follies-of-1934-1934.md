@@ -1495,6 +1495,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ziegfeld Follies of 1934
@@ -1779,7 +1785,6 @@ No orchestra credits recorded.
 | Music | Ballard MacDonald, Billy Hill, Fred Allen, H I Phillips, Harry Tugend, Vernon Duke |
 | lyrics | E Y Harburg |
 | music | Harry Tugend |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

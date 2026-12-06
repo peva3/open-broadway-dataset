@@ -440,12 +440,6 @@ people:
       name: "Peter Riley"
       person_id: "pbp-peterriley"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
@@ -572,6 +566,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Pirates of Penzance
@@ -701,8 +702,6 @@ No design credits recorded.
 | Original Producer | D'Oyly Carte Opera Company |
 | Producer | James M Nederlander |
 | producer | James M Nederlander |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

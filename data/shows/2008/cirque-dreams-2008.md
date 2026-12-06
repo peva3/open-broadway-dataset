@@ -490,9 +490,6 @@ people:
       name: "Albert Nocciolino"
       person_id: "ibdbp-albertnocciolino"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -662,6 +659,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -811,7 +814,6 @@ No guest appearances recorded.
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Juniper Street Productions |
 | Stage Manager | Tricia Toliver |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Lane Marsh |
 | general manager | Alan Wasser Associates |
 | general press representative | The Publicity Office |
@@ -836,7 +838,6 @@ No orchestra credits recorded.
 | Production Design | Betsy Herst |
 | broadcast media/tv production | Fresh Produce Productions |
 | creator | Neil Goldberg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

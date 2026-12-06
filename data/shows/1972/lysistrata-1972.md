@@ -282,10 +282,6 @@ people:
       name: "Henry \"Bootsie\" Normand"
       person_id: "pbp-henrybootsienormand"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "bookwriter"
       name: "Michael Cacoyannis"
       person_id: "78515"
@@ -496,6 +492,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lysistrata

@@ -118,10 +118,6 @@ people:
       name: "Sidney Howard"
       person_id: "100109"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Designer"
       name: "Elsie de Wolfe, Inc."
       person_id: "pbp-elsiedewolfeinc"
@@ -190,6 +186,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ode to Liberty
@@ -259,7 +261,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Designer | Elsie de Wolfe, Inc. |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

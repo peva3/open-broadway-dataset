@@ -649,9 +649,6 @@ people:
       name: "Virginia Hymes"
       person_id: "107909"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Becky Flora"
       person_id: "8977"
@@ -800,10 +797,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -993,7 +993,6 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | dance captain | Tina Paul |
 | general manager | Mario De Maria |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | "Red" Seymour Press |
 | press representative | Becky Flora |
 | production stage manager | Herb Vogler |
@@ -1012,7 +1011,6 @@ No orchestra credits recorded.
 | Conducted | Eric Stern |
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

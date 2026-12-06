@@ -112,9 +112,6 @@ people:
       name: "Dwight Deere Wiman"
       person_id: "25974"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Dwight Deere Wiman"
       person_id: "25974"
@@ -182,6 +179,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bad Manners
@@ -253,7 +256,6 @@ No design credits recorded.
 | --- | --- |
 | Associated Producer | Dwight Deere Wiman |
 | Producer | William A. Brady, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Dwight Deere Wiman |
 
 ## Stage Crew

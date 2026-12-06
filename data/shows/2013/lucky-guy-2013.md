@@ -237,10 +237,6 @@ people:
       name: "Nora Ephron"
       person_id: "85185"
     - department: "direction"
-      role: "casting director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "marketing director"
       name: "Eric Schnall"
       person_id: "31247"
@@ -874,13 +870,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -973,7 +973,6 @@ No music credits recorded.
 | Fight Director | Thomas Schall |
 | Marketing Director | Eric Schnall |
 | associate director | Kamilah Forbes |
-| casting director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | George C Wolfe |
 | fight director | Thomas Schall |
 | marketing director | Eric Schnall |

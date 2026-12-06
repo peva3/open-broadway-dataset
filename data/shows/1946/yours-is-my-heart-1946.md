@@ -596,6 +596,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yours is My Heart
@@ -763,7 +769,6 @@ No orchestra credits recorded.
 | Lyrics | Harry Graham, Ira Cobb, Karl Farkas |
 | Music | Franz Lehár |
 | Music Adaption | Felix Guenther |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

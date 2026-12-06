@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hick"
-      performer: "Alan Gilbert"
-      person_id: "1823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Swanswine"
       performer: "Albert Linville"
       person_id: "2147"
@@ -471,13 +464,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Kenneth Utt"
-      person_id: "89528"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Katie"
       performer: "Elaine Barrow"
@@ -859,7 +845,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Tree Grows in Brooklyn
@@ -927,7 +916,6 @@ No pre-Broadway engagement recorded.
 | Girl in Mae's Place; Singer | Joan Kibrig |
 | Harry | Nathaniel Frey |
 | Hick | Alan Gilbert |
-| Hick | Alan Gilbert |
 | Hildy | Dody Heath |
 | Johnny Nolan | Johnny Johnston |
 | Judge; Old Clothes Man | Harland Dixon |
@@ -951,7 +939,6 @@ No pre-Broadway engagement recorded.
 | Singer | Johnny Ford |
 | Singer | Kenneth Utt |
 | Singer | Art Carroll |
-| Singer | Kenneth Utt |
 | Swanswine | Albert Linville |
 | Unnamed role | Joan Kibrig |
 | Unnamed role | Patti Milligan |

@@ -160,9 +160,6 @@ people:
       name: "Rollo Lloyd"
       person_id: "95552"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Barbour, Crimmins &amp; Bryant"
       person_id: "pbp-barbourcrimminsampbryant"
@@ -225,6 +222,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # It Is To Laugh
@@ -304,7 +307,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Barbour, Crimmins &amp; Bryant |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

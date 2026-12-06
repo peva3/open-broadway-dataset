@@ -286,9 +286,6 @@ people:
       name: "Noel Taylor"
       person_id: "85110"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Theatre Company"
       person_id: "pbp-newyorkcitytheatrecompany"
@@ -376,6 +373,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -484,7 +487,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

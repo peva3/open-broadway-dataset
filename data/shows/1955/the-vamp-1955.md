@@ -276,13 +276,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Barney Ostertag"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Pepe De+Chazza"
       person_id: "88796"
@@ -760,6 +753,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -797,7 +796,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aunt Hester | Sandyl Cordell |
-| Barney Ostertag | Paul Lipson |
 | Barney Ostertag | Paul Lipson |
 | Bessie Bisco | Bibi Osterwald |
 | Bluestone | Jack Harrold |

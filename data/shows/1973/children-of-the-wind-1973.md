@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Barry Goss"
       person_id: "8535"
       billing: null
@@ -232,6 +225,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Children of the Wind
@@ -266,7 +265,6 @@ No pre-Broadway engagement recorded.
 | Marvo the Wonder Dog | Marvo the Wonder Dog |
 | May Walker | Ann Thomas |
 | Performer | James Callahan |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barry Goss |
 
 Roles are alphabetical; the source does not preserve billing order.

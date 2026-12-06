@@ -962,7 +962,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Green Pastures
@@ -1174,7 +1177,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Design | Robert Edmond Jones |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

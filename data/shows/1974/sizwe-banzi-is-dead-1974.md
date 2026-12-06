@@ -135,9 +135,6 @@ people:
       name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
       person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Nina Seely"
       person_id: "84976"
@@ -319,6 +316,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -414,7 +414,6 @@ No music credits recorded.
 | Press Representative | Bud Westman, Solters / Sabinson / Roskin Inc., Ted Goldsmith |
 | Production Stage Manager | Nina Seely |
 | Stage Manager | Bryan Young |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Nina Seely |
 
 ## Orchestra

@@ -126,9 +126,6 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Brian Meister"
       person_id: "12913"
@@ -191,6 +188,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Appearing Nitely
@@ -276,7 +279,6 @@ No music credits recorded.
 | --- | --- |
 | Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Brian Meister |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Brian Meister |
 
 ## Orchestra

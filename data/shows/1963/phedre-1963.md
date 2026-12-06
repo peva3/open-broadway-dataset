@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Unnamed role"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Unnamed role"
       performer: "Alain Cuny"
       person_id: "1730"
       billing: null
@@ -155,9 +148,6 @@ people:
       name: "Jacques Dupont"
       person_id: "51018"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -249,7 +239,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Phedre
@@ -289,7 +282,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Alain Cuny |
 | Unnamed role | Florence Ennery |
 | Unnamed role | Marie Bell |
-| Unnamed role | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -332,7 +324,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

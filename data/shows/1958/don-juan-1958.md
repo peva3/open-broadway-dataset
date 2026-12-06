@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "La Violette"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ragotin"
       performer: "Andre Schlesser"
       person_id: "4554"
@@ -218,9 +211,6 @@ people:
       name: "Leon Gischia"
       person_id: "66211"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -327,7 +317,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Don Juan
@@ -372,7 +365,6 @@ No pre-Broadway engagement recorded.
 | Dona Elvira | Monique Chaumette |
 | Gusman | Georges Riquier |
 | Gusman; Poor Man | Georges Riquier |
-| La Violette | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | La Violette | Coussonneau |
 | M. Dimanche | Jean Paul Moulinot |
 | Matherine | Simone Bouchateau |
@@ -428,7 +420,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

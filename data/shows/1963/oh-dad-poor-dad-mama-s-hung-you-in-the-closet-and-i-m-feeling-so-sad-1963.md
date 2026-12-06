@@ -149,10 +149,6 @@ people:
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
@@ -161,9 +157,6 @@ people:
       name: "Thomas Skelton"
       person_id: "104756"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
@@ -309,14 +302,12 @@ No guest appearances recorded.
 | --- | --- |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Thomas Skelton |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Roger L Stevens |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

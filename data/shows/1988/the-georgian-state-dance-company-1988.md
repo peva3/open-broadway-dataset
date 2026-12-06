@@ -596,6 +596,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Georgian State Dance Company
@@ -756,7 +762,6 @@ No music credits recorded.
 | Interpreter | Natasha Ivanova, Zakhariy Megreshvili |
 | Produced in Association with | Classical Artists International |
 | Tour Manager | Natasha Ivanova |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

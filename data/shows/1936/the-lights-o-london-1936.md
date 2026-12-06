@@ -191,9 +191,6 @@ people:
       name: "Emily Stoner"
       person_id: "30791"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Music Project of the WPA"
       person_id: "pbp-federalmusicprojectofthewpa"
@@ -258,6 +255,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Lights o' London
@@ -349,7 +352,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Music Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

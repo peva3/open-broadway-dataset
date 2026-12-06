@@ -443,12 +443,6 @@ people:
       name: "Jean Doumanian Productions"
       person_id: "ibdbp-jeandoumanianproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -922,13 +916,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1098,8 +1096,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Tom Senter |
 | dance captain | Christian Borle |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Miller Music Services |
 | press representative | Bill Evans +Associates |
 | production photographer | Joan Marcus |

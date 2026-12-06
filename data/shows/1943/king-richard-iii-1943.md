@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir James Blunt"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -232,10 +225,6 @@ people:
       role: "Director"
       name: "George Coulouris"
       person_id: "38546"
-    - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -313,6 +302,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # King Richard III
@@ -362,7 +357,6 @@ No pre-Broadway engagement recorded.
 | Scrivener | Bertram Tanswell |
 | Second Messenger | Eugene Stuckmann |
 | Sir James Blunt | John Ford |
-| Sir James Blunt | John Ford |
 | Sir James Tyrrel | Herbert Ratner |
 | Sir Richard Ratcliffe | John Parrish |
 | Sir William Catesby | Ralph Clanton |
@@ -400,7 +394,6 @@ No music credits recorded.
 | Lighting Designer | Jean Rosenthal |
 | Scenic Designer | Motley |
 | lighting designer | Jean Rosenthal |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

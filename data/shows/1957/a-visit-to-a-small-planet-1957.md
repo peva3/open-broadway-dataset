@@ -193,10 +193,6 @@ people:
       name: "Cyril Ritchard"
       person_id: "20275"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
@@ -340,7 +336,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-05"
+  - id: "tony-1957-scenic-designer-05-bway-322937"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -388,6 +384,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -478,7 +480,6 @@ No music credits recorded.
 | Sound Design | Masque Sound Engineering Company |
 | Sound Designer | Masque Sound Engineering Company |
 | scenic designer | Oliver Smith |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -515,7 +516,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | The Emotional and Rather Alarming Vibrations Electronically Created | Bebe Barron, Louis Barron |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

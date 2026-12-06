@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Syncopated Bully Girls"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Stoddard"
       performer: "Ada Lytton Barbour"
       person_id: "701"
@@ -220,6 +213,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # He Loved the Ladies
@@ -260,7 +256,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Buckland | Gertrude Fowler |
 | Mrs. Stoddard | Ada Lytton Barbour |
 | Phillipa Lee | Isabel Dawn |
-| Syncopated Bully Girls | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Syncopated Bully Girls | Cora Youngblood Corson's Band |
 | Wallin | Thomas V Morrison |
 

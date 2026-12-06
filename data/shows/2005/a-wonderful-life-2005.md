@@ -642,10 +642,6 @@ people:
       name: "Peter Gregus"
       person_id: "89190"
     - department: "design"
-      role: "make-up designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Bones Malone"
       person_id: "12375"
@@ -899,6 +895,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Wonderful Life
@@ -1063,7 +1065,6 @@ No guest appearances recorded.
 | Sound Design | Bones Malone |
 | Sound Designer | Bones Malone |
 | lighting designer | Kirk Bookman |
-| make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | poster designer | Frank Verlizzo |
 | scenic designer | Steven Capone |
 | sound designer | Bones Malone |

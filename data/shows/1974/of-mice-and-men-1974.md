@@ -169,10 +169,6 @@ people:
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
@@ -278,6 +274,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Of Mice and Men
@@ -367,7 +370,6 @@ No guest appearances recorded.
 | Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

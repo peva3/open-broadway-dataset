@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Cristina Hoyos"
       person_id: "20054"
@@ -314,6 +307,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Manuela Vargas
@@ -358,7 +357,6 @@ No pre-Broadway engagement recorded.
 | Guitarists | Pepe Sanchez |
 | Guitarists | Jose Cala "El poeta" |
 | Singer | Manolo Mairena |
-| Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singer | Naranjito de Triana |
 | Singer | Fosforito |
 

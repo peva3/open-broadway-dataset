@@ -1153,13 +1153,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1426,7 +1430,6 @@ No guest appearances recorded.
 | Produced in Association with | Allen M Shore, Fred H. Krones, Momentum Productions, Inc. |
 | Rehearsal Pianist | Ian Herman |
 | Video Design | batwin + robin productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video | Inc. Batwin & Robin Productions |
 
 ## Box Office

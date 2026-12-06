@@ -233,9 +233,6 @@ people:
       name: "Ian Calderon"
       person_id: "47902"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -526,10 +523,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -637,7 +637,6 @@ No music credits recorded.
 | Producer | The Joseph Papp Public Theater / New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | The New York Shakespeare Festival Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -286,6 +286,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # An Almost Perfect Person
@@ -409,7 +415,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Ms. Dewhurst's portrait | Robert Lichtman |
 | Photographer | Clifford Moore |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

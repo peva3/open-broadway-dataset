@@ -428,12 +428,6 @@ people:
       name: "Arianna Alberghini"
       person_id: "ibdbp-ariannaalberghini"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "assistant to mr. stein"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -1120,13 +1114,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1291,7 +1289,6 @@ No guest appearances recorded.
 | Stage Manager | Karen Armstrong, Kate Riddle, Rick Steiger |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Grey Entertainment & Media |
-| assistant to mr. stein | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. hould-ward | Claudia Stephens |
 | casting | Amy Schecter |
 | company manager | Kim Sellon |
@@ -1299,7 +1296,6 @@ No guest appearances recorded.
 | marketing consultant | Hayley Sumner |
 | music contractor | John Monaco |
 | music preparation | Emily Grishman |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Carol Rosegg |
 | production stage manager | Beverley Randolph |
 | production supervisor | Craig Jacobs |
@@ -1330,7 +1326,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Paul Ford |
 | Synthesizer | Joshua Rosenblum, Ted Sperling |
 | rehearsal pianist | Paul Ford |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

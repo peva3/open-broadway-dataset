@@ -465,9 +465,6 @@ people:
       name: "Phyllis Della"
       person_id: "90032"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
@@ -487,9 +484,6 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -1311,13 +1305,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1475,7 +1473,6 @@ No guest appearances recorded.
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Capital Cities / ABC Inc., Roger Berlind, Scott Rudin, The Shubert Organization |
 | producer | Scott Rudin |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1499,7 +1496,6 @@ No guest appearances recorded.
 | associate company manager | Elizabeth M Blitzer |
 | casting | Wendy Ettinger |
 | company manager | Nina Skriloff |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Philip+Rinaldi+Publicity |
 | production stage manager | Beverley Randolph |
 | technical supervisor | Fred Gallo Jr. |
@@ -1542,7 +1538,6 @@ No guest appearances recorded.
 | Orchestra Contractor | Ronald Sell |
 | Produced by Arrangement with | Lincoln Center Theater |
 | lct artistic associate | Ira Weitzman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

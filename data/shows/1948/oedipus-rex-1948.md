@@ -56,10 +56,6 @@ people:
   standbys: []
   creative:
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Sophocles"
       person_id: "pbp-sophocles"
@@ -76,9 +72,6 @@ people:
       name: "Sebba"
       person_id: "ibdbp-sebba"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Incorporated"
       person_id: "103985"
@@ -152,6 +145,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Oedipus Rex
@@ -228,7 +227,6 @@ No music credits recorded.
 | Original Producer | Habimah |
 | Producer | American Fund for Palestinian Institutions, Theatre Incorporated |
 | producer | Incorporated |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -713,9 +713,6 @@ people:
       name: "Jane C Nussbaum"
       person_id: "52500"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Ben Rosenberg"
       person_id: "9282"
@@ -1185,10 +1182,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1440,7 +1440,6 @@ No guest appearances recorded.
 | costume supervisor | Jane Greenwood |
 | dance captain | Eleonore Treiber |
 | general manager | Victor Samrock |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestra personnel manager | Morris Stonzek |
 | press representative | Bob Ullman |
 | production stage manager | Terence Little |

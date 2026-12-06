@@ -175,10 +175,6 @@ people:
   standbys: []
   creative:
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Louis LaRusso II"
       person_id: "pbp-louislarussoii"
@@ -258,9 +254,6 @@ people:
       name: "Norman Maibaum"
       person_id: "85446"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. torres"
       name: "Danny Aiello III"
       person_id: "21142"
@@ -385,6 +378,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -505,7 +504,6 @@ No music credits recorded.
 | Press | Louise Weiner Ment |
 | Press Representative | Louise Weiner Ment, Patricia McLean Krawitz |
 | Production Stage Manager | Jack Gianino |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Shyler Nepveux |
 | assistant to mr. torres | Danny Aiello III |
 | company manager | Steven Suskin |

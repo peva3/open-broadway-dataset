@@ -454,9 +454,6 @@ people:
       name: "Tsinghua Culture Media Corp"
       person_id: "106284"
   crew:
-    - role: "advertising & marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "James Harker"
       person_id: "51619"
@@ -638,7 +635,8 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
 ---
 
 # Amelie
@@ -802,7 +800,6 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | James Harker |
 | Stage Manager | Cherie B. Tay |
-| advertising & marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Stephen Kopel C.S.A. |
 | company manager | Kimberly Shaw |
 | creative consultant | Tony Taccone |

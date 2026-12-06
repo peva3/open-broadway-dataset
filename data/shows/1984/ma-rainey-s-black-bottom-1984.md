@@ -313,12 +313,6 @@ people:
       name: "Nicholas Paleologos"
       person_id: "pbp-nicholaspaleologos"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Bert Andrews"
       person_id: "9814"
@@ -705,13 +699,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -841,10 +839,8 @@ No guest appearances recorded.
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | K White |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general managers | Susan Sampliner |
 | casting | Meg Simon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
 | production photographer | Bert Andrews |
 | production stage manager | Mortimer Halpern |
@@ -867,7 +863,6 @@ No guest appearances recorded.
 | Featuring "Trust No Man" written by | Lillian Hardeway Henderson |
 | Photographer | Bert Andrews |
 | associate to the production | Georgianne Walken |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

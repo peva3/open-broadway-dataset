@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Valentine"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,6 +269,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love for Love
@@ -322,7 +321,6 @@ No pre-Broadway engagement recorded.
 | Scandal | George Hayes |
 | Sir Sampson Legend | Malcolm Keen |
 | Tattle | Cyril Ritchard |
-| Valentine | John Gielgud |
 | Valentine | John Gielgud |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -1193,13 +1193,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Stanley Simmons"
-      person_id: "100957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doorman at Trocadero; Singer"
       performer: "William C Smith"
       person_id: "110339"
@@ -1580,6 +1573,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Show Boat
@@ -1633,7 +1633,6 @@ No pre-Broadway engagement recorded.
 | Child | Miriam Quinn |
 | Child | Roland Gamble |
 | Dahomey Queen; Sal | Pearl Primus |
-| Dancer | Stanley Simmons |
 | Dancer | Stanley Simmons |
 | Dancer | Terry Dawson |
 | Dancer | Betty Jane Geiskopf |

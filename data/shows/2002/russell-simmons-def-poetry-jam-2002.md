@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Poet"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Poet"
       performer: "Beau Sia"
       person_id: "8942"
       billing: null
@@ -220,9 +213,6 @@ people:
       name: "Valerie Marcus"
       person_id: "106615"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Kimora Lee Simmons"
       person_id: "63875"
@@ -260,9 +250,6 @@ people:
       name: "Home Box Office, Inc."
       person_id: "pbp-homeboxofficeinc"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alise Elliott Smith"
       person_id: "3578"
@@ -558,12 +545,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Russell Simmons Def Poetry Jam
@@ -599,7 +589,6 @@ No pre-Broadway engagement recorded.
 | Poet | Black Ice |
 | Poet | Georgia Me |
 | Poet | Mayda del Valle |
-| Poet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Poet | Beau Sia |
 | Poet | Lemon |
 | Poet | Poetri |
@@ -670,7 +659,6 @@ No music credits recorded.
 | executive producer | Roy Gabay |
 | producer | Russell Simmons |
 | producer (in association with) | Kimora Lee Simmons |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -692,7 +680,6 @@ No music credits recorded.
 | company manager | Cheryl Dennis |
 | general manager | Roy Gabay+Theatrical Management |
 | marketing | Tracey Mendelsohn |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Inc. Theatersmith |
 | production photographer | Carol Rosegg |
 | production stage manager | Alise Elliott Smith |
@@ -716,7 +703,6 @@ No orchestra credits recorded.
 | Poetry | Beau Sia, Georgia Me, Mayda del Valle, Staceyann Chin, Steve Colman, Suheir Hammad |
 | Production Supervision | Christopher C Smith |
 | poet | Beau Sia |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

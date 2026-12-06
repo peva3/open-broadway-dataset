@@ -526,12 +526,6 @@ people:
       name: "Woodie King Jr."
       person_id: "112103"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Breeha Clarke"
       person_id: "12697"
@@ -741,6 +735,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Reggae
@@ -902,13 +902,11 @@ No guest appearances recorded.
 | Production Assistant | Bob Phillips, Julio Mario Santo Domingo, Mark Fitzgibbons, Michael Goodman |
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Lee Murray |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Breeha Clarke |
 | casting | Mae Washington |
 | company manager | Dennis Purcell |
 | dance captain | Lewis Whitlock |
 | general manager | Ken Myers |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Joe Wilder |
 | musical coordinator | Dennis Lopez |
 | press representative | Cheryl Sue Dolby |

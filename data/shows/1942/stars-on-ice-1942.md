@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Boy"
       performer: "Adolph Davidson"
       person_id: "1117"
@@ -763,6 +756,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Stars on Ice
@@ -867,7 +866,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Jane Yeo |
 | Performer | Mayita Montez |
 | Performer | Meryl Baxter |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Monte Stott |
 | Performer | Neil Rose |
 | Performer | Paul Castle |

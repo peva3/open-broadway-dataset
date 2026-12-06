@@ -614,10 +614,6 @@ people:
       name: "Hershy Kay"
       person_id: "46901"
     - department: "writing"
-      role: "source material (based on novel)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "bookwriter"
       name: "Lillian Hellman"
       person_id: "67412"
@@ -803,7 +799,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-costume-designer-04"
+  - id: "tony-1957-costume-designer-04-bway-3819"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -839,7 +835,7 @@ awards:
     note: "Book by Lillian Hellman, music by Leonard Bernstein, lyrics by Richard Wilbur. Produced by Ethel Linder Reiner in association with Lester Osterman, Jr"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-05"
+  - id: "tony-1957-scenic-designer-05-bway-3819"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -890,6 +886,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

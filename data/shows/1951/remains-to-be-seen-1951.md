@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Morris Rosenberg"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -402,6 +395,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -450,7 +449,6 @@ No pre-Broadway engagement recorded.
 | Hideo Hayakawa | Harry Shaw Lowe |
 | Jody Revere | Janis Paige |
 | Lieutenant Casey | Kirk Brown Jr. |
-| Morris Rosenberg | Paul Lipson |
 | Morris Rosenberg | Paul Lipson |
 | Mrs. Bright | Edith Bell |
 | Patrolman Johnson | John Bouie |

@@ -924,7 +924,7 @@ The offline and reference-book leads are catalogued in
 [research/archival-and-reference-leads.md](../research/archival-and-reference-leads.md).
 The strongest are the American *Theatre World* annuals (1944–45 onward;
 complete Broadway and Off-Broadway casts), the already-cached *Best Plays*
-yearbooks (74 files, but only directors extracted so far), *The New York Times
+yearbooks (74 files; cast, producers and directors already mined), *The New York Times
 Theater Reviews 1920–1970*, *Cue* magazine (1932–1980 listings), and the
 Actors' Equity and Local 802 records for contracts, understudies and orchestra
 rosters. The producer papers at WCFTR and the Shubert Archive are the best
@@ -936,20 +936,20 @@ tables below; the counts stay unchanged until a pilot is run.
 
 ## Coverage ceiling
 
-Measured on all 7,360 rendered productions after the Playbill award build.
+Measured on all 7,360 rendered productions after the credit cleanup (6 December 2026).
 
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
-| cast | 7,081 | 279 | 4 of the 280 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
-| creative | 7,230 | 130 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows and live IBDB pages added 3 more. The rest are concert, dance and variety bills with no book or designers. |
-| producers | 7,128 | 232 | 118 of the 234 gaps are pre-1950; the seed and Playbill both lack a producer line for them, archived IBDB pages added 22 more shows, live IBDB pages added 5, and the Best Plays yearbooks supplied 3 (*The White Eagle*, *The Phantom Lover*, *The Second Little Show*). |
-| crew | 4,283 | 3,077 | 2,889 of the 3,086 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 96 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping, and the finished live IBDB sweep added 43 more shows. |
-| understudies | 2,555 | 4,805 | 3,392 of 4,806 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows and live IBDB pages added 53. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
+| cast | 7,081 | 279 | 4 of the 279 were filled from Variety opening reviews and 10 more from archived IBDB pages; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
+| creative | 7,229 | 131 | Writers now render: the renderer previously kept only music, direction and design in `people.creative`, so playwright, bookwriter, librettist and adapter rows were stored but invisible. Adding a `writing` department (and Playbill page credits for pages that expose labelled rows) took the gap from 348 to 147; 13,335 writing rows are now written, and archived IBDB pages added 11 more shows and live IBDB pages added 3 more. The rest are concert, dance and variety bills with no book or designers. |
+| producers | 7,115 | 245 | 118 of the 245 gaps are pre-1950; the seed and Playbill both lack a producer line for them, archived IBDB pages added 22 more shows, live IBDB pages added 5, and the Best Plays yearbooks supplied 3 (*The White Eagle*, *The Phantom Lover*, *The Second Little Show*). |
+| crew | 4,282 | 3,078 | 2,889 of the 3,078 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. House and business staff had been *stored* all along but classified as `production`, which the renderer drops unless the role contains `producer`; reclassifying general/company managers, press, publicity, casting and advertising as `crew` made **34,870 previously invisible credit rows** render and added 115 productions to the crew bucket. Archived IBDB pages then added 96 more shows, and classifying supervisory, coaching and programming staff (technical supervisor, production photographer, dance captain, dialect coach, music contractor, programmer) as crew rendered 6,229 more rows the renderer had been dropping, and the finished live IBDB sweep added 43 more shows. |
+| understudies | 2,555 | 4,805 | 3,392 of 4,805 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. One production (*Streamers*, 1976) gained five covers from an archived Vault page, and archived IBDB pages added 79 more shows and live IBDB pages added 53. The scanned programmes were searched for `(Understudy)`/`(Standby)`/`(Swing)` notes: only 9 of the 83 Broadway ones carry any, and each resolves to a non-Broadway programme, a production already credited (*Show Boat* 1994), or an editorial article — 0 rows. |
 | orchestra | 938 | 6,422 | 3,330 of 6,422 explicit gaps opened 1920–1949. Pit players are named only when a production published a full roster; Playbill does this for 813 shows, archived IBDB pages added 105 more with full rosters and live IBDB pages added 20; classifying `concert master`, `musician` and `music arrangement` rows recovered a further 20 shows, and IBDB is the only other compiled source. A strict instrument-roster test over the scans fires on 2 of 616 OCR texts, and the only corpus match is a false regional title hit — 0 rows. Historical newspaper archives that might print pit rosters are blocked: NYS Historic Newspapers, Elephind, HathiTrust (all Cloudflare 403), fultonhistory (406/browser-only), UT Austin (Anubis challenge). |
 | people | 7,315 | 45 | Productions with no credited person at all: announced-but-unopened, dance and one-off events. |
 | Wikipedia article | 3,561 | 3,799 | The search API finds no article for sampled misses; most are 1920s–40s flops with no encyclopedia coverage. |
 | plot | 2,966 | 4,394 | Wikipedia plot (2,314) plus the Playbill synopsis fallback (652 net). Both sources are exhausted: the remaining shows are 1920s–40s flops with no article and Playbill pages that print no synopsis. |
-| weekly box office | 1,932 | 5,428 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,525 weeks). Playbill's table begins in 1985 and covers 1,636 later productions. The Broadway League's weekly table, embedded in every IBDB production page, covers 1980-81 onward and added a series to **256 more productions and 8,256 weeks** (55,430 → 63,686). 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print; Variety's own 1962–1964 volumes and Billboard 1962+ were measured and yield nothing (see the rejected table). |
+| weekly box office | 1,932 | 5,428 | 247 productions gained a series from Variety's printed 1948–1961 reports (2,525 weeks). Playbill's table begins in 1985 and covers 1,636 later productions. The Broadway League's weekly table, embedded in every IBDB production page, covers 1980-81 onward and added a series to **256 more productions and 8,291 weeks** (55,430 → 63,721). 1962–1984 and most pre-1948 runs exist only in paywalled trade press and print; Variety's own 1962–1964 volumes and Billboard 1962+ were measured and yield nothing (see the rejected table). |
 
 ### Proven ceilings — where a page exists it prints nothing
 
@@ -961,11 +961,11 @@ those pages carry a row in that bucket:
 | Bucket | Missing | Page on disk | Page lists a row there |
 | --- | ---: | ---: | ---: |
 | cast | 279 | 142 | **0** |
-| understudies | 4,806 | 4,167 | **0** |
+| understudies | 4,805 | 4,167 | **0** |
 | orchestra | 6,422 | 5,662 | **0** |
-| crew | 3,086 | 2,613 | **0** |
-| producers | 234 | 96 | **0** |
-| creative | 130 | 87 | **0** |
+| crew | 3,078 | 2,613 | **0** |
+| producers | 245 | 96 | **0** |
+| creative | 131 | 87 | **0** |
 
 The zero column is the point: wherever the production page was fetched, it prints
 nothing in the empty bucket, so the gap is a fact about the source rather than a

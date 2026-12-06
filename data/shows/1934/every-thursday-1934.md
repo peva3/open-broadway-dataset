@@ -126,9 +126,6 @@ people:
       name: "Ackerman Studio"
       person_id: "639"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Wee and Leventhal, Inc"
       person_id: "pbp-weeandleventhalinc"
@@ -190,6 +187,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Every Thursday
@@ -266,7 +269,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Wee and Leventhal, Inc |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

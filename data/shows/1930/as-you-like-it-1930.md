@@ -43,9 +43,6 @@ people:
       name: "William Shakespeare"
       person_id: "111483"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Chicago Civic Shakespeare Society"
       person_id: "pbp-chicagocivicshakespearesociety"
@@ -108,6 +105,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # As You Like It
@@ -165,7 +166,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Chicago Civic Shakespeare Society |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

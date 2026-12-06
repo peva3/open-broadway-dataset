@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl (Ensemble)"
       performer: "Berry Earle"
       person_id: "9808"
@@ -694,6 +687,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A la Carte
@@ -778,7 +777,6 @@ No pre-Broadway engagement recorded.
 | Performer | Marian Hamilton |
 | Performer | Maude Powers |
 | Performer | Maxine Lewis |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Kotchetovski |
 | Performer | Myrtle Allen |
 | Performer | Myrtle Hayes |

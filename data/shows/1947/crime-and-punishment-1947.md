@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rodion Romanitch Raskolnikoff"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Priest"
       performer: "Sandy Campbell"
       person_id: "98533"
@@ -543,6 +536,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -616,7 +612,6 @@ No pre-Broadway engagement recorded.
 | Porfiri Petrovitch | Vladimir Sokoloff |
 | Priest | Sandy Campbell |
 | Pulcheria Alexandrovna | Alice John |
-| Rodion Romanitch Raskolnikoff | John Gielgud |
 | Rodion Romanitch Raskolnikoff | John Gielgud |
 | Simon Zaharitch Marmeldoff | Sanford Meisner |
 | Sonia | Dolly Haas |

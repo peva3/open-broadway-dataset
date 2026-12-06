@@ -1650,13 +1650,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1946,7 +1950,6 @@ No guest appearances recorded.
 | prop supervisor | Kathy Fabian |
 | special effects design | Jeremy Chernick |
 | technical supervision | Lily Twining |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video design | Dan Scully |
 
 ## Box Office

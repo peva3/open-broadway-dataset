@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alan Anderson"
       person_id: "1747"
       billing: null
@@ -236,13 +229,6 @@ people:
     - character: "Performer"
       performer: "Claude Watson"
       person_id: "90493"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
-      performer: "Gary Merrill"
-      person_id: "90501"
       billing: null
       start: null
       end: null
@@ -743,6 +729,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # This Is the Army
@@ -802,13 +794,11 @@ No pre-Broadway engagement recorded.
 | Performer | Arthur Atkins |
 | Performer | Louis Salmon |
 | Performer | Marion Brown |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Norman Van Emburgh |
 | Performer | Anthony Ross |
 | Performer | Philip Truex |
 | Performer | Belmonte Cristiani |
 | Performer | Claude Watson |
-| Performer | Gary Merrill |
 | Performer | Howard Brooks |
 | Performer | Jules Oshins |
 | Performer | Juss Addiss |

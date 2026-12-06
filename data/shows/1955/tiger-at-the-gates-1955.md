@@ -447,7 +447,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-director-play-or-musical-02"
+  - id: "tony-1956-director-play-or-musical-02-bway-322908"
     award: "tony"
     year: 1956
     category: "Director [Play or Musical]"
@@ -551,10 +551,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

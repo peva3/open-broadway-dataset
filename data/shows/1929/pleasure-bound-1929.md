@@ -639,13 +639,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Revenue Officer"
-      performer: "James Thompson"
-      person_id: "89523"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dolly; Ensemble"
       performer: "Rosalind Wishon"
       person_id: "95992"
@@ -777,9 +770,6 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -847,6 +837,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pleasure Bound
@@ -935,7 +931,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lucille Osborn |
 | First Girl; Ensemble | Betty Dair |
 | First Revenue Officer | James Thompson |
-| First Revenue Officer | James Thompson |
 | Fourth Girl | Sheila Burke |
 | Fourth Girl; Ensemble | Sheila Burke |
 | Herman Pfeiffer | Jack Pearl |
@@ -1021,7 +1016,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

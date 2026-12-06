@@ -633,10 +633,6 @@ people:
       name: "Anna Sokolow"
       person_id: "5696"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
       person_id: "4089"
@@ -755,6 +751,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Copper and Brass
@@ -908,7 +910,6 @@ No guest appearances recorded.
 | Lighting Designer | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Alvin Colt |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jean Eckart |
 
 ## Producing and Management

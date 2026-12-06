@@ -146,9 +146,6 @@ people:
       name: "John Gromada"
       person_id: "57599"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -165,9 +162,6 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -357,6 +351,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -448,7 +448,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Kathy Levin, Robert Whitehead, Roger L Stevens, The American National Theatre and Academy |
 | producer | Robert Whitehead |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -460,7 +459,6 @@ No music credits recorded.
 | Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Jay Adler |
 | Stage Manager | Dianne Trulock |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson |
 | press representative | Shirley+Herz+Associates |

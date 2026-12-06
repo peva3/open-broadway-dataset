@@ -261,6 +261,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -374,7 +380,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Legal Counsel | Donald Kaplan, Grubman, Indursky, and Schindler, P.C., Raoul Lionel Felder |
 | associate to joseph harris | Nancy Simmons |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

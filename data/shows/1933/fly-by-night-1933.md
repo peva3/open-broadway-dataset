@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Man"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -211,6 +204,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fly By Night
@@ -249,7 +245,6 @@ No pre-Broadway engagement recorded.
 | Irene | Florence Arlington |
 | Jim | Paul Guilfoyle |
 | Ruth | Ruth Nugent |
-| Second Man | Anthony Ross |
 | Second Man | Anthony Ross |
 | Toby | Edgar Nelson |
 

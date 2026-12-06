@@ -289,10 +289,6 @@ people:
       name: "Judith Abbott"
       person_id: "60666"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "hair designer"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
@@ -482,10 +478,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -602,7 +602,6 @@ No music credits recorded.
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | hair designer | D Rusty Bonaccorso |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -139,9 +139,9 @@ people:
       name: "Clarke Silvernail"
       person_id: "18740"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+    - role: "Producer"
+      name: "the Messrs Shubert"
+      person_id: "pbp-themessrsshubert"
     - role: "Producer"
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
@@ -203,6 +203,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "bestplays"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Such Is Life
@@ -277,8 +286,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Producer | Messrs. Shubert (Lee and J. J.), the Messrs Shubert |
 
 ## Stage Crew
 
@@ -325,4 +333,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192710000burn): cast, production credit or director from the season's play list.
 - `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/such-is-life-10353): opening-night credits, orchestra and understudies.

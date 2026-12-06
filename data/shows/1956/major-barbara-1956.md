@@ -347,7 +347,7 @@ synopsis:
   source: "playbill"
   url: "https://playbill.com/production/major-barbara-martin-beck-theatre-vault-0000008271"
 awards:
-  - id: "tony-1957-costume-designer-03"
+  - id: "tony-1957-costume-designer-03-bway-323494"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -421,6 +421,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -558,9 +565,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

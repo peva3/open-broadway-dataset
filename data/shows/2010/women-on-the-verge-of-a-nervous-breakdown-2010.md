@@ -690,9 +690,6 @@ people:
       name: "Benjamin C. Travis"
       person_id: "ibdbp-benjaminctravis"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Bob Boyett"
       person_id: "11941"
@@ -1274,13 +1271,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1477,7 +1478,6 @@ No guest appearances recorded.
 | Musical Theater Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
 
 ## Stage Crew
@@ -1580,7 +1580,6 @@ No guest appearances recorded.
 | reed 1 | Todd Groves |
 | reed 2 | Dan Willis |
 | reed 3 | Alden Banta |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -215,10 +215,6 @@ people:
       name: "Eva LeGallienne"
       person_id: "32624"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
@@ -297,6 +293,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Cherry Orchard
@@ -386,7 +389,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

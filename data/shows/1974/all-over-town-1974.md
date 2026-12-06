@@ -278,9 +278,6 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -392,7 +389,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # All Over Town
@@ -509,7 +509,6 @@ No music credits recorded.
 | Press Representative | Ellen Levene, Marilynn LeVine |
 | Production Stage Manager | Barbara Mae Phillips, Frank Marino |
 | Stage Manager | Barbara Mae Phillips, Ron Abbott |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Barbara Mae Phillips |
 
 ## Orchestra

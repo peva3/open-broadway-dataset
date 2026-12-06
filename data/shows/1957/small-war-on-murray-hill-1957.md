@@ -212,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Galway"
-      performer: "Elliot Sullivan"
-      person_id: "90498"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,9 +257,6 @@ people:
       name: "Irene Sharaff"
       person_id: "48549"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -349,7 +339,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1957-costume-designer-04"
+  - id: "tony-1957-costume-designer-04-bway-321279"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -370,7 +360,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-01"
+  - id: "tony-1957-scenic-designer-01-bway-321279"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -412,6 +402,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -466,7 +459,6 @@ No pre-Broadway engagement recorded.
 | Samuel Judah | Francis Compton |
 | Sentry | Bill Becker |
 | Sergeant Galway | Elliot Sullivan |
-| Sergeant Galway | Elliot Sullivan |
 | Soldier | Warner LeRoy |
 | Soldier | Leo Bloom |
 | Susan Lindley | Patricia Bosworth |
@@ -512,7 +504,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

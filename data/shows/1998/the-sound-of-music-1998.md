@@ -778,12 +778,6 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
   crew:
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -1690,13 +1684,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1935,14 +1933,12 @@ No guest appearances recorded.
 | company manager | Kathy Lowe |
 | dialect coach | Deborah Hecht |
 | general manager | Richard Frankel Productions |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
 | press representative | Cromarty and Company |
 | production manager | Peter Fulbright |
 | production supervisor | Beverley Randolph |
 | promotions | Scott Walton |
 | stage manager | Ira Mont |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -2020,7 +2016,6 @@ No guest appearances recorded.
 | The Mother Abbess | Patti Cohenour |
 | The Trio of the Saengerbund of Herwegan | Ann Brown, Gina Ferrall, Joan Susswein Barber |
 | Ursula | Lynn C Pinto |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

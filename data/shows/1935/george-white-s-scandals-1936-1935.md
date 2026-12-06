@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Selassie and His Army\" Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pedestrian"
       performer: "Alice Carleton"
       person_id: "3188"
@@ -1083,6 +1076,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # George White's Scandals [1936]
@@ -1126,7 +1125,6 @@ No pre-Broadway engagement recorded.
 | "Rigoletto" Assistant | Edna Page |
 | "Rigoletto" Assistant; Pedestrian | Alice Carleton |
 | "Rigoletto" Performer | Eugene Howard |
-| "Selassie and His Army" Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "Selassie and His Army" Performer | Sam, Ted & Ray |
 | "Selassie and His Army" Performer | Sam, Ted &amp; Ray |
 | "The Buxom Mrs. Bascom" Performer | Cliff Edwards |

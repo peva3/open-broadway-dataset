@@ -204,12 +204,6 @@ people:
       name: "The Hampstead Theatre"
       person_id: "pbp-thehampsteadtheatre"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
@@ -561,13 +555,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,8 +678,6 @@ No music credits recorded.
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Dan Hild |
 | Technical Supervisor | Harris Production Services |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
 | general manager | Joseph Harris |
 | general press representative | Shirley+Herz+Associates |
@@ -701,7 +696,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Joseph Harris |
 | Technical | Harris Production Services |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

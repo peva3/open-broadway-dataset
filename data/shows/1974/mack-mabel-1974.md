@@ -587,9 +587,6 @@ people:
       name: "Jack Schlissel"
       person_id: "50635"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to miss zipprodt"
       name: "Ben Benson"
       person_id: "9138"
@@ -761,7 +758,8 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
 ---
 
 # Mack & Mabel
@@ -940,7 +938,6 @@ No guest appearances recorded.
 | assistant to mr. schlissel | Mark Bramble |
 | assistant to mr. wagner | Marjorie Kellogg |
 | dance captain | Sandra Brewer |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bud Westman |
 | production stage manager | Marnel Sumner |
 | production supervisor | Lucia Victor |

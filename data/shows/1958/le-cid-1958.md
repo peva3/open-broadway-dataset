@@ -171,9 +171,6 @@ people:
       name: "Leon Gischia"
       person_id: "66211"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -280,7 +277,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Le Cid
@@ -373,7 +373,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Three Coyotes"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Engineer"
       performer: "Alden Aldrich"
       person_id: "2355"
@@ -894,6 +887,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -991,7 +990,6 @@ No pre-Broadway engagement recorded.
 | Sue Crocket | Doris Schmitt |
 | Texas Ranger | Charles Bang |
 | Texas Ranger; Voice of "Trend"; William Dean Benson, Jr. | Edward Platt |
-| The Three Coyotes | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Three Coyotes | The Texas Rhythm Boys |
 | Voice of "Trend" | Edward Platt |
 

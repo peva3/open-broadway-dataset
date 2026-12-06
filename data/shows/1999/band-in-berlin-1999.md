@@ -305,9 +305,6 @@ people:
       name: "David Schnirman"
       person_id: "22254"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement)"
       name: "Arts+at+St+Ann's"
       person_id: "7433"
@@ -363,15 +360,6 @@ people:
       name: "Joseph S Steinberg"
       person_id: "59988"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Debora F Porazzi"
       person_id: "22654"
@@ -512,6 +500,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -628,7 +622,6 @@ No guest appearances recorded.
 | Producer | DLT Entertainment, Gayle Francis, Jeffrey Ash, Marcia Roberts, Randall L Wreghitt, Robert V Straus, ZDF Enterprises |
 | associate producer | Joseph S Steinberg |
 | producer | Randall L Wreghitt |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | Arts+at+St+Ann's |
 | producer (in association with) | Marcia Roberts |
 
@@ -650,9 +643,6 @@ No guest appearances recorded.
 | advertising | Jon Bierman |
 | casting | Johnson Liff Associates |
 | company manager | Ellen Rusconi |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Mark Kalfin |
 | production supervisor | Harris Production Services |
 | stage manager | Debora F Porazzi |

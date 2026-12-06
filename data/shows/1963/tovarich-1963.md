@@ -711,10 +711,6 @@ people:
       name: "Joy Small"
       person_id: "60469"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "John Harvey"
       person_id: "57667"
@@ -1004,6 +1000,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1203,7 +1205,6 @@ No guest appearances recorded.
 | Lighting Designer | John Harvey |
 | Wigs | Bob Kelly |
 | Wigs by | Bob Kelly |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | John Harvey |
 | production designer | Rolf Gerard |
 

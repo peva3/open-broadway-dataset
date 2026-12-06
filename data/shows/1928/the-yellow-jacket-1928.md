@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Loy Gong"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Wu Hoo Git (Young Hero of the Wu Family)"
       performer: "Alexander Kirkland"
       person_id: "2649"
@@ -180,13 +173,6 @@ people:
     - character: "Kom Loi"
       performer: "Walter Edwin"
       person_id: "109034"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Chorus"
-      performer: "Charles Coburn"
-      person_id: "82667"
       billing: null
       start: null
       end: null
@@ -353,6 +339,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Yellow Jacket
@@ -389,7 +381,6 @@ No pre-Broadway engagement recorded.
 | Chee Moo (Kind Mother) | Charles Coburn |
 | Chee Moo (Kind Mother) | Mrs. Charles Coburn |
 | Chorus | Charles Coburn |
-| Chorus | Charles Coburn |
 | Chow Wan (Autumn Cloud) | Marjorie Dille |
 | Due Jung Fah (Fuchsia Flower) | Virginia Gordon |
 | Git Hok Gar | Frank Peters |
@@ -398,7 +389,6 @@ No pre-Broadway engagement recorded.
 | Kom Loi; Wu Sin Yin (Great Sound Language); Yin Suey Gong (Purveyor of Hearts) | Walter Edwin |
 | Lee Sin; Loy Gong | N. St. Clair Hales |
 | Ling Wong (Spirit); Tai Fah Min (Great Painted Face) | Henry Stillman |
-| Loy Gong | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Loy Gong | Norman St. Clair Hales |
 | Maid; Mow Dan Fah (Peony) | Marie J Simpson |
 | Mow Dan Fah (Peony) | Marie J Simpson |

@@ -363,10 +363,6 @@ people:
       name: "Leonard Harper"
       person_id: "66384"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ed Sullivan"
       person_id: "26640"
@@ -456,6 +452,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Harlem Cavalcade
@@ -564,7 +566,6 @@ No music credits recorded.
 | Costume Designer | Veronica |
 | Scenic Design | Ed Sullivan, Noble Sissle |
 | Scenic Designer | Ed Sullivan, Noble Sissle |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ed Sullivan |
 
 ## Producing and Management

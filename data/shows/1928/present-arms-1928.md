@@ -429,10 +429,6 @@ people:
       name: "Alexander Leftwich"
       person_id: "2653"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Herbert Ward"
       person_id: "46750"
@@ -520,6 +516,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Present Arms
@@ -644,7 +646,6 @@ No guest appearances recorded.
 | Costume Designer | Milgrims |
 | Scenic Design | Herbert Ward |
 | Scenic Designer | Herbert Ward |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Herbert Ward |
 
 ## Producing and Management

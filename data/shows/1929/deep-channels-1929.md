@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Karl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ghekko"
       performer: "Alfred Fink"
       person_id: "2929"
@@ -136,9 +129,6 @@ people:
       name: "Herschel Mayall"
       person_id: "46893"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "J. W. Von Barre"
       person_id: "pbp-jwvonbarre"
@@ -201,6 +191,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Deep Channels
@@ -234,7 +227,6 @@ No pre-Broadway engagement recorded.
 | Dr. Mueller | Stephen Clark |
 | Ghekko | Alfred Fink |
 | Greta | Frances Johnson |
-| Karl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Karl | Jesse W. Le Roy |
 | Marie | Angie Allen |
 | Martha | Helen Spring |
@@ -275,7 +267,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | J. W. Von Barre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

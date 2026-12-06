@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "One of the Dull Rich"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Jones"
       performer: "Albert Hayes"
       person_id: "2104"
@@ -494,6 +487,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mr. Moneypenny
@@ -567,7 +566,6 @@ No pre-Broadway engagement recorded.
 | Mr. Rich; Murphy; The End | Charles Slattery |
 | Mrs. Chaser; Rose | Helen Spring |
 | One of the Dull Rich | Edith Babson |
-| One of the Dull Rich | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | One of the Dull Rich | Cameron |
 | One of the Dull Rich | Miss Cameron |
 | One of the Dull Rich | Mackay |

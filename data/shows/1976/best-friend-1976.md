@@ -111,10 +111,6 @@ people:
       name: "Marty Jacobs"
       person_id: "75416"
     - department: "design"
-      role: "make-up designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Andrew Greenhut"
       person_id: "4708"
@@ -291,6 +287,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Best Friend
@@ -376,7 +378,6 @@ No music credits recorded.
 | Scenic Designer | Andrew Greenhut |
 | costume designer | Miles White |
 | lighting designer | Richard Winkler |
-| make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Andrew Greenhut |
 
 ## Producing and Management
@@ -414,7 +415,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Nancy Davis, Rosemary Vuocolo |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

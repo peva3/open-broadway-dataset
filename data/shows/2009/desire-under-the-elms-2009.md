@@ -274,9 +274,6 @@ people:
       name: "Nathaniel Hare"
       person_id: "83967"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Broadway+Across+America"
       person_id: "13039"
@@ -614,12 +611,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Desire Under the Elms
@@ -736,7 +736,6 @@ No guest appearances recorded.
 | associate producer | Broadway+Across+America |
 | producer | Steve Traxler |
 | producer (in association with) | JAM Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -783,7 +782,6 @@ No orchestra credits recorded.
 | In Association with | JAM Theatricals, Jamie deRoy, Jujamcyn Theaters, Terri B. Childs, Timothy Childs |
 | Original Music | Richard Woodbury |
 | Previously Produced | The Goodman Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

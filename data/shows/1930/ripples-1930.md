@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Adolph Piccolo"
       person_id: "1134"
       billing: null
@@ -632,13 +625,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rip"
-      performer: "Fred Stone"
-      person_id: "82707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Mary Grace Van Noy"
       person_id: "pbp-marygracevannoy"
@@ -822,6 +808,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ripples
@@ -904,7 +896,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Marjorie Purple |
 | Ensemble | May Cornes |
 | Ensemble | Mildred Clark |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Myrtle Arnette |
 | Ensemble | Ned Lynn |
 | Ensemble | Nickie Pittell |
@@ -938,7 +929,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Willoughby | Fred Stone |
 | Mrs. Willoughby | Mrs. Fred Stone |
 | Richard Willoughby | Charles Collins |
-| Rip | Fred Stone |
 | Rip | Fred Stone |
 | Ripples | Dorothy Stone |
 | Sergeant Banner | Charles Mast |

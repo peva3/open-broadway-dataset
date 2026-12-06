@@ -769,9 +769,6 @@ people:
       name: "Robert Shaw"
       person_id: "94803"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Deaf West Theatre"
       person_id: "22553"
@@ -812,9 +809,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mrs watson"
       name: "Andrew Asnes"
       person_id: "4639"
@@ -2114,13 +2108,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2341,7 +2339,6 @@ No guest appearances recorded.
 | Producer | Dodger Productions, Heidi Ettinger, Heidi Landesman, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
 | associate producer | Fred Mayerson |
 | producer | Deaf West Theatre |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2359,7 +2356,6 @@ No guest appearances recorded.
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Steven Adler |
 | Vocal Coach | Marge Rivingston, Marjorie Rivingston |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marianne Cane |
 | assistant to mr. riddell | Susan A White |
 | assistant to mrs watson | Andrew Asnes |
@@ -2407,7 +2403,6 @@ No guest appearances recorded.
 | Sound Effects | John Kilgore |
 | Stage Movement | BH Barry |
 | asl head | Freda Norman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -419,12 +419,6 @@ people:
       name: "Rory Rosegarten"
       person_id: "95898"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "music contractor"
       name: "Bill Meade"
       person_id: "11209"
@@ -567,6 +561,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -727,10 +727,8 @@ No guest appearances recorded.
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Lorna Littleway |
 | casting | Linda Watson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Henry Luhrman Associates |
 | music contractor | Bill Meade |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | stage manager | Brian A Kaufman |
 
@@ -748,7 +746,6 @@ No orchestra credits recorded.
 | Music | Brian Gari |
 | Originally Presented at | American Musical Theatre, Inc. |
 | Photographer | Martha Swope and Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

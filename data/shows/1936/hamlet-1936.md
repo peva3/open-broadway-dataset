@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hamlet"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Polonius"
       performer: "AS Byron"
       person_id: "431"
@@ -504,6 +497,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Hamlet
@@ -564,7 +561,6 @@ No pre-Broadway engagement recorded.
 | Gravedigger; Marcellus | Barry Kelley |
 | Guildenstern | William Roehrick |
 | Guildenstern | William Roerick |
-| Hamlet | John Gielgud |
 | Hamlet | John Gielgud |
 | Horatio | Harry Andrews |
 | Laertes | John Emery |

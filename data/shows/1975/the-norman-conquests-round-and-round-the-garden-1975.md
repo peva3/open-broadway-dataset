@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reg"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Elaine Hyman"
       person_id: "28885"
@@ -369,6 +362,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Norman Conquests: Round and Round the Garden
@@ -401,7 +400,6 @@ No pre-Broadway engagement recorded.
 | Annie | Paula Prentiss |
 | Norman | Donegan Smith |
 | Norman | Richard Benjamin |
-| Reg | Barry Nelson |
 | Reg | Barry Nelson |
 | Reg | Richard Seff+ |
 | Ruth | Carole Shelley |
@@ -500,7 +498,6 @@ No orchestra credits recorded.
 | --- | --- |
 | American Premiere | Center Theatre Group |
 | Produced in Association with | Martin Richards, Victor D'Arc |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

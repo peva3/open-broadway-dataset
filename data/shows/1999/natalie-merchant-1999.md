@@ -198,6 +198,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Natalie Merchant
@@ -310,7 +316,6 @@ No design credits recorded.
 | Tour Manager | Dean Lawrence |
 | drummer | Peter Yanowitz |
 | saxophonist, trombonist | David Ralicke |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

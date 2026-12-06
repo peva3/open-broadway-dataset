@@ -457,9 +457,6 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Inc. Liniva Productions"
       person_id: "67876"
@@ -473,15 +470,6 @@ people:
       name: "Folger Theatre Group"
       person_id: "pbp-folgertheatregroup"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Ellen Raphael"
       person_id: "29991"
@@ -652,6 +640,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -810,7 +804,6 @@ No guest appearances recorded.
 | Original Producer | Folger Theatre Group |
 | Producer | Liniva Productions, Inc., RLM Productions, Inc. |
 | producer | Inc. Liniva Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -828,13 +821,10 @@ No guest appearances recorded.
 | Production Stage Manager | Jim Woolley |
 | Production Supervisor | Steven Zweigbaum |
 | Stage Manager | Ellen Raphael |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Scott Waara |
 | assistant to tony stevens | Scott Taylor |
 | casting | Johnson Liff Associates |
 | dance captain | Mary C Robare |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |
 | production stage manager | Jim Woolley |

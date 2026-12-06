@@ -117,9 +117,6 @@ people:
       name: "Margery Williams"
       person_id: "72801"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Night Producing Co., Inc."
       person_id: "pbp-nightproducingcoinc"
@@ -181,6 +178,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Out of the Night
@@ -251,7 +251,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Night Producing Co., Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

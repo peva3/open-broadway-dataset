@@ -165,9 +165,6 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -439,10 +436,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -542,7 +539,6 @@ No music credits recorded.
 | Production Stage Manager | Neal Ann Stephens |
 | Stage Manager | Karen Azenberg, Sally Jacobs |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | company manager | Linda Cohen |
 | general manager | Jose Véga |

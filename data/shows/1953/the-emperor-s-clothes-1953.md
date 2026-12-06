@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,9 +199,6 @@ people:
       name: "Lester Polakov"
       person_id: "66863"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -290,6 +280,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Emperor's Clothes
@@ -327,7 +320,6 @@ No pre-Broadway engagement recorded.
 | Milkman | Allan Rich |
 | Mr. Schmitz | Howard H Fischer |
 | Mrs. Schmitz | Nydia Westman |
-| Peter | Anthony Ross |
 | Peter | Anthony Ross |
 | Policeman; Singer | Jonathan Anderson |
 | Second Rottenbiller Brother | Mike Kellin |
@@ -381,7 +373,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Robert Whitehead |
 | producer | Robert Whitehead |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

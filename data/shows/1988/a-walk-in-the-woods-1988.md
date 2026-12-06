@@ -204,9 +204,6 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
@@ -474,13 +471,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -596,7 +596,6 @@ No guest appearances recorded.
 | Stage Manager | Jim Woolley |
 | Technical Supervisor | Theatrical Services, Inc. |
 | West Coast Casting | Richard Pagano, Sharon Bialy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Leonard Soloway |
 | general press representative | Jeffrey Richards Associates |
@@ -617,7 +616,6 @@ No orchestra credits recorded.
 | Produced in Association with | Yale Repertory Theatre |
 | Produced in association with | American Playhouse Theatre Productions |
 | dialect consultant | Tim Monich |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

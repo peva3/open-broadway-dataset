@@ -93,9 +93,6 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -226,6 +223,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -317,7 +320,6 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Glazer |
 | Production Supervisor | Christopher Chadman |
 | advertising | LeDonne  Wilner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production manager | Sam Ellis |
 | production stage manager | Peter Glazer |
@@ -340,7 +342,6 @@ No guest appearances recorded.
 | Johnny Mercer Material Arrangements | Stan Freeman |
 | Special Material | Bruce Vilanch |
 | Xylophone | Ian Finkel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

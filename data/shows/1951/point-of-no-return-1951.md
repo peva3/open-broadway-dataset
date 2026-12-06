@@ -212,10 +212,6 @@ people:
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "assistant to the costume designer"
       name: "Frank Spencer"
       person_id: "35974"
@@ -518,13 +514,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -628,7 +627,6 @@ No music credits recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | assistant to the costume designer | Frank Spencer |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management

@@ -381,10 +381,6 @@ people:
       name: "Jim Carnahan"
       person_id: "55454"
     - department: "design"
-      role: "special effects designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
       person_id: "20711"
@@ -549,9 +545,6 @@ people:
       name: "Jacob Daniel Pinholster"
       person_id: "50867"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -1199,13 +1192,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1367,14 +1364,12 @@ No guest appearances recorded.
 | scenic design assistant | Jenny Sawyers |
 | scenic designer | Robert Brill |
 | sound designer | Dan Moses Schreier |
-| special effects designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

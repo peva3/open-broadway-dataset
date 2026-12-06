@@ -305,9 +305,6 @@ people:
       name: "Ruth Bailey"
       person_id: "97047"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "David Wyler"
       person_id: "22438"
@@ -503,10 +500,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -644,7 +645,6 @@ No guest appearances recorded.
 | General Press Representative | Max Eisen |
 | Press Representative | Cheryl Sue Dolby, Warren Pincus |
 | Production Stage Manager | Elizabeth Caldwell |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Preston Fischer |
 | company manager | David Wyler |
 | general manager | Marvin A Krauss |

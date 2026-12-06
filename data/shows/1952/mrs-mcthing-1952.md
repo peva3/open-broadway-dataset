@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dirty Joe"
-      performer: "Irwin Corey"
-      person_id: "90450"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Dirty Joe; Poison Eddie Schellenbach"
       performer: "Solen Burry"
@@ -269,9 +262,6 @@ people:
       name: "Lester Polakov"
       person_id: "66863"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -418,7 +408,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mrs. McThing
@@ -452,7 +445,6 @@ No pre-Broadway engagement recorded.
 | Carrie | Mary Michael |
 | Chef | Iggie Wolfington |
 | Crone | Elsa Freed |
-| Dirty Joe | Irwin Corey |
 | Dirty Joe | Irwin Corey |
 | Evva Lewis | Enid Markey |
 | Fairy | Ann Buckles |
@@ -524,7 +516,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -554,7 +545,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Background Music (played on the Theremin) | Mischa Tulin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

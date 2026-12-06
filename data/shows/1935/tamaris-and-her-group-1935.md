@@ -43,9 +43,6 @@ people:
       name: "Helen Tamiris"
       person_id: "45632"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
@@ -109,6 +106,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Tamaris and Her Group
@@ -169,7 +169,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Civic Repertory Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

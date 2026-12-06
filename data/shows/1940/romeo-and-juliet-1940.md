@@ -317,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mercutio"
-      performer: "Edmond O'Brien"
-      person_id: "89518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Page to Tybalt; Watchman"
       performer: "Ralph Brooke"
       person_id: "91016"
@@ -418,10 +411,6 @@ people:
       role: "Assistant Director"
       name: "Robert Ross"
       person_id: "94755"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "lighting designer"
       name: "Robert Edmond Jones"
@@ -541,6 +530,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Romeo and Juliet
@@ -600,7 +593,6 @@ No pre-Broadway engagement recorded.
 | Juliet | Vivien Leigh |
 | Lady Capulet | Katherine Warren |
 | Lady Montague | Barbara Horder |
-| Mercutio | Edmond O'Brien |
 | Mercutio | Edmond O'Brien |
 | Montague | Ben Webster |
 | Nurse to Juliet | May Whitty |
@@ -663,7 +655,6 @@ No guest appearances recorded.
 | Costume Design | Motley |
 | Lighting Design | Robert Edmond Jones |
 | Scenic Design | Motley |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Robert Edmond Jones |
 
 ## Producing and Management

@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rosencrantz"
-      performer: "John Macmillan"
-      person_id: "90521"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "2nd Gravedigger; 3rd Player; English Ambassador; Marcellus"
       performer: "Henry Pettigrew"
       person_id: "46318"
@@ -782,13 +775,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -850,7 +847,6 @@ No pre-Broadway engagement recorded.
 | Polonius | Ron Cook |
 | Reynaldo | Sean Jackson |
 | Rosencrantz | John MacMillan |
-| Rosencrantz | John Macmillan |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -976,7 +972,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Christopher Oram |
 | The company of <i>Hamlet</i> appeared with the permission of | Actors' Equity Association |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

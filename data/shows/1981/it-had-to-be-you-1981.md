@@ -162,12 +162,6 @@ people:
       name: "Iris W Keitel"
       person_id: "48639"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
@@ -300,6 +294,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -399,10 +399,8 @@ No music credits recorded.
 | Production Stage Manager | Larry Forde |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Barbara Schneider |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robb Lady |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
 | production stage manager | Larry Forde |
 | production supervisor | Jeremiah J Harris |
@@ -418,7 +416,6 @@ No orchestra credits recorded.
 | --- | --- |
 | A Theatre Production by | ABKCO Industries |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -871,9 +871,6 @@ people:
       name: "Marjorie Kellogg"
       person_id: "74422"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "David Land"
       person_id: "21952"
@@ -890,9 +887,6 @@ people:
       name: "Robert Stigwood"
       person_id: "94850"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. barcelo"
       name: "Frank Palinski"
       person_id: "35832"
@@ -1316,10 +1310,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1562,7 +1560,6 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Gatchell &amp; Neufeld, Ltd. |
 | Producer | Robert Stigwood |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Stigwood |
 | producer (by arrangement with) | David Land |
 | producer (in association with) | Inc. Mca |
@@ -1589,7 +1586,6 @@ No guest appearances recorded.
 | Press Representative | Leo Stern |
 | Production Supervisor | Charles Gray, Galen McKinley |
 | Stage Manager | Galen McKinley, William Schill |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Maribeth Gilbert |
 | assistant stage manager | Robert W Pitman |
 | assistant to mr. barcelo | Frank Palinski |

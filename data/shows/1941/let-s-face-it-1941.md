@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frankie Burns"
       performer: "Benny Baker"
       person_id: "9492"
@@ -597,13 +590,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Eddie Hilliard"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Guest"
       performer: "Peggy Carroll"
       person_id: "88503"
@@ -1029,6 +1015,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Let's Face It!
@@ -1068,7 +1060,6 @@ No pre-Broadway engagement recorded.
 | Another Maid; Guest | Sally Bond |
 | Cornelia Abigail Pigeon | Edith Meiser |
 | Dorothy Carlton | Helen Devlin |
-| Eddie Hilliard | Jack Williams |
 | Eddie Hilliard | Jack Williams |
 | Ensemble/Other Roles | Sunnie O'Dea |
 | Ensemble/Other Roles | Tony Caridi |
@@ -1132,7 +1123,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Wigglesworth | Margie Evans |
 | Muriel McGillicuddy | Sunnie O'Dea |
 | Nancy Collister | Vivian Vance |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Tommy Gleason and His Royal Guards |
 | Phillip | Henry Austin |
 | Polly Lee | Janice Joyce |

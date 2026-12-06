@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "James Thunder Early"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Deena Jones"
       performer: "Alisa Gyse"
       person_id: "3574"
@@ -710,9 +703,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -998,13 +988,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1070,7 +1064,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Wayne | Milton Craig Nealy |
 | Film Executive | Stephen Terrell |
 | Frank | Tim Cassidy |
-| James Thunder Early | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | James Thunder Early | Herbert Lee Rawlings, Jr. |
 | James Thunder Early | Herbert L. Rawlings, Jr. |
 | Jerry | Leonard Piggee |
@@ -1203,7 +1196,6 @@ No guest appearances recorded.
 | Production Stage Manager | Peter B Mumford |
 | Production Supervisor | Bob Avian |
 | Stage Manager | Robert B Gould, Thomas A Bartlett |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Allan Williams |
 | dance captain | Brenda Braxton |
@@ -1227,7 +1219,6 @@ No orchestra credits recorded.
 | Originally Produced on Broadway | David Geffen |
 | Technical Coordinator | Arthur P Siccardi |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

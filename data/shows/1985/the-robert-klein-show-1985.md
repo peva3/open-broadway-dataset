@@ -87,16 +87,10 @@ people:
       name: "Theodore Mann"
       person_id: "104166"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Don Josephson"
       person_id: "24001"
@@ -200,6 +194,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Robert Klein Show!
@@ -270,7 +270,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -283,7 +282,6 @@ No design credits recorded.
 | Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Senior Press Agent | Merle Debuskey |
 | advertising | Don Josephson |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
 | press representative | William Schelble |
 | production stage manager | Michael F Ritchie |

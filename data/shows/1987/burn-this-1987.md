@@ -215,9 +215,6 @@ people:
       name: "Stewart Werner"
       person_id: "101766"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Harold Reed"
       person_id: "43408"
@@ -252,9 +249,6 @@ people:
       name: "Jack Viertel"
       person_id: "50719"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Inc. Fremont Associates"
       person_id: "37144"
@@ -720,13 +714,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -835,7 +832,6 @@ No guest appearances recorded.
 | The producers and creators extend a very special thanks to | Jack Viertel |
 | associate producer | Harold Reed |
 | producer | Max Weitzenhoffer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -850,7 +846,6 @@ No guest appearances recorded.
 | Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Mary Michele Miner |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jody Boese |
 | general manager | Inc. Fremont Associates |
 | general press representative | Shirley+Herz+Associates |
@@ -867,7 +862,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | music | Peter Kater |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

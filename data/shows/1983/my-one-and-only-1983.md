@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Edith Herbert"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Gentleman"
       performer: "Adrian Bailey"
       person_id: "1153"
@@ -579,10 +572,6 @@ people:
       name: "Baayork Lee"
       person_id: "8018"
     - department: "design"
-      role: "projection consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
       person_id: "1193"
@@ -705,15 +694,6 @@ people:
       name: "Leonore Gershwin"
       person_id: "ibdbp-leonoregershwin"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -1711,13 +1691,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1769,7 +1753,6 @@ No pre-Broadway engagement recorded.
 | Dancing Gentleman; New Rhythm Boy | David Jackson |
 | Dancing Gentleman; New Rhythm Boy | Ronald Dennis |
 | Dancing Gentlemen | Ronald Dennis |
-| Edith Herbert | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Edith Herbert | Twiggy |
 | Flounder | Nana Visitor |
 | Kipper | Niki Harris |
@@ -1910,7 +1893,6 @@ No guest appearances recorded.
 | costume designer | Rita Ryack |
 | lighting designer | Marcia Madeira |
 | make-up designer | Anthony Clavet |
-| projection consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | projection designer | Wendall K Harrington |
 | scenic designer | Adrianne Lobel |
 | sound designer | Otts Munderloh |
@@ -1944,12 +1926,9 @@ No guest appearances recorded.
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Kellogg |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant dance captain | Patti D'Beck |
 | assistant stage manager | Betty Lynd |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | dance captain | Niki Harris |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jacksina and Freedman |
 | music contractor | Mel Rodnon |
 | music preparation | Mathilde Pincus |
@@ -1985,7 +1964,6 @@ No orchestra credits recorded.
 | dance arrangements (additional) | Peter Howard |
 | dance/incidental arrangements | Wally Harper |
 | musical consultant | Michael Feinstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

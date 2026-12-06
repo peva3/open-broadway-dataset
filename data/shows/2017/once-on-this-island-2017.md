@@ -1445,7 +1445,7 @@ awards:
     result: "nominated"
     recipient: "AnnMarie Milazzo"
     recipient_type: "person"
-    person_id: "5349"
+    person_id: "5475"
     productions:
       - "Once On This Island"
     production_ids:
@@ -1595,7 +1595,7 @@ awards:
     result: "nominated"
     recipient: "AnnMarie Milazzo"
     recipient_type: "person"
-    person_id: "5349"
+    person_id: "5475"
     productions:
       - "Once On This Island"
     production_ids:
@@ -1716,13 +1716,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---

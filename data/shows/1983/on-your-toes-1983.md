@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Konstantine Morrosine"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alexander Filipov"
       person_id: "2616"
@@ -702,9 +695,6 @@ people:
       name: "Ruth Roberts"
       person_id: "97385"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
@@ -733,9 +723,6 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
@@ -1458,13 +1445,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1539,7 +1529,6 @@ No pre-Broadway engagement recorded.
 | Frankie Frayne | Christine Andreas |
 | Hoofer; Junior | Lara Teeter |
 | Ivan | Don Steffy |
-| Konstantine Morrosine | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lola | Mary C Robare |
 | Miss Pinkerton | Michaela K Hughes |
 | Oscar | Eugene J Anthony |
@@ -1658,7 +1647,6 @@ No guest appearances recorded.
 | Original Producer | The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts |
 | Producer | Alfred De Liagre, Jr., André Pastoria, Donald R. Seawell, John Mauceri, Roger L Stevens |
 | producer | Roger L Stevens |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1680,7 +1668,6 @@ No guest appearances recorded.
 | advertising | Ash  LeDonne |
 | assistant stage manager | Sarah Whitham |
 | assistant to mr. de liagre | Dorothy Spellman |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Edwin Blacker |
 | general manager | C Edwin Knill |
 | general press representative | Jeffrey Richards Associates |
@@ -1706,7 +1693,6 @@ No guest appearances recorded.
 | Music | Richard Rodgers |
 | Production Design | Zack Brown |
 | Production Soundman | Jan Nebozenko |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

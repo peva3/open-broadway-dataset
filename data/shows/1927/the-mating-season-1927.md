@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pompeia"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Okay"
       performer: "Edward T Colebrook"
       person_id: "28325"
@@ -199,6 +192,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Mating Season
@@ -251,7 +247,6 @@ No pre-Broadway engagement recorded.
 | Marion Crawford | Gwendolyn Pates |
 | Martha Stratford | Ethel Martin |
 | Okay | Edward T Colebrook |
-| Pompeia | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Pompeia | Pompeia |
 | Violet LaVere | Gladys Feldman |
 

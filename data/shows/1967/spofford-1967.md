@@ -312,9 +312,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Diana Shumlin"
       person_id: "23320"
@@ -443,6 +440,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -580,7 +583,6 @@ No music credits recorded.
 | assistant stage manager | Jan DeVries |
 | company manager | Irving Cone |
 | general manager | Diana Shumlin |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Midori Lederer |
 | production stage manager | Edward Julien |
 | stage manager | Lola Shumlin |

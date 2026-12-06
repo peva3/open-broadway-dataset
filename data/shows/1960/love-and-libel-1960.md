@@ -230,9 +230,6 @@ people:
       name: "Marie Day"
       person_id: "73410"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Don Herbert"
       person_id: "23989"
@@ -314,6 +311,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love and Libel
@@ -408,7 +411,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | The Theatre Guild |
 | producer | Guild |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Don Herbert |
 
 ## Stage Crew

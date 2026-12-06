@@ -368,7 +368,7 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
 ---
 
 # You Can't Take It With You

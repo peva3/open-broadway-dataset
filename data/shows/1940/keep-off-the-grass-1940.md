@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bird Lover"
       performer: "Aileen Stone"
       person_id: "1472"
@@ -597,13 +590,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Virginia O'Brien"
-      person_id: "107983"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Crazy as a Loon\" Singer/Dancer; \"Old Jitterbug\" Dancer; \"Old Jitterbug\" Singer"
       performer: "Sunnie O'Dea"
       person_id: "101991"
@@ -893,9 +879,6 @@ people:
       name: "Edward Duryea Dowling"
       person_id: "27831"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
@@ -999,6 +982,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Keep Off the Grass
@@ -1121,9 +1110,7 @@ No pre-Broadway engagement recorded.
 | Park Stroller | Lynn Lawrence |
 | Performer | The Toreadors |
 | Performer | Virginia O'Brien |
-| Performer | Virginia O'Brien |
 | Performer | Jose Limon |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | La Motte Dodson's Monkeys |
 | Playgoer | Maude Davis |
 | Playgoer; The Interloper | Maude Davis |
@@ -1193,7 +1180,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

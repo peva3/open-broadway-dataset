@@ -234,9 +234,6 @@ people:
       name: "Abe Jacob"
       person_id: "562"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Stigwood"
       person_id: "94850"
@@ -319,6 +316,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Rachael Lily Rosenbloom and Don't You Ever Forget It
@@ -417,7 +417,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Ahmet Ertegun, Robert Stigwood |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Stigwood |
 
 ## Stage Crew

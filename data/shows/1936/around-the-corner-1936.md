@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred Perkins"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -212,6 +205,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Around the Corner
@@ -243,7 +239,6 @@ No pre-Broadway engagement recorded.
 | Amos Perkins | Cyrus W Wendall |
 | Dave | Boyd Crawford |
 | Ephraim Clark | Dodson Mitchell |
-| Fred Perkins | Charles Coburn |
 | Fred Perkins | Charles Coburn |
 | Joe | Milburn Stone |
 | Mac | Edwin Cushman |

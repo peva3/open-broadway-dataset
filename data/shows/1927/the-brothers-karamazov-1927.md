@@ -240,23 +240,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Feodor Pavlovitch Karamazov"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Maid; Stepanide"
       performer: "Dorothy Fletcher"
       person_id: "25076"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "John Davis"
-      person_id: "57237"
       billing: null
       start: null
       end: null
@@ -358,6 +344,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Brothers Karamazov
@@ -402,14 +394,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Herman Lovejoy |
 | Ensemble | Hugh Rennie |
 | Ensemble | John Davis |
-| Ensemble | John Davis |
 | Ensemble | Kitty Wilson |
 | Ensemble | Leigh Lovel |
 | Ensemble | Max Weiser |
 | Ensemble | Robert Schnitzer |
 | Ensemble | Adele Halliday |
 | Father Zossima | Philip Leigh |
-| Feodor Pavlovitch Karamazov | Dudley Digges |
 | Feodor Pavlovitch Karamazov | Dudley Digges |
 | Gregory Illitch | Thomas Meegan |
 | Grigori Vassiliev | Henry Travers |

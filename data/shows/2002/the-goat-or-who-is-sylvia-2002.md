@@ -315,9 +315,6 @@ people:
       name: "Sine  ZPI"
       person_id: "100331"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising photographer"
       name: "Alistair Thain"
       person_id: "3621"
@@ -786,12 +783,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Goat, or Who Is Sylvia?
@@ -929,7 +930,6 @@ No music credits recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Elizabeth M Blitzer |
 | general manager | Joey Parnes |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sam Rudy |
 | production photographer | Carol Rosegg |
 | production stage manager | Erica Schwartz |
@@ -946,7 +946,6 @@ No orchestra credits recorded.
 | Painting over the Mantle | Maude Morgan |
 | Photographer | Carol Rosegg |
 | Set Design | John Arnone |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

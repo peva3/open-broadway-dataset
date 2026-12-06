@@ -179,9 +179,6 @@ people:
       name: "Ronald Wallace"
       person_id: "95820"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
@@ -201,12 +198,6 @@ people:
       name: "Hayward Collins"
       person_id: "pbp-haywardcollins"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -446,6 +437,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -537,7 +535,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Hayward Collins, James L Nederlander, James M Nederlander, Michael Harris, Philip Rose |
 | producer | Philip Rose |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -557,9 +554,7 @@ No music credits recorded.
 | casting consultant | Lynda Watson |
 | company manager | Lauren Somlyo |
 | general manager | Roy A Somlyo |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | "i" Robert Bennett |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Otts Munderloh |
 | stage manager | Ed DeShae |
 | technical supervisor | Arthur Siccardi |
@@ -574,7 +569,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope and Associates |
 | Produced by Special Arrangement with | The New Federal Theatre of New York |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

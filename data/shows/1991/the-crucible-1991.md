@@ -402,9 +402,6 @@ people:
       name: "Robert Fama"
       person_id: "94086"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -418,9 +415,6 @@ people:
       name: "National Actors Theatre (Tony Randall, Founder and Artistic Director)"
       person_id: "ibdbp-nationalactorstheatretonyrandallfounderandartisticdirector"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Donna A Drake"
       person_id: "24428"
@@ -572,12 +566,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Crucible
@@ -713,7 +711,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre, National Actors Theatre (Tony Randall, Founder and Artistic Director) |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -728,7 +725,6 @@ No guest appearances recorded.
 | Stage Manager | Donna A Drake |
 | casting | Georgianne Walken |
 | company manager | Erich Hamner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Glen Gardali |
 | production supervisor | Thomas A Kelly |
@@ -744,7 +740,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fight Direction | BH Barry |
 | Founder | Tony Randall |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

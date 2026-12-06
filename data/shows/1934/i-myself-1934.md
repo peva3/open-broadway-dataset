@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reverend MacDonald"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -330,6 +323,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # I, Myself
@@ -379,7 +378,6 @@ No pre-Broadway engagement recorded.
 | Quartet | Eddie Brennan |
 | Quartet | George Hughes |
 | Quartet | Norvin Mack |
-| Reverend MacDonald | David Hughes |
 | Reverend MacDonald | David Hughes |
 | Squinty Anderson | Frank Roberts |
 | Woman Guest | Constance Brown |

@@ -229,9 +229,6 @@ people:
       name: "Seth Harrison"
       person_id: "99337"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Marvin A Krauss"
       person_id: "75455"
@@ -336,6 +333,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Children! Children!
@@ -450,7 +453,6 @@ No music credits recorded.
 | Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Philip Cusack |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to miss roth | Robert Pusilo |
 | business manager | Michael Kasdan |
 | general manager | Marvin A Krauss |

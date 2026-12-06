@@ -439,7 +439,8 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
 ---
 
 # American Utopia

@@ -562,13 +562,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Elliott"
-      person_id: "90517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Squires"
       performer: "James Francis Robertson"
       person_id: "51527"
@@ -756,6 +749,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # You Said It
@@ -828,7 +827,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Patsy Clair |
 | Ensemble | Paula Sands |
 | Ensemble | Peggy O'Day |
-| Ensemble | John Elliott |
 | Ensemble | Ray Clarke |
 | Ensemble | Renee Vilon |
 | Ensemble | Rita Horgan |

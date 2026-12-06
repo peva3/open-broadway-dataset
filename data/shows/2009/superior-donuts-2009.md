@@ -346,9 +346,6 @@ people:
       name: "Kristina Lucka"
       person_id: "64175"
   producers:
-    - role: "producer (world premiere)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Donna Roehn Ward"
       person_id: "24477"
@@ -744,13 +741,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -878,7 +879,6 @@ No music credits recorded.
 | Producer | Andrew Asnes, Awaken Entertainment, Barry &amp; Carole Kaye, Barry and Carole Kaye / Irv Welzer, Charles McAteer, Charlie McAteer, Chase Mishkin, Dasha Epstein, David Jaroslawicz, Debra Black, Dena Hammerstein/Pam Pariseau, George Kaufman, Irving Welzer, Jean Doumanian, Jeffrey Richards, Jerry Frankel, Karmichelle Productions / Robert G. Bartner, Kathleen K Johnson, Michael Gardner, Michael Gardner / David Jaroslowicz, Michelle Schneider, Raise the Roof Two, Rebecca Gold, Robert G Bartner, Roy Gottlieb, Roy Gottlieb / Raise the Roof Two, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, Terry Schnuck |
 | associate producer | Donna Roehn Ward |
 | producer | Terry Schnuck |
-| producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -921,7 +921,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Robert J Saferstein |
 | World Premiere Presented at | Steppenwolf Theatre Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

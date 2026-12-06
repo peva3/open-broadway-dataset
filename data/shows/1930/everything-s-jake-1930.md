@@ -209,9 +209,6 @@ people:
       name: "Walter Greenough"
       person_id: "109084"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York Theatre Assembly"
       person_id: "pbp-newyorktheatreassembly"
@@ -273,6 +270,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Everything's Jake
@@ -359,7 +362,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York Theatre Assembly |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

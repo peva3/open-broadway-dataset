@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dr. Campbell"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Freddie Parks"
       performer: "A. C. Fothringham Lysons"
       person_id: "138"
@@ -508,6 +501,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Evensong
@@ -551,7 +550,6 @@ No pre-Broadway engagement recorded.
 | Capt. Hon. Percy Bragge | Brian Buchel |
 | Daphne Carruthers | Florence Selwyn |
 | Donald Gage | Owen Davis Jr. |
-| Dr. Campbell | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dr. Campbell | Hugh F. S. Casson |
 | Duchess of Rockstone | Marjorie Chard |
 | Gen. Sir Ronald Hinchcliffe | Reginald Carrington |

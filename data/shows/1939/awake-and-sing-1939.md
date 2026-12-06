@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ralph Berger"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,6 +196,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Awake and Sing!
@@ -240,7 +240,6 @@ No pre-Broadway engagement recorded.
 | Jacob Berger | Morris Carnovsky |
 | Moe Axelrod | Luther Adler |
 | Myron Berger | Art Smith |
-| Ralph Berger | Alfred Ryder |
 | Ralph Berger | Alfred Ryder |
 | Sam Feinschreiber | Sanford Meisner |
 | Schlosser | William Challee |

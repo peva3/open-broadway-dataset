@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Snug/Lion"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Al Bledger"
       person_id: "1543"
@@ -949,10 +942,6 @@ people:
       person_id: "31334"
   crew: []
   orchestra:
-    - instrument: "musician"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "Musician"
       performer: "The Benny Goodman Sextet"
       person_id: "pbp-thebennygoodmansextet"
@@ -1018,6 +1007,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Swingin' The Dream
@@ -1152,7 +1147,6 @@ No pre-Broadway engagement recorded.
 | Singer | Muriel Rahn |
 | Singer | Belle Powell |
 | Snout/Wall | Troy Brown |
-| Snug/Lion | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Snug/Lion | Gerald De La Fontaine |
 | Starveling/Moon | Nicodemus |
 | Theodore | Joseph Holland |
@@ -1227,7 +1221,6 @@ No stage crew credits recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Bud Freeman, Bud Freeman and The Summa Cum Laude, The Benny Goodman Sextet |
-| musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Other Credits
 

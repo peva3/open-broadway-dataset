@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Montagu Winthrop"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -267,6 +260,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Burning Glass
@@ -305,7 +304,6 @@ No pre-Broadway engagement recorded.
 | Lady Terriford | Isobel Elsom |
 | Lord Henry Strait | Ralph Clanton |
 | Mary Terriford | Maria Riva |
-| Montagu Winthrop | Cedric Hardwicke |
 | Montagu Winthrop | Cedric Hardwicke |
 | Tony Lack | Walter Matthau |
 

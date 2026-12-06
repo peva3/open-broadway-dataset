@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Natalya Brikin"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Molly Mintz"
       performer: "Aileen Poe"
       person_id: "1464"
@@ -278,6 +271,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # They All Come to Moscow
@@ -323,7 +322,6 @@ No pre-Broadway engagement recorded.
 | Laura | Marjorie Dalton |
 | Mary Collins | Marie Nevills |
 | Molly Mintz | Aileen Poe |
-| Natalya Brikin | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Natalya Brikin | Tamara |
 | Victor Markov | Cecil Clovelly |
 

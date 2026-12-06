@@ -236,9 +236,6 @@ people:
       name: "Gregory Cohen"
       person_id: "41955"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "presenter"
       name: "New York Magazine"
       person_id: "84487"
@@ -341,6 +338,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Company
@@ -446,7 +450,6 @@ No guest appearances recorded.
 | LCT Executive Producer | Bernard Gersten |
 | Presenter | Barry M Brown, Broadway Cares / Equity Fights AIDS, New York Magazine |
 | presenter | New York Magazine |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -469,7 +472,6 @@ No orchestra credits recorded.
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
 | Produced in Association with | Lincoln Center Theater |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

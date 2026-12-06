@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -182,6 +175,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ages of Man
@@ -210,7 +209,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Performer | John Gielgud |
 | Performer | John Gielgud |
 
 Roles are alphabetical; the source does not preserve billing order.

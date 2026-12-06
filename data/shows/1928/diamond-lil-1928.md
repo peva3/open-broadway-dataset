@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Frank Kelly"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sally"
       performer: "Lois Holmes"
       person_id: "68334"
@@ -432,6 +425,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Diamond Lil
@@ -472,7 +471,6 @@ No pre-Broadway engagement recorded.
 | Diamond Lil | Mae West |
 | Flo | Helen Vincent |
 | Frances | Marion Day |
-| Frank Kelly | David Hughes |
 | Frank Kelly | David Hughes |
 | Gus Jordan | J Merrill Holmes |
 | Jacobson | Louis Nusbaum |

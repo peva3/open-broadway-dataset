@@ -233,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Asa \"Ace\" Burdette"
-      performer: "Fred Stone"
-      person_id: "82707"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -345,6 +338,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jayhawker
@@ -374,7 +373,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Artist | Donald Smith |
-| Asa "Ace" Burdette | Fred Stone |
 | Asa "Ace" Burdette | Fred Stone |
 | Confederate Soldier | Milburn Stone |
 | Ed Ridley | Clifford Heckinger |

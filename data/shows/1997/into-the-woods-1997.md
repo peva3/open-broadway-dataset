@@ -321,9 +321,6 @@ people:
       name: "David C Paulin"
       person_id: "21583"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "\"iii\" David Wood"
       person_id: "22435"
@@ -426,6 +423,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Into the Woods
@@ -546,7 +550,6 @@ No guest appearances recorded.
 | --- | --- |
 | Presenter | Friends in Deed, God's Love We Deliver |
 | Producer | Andrew Kato, David Wood, Jenny Winer |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | "iii" David Wood |
 
 ## Stage Crew
@@ -571,7 +574,6 @@ No orchestra credits recorded.
 | Friends In Deed President | Cynthia O'Neal |
 | Lyrics | Stephen Sondheim |
 | Music | Stephen Sondheim |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

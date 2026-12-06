@@ -450,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baseball Player"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "People of the Town; Woman in the Balcony"
       performer: "Carrie Weller"
       person_id: "15147"
@@ -667,6 +660,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill"
     fields:
       - "awards"
@@ -709,7 +705,6 @@ No pre-Broadway engagement recorded.
 | Assistant Stage Manager; Baseball Player | William Roerick |
 | Baseball Player | Thomas Coley |
 | Baseball Player | William Roerick |
-| Baseball Player | Alfred Ryder |
 | Baseball Player | Alfred Ryder |
 | Constable Warren | E Irving Lock |
 | Constable Warren | E. Irving Locke |

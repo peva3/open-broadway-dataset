@@ -208,9 +208,6 @@ people:
       name: "John Boyt"
       person_id: "56949"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theatre Incorporated"
       person_id: "pbp-theatreincorporated"
@@ -279,6 +276,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Playboy of the Western World
@@ -375,7 +378,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theatre Incorporated |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

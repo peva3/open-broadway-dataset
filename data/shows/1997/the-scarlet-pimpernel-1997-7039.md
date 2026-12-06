@@ -1083,12 +1083,6 @@ people:
       name: "Joshua Rosenblum"
       person_id: "60370"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -2244,12 +2238,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Scarlet Pimpernel
@@ -2557,14 +2555,12 @@ No guest appearances recorded.
 | company manager | Charles Underhill |
 | dialect coach | Stephen Gabis |
 | fight captain | Marcos Dinnerstein |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
 | musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Peter Fulbright |
 | production supervisor | Steven Beckler |
 | stage manager | Jack Gianino |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

@@ -560,12 +560,6 @@ people:
       name: "David Gotwald"
       person_id: "21784"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Barry Brown"
       person_id: "8513"
@@ -656,6 +650,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Angela Lansbury - A Celebration
@@ -800,9 +800,7 @@ No guest appearances recorded.
 | --- | --- |
 | Presenter | The American Foundation for AIDS Research |
 | Producer | Barry Brown, Barry M Brown |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Barry Brown |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

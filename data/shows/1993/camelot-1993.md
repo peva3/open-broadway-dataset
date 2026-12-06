@@ -570,9 +570,6 @@ people:
       name: "John Senter"
       person_id: "ibdbp-johnsenter"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Shelly Gross"
       person_id: "99733"
@@ -932,6 +929,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1101,7 +1105,6 @@ No guest appearances recorded.
 | Executive Producer | Shelly Gross |
 | Producer | Music Fair Productions, Inc. |
 | executive producer | Shelly Gross |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1190,7 +1193,6 @@ No guest appearances recorded.
 | Lyrics | Alan Jay Lerner |
 | Music | Frederick Loewe |
 | Synthesizer | Milton Granger |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

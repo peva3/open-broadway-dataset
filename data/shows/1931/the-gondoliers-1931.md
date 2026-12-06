@@ -418,9 +418,6 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Civic Light Opera Company"
       person_id: "pbp-theciviclightoperacompany"
@@ -485,6 +482,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gondoliers
@@ -607,7 +610,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Civic Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -185,9 +185,6 @@ people:
       name: "Leo Bulgakov"
       person_id: "66044"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Leo Bulgakov Theatre Associates, Inc."
       person_id: "pbp-leobulgakovtheatreassociatesinc"
@@ -249,6 +246,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # At the Bottom
@@ -331,7 +334,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Leo Bulgakov Theatre Associates, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

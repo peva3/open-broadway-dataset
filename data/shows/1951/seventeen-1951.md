@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie"
-      performer: "Jim Moore"
-      person_id: "55521"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nan"
       performer: "Joan Bowman"
       person_id: "55839"
@@ -747,12 +740,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Seventeen
@@ -786,7 +782,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bert | Greg O'Brien |
-| Charlie | Jim Moore |
 | Charlie | Jim Moore |
 | Darrell | Darrell Notara |
 | Dave | William Reilly |
@@ -939,7 +934,6 @@ No orchestra credits recorded.
 | Dances and Musical Numbers | Dania Krupska |
 | Music | Walter Kent |
 | Musical Contractor | Jack Maisell |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

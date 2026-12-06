@@ -105,10 +105,6 @@ people:
       name: "Peter Glenville"
       person_id: "89174"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -292,6 +288,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -372,7 +374,6 @@ No guest appearances recorded.
 | Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management

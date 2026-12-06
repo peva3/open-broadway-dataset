@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "AS Byron"
       person_id: "431"
       billing: null
@@ -538,9 +531,6 @@ people:
       name: "Orry Kelly"
       person_id: "86174"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Duo Art Productions, Inc."
       person_id: "pbp-duoartproductionsinc"
@@ -602,6 +592,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Padlocks of 1927
@@ -676,7 +672,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mae Burke |
 | Performer | Marcelle Miller |
 | Performer | Mary Titus |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nora Cliff |
 | Performer | Ojeda and Inbert |
 | Performer | Peggy Daubert |
@@ -738,7 +733,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Duo Art Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -757,7 +751,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Ballard MacDonald, Jack Yellen |
 | Lyrics | Billy Rose |
 | Music | Henry H Tobias, Jesse Greer, Lee David |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

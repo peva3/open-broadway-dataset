@@ -696,13 +696,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -880,7 +883,6 @@ No guest appearances recorded.
 | Produced by special arrangement with | Colin Callender, Frederick Zollo, Robert Cole, The Shubert Organization |
 | Producing Fund Partner | Andrew Martin Weber |
 | Website Design | AKA |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

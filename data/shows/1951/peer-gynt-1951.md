@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Flutist"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Ann Boley"
       person_id: "5199"
@@ -345,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Buttonmolder"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Ingrid's Mother"
       performer: "Peggy Meredith"
       person_id: "88631"
@@ -544,6 +530,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Peer Gynt
@@ -581,7 +573,6 @@ No pre-Broadway engagement recorded.
 | 1st Herd Girl; Dancer; Ensemble | Lucille Patton |
 | 2nd Herd Girl; Anitra's Attendant; Dancer; Ensemble | Barbara Gaye |
 | 3rd Herd Girl; Dancer; Ensemble | Beverlee Bozeman |
-| A Buttonmolder | Karl Malden |
 | A Buttonmolder | Karl Malden |
 | A Greenclad Woman | Sherry Britton |
 | A Healer; Ensemble; The Ugly Brat | Ed Horner |
@@ -628,7 +619,6 @@ No pre-Broadway engagement recorded.
 | Peer Gynt | John Garfield |
 | Singer | Aviva |
 | Solveig | Pearl Lang |
-| The Flutist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Flutist | Hillel |
 | The Ugly Brat | Ed Horner |
 

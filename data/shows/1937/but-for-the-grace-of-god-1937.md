@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Wilson"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bert; Steve"
       performer: "Phil Sheridan"
       person_id: "89627"
@@ -400,6 +393,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # But For the Grace of God
@@ -463,7 +462,6 @@ No pre-Broadway engagement recorded.
 | Stanley | Maurice Burke |
 | Uncle Louis | Harry Levian |
 | Whitey | Lester Lonergan III |
-| Wilson | Anthony Ross |
 | Wilson | Anthony Ross |
 | York | "i" Robert Gordon |
 | York | Robert H Gordon |

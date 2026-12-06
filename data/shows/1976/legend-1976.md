@@ -352,12 +352,6 @@ people:
       name: "Gladys Rackmil"
       person_id: "40857"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "John Stewart"
       person_id: "58610"
@@ -476,7 +470,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Legend
@@ -616,8 +613,6 @@ No guest appearances recorded.
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | John Stewart |
 | casting | Terry Fay |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Martin Grupp |
 | production supervisor | Larry Forde |
 | stage manager | Valentine Mayer |
@@ -628,9 +623,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

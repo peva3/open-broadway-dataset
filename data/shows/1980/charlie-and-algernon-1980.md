@@ -300,9 +300,6 @@ people:
       name: "Folger Theatre Group (Louis W. Scheeder, Michael Sheehan, Producers)"
       person_id: "ibdbp-folgertheatregrouplouiswscheedermichaelsheehanproducers"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Alpert  LeVine"
       person_id: "4025"
@@ -446,6 +443,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -582,7 +586,6 @@ No guest appearances recorded.
 | General Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | Peter Dowling |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | P'nenah Goldstein |
 | casting | Terry Fay |
 | company manager | Michael Lonergan |

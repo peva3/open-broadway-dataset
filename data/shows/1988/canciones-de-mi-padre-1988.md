@@ -175,9 +175,6 @@ people:
       name: "Manuel"
       person_id: "ibdbp-manuel"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "presenter"
       name: "Tecate Imported Beer"
       person_id: "103155"
@@ -317,6 +314,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -413,7 +416,6 @@ No music credits recorded.
 | Presenter | Tecate Imported Beer |
 | Producer | Asher / Krost Management, Asher / Krost Management (Ira Koslow) |
 | presenter | Tecate Imported Beer |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

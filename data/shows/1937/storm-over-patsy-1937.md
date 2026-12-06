@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Patsy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lisbet Skirving"
       performer: "Brenda Forbes"
       person_id: "12713"
@@ -324,6 +317,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Storm Over Patsy
@@ -372,7 +371,6 @@ No pre-Broadway engagement recorded.
 | Mr. Menzies, K.C. | John Hoysradt |
 | Mr. Menzies, K.C. | John Hoyt |
 | Mrs. Honoria Flanagan | Sara Allgood |
-| Patsy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Patsy | Colonel |
 | Policeman | Herbert Standing Jr. |
 | Stenographer | Jack Burley |

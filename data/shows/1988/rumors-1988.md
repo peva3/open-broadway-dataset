@@ -304,9 +304,6 @@ people:
       name: "Tom Morse"
       person_id: "105525"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
@@ -789,13 +786,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -913,7 +914,6 @@ No music credits recorded.
 | Original Producer | The Old Globe Theatre |
 | Producer | Emanuel Azenberg |
 | producer | Emanuel Azenberg |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -943,7 +943,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Consultant | Jose Véga |
 | consultant | Jose Véga |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

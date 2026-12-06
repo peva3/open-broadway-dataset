@@ -86,9 +86,6 @@ people:
       name: "Leonid Snegoff"
       person_id: "66501"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "N. S. R. Productions, Inc."
       person_id: "pbp-nsrproductionsinc"
@@ -150,6 +147,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The First Law
@@ -218,7 +218,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | N. S. R. Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

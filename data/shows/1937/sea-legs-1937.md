@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Girl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ben Yost's Catalina Eight"
       performer: "Al Terry"
       person_id: "1691"
@@ -497,6 +490,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sea Legs
@@ -554,7 +553,6 @@ No pre-Broadway engagement recorded.
 | Girl | Lynne Carter |
 | Girl | Mary Brent |
 | Girl | Maude Carroll |
-| Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Girl | Barbara Mailman |
 | Girl | Patricia Martin |
 | Girl | Patsy Schenck |

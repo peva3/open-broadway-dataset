@@ -342,9 +342,6 @@ people:
       name: "James Light"
       person_id: "51810"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Experimental Theatre, Inc."
       person_id: "pbp-theexperimentaltheatreinc"
@@ -406,6 +403,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fiesta
@@ -511,7 +514,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Experimental Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

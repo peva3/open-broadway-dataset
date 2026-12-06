@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Hope"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Briton Woodward"
       performer: "Anthony McKay"
       person_id: "6216"
@@ -292,9 +285,6 @@ people:
       name: "Thomas Skelton"
       person_id: "104756"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Negro Ensemble Company"
       person_id: "pbp-negroensemblecompany"
@@ -302,9 +292,6 @@ people:
       name: "The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders)"
       person_id: "ibdbp-thenegroensemblecompanydouglasturnerwardroberthooksandgerald"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Horacena J Taylor"
       person_id: "47311"
@@ -420,10 +407,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -460,7 +450,6 @@ No pre-Broadway engagement recorded.
 | Gremmer | Frances Foster |
 | Harper Edwards | Douglas Turner Ward |
 | Hattie | Ethel Ayler |
-| Hope | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Hope | Petronia |
 | Joe Drake | Peter DeMaio |
 | Lou Edwards | Reyno |
@@ -530,7 +519,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Negro Ensemble Company, The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -544,7 +532,6 @@ No music credits recorded.
 | Production Stage Manager | Horacena J Taylor |
 | advertising | Inc. Krone-Olim Advertising |
 | assistant stage manager | Jerry Cleveland |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Howard Atlee |
 | production coordinator | Steve Carter |
 | production stage manager | Horacena J Taylor |

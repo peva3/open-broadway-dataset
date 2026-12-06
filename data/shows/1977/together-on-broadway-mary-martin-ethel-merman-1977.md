@@ -220,6 +220,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Together on Broadway (Mary Martin & Ethel Merman)

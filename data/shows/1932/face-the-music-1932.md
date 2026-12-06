@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Sister Team"
       performer: "Aida Conkey"
       person_id: "1416"
@@ -756,6 +749,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Face the Music
@@ -825,7 +824,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jeanette Lea |
 | Ensemble | Kathleen VanNoy |
 | Ensemble | Mary Kennedy |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Mortimer O'Brien |
 | Ensemble | Nancy Dolan |
 | Ensemble | Pat O'Keefe |

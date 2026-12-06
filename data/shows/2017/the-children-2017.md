@@ -257,9 +257,6 @@ people:
       name: "Joey Frangieh"
       person_id: "pbp-joeyfrangieh"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
       person_id: "8536"
@@ -478,12 +475,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Children
@@ -604,7 +604,6 @@ No music credits recorded.
 | MTC Associate Artistic Producer | Stephen M Kaus |
 | MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
 ## Stage Crew

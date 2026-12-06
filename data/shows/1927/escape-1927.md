@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Warder"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Man in Plus Fours"
       performer: "Alan Trotter"
       person_id: "1946"
@@ -287,6 +280,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Escape
@@ -342,7 +341,6 @@ No pre-Broadway engagement recorded.
 | The Policeman; The Warder | A. B. I. Imeson |
 | The Shingled Lady | Frieda Inescort |
 | The Shopkeeper | J P Wilson |
-| The Warder | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Wife of Man in Plus Fours | Viva Tattersall |
 | Wife of Shopkeeper | Lily Kerr |
 

@@ -123,9 +123,6 @@ people:
       name: "Fred Krohn"
       person_id: "pbp-fredkrohn"
   crew:
-    - role: "production supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Don Myers"
       person_id: "24053"
@@ -403,6 +400,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -500,7 +503,6 @@ No music credits recorded.
 | company manager | Kathy Lowe |
 | general manager | Joseph Harris |
 | press representative | Larry Weinberg |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Don Myers |
 
 ## Orchestra
@@ -509,9 +511,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

@@ -504,12 +504,6 @@ people:
       name: "Roger H Hess"
       person_id: "95391"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production associate"
       name: "Alan Palmer"
       person_id: "1903"
@@ -838,6 +832,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -1013,13 +1013,11 @@ No guest appearances recorded.
 | Production Coordinator | Mary T Nealon |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Kenneth Hanson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Christopher Gregory |
 | business manager | Daniel Kearns |
 | casting | Barry Moss |
 | company manager | Susan Gustafson |
 | dance captain | Keith McDaniel |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
 | musical coordinator | Mel Rodnon |
 | production associate | Alan Palmer |
@@ -1053,7 +1051,6 @@ No guest appearances recorded.
 | Photographer | Martha Swope |
 | Production Logo and Playbill Cover Design | Tony Walton |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

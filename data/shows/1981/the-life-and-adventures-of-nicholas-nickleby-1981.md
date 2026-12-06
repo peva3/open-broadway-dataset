@@ -710,12 +710,6 @@ people:
       name: "David Hersey"
       person_id: "21841"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
@@ -735,12 +729,6 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Brent Peek"
       person_id: "12761"
@@ -1178,13 +1166,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1362,8 +1354,6 @@ No guest appearances recorded.
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Elizabeth I McCann, James M Nederlander, Nelle Nugent, The Shubert Organization |
 | producer | Nelle Nugent |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1384,9 +1374,7 @@ No guest appearances recorded.
 | RSC Company Manager | Harold Rogers |
 | RSC Stage Manager | David Proctor, Hilary Groves, Michael Townsend, Simon Hooper |
 | Stage Manager | Sally Greenhut, Sally Jacobs |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robert H Wallner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Louise Weiner Ment |
 | music contractor | Mel Rodnon |
 | production coordinator | Brent Peek |

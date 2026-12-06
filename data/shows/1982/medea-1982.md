@@ -274,9 +274,6 @@ people:
       name: "David Amram"
       person_id: "21492"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Bunny Austin"
       person_id: "13464"
@@ -563,13 +560,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -686,7 +686,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Barry &amp; Fran Weissler |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Bunny Austin |
 
 ## Stage Crew
@@ -723,7 +722,6 @@ No orchestra credits recorded.
 | Freely Adapted | Robinson Jeffers |
 | Photographer | Jack Buxbaum |
 | Produced by Arrangement with | Bunny Austin, The John F. Kennedy Center for the Performing Arts, Warren Austin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -227,6 +227,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "bestplays"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # In Times Square

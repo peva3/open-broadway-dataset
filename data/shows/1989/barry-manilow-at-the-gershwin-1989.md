@@ -130,9 +130,6 @@ people:
       name: "Arthur Rubin"
       person_id: "7274"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Gary Speakman"
       person_id: "37771"
@@ -284,6 +281,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Barry Manilow at the Gershwin
@@ -373,7 +376,6 @@ No guest appearances recorded.
 | Sound Consultant | Michael DeLugg |
 | Stage Manager | Jed DeFillipis |
 | advertising | LeDonne  Wilner |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Randy Doney |
 | production manager | Gary Speakman |
 | sound consultant | Michael DeLugg |
@@ -409,7 +411,6 @@ No guest appearances recorded.
 | Tour Manager | Les Joyce |
 | Video Design | Transformedia , Inc. |
 | Vocals | Debra Byrd |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

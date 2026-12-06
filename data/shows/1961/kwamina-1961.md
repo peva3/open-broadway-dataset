@@ -633,10 +633,6 @@ people:
       name: "Mavis Ray"
       person_id: "77282"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "wig designer"
       name: "Bob Kelly"
       person_id: "12050"
@@ -677,9 +673,6 @@ people:
       name: "Bob Kelly"
       person_id: "12050"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -851,6 +844,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1017,7 +1016,6 @@ No guest appearances recorded.
 | Scenic Designer | Will Steven Armstrong |
 | Wig Design | Bob Kelly |
 | Wig Designer | Bob Kelly |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Will Steven Armstrong |
 | wig designer | Bob Kelly |
 
@@ -1026,7 +1024,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Alfred De Liagre, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

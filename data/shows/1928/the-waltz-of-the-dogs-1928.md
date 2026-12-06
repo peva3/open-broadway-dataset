@@ -169,6 +169,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "bestplays"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Waltz of the Dogs

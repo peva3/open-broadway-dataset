@@ -107,20 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Thomas Mendip"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Richard"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Trader Faulkner"
       person_id: "pbp-traderfaulkner"
@@ -282,7 +268,7 @@ awards:
     result: "won"
     recipient: "Richard Burton"
     recipient_type: "person"
-    person_id: "92566"
+    person_id: "92567"
     productions:
       - "The Lady's Not for Burning"
     production_ids:
@@ -316,12 +302,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Lady's Not For Burning
@@ -366,9 +352,7 @@ No pre-Broadway engagement recorded.
 | Nicholas Devise | David Evans |
 | Nicholas Devise | "iv" David Evans |
 | Richard | Richard Burton |
-| Richard | Richard Burton |
 | The Chaplin | Eliot Makeham |
-| Thomas Mendip | John Gielgud |
 | Thomas Mendip | John Gielgud |
 | Unnamed role | Trader Faulkner |
 

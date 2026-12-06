@@ -371,10 +371,6 @@ people:
       name: "Janie Gleason"
       person_id: "53013"
     - department: "design"
-      role: "projection consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "David Hersey"
       person_id: "21841"
@@ -695,13 +691,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -838,7 +838,6 @@ No guest appearances recorded.
 | costume designer | Judith Dolan |
 | lighting designer | David Hersey |
 | make-up designer | Richard Allen |
-| projection consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Eugene Lee |
 | sound designer | Jack Mann |
 

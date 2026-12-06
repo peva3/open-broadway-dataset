@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Richard"
       performer: "Mark O'Daniels"
@@ -214,9 +207,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
@@ -224,9 +214,6 @@ people:
       name: "Theater 1968 (Clinton Wilder, Richard Barr)"
       person_id: "ibdbp-theater1968clintonwilderrichardbarr"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Dorothy Ross"
       person_id: "25361"
@@ -317,6 +304,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Everything in the Garden
@@ -360,7 +353,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Toothe | Beatrice Straight |
 | Perry | Charles Baxter |
 | Richard | Mark O'Daniels |
-| Richard | Barry Nelson |
 | Richard | Barry Nelson |
 | Roger | Steve Skiles |
 | Roger | Richard Thomas |
@@ -414,7 +406,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theater 1968, Theater 1968 (Clinton Wilder, Richard Barr) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -425,7 +416,6 @@ No music credits recorded.
 | Production Assistant | James Prideaux |
 | Production Stage Manager | Gerald O'Brien |
 | Stage Manager | Joseph Cali |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Dorothy Ross |
 | production assistant | James Prideaux |
 | production stage manager | Gerald O'Brien |

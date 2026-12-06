@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Child"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Child"
       performer: "Alice Cottingham"
       person_id: "3211"
       billing: null
@@ -1137,6 +1130,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Green Pastures
@@ -1215,7 +1214,6 @@ No pre-Broadway engagement recorded.
 | Child | Lloyd Warren |
 | Child | Marie Benton |
 | Child | Ashley Webb |
-| Child | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Child | Beatrice Davis |
 | Child | Ruby Davis |
 | Child | Rudolph Williams |

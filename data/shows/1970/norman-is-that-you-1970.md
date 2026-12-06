@@ -102,10 +102,6 @@ people:
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
       person_id: "34110"
@@ -214,6 +210,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Norman, Is That You?
@@ -294,7 +296,6 @@ No music credits recorded.
 | Scenic Designer | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | lighting designer | Fred Allison |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

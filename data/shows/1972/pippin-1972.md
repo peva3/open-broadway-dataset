@@ -625,9 +625,6 @@ people:
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
@@ -1327,10 +1324,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1552,7 +1553,6 @@ No guest appearances recorded.
 | assistant to the general managers | Nancy Simmons |
 | casting consultant | Michael Shurtleff |
 | general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Mel Rodnon |
 | music preparation supervisor | Mathilde Pincus |
 | press representative | Cheryl Sue Dolby |
@@ -1588,7 +1588,6 @@ No guest appearances recorded.
 | Dance Arrangements | John Berkman |
 | Lyrics | Stephen Schwartz |
 | Music | Stephen Schwartz |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

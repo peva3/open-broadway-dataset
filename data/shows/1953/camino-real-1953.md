@@ -448,9 +448,6 @@ people:
       name: "Lemuel Ayers"
       person_id: "65915"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ethel Reiner"
       person_id: "32170"
@@ -562,6 +559,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Camino Real
@@ -693,7 +696,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Cheryl Crawford, Ethel Reiner |
 | producer | Ethel Reiner |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -178,10 +178,6 @@ people:
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Albert Alloy"
       person_id: "1997"
@@ -342,6 +338,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Late George Apley
@@ -437,7 +439,6 @@ No music credits recorded.
 | Wig Design | Alfred Barris |
 | Wig Designer | Alfred Barris |
 | costume designer | Stewart Chaney |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Albert Alloy |
 | wig designer | Alfred Barris |
 

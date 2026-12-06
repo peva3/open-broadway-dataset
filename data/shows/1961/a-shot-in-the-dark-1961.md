@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Antoinette Sevigne"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Morestan"
       performer: "Gene Saks"
       person_id: "38031"
@@ -352,6 +345,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -383,7 +382,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Antoinette Sevigne | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Antoinette Sevigne | Diana van der Vlis |
 | Benjamin Beaurevers | Walter Matthau |
 | Benjamin Beaurevers | Joel Thomas |

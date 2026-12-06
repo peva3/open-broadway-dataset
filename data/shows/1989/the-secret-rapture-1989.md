@@ -217,9 +217,6 @@ people:
       name: "Aaron F. Quarles"
       person_id: "ibdbp-aaronfquarles"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jason Steven Cohen"
       person_id: "53192"
@@ -414,12 +411,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Secret Rapture
@@ -527,7 +527,6 @@ No guest appearances recorded.
 | Producer | Joseph Papp, The Shubert Organization |
 | associate producer | Jason Steven Cohen |
 | producer | Joseph Papp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -563,7 +562,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | First Performed at | National Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

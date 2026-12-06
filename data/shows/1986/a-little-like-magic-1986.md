@@ -199,10 +199,6 @@ people:
   standbys: []
   creative:
     - department: "direction"
-      role: "director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Diane Lynn Dupuy, C.M."
       person_id: "pbp-dianelynndupuycm"
@@ -235,9 +231,6 @@ people:
       name: "Lewis Mead"
       person_id: "67042"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Famous People Players"
       person_id: "pbp-famouspeopleplayers"
@@ -245,12 +238,6 @@ people:
       name: "Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director)"
       person_id: "ibdbp-famouspeopleplayersdianelynndupuycmfounderandartisticdirecto"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. billington"
       name: "John McKernon"
       person_id: "58124"
@@ -369,6 +356,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -450,7 +443,6 @@ No music credits recorded.
 | --- | --- |
 | Artistic Director | Diane Lynn Dupuy, C.M. |
 | Director | Diane Lynn Dupuy, C.M. |
-| director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
@@ -468,7 +460,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Famous People Players, Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -479,10 +470,8 @@ No music credits recorded.
 | General Manager | Maria Productions, Inc. |
 | General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | Production Supervisor | Sam Ellis |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. billington | John McKernon |
 | general manager | Inc. Maria Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Sam Ellis |
 
 ## Orchestra
@@ -494,7 +483,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Conception | Diane Lynn Dupuy, C.M. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Andy Kaufman"
       person_id: "4878"
       billing: null
@@ -260,6 +253,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # V.I.P. Night on Broadway
@@ -302,7 +298,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lucie Arnaz |
 | Performer | Maureen Stapleton |
 | Performer | Millicent Martin |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barnard Hughes |
 | Performer | Robin Williams |
 | Performer | The American Dance Machine |

@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Victor"
-      performer: "Donald Gallaher"
-      person_id: "76446"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Porter; Photographer"
       performer: "George Colan"
       person_id: "38530"
@@ -281,6 +274,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Salvation
@@ -326,7 +322,6 @@ No pre-Broadway engagement recorded.
 | Second Woman | Marjorie Main |
 | The Detroit Free Press | George Cassellberry |
 | Third Woman | Maud Sinclair |
-| Victor | Donald Gallaher |
 | Victor | Donald Gallaher |
 | Virgie | Emma Wise |
 | Waiter | Edward Broadley |

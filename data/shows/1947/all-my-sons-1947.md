@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Deever"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,10 +305,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -356,7 +352,6 @@ No pre-Broadway engagement recorded.
 | Chris Keller | Arthur Kennedy |
 | Dr. Jim Bayliss | John McGovern |
 | Frank Lubey | Dudley Sadler |
-| George Deever | Karl Malden |
 | George Deever | Karl Malden |
 | Joe Keller | Ed Begley |
 | Kate Keller | Beth Merrill |
@@ -431,7 +426,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Herbert H Harris |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

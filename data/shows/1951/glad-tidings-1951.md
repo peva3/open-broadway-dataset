@@ -114,10 +114,6 @@ people:
       name: "Melvyn Douglas"
       person_id: "78186"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "John Derro"
       person_id: "57264"
@@ -249,12 +245,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Glad Tidings
@@ -327,7 +326,6 @@ No music credits recorded.
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | William and Jean Eckart |
 | costume designer | John Derro |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

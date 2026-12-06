@@ -446,9 +446,6 @@ people:
       name: "Martin Levan"
       person_id: "75302"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Peter Neufeld"
       person_id: "89354"
@@ -477,15 +474,6 @@ people:
       name: "Cameron Mackintosh, Inc."
       person_id: "ibdbp-cameronmackintoshinc"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. mauceri"
       name: "Adam Guettel"
       person_id: "784"
@@ -1015,12 +1003,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Song and Dance
@@ -1167,7 +1159,7 @@ No guest appearances recorded.
 | Producer | Cameron Mackintosh, Cameron Mackintosh, Inc., F. W. M. Producing Group, The Shubert Organization |
 | executive producer | Peter Neufeld |
 | producer | The Shubert Organization |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Ltd. Really Useful Company |
+| producer (by arrangement with) | Ltd. Really Useful Company |
 
 ## Stage Crew
 
@@ -1192,7 +1184,6 @@ No guest appearances recorded.
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Richard Jay Alexander |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Lemsky |
 | assistant to mr. fisher | Peggy Eisenhauer |
 | assistant to mr. levan | Cynthia J Hawkins |
@@ -1203,8 +1194,6 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Roger Gindi |
 | dance captain | Cynthia Onrubia |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Mel Rodnon |
 | production stage manager | Sam Stickler |
 | stage manager | Richard Jay Alexander |

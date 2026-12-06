@@ -279,10 +279,6 @@ people:
       name: "BH Barry"
       person_id: "7994"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Loren Sherman"
       person_id: "68543"
@@ -396,6 +392,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Macbeth
@@ -497,7 +500,6 @@ No music credits recorded.
 | Scenic Design | Loren Sherman |
 | Scenic Designer | Loren Sherman |
 | costume designer | Ruth Morley |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Loren Sherman |
 
 ## Producing and Management
@@ -523,9 +525,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

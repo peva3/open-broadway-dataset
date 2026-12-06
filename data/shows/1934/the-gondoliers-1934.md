@@ -143,13 +143,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Francesco"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don Alhambra Del Bolero"
       performer: "Sydney Granville"
       person_id: "102540"
@@ -274,6 +267,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gondoliers
@@ -313,7 +312,6 @@ No pre-Broadway engagement recorded.
 | Casilda | Eileen Moody |
 | Don Alhambra Del Bolero | Sydney Granville |
 | Fiametta | Doreen Denny |
-| Francesco | Robert Wilson |
 | Francesco | Robert Wilson |
 | Gianetta | Muriel Dickson |
 | Giorgio | Radley Flynn |

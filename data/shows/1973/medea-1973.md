@@ -278,16 +278,10 @@ people:
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Charles Roden"
       person_id: "16908"
@@ -386,6 +380,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Medea
@@ -498,7 +498,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -511,7 +510,6 @@ No guest appearances recorded.
 | Production Associate | EJ Oshins |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Charles Roden |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
 | press representative | Leo Stern |

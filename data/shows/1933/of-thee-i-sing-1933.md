@@ -562,13 +562,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Lawrence"
-      person_id: "21966"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Dave Allman Band"
       performer: "Frank B Miller"
       person_id: "35190"
@@ -736,6 +729,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Of Thee I Sing
@@ -782,7 +778,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Yvonne Gray |
 | Ensemble | Bobbie Brodsley |
 | Ensemble | Bruce Barclay |
-| Ensemble | David Lawrence |
 | Ensemble | David Lawrence |
 | Ensemble | Doris May |
 | Ensemble | Florence Fouchia |

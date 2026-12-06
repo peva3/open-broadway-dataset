@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Lieut. Harry Woodruff"
-      performer: "Don Taylor"
-      person_id: "90497"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -252,6 +245,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fragile Fox
@@ -283,7 +279,6 @@ No pre-Broadway engagement recorded.
 | Captain Erskine Cooney | Andrew Duggan |
 | Captain Gerstad | Addison Powell |
 | Corporal Jackson | Lionel Wilson |
-| First Lieut. Harry Woodruff | Don Taylor |
 | First Lieut. Harry Woodruff | Don Taylor |
 | First Lieut. Joseph Costa | Dane Clark |
 | Lieut. Col. Clyde Bartlett | James Gregory |

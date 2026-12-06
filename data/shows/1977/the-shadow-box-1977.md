@@ -289,9 +289,6 @@ people:
       name: "Patrick D. Morton"
       person_id: "pbp-patrickdmorton"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Stuchin"
       person_id: "9692"
@@ -326,9 +323,6 @@ people:
       name: "Lester Osterman"
       person_id: "66856"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -644,10 +638,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -772,7 +769,6 @@ No music credits recorded.
 | Producer | Allan Francis, Ken Marsolais, Leonard Soloway, Lester Osterman, Lester Osterman Jr. |
 | associate producer | Bernard Stuchin |
 | producer | Leonard Soloway |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -783,7 +779,6 @@ No music credits recorded.
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Bethe Ward |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robert H Wallner |
 | general press representative | Maria Cristina Pucci |
 | production stage manager | Franklin Keysar |
@@ -794,9 +789,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

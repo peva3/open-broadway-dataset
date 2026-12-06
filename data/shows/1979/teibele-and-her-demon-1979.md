@@ -228,9 +228,6 @@ people:
       name: "Dorothy Dicker"
       person_id: "pbp-dorothydicker"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -426,7 +423,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Teibele and Her Demon
@@ -543,7 +543,6 @@ No guest appearances recorded.
 | assistant stage manager | Mimi Turque |
 | associate general manager | Gary Gunas |
 | casting | Peter Cereghetti |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Seymour Krawitz |
 | musical coordinator | Earl Shendell |
 | press assistant | Scott Mauro |

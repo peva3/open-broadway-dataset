@@ -889,9 +889,6 @@ people:
       name: "Susan Corrado"
       person_id: "pbp-susancorrado"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lauren Stevens"
       person_id: "65099"
@@ -1596,13 +1593,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1819,7 +1820,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Devlin Elliott, Emanuel Azenberg, Eric Falkenstein, HRH Foundation, Held-Haffner Productions, Independent Presenters Network, Jana Robbins, Jeffrey A. Sine, Jeffrey Sine, Kevin McCollum, LAMS Productions, LAMS Productions, Inc., Max Cooper, Morris Berchard, Morris Berchard / Eric Falkenstein, RialtoGals Productions, Roger Berlind, Roy Furman, Roy Miller, Scott Delman, Scott M. Delman, Sharon Karmazin, Stephanie McClelland, Stephanie P McClelland, Tom Kirdahy, Tom Kirdahy / Devlin Elliott |
 | producer | Lauren Stevens |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

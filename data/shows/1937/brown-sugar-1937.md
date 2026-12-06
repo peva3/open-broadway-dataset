@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lonny"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "George"
       performer: "Allen Tinney"
       person_id: "3824"
@@ -382,6 +375,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Brown Sugar
@@ -423,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Henry | Canada Lee |
 | Jeb | Bertram Holmes |
 | Lily May | Georgette Harvey |
-| Lonny | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lonny | Martin de C. Slade |
 | Louella | Beulah E Edmonds |
 | Lucille | Butterfly McQueen |

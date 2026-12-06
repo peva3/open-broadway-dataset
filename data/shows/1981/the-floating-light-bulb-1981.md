@@ -203,9 +203,6 @@ people:
       name: "Werner Sherer"
       person_id: "109731"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -219,12 +216,6 @@ people:
       name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
       person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -445,13 +436,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -554,7 +548,6 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | McCann &amp; Nugent Productions, Inc. |
 | Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -567,11 +560,9 @@ No music credits recorded.
 | Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Wendy Chapin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jean Passanante |
 | casting | Johnson Liff Associates |
 | company manager | Mario De Maria |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Roger Greenawalt |
 | production stage manager | Franklin Keysar |
 | stage manager | Wendy Chapin |
@@ -586,7 +577,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Magic Design | Robert Aberdeen |
 | Photographer | Roger Greenawalt |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

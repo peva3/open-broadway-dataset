@@ -121,6 +121,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Judy Garland at the Palace 'Two=A-Day'

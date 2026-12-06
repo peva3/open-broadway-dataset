@@ -709,9 +709,6 @@ people:
       name: "Francis & Vanessa Rementilla"
       person_id: "ibdbp-francisvanessarementilla"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Telsey + Company"
       person_id: "103384"
@@ -1010,12 +1007,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Allegiance
@@ -1216,7 +1217,6 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Brian Bogin, Rachel Miller Davis |
 | casting | Telsey + Company |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

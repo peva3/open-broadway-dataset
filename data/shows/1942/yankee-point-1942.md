@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Coast Guard"
-      performer: "John Forsythe"
-      person_id: "90519"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +214,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yankee Point
@@ -251,7 +247,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bob Adams | John Cromwell |
 | Captain Trueman | Donald McClelland |
-| Coast Guard | John Forsythe |
 | Coast Guard | John Forsythe |
 | Doctor Nickerson | James Todd |
 | George Fitch | Richard Rudi |

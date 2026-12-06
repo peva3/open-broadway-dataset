@@ -454,9 +454,6 @@ people:
       name: "Manuel Essman"
       person_id: "71914"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
@@ -518,6 +515,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Conjur Man Dies
@@ -642,7 +645,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -489,9 +489,6 @@ people:
       name: "Wendall Harrington"
       person_id: "109665"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
@@ -508,12 +505,6 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
-    - role: "music contractor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
@@ -721,13 +712,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -880,7 +874,6 @@ No guest appearances recorded.
 | Original Producer | New York Shakespeare Festival |
 | Producer | Joseph Papp, The Shubert Organization |
 | producer | Joseph Papp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -896,11 +889,9 @@ No guest appearances recorded.
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | Alan Fox |
 | Stage Manager | K Siobhan Phelan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. ryack | Richard Schurkamp |
 | company manager | David Conte |
 | general manager | Laurel Ann Wilson |
-| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | nysf general press representative | Merle Debuskey |
 | nysf production manager | Andrew Mihok |
 | press representative | Richard Kornberg |
@@ -921,7 +912,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Poster Design | Paul Davis |
 | Vocal Consultant | Marjorie Rivingston |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

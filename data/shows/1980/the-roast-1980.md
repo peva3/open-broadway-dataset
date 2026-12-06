@@ -282,9 +282,6 @@ people:
       name: "Joseph P Harris"
       person_id: "59899"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -402,7 +399,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Roast
@@ -520,7 +520,6 @@ No music credits recorded.
 | advertising | Ash  LeDonne |
 | assistant stage manager | James Lockhart |
 | business manager | Peter T Kulok |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Ed Aldridge |
 | stage manager | Victoria Merrill |
 
@@ -530,9 +529,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

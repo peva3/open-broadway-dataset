@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michael Saunders"
-      performer: "Alan Baxter"
-      person_id: "90485"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Girl"
       performer: "Camilla DeWitt"
       person_id: "14063"
@@ -285,6 +278,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -325,7 +321,6 @@ No pre-Broadway engagement recorded.
 | Jo | Winnie Mae Martin |
 | Mary Delaney | Betty Howe |
 | Mary Delaney | Bette Howe |
-| Michael Saunders | Alan Baxter |
 | Michael Saunders | Alan Baxter |
 | Miss Stearns | Ruth Saville |
 | Mr. Parkside | William A Lee |

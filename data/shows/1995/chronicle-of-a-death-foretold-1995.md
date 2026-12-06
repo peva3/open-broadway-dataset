@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Santiago Nasar"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bayardo San Roman"
       performer: "Alexandre Proia"
       person_id: "2782"
@@ -498,12 +491,6 @@ people:
       name: "Jason Kruegar"
       person_id: "53146"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -883,13 +870,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -947,7 +937,6 @@ No pre-Broadway engagement recorded.
 | Placida | Susan Pilar |
 | Placida | Yolande Bavan |
 | Pura Vicario | Ivonne Coll |
-| Santiago Nasar | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Santiago Nasar | George de la Peña |
 | Victoria | Myra Lucretia Taylor |
 | Xius | Norberto Kerner |
@@ -1040,8 +1029,6 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1097,7 +1084,6 @@ No guest appearances recorded.
 | Music | Bob Telson |
 | Photographer | Joan Marcus |
 | Produced by Arrangement with | INTAR Hispanic American Arts Center |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

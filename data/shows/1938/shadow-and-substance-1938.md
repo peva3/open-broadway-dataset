@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Very Rev. Thomas Canon Skerritt"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -257,7 +250,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Shadow and Substance
@@ -299,7 +295,6 @@ No pre-Broadway engagement recorded.
 | Miss Jemima Cooney | Sara Allgood |
 | Rosie Violet | Almira Sessions |
 | Thomasina Concannon | Valerie Cossart |
-| Very Rev. Thomas Canon Skerritt | Cedric Hardwicke |
 | Very Rev. Thomas Canon Skerritt | Cedric Hardwicke |
 
 Roles are alphabetical; the source does not preserve billing order.

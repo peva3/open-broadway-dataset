@@ -331,10 +331,6 @@ people:
       name: "Truly McGee"
       person_id: "106269"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Edouard Halouze"
       person_id: "27600"
@@ -355,9 +351,6 @@ people:
       name: "Mahieu"
       person_id: "pbp-mahieu"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
@@ -422,6 +415,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # New Priorities of 1943
@@ -528,7 +527,6 @@ No guest appearances recorded.
 | Costume Designer | Mahieu |
 | Scenic Design | Edouard Halouze |
 | Scenic Designer | Edouard Halouze |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Edouard Halouze |
 
 ## Producing and Management
@@ -537,7 +535,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

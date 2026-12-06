@@ -193,9 +193,6 @@ people:
       name: "Steven Leber"
       person_id: "101674"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amos Abrams"
       person_id: "4319"
@@ -331,6 +328,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -440,7 +443,6 @@ No music credits recorded.
 | Production Stage Manager | James Pentecost |
 | advertising | Jon Wilner |
 | casting | Amos Abrams |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Sam Rudy |
 | press representative | Shirley+Herz+Associates |
 | production assistant | Charles Suisman |

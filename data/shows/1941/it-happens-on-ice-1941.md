@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alex Hurd"
       person_id: "2499"
       billing: null
@@ -873,6 +866,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # It Happens on Ice
@@ -958,7 +957,6 @@ No pre-Broadway engagement recorded.
 | Performer | Audrey Butler |
 | Performer | May Judels |
 | Performer | Meryl Baxter |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Muriel Pack |
 | Performer | Nancy Mae Woodbury |
 | Performer | Neil Rose |

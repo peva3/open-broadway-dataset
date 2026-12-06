@@ -183,9 +183,6 @@ people:
       name: "Don Ravella"
       person_id: "pbp-donravella"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bern Gautier"
       person_id: "9552"
@@ -310,6 +307,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -415,7 +418,6 @@ No guest appearances recorded.
 | Stage Manager | Bern Gautier |
 | advertising | Grey Entertainment & Media |
 | company manager | Peter Bogyo |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Judy Jacksina |
 | production stage manager | Laura Kravets |
 | stage manager | Bern Gautier |

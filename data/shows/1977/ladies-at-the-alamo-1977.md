@@ -171,12 +171,6 @@ people:
       name: "Sagittarius Entertainment"
       person_id: "pbp-sagittariusentertainment"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "James Walsh"
       person_id: "52272"
@@ -266,6 +260,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ladies at the Alamo
@@ -363,9 +363,7 @@ No music credits recorded.
 | Press Representative | Warren Knowlton |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Maureen Sadusk |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | James Walsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Warren Knowlton |
 | production photographer | Martha Swope |
 | production stage manager | Marnel Sumner |
@@ -380,7 +378,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

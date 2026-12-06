@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fanner"
-      performer: "John Glendinning"
-      person_id: "82761"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Frederick M. Hill"
       performer: "Jane Seymour"
       person_id: "pbp-janeseymour"
@@ -267,6 +260,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Metropole
@@ -300,7 +299,6 @@ No pre-Broadway engagement recorded.
 | Crowell | Reynolds Evans |
 | Ellington | Dano |
 | Ellington | Royal Dano |
-| Fanner | John Glendinning |
 | Fanner | John Glendinning |
 | Frederick M. Hill | Lee Tracy |
 | Frederick M. Hill | Reed Brown Jr. |

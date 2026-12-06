@@ -349,6 +349,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Once On This Island
@@ -495,7 +502,6 @@ No orchestra credits recorded.
 | Vocal and Dance Arrangements and Musical Continuity | Stephen Flaherty |
 | costumes (coodinator) | Emilio Sosa |
 | sound (consultant) | Craig Cassidy |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

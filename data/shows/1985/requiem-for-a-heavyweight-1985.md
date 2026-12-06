@@ -353,12 +353,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jay M Coggan"
       person_id: "53313"
@@ -384,9 +378,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Deborah Brown"
       person_id: "22665"
@@ -582,13 +573,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -718,8 +712,6 @@ No guest appearances recorded.
 | Producer | Ivan Bloch, Ken Butler, Walter Barnett, Zev Buffman, Zev Bufman |
 | associate producer | Jay M Coggan |
 | producer | Ken Butler |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -734,7 +726,6 @@ No guest appearances recorded.
 | Production Stage Manager | James Harker |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Tracy B Cohen |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown |
 | company manager | Rob Wallner |
 | general manager | Inc. Theatre Now |
@@ -756,7 +747,6 @@ No orchestra credits recorded.
 | Photographer | Ray Fisher |
 | Produced in Association with | Jujamcyn Theaters |
 | Special Effects | Brent Evans |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

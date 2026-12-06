@@ -134,9 +134,6 @@ people:
       name: "Bernard Brooks"
       person_id: "9570"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Actors and Authors, Associated"
       person_id: "pbp-actorsandauthorsassociated"
@@ -198,6 +195,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # One Wife or Another
@@ -275,7 +278,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Actors and Authors, Associated |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

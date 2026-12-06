@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Tyers"
-      person_id: "90522"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -366,6 +359,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Two Bouquets
@@ -409,7 +408,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | James F Burrell |
 | Ensemble | John Tyers |
 | Ensemble | Margaret Stewart |
-| Ensemble | John Tyers |
 | Ensemble | Robert Arnold |
 | Ensemble | Robert Rounseville |
 | Ensemble | Ronnie Raymond |

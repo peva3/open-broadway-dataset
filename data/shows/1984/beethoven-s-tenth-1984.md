@@ -241,9 +241,6 @@ people:
       name: "John Fraser"
       person_id: "57483"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Douglas Urbanski"
       person_id: "25757"
@@ -257,12 +254,6 @@ people:
       name: "Sandra Moss"
       person_id: "98502"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Buckley  Urbanski"
       person_id: "13363"
@@ -381,6 +372,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -484,7 +481,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Douglas Urbanski, Robert A Buckley, Sandra Moss |
 | producer | Douglas Urbanski |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -497,10 +493,8 @@ No music credits recorded.
 | Production Associate | Karen Leahy |
 | Production Stage Manager | Jake Hamilton |
 | Stage Manager | Joe Cappelli, Joseph Cappelli |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | G Warren McClane |
 | general manager | Buckley  Urbanski |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Karen Leahy |
 | production photographer | Martha Swope |
 | production stage manager | Jake Hamilton |

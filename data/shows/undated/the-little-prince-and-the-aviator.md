@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pilot"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "King"
       performer: "Alan Gilbert"
       person_id: "1822"
@@ -387,7 +380,6 @@ No pre-Broadway engagement recorded.
 | Performer | Tori Brenno |
 | Performer | James Boyd Parker |
 | Pilot | Mark Dovey |
-| Pilot | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Rose | Janet Eilber |
 | Snake/Cap Juby Pilot #3 | Chip Garnett |
 | Suzanne | Ellen Greene |

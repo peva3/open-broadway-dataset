@@ -291,6 +291,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Players
@@ -409,7 +415,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced for the Kennedy Center | Roger L Stevens |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

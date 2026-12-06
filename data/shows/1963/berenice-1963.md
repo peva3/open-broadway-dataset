@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Rutile"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Arsace"
       performer: "Alain Lionel"
       person_id: "1731"
@@ -134,9 +127,6 @@ people:
       name: "Diane Esmond"
       person_id: "23374"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -218,6 +208,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Berenice
@@ -256,7 +252,6 @@ No pre-Broadway engagement recorded.
 | Bérénice | Marie Bell |
 | Paulin | Serge Bossac |
 | Phenice | Florence Ennery |
-| Rutile | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Rutile | Tristani |
 | Titus | Claude Giraud |
 | Unnamed role | Marie Bell |
@@ -302,7 +297,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

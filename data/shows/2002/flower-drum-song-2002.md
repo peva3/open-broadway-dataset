@@ -615,9 +615,6 @@ people:
       name: "Brad Gyorgak"
       person_id: "12569"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Alice Chebba Walsh"
       person_id: "3197"
@@ -712,9 +709,6 @@ people:
       name: "Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Barrie Loeks, Jim Loeks)"
       person_id: "ibdbp-dramaticforcesdoriberinsteinjennifermanocherianbarrieloeksji"
   crew:
-    - role: "marketing consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Lieberman"
       person_id: "4397"
@@ -1279,13 +1273,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1473,7 +1471,6 @@ No guest appearances recorded.
 | Producer | Benjamin Mordecai, Center Theatre Group, Center Theatre Group / Mark Taper Forum, Charles Dillingham, Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Barrie Loeks, Jim Loeks), Gordon Davidson, Judith Resnick, Kelpie Arts, Marcia Roberts, Michael A. Jenkins, Michael Jenkins, Robert Dragotta, Robert G Bartner, Stephanie McClelland, Temple Gill, Waxman Williams Entertainment |
 | associate producer | Alice Chebba Walsh |
 | producer | Marcia Roberts |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lexington Entertainment Group |
 
 ## Stage Crew
@@ -1513,7 +1510,6 @@ No guest appearances recorded.
 | company manager | David Calhoun |
 | dance captain | Marc Oka |
 | general manager | Maggie Edelman |
-| marketing consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Miller Music Services |
 | musical coordinator | "Red" Seymour Press |
 | press associate | Susanne Tighe |
@@ -1569,7 +1565,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | Lexington Entertainment Group, Singapore Repertory Theatre |
 | Rehearsal Pianist | James Valcq |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

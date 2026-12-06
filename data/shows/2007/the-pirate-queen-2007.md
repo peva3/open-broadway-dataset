@@ -800,9 +800,6 @@ people:
       name: "Ronan Smith"
       person_id: "95832"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1255,12 +1252,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Pirate Queen
@@ -1512,7 +1512,6 @@ No guest appearances recorded.
 | electronic music programmer | Brett Alan Sommer |
 | fight captain | Timothy W Bish |
 | general manager | Production Group |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | David Arch |
 | musical coordinator | Sam Lutfiyya |
 | press representative | Boneau  Bryan Brown |

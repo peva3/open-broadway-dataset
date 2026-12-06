@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mike Mulligan"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,6 +241,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # East of Broadway
@@ -289,7 +285,6 @@ No pre-Broadway engagement recorded.
 | Lester King | Joseph Striker |
 | Lora McDonald | Paula Bauersmith |
 | McWhite | Teddy Hart |
-| Mike Mulligan | Jack Williams |
 | Mike Mulligan | Jack Williams |
 | Mrs. Soloman | Maude Elliott |
 | Old Man | Edward Murray |

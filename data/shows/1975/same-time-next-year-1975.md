@@ -164,9 +164,6 @@ people:
       name: "Palladium Productions"
       person_id: "pbp-palladiumproductions"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to jane greenwood"
       name: "David Charles"
       person_id: "21614"
@@ -450,10 +447,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -574,7 +574,6 @@ No music credits recorded.
 | assistant to jane greenwood | David Charles |
 | assistant to tharon musser | Richard Winkler |
 | company manager | Martin Cohen |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Milly Schoenbaum |
 | production photographer | Martha Swope |
 | production stage manager | Warren Crane |

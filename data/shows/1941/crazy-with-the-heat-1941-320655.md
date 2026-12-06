@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Al Kelly"
       person_id: "1617"
       billing: null
@@ -957,6 +950,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Crazy With the Heat
@@ -1038,7 +1037,6 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Raye |
 | Performer | Matthew Bocchino |
 | Performer | Matthew Smith |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barbara Bernard |
 | Performer | Pamela Clifford |
 | Performer | Paul Bartels |

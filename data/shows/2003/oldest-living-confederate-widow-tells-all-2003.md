@@ -222,9 +222,6 @@ people:
       name: "Michael Clark"
       person_id: "78539"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Morton Swinsky"
       person_id: "81952"
@@ -383,6 +380,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -492,7 +495,6 @@ No music credits recorded.
 | Original Producer | The Old Globe Theatre |
 | Producer | Elliot Martin, Everett King, Jane Bergère, Morton Swinsky, Ruth Hendel |
 | producer | Morton Swinsky |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original) | Old Globe Theatre |
 
 ## Stage Crew
@@ -526,7 +528,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | Soloway/Levy Productions, Inc. |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

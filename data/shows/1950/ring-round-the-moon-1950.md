@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Patrice Bombelles"
-      performer: "Michael Evans"
-      person_id: "78642"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,10 +179,6 @@ people:
       role: "Director"
       name: "Gilbert Miller"
       person_id: "40491"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "Costume Design"
       name: "Castillo"
@@ -305,6 +294,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ring Round the Moon
@@ -350,7 +345,6 @@ No pre-Broadway engagement recorded.
 | Madame Desmermortes | Lucile Watson |
 | Messerschmann | Oscar Karlweis |
 | Patrice Bombelles | Michael Evans |
-| Patrice Bombelles | Michael Evans |
 | Romainville | Philip Tonge |
 | The General | Marcel Dill |
 
@@ -392,7 +386,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Castillo |
 | Costume Designer | Castillo |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -431,7 +424,6 @@ No orchestra credits recorded.
 | The Winter Garden setting designed | Georges Wakhevitch |
 | Translator | Christopher Fry |
 | lighting supervisor | Raymond Sovey |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

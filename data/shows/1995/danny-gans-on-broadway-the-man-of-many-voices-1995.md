@@ -90,19 +90,10 @@ people:
       name: "Tom Nicks"
       person_id: "105535"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Nederlander Organization"
       person_id: "103852"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Chip Lightman"
       person_id: "17635"
@@ -232,6 +223,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -303,7 +300,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Nederlander Organization |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -316,10 +312,8 @@ No direction and choreography credits recorded.
 | Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Michael Hartman, Pete Sanders, The Pete Sanders Group |
 | Production Supervisor | Chip Lightman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven M Levy |
 | general manager | Leo K Cohen |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Chip Lightman |
 
 ## Orchestra
@@ -339,7 +333,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

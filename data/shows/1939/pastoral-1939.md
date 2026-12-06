@@ -186,9 +186,6 @@ people:
       name: "John Root"
       person_id: "58457"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Bonfils &amp; Somnes, Inc."
       person_id: "pbp-bonfilsampsomnesinc"
@@ -250,6 +247,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pastoral
@@ -335,7 +338,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Bonfils &amp; Somnes, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -728,10 +728,6 @@ people:
       name: "Jim Carnahan"
       person_id: "55454"
     - department: "design"
-      role: "associate costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
       person_id: "47745"
@@ -860,9 +856,6 @@ people:
       name: "Edward Pierce"
       person_id: "28208"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Frank P Scardino"
       person_id: "35829"
@@ -879,9 +872,6 @@ people:
       name: "Frank P Scardino"
       person_id: "35829"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Andrea Saraffian"
       person_id: "4600"
@@ -1430,13 +1420,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1651,7 +1645,6 @@ No guest appearances recorded.
 | Scenic Designer | Mark Thompson |
 | Sound Design | Jonathan Deans |
 | Sound Designer | Jonathan Deans |
-| associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Nancy Thun |
 | associate sound designer | Peter Hylenski |
@@ -1669,7 +1662,6 @@ No guest appearances recorded.
 | Executive Producer | Frank P Scardino, Frank Scardino |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | executive producer | Frank P Scardino |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1686,7 +1678,6 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Karen Moore |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Andrea Saraffian |
 | assistant stage manager | James Marr |
 | automated lighting programmer | Laura Frank |
@@ -1740,7 +1731,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Scott Cady |
 | Set Design | Mark Thompson |
 | dance arrangements (additional) | David Chase |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

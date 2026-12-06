@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julian"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Lloyd Bridges"
       person_id: "68215"
@@ -571,6 +564,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -612,7 +612,6 @@ No pre-Broadway engagement recorded.
 | Customer | Will Gregory |
 | Harvey | Robert Moore |
 | Igor | Burt Brinckerhoff |
-| Julian | Barry Nelson |
 | Julian | Barry Nelson |
 | Mrs. Durant | Eileen Letchworth |
 | Music Lover | Michael Fairman |

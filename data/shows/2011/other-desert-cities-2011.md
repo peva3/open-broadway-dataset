@@ -362,9 +362,6 @@ people:
       name: "Dave Sanderson"
       person_id: "21446"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Bob Boyett"
       person_id: "11941"
@@ -813,13 +810,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -960,7 +961,6 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
 
 ## Stage Crew
@@ -1003,7 +1003,6 @@ No orchestra credits recorded.
 | Rachel Griffiths is appearing with the permission of | Actors' Equity Association |
 | Set Design | John Lee Beatty |
 | Technical Supervision | Patrick Merryman, William Nagle |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

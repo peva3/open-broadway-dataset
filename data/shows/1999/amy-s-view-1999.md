@@ -226,9 +226,6 @@ people:
       name: "Wendall K Harrington"
       person_id: "109666"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
@@ -579,13 +576,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -693,7 +694,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | ABC, Inc., Joan Cullman, National Theatre, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
 | producer | Scott Rudin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

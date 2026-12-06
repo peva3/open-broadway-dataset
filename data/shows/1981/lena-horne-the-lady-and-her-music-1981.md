@@ -225,9 +225,6 @@ people:
       name: "Fred Walker"
       person_id: "36696"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production assistant"
       name: "Brenda Braxton"
       person_id: "12704"
@@ -812,12 +809,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Lena Horne: "The Lady and Her Music"
@@ -934,7 +934,6 @@ No guest appearances recorded.
 | Production Assistant | Brenda Braxton |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sheila R Phillips |
 | dance captain | Peter Oliver Norman |
 | general manager | James Walsh |

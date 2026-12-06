@@ -161,10 +161,6 @@ people:
       name: "Pump Boys and Dinettes"
       person_id: "pbp-pumpboysanddinettes"
     - department: "writing"
-      role: "bookwriter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Book Writer"
       name: "Pump Boys and Dinettes"
       person_id: "pbp-pumpboysanddinettes"
@@ -250,15 +246,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Lucia Schliessmann"
       person_id: "69769"
@@ -686,13 +673,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -806,10 +796,7 @@ No direction and choreography credits recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Production Coordinator | Sherman Warner |
 | Stage Manager | Mo Donley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Lucia Schliessmann |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production coordinator | Sherman Warner |
 | production photographer | Susan Cook |
 | stage manager | Mo Donley |
@@ -827,7 +814,6 @@ No orchestra credits recorded.
 | Lyrics | Pump Boys and Dinettes |
 | Music | Pump Boys and Dinettes |
 | Photographer | Susan Cook |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

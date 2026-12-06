@@ -378,12 +378,6 @@ people:
       name: "Walter A Hyman"
       person_id: "108905"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "assistant company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Alan Shayne Associates"
       person_id: "1931"
@@ -533,6 +527,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Impossible Years
@@ -678,8 +678,6 @@ No music credits recorded.
 | Press Representative | Frank Goodman, Martin Shwartz |
 | Production Stage Manager | Charles Gray, James Gelb, James S Gelb |
 | Stage Manager | Doreen Richards, Robert Schear |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robert Jundelin |
 | assistant to miss roth | Ramse Mostoller |
 | casting | Alan Shayne Associates |

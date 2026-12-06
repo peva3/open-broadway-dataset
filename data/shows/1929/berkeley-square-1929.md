@@ -255,6 +255,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Berkeley Square
@@ -360,7 +366,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Suggested by "The Sense of the Past" by | Henry James |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

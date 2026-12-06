@@ -282,9 +282,6 @@ people:
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
@@ -539,13 +536,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -671,7 +671,6 @@ No guest appearances recorded.
 | --- | --- |
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -711,7 +710,6 @@ No orchestra credits recorded.
 | Commissioned and Originally Produced in September 1991 | South Coast Repertory |
 | MTC Literary Manager | Elizabeth Bennett |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

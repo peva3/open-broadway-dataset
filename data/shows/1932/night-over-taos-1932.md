@@ -233,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Indian Slave"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -336,6 +329,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Night Over Taos
@@ -390,7 +389,6 @@ No pre-Broadway engagement recorded.
 | Federico | Franchot Tone |
 | Felipe | Walter Coy |
 | Graso | Friendly Ford |
-| Indian Slave | Robert Lewis |
 | Indian Slave | Robert Lewis |
 | Lita | Eunice Stoddard |
 | Maria | Paula Miller |

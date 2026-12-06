@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Marden, J. P."
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -187,6 +180,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mr. Pim Passes By
@@ -224,7 +223,6 @@ No pre-Broadway engagement recorded.
 | Brian Strange | Gavin Muir |
 | Carraway Pim | Erskine Sanford |
 | Dinah | Helen Chandler |
-| George Marden, J. P. | Dudley Digges |
 | George Marden, J. P. | Dudley Digges |
 | Lady Marden | Helen Westley |
 | Olivia | Laura Hope Crews |

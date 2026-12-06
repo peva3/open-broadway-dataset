@@ -74,13 +74,6 @@ people:
       end: null
       note: null
     - character: "Performer"
-      performer: "Ian Tucker"
-      person_id: "47964"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Judd Jones"
       person_id: "60645"
       billing: null
@@ -313,6 +306,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Noel Coward's Sweet Potato
@@ -348,7 +347,6 @@ No pre-Broadway engagement recorded.
 | Performer | Carole Shelley |
 | Performer | Dorothy Loudon |
 | Performer | George Grizzard |
-| Performer | Ian Tucker |
 | Performer | Ian Tucker |
 | Performer | Judd Jones |
 | Performer | Arthur Mitchell |

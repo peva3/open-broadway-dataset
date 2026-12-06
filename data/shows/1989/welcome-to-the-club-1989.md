@@ -308,9 +308,6 @@ people:
       name: "Angela Gari"
       person_id: "4952"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Michael M Weatherly"
       person_id: "78921"
@@ -564,13 +561,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -699,7 +699,6 @@ No guest appearances recorded.
 | associate producer | Robert R Larsen |
 | producer | Michael M Weatherly |
 | producer (in association with) | Raymond J Greenwald |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

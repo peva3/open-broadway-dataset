@@ -353,9 +353,6 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Allyn Rice"
       person_id: "3903"
@@ -436,6 +433,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -553,7 +556,6 @@ No guest appearances recorded.
 | Associate Producer | Allyn Rice |
 | Producer | The Theatre Guild |
 | associate producer | Allyn Rice |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

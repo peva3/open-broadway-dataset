@@ -288,9 +288,6 @@ people:
       name: "Jean Giraudoux"
       person_id: "53568"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -355,6 +352,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Madwoman of Chaillot
@@ -455,7 +455,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Alfred De Liagre, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

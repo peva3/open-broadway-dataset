@@ -483,10 +483,6 @@ people:
       name: "Jennifer L Neuland"
       person_id: "54555"
     - department: "design"
-      role: "associate costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "hair designer"
       name: "Bobby H Grayson"
       person_id: "12285"
@@ -587,9 +583,6 @@ people:
       name: "Marcia Madeira"
       person_id: "72173"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Al Nocciolino"
       person_id: "1648"
@@ -624,15 +617,6 @@ people:
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -1043,6 +1027,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1205,7 +1196,6 @@ No guest appearances recorded.
 | Wig Design | Bobby H Grayson |
 | assistant scenic designer | Stephen Cowles |
 | assistant sound designer | Richard Dunning |
-| associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Marcia Madeira |
 | costume designer | Theoni V Aldredge |
 | hair designer | Bobby H Grayson |
@@ -1223,7 +1213,6 @@ No guest appearances recorded.
 | associate producer | Herb Goldsmith |
 | producer | Champion Five Inc |
 | producer (in association with) | Al Nocciolino |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1250,9 +1239,6 @@ No guest appearances recorded.
 | assistant stage manager | Jeffrey M Markowitz |
 | casting | Amy Schecter |
 | company manager | Kim Sellon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
 | production company manager | "ii" Kathleen Turner |
 | production stage manager | Bryan Young |
@@ -1285,7 +1271,6 @@ No guest appearances recorded.
 | Music Copying | Chelsea Music Services, Inc. |
 | Photographer | Carol Rosegg |
 | Set Design | Kenneth Foy |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

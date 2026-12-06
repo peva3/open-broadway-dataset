@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tony Lumpkin"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Hardcastle"
       performer: "Evelyn Varden"
       person_id: "33020"
@@ -248,9 +241,6 @@ people:
       name: "Emeline Roche"
       person_id: "30546"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Theatre Company"
       person_id: "pbp-newyorkcitytheatrecompany"
@@ -320,6 +310,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # She Stoops to Conquer
@@ -374,7 +370,6 @@ No pre-Broadway engagement recorded.
 | Thomas | Al Thaler |
 | Tom Twist | Richard Vintour |
 | Tony Lumpkin | Ezra Stone |
-| Tony Lumpkin | Ezra Stone |
 | Young Marlow | Brian Aherne |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -421,7 +416,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -136,10 +136,6 @@ people:
       name: "Joshua Logan"
       person_id: "60363"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -301,7 +297,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-scenic-designer-03"
+  - id: "tony-1956-scenic-designer-03-bway-312458"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -322,7 +318,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-stage-technician-00"
+  - id: "tony-1956-stage-technician-00-bway-312458"
     award: "tony"
     year: 1956
     category: "Stage Technician"
@@ -339,7 +335,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-stage-technician-01"
+  - id: "tony-1956-stage-technician-01-bway-312458"
     award: "tony"
     year: 1956
     category: "Stage Technician"
@@ -386,6 +382,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -485,7 +487,6 @@ No guest appearances recorded.
 | Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management

@@ -196,9 +196,6 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate general manager"
       name: "David Relyea"
       person_id: "22195"
@@ -306,6 +303,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Voices
@@ -412,7 +415,6 @@ No music credits recorded.
 | Production Associate | Seymour Gendal |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Jean Weigel |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | David Relyea |
 | casting | Howard Feuer |
 | general manager | George Thorn |

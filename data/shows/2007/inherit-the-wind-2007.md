@@ -635,9 +635,6 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
-    - role: "production manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barclay Stiff"
       person_id: "8440"
@@ -1002,13 +999,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1193,7 +1194,6 @@ No guest appearances recorded.
 | company manager | Gregg Arst |
 | general manager | Ltd. 101 Productions |
 | general press representative | Boneau  Bryan Brown |
-| production manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Brunner |
 | stage manager | Barclay Stiff |
 | technical supervisor | Peter Fulbright |

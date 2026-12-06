@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Kenneth Forbes"
-      person_id: "89527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "James Kirkwood"
       person_id: "51756"
@@ -215,13 +208,6 @@ people:
     - character: "Haskell Cummings"
       performer: "William Redfield"
       person_id: "111368"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Sterling Brown"
-      performer: "Robert Willey"
-      person_id: "99440"
       billing: null
       start: null
       end: null
@@ -387,6 +373,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Junior Miss
@@ -433,11 +426,9 @@ No pre-Broadway engagement recorded.
 | Hilda | Paula Laurence |
 | J.B. Curtis | Matt Briggs |
 | Joe | Kenneth Forbes |
-| Joe | Kenneth Forbes |
 | Judy Graves | Patricia Peardon |
 | Lois Graves | Joan Newton |
 | Merrill Feurbach | Peter Scott |
-| Sterling Brown | Robert Willey |
 | Sterling Brown | Robert Willey |
 | Tommy Arbuckle | Walter Collins |
 | Unnamed role | Don Keefer |

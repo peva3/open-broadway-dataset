@@ -158,10 +158,6 @@ people:
       name: "Tom Stoppard"
       person_id: "105628"
     - department: "direction"
-      role: "managing director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "director"
       name: "Peter Wood"
       person_id: "89485"
@@ -243,12 +239,6 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "sound consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Jay Adler"
       person_id: "53230"
@@ -398,10 +388,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -480,7 +473,6 @@ No music credits recorded.
 | Director | Peter Wood |
 | Managing Director | Alfred De Liagre, Jr. |
 | director | Peter Wood |
-| managing director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
@@ -520,14 +512,12 @@ No music credits recorded.
 | Production Stage Manager | William Dodds |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | Jay Adler |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Leslie Lyles |
 | casting | Johnson Liff Associates |
 | company manager | Susan Gustafson |
 | general press representative | Joshua Ellis |
 | production photographer | Zoë Dominic |
 | production stage manager | William Dodds |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Jay Adler |
 
 ## Orchestra

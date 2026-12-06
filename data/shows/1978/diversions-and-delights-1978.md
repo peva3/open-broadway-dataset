@@ -58,10 +58,6 @@ people:
       name: "Joseph Hardy"
       person_id: "59653"
     - department: "design"
-      role: "wig designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "H R Poindexter"
       person_id: "42697"
@@ -221,6 +217,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Diversions and Delights
@@ -290,7 +292,6 @@ No music credits recorded.
 | Wig Designer | Renata |
 | costume designer | Noel Taylor |
 | scenic designer | H R Poindexter |
-| wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

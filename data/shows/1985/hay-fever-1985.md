@@ -222,9 +222,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Robert Kamlot"
       person_id: "94327"
@@ -241,12 +238,6 @@ people:
       name: "Roger Peters"
       person_id: "95443"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -489,6 +480,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -599,7 +597,6 @@ No music credits recorded.
 | Producer | Roger Peters |
 | associate producer | Robert Kamlot |
 | producer | Roger Peters |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -617,12 +614,10 @@ No music credits recorded.
 | Sound Consultant | Brian Lynch |
 | Stage Manager | John Vivian |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Sammy Ledbetter |
 | casting | Meg Simon |
 | general press representative | Bill Evans +Associates |
 | press representative | Sandra Manley |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
 | sound consultant | Brian Lynch |
 | stage manager | John Vivian |

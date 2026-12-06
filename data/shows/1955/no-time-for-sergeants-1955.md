@@ -472,7 +472,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1956-scenic-designer-00"
+  - id: "tony-1956-scenic-designer-00-bway-322913"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -548,10 +548,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

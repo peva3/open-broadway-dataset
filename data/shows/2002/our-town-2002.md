@@ -392,9 +392,6 @@ people:
       name: "Westport Country Playhouse"
       person_id: "109777"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -598,13 +595,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -752,7 +749,6 @@ No music credits recorded.
 | Production Supervisor | Arthur P Siccardi |
 | Stage Manager | Jenny Dewar |
 | Technical Supervisor | Arthur P Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate production supervisor | Pat Sullivan |
 | casting | Deborah Brown Casting |
 | dialect coach | Ralph Zito |
@@ -774,7 +770,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

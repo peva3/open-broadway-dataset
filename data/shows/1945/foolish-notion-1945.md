@@ -291,6 +291,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Foolish Notion
@@ -411,7 +417,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Bankhead's Costumes | Mainbocher |
 | Music | Arthur Norris |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

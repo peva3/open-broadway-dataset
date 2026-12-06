@@ -536,9 +536,6 @@ people:
       name: "Empire State Institute for the Performing Arts (Patricia B. Snyder, Producing Director)"
       person_id: "ibdbp-empirestateinstitutefortheperformingartspatriciabsnyderprodu"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Albert Tavares"
       person_id: "2260"
@@ -681,6 +678,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -853,7 +856,6 @@ No guest appearances recorded.
 | Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Peggy Peterson |
 | Stage Manager | Amy Pell, Franklin Keysar |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Albert Tavares |
 | company manager | Marion Finkler |
 | dance captain | Steve Owsley |

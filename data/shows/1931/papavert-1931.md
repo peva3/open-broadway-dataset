@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "2nd Bookbinder"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -285,6 +278,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Papavert
@@ -315,7 +314,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Bookbinder | Bert Wittly |
 | 1st Comrade | Eileen Myers |
-| 2nd Bookbinder | David Hughes |
 | 2nd Bookbinder | David Hughes |
 | 2nd Comrade | Dorothy Miller |
 | A Convict | Milton Roberts |

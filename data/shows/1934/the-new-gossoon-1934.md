@@ -106,9 +106,6 @@ people:
       name: "George Shiels"
       person_id: "39400"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "presenter"
       name: "Elbert A Wickes"
       person_id: "28947"
@@ -179,6 +176,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The New Gossoon
@@ -250,7 +253,6 @@ No design credits recorded.
 | Presenter | Elbert A Wickes |
 | Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
 | presenter | Elbert A Wickes |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

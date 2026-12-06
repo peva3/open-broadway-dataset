@@ -406,15 +406,6 @@ people:
       name: "Bill Barnes"
       person_id: "pbp-billbarnes"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production associate"
       name: "Joel Brykman"
       person_id: "56566"
@@ -544,7 +535,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Goodbye Fidel
@@ -684,11 +678,8 @@ No music credits recorded.
 | Production Associate | Joel Brykman |
 | Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Jonathan Penzner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mervyn Nelson |
 | company manager | Leo K Cohen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Joel Brykman |
 | production photographer | Roger Greenawalt |
 | production stage manager | Steve Zweigbaum |
@@ -705,7 +696,6 @@ No orchestra credits recorded.
 | Photographer | Roger Greenawalt |
 | Produced in Association With | Allen Litke |
 | Produced in Association with | Sam Crothers |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

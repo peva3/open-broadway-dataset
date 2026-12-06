@@ -275,13 +275,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bill Deems"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Freddy Deems"
       performer: "Kenneth Kealey"
       person_id: "63372"
@@ -671,6 +664,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Something More!
@@ -704,7 +703,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Adam Deems | Eric White |
-| Bill Deems | Arthur Hill |
 | Bill Deems | Arthur Hill |
 | Bill Deems | "ii" Arthur Hill |
 | Carol Deems | Barbara Cook |

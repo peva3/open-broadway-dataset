@@ -117,10 +117,6 @@ people:
       name: "Norman Corwin"
       person_id: "85386"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
@@ -279,6 +275,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Rivalry
@@ -356,7 +358,6 @@ No guest appearances recorded.
 | Lighting Designer | Tharon Musser |
 | Scenic Design | David Hays |
 | Scenic Designer | David Hays |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | David Hays |
 

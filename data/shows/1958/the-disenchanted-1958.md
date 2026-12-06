@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Manley Halliday"
-      performer: "Jason Robards Jr."
-      person_id: "53181"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Girl; Party Guest"
       performer: "Merle Albertson"
       person_id: "78257"
@@ -499,6 +492,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -548,7 +547,6 @@ No pre-Broadway engagement recorded.
 | Girl; Party Guest | Nancy Kovack |
 | Girl; Party Guest | Nina Clair |
 | Jere Halliday | Rosemary Harris |
-| Manley Halliday | Jason Robards Jr. |
 | Manley Halliday | Jason Robards Jr. |
 | Mr. Ridgefield; Party Guest; Soldier | Ned Wertimer |
 | Mrs. Connelly | Dorothea Biddle |
@@ -652,7 +650,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Based on the novel by | Budd Schulberg |
 | Dances by | Alexandra Gregory |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

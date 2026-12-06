@@ -196,9 +196,6 @@ people:
       name: "David Merrick"
       person_id: "22057"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Ben Washer"
       person_id: "9332"
@@ -396,6 +393,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -512,7 +515,6 @@ No music credits recorded.
 | Production Stage Manager | Joseph Brownstone, Lucia Victor |
 | Production Supervisor | Neil C Hartley, Neil Hartley |
 | Stage Manager | Martin Gold |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to miss aldredge | Sonia Lowenstein |
 | assistant to mr. armstrong | John Conklin |
 | company manager | Gene Wolsk |

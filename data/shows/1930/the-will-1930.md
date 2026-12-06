@@ -100,9 +100,6 @@ people:
       name: "Harry Sikofsky"
       person_id: "44402"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
@@ -171,6 +168,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Will
@@ -246,7 +246,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | Walter Hartwig |
 | producer | Walter Hartwig |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

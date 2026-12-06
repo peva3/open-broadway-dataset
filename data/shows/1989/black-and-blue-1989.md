@@ -557,12 +557,6 @@ people:
       name: "Marilynn LeVine"
       person_id: "73889"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -1573,13 +1567,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1752,12 +1749,10 @@ No guest appearances recorded.
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | Technical Supervisor | Peter Fulbright |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tamara K Heeschen |
 | assistant to mr. jacobs | Jonathan Weston |
 | assistant to technical supervisor | C Barrack Evans |
 | associate general manager | Julie Crosby |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Norman E Rothstein |
 | musical coordinator | Red Press |
 | press representative | PR Partners |
@@ -1807,7 +1802,6 @@ No guest appearances recorded.
 | Scenery Conception | Claudio Segovia, Hector Orezzoli |
 | Scenic Assistant | Laura Brock, Mina Albergo |
 | scenic assistant | Laura Brock |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

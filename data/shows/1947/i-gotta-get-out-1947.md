@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Angie"
-      performer: "Kenneth Forbes"
-      person_id: "89527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -330,6 +323,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # I Gotta Get Out
@@ -365,7 +361,6 @@ No pre-Broadway engagement recorded.
 | A Ticket Seller | Charles F O'Connor |
 | A Waiter | William Ayers |
 | A Woman Player | Ruth Saville |
-| Angie | Kenneth Forbes |
 | Angie | Kenneth Forbes |
 | Bernie | David Burns |
 | Broderick | Dan Evans |

@@ -594,9 +594,6 @@ people:
       name: "Edward J Wilson"
       person_id: "28014"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Jeffrey Finn"
       person_id: "54293"
@@ -893,13 +890,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1073,7 +1073,6 @@ No guest appearances recorded.
 | Producer | Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
 | executive producer | Jeffrey Finn |
 | producer | The Stand Up Group |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

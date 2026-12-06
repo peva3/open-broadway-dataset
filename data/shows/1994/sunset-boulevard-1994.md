@@ -858,9 +858,6 @@ people:
       name: "Jeffrey Higgenbottom"
       person_id: "ibdbp-jeffreyhiggenbottom"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
@@ -871,12 +868,6 @@ people:
       name: "Amy Powers"
       person_id: "4417"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -2262,13 +2253,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2504,7 +2499,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | LW Entertainment, The Really Useful Theatre Company Ltd. |
 | The Producer gratefully acknowledges the contributions in lyric development of | Amy Powers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2531,9 +2525,7 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Abbie M Strassler |
 | dance captain | Darlene Wilson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | John Barlow |
 | production supervisor | Peter Lawrence |
 | stage manager | Jim Woolley |

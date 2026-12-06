@@ -385,9 +385,6 @@ people:
       name: "John Leonard"
       person_id: "57972"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
@@ -425,9 +422,6 @@ people:
       name: "The Almeida Theatre"
       person_id: "pbp-thealmeidatheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Anne Keefe"
       person_id: "5847"
@@ -694,13 +688,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -835,7 +830,6 @@ No guest appearances recorded.
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | The Durst Organization |
 | producer | Scott Rudin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -853,7 +847,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | associate general manager | Robert C Strickstein |
 | company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Anne Keefe |
 | production supervisor | Aurora Productions |
@@ -865,9 +858,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

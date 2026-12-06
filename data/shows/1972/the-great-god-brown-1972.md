@@ -263,9 +263,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
@@ -400,10 +397,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -511,7 +511,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New Phoenix Repertory Co. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

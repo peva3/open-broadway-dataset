@@ -218,10 +218,6 @@ people:
       name: "Tiger Martina"
       person_id: "pbp-tigermartina"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Matt Kraus"
       person_id: "76594"
@@ -521,12 +517,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Liza's at The Palace...!
@@ -618,7 +618,6 @@ No guest appearances recorded.
 | Sound Design | Matt Kraus |
 | Sound Designer | Matt Kraus |
 | assistant scenic designer | Robert F Wolin |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Matthew Berman |
 | scenic designer | Ray Klausen |
 | sound designer | Matt Kraus |

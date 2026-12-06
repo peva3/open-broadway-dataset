@@ -232,9 +232,6 @@ people:
       name: "Stewart Werner"
       person_id: "101766"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Ricka Kanter Fisher"
       person_id: "93369"
@@ -245,12 +242,6 @@ people:
       name: "Ricka Kanter Fisher"
       person_id: "93369"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Clifford Schwartz"
       person_id: "19112"
@@ -413,6 +404,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -520,7 +517,6 @@ No guest appearances recorded.
 | Associate Producer | Ricka Kanter Fisher |
 | Producer | Force Ten Productions, Inc. |
 | associate producer | Ricka Kanter Fisher |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -536,10 +532,8 @@ No guest appearances recorded.
 | Production Stage Manager | Jerry Bihm |
 | Stage Manager | Clifford Schwartz |
 | Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Stuart Howard |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Gerry Goodstein |
 | production stage manager | Jerry Bihm |
 | stage manager | Clifford Schwartz |
@@ -558,7 +552,6 @@ No orchestra credits recorded.
 | Production Property Person | Laura Koch |
 | Set Decoration | David Smith |
 | Stage Violence | Kent Shelton |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

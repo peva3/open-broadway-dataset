@@ -324,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gregory"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Peter"
       performer: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
@@ -377,9 +370,6 @@ people:
       name: "Eva LeGallienne"
       person_id: "32624"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
@@ -444,6 +434,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Romeo and Juliet
@@ -501,7 +495,6 @@ No pre-Broadway engagement recorded.
 | Friar John | Joseph Kramm |
 | Friar John; An Old Man | Joseph Kramm |
 | Friar Laurence | Sayre Crawley |
-| Gregory | Robert Lewis |
 | Gregory | Robert Lewis |
 | Juliet | Eva Le Gallienne |
 | Juliet | Eva LeGallienne |
@@ -561,7 +554,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Civic Repertory Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -526,9 +526,6 @@ people:
       name: "Rick Geyer"
       person_id: "93323"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "presenter"
       name: "Arthur Rubin"
       person_id: "7274"
@@ -728,6 +725,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -891,7 +895,7 @@ No guest appearances recorded.
 | Producer | Keith Stava, Thomas P. McCoy |
 | presenter | Arthur Rubin |
 | producer | Keith Stava |
-| producer (in association with) | Jon B Platt, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Jon B Platt |
 | producer (original producer) | McCoy Rigby Entertainment |
 
 ## Stage Crew
@@ -939,7 +943,6 @@ No orchestra credits recorded.
 | Produced in Association with | Jon B Platt, P. P. Investments, Inc |
 | Tour Direction | Irving Siders, Marvin A Krauss |
 | flying effects | By Foy |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

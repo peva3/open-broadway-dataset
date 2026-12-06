@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Michael Moore"
-      person_id: "79000"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Female Dancer; Muslim"
       performer: "Kylie Shea Lewallen"
       person_id: "pbp-kylieshealewallen"
@@ -409,6 +402,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -443,7 +443,6 @@ No pre-Broadway engagement recorded.
 | Cop #1 | Vince Oddo |
 | Cop #2 | Nicholas Cunningham |
 | Female Dancer; Muslim | Kylie Shea Lewallen |
-| Performer | Michael Moore |
 | Performer | Michael Moore |
 
 Roles are alphabetical; the source does not preserve billing order.

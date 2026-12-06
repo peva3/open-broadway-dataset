@@ -192,6 +192,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # The Play's the Thing

@@ -150,9 +150,6 @@ people:
       name: "Sten Severson"
       person_id: "101103"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Go Productions"
       person_id: "41185"
@@ -485,12 +482,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # A Bronx Tale
@@ -584,7 +585,6 @@ No music credits recorded.
 | associate producer | Robert H Moretti |
 | executive producer | Nicole Kastrinos |
 | producer | Go Productions |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -625,7 +625,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original Music | John Gromada |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

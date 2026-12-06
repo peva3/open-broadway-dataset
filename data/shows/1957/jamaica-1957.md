@@ -915,7 +915,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-costume-designer-04"
+  - id: "tony-1958-costume-designer-04-bway-5292"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -949,7 +949,7 @@ awards:
     note: "Book by E. Y. Harburg and Fred Saidy, music by Harold Arlen, lyrics by E. Y. Harburg. Produced by David Merrick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-04"
+  - id: "tony-1958-scenic-designer-04-bway-5292"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -1000,6 +1000,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

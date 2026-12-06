@@ -654,9 +654,6 @@ people:
       name: "Richard Chwatt"
       person_id: "92598"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -1376,13 +1373,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1576,7 +1576,6 @@ No guest appearances recorded.
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | Technical Supervisor | Jeremiah Harris, Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ed Fitzgerald |
 | casting | Barry Moss |
 | company manager | Mark A Schweppe |
@@ -1608,7 +1607,6 @@ No orchestra credits recorded.
 | Produced in Association with | Michael Kleinman Productions |
 | Scenic Photography | Mark Feldstein |
 | Scenic Production | Michael J Hotopp, Paul dePass |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

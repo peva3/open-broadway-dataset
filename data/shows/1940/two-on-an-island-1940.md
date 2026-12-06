@@ -338,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Samuel Brodsky"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Middle-Western Woman; New Yorkers and Out-Of-Towners"
       performer: "Roberta Bellinger"
       person_id: "95038"
@@ -561,9 +554,6 @@ people:
       name: "Helene Pons"
       person_id: "45824"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -672,6 +662,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Two On An Island
@@ -763,7 +756,6 @@ No pre-Broadway engagement recorded.
 | New Yorkers and Out-Of-Towners; William Flynn | Robert Williams |
 | Ruth Ormont | Helen Renee |
 | Samuel Brodsky | Martin Ritt |
-| Samuel Brodsky | Martin Ritt |
 | The Sightseeing Guide | Howard Da Silva |
 | William Flynn | Robert Williams |
 
@@ -815,7 +807,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

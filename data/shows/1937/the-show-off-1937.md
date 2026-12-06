@@ -43,9 +43,6 @@ people:
       name: "George Kelly"
       person_id: "38959"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Negro Theatre Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-negrotheatreunitofthefederaltheatreprojectofthewpa"
@@ -113,6 +110,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Show Off
@@ -174,7 +174,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Negro Theatre Unit of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -108,9 +108,6 @@ people:
       name: "Anne Fraser"
       person_id: "pbp-annefraser"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Guild"
       person_id: "103933"
@@ -225,6 +222,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Summer of the 17th Doll
@@ -299,7 +302,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | The Playwrights' Company, The Theatre Guild |
 | producer | Guild |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

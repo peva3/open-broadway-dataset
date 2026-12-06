@@ -884,13 +884,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Big Bill"
-      performer: "Mark Smith"
-      person_id: "82779"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1076,6 +1069,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # White Eagle
@@ -1107,7 +1106,6 @@ No pre-Broadway engagement recorded.
 | Andy | Cutter |
 | Andy | Royal Cutter |
 | Bates | Walter Cross |
-| Big Bill | Mark Smith |
 | Big Bill | Mark Smith |
 | Bud Hardy | Charles Henderson |
 | Capt. James Wynnegate | Allan Prior |

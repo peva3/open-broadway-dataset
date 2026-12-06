@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Dancing Girl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Adolph Henderson"
       person_id: "1122"
@@ -992,6 +985,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Golden Dawn
@@ -1020,7 +1019,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Dancing Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | A Dancing Girl | Kohana |
 | A Witch Dancer | Jacques Cartier |
 | An Old Man of Africa | Robert Paton Gibbs |

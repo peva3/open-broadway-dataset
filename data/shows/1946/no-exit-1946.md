@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Inez"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cradeau"
       performer: "Claude Dauphin"
       person_id: "18765"
@@ -196,7 +189,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # No Exit
@@ -233,7 +229,6 @@ No pre-Broadway engagement recorded.
 | Bellboy | Peter Kass |
 | Cradeau | Claude Dauphin |
 | Estelle | Ruth Ford |
-| Inez | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Inez | Annabella |
 
 Roles are alphabetical; the source does not preserve billing order.

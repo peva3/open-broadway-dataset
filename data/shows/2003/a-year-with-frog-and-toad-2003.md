@@ -309,9 +309,6 @@ people:
       name: "Penny Jacobus"
       person_id: "88784"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Adrianne Lobel"
       person_id: "1193"
@@ -334,9 +331,6 @@ people:
       name: "Scott E. Nederlander"
       person_id: "ibdbp-scottenederlander"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -658,13 +652,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -791,7 +789,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Adrianne Lobel, Bob Boyett, Lawrence Horowitz, Michael Gardner, Roy Furman, Scott E. Nederlander, Scott Nederlander |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -817,7 +814,6 @@ No guest appearances recorded.
 | assistant to mr. pakledinaz | Janine McCabe |
 | casting | Cindy Tolan |
 | company manager | Heidi Neven |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Hugh Hysell Communications |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Kimberlee Wertz |
@@ -851,7 +847,6 @@ No guest appearances recorded.
 | New York City Premiere at The New Victory Theater, November 2002 | The New 42nd Street Inc. |
 | Photographer | Don Perdue, Joan Marcus, Robert Levine |
 | World Premiere Production | The Children's Theatre Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

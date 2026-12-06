@@ -527,9 +527,6 @@ people:
       name: "Intiman Theatre Company"
       person_id: "ibdbp-intimantheatrecompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Alexander Holt"
       person_id: "2640"
@@ -743,13 +740,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -917,7 +917,6 @@ No guest appearances recorded.
 | casting | Pat McCorkle |
 | company manager | Alexander Holt |
 | dialect coach | Judi Dickerson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production stage manager | Joan Toggenburger |
 | production supervisor | Bonnie Panson |
@@ -933,7 +932,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Benjamin Mordecai |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

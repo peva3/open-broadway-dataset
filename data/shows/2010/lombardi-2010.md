@@ -152,10 +152,6 @@ people:
       name: "Eric Simonson"
       person_id: "31253"
     - department: "direction"
-      role: "technical director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "associate director"
       name: "David Ruttura"
       person_id: "22229"
@@ -795,13 +791,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -880,7 +880,6 @@ No music credits recorded.
 | Technical Director | Colleen Houlehen, Tech Production Services, Inc. |
 | associate director | David Ruttura |
 | director | Thomas Kail |
-| technical director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
@@ -983,7 +982,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced in Association with | The National Football League |
 | Technical Supervision | Peter Fulbright |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -191,9 +191,6 @@ people:
       name: "Malcolm Wells"
       person_id: "71793"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "David Roggensack"
       person_id: "22206"
@@ -363,10 +360,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -479,7 +480,6 @@ No music credits recorded.
 | Production Assistant to Mr. Miller | Eda Zahl |
 | Production Stage Manager | Del Hughes |
 | Stage Manager | Howard Fischer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Terry Fay |
 | general manager | Oscar E Olesen |
 | general press representative | James D Proctor |
@@ -498,7 +498,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in association with | Robert W Dowling |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

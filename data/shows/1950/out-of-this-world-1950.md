@@ -178,13 +178,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "Joe Hill"
-      person_id: "56346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Waiter"
       performer: "John Mayo"
       person_id: "58085"
@@ -342,13 +335,6 @@ people:
     - character: "Jupiter"
       performer: "George Gaynes"
       person_id: "38775"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
-      performer: "Stanley Simmons"
-      person_id: "100957"
       billing: null
       start: null
       end: null
@@ -711,6 +697,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -749,7 +738,6 @@ No pre-Broadway engagement recorded.
 | Art O'Malley | William Eythe |
 | Chloe | Barbara Ashley |
 | Dancer | Stanley Simmons |
-| Dancer | Stanley Simmons |
 | Dancer | "ii" Stanley Simmons |
 | Dancer | Virginia Bosler |
 | Dancer | David Nillo |
@@ -772,7 +760,6 @@ No pre-Broadway engagement recorded.
 | Night | Janet Collins |
 | Niki Skolianos | David Burns |
 | Singer | Enid Hall |
-| Singer | Joe Hill |
 | Singer | Joe Hill |
 | Singer | John Schickling |
 | Singer | John Schmidt |

@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lightnin' Bill Jones"
-      performer: "Fred Stone"
-      person_id: "82707"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -361,6 +354,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lightnin'
@@ -399,7 +398,6 @@ No pre-Broadway engagement recorded.
 | Freda | Ann Hazzard |
 | John Marvin | Henry Richards |
 | Lemuel Townsend | Walter Gilbert |
-| Lightnin' Bill Jones | Fred Stone |
 | Lightnin' Bill Jones | Fred Stone |
 | Liveryman | Michael Markham |
 | Margaret Davis | Muriel Hutchison |

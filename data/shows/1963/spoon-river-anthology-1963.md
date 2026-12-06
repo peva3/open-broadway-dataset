@@ -148,9 +148,6 @@ people:
       name: "Michel Kazan"
       person_id: "79349"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "presenter"
       name: "Cates Brothers"
       person_id: "15297"
@@ -257,6 +254,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Spoon River Anthology
@@ -343,7 +346,6 @@ No guest appearances recorded.
 | Producer | Joseph Cates, The Theatre Group, University Extension, UCLA |
 | presenter | Cates Brothers |
 | producer | Joseph Cates |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

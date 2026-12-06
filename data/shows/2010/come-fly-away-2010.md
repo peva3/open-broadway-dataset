@@ -550,9 +550,6 @@ people:
       name: "Mike Floyd"
       person_id: "79594"
   producers:
-    - role: "producer (world premiere)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement with)"
       name: "Frank Sinatra Enterprises"
       person_id: "35962"
@@ -635,9 +632,6 @@ people:
       name: "Patrick Catullo / Jon B. Platt"
       person_id: "ibdbp-patrickcatullojonbplatt"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Alexander Brady"
       person_id: "2585"
@@ -1270,13 +1264,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1444,7 +1442,6 @@ No guest appearances recorded.
 | Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Patrick Catullo / Jon B. Platt, Pittsburgh CLO, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
 | producer | JAM Theatricals |
 | producer (by special arrangement with) | Frank Sinatra Enterprises |
-| producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1474,7 +1471,6 @@ No guest appearances recorded.
 | company manager | Heidi Neven |
 | creative consultant | Charles Pignone |
 | dance captain | Alexander Brady |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | The Hartman Group |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | Patrick Vaccariello |
@@ -1546,7 +1542,6 @@ No guest appearances recorded.
 | reed 3 | PJ Perry |
 | reed 4 | Dave Noland |
 | reed 5 | Frank Basile |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocalist (original vocal recordings) | Frank Sinatra |
 
 ## Box Office

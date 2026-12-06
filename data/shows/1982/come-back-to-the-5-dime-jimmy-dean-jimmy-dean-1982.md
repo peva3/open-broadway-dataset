@@ -232,9 +232,6 @@ people:
       name: "Jack Lawrence"
       person_id: "50406"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate company manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -348,6 +345,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Come Back to the 5 & Dime Jimmy Dean, Jimmy Dean
@@ -457,7 +457,6 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | John Brigleb |
 | Technical Supervisor | Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Bruce Klinger |
 | associate general manager | Peter T Kulok |
 | casting | Scott Bushnell |
@@ -478,7 +477,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Original New York Production | The Hudson Guild Theatre |
 | Photographer | Jean Pagliouso |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

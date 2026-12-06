@@ -262,13 +262,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lazar Wolf"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nachum"
       performer: "Ralph Vucci"
       person_id: "91213"
@@ -756,9 +749,6 @@ people:
       name: "Harold Prince"
       person_id: "43400"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Charles A Eisler"
       person_id: "15857"
@@ -907,6 +897,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -972,7 +969,6 @@ No pre-Broadway engagement recorded.
 | Grandma Tzeitel | Susan Sheppard |
 | Grandma Tzeitel; Shprintze | Susan Sheppard |
 | Hodel | Donalyn Petrucci |
-| Lazar Wolf | Paul Lipson |
 | Lazar Wolf | Paul Lipson |
 | Mendel | Ken Le Roy |
 | Mendel | Ken Leroy |
@@ -1120,7 +1116,6 @@ No guest appearances recorded.
 | Press Associate | Mark Goldstaub |
 | Production Stage Manager | Ed Preston, Edward Preston |
 | Stage Manager | Sally Hassenfelt |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Vito Durante |
 | assistant to mr. robbins & ms. mitchell | Stephen Helper |
 | casting | Mary Jo Slater |
@@ -1147,7 +1142,6 @@ No orchestra credits recorded.
 | Music | Jerry Bock |
 | Photographer | Roger Greenawalt |
 | Sholom Aleichem's stories used by special permission of | Arnold Perl |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

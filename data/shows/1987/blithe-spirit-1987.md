@@ -247,15 +247,6 @@ people:
       name: "Sandra Moss"
       person_id: "98502"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Joshua Ellis"
       person_id: "60351"
@@ -437,6 +428,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -560,9 +558,6 @@ No guest appearances recorded.
 | General Manager | Kingwill &amp; Goossen, Inc. |
 | Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Murray Gitlin, TL Boston |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Joshua Ellis |
 | production photographer | Martha Swope |
 | production stage manager | Murray Gitlin |
@@ -577,7 +572,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Duncan C Weldon, Jerome Minskoff |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Process Server"
-      performer: "George Edwards"
-      person_id: "90502"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mom"
       performer: "Kasia Orzaweski"
       person_id: "61967"
@@ -215,6 +208,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Brother Cain
@@ -253,7 +252,6 @@ No pre-Broadway engagement recorded.
 | Mr. Tyler | Richard Karlan |
 | Paul | Frederic de Wilde |
 | Pete | William T Terry |
-| Process Server | George Edwards |
 | Process Server | George Edwards |
 
 Roles are alphabetical; the source does not preserve billing order.

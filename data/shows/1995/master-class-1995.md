@@ -299,9 +299,6 @@ people:
       name: "Spring Sirkin"
       person_id: "100712"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Alan Filderman"
       person_id: "1812"
@@ -1001,13 +998,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1144,7 +1145,6 @@ No guest appearances recorded.
 | Production Photographer | Joan Marcus |
 | Production Stage Manager | Dianne Trulock |
 | Technical Supervisor | Aurora Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Alan Filderman |
 | company manager | Bruce Klinger |
 | general manager | Stuart Thompson Productions |
@@ -1164,7 +1164,6 @@ No orchestra credits recorded.
 | First produced by | The Philadelphia Theater Company |
 | Originally commissioned | The Circle Repertory Company |
 | Subsequently produced by | Center Theatre Group |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

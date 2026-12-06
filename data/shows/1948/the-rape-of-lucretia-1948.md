@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roman youth"
-      performer: "Stanley Simmons"
-      person_id: "100957"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tarquinius"
       performer: "Giorgio Tozzi"
       person_id: "40656"
@@ -333,6 +326,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -379,7 +378,6 @@ No pre-Broadway engagement recorded.
 | Lucretia | Belva Kibler |
 | Roman man | Robert Pagent |
 | Roman woman | Marguerite Piazza |
-| Roman youth | Stanley Simmons |
 | Roman youth | Stanley Simmons |
 | Soldier | Kazmir Kokic |
 | Soldier | Lucas Hoving |

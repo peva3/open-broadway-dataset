@@ -759,9 +759,6 @@ people:
       name: "RKO"
       person_id: "ibdbp-rko"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Amy Jacobs"
       person_id: "4379"
@@ -1193,13 +1190,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1428,7 +1429,6 @@ No guest appearances recorded.
 | company manager | Leslie A Glassburn |
 | dance captain | Denis Jones |
 | general manager | Devin Keudell |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
 | press associate | Amy Jacobs |
@@ -1468,7 +1468,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation, Katharine Edmonds |
 | Photographer | Joan Marcus |
 | Web Design | Damian Bazadona, Situation Interactive |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

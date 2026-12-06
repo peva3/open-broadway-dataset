@@ -358,6 +358,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill"
     fields:
       - "awards"
@@ -495,7 +498,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Alan Mandel, Lucille Lortel |
 | speech consultant | Edith Skinner |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

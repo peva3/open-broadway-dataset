@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hank Parson"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Martin Donahue"
       performer: "William Biff McGuire"
       person_id: "110256"
@@ -281,6 +274,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Egghead
@@ -313,7 +312,6 @@ No pre-Broadway engagement recorded.
 | Essie | Ruth Attaway |
 | Finney | Graham Jarvis |
 | Gottfried Roth | Eduard Franz |
-| Hank Parson | Karl Malden |
 | Hank Parson | Karl Malden |
 | Harvey Robbins | Richard Robbins |
 | Jackie Parson | Kevin Drohan |

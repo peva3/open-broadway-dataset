@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alexander Minz"
       person_id: "2671"
       billing: null
@@ -265,6 +258,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Fonteyn & Nureyev on Broadway
@@ -314,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Performer | Margot Fonteyn |
 | Performer | Mark Trares |
 | Performer | Michael Ballard |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Richard Haisma |
 | Performer | Robert Small |
 | Performer | Rudolf Nureyev |

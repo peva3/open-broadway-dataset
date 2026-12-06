@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Farmer McCarty"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Si Crowell"
       performer: "Bryant Fraser"
       person_id: "13324"
@@ -332,9 +325,6 @@ people:
       name: "Jennifer Tipton"
       person_id: "54612"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -419,6 +409,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Our Town
@@ -462,7 +458,6 @@ No pre-Broadway engagement recorded.
 | Constable Warren | Milo Boulton |
 | Dr. Gibbs | Ed Begley |
 | Emily Webb | Elizabeth Hartman |
-| Farmer McCarty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Farmer McCarty | Delos V. Smith, Jr. |
 | George Gibbs | Harvey Evans |
 | Howie Newsome | Thomas Coley |
@@ -533,7 +528,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Alfred De Liagre, Jr., The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -910,9 +910,6 @@ people:
       name: "IPN / Albert Nocciolino"
       person_id: "ibdbp-ipnalbertnocciolino"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "props supervisor"
       name: "Kathy Fabian"
       person_id: "62715"
@@ -2217,13 +2214,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2496,7 +2497,6 @@ No guest appearances recorded.
 | Synthesizer Programmer | Randy Cohen, Randy Cohen Keyboards |
 | assistant stage manager | Shannon Hammons |
 | casting | Telsey + Company |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas Recktenwald |
 | production supervisor | Theatersmith Associates LLC |
 | props supervisor | Kathy Fabian |

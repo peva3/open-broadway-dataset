@@ -446,9 +446,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -737,6 +734,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -912,7 +915,6 @@ No guest appearances recorded.
 | Special Promotions | Scott Walton |
 | Stage Manager | Tamlyn Freund, Tamlyn Freund Yerkes |
 | Technical Supervisor | Larry Morley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael Sisolak |
 | assistant to mr. pakledinaz | Janine McCabe |
 | company manager | Laura Janik Cronin |
@@ -950,7 +952,6 @@ No guest appearances recorded.
 | Lyrics | Hal David |
 | Music | Burt Bacharach |
 | Music Copying | Kaye Houston Music |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

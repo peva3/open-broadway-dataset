@@ -65,9 +65,6 @@ people:
       name: "Beverly Emmons"
       person_id: "10931"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Ltd. Mummenschanz"
       person_id: "82875"
@@ -242,6 +239,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -310,7 +313,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | ICM Artists, ICM Artists, Ltd., (Lee Lamont, President) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. Mummenschanz |
 
 ## Stage Crew

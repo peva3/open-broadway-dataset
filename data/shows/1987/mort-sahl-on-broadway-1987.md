@@ -70,9 +70,6 @@ people:
       name: "Marvin A Krauss"
       person_id: "75455"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Jane Neufeld"
       person_id: "52705"
@@ -170,6 +167,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -250,7 +253,6 @@ No direction and choreography credits recorded.
 | General Manager | Peter H Russell |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Jane E Neufeld, Jane Neufeld |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Peter H Russell |
 | general press representative | Jeffrey Richards Associates |
 | stage manager | Jane Neufeld |
@@ -261,9 +263,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

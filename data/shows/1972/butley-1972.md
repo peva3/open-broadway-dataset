@@ -229,9 +229,6 @@ people:
       name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
       person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Andrea Stonorov"
       person_id: "4602"
@@ -386,10 +383,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -511,7 +511,6 @@ No music credits recorded.
 | company manager | Kim Sellon |
 | dialect coach | Stephen Gabis |
 | general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Tobi Louis |
 | stage manager | Andrea Stonorov |
 

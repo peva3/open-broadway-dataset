@@ -334,6 +334,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # King Richard III
@@ -452,7 +455,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | orchestra manager | Morris Stonzek |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

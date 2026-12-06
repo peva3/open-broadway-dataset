@@ -138,10 +138,6 @@ people:
       name: "Paul Crabtree"
       person_id: "87529"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
@@ -275,12 +271,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Mid-Summer
@@ -359,7 +358,6 @@ No music credits recorded.
 | Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
 | Scenic Designer | Howard Bay |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Howard Bay |
 
 ## Producing and Management

@@ -233,9 +233,6 @@ people:
       name: "John Bury"
       person_id: "57003"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Alexander H Cohen"
       person_id: "2633"
@@ -502,10 +499,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -610,7 +611,7 @@ No music credits recorded.
 | --- | --- |
 | Producer | Alexander H Cohen |
 | producer | Alexander H Cohen |
-| producer (by arrangement with) | Guild Productions, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (by arrangement with) | Guild Productions |
 | producer (in association with) | Gerry Geraldo |
 
 ## Stage Crew

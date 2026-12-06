@@ -145,9 +145,6 @@ people:
       name: "RH Burnside"
       person_id: "90787"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Gilbert and Sullivan Opera Company"
       person_id: "pbp-thegilbertandsullivanoperacompany"
@@ -212,6 +209,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Patience
@@ -290,7 +293,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Gilbert and Sullivan Opera Company, The Gilbert and Sullivan Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

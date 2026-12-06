@@ -263,9 +263,6 @@ people:
       name: "Val Peters"
       person_id: "pbp-valpeters"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Ivor David Balding &amp; Associates, Ltd."
       person_id: "pbp-ivordavidbaldingampassociatesltd"
@@ -347,6 +344,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Cuban Thing
@@ -447,7 +450,6 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Samuel Bronstein |
 | Producer | Ivor David Balding &amp; Associates, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -191,6 +191,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -291,7 +294,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Ms. LaBelle's Costumes | Michael Harrell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

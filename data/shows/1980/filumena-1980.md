@@ -280,9 +280,6 @@ people:
       name: "Franco Zeffirelli"
       person_id: "35136"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -426,6 +423,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Filumena
@@ -552,7 +555,6 @@ No guest appearances recorded.
 | Press Representative | Patricia Krawitz |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Robert Rigamonti |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Dorie DonVito |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
@@ -578,7 +580,6 @@ No orchestra credits recorded.
 | Produced in Association with | Mecca Productions |
 | Speech Consultant | Edith Skinner |
 | speech consultant | Edith Skinner |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

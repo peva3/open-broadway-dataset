@@ -713,12 +713,6 @@ people:
       name: "Frank Tarsia"
       person_id: "36008"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Carol Rosegg"
       person_id: "14815"
@@ -1842,13 +1836,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2068,10 +2066,8 @@ No guest appearances recorded.
 | Vari*Lite Programmer | David Arch |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Rolt Smith |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | David R Richards |
 | dance captain | Lynn Sterling |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Leanne Schanzer Promotions |
 | musical coordinator | John Miller |
 | production assistant | Patrick Janson |
@@ -2112,7 +2108,6 @@ No guest appearances recorded.
 | Originally Produced in New York City | WestBeth Entertainment |
 | Photographer | Carol Rosegg |
 | Producing Associate | Adam Epstein, Jeffrey Solis, Michael Milton, Stuart Zimberg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

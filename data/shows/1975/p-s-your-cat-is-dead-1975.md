@@ -170,9 +170,6 @@ people:
       name: "Frank J Boros"
       person_id: "35593"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Charles Woodward"
       person_id: "17177"
@@ -192,12 +189,6 @@ people:
       name: "Neal Du Brock"
       person_id: "84008"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Duncan Hoxworth"
       person_id: "25929"
@@ -312,7 +303,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # P. S. Your Cat Is Dead!
@@ -406,7 +400,6 @@ No music credits recorded.
 | Producer | Charles Woodward, Richard Barr, Terry Spiegel |
 | associate producer | Neal Du Brock |
 | producer | Charles Woodward |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -417,10 +410,8 @@ No music credits recorded.
 | General Manager | Michael Kasdan |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | Mark Wright |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Duncan Hoxworth |
 | general manager | Michael Kasdan |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mark Wright |
 
 ## Orchestra

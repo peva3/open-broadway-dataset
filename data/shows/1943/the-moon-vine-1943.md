@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ovid Carter"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Drop Dead"
       performer: "Drop Dead"
       person_id: "pbp-dropdead"
@@ -296,6 +289,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Moon Vine
@@ -339,7 +338,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Meade | Vera Allen |
 | Mrs. Sylvaine | Agnes Scott Yost |
 | Nic | Biddy Fleet |
-| Ovid Carter | Philip Bourneuf |
 | Ovid Carter | Philip Bourneuf |
 | Pic | Elmer Snowden |
 | Porter | Robert Crawley |

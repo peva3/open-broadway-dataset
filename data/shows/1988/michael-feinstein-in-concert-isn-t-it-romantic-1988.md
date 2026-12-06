@@ -168,12 +168,6 @@ people:
       name: "Jonathan Scharer"
       person_id: "59192"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Kenneth Cox"
       person_id: "63316"
@@ -321,6 +315,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -423,8 +423,6 @@ No guest appearances recorded.
 | Production Stage Manager | Kenneth Cox |
 | Production Supervisor | Christopher Chadman |
 | advertising | LeDonne  Wilner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Sam Ellis |
 | production stage manager | Kenneth Cox |
 
@@ -450,7 +448,6 @@ No guest appearances recorded.
 | Special Arrangements | Joel Silberman, Stan Freeman |
 | Special Material | Bruce Vilanch |
 | Xylophone | Ian Finkel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

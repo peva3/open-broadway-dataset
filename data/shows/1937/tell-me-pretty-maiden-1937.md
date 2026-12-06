@@ -212,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Waiter"
-      performer: "Charles Atkin"
-      person_id: "99413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Max's Girl Friend; The Mick"
       performer: "Nellie Burt"
       person_id: "84259"
@@ -330,6 +323,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tell Me Pretty Maiden
@@ -384,7 +380,6 @@ No pre-Broadway engagement recorded.
 | Stella | Emily Devine |
 | The Mick | Nellie Burt |
 | Tommy Wentworth | Alan Bunce |
-| Waiter | Charles Atkin |
 | Waiter | Charles Atkin |
 
 Roles are alphabetical; the source does not preserve billing order.

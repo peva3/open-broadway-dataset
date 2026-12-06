@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Doctor Richard Gaunt"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge James Trumbull"
       performer: "James Kirkwood"
       person_id: "51756"
@@ -235,6 +228,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Three Wise Fools
@@ -272,7 +268,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Benjamin Surratt | Scott Moore |
 | Clancy | Victor Colton |
-| Doctor Richard Gaunt | Charles Coburn |
 | Doctor Richard Gaunt | Charles Coburn |
 | Douglas | Sydney Booth |
 | Gordon Schuyler | William Post Jr. |

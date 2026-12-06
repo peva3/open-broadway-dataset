@@ -407,10 +407,6 @@ people:
       name: "Max Scheck"
       person_id: "77403"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "John Booth Jr."
       person_id: "56931"
@@ -495,6 +491,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Through the Years
@@ -611,7 +613,6 @@ No guest appearances recorded.
 | Scenic Design | Ward and Harvey Studios |
 | Scenic Designer | Ward and Harvey Studios |
 | costume designer | John Booth Jr. |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

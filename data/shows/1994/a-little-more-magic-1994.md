@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Narrator"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Benny D'Onofrio"
       person_id: "9494"
@@ -231,10 +224,6 @@ people:
       name: "Ralph Meyers"
       person_id: "91126"
     - department: "direction"
-      role: "director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Diane Lynn Dupuy, C.M."
       person_id: "pbp-dianelynndupuycm"
@@ -275,9 +264,6 @@ people:
       name: "John McKernon"
       person_id: "58124"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Famous People Players"
       person_id: "pbp-famouspeopleplayers"
@@ -285,9 +271,6 @@ people:
       name: "Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director)"
       person_id: "ibdbp-famouspeopleplayersdianelynndupuycmfounderandartisticdirecto"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Ellis Island Entertainment"
       person_id: "30102"
@@ -395,6 +378,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -426,7 +415,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Narrator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Sue Ellis |
 | Performer | Thomas O'Donnell |
 | Performer | Charleen Clarke |
@@ -479,7 +467,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Diane Lynn Dupuy, C.M. |
-| director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 
@@ -500,7 +487,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Famous People Players, Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -512,7 +498,6 @@ No music credits recorded.
 | General Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Production Supervisor | Ellis Island Entertainment |
 | Stage Manager | Phil Chart |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peter Bogyo |
 | general manager | Gindi Theatrical Management |
 | general press representative | Shirley+Herz+Associates |
@@ -530,7 +515,6 @@ No orchestra credits recorded.
 | Conception | Diane Lynn Dupuy, C.M. |
 | Guest Celebrity-narrated Performances Written | Ralph Meyers |
 | Visual Art Effects | Mary C. Thornton |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Torrellli"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johnny Pom Pom"
       performer: "Eddie Craven"
       person_id: "26715"
@@ -222,6 +215,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tortilla Flat
@@ -261,7 +260,6 @@ No pre-Broadway engagement recorded.
 | Pablo Sanchez | Harry Bellaver |
 | Pilon | Robert Keith |
 | Sweets Ramierez | Erin O'Brien Moore |
-| Torrellli | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Torrellli | Joseph Monneret De Villard |
 
 Roles are alphabetical; the source does not preserve billing order.

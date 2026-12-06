@@ -702,13 +702,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; The Fat Player"
       performer: "Eugene King"
       person_id: "32373"
@@ -901,6 +894,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The O'Flynn
@@ -957,7 +956,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Earl Mason |
 | Ensemble | Edith Maison |
 | Ensemble | Eleanor Keenan |
-| Ensemble | Elizabeth Kerr |
 | Ensemble | Elizabeth Kerr |
 | Ensemble | Elwin Howland |
 | Ensemble | Emmy Bock |

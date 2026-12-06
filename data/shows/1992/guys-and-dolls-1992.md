@@ -1090,9 +1090,6 @@ people:
       name: "Linda C Rice"
       person_id: "67723"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Kardana Productions"
       person_id: "61744"
@@ -2637,13 +2634,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2934,7 +2935,6 @@ No guest appearances recorded.
 | Producer | Dodger Productions, Jujamcyn Theaters, Kardana Productions, Roger Berlind, TV Asahi, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Playhouse Square Center |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Kardana Productions |
 
 ## Stage Crew
@@ -3000,7 +3000,6 @@ No guest appearances recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

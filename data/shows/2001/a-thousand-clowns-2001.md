@@ -245,9 +245,6 @@ people:
       name: "Randy Hansen"
       person_id: "91368"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Irving Welzer"
       person_id: "48814"
@@ -273,12 +270,6 @@ people:
       name: "Kardana Swinsky Productions"
       person_id: "61745"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -456,6 +447,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -568,7 +566,7 @@ No music credits recorded.
 | --- | --- |
 | Producer | Irving Welzer, James Fuld Jr., Jeffrey Richards, Kardana Swinsky Productions, Norma Langworthy, Raymond J Greenwald |
 | producer | Irving Welzer |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Previews At Duke |
+| producer (in association with) | Previews At Duke |
 
 ## Stage Crew
 
@@ -588,8 +586,6 @@ No music credits recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Elizabeth R Woodman |
 | company manager | Maggie Edelman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Irene Gandy |
 | production manager | Arthur Siccardi |
 | stage manager | Robert Kellogg |
@@ -603,7 +599,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | In Association with | Theatre Previews at Duke |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

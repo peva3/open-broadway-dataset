@@ -175,9 +175,6 @@ people:
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producers"
       name: "Messrs Shubert"
       person_id: "78339"
@@ -246,6 +243,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Young Sinners
@@ -334,7 +334,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Messrs. Shubert (Lee and J. J.) |
 | Producers | Messrs Shubert |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

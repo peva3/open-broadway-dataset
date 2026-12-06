@@ -321,9 +321,6 @@ people:
       name: "Lucas Rico Corrubia"
       person_id: "69745"
   producers:
-    - role: "presenter"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "BT McNicholl"
       person_id: "8013"
@@ -394,6 +391,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sunday in the Park with George
@@ -509,7 +513,6 @@ No guest appearances recorded.
 | --- | --- |
 | Presenter | Friends in Deed |
 | Producer | BT McNicholl |
-| presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | BT McNicholl |
 
 ## Stage Crew

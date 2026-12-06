@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Specialty"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Van Grona's Swing Ballet"
       performer: "Al Bledger"
       person_id: "1543"
@@ -726,6 +719,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lew Leslie's Blackbirds of 1939
@@ -801,7 +800,6 @@ No pre-Broadway engagement recorded.
 | Soprano | Louisa Howard |
 | Soprano | Marguerite Robinson |
 | Soprano | Marian Coleman |
-| Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Specialty | Dr. Sausage and His Five Pork Chops |
 | Tenor | Walter Hilliard |
 | Tenor | Charles Welch |

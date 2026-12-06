@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Darren Lemming"
-      performer: "Jesse Williams"
-      person_id: "55140"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Davey Battle; Darren Lemming"
       performer: "Ryan Broussard"
@@ -763,13 +756,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -804,7 +798,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Darren Lemming | Jesse Williams |
 | Darren Lemming | Jesse Williams |
 | Davey Battle | Brandon J Dirden |
 | Jason Chenier | Tyler Lansing Weaks |

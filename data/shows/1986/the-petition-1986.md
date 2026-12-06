@@ -69,9 +69,6 @@ people:
       name: "John Bury"
       person_id: "57003"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -85,9 +82,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
@@ -261,6 +255,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -335,7 +335,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Robert Whitehead, Roger L Stevens, The Shubert Organization |
 | producer | Robert Whitehead |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -348,7 +347,6 @@ No music credits recorded.
 | Stage Manager | Amy Pell |
 | advertising | Lawrence Weiner And Associates |
 | general manager | Max Allentuck |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 | production stage manager | William Dodds |
 | stage manager | Amy Pell |
@@ -365,7 +363,6 @@ No orchestra credits recorded.
 | Produced in association with | Astramead Ltd., Freeshooter Productions Ltd. |
 | Production Design | John Bury |
 | speech consultant | Timothy Monich |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

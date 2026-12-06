@@ -669,15 +669,6 @@ people:
       name: "The Really Useful Theatre Company Ltd."
       person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music contractor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Gregory Mitchell"
       person_id: "41993"
@@ -1368,13 +1359,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1580,9 +1575,6 @@ No guest appearances recorded.
 | casting | Johnson Liff  Zerman |
 | company manager | Mary Miller |
 | dance captain | Gregory Mitchell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music contractor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Peter Fulbright |
 | production stage manager | Perry Cline |
 | stage manager | Michael J Passaro |
@@ -1630,7 +1622,6 @@ No guest appearances recorded.
 | Technical Coordinator | Alexander Fraser |
 | synthesizers | Nick Archer |
 | technical coordinator | Alexander Fraser |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -185,10 +185,6 @@ people:
       name: "Michael Montel"
       person_id: "78997"
     - department: "design"
-      role: "hair and wig designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
       person_id: "24181"
@@ -233,16 +229,10 @@ people:
       name: "Paul Huntley Productions, Inc."
       person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant press representative"
       name: "Bill Evans"
       person_id: "11120"
@@ -372,6 +362,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Holiday
@@ -464,7 +461,6 @@ No music credits recorded.
 | Scenic Design | Edward Burbridge |
 | Scenic Designer | Edward Burbridge |
 | costume designer | Donald Brooks |
-| hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Burbridge |
 
@@ -473,7 +469,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New Phoenix Repertory Co. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -490,7 +485,6 @@ No music credits recorded.
 | Press Representative | Mary Bryant, Shirley Herz |
 | Production Stage Manager | Murray Gitlin |
 | Stage Manager | Louis Pulvino |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | John Wessel |
 | assistant press representative | Bill Evans |
 | assistant stage manager | Val Mayer |
@@ -513,7 +507,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Music Consultant | Paul Gemignani |
 | Photographer | Van Williams |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

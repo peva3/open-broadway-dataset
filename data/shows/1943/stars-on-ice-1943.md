@@ -609,9 +609,6 @@ people:
       name: "Eugene Braun"
       person_id: "32321"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Sonja Henie"
       person_id: "pbp-sonjahenie"
@@ -679,6 +676,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Stars on Ice
@@ -833,7 +836,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Arthur M Wirtz, Sonja Henie, William H Burke |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

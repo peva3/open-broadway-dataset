@@ -266,9 +266,6 @@ people:
       name: "Hugh Hardy"
       person_id: "47673"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
@@ -416,10 +413,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -525,7 +525,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lawrence Carr, Robert Fryer |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fryer |
 
 ## Stage Crew

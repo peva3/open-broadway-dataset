@@ -225,9 +225,6 @@ people:
       name: "Brian Fenty / Martha H. Jones"
       person_id: "ibdbp-brianfentymarthahjones"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -407,6 +404,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -526,7 +530,6 @@ No music credits recorded.
 | company manager | Penelope Daulton |
 | general manager | Allan Williams |
 | general press representative | The Publicity Office |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Juniper Street Productions |
 | production photographer | Craig Schwartz |
 | production stage manager | Charles Means |
@@ -541,7 +544,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Craig Schwartz |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

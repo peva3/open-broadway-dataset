@@ -191,9 +191,6 @@ people:
       name: "Eleanor Evans"
       person_id: "29032"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
@@ -258,6 +255,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gondoliers
@@ -349,7 +352,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | D'Oyly Carte Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -42,9 +42,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Music Fair Productions, Inc."
       person_id: "pbp-musicfairproductionsinc"
@@ -105,6 +102,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Stephanie Mills Comes "Home" to Broadway
@@ -166,7 +167,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Music Fair Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

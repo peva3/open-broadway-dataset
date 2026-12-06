@@ -377,9 +377,6 @@ people:
       name: "Worthington Miner"
       person_id: "112130"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Doran, Ray and Hewes"
       person_id: "pbp-doranrayandhewes"
@@ -441,6 +438,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Wild Waves
@@ -551,7 +554,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Doran, Ray and Hewes |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

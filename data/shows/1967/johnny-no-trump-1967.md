@@ -117,9 +117,6 @@ people:
       name: "William Ritman"
       person_id: "111395"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
@@ -197,6 +194,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Johnny No-Trump
@@ -278,7 +281,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theater 1968, Theater 1968 (Richard Barr, Charles Woodward, Clinton Wilder) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

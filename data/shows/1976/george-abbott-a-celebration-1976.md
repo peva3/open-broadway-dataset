@@ -55,9 +55,6 @@ people:
       name: "Richard Winkler"
       person_id: "93268"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Friends of the Theatre &amp; Music Collection of the Museum of the City of New York"
       person_id: "pbp-friendsofthetheatreampmusiccollectionofthemuseumofthecityofn"
@@ -121,6 +118,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # George Abbott...A Celebration
@@ -185,7 +185,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

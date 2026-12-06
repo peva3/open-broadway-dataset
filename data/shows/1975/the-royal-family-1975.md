@@ -319,9 +319,6 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "American Bicentennial Theatre"
       person_id: "4290"
@@ -344,9 +341,6 @@ people:
       name: "The Kennedy Center Xerox American Bicentennial Theatre"
       person_id: "pbp-thekennedycenterxeroxamericanbicentennialtheatre"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Andre Love"
       person_id: "4540"
@@ -566,10 +560,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -691,7 +689,6 @@ No guest appearances recorded.
 | Original Producer | The Kennedy Center Xerox American Bicentennial Theatre |
 | Producer | Barry M Brown, Burry Fredrik, Fritz Holt, Sally Sears |
 | producer | Sally Sears |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | American Bicentennial Theatre |
 
 ## Stage Crew
@@ -705,7 +702,6 @@ No guest appearances recorded.
 | General Press Representative | Shirley Herz |
 | Production Stage Manager | Helaine Head |
 | Stage Manager | Andre Love |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pat DeRousie |
 | company manager | David Lawlor |
 | general press representative | Shirley Herz |
@@ -722,7 +718,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced for The Kennedy Center & Xerox Corporation | Richmond Crinkley, Roger L Stevens |
 | Produced in Association with | Brooklyn Academy of Music, McCarter Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

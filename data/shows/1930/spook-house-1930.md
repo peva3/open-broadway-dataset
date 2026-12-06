@@ -138,9 +138,6 @@ people:
       name: "Philip Loeb"
       person_id: "89777"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "De Milt Associated Players"
       person_id: "pbp-demiltassociatedplayers"
@@ -202,6 +199,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "bestplays"
+    fields:
+      - "credits"
 ---
 
 # Spook House
@@ -277,7 +280,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | De Milt Associated Players |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

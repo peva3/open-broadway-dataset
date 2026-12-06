@@ -599,12 +599,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # No Man's Land
@@ -767,7 +771,6 @@ No orchestra credits recorded.
 | action coordinator | Christian Kelly Sordelet |
 | dialect consultant | Elizabeth A Smith |
 | digital outreach & website | Kyle Yong |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -185,9 +185,6 @@ people:
       name: "CBS Broadcast Group"
       person_id: "ibdbp-cbsbroadcastgroup"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -324,6 +321,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -437,7 +440,6 @@ No music credits recorded.
 | Production Coordinator | Chic Silber |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | coordinator for cbs broadcasting group | Richard Horner |
 | general manager | Alan Wasser |
 | general press representative | John Springer Associates |

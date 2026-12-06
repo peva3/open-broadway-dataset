@@ -221,9 +221,6 @@ people:
       name: "Barbara Schwei"
       person_id: "8382"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Arlene Wolf"
       person_id: "6589"
@@ -319,6 +316,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Nash at Nine
@@ -430,7 +433,6 @@ No guest appearances recorded.
 | Production Associate | Michael Hoover |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Mary Porter Hall |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Sherman Gross |
 | press associate | Arlene Wolf |
 | press representative | Frank Goodman |

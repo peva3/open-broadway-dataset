@@ -255,6 +255,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Dark Tower
@@ -365,7 +371,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Miss Dale's Gowns and Hats | Bruck-Weiss |
 | Miss Gillmore's and Miss Maricle's gowns | Hattie Carnegie |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

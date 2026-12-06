@@ -507,9 +507,6 @@ people:
       name: "Joseph P Harris"
       person_id: "59899"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -738,7 +735,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The 1940's Radio Hour
@@ -905,7 +905,6 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Susan Bell |
 | general manager | Frank Scardino |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Mel Rodnon |
 | production stage manager | Ed Aldridge |
 | stage manager | Craig Jacobs |
@@ -922,7 +921,6 @@ No orchestra credits recorded.
 | Conception | Carol Lees, Walton Jones |
 | Featured Songs | Bobby Troupe, Garth Montgomery, Len Mackenzie, William Wirges |
 | Poster Art | Paul dePass |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

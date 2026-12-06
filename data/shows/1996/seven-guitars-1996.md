@@ -873,13 +873,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1033,7 +1037,6 @@ No orchestra credits recorded.
 | Featured Songs ("Buddy Bolden Blues") | Jelly Roll Morton |
 | Featured Songs ("That's All Right") | Arthur Crudup |
 | Produced in Association with | American Conservatory Theatre, Huntington Theatre Company, Manhattan+Theatre+Club, The Goodman Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

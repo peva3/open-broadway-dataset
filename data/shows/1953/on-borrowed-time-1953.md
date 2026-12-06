@@ -167,9 +167,6 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Richard W Krakauer"
       person_id: "93230"
@@ -269,6 +266,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On Borrowed Time
@@ -359,7 +362,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Randolph Hale, Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

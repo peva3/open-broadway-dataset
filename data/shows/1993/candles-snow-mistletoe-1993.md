@@ -78,9 +78,6 @@ people:
       name: "Mark Saltzman"
       person_id: "74787"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
@@ -152,6 +149,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Candles, Snow & Mistletoe
@@ -226,7 +226,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | James L Nederlander, Stewart F Lane |
 | producer | James L Nederlander |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -243,7 +242,6 @@ No orchestra credits recorded.
 | Lyrics | Glen Roven |
 | Music | Mark Saltzman |
 | Produced in Association with | Nickelodeon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

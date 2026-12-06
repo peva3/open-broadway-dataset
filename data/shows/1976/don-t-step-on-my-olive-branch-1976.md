@@ -262,9 +262,6 @@ people:
       name: "Norman Kean"
       person_id: "85425"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Charles Artesona"
       person_id: "15906"
@@ -378,6 +375,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Don't Step on My Olive Branch
@@ -498,7 +501,6 @@ No guest appearances recorded.
 | Production Stage Manager | Daniel E Early |
 | Production Supervisor | Sam Stickler |
 | Stage Manager | Karen Winer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Charles Artesona |
 | general press representative | Max Eisen |
 | musical coordinator | Michael Tschudin |

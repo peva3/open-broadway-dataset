@@ -343,9 +343,6 @@ people:
       name: "Tom Adrian Cracraft"
       person_id: "105272"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Popular Price Theatre of the Federal Theatre Project of the WPA"
       person_id: "pbp-popularpricetheatreofthefederaltheatreprojectofthewpa"
@@ -407,6 +404,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # American Holiday
@@ -512,7 +515,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Popular Price Theatre of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

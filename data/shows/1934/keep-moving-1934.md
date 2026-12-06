@@ -650,9 +650,6 @@ people:
       name: "Raoul Pène+Du+Bois"
       person_id: "91409"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "White House Productions, Inc."
       person_id: "pbp-whitehouseproductionsinc"
@@ -719,6 +716,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Keep Moving
@@ -870,7 +873,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | White Horse Productions, Inc., White House Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

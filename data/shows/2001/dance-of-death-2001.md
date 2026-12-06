@@ -327,9 +327,6 @@ people:
       name: "Chase Mishkin"
       person_id: "17432"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -612,13 +609,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -756,7 +756,6 @@ No guest appearances recorded.
 | casting | Ilene Starger |
 | company manager | Lane Marsh |
 | general manager | Stuart Thompson |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
@@ -778,7 +777,6 @@ No guest appearances recorded.
 | Original Music | Dan Moses Schreier |
 | Photographer | Joan Marcus |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

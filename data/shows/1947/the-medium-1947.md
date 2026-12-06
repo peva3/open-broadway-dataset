@@ -191,6 +191,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "bestplays"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Medium

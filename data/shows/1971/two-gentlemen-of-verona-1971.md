@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Crab"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of Verona and Milan"
       performer: "Albert Insinnia"
       person_id: "2121"
@@ -680,9 +673,6 @@ people:
       name: "Nino Raffaello"
       person_id: "85010"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -1308,10 +1298,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1380,7 +1374,6 @@ No pre-Broadway engagement recorded.
 | Citizen of Verona and Milan; Member of Quartet | Sakinah Mahammud |
 | Citizen of Verona and Milan; Member of Quartet; Milkmaid | Sheila Gibbs |
 | Citizen of Verona and Milan; Vissi D'Amore | Georgyn Geetlein |
-| Crab | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Crab | Phineas |
 | Duke of Milan | Don Jay |
 | Duke of Milan | Norman Matlock |
@@ -1514,7 +1507,6 @@ No guest appearances recorded.
 | Associate Producer | Bernard Gersten |
 | Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1592,7 +1584,6 @@ No guest appearances recorded.
 | Music Publisher | Chappell &amp; Co. Inc. |
 | Orchestra Manager | Herbert Harris |
 | orchestra manager | Herb Harris |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -375,9 +375,6 @@ people:
       name: "Feder"
       person_id: "pbp-feder"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "George Brewer"
       person_id: "38423"
@@ -442,6 +439,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Big Blow
@@ -558,7 +561,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | George Brewer |
 
 ## Stage Crew

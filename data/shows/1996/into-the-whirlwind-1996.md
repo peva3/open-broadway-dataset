@@ -448,9 +448,6 @@ people:
       name: "Sergei Platonov"
       person_id: "99301"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Marina Kovalyov"
       person_id: "73904"
@@ -547,6 +544,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Into the Whirlwind
@@ -673,7 +676,6 @@ No music credits recorded.
 | Original Producer | The Moscow Sovremennik Theatre Company |
 | Producer | Marina Kovalyov, Rina Kovalyov |
 | producer | Marina Kovalyov |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -697,7 +699,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Production Design | Mikhail Frenkel |
 | Simultaneous Translator | Erika Warmbrunn |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Alba Solís"
       person_id: "1986"
@@ -257,12 +250,6 @@ people:
       name: "Donald K Donald"
       person_id: "24288"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Daniel Kearns"
       person_id: "20964"
@@ -605,13 +592,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -657,7 +648,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Juan Carlos Copes |
 | Dancer | María Nieves |
 | Dancer | María Rivarola |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Nelson |
 | Dancer | Nélida |
 | Singer | Alba Solís |
@@ -728,9 +718,7 @@ No guest appearances recorded.
 | Stage Manager | Otto von Breuning |
 | advertising | Jon Wilner |
 | company manager | Daniel Kearns |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Marilynn LeVine |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Otto von Breuning |
 
 ## Orchestra

@@ -121,10 +121,6 @@ people:
       name: "Samuel Liff"
       person_id: "98381"
   orchestra:
-    - instrument: "musician"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "Musician"
       performer: "Cy Coleman and Trio"
       person_id: "pbp-cycolemanandtrio"
@@ -186,6 +182,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -277,7 +279,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Musician | Cy Coleman and Trio |
-| musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Other Credits
 

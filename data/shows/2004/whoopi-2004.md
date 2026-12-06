@@ -120,9 +120,6 @@ people:
       name: "Amy Nederlander"
       person_id: "pbp-amynederlander"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -301,6 +298,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -393,7 +396,6 @@ No direction and choreography credits recorded.
 | Production Supervisor | Arthur P Siccardi, Arthur Siccardi |
 | advertising | Inc. Serino Coyne |
 | general manager | Leonard Soloway |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 | production stage manager | Barclay Stiff |
 | production supervisor | Arthur Siccardi |
@@ -407,7 +409,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -534,9 +534,6 @@ people:
       name: "Alexander Jones"
       person_id: "2645"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Variety Theatre Unit of The WPA Federal Theatre Project"
       person_id: "pbp-varietytheatreunitofthewpafederaltheatreproject"
@@ -609,6 +606,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Swing It
@@ -746,7 +749,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Variety Theatre Unit of The WPA Federal Theatre Project |
 | Variety Theatre unit of The WPA Federal Theatre Project Producer | Frank Merlin |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

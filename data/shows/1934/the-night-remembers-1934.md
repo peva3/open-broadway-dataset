@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jim"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hank"
       performer: "Harry Clarke"
       person_id: "pbp-harryclarke"
@@ -346,6 +339,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Night Remembers
@@ -388,7 +387,6 @@ No pre-Broadway engagement recorded.
 | Hank | "i" Harry Clarke |
 | Hank | Harry Clarke |
 | Inspector Kelly | Frank Dae |
-| Jim | Philip Bourneuf |
 | Jim | Philip Bourneuf |
 | Lola | Mary Holsman |
 | Maria Sebalios | Vera Hurst |

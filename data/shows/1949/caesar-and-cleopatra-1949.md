@@ -303,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Julius Caesar"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Francis L Sullivan"
       person_id: "35037"
@@ -320,13 +313,6 @@ people:
     - character: "Persian; Second Auxiliary Sentinel"
       performer: "Jules Getlin"
       person_id: "60862"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Achillas"
-      performer: "Michael Harvey"
-      person_id: "90531"
       billing: null
       start: null
       end: null
@@ -674,6 +660,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -711,7 +704,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Achillas | Michael Harvey |
-| Achillas | Michael Harvey |
 | Apollodorus | John Buckmaster |
 | Belzanor | Norman Roland |
 | Belzanor; Boatman | Norman Roland |
@@ -724,7 +716,6 @@ No pre-Broadway engagement recorded.
 | Ftatateeta | Bertha Belmore |
 | Harpmaster; Priest | Harry Irvine |
 | Iris | Julann Caffrey |
-| Julius Caesar | Cedric Hardwicke |
 | Julius Caesar | Cedric Hardwicke |
 | Lady-in-Waiting and Slave Girl | Tanagra Markham |
 | Lady-in-Waiting and Slave Girl | Courtenaye Olden |

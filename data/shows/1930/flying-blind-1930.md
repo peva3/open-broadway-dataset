@@ -168,9 +168,6 @@ people:
       name: "Sylvia Hamburger"
       person_id: "102657"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Walter Hartwig"
       person_id: "109098"
@@ -235,6 +232,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Flying Blind
@@ -318,7 +321,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Walter Hartwig |
 | producer | Walter Hartwig |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

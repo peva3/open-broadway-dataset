@@ -686,10 +686,6 @@ people:
       name: "Bertram Harrison"
       person_id: "10083"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
@@ -788,6 +784,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Treasure Girl
@@ -950,7 +952,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Joseph Urban |
 | Scenic Designer | Joseph Urban |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph Urban |
 
 ## Producing and Management

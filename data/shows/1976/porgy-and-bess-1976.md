@@ -758,9 +758,6 @@ people:
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Sherwin M Goldman"
       person_id: "99841"
@@ -1157,10 +1154,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1358,7 +1358,6 @@ No guest appearances recorded.
 | Producer | Sherwin M Goldman, The Houston Grand Opera |
 | The Producers wish to express their gratitude for the assistance, advice and confidence of | Ira Gershwin, Jennifer Heyward, Kay Swift, Leonore Gershwin, Milton Aborn, Mrs. Edgar Tobin, Robert Kimball |
 | producer | Sherwin M Goldman |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

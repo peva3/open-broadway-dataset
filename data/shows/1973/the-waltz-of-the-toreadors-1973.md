@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mlle. de St.-Euverte"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Anne Jackson"
       person_id: "5840"
@@ -189,9 +182,6 @@ people:
       name: "Thomas Skelton"
       person_id: "104756"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
@@ -269,6 +259,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Waltz of the Toreadors
@@ -307,7 +304,6 @@ No pre-Broadway engagement recorded.
 | Gaston | Ben Masters |
 | General St. Pé | Eli Wallach |
 | Leontine | Mary Hara |
-| Mlle. de St.-Euverte | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mlle. de St.-Euverte | Diana van der Vlis |
 | Mme. DuPont-Fredaine | Miriam Burton |
 | Mme. St. Pé | Anne Jackson |
@@ -362,7 +358,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -382,7 +377,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translated by | Lucienne Hill |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

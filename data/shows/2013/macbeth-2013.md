@@ -719,9 +719,6 @@ people:
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -945,12 +942,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Macbeth
@@ -1159,7 +1160,6 @@ No guest appearances recorded.
 | Production Manager | Jeff Hamlin |
 | Production Photographer | T Charles Erickson |
 | Stage Manager | Tripp Phillips |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jessica Fried |
 | assistant stage manager | Jason Hindelang |
 | associate general manager | Meghan Lantzy |

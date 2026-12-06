@@ -355,10 +355,6 @@ people:
       name: "Hartney Arthur"
       person_id: "pbp-hartneyarthur"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
       person_id: "65761"
@@ -484,6 +480,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -598,7 +600,6 @@ No guest appearances recorded.
 | Scenic Design | Ballou |
 | Scenic Designer | Ballou |
 | lighting designer | Lee Watson |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

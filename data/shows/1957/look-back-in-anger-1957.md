@@ -121,10 +121,6 @@ people:
       name: "Tony Richardson"
       person_id: "105953"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Alan Tagg"
       person_id: "1944"
@@ -237,7 +233,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-costume-designer-02"
+  - id: "tony-1958-costume-designer-02-bway-321299"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -318,10 +314,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -402,7 +402,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Alan Tagg |
 | Scenic Designer | Alan Tagg |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Howard Bay |
 | scenic designer | Alan Tagg |
 

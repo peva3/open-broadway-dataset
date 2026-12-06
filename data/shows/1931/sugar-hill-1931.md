@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Boy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Boy"
       performer: "Adolph Henderson"
       person_id: "1122"
       billing: null
@@ -531,6 +524,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sugar Hill
@@ -570,7 +569,6 @@ No pre-Broadway engagement recorded.
 | Boy | James Moses |
 | Boy | Joe Loomis |
 | Boy | Maurice Ellis |
-| Boy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Boy | Pedro Turner |
 | Boy | Richard Shopsire |
 | Boy | Pagasusth-Mule |

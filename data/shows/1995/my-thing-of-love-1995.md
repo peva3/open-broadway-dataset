@@ -196,9 +196,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Alecia Parker"
       person_id: "2406"
@@ -212,9 +209,6 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -346,6 +340,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -444,7 +444,6 @@ No guest appearances recorded.
 | Associate Producer | Alecia Parker |
 | Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | associate producer | Alecia Parker |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -464,7 +463,6 @@ No guest appearances recorded.
 | casting | Amy Schecter |
 | company manager | Judith Drasner |
 | general manager | Barbara Darwall |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Jane E Neufeld |
 | technical supervisor | Arthur Siccardi |
 
@@ -478,7 +476,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | PACE Theatrical Group, Inc. |
 | World Premiere | Steppenwolf Theatre Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

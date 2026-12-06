@@ -245,10 +245,6 @@ people:
       name: "Milton Katselas"
       person_id: "80091"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Frank Thompson"
       person_id: "36014"
@@ -281,9 +277,6 @@ people:
       name: "Peggy Clark"
       person_id: "88510"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Center Drama Company"
       person_id: "pbp-newyorkcitycenterdramacompany"
@@ -376,6 +369,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -479,14 +479,12 @@ No music credits recorded.
 | Scenic Designer | David R. "Tex" Ballou |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Drama Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

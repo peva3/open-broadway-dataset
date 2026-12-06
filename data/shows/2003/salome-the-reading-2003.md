@@ -190,9 +190,6 @@ people:
       name: "Daryl Roth"
       person_id: "21367"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "\"ii\" Alan Fox"
       person_id: "1817"
@@ -366,7 +363,6 @@ No guest appearances recorded.
 | assistant stage manager | Travis Milliken |
 | casting consultant | Inc. Bernard Telsey Casting |
 | company manager | Maggie Edelman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | "ii" Alan Fox |
 | technical supervisor | James Maloney Jr. |
@@ -381,7 +377,6 @@ No orchestra credits recorded.
 | --- | --- |
 | costume consultant | Jane Greenwood |
 | scenic consultant | Peter Larkin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

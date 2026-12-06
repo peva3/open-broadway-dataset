@@ -439,9 +439,6 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Duncan C Weldon"
       person_id: "25925"
@@ -464,12 +461,6 @@ people:
       name: "Thelma Holt"
       person_id: "104036"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "costume supervisor"
       name: "Barbara Forbes"
       person_id: "8220"
@@ -769,13 +760,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -919,7 +913,6 @@ No guest appearances recorded.
 | executive producer | Thelma Holt |
 | producer | Duncan C Weldon |
 | producer (in association with) | Punch Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -938,8 +931,6 @@ No guest appearances recorded.
 | advertising | Lawrence Weiner And Associates |
 | casting consultant | Johnson Liff  Zerman |
 | costume supervisor | Barbara Forbes |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | John Miller |
 | production photographer | John Haynes |
 | production stage manager | Thomas A Kelly |
@@ -959,7 +950,6 @@ No guest appearances recorded.
 | Original Lighting | Mark Henderson |
 | Photographer | John Haynes |
 | Produced in Association with | Punch Productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

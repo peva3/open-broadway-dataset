@@ -416,9 +416,6 @@ people:
       name: "Matthew Hubbs"
       person_id: "76708"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement)"
       name: "Neal Street Productions"
       person_id: "84020"
@@ -633,6 +630,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -778,7 +782,6 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | Barry Grove |
 | Producer | Bob Boyett, Manhattan+Theatre+Club, Neal Street Productions, Roger Berlind |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | Neal Street Productions |
 
 ## Stage Crew

@@ -450,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Interne"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Lester Damon"
       person_id: "66821"
@@ -752,6 +745,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dead End
@@ -805,7 +804,6 @@ No pre-Broadway engagement recorded.
 | Gimpty | Theodore Newton |
 | Governess | Sidonie Espero |
 | Hunk | Martin Gabel |
-| Interne | Philip Bourneuf |
 | Interne | Philip Bourneuf |
 | Jack Hilton | Cyril Gordon Weld |
 | Kay | Margaret Mullen |

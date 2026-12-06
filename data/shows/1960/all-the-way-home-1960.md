@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jay Follet"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Elizabeth Lawrence"
       person_id: "29650"
@@ -574,10 +567,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -625,7 +622,6 @@ No pre-Broadway engagement recorded.
 | Father Jackson | Art Smith |
 | Great-Great-Granmaw | Lylah Tiffany |
 | Great-Great-Granmaw | Shirley Gale |
-| Jay Follet | Arthur Hill |
 | Jay Follet | Arthur Hill |
 | Jessie Follet | Georgia Simmons |
 | Jessie Follet | Mary Perry |

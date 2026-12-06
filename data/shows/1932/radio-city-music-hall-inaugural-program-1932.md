@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Caroline Andrews"
       person_id: "14891"
       billing: null
@@ -314,6 +307,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Radio City Music Hall Inaugural Program
@@ -365,7 +361,6 @@ No pre-Broadway engagement recorded.
 | Performer | Herald Kreutzer |
 | Performer | Kirkwhite  Addison |
 | Performer | Martha Graham |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Roxyettes |
 | Performer | Robert T Haines |
 | Radio City Ballet Premiere Danseuse | Patricia Bowman |

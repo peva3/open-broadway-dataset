@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancing Trio"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Show Girl"
       performer: "Adele Jergens"
       person_id: "1004"
@@ -837,6 +830,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Banjo Eyes
@@ -912,7 +911,6 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Pamela Clifford |
 | Dancing Girl | Peggy Ann Holmes |
 | Dancing Girl | Puddy Smith |
-| Dancing Trio | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancing Trio | Lynn, Royce, and Vanya |
 | Erwin Trowbridge | Eddie Cantor |
 | Frankie | Ray Mayer |

@@ -205,9 +205,6 @@ people:
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
@@ -350,7 +347,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Me and Bessie
@@ -462,7 +462,6 @@ No guest appearances recorded.
 | Press Representative | Sandra Manley, Sandy Manley |
 | Production Stage Manager | Lani Sundsten, Martin Herzer |
 | Stage Manager | Bethe Ward, Sam Stickler |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jose Véga |
 | general manager | Emanuel Azenberg |
 | general press representative | Les Schecter Associates |
@@ -483,7 +482,6 @@ No orchestra credits recorded.
 | Conception | Linda Hopkins, Will Holt |
 | Conducted | Howlett Smith |
 | Special Dance Sequences | Lester Wilson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -43,9 +43,6 @@ people:
       name: "Conrad Seiler"
       person_id: "19511"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theatre of Youth of the Federal Theatre Project"
       person_id: "pbp-theatreofyouthofthefederaltheatreproject"
@@ -109,6 +106,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Sweet Land
@@ -166,7 +166,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theatre of Youth of the Federal Theatre Project |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

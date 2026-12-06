@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chorus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Counsel for the Plaintiff"
       performer: "Bertram Peacock"
       person_id: "10088"
@@ -123,9 +116,6 @@ people:
       name: "RH Burnside"
       person_id: "90787"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -193,6 +183,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Trial by Jury
@@ -221,7 +217,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chorus | Boston Opera Company Ensemble |
 | Counsel for the Plaintiff | Bertram Peacock |
 | Foreman of the Jury | Frederick Persson |
@@ -268,7 +263,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

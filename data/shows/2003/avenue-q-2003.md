@@ -728,9 +728,6 @@ people:
       name: "Walter Grossman"
       person_id: "pbp-waltergrossman"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "music copyist"
       name: "Alex Lacamoire"
       person_id: "2509"
@@ -2949,13 +2946,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3188,7 +3189,6 @@ No guest appearances recorded.
 | casting | Cindy Tolan |
 | company manager | Mary K Witte |
 | general manager | John S Corker |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music copyist | Alex Lacamoire |
 | musical coordinator | Michael Keller |
 | press representative | Sam+Rudy+Media+Relations |

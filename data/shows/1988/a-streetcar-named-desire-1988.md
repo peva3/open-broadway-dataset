@@ -337,16 +337,10 @@ people:
       name: "Cynthia Demand"
       person_id: "20196"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "fight captain"
       name: "Linc Richards"
       person_id: "67704"
@@ -587,13 +581,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -718,7 +715,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -731,7 +727,6 @@ No guest appearances recorded.
 | Fight Captain | Linc Richards |
 | Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Wm. Hare |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square company manager | Susan Elrod |
 | circle in the square press representative | William Schelble |
 | circle in the square senior press agent | Merle Debuskey |
@@ -748,7 +743,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Fight Direction | BH Barry |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | "ii" Nancy Lane |
 
 ## Box Office

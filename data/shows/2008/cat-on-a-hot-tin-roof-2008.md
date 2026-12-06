@@ -373,9 +373,6 @@ people:
       name: "Alia M Jones"
       person_id: "3114"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dialect coach"
       name: "Barbara Montgomery"
       person_id: "8331"
@@ -666,12 +663,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Cat on a Hot Tin Roof
@@ -825,7 +826,6 @@ No guest appearances recorded.
 | Stage Manager | Charles Underhill |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Paul Morer |
 | dialect coach | Barbara Montgomery |
 | general manager | Devin Keudell |
@@ -853,7 +853,6 @@ No guest appearances recorded.
 | In Association with | Al Wilson, Anthony Lacavera, Clarence J. Chandran, Edward J. Jones, Jovan Vitagliano, Michael Fuchs, Norm Nixon, Sheanna Pang |
 | Original Music | Andrew "Tex" Allen |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -394,13 +394,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Phil Dolan II"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -573,6 +566,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On Your Toes
@@ -649,7 +648,6 @@ No pre-Broadway engagement recorded.
 | Lola | Dorene Kilmer |
 | Mishka | Patrick Welch |
 | Peggy Porterfield | Elaine Stritch |
-| Phil Dolan II | Jack Williams |
 | Phil Dolan II | Jack Williams |
 | Phil Dolan III (Junior) | Bobby Van |
 | Sergei Alexandrovitch | John Robb |

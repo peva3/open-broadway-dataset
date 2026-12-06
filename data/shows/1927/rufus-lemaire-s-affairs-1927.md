@@ -968,10 +968,6 @@ people:
       name: "Jack Hascall"
       person_id: "50315"
     - department: "design"
-      role: "wig designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
       person_id: "16630"
@@ -1011,9 +1007,6 @@ people:
       name: "Rufus LeMaire"
       person_id: "96847"
   crew:
-    - role: "stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "C DeBeaver"
       person_id: "13715"
@@ -1094,6 +1087,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rufus LeMaire's Affairs
@@ -1290,7 +1289,6 @@ No guest appearances recorded.
 | Wigs | Schindhelm |
 | costume designer | Charles Le Maire |
 | scenic designer | Clark Robinson |
-| wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -1310,7 +1308,6 @@ No guest appearances recorded.
 | assistant stage manager | C DeBeaver |
 | company manager | Thomas Bodkin |
 | general manager | George LeMaire |
-| stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -1326,7 +1323,6 @@ No orchestra credits recorded.
 | Pianist | Frank Ross |
 | Pianist at Intermission | Pauline Alpert |
 | pianist | Frank Ross |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

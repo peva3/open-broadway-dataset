@@ -326,9 +326,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
@@ -424,7 +421,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Don Juan
@@ -546,7 +546,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New Phoenix Repertory Co. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

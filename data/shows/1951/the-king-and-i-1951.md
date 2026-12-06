@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Angel"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Princesses & Princes"
       performer: "Alfonso Maribo"
       person_id: "2844"
@@ -1869,13 +1862,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1915,7 +1912,6 @@ No pre-Broadway engagement recorded.
 | Amazon | Maribel Hammer |
 | Amazon | Miriam Lawrence |
 | Amazon | Norma Larkin |
-| Angel | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Angel; Princess | Michiko |
 | Anna Leonowens | Constance Carpenter |
 | Anna Leonowens | Gertrude Lawrence |
@@ -2207,7 +2203,6 @@ No orchestra credits recorded.
 | Lyrics | Oscar Hammerstein II |
 | Music | Richard Rodgers |
 | dance arrangements (ballet) | Trude Rittman |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

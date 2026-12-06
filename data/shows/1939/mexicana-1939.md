@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Composer"
       performer: "Alfonso Esparza Oteo"
       person_id: "2841"
@@ -534,6 +527,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mexicana
@@ -601,7 +600,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lila Kiwa |
 | Performer | Maria Luisa Lopez |
 | Performer | Marissa Flores |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Beatriz Ramos |
 | Performer | Rafael Gutierrez |
 | Performer | Rosita Rios |

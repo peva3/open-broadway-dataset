@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Second Tailor"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Larry"
       performer: "Barbara Perry"
       person_id: "8353"
@@ -152,13 +145,6 @@ people:
     - character: "Larry"
       performer: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Seamus"
-      performer: "Irwin Corey"
-      person_id: "90450"
       billing: null
       start: null
       end: null
@@ -282,10 +268,6 @@ people:
       name: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Motley"
       person_id: "pbp-motley"
@@ -399,6 +381,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -441,8 +429,6 @@ No pre-Broadway engagement recorded.
 | Larry | Burgess Meredith |
 | Mrs. Larry | Barbara Perry |
 | Seamus | Irwin Corey |
-| Seamus | Irwin Corey |
-| Second Tailor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Second Tailor | Himself |
 | Seventh Tailor | Jack Warner |
 | Sixth Tailor | William Hogue |
@@ -505,7 +491,6 @@ No guest appearances recorded.
 | Costume Designer | Motley |
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

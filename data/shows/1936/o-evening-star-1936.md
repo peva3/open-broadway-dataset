@@ -352,13 +352,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ed"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Al Fields"
       person_id: "1573"
@@ -481,6 +474,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # O Evening Star
@@ -517,7 +513,6 @@ No pre-Broadway engagement recorded.
 | Ben Martin | Eddie Albert |
 | Dr. Boyd | James Todd |
 | Dr. Wolfram | Hans Hansen |
-| Ed | Ezra Stone |
 | Ed | Ezra Stone |
 | Edward Sothern Paul | John Raby |
 | Ellis Charteris | Frank Fenton |

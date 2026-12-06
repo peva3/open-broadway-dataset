@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Carol Perkins"
       person_id: "14799"
       billing: null
@@ -272,6 +265,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -304,7 +300,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Carol Perkins |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Penn |
 | Performer | Raymond Joseph Teller |
 
@@ -377,7 +372,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Featured Songs | Gary Stockdale, Penn, Raymond Joseph Teller, Yma Sumac |
 | Special and Magic Effects | Robert P. Libbon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

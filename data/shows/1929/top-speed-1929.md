@@ -514,10 +514,6 @@ people:
       name: "John Harwood"
       person_id: "57668"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
@@ -538,9 +534,6 @@ people:
       name: "Kiviette"
       person_id: "pbp-kiviette"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Bolton, Kalmar &amp; Ruby, Ltd."
       person_id: "pbp-boltonkalmaramprubyltd"
@@ -606,6 +599,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Top Speed
@@ -741,7 +740,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | Raymond Sovey |
 | Scenic Designer | Raymond Sovey |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -749,7 +747,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Bolton, Kalmar &amp; Ruby, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

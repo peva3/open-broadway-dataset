@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Featured Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"In The Pink\" Girl"
       performer: "Ann Boykin"
       person_id: "5200"
@@ -1436,6 +1429,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1581,7 +1580,6 @@ No pre-Broadway engagement recorded.
 | Equestrienne | Eileen Seigh |
 | Featured Performer | The Bruises |
 | Featured Performer | The Prestons |
-| Featured Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Featured Performer | Trixie |
 | Featured Performer; Prince Desire; Ringmaster; Sweetheart | Harrison Thomson |
 | Flapper | Betty Smith |

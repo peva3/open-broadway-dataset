@@ -451,10 +451,6 @@ people:
       name: "Jeremiah J. Harris Associates"
       person_id: "ibdbp-jeremiahjharrisassociates"
     - department: "design"
-      role: "special effects designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Guy Geoly"
       person_id: "42333"
@@ -500,9 +496,6 @@ people:
       name: "Peter Ingster"
       person_id: "89237"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Amelia Linden"
       person_id: "4264"
@@ -660,6 +653,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -799,7 +798,6 @@ No guest appearances recorded.
 | lighting designer | Stephen Ross |
 | scenic designer | Reginald Bronskill |
 | settings | Kert Lundell |
-| special effects designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -828,7 +826,6 @@ No guest appearances recorded.
 | company manager | Leo K Cohen |
 | dance captain | Mark Ferguson |
 | general manager | Charlotte W Wilcox |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | "Red" Seymour Press |
 | production stage manager | Mortimer Halpern |
 | stage manager | Jim Roe |
@@ -850,7 +847,6 @@ No guest appearances recorded.
 | Original Set Design | Kert F Lundell |
 | Scenery Adaptor | Reginald Bronskill |
 | Special Effects | J&amp;M Special Effects |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -242,9 +242,6 @@ people:
       name: "Thomas Farrar"
       person_id: "104464"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "John R. Sheppard, Jr."
       person_id: "pbp-johnrsheppardjr"
@@ -306,6 +303,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mahogany Hall
@@ -399,7 +402,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | John R. Sheppard, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

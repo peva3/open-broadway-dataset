@@ -332,13 +332,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chorus"
-      performer: "Harry Lauder"
-      person_id: "100350"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -452,6 +445,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Mikado
@@ -485,7 +482,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chorus | Harry Lauder |
 | Chorus | Sybil Kama |
 | Chorus | Victor S Wrenn |
 | Chorus | Virginia Fox |

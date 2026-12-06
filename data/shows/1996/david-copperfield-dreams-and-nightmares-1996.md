@@ -113,9 +113,6 @@ people:
       name: "PACE Theatrical Group, Inc."
       person_id: "pbp-pacetheatricalgroupinc"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Don Summa"
       person_id: "24116"
@@ -220,6 +217,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -309,7 +313,6 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Rick Miramontez |
 | advertising | Grey Entertainment & Media |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Don Summa |
 
 ## Orchestra
@@ -324,7 +327,6 @@ No orchestra credits recorded.
 | Additional Lighting | Robert Wierzel |
 | Creative Advisor | Francis Ford Coppola |
 | Magic Consultant | Chris Kenner |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

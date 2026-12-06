@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Anton Dolin"
       person_id: "6319"
       billing: null
@@ -324,6 +317,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The International Review
@@ -362,7 +361,6 @@ No pre-Broadway engagement recorded.
 | Performer | Anton Dolin |
 | Performer | Livia Marracci |
 | Performer | McCann Sisters |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Babe La Valle |
 | Performer | Moss  Fontana |
 | Performer | Richard Ryan |

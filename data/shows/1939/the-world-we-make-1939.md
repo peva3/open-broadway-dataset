@@ -268,13 +268,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Janch"
-      performer: "Eric Roberts"
-      person_id: "31236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Laundry Worker; Nurse Regis"
       performer: "Dagmar Hampf"
       person_id: "20419"
@@ -394,6 +387,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The World We Make
@@ -431,7 +430,6 @@ No pre-Broadway engagement recorded.
 | First Laundry Truckman | Frank Richards |
 | Head Nurse | Louise Huntington |
 | Head Nurse; Neighbor | Louise Huntington |
-| Janch | Eric Roberts |
 | Janch | Eric Roberts |
 | Jim Kohler | Joseph Pevney |
 | John Kohler | Herbert Rudley |

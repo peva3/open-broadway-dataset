@@ -25,13 +25,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Angel Dumott Schunard"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Alton Fitzgerald White"
       person_id: "4057"
@@ -386,7 +379,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Angel Dumott Schunard | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Benjamin Coffin III | Mario |
 | Joanne Jefferson | Kiersey Clemons |
 | Mark Cohen | Jordan Fisher |

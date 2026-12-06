@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dolan"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -257,6 +250,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dear Old Darling
@@ -289,7 +285,6 @@ No pre-Broadway engagement recorded.
 | Calvin Miller | George M Cohan |
 | Captain Cramer | Walter Gilbert |
 | Clarence Wheeler | Ben Lackland |
-| Dolan | Jack Williams |
 | Dolan | Jack Williams |
 | Gertrude Collins | Ruth Shepley |
 | Gesso | M Hirano |

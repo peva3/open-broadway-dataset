@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "William Carlton"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grace Thompson"
       performer: "Alma Brock"
       person_id: "3917"
@@ -194,6 +187,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Moral Fabric
@@ -229,7 +228,6 @@ No pre-Broadway engagement recorded.
 | Isabel Morley | Edna M Holland |
 | Jessica Bryce | Anne English |
 | Lowell Hardy | Harry Holbrook |
-| William Carlton | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | William Carlton | Joseph N. P. Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.

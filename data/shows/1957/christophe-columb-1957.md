@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "The Inn-keeper"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Creditor"
       performer: "Georges Cusin"
       person_id: "39649"
@@ -125,9 +118,6 @@ people:
       name: "Max Ingrand"
       person_id: "77354"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -239,7 +229,6 @@ No pre-Broadway engagement recorded.
 | Mother of Christopher Columbus | Marie Hélène Dasté |
 | The Defender | Jean Desailly |
 | The Exponent | Pierre Bertin |
-| The Inn-keeper | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | The Opponent | Jean Pierre Granval |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -280,7 +269,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | producer | S Hurok |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

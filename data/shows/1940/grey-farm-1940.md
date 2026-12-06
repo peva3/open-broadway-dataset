@@ -103,10 +103,6 @@ people:
       name: "Terence Rattigan"
       person_id: "103426"
     - department: "direction"
-      role: "director (staging)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Berthold Viertel"
       person_id: "10058"
@@ -191,6 +187,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Grey Farm
@@ -251,7 +253,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Berthold, Berthold Viertel |
-| director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

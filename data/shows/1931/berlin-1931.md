@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Abbott"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hedwig"
       performer: "Aileen Poe"
       person_id: "1464"
@@ -316,6 +309,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Berlin
@@ -348,7 +344,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Abbott | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Abbott; Nigel Druce | G. P. Huntley, Jr. |
 | Baron Von Robe | Albert Hayes |
 | Baron Von Robe | Albert Hecht |

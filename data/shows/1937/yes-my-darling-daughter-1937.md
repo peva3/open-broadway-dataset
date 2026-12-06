@@ -96,10 +96,6 @@ people:
       name: "Mark Reed"
       person_id: "74769"
     - department: "direction"
-      role: "director (staging)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -198,6 +194,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yes, My Darling Daughter
@@ -260,7 +262,6 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
-| director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

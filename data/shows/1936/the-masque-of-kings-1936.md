@@ -184,13 +184,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Emperor Franz Joseph of Austria-Hungary"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron von Neustadt"
       performer: "John Hoyt"
       person_id: "57761"
@@ -338,6 +331,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Masque of Kings
@@ -394,7 +393,6 @@ No pre-Broadway engagement recorded.
 | The Baroness Mary Vetsera | Margo |
 | The Countess Larisch | Claudia Morgan |
 | The Crown Prince Rudolph of Austria-Hungary | Henry Hull |
-| The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
 | The Emperor Franz Joseph of Austria-Hungary | Dudley Digges |
 | The Empress Elizabeth of Austria-Hungary | Pauline Frederick |
 
@@ -455,9 +453,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

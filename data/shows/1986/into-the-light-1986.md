@@ -435,9 +435,6 @@ people:
       name: "Jerrold Perenchio"
       person_id: "54875"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -576,6 +573,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -732,7 +735,6 @@ No guest appearances recorded.
 | Production Stage Manager | William Dodds |
 | Stage Manager | Steven Shaw |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Reid Roman |
 | casting | Dennis D'Amico |
 | company manager | Mitzi Harder |

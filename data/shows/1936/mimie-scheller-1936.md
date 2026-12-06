@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Chaplain"
-      performer: "John Davis"
-      person_id: "57237"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -225,6 +218,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mimie Scheller
@@ -253,7 +252,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Chaplain | John Davis |
 | Chaplain | John Davis |
 | Deputy Warden | John Vosburgh |
 | Frank Healy | Edward Blaine |

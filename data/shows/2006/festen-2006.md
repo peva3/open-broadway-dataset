@@ -329,9 +329,6 @@ people:
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Marla Rubin"
       person_id: "74868"
@@ -548,12 +545,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Festen
@@ -676,7 +676,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Bill Kenwright, Marla Rubin |
 | producer | Marla Rubin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

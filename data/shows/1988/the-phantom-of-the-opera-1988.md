@@ -2779,9 +2779,6 @@ people:
       name: "The Really Useful Theatre Company Ltd."
       person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -13706,13 +13703,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -14501,7 +14502,6 @@ No guest appearances recorded.
 | general manager | Alan Wasser Associates |
 | general press representative | The Fred Nathan |
 | music contractor | Mel Rodnon Music |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
 | production supervisor | Peter von+Mayrhauser |
 | promotions | The New Group |

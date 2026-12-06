@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Wild West Show Dog"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "New Ziegfeld Girl"
       performer: "Amiee Turner"
       person_id: "4310"
@@ -1021,9 +1014,6 @@ people:
       name: "Ned Moore"
       person_id: "ibdbp-nedmoore"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
@@ -1046,9 +1036,6 @@ people:
       name: "Max Weitzenhoffer"
       person_id: "77435"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -2466,13 +2453,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2576,7 +2566,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Robert Mann Kayser |
 | Unnamed role | Ron Kidd |
 | Unnamed role | Susan Anton |
-| Wild West Show Dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Wild West Show Dog | B.A. |
 | Wild West Show Dog | Cocoa |
 | Wild West Show Dog | Gigi |
@@ -2741,7 +2730,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | James M Nederlander, Martin Richards, Max Weitzenhoffer, Pierre Cossette, Sam Crothers, Stewart F Lane |
 | producer | Max Weitzenhoffer |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2768,7 +2756,6 @@ No guest appearances recorded.
 | assistant to wendall k. harrington | Craig McMeekin |
 | associate general manager | Nina Skriloff |
 | casting | Barry Moss |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Judy Jacksina |
 | music contractor | John Miller |
 | press assistant | Don Summa |

@@ -160,12 +160,6 @@ people:
       name: "Sandra L. De Ciccio"
       person_id: "pbp-sandraldeciccio"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -325,6 +319,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -425,10 +423,8 @@ No guest appearances recorded.
 | Production Manager | Arthur P Siccardi, Theatrical Services, Inc. |
 | Production Stage Manager | Fredric H Orner |
 | Stage Manager | Scott Fields |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Victoria Stevenson |
 | marketing | The Walton Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Arthur Siccardi |
 | production photographer | Joan Marcus |
 | production stage manager | Fredric H Orner |
@@ -447,7 +443,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Set Design | Kenneth Foy |
 | Video Editor | Ken Welch, Mitzi Welch |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

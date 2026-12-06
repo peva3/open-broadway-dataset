@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "August Volpone"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -316,6 +309,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Men of Distinction
@@ -344,7 +340,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| August Volpone | Martin Ritt |
 | August Volpone | Martin Ritt |
 | Aunt Florence | Fran Carlon |
 | Barbara Edison | Fran Keegan |

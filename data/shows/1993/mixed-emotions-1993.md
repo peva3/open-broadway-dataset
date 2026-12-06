@@ -327,6 +327,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -451,7 +457,6 @@ No orchestra credits recorded.
 | --- | --- |
 | In Association with | The Broadway Alliance |
 | Ms. Helmond's Fur | Goldin-Feldman Furriers |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

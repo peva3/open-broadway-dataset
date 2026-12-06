@@ -305,9 +305,6 @@ people:
       name: "Mahieu"
       person_id: "pbp-mahieu"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Barbour, Crimmins &amp; Bryant"
       person_id: "pbp-barbourcrimminsampbryant"
@@ -374,6 +371,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Excess Baggage
@@ -480,7 +483,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Barbour, Crimmins &amp; Bryant |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -899,13 +899,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Helene Louise"
       person_id: "45806"
       billing: null
@@ -1205,6 +1198,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jubilee
@@ -1304,7 +1300,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Philip Mann |
 | Ensemble | Raymond Roe |
 | Ensemble | Robert Burns |
-| Ensemble | Robert Lewis |
 | Ensemble | Robert Lewis |
 | Ensemble | Rose Gale |
 | Ensemble | Rose Tyrrell |

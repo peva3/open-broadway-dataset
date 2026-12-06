@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Agatha Hoff"
       person_id: "1265"
       billing: null
@@ -909,6 +902,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Earl Carroll's Vanities [1931]
@@ -1019,7 +1018,6 @@ No pre-Broadway engagement recorded.
 | Performer | Audrey Arlington |
 | Performer | Maryjo Engers |
 | Performer | Mickey Devine |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Milton Watson |
 | Performer | Nelda Kincaid |
 | Performer | Norman C Rucker |

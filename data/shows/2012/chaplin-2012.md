@@ -1182,7 +1182,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18051"
+    person_id: "18052"
     productions:
       - "Chaplin"
     production_ids:
@@ -1197,7 +1197,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18051"
+    person_id: "18052"
     productions:
       - "Chaplin"
     production_ids:
@@ -1298,13 +1298,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---

@@ -442,10 +442,6 @@ people:
       name: "Richard Wilbur"
       person_id: "93263"
     - department: "writing"
-      role: "source material (based on novel)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "adaptation"
       name: "Hugh Wheeler"
       person_id: "47748"
@@ -558,19 +554,10 @@ people:
       name: "Robert Maybaum"
       person_id: "94508"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Chelsea Theatre Center of Brooklyn"
       person_id: "ibdbp-thechelseatheatrecenterofbrooklyn"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Carlos Gorbea"
       person_id: "14511"
@@ -1021,10 +1008,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1185,7 +1175,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Chelsea Theatre Center of Brooklyn |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1203,13 +1192,11 @@ No guest appearances recorded.
 | Production Stage Manager | George Martin, James Doolan |
 | Production Supervisor | Ruth Mitchell |
 | Stage Manager | Errol Selsby |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Terry Grossman |
 | assistant to franne and eugene lee | Carrie Laurie Rosten |
 | assistant to tharon musser | Richard Winkler |
 | dance captain | Carlos Gorbea |
 | general manager | Howard Haines |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | George Martin |
 | stage manager | Errol Selsby |
 

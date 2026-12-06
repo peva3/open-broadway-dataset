@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Max Strohm"
-      performer: "Arthur Ross"
-      person_id: "89514"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -244,6 +237,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Lombardi, Ltd.
@@ -281,7 +277,6 @@ No pre-Broadway engagement recorded.
 | Eloise | Barbara Weeks |
 | James Hodgkins | John Saunders |
 | Lida Moore | Audrey Ridgewell |
-| Max Strohm | Arthur Ross |
 | Max Strohm | Arthur Ross |
 | Millie McNeal | Marion Abbott |
 | Mrs. Warrington Brown | Evelyn Carter Carrington |

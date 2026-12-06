@@ -190,10 +190,6 @@ people:
       name: "H H Frazee"
       person_id: "42604"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
@@ -278,6 +274,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Yes, Yes, Yvette
@@ -367,7 +369,6 @@ No guest appearances recorded.
 | Costume Designer | Milgrims |
 | Scenic Design | P Dodd Ackerman |
 | Scenic Designer | P Dodd Ackerman |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management

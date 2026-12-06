@@ -243,9 +243,6 @@ people:
       name: "Mindy Hall"
       person_id: "80230"
   producers:
-    - role: "producer (original commissioner and producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Joseph Sirola"
       person_id: "60023"
@@ -600,13 +597,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -727,7 +725,6 @@ No guest appearances recorded.
 | associate producer | Kenneth Teaton |
 | producer | Ted Snowden |
 | producer (in association with) | Joseph Sirola |
-| producer (original commissioner and producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -767,7 +764,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Nelle Nugent, Wendy Federman |
 | Produced in Association with | Elisabeth Morten, Jack M. Dalgleish, Joe Sirola, Sharon A. Carr |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

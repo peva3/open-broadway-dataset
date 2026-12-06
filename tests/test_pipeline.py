@@ -131,6 +131,15 @@ def test_front_matter_always_has_the_full_schema():
     assert data["recordings"] == []
 
 
+def test_cast_rows_dedupe_same_person_and_character_across_role_labels():
+    show = make_show(credits=(
+        Credit(person_id="7", role="Performer", character="Ralph"),
+        Credit(person_id="7", role="performer", character="Ralph"),
+    ))
+    data = front_matter(render_show(show, PEOPLE, THEATRES))
+    assert len(data["people"]["cast"]) == 1
+
+
 def test_guest_appearances_are_a_separate_limited_bucket():
     show = make_show(
         guests=(

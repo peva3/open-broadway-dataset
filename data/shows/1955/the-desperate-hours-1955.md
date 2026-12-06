@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dan Hillard"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Frank Overton"
       person_id: "35825"
@@ -382,6 +375,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -420,7 +416,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Chuck Wright | Fred Eisley |
 | Cindy Hillard | Patricia Peardon |
-| Dan Hillard | Karl Malden |
 | Dan Hillard | Karl Malden |
 | Eleanor Hillard | Nancy Coleman |
 | Glenn Griffin | Paul Newman |

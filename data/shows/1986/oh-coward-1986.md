@@ -183,9 +183,6 @@ people:
       name: "Richard Seader"
       person_id: "93132"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Andrew Burgreen"
       person_id: "4662"
@@ -365,6 +362,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -481,7 +484,6 @@ No guest appearances recorded.
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Andrew Burgreen |
 | Stage Manager | Jim Woolley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Myers  Teschner |
 | general manager | Sylrich Management |
 | general press representative | Jeffrey Richards Associates |

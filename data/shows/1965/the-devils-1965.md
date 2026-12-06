@@ -548,10 +548,6 @@ people:
       name: "Peter Goldfarb"
       person_id: "89177"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
@@ -747,6 +743,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Devils
@@ -892,7 +894,6 @@ No music credits recorded.
 | Lighting Designer | Jules Fisher |
 | Scenic Design | Rouben Ter Arutunian |
 | Scenic Designer | Rouben Ter Arutunian |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Phil Leto |
 | lighting designer | Jules Fisher |
 | scenic designer | Rouben Ter Arutunian |

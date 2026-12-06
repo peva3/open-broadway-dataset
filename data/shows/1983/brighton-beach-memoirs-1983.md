@@ -520,9 +520,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Leslie Butler"
       person_id: "66662"
@@ -1716,13 +1713,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1887,7 +1888,6 @@ No music credits recorded.
 | Producer | Emanuel Azenberg, Radio City Music Hall Productions, Wayne M Rogers |
 | assistant to the producer | Leslie Butler |
 | producer | Wayne M Rogers |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

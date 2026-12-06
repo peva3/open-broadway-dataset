@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mary MacDonald"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sandy MacDonald"
       performer: "Mildred McLeod"
       person_id: "79824"
@@ -307,7 +300,6 @@ No pre-Broadway engagement recorded.
 | Esther Lewis | Dorothy Estabrook |
 | Freddy Gribble | Robert Ames |
 | George Hunter | Denis Gurney |
-| Mary MacDonald | Alice Brady |
 | Mary MacDonald | Alice Brady |
 | Member of the Choir | Bertha Rodgers |
 | Member of the Choir | Clark Bremer |

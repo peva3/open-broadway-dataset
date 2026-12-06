@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cordelia Biddle"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony Biddle"
       performer: "Dana White"
       person_id: "20822"
@@ -324,7 +317,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-03"
+  - id: "tony-1957-scenic-designer-03-bway-322932"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -384,10 +377,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -426,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Anthony J. Drexel Biddle | Walter Pidgeon |
 | Aunt Mary Drexel | Katharine Raht |
 | Charlie Taylor | Joe Bishop |
-| Cordelia Biddle | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Cordelia Biddle | Diana van der Vlis |
 | Cousin Lucy Rittenhouse | Gaye Jordan |
 | Emma | Kate Harrington |

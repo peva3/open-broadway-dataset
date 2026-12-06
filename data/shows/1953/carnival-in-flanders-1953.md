@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Butcher"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Paul Olson"
       person_id: "87885"
@@ -743,6 +736,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -787,7 +786,6 @@ No pre-Broadway engagement recorded.
 | 2nd Officer; Dancer | George Martin |
 | 3rd Officer; Dancer | Jimmy Alex |
 | Barber | Bobby Vail |
-| Butcher | Paul Lipson |
 | Butcher | Paul Lipson |
 | Cornelia | Dolores Gray |
 | Courier | Matt Mattox |

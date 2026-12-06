@@ -664,9 +664,6 @@ people:
       name: "Elizabeth Printz"
       person_id: "29718"
   producers:
-    - role: "presenter (based on production)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Candy Spelling"
       person_id: "14150"
@@ -1608,13 +1605,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1805,7 +1805,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Adam S. Gordon, Allan S. Gordon, Allan S. Gordon / Adam S. Gordon, Candy Spelling, Carol R Fineman, Catherine Adler, Frederick R. Adler, Hal Newman, James Fantaci, James L Nederlander, Jeffrey Bolton, Robert Appel, Robert K. Kraft, Roy Furman, Sandy Block, Scott M. Delman, Scott Sanders, Scott Sanders Productions, Starry Night Entertainment, Stephanie P McClelland, Ted Liebowitz, Wynton Marsalis |
-| presenter (based on production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Candy Spelling |
 | producer (in association with) | Ruth Hendel, Thomas Kirdahy |
 
@@ -1889,7 +1888,6 @@ No guest appearances recorded.
 | Original Arrangements | Duke Ellington |
 | Produced in Association with | Marks-Moore-Turnbull Group, Ruth Hendel, Stephen Hendel, Tom Kirdahy |
 | Selected text by | Langston Hughes |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

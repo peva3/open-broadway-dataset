@@ -226,9 +226,6 @@ people:
       name: "John McLain"
       person_id: "58126"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement with)"
       name: "Lita Starr"
       person_id: "68095"
@@ -392,12 +389,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Queen and the Rebels
@@ -495,7 +495,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Lita Starr |
 
 ## Stage Crew
@@ -531,7 +530,6 @@ No orchestra credits recorded.
 | Produced by Special Arrangement with | Ken Marsolais, Lita Starr |
 | Translator | Henry Reed |
 | circle in the square theatre consultant | Jules Fisher Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

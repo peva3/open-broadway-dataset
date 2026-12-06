@@ -430,9 +430,6 @@ people:
       name: "Robert Cybula"
       person_id: "93948"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -1012,13 +1009,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1161,7 +1162,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | David Brown, Kathy Levin, Lewis Allen, Robert Whitehead, Roger L Stevens, Suntory International Corporation, The Shubert Organization |
 | producer | Robert Whitehead |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

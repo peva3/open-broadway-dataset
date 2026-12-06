@@ -232,9 +232,6 @@ people:
       name: "Samuel Bronstein"
       person_id: "98308"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Bert Andrews"
       person_id: "9814"
@@ -348,6 +345,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Secret Affairs of Mildred Wild
@@ -468,7 +471,6 @@ No guest appearances recorded.
 | assistant to mr. loquasto | Leigh Rand |
 | assistant to mr. skelton | Mark Kruger |
 | general manager | Ralph Roseman |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sandra Manley |
 | production photographer | Bert Andrews |
 | stage manager | Frank Hartenstein |

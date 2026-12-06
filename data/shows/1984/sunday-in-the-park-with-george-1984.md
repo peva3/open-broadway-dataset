@@ -652,12 +652,6 @@ people:
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Charles Blackwell"
       person_id: "15985"
@@ -1737,13 +1731,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1945,11 +1943,9 @@ No guest appearances recorded.
 | Production Stage Manager | Charles Blackwell, Fredric H Orner |
 | Stage Manager | Fredric H Orner, Loretta Robertson, Steven Shaw |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | John S Lyons |
 | company manager | Richard Berg |
 | general manager | Robert Kamlot |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Charles Blackwell |
 | stage manager | Loretta Robertson |
 | technical supervisor | Inc. Theatrical Services |
@@ -1991,7 +1987,6 @@ No guest appearances recorded.
 | concert mistress | Marilyn Reynolds |
 | speech consultant | Kristin Linklater |
 | synthesizer | Ted Sperling |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

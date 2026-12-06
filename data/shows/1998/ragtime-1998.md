@@ -1128,10 +1128,6 @@ people:
       name: "BH Barry"
       person_id: "7994"
     - department: "design"
-      role: "logo designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "associate sound designer"
       name: "Christopher Jordan"
       person_id: "18100"
@@ -3075,13 +3071,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3400,7 +3400,6 @@ No guest appearances recorded.
 | associate sound designer | Christopher Jordan |
 | costume designer | Santo Loquasto |
 | lighting designer | Jules Fisher |
-| logo designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production designer | Eugene Lee |
 | projection designer | Wendall K Harrington |
 | sound designer | Jonathan Deans |

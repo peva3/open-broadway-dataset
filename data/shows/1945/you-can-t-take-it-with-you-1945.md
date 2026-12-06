@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Martin Vanderhof"
-      performer: "Fred Stone"
-      person_id: "82707"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -274,6 +267,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # You Can't Take It With You
@@ -317,7 +313,6 @@ No pre-Broadway engagement recorded.
 | G-Man | Charles Foley |
 | G-Man | George McLain |
 | Gay Wellington | Emma Bunting |
-| Martin Vanderhof | Fred Stone |
 | Martin Vanderhof | Fred Stone |
 | Mr. DePinna | Donald Keyes |
 | Mr. Kirby | John Clubley |

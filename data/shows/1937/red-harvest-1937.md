@@ -217,9 +217,6 @@ people:
       name: "John Root"
       person_id: "58457"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Brock Pemberton"
       person_id: "13045"
@@ -287,6 +284,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Red Harvest
@@ -378,7 +381,6 @@ No music credits recorded.
 | Associated Producer | The Theatre Foundation of America |
 | Producer | Brock Pemberton |
 | producer | Brock Pemberton |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

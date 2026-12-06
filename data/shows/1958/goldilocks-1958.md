@@ -532,10 +532,6 @@ people:
       name: "Agnes de+Mille"
       person_id: "1397"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
@@ -574,9 +570,6 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
-    - role: "press associate"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Beau Tilden"
       person_id: "8943"
@@ -834,6 +827,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -985,7 +985,6 @@ No guest appearances recorded.
 | Lighting Designer | Feder |
 | Scenic Design | Peter Larkin |
 | Scenic Designer | Peter Larkin |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Peter Larkin |
 
 ## Producing and Management
@@ -1026,7 +1025,6 @@ No guest appearances recorded.
 | company manager | Richard Horner |
 | general manager | Oscar Olesen |
 | music contractor | Morris Stonzek |
-| press associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bob Ullman |
 | production associate | Joseph I Levine |
 | production stage manager | James Gelb |
@@ -1044,7 +1042,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Laurence Rosenthal |
 | Lyrics | Jean Kerr, Joan Ford, Walter Kerr |
 | Music | Leroy Anderson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -214,6 +214,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # An Enemy of the People

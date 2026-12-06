@@ -138,9 +138,6 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
@@ -322,12 +319,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Patti LuPone on Broadway
@@ -411,7 +411,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Jujamcyn Theaters |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -452,7 +451,6 @@ No guest appearances recorded.
 | Musical Arrangements | John McDaniel |
 | Photographer | Joan Marcus |
 | Synthesizer | Andrew Lippa |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

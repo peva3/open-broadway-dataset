@@ -208,9 +208,6 @@ people:
       name: "Linda Vechery"
       person_id: "67834"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -326,6 +323,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -438,7 +442,6 @@ No guest appearances recorded.
 | Press Representative | Jim Randolph, Tom D'Ambrosio |
 | Production Stage Manager | K Lee Harvey |
 | Stage Manager | Robert Collins |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Schecter |
 | company manager | Steven M Levy |
 | general manager | Leonard Soloway |
@@ -457,7 +460,6 @@ No orchestra credits recorded.
 | Original Music | David Lawrence |
 | Photographer | Joan Marcus |
 | Technical Supervision | Theatrical Services, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

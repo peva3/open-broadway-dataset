@@ -307,9 +307,6 @@ people:
       name: "William Mollison"
       person_id: "111192"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Morris Gest"
       person_id: "81857"
@@ -383,6 +380,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Wonder Bar
@@ -485,7 +488,6 @@ No design credits recorded.
 | --- | --- |
 | Associated Producer | Morris Gest |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Morris Gest |
 
 ## Stage Crew

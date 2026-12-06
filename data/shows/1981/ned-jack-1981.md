@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Charlie"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ethel Barrymore"
       performer: "Barbara Sohmers"
       person_id: "8392"
@@ -320,6 +313,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -351,7 +350,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Charlie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Charlie | Barton |
 | Danny | Munson Hicks |
 | Danny | Seán Griffin |
@@ -449,7 +447,6 @@ No orchestra credits recorded.
 | Original New York Production | The Hudson Guild Theatre |
 | Photographer | Martha Swope |
 | associate to mr. harris | Nancy Simmons |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -445,9 +445,6 @@ people:
       name: "Stanley Simmons"
       person_id: "100957"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
@@ -536,7 +533,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-choreographer-02"
+  - id: "tony-1956-choreographer-02-bway-324605"
     award: "tony"
     year: 1956
     category: "Choreographer"
@@ -553,7 +550,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-costume-designer-02"
+  - id: "tony-1956-costume-designer-02-bway-324605"
     award: "tony"
     year: 1956
     category: "Costume Designer"
@@ -597,6 +594,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -730,7 +733,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

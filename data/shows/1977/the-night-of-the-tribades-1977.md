@@ -328,7 +328,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Night of the Tribades
@@ -459,7 +462,6 @@ No orchestra credits recorded.
 | Poster Design | Dennis Luczak |
 | Produced in Association with | William Donnell |
 | Translator | Ross Shideler |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

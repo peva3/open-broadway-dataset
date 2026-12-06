@@ -167,9 +167,6 @@ people:
       name: "Dorothy Deer Horn"
       person_id: "25009"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Drama Repertoire Players, Inc."
       person_id: "pbp-dramarepertoireplayersinc"
@@ -231,6 +228,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Thais
@@ -311,7 +314,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Drama Repertoire Players, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

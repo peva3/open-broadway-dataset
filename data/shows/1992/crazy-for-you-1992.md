@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble/Other Roles"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patricia"
       performer: "\"ii\" Amelia White"
       person_id: "4278"
@@ -1057,12 +1050,6 @@ people:
       name: "Valerie Gordon"
       person_id: "106597"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -2888,13 +2875,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2946,7 +2937,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | "i" Paula Leggett |
 | Ensemble | Penny Ayn Maas |
 | Ensemble | Salomé Mazard |
-| Ensemble/Other Roles | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble; Harry | Joel Goodness |
 | Ensemble; Jimmy | Michael Kubala |
 | Ensemble; Junior | Casey Nicholaw |
@@ -3194,10 +3184,8 @@ No guest appearances recorded.
 | Stage Manager | Brian Meister, John Bonanni, John J Bonanni, Mindy Farbrother |
 | advertising | Inc. Serino Coyne |
 | assistant to mr. gallo | David Weiner |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Abbie M Strassler |
 | fight captain | Ray Roderick |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Bill Evans +Associates |
 | press representative | Susan L Schulman |
 | production associate | Diana L Fairbanks |
@@ -3242,7 +3230,6 @@ No guest appearances recorded.
 | Orchestra Contractor | John J Moses, Ronald Sell |
 | Photographer | Joan Marcus |
 | orchestra contractor | Ronald Sell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

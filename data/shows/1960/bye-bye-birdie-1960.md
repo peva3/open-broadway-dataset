@@ -889,9 +889,6 @@ people:
       name: "Edward Padula"
       person_id: "28192"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "vocal coach"
       name: "Dori Davis"
       person_id: "24593"
@@ -1220,10 +1217,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1472,7 +1473,6 @@ No guest appearances recorded.
 | press representative | Reuben Rabinovitch |
 | production assistant | Dorian Granowski |
 | production coordinator | Duane Camp |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael Thoma |
 | vocal coach | Dori Davis |
 
@@ -1495,7 +1495,6 @@ No orchestra credits recorded.
 | Musical Contractor | Stanley Fishelson |
 | Photographer | Friedman-Abeles |
 | Produced in Association With | L Slade Brown |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

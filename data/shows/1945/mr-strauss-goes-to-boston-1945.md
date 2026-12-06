@@ -450,13 +450,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom Avery"
-      performer: "Jay Martin"
-      person_id: "53319"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Third Reporter"
       performer: "Joseph Monte"
       person_id: "59866"
@@ -631,6 +624,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mr. Strauss Goes to Boston
@@ -721,7 +720,6 @@ No pre-Broadway engagement recorded.
 | Solo Dancer | Margit DeKova |
 | Solo Dancer | Babs Heath |
 | Solo Dancer | Barbara Heath |
-| Tom Avery | Jay Martin |
 | Tom Avery | Jay Martin |
 
 Roles are alphabetical; the source does not preserve billing order.

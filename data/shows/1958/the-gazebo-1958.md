@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Druker"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Thorpe"
       performer: "Ralph Chambers"
       person_id: "91029"
@@ -363,6 +356,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gazebo
@@ -396,7 +395,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dr. Wyner | Richard Poston |
-| Druker | John Ford |
 | Druker | John Ford |
 | Elliott Nash | Walter Slezak |
 | Harlow Edison | Edward Andrews |

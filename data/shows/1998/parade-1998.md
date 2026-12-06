@@ -794,9 +794,6 @@ people:
       name: "Cherie Trotter"
       person_id: "17478"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "lct musical theatre associate producer"
       name: "Ira Weitzman"
       person_id: "48377"
@@ -1617,13 +1614,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1830,7 +1831,6 @@ No guest appearances recorded.
 | Livent Senior Producer | Marty Bell |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | "U.S." Livent Inc. |
 
 ## Stage Crew

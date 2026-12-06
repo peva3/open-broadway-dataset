@@ -479,13 +479,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -633,7 +636,6 @@ No orchestra credits recorded.
 | Photographer | Peter Cunningham |
 | Produced in Association with | Elizabeth D White, Irma Oestreicher, Richard Norton, Yale Repertory Theatre |
 | This production originally mounted by | Yale Repertory Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

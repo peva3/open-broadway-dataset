@@ -260,9 +260,6 @@ people:
       name: "Barry Arnold"
       person_id: "8507"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Larry Abrams"
       person_id: "64633"
@@ -431,10 +428,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -544,7 +544,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Larry Abrams |
 | producer | Larry Abrams |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

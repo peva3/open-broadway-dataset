@@ -207,10 +207,6 @@ people:
       name: "Nina Faso"
       person_id: "84924"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
       person_id: "562"
@@ -274,9 +270,6 @@ people:
       name: "Michael White"
       person_id: "79289"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Anne Obert Weinberg"
       person_id: "5892"
@@ -432,10 +425,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -540,7 +537,6 @@ No guest appearances recorded.
 | Sound Design | Abe Jacob |
 | Sound Designer | Abe Jacob |
 | costume designer | Sue Blane |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Brian Thomson |
 | sound designer | Abe Jacob |
 
@@ -563,7 +559,6 @@ No guest appearances recorded.
 | Costume Supervisor | Pearl Somner |
 | Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | David H Banks |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | costume supervisor | Pearl Somner |
 | general manager | Avnet  Krauss |
 | press representative | Anne Obert Weinberg |

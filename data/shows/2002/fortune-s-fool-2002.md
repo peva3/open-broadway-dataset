@@ -181,10 +181,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "composer (incidental music)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "Incidental Music"
       name: "Kramer"
       person_id: "82349"
@@ -366,9 +362,6 @@ people:
       name: "Jill Furman"
       person_id: "pbp-jillfurman"
   crew:
-    - role: "promotions"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -742,13 +735,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -832,7 +828,6 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Kramer |
 | Incidental music by | Kramer |
-| composer (incidental music) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 
@@ -902,7 +897,6 @@ No guest appearances recorded.
 | press representative | The Publicity Office |
 | production photographer | Carol Rosegg |
 | production stage manager | Jane Grey |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Robert Kellogg |
 | technical supervisor | Unitech |
 

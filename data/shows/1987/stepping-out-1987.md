@@ -328,12 +328,6 @@ people:
       name: "Stanley A Glickman"
       person_id: "100831"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
@@ -510,13 +504,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -651,8 +648,6 @@ No guest appearances recorded.
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Bruce Lumpkin |
 | Stage Manager | David Wolfe |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Next Wave Management |
 | general press representative | The Jacksina Company |
 | production stage manager | Bruce Lumpkin |

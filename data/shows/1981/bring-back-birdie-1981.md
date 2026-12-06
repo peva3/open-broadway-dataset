@@ -608,9 +608,6 @@ people:
       name: "Jim Milford"
       person_id: "55518"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -797,13 +794,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -989,7 +989,6 @@ No guest appearances recorded.
 | company manager | Stephen Arnold |
 | dance captain | Zoya Leporska |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Seymour Press |
 | production photographer | Barbara J Rossi |
 | production stage manager | Nicholas Russiyan |
@@ -1014,7 +1013,6 @@ No orchestra credits recorded.
 | Still Photographs | Barbara J Rossi |
 | Video Consultant | Lee M. Erdman |
 | Video Sequences Created | Frank O'Dowd, Wakefield Poole |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video | Wakefield Poole |
 
 ## Box Office

@@ -364,9 +364,6 @@ people:
       name: "Harold Clurman Theater"
       person_id: "43236"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Al Isaac"
       person_id: "1606"
@@ -501,12 +498,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The American Clock
@@ -641,7 +641,6 @@ No guest appearances recorded.
 | General Press Representative | Joe Wolhandler, Joe Wolhandler Associates |
 | Production Stage Manager | Robert LoBianco |
 | Stage Manager | Jane E Neufeld, Jane Neufeld |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Lynn Kressel |
 | company manager | Al Isaac |
 | general manager | Jack Schlissel |
@@ -661,7 +660,6 @@ No orchestra credits recorded.
 | Inspired by <i>Hard Times</i> | Studs Terkel |
 | Produced in May 1980 at | Spoleto Festival USA |
 | theatre operator | The Messrs Nederlander |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

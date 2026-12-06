@@ -314,9 +314,6 @@ people:
       name: "Thomas R Skelton"
       person_id: "104719"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
@@ -336,9 +333,6 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
@@ -615,13 +609,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -739,7 +736,6 @@ No music credits recorded.
 | Original Producer | The American National Theatre and Academy |
 | Producer | Ben Edwards, James M Nederlander, Lewis Allen, Stephen Graham |
 | producer | James M Nederlander |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -753,7 +749,6 @@ No music credits recorded.
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Meg Simon |
 | general manager | Peter T Kulok |
 | general press representative | David Powers |

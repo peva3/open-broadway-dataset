@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Citizen of New York"
       performer: "Amanda McBroom"
       person_id: "4189"
@@ -1117,10 +1110,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1204,7 +1201,6 @@ No pre-Broadway engagement recorded.
 | Performer | Jerry Yoder |
 | Performer | Merel Poloway |
 | Performer | Michele Lee |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sophie | Cecelia Norfleet |
 | Sparkle | LaMonté Peterson |
 | Unnamed role | Joshie Jo Armstead |

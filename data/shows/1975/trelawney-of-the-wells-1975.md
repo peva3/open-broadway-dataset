@@ -220,9 +220,6 @@ people:
       name: "Theoni V Aldredge"
       person_id: "104224"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -399,7 +396,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | associate producer | Bernard Gersten |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

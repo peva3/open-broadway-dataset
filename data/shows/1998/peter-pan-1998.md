@@ -704,12 +704,6 @@ people:
       name: "McCoy Rigby Entertainment"
       person_id: "77911"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "national press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate general manager"
       name: "David Auster"
       person_id: "21510"
@@ -1233,12 +1227,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Peter Pan
@@ -1463,9 +1461,7 @@ No guest appearances recorded.
 | casting | Julia Flores |
 | company manager | Robert Tevyaw |
 | dance captain | William Alan Coats |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Michael McEowen |
 | stage manager | Nevin Hedley |
 | technical supervisor | David Benken |
@@ -1521,7 +1517,6 @@ No guest appearances recorded.
 | Special Effects | Bear Burge, Dark Hoffman |
 | flying effects | Inc. Zfx |
 | reed | David Wechsler |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

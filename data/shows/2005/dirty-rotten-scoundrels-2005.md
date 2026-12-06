@@ -860,9 +860,6 @@ people:
       name: "Weissberger Theater Group (Jay Harris, Producer)"
       person_id: "ibdbp-weissbergertheatergroupjayharrisproducer"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -2071,13 +2068,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2326,7 +2327,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Matthew Lambert |
 | dance captain | Greg Graham |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Margery Singer Company |
 | moving lights programmer | Timothy F Rogers |
 | press representative | Barlow Hartman Public Relations |
@@ -2378,7 +2378,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Dan Lipton |
 | World Premiere | The Old Globe Theatre |
 | music copying | Emily Grishman Music Preparation |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

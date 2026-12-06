@@ -86,10 +86,6 @@ people:
       name: "Frank Corsaro"
       person_id: "35331"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
@@ -186,7 +182,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1956-scenic-designer-02"
+  - id: "tony-1956-scenic-designer-02-bway-322905"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -234,6 +230,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -308,7 +310,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Ben Edwards |
 | Scenic Designer | Ben Edwards |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management

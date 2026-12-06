@@ -218,9 +218,6 @@ people:
       name: "Traci Klainer McDonnell"
       person_id: "106053"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Marcus Viscidi"
       person_id: "72237"
@@ -449,13 +446,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -559,7 +560,6 @@ No music credits recorded.
 | Associate Producer | New York Stage and Film Company, Roy Gabay |
 | Producer | Marcus Viscidi, Ron Kastner |
 | producer | Marcus Viscidi |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -593,7 +593,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Commissioned and first performed in Melbourne, Australia | The Playbox Theater Centre |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

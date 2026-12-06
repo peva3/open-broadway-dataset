@@ -136,9 +136,6 @@ people:
       name: "Sound Associates, Inc."
       person_id: "pbp-soundassociatesinc"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "David S Fitzpatrick"
       person_id: "22234"
@@ -161,12 +158,6 @@ people:
       name: "Family Affair Enterprizes, Inc."
       person_id: "pbp-familyaffairenterprizesinc"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Becky Flora"
       person_id: "8977"
@@ -262,6 +253,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Broadway Opry '79
@@ -344,7 +341,6 @@ No music credits recorded.
 | Producer | Family Affair Enterprizes, Inc. |
 | associate producer | Spyros Venduras |
 | executive producer | David S Fitzpatrick |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -357,10 +353,8 @@ No music credits recorded.
 | Press Representative | Becky Flora |
 | Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Bruce Laffey |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sam Pagliaro |
 | general manager | Frank Scardino |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Becky Flora |
 | production stage manager | Ed Aldridge |
 | stage manager | Bruce Laffey |
@@ -375,7 +369,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced By | Family Affair Enterprizes, Inc. |
 | Talent Coordination | Niles Siegel Org., Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

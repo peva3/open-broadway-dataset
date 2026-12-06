@@ -295,9 +295,6 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -1200,13 +1197,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1347,7 +1347,6 @@ No guest appearances recorded.
 | Original Producer | Manhattan+Theatre+Club |
 | Producer | Dasha Epstein, Emanuel Azenberg, Jane Gaynor, Ron Dante, The Shubert Organization |
 | producer | The Shubert Organization |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

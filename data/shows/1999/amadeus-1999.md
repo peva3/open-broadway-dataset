@@ -485,12 +485,6 @@ people:
       name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
       person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Allison Sommers"
       person_id: "3884"
@@ -917,13 +911,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1091,12 +1089,10 @@ No music credits recorded.
 | US Marketing | The Nancy Richards Group |
 | assistant stage manager | Brian Rardin |
 | company manager | LA Glassburn |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production manager | Peter Fulbright |
 | production stage manager | Susie Cordon |
 | stage manager | Allison Sommers |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

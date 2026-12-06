@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Julie"
       performer: "Alice Wood"
       person_id: "3512"
@@ -346,6 +339,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Polly of Hollywood
@@ -378,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Assistant Director | Willard Hall |
 | Camera Man | Matty Fain |
 | Chick | Franker Woods |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Berinoff |
 | Dancer | Bernioff |
 | Dancer | Deenora |

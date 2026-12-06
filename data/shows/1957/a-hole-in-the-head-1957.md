@@ -261,7 +261,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1957-scenic-designer-01"
+  - id: "tony-1957-scenic-designer-01-bway-321285"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -278,7 +278,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-01"
+  - id: "tony-1958-scenic-designer-01-bway-321285"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -325,6 +325,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

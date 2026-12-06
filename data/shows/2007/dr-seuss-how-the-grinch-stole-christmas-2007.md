@@ -933,9 +933,6 @@ people:
       name: "Maximum Entertainment"
       person_id: "ibdbp-maximumentertainment"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Bernard Telsey"
       person_id: "9697"
@@ -1266,6 +1263,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1529,7 +1533,6 @@ No guest appearances recorded.
 | moving light programmer | David Arch |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | "Red" Seymour Press |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Daniel S Rosokoff |
 | synthesizer programmer | Bruce Samuels |
 | technical supervisor | Don S Gilmore |
@@ -1566,7 +1569,6 @@ No guest appearances recorded.
 | Music | Mel Marvin |
 | Music Copying | Emily Grishman Music Preparation |
 | Puppet Design | Michael Curry |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

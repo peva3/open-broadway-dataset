@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom Cameron"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jane Decker"
       performer: "Jane Seymour"
       person_id: "pbp-janeseymour"
@@ -187,13 +180,6 @@ people:
     - character: "Sheriff Bagley"
       performer: "Thomas Hoier"
       person_id: "104534"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Morgan Decker"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
       billing: null
       start: null
       end: null
@@ -367,6 +353,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Survivors
@@ -405,14 +397,12 @@ No pre-Broadway engagement recorded.
 | Marcus Hedge | Edwin Bruce |
 | Marcus Hedge | Edwin M Bruce |
 | Morgan Decker | Kevin McCarthy |
-| Morgan Decker | Kevin Mccarthy |
 | Reverend Hoyt | Guy Arbury |
 | Roy Clemens | Russell Collins |
 | Rutson Hedge | Marc Lawrence |
 | Sheriff Bagley | Thomas Hoier |
 | Sheriff Bagley | Tom Hoier |
 | Steve Decker | Richard Basehart |
-| Tom Cameron | Anthony Ross |
 | Tom Cameron | Anthony Ross |
 | Townsperson | Edgar Small |
 | Townsperson | Edith Rand |

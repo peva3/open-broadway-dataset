@@ -262,6 +262,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # An Evening with Harry Connick, Jr.
@@ -377,7 +380,6 @@ No guest appearances recorded.
 | --- | --- |
 | Conducted | Marc Shaiman |
 | Tour Manager | Jack Hylen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

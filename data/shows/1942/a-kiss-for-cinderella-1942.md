@@ -289,13 +289,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Courtier"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Censor"
       performer: "Glenn Langan"
       person_id: "ibdbp-glennlangan"
@@ -441,6 +434,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Kiss for Cinderella
@@ -487,7 +483,6 @@ No pre-Broadway engagement recorded.
 | Courtier | Jean Reeves |
 | Courtier | John Taras |
 | Courtier | Lukas Hovinga |
-| Courtier | Robert Wilson |
 | Courtier | Robert Wilson |
 | Danny | Glen Langan |
 | Delphine | Elizabeth Leland |

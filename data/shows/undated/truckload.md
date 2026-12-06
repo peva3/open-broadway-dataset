@@ -168,9 +168,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Emanuel Azenberg"
       person_id: "30525"
@@ -350,7 +347,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Emanuel Azenberg |
 | general press representative | Maurice Turet |
 | production stage manager | T Schuyler Smith |

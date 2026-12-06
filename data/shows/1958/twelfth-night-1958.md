@@ -386,6 +386,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Twelfth Night
@@ -519,7 +526,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Music Arranged by | Gordon Jacob |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

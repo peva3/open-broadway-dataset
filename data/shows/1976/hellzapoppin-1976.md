@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bob Harvey"
       person_id: "12021"
       billing: null
@@ -505,7 +498,6 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Melanie Winter |
 | Performer | Mercedes Ellington |
 | Performer | Michael Mann |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | PJ Mann |
 | Performer | Peter Heuchling |
 | Performer | Rick Pessagno |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Briggs"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "General Tufto"
       performer: "A G Andrews"
       person_id: "190"
@@ -529,6 +522,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Becky Sharp
@@ -565,7 +564,6 @@ No pre-Broadway engagement recorded.
 | Amelia Sedley | Patricia Collinge |
 | Becky Sharp | Mary Ellis |
 | Bowles | Doan Borup |
-| Briggs | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Briggs | Mrs. Thomas A. Wise |
 | Capt. McGregor | William Sams |
 | Duchess of Buccleugh | Ida Mulle |

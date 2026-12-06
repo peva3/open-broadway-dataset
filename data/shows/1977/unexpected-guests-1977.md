@@ -200,9 +200,6 @@ people:
       name: "Charles Grodin"
       person_id: "16375"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "house manager"
       name: "Ashton Springer"
       person_id: "7500"
@@ -304,6 +301,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Unexpected Guests
@@ -406,7 +409,6 @@ No music credits recorded.
 | Production Stage Manager | John Brigleb |
 | Production Supervisor | Richard Scanga |
 | Stage Manager | Ellsworth Wright |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | John Corkill |
 | general press representative | Marilynn LeVine |
 | house manager | Ashton Springer |

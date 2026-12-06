@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Muskie Pike"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Abbe Marshall"
       person_id: "517"
@@ -166,13 +159,6 @@ people:
     - character: "Singer"
       performer: "Ellen Martin"
       person_id: "29969"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
-      performer: "Ellen Martin"
-      person_id: "29970"
       billing: null
       start: null
       end: null
@@ -471,13 +457,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roger Hailfellow"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -727,7 +706,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Barefoot Boy With Cheek
@@ -785,14 +767,12 @@ No pre-Broadway engagement recorded.
 | First Band Member; Singer | Harris Gondell |
 | Freshman | Patrick Kingdon |
 | Kermit McDermott | Jerry Austen |
-| Muskie Pike | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Muskie Pike | Cpl. Tommy  Farrell |
 | Noblesse Oblige | Billie Lou Watt |
 | Peggy Hepp | Shirley Van |
 | Playwright | Marten Sameth |
 | Playwright; Singer | Marten Sameth |
 | Professor Schultz | Philip Coolidge |
-| Roger Hailfellow | Jack Williams |
 | Roger Hailfellow | Jack Williams |
 | Second Band Member; Singer | Nathaniel Frey |
 | Shyster Fiscal | Red Buttons |
@@ -803,7 +783,6 @@ No pre-Broadway engagement recorded.
 | Singer | Carol Coleman |
 | Singer | Carole Coleman |
 | Singer | Dean Campbell |
-| Singer | Ellen Martin |
 | Singer | Ellen Martin |
 | Singer | Alfred Porter |
 | Singer | Gay Laurence |
@@ -919,7 +898,6 @@ No orchestra credits recorded.
 | Music | Sidney Lippman |
 | Musical Contractor | Philip Palmer |
 | orchestra manager | Philip Palmer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -293,9 +293,6 @@ people:
       name: "Todd Potter"
       person_id: "105247"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Clear Channel Entertainment"
       person_id: "18943"
@@ -529,7 +526,6 @@ No guest appearances recorded.
 | --- | --- |
 | executive producer | Dodger Management Group |
 | producer (in association with) | Clear Channel Entertainment |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

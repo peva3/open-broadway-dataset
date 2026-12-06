@@ -814,13 +814,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Modern Dancer"
-      performer: "William Elliott"
-      person_id: "110566"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; Principal"
       performer: "Genora English"
       person_id: "38162"
@@ -957,9 +950,6 @@ people:
       name: "Feder"
       person_id: "pbp-feder"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
@@ -1025,6 +1015,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sing for Your Supper
@@ -1098,7 +1094,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Principal | Louise Kelly |
 | Modern Dancer | Sidney Stark |
 | Modern Dancer | Virginia Mansfield |
-| Modern Dancer | William Elliott |
 | Modern Dancer | William Elliott |
 | Modern Dancer | "ii" William Garrett |
 | Modern Dancer | Eve Lord |
@@ -1224,7 +1219,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

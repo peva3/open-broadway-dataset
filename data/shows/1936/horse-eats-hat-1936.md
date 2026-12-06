@@ -656,9 +656,6 @@ people:
       name: "Feder"
       person_id: "pbp-feder"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Classic Theatre Branch of the Federal Theatre Project of the WPA"
       person_id: "pbp-classictheatrebranchofthefederaltheatreprojectofthewpa"
@@ -735,6 +732,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Horse Eats Hat
@@ -892,7 +895,6 @@ No design credits recorded.
 | --- | --- |
 | Managing Producer | John Houseman |
 | Producer | Classic Theatre Branch of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -220,12 +220,6 @@ people:
       name: "Steve Harris"
       person_id: "101525"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Artie Gaffin"
       person_id: "7419"
@@ -377,6 +371,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -495,10 +495,8 @@ No guest appearances recorded.
 | Production Stage Manager | Joe Cappelli, Joseph Cappelli |
 | Stage Manager | Arthur Gaffin, Artie Gaffin |
 | Technical Supervisor | Harris Production Services, Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Gooch |
 | company manager | Brig Berney |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production manager | Roy Sears Jr. |
 | production stage manager | Joe Cappelli |
@@ -516,7 +514,6 @@ No orchestra credits recorded.
 | Based on the original direction by | Kenneth Frankel |
 | Fight Direction | David S Leong |
 | Produced in Association with | Normand Kurtz |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -283,9 +283,6 @@ people:
       name: "Stanley Simmons"
       person_id: "100957"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Clinton Wilder"
       person_id: "19179"
@@ -350,7 +347,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1956-director-play-or-musical-03"
+  - id: "tony-1956-director-play-or-musical-03-bway-322163"
     award: "tony"
     year: 1956
     category: "Director [Play or Musical]"
@@ -397,6 +394,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -505,7 +508,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Clinton Wilder |
 
 ## Stage Crew

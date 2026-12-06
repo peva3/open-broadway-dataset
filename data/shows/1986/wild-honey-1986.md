@@ -277,9 +277,6 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Duncan C Weldon"
       person_id: "25925"
@@ -311,15 +308,6 @@ people:
       name: "Jujamcyn Theaters (under the direction of Richard G. Wolff, President)"
       person_id: "ibdbp-jujamcyntheatersunderthedirectionofrichardgwolffpresident"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -546,13 +534,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -669,7 +660,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Albert Waxman, Anita Waxman, Douglas Urbanski, Duncan C Weldon, Jerome Minskoff, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), Karl Allison, Robert Fryer |
 | producer | Duncan C Weldon |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -686,12 +676,9 @@ No guest appearances recorded.
 | Sound Consultant | Tom Angelotti |
 | Stage Manager | Joseph Cappelli |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Arthur Gaffin |
 | casting | Howard Feuer |
 | company manager | Thomas P Santopietro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Frederic Ohringer |
 | production stage manager | Bob Borod |
 | sound consultant | Tom Angelotti |

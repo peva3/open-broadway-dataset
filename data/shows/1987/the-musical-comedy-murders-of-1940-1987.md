@@ -273,9 +273,6 @@ people:
       name: "James Sarzoti"
       person_id: "52130"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Bill Wildin"
       person_id: "11322"
@@ -286,12 +283,6 @@ people:
       name: "The Circle Repertory Company"
       person_id: "pbp-thecirclerepertorycompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dialect coach"
       name: "Curt Vogelsang"
       person_id: "20121"
@@ -472,6 +463,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -585,7 +582,6 @@ No guest appearances recorded.
 | Original Producer | The Circle Repertory Company |
 | Producer | Bill Wildin |
 | producer | Bill Wildin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -598,12 +594,10 @@ No guest appearances recorded.
 | Stage Manager | Leslie Loeb |
 | Technical Supervisor | Technical Theater Services, Ltd. |
 | dialect coach | Curt Vogelsang |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production photographer | Martha Swope |
 | production stage manager | Fred Reinglas |
 | stage manager | Leslie Loeb |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -624,7 +618,6 @@ No orchestra credits recorded.
 | Patrick O'Reilly | Nick Wyman |
 | Photographer | Carol Rosegg, Martha Swope |
 | Roger Hopewell | Richard Seff+ |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

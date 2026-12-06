@@ -260,10 +260,6 @@ people:
       name: "Daisy Walker"
       person_id: "20497"
     - department: "design"
-      role: "puppet designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "assistant scenic designer"
       name: "Dan Kuchar"
       person_id: "20678"
@@ -421,9 +417,6 @@ people:
       name: "The Cambridge Theatre Company, Ltd."
       person_id: "pbp-thecambridgetheatrecompanyltd"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -693,12 +686,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Jackie
@@ -820,7 +817,6 @@ No music credits recorded.
 | costume designer | Susan Santoian |
 | hair designer | Don Swanson |
 | lighting designer | Peter Kaczorowski |
-| puppet designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | David Gallo |
 | sound designer | J Hagenbuckle |
 
@@ -857,7 +853,6 @@ No music credits recorded.
 | company manager | Bob Reilly |
 | general manager | Brent Peek |
 | marketing | Nancy Richards |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | James Harker |
 | production supervisor | Gene O'Donovan |
 | stage manager | Lindsey Ferguson |
@@ -876,7 +871,6 @@ No orchestra credits recorded.
 | Puppet Design | The Big Nazo Studio |
 | Set Design | David Gallo |
 | production consultant | Christopher Ashley |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

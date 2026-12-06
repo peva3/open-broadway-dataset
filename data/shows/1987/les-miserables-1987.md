@@ -2911,9 +2911,6 @@ people:
       name: "Keith Gonzales"
       person_id: "62978"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
@@ -2933,12 +2930,6 @@ people:
       name: "Martin McCallum"
       person_id: "75315"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser"
       person_id: "1953"
@@ -9301,13 +9292,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -10121,7 +10116,6 @@ No guest appearances recorded.
 | Producer | Cameron Mackintosh |
 | executive producer | Martin McCallum |
 | producer | Cameron Mackintosh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -10153,7 +10147,6 @@ No guest appearances recorded.
 | Promotions | HHC Marketing, The Walton Group |
 | Stage Manager | Brent Peterson, Fred Hanson, Fredric Hanson, Jim Athens, Mitchell Lemsky |
 | Technical Production Manager | John H. Paull, III |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Beth Riedmann |
 | associate general manager | Allan Williams |
 | casting | Johnson Liff Associates |
@@ -10165,7 +10158,6 @@ No guest appearances recorded.
 | music preparation | Mathilde Pincus |
 | press associate | Marc Thibodeau |
 | press representative | Michael S Borowski |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Sam Stickler |
 | promotions | The Walton Group |
 | stage manager | Brent Peterson |
@@ -10233,7 +10225,6 @@ No guest appearances recorded.
 | U.S. Lighting Coordinator | Betsy Pool |
 | concertmistress | Marilyn Reynolds |
 | production technical manager | Jake Bell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

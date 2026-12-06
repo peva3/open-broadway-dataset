@@ -657,12 +657,6 @@ people:
       name: "Alecia Parker"
       person_id: "2406"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Bonnie Walker"
       person_id: "12453"
@@ -1271,13 +1265,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1482,13 +1480,11 @@ No guest appearances recorded.
 | Production Stage Manager | Beverley Randolph, Scott Faris |
 | Stage Manager | Robert Kellogg |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bonnie Walker |
 | assistant to the general manager | Wendy Orshan |
 | associate company manager | Robert Nolan |
 | company manager | Robert H Wallner |
 | general manager | Inc. Kevmar Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
 | production stage manager | Scott Farris |
 | stage manager | Robert Kellogg |
@@ -1539,7 +1535,6 @@ No guest appearances recorded.
 | Original Dance Arrangements | David Baker |
 | Produced in Association with | Phil Witt |
 | book revisions | Joe Masteroff |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

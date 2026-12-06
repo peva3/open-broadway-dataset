@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Herself"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Doctor/Drums"
       performer: "Bobby Thomas"
       person_id: "12344"
@@ -226,9 +219,6 @@ people:
       name: "David Black"
       person_id: "21551"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alvarez Kelly"
       person_id: "4077"
@@ -351,6 +341,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Earl of Ruston
@@ -383,7 +379,6 @@ No pre-Broadway engagement recorded.
 | Earl | CC Courtney |
 | Earl | Ragan Courtney |
 | Ernestine | Lynda Lawley |
-| Herself | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Herself | Leecy R. Woods Moore |
 | Leda Pear Crump | Jean Waldo Beck |
 | Leda Pearl Crump | Jean Waldo Beck |
@@ -461,7 +456,6 @@ No guest appearances recorded.
 | Production Assistant | Lilli Afan |
 | Production Manager | Martin Herzer |
 | Production Stage Manager | Alvarez Kelly |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jose Véga |
 | press representative | Harriett Trachtenberg |
 | production assistant | Lilli Afan |

@@ -378,10 +378,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -518,7 +521,6 @@ No orchestra credits recorded.
 | Based on "The Turn of the Screw" | Henry James |
 | Photographer | Sy Friedman |
 | Production Soundman | Jack Mann |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

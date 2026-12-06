@@ -487,10 +487,6 @@ people:
       name: "Jonathan Tunick"
       person_id: "59210"
     - department: "writing"
-      role: "source material (based on play)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "bookwriter"
       name: "Burt Shevelove"
       person_id: "13562"
@@ -683,9 +679,6 @@ people:
       name: "Anthony Smolenski"
       person_id: "6266"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Bob Boyett"
       person_id: "11941"
@@ -1102,6 +1095,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1296,7 +1296,6 @@ No guest appearances recorded.
 | LCT Musical Theater Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Bob Boyett |
 
 ## Stage Crew

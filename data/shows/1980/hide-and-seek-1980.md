@@ -271,12 +271,6 @@ people:
       name: "Bill McCutchen"
       person_id: "11203"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -391,7 +385,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hide and Seek
@@ -508,12 +505,10 @@ No music credits recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Press Representative | Robert Larkin, Robert W Larkin |
 | Production Stage Manager | Frank Hartenstein |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robert Townsend |
 | casting | Shirley Rich |
 | company manager | Peter H Russell |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Theo Westenberger |
 | production stage manager | Frank Hartenstein |
 
@@ -527,7 +522,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Theo Westenberger |
 | Produced in Association With | Susan Madden Samson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

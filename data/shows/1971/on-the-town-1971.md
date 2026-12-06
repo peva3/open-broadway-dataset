@@ -649,12 +649,6 @@ people:
       name: "Allen Litke"
       person_id: "3788"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "musical coordinator"
       name: "Dorothea Freitag"
       person_id: "24805"
@@ -856,10 +850,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1051,7 +1049,6 @@ No guest appearances recorded.
 | Production Associate | Henry Honeckman |
 | Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Lee Murray, Robert Corpora |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Nancy Van+Rijn |
 | assistant stage manager | Martin Di Martino |
 | assistant to miss musser | Spencer Mosse |
@@ -1061,7 +1058,6 @@ No guest appearances recorded.
 | assistant to mr. trittipo | John Braden |
 | associate press representative | Henry Luhrman |
 | general manager | George Thorn |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Dorothea Freitag |
 | press assistant | Harriett Trachtenberg |
 | production associate | Henry Honeckman |

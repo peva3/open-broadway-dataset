@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Creon"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Eveline Vaughan"
       person_id: "32795"
@@ -155,10 +148,6 @@ people:
       name: "Alexander Haas"
       person_id: "2634"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Adaptation"
       name: "Lewis Galantiere"
       person_id: "pbp-lewisgalantiere"
@@ -178,10 +167,6 @@ people:
       role: "Director"
       name: "Guthrie McClintic"
       person_id: "42299"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
@@ -295,6 +280,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Antigone
@@ -325,7 +317,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antigone | Katharine Cornell |
 | Chorus | Horace Braham |
-| Creon | Cedric Hardwicke |
 | Creon | Cedric Hardwicke |
 | Eurydice | Eveline Vaughan |
 | Eurydice | Merle Maddern |
@@ -377,7 +368,6 @@ No guest appearances recorded.
 | Costume Designer | Valentina |
 | Scenic Design | Raymond Sovey |
 | Scenic Designer | Raymond Sovey |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -412,7 +402,6 @@ No orchestra credits recorded.
 | From the play by | Jean Anouilh |
 | Inspired by the play by | Sophocles |
 | Produced in Association with | Gilbert Miller |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

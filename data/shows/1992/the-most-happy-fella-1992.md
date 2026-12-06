@@ -565,9 +565,6 @@ people:
       name: "Craig Miller"
       person_id: "19981"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Shubert Organization"
       person_id: "103908"
@@ -1135,13 +1132,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1305,7 +1305,6 @@ No guest appearances recorded.
 | Original Producer | The Goodspeed Opera House |
 | Producer | Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Japan Satellite Broadcasting, Inc., Lincoln Center Theater, Stagevision, The Goodspeed Opera House, The Goodspeed Opera House (Michael P. Price, Executive Producer), The Shubert Organization |
 | producer | The Shubert Organization |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1349,7 +1348,6 @@ No guest appearances recorded.
 | Lyrics | Frank Loesser |
 | Music | Frank Loesser |
 | Pianist | Michael Rafter |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

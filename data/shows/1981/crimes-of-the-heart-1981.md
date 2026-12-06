@@ -263,15 +263,6 @@ people:
       name: "Warner Theatre Productions, Inc. / Claire Nichtern"
       person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production coordinator"
       name: "Brent Peek"
       person_id: "12761"
@@ -806,7 +797,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "75596"
+    person_id: "76384"
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -912,13 +903,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1045,13 +1039,10 @@ No music credits recorded.
 | MTC Casting | Deborah Brown |
 | Production Coordinator | Brent Peek |
 | Production Stage Manager | James Pentecost |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Mary Kelley |
 | assistant stage manager | David Caine |
 | casting | Shirley Rich |
 | company manager | Sam Pagliaro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | mtc casting | Deborah Brown |
 | production coordinator | Brent Peek |
 | production photographer | Martha Swope |
@@ -1069,7 +1060,6 @@ No orchestra credits recorded.
 | Originally Produced in 1979 | Actors Theatre of Louisville |
 | Photographer | Gerry Goodstein, Martha Swope |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

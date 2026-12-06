@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "High Priest"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Quyen"
       performer: "Alan Campbell"
       person_id: "1779"
@@ -351,6 +344,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Congai
@@ -387,7 +386,6 @@ No pre-Broadway engagement recorded.
 | Col. Urban Chauvet | Felix Krembs |
 | Father Mehry | John T Dwyer |
 | First Street Woman | Blanche Collins |
-| High Priest | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | High Priest | J. Marshall De Silva |
 | House Boy | Frank De Silva |
 | Justin Batteur | Charles Trowbridge |

@@ -266,9 +266,6 @@ people:
       name: "Leslie Butler"
       person_id: "66662"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -509,10 +506,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -643,7 +643,6 @@ No music credits recorded.
 | Production Stage Manager | Charles Blackwell, David Taylor |
 | Production Supervisor | Martin Herzer |
 | Stage Manager | Beverley Randolph, Lani Sundsten |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. ritman | Carole Lee Carroll |
 | assistant to mr. ross | Tony Elmaleh |
 | assistant to mr. taylor | Lawrence Friedman |
@@ -668,7 +667,6 @@ No orchestra credits recorded.
 | Master Propertyman | Laura Koch |
 | Photographer | Martha Swope |
 | World Premiere | Center Theatre Group |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

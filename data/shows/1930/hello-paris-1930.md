@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Agatha Hoff"
       person_id: "1265"
       billing: null
@@ -726,9 +719,6 @@ people:
       name: "Watson Barratt"
       person_id: "109569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -796,6 +786,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hello, Paris
@@ -874,7 +870,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lucille LaMar |
 | Ensemble | Mary Caralon |
 | Ensemble | Mildred Hosee |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Norine Bogen |
 | Ensemble | Onyte Burke |
 | Ensemble | Ralph Northern |
@@ -961,7 +956,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

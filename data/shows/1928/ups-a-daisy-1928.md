@@ -625,10 +625,6 @@ people:
       name: "Earl Lindsay"
       person_id: "26405"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "John Wenger"
       person_id: "58811"
@@ -728,6 +724,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ups-a Daisy
@@ -877,7 +879,6 @@ No guest appearances recorded.
 | Costume Designer | Kiviette |
 | Scenic Design | John Wenger |
 | Scenic Designer | John Wenger |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Wenger |
 
 ## Producing and Management

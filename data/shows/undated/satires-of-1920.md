@@ -29,10 +29,6 @@ people:
   swings: []
   standbys: []
   creative:
-    - department: "music"
-      role: "composer/lyricist"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "writing"
       role: "bookwriter"
       name: "Jean C Havez"
@@ -146,9 +142,7 @@ No guest appearances recorded.
 
 ## Music
 
-| Role | Person |
-| --- | --- |
-| composer/lyricist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No music credits recorded.
 
 ## Direction and Choreography
 

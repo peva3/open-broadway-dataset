@@ -290,12 +290,6 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -441,6 +435,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -579,8 +579,6 @@ No guest appearances recorded.
 | Stage Manager | Ruth E Rinklin |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Kim Sellon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | David Rothenberg Associates |
 | production associate | Jennifer Wollerman |
 | production stage manager | Alan Hall |
@@ -598,7 +596,6 @@ No orchestra credits recorded.
 | Fight Consultant | Monica Russell |
 | Photographer | Henry Grossman |
 | Set Design | David Jenkins |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

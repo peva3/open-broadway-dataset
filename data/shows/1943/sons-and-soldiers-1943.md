@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Matthew Graves"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Salesman"
       performer: "Jesse White"
       person_id: "55135"
@@ -322,6 +315,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sons and Soldiers
@@ -366,7 +362,6 @@ No pre-Broadway engagement recorded.
 | Lincoln Graves as a Child | Bobbie Schenck |
 | Marie | Sara Lee Harris |
 | Mark Lowry | Edward Forbes |
-| Matthew Graves | Karl Malden |
 | Matthew Graves | Karl Malden |
 | Minister | Roy Dana Tracy |
 | Minister | Royal Dana Tracy |

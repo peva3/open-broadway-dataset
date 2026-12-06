@@ -365,10 +365,6 @@ people:
       name: "Charles Atkin"
       person_id: "99413"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -389,9 +385,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Center Light Opera Company"
       person_id: "pbp-newyorkcitycenterlightoperacompany"
@@ -473,6 +466,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # South Pacific
@@ -589,7 +589,6 @@ No guest appearances recorded.
 | Costume Designer | Motley |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -597,7 +596,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Center Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

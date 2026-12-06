@@ -563,9 +563,6 @@ people:
       name: "Robert Bosworth"
       person_id: "93789"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Mirvish"
       person_id: "22070"
@@ -585,9 +582,6 @@ people:
       name: "The Stratford Festival of Canada"
       person_id: "pbp-thestratfordfestivalofcanada"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Lynn McKay"
       person_id: "70456"
@@ -723,6 +717,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -892,7 +893,6 @@ No guest appearances recorded.
 | Original Producer | The Stratford Festival of Canada |
 | Producer | Brian Macdonald Productions, David Mirvish, Ed Mirvish |
 | producer | David Mirvish |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -905,7 +905,6 @@ No guest appearances recorded.
 | Stage Manager | Pat Thomas |
 | assistant stage manager | Shirley Third |
 | company manager | Lynn McKay |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
 | stage manager | Pat Thomas |
 
@@ -920,7 +919,6 @@ No orchestra credits recorded.
 | Additional Lyrics | John Banks |
 | Additional musical arrangements | Berthold Carrière |
 | Music | Sir Arthur Sullivan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

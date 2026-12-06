@@ -233,9 +233,6 @@ people:
       name: "Rommy Sandhu"
       person_id: "95588"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "coordinating producer"
       name: "Lauren Class Schneider"
       person_id: "65063"
@@ -351,6 +348,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Something Good
@@ -462,7 +465,6 @@ No design credits recorded.
 | Producer | American Society of Composers, Authors and Publishers, American Society of Composers, Authors and Publishers (Marilyn Bergman, President and Chairman of the Board), The Rodgers &amp; Hammerstein Organization, The Rodgers and Hammerstein Organization |
 | coordinating producer | Lauren Class Schneider |
 | executive producer | Michael A Kerker |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -490,7 +492,6 @@ No orchestra credits recorded.
 | Featured Songs with Lyrics | Lorenz Hart, Oscar Hammerstein II, Richard Rodgers |
 | Music | Richard Rodgers |
 | Program Cover Portrait of Richard Rodgers | Kim Beaty |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -264,9 +264,6 @@ people:
       name: "Charles Isenberg"
       person_id: "16506"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Alan Eichler"
       person_id: "1808"
@@ -363,6 +360,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Zelda
@@ -476,7 +479,6 @@ No music credits recorded.
 | Press Representative | Alan Eichler |
 | Production Supervisor | Howard Whitfield |
 | Stage Manager | Stanley Greene |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
 | general press representative | Frank Goodman |

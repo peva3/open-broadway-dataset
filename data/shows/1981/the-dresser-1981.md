@@ -282,12 +282,6 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Arlene Grayson"
       person_id: "6573"
@@ -616,13 +610,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -748,10 +745,8 @@ No music credits recorded.
 | Production Coordinator | Brent Peek |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Arlene Grayson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Carolyne A Jones |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Becky Flora |
 | production coordinator | Brent Peek |
 | production stage manager | Steve Beckler |

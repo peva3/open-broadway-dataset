@@ -406,12 +406,6 @@ people:
       name: "Alan Boyle"
       person_id: "ibdbp-alanboyle"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "David Merrick Arts Foundation"
       person_id: "pbp-davidmerrickartsfoundation"
@@ -562,6 +556,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Persecution and Assassination of Marat as Performed by the Inmates of the Asylum of Charenton Under the Direction of the Marquis de Sade
@@ -687,8 +687,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | David Merrick Arts Foundation |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -728,9 +726,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

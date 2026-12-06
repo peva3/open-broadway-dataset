@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Anne Frank"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mr. Dussel"
       performer: "Austin Pendleton"
       person_id: "7797"
@@ -857,13 +850,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -898,7 +895,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Anne Frank | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Anne Frank | Natalie Portman |
 | Edith Frank | Sophie Hayden |
 | Edith Frank | Lori Wilner |

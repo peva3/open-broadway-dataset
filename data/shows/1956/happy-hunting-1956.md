@@ -261,13 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Jim Moore"
-      person_id: "55521"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "John Craig"
       person_id: "57179"
@@ -1181,7 +1174,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-costume-designer-04"
+  - id: "tony-1957-costume-designer-04-bway-5010"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -1228,6 +1221,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1283,7 +1282,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Fleur Raup |
 | Dancer | George Martin |
 | Dancer | Jane Fischer |
-| Dancer | Jim Moore |
 | Dancer | Jim Moore |
 | Dancer | John Harmon |
 | Dancer | Lowell Purvis |

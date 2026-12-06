@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tartuffe"
-      performer: "John Wood"
-      person_id: "82765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cléante"
       performer: "Peter Coffield"
       person_id: "89071"
@@ -293,9 +286,6 @@ people:
       name: "Kristina Watson"
       person_id: "64178"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
@@ -484,10 +474,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -536,7 +530,6 @@ No pre-Broadway engagement recorded.
 | Mme. Pernelle | Mildred Dunnock |
 | Orgon | Stefan Gierasch |
 | Police Officer | Jim Broaddus |
-| Tartuffe | John Wood |
 | Tartuffe | John Wood |
 | Unnamed role | Victor Garber |
 | Unnamed role | Peter Coffield |
@@ -604,7 +597,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -636,7 +628,6 @@ No orchestra credits recorded.
 | --- | --- |
 | English verse translation | Richard Wilbur |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

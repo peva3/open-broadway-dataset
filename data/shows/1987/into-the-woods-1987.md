@@ -690,9 +690,6 @@ people:
       name: "Richard Jaris"
       person_id: "92854"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Fifth Avenue Productions"
       person_id: "33756"
@@ -745,12 +742,6 @@ people:
       name: "Heidi Landesman"
       person_id: "44929"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
@@ -2031,13 +2022,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2236,7 +2231,6 @@ No guest appearances recorded.
 | associate producer | Fifth Avenue Productions |
 | executive producer | Michael David |
 | producer | Rick Steiner |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2267,8 +2261,6 @@ No guest appearances recorded.
 | casting | Joanna Merlin |
 | casting consultant | Ira Weitzman |
 | company manager | Sandra Carlson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation supervisor | Mathilde Pincus |
 | production photographer | Martha Swope |
 | production stage manager | Frank Hartenstein |
@@ -2321,7 +2313,6 @@ No guest appearances recorded.
 | Music | Stephen Sondheim |
 | Photographer | Martha Swope |
 | Synthesizers | Jeffrey Saver |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

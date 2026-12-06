@@ -296,20 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singing Attendant"
-      performer: "Eugene Martin"
-      person_id: "80682"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Broderick"
-      performer: "Jack Williams"
-      person_id: "90513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -463,6 +449,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # If the Shoe Fits
@@ -494,7 +486,6 @@ No pre-Broadway engagement recorded.
 | Acrobatic Attendant | Jane Vinson |
 | Acrobatic Attendant | Paula Dee |
 | Broderick | Jack Williams |
-| Broderick | Jack Williams |
 | Cinderella | Leila Ernst |
 | Court Dancer; Four Sprites | Vincent Carbone |
 | Dame Crackle | Chloe Owen |
@@ -524,7 +515,6 @@ No pre-Broadway engagement recorded.
 | Sailor | Richard D'Arcy |
 | Second Lawyer | Stanley Simmonds |
 | Second Undertaker | Walter Kattwinkel |
-| Singing Attendant | Eugene Martin |
 | Singing Attendant | Eugene Martin |
 | Thais | Sherle North |
 | The Baker | Ray Cook |

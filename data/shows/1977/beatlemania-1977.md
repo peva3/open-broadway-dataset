@@ -236,9 +236,6 @@ people:
       name: "Steven Leber"
       person_id: "101674"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "David Wyler"
       person_id: "22438"
@@ -291,10 +288,6 @@ people:
       name: "William Hofstetter, Inc."
       person_id: "ibdbp-williamhofstetterinc"
   orchestra:
-    - instrument: "guitars by"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "keyboards"
       performer: "Andrew Dorfman"
       person_id: "4689"
@@ -407,6 +400,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -530,7 +529,6 @@ No direction and choreography credits recorded.
 | assistant stage manager | Gary Schnell |
 | company manager | David Wyler |
 | general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Elizabeth Rodman |
 | production stage manager | Robert V Straus |
 | stage manager | John Actman |
@@ -546,7 +544,6 @@ No direction and choreography credits recorded.
 | Violin | Peter Van Dewater |
 | Woodwinds | Mort Silver |
 | cello | Sally Rosoff |
-| guitars by | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | keyboards | Andrew Dorfman |
 | trumpet | Larry Davidson |
 | violin | Peter Van Dewater |
@@ -567,7 +564,6 @@ No direction and choreography credits recorded.
 | Visuals Directed | Charles E Hoefler |
 | content | Robert Rabinowitz |
 | speech consultant | Carla Meyer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -223,9 +223,6 @@ people:
       name: "Knowles Entrikin"
       person_id: "64079"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York Repertory Company"
       person_id: "pbp-newyorkrepertorycompany"
@@ -287,6 +284,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Streets of New York, or Poverty is No Crime
@@ -375,7 +378,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York Repertory Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

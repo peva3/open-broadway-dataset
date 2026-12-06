@@ -231,9 +231,6 @@ people:
       name: "Maggie Lee Burdorff"
       person_id: "71637"
   producers:
-    - role: "producer (world premiere)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
@@ -610,13 +607,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -722,7 +722,6 @@ No music credits recorded.
 | Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen Seidel, Kelpie Arts, Kit Seidel, Rachel Helson, Rachel Helson / Heather Provost, Ronald Frankel, Ronald Frankel / Bat-Barry Productions, Ted Snowdon |
 | World Premiere Producer | MCC Theater |
 | producer | JAM Theatricals |
-| producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -761,7 +760,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Associate to Jeffrey Richards | Jeremy Scott Blaustein |
 | Sound and Music Design | Michael Bodeen, Rob Milburn |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

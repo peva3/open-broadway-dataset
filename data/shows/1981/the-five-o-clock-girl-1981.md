@@ -387,12 +387,6 @@ people:
       name: "Richard Fitzgerald"
       person_id: "92720"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roger H Hess"
       person_id: "95391"
@@ -409,9 +403,6 @@ people:
       name: "Roger H Hess"
       person_id: "95391"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production assistant"
       name: "Allen Haines"
       person_id: "3771"
@@ -548,6 +539,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -687,8 +684,6 @@ No guest appearances recorded.
 | Original Producer | The Goodspeed Opera House |
 | Producer | Rodger Hess, Roger H Hess |
 | producer | Roger H Hess |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -706,7 +701,6 @@ No guest appearances recorded.
 | Production Associate | Sheila Tronn Cooper |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | Peter Weicker |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Danute Debney |
 | dance captain | Teri Corcoran |
 | general manager | Inc. Theatre Now |

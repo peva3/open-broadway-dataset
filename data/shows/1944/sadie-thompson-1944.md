@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Featured Female Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Adolph Anderson"
       person_id: "1112"
@@ -550,10 +543,6 @@ people:
       name: "Edward Caton"
       person_id: "27755"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
@@ -697,6 +686,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sadie Thompson
@@ -759,7 +754,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Mischa Pompianov |
 | Dancer | Ruth Sobotka |
 | Dancer | Joan Dubois |
-| Featured Female Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Featured Female Dancer | Vannessi |
 | Featured Female Dancer | Vanessi |
 | Honeypie | Beatrice Kraft |
@@ -843,7 +837,6 @@ No guest appearances recorded.
 | Costume Designer | Motley |
 | Scenic Design | Boris Aronson |
 | Scenic Designer | Boris Aronson |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
@@ -882,7 +875,6 @@ No guest appearances recorded.
 | Lyrics | Howard Dietz |
 | Miss Havoc's costumes from the Painting of "Sadie Thompson" | Azadia Newman |
 | Music | Vernon Duke |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

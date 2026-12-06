@@ -457,16 +457,10 @@ people:
       name: "Drew Miller"
       person_id: "ibdbp-drewmiller"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "circle in the square press representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -919,13 +913,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1075,7 +1073,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1093,7 +1090,6 @@ No guest appearances recorded.
 | Stage Manager | Trey Hunt |
 | York Theatre Production Casting | Robert Strickstein |
 | advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | Susan Elrod |
@@ -1121,7 +1117,6 @@ No guest appearances recorded.
 | Originally Produced on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
 | Originally Produced on Broadway in Association with | Dean Manos, Judy Manos |
 | Produced Off-Off Broadway | The York Theatre Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

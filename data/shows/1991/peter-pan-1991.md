@@ -528,9 +528,6 @@ people:
       person_id: "93323"
   producers:
     - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
       name: "Jon B Platt"
       person_id: "59009"
     - role: "producer"
@@ -546,9 +543,6 @@ people:
       name: "Keith Stava"
       person_id: "63024"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Bill Bateman"
       person_id: "11036"
@@ -735,13 +729,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -902,7 +900,7 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Keith Stava, McCoy Rigby Entertainment, Thomas P. McCoy |
 | producer | Keith Stava |
-| producer (in association with) | Jon B Platt, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Jon B Platt |
 
 ## Stage Crew
 
@@ -918,7 +916,6 @@ No guest appearances recorded.
 | National Press Representative | Lonn Entertainment, Ltd. |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Eric Insko |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jim Dawson |
 | company manager | David Jannone |
 | dance captain | Bill Bateman |

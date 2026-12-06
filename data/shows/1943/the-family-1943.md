@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dog"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dima"
       performer: "Alec Englander"
       person_id: "2386"
@@ -349,6 +342,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Family
@@ -382,7 +381,6 @@ No pre-Broadway engagement recorded.
 | Chauffeur | Ronald Dexter |
 | Chinese Gentleman Next Door | Ping Yuen Zi |
 | Dima | Alec Englander |
-| Dog | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dog | Miranda |
 | Dr. Isaacs | Boris Tumarin |
 | Granny | Lucile Watson |

@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Porter"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -272,6 +265,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # De Luxe
@@ -314,7 +310,6 @@ No pre-Broadway engagement recorded.
 | Pat Dantry | Melvyn Douglas |
 | Princess D'Orobelli | Ivy Troutman |
 | Sabine Brandon | Violet Heming |
-| Second Porter | David Hughes |
 | Second Porter | David Hughes |
 | Sophie Bashly | Blanche Ring |
 | The Grand Duke Sacha | Pierre De Ramey |

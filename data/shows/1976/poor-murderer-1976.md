@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Actor"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Second Actor"
       performer: "James Carruthers"
@@ -461,6 +454,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Poor Murderer
@@ -500,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Attendant | Richard Vernon |
 | Attendant | Seán Griffin |
 | First Actor | Kevin McCarthy |
-| First Actor | Kevin Mccarthy |
 | First Actress | Maria Schell |
 | Fourth Actor | Peter Maloney |
 | Fourth Actress | Felicia Montealegre |
@@ -624,7 +622,6 @@ No guest appearances recorded.
 | Photographer | Frederic Ohringer |
 | Produced in Association with | Don Mark Enterprises |
 | Translated from Kohout's Czech play and the German version of G. and A. Baumrucker | Herbert Berghof, Laurence Luckinbill |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

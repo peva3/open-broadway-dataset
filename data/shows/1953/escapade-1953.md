@@ -145,10 +145,6 @@ people:
       name: "Roger MacDougall"
       person_id: "95418"
     - department: "direction"
-      role: "director (staging)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Staging"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -237,6 +233,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Escapade
@@ -309,7 +311,6 @@ No music credits recorded.
 | --- | --- |
 | Director | Alfred De Liagre, Jr. |
 | Staging | Alfred De Liagre, Jr. |
-| director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

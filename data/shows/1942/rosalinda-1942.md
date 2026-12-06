@@ -606,9 +606,6 @@ people:
       name: "Oliver Smith"
       person_id: "85993"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lodewick Vroom"
       person_id: "68275"
@@ -720,6 +717,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rosalinda
@@ -878,7 +881,6 @@ No guest appearances recorded.
 | Original Producer | The New Opera Company |
 | Producer | Lodewick Vroom |
 | producer | Lodewick Vroom |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

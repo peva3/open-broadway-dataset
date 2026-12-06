@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Grant"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Myers"
       performer: "Bob Lynn Jr."
       person_id: "12074"
@@ -303,13 +296,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "President Harmon Nagel"
-      performer: "Robert Wright"
-      person_id: "95018"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Harry Holcombe"
       person_id: "44053"
@@ -538,6 +524,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -585,7 +577,6 @@ No pre-Broadway engagement recorded.
 | Eddie | Kevin Carpenter |
 | Fred Jensen | Hazen Gifford |
 | Frieda Jensen | Patricia Finch |
-| Grant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Grant | Charles K. Robinson, Jr. |
 | Hazel | Janet Fox |
 | Herb; Wyman | Jeff Harris |
@@ -597,7 +588,6 @@ No pre-Broadway engagement recorded.
 | Myers | Bob Lynn Jr. |
 | Myra Solomon | Marian Winters |
 | Nancy | Joyce Bulifant |
-| President Harmon Nagel | Robert Wright |
 | President Harmon Nagel | Robert Wright |
 | Professor Charles Osman | Marc Connelly |
 | Professor Leon Solomon | Hans Conried |

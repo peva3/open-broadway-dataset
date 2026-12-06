@@ -319,12 +319,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jason Steven Cohen"
       person_id: "53192"
@@ -344,9 +338,6 @@ people:
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Bob MacDonald"
       person_id: "12076"
@@ -500,6 +491,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -626,8 +623,6 @@ No guest appearances recorded.
 | Producer | Joseph Papp |
 | associate producer | Jason Steven Cohen |
 | producer | Joseph Papp |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -642,7 +637,6 @@ No guest appearances recorded.
 | General Press Representative | Richard Kornberg |
 | Production Stage Manager | James Bernardi |
 | Stage Manager | Pat Sosnow |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Mary C Miller |
 | casting | Rosemarie Tichler |
 | company manager | Steven H David |
@@ -666,7 +660,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced in Association with | The Shubert Organization |
 | Scene from "The Volunteers or The Stock Jobbers" by | Thomas Shadwell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

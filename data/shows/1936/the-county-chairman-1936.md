@@ -212,13 +212,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Honorable Jim Hackler, County Chairman"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sassafras Livingstone"
       performer: "James Kirkwood"
       person_id: "51756"
@@ -331,6 +324,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The County Chairman
@@ -375,7 +371,6 @@ No pre-Broadway engagement recorded.
 | Elias Rigby | Forrest Orr |
 | Glabe Overton | Philip F Borughton |
 | Henry | James La Curto |
-| Honorable Jim Hackler, County Chairman | Charles Coburn |
 | Honorable Jim Hackler, County Chairman | Charles Coburn |
 | Jefferson Briscoe | Jay Fassett |
 | Joseph Whittker | Ben Smith |

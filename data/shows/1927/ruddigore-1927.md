@@ -402,13 +402,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ghost of Sir Roderic Murgatroyd"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ghost of Sir Rupert Murgatroyd; Chorus"
       performer: "Robert Willard"
       person_id: "95001"
@@ -564,6 +557,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ruddigore
@@ -637,7 +636,6 @@ No pre-Broadway engagement recorded.
 | Ghost of Sir Lionel Murgatroyd | Henry Riebeselle |
 | Ghost of Sir Lionel Murgatroyd; Chorus | Henry Riebeselle |
 | Ghost of Sir Mervyn Murgatroyd; Chorus | Paul Shorran |
-| Ghost of Sir Roderic Murgatroyd | Herbert Waterous |
 | Ghost of Sir Roderic Murgatroyd | Herbert Waterous |
 | Ghost of Sir Rupert Murgatroyd; Chorus | Robert Willard |
 | Mad Margaret | Sarah M Edwards |

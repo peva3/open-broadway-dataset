@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Musician at Apollo"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Musician at Apollo"
       performer: "Alvin Crawford"
       person_id: "4091"
       billing: null
@@ -945,13 +938,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1025,7 +1022,6 @@ No pre-Broadway engagement recorded.
 | Joe B. Mauldin | Bobby Prochaska |
 | Musician at Apollo | Demo Cates |
 | Musician at Apollo | Alvin Crawford |
-| Musician at Apollo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Musician at Apollo | James H. Wiggins, Jr. |
 | Musician at Apollo; Performer at Apollo | Jerome Smith Jr. |
 | Norman Petty | Kurt Ziskie |
@@ -1154,7 +1150,6 @@ No guest appearances recorded.
 | Lyrics | Buddy Holly |
 | Music | Buddy Holly |
 | Musical Consultant | Bruce Welch |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -430,9 +430,6 @@ people:
       name: "Frederick Brisson"
       person_id: "36879"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bryan Young"
       person_id: "13320"
@@ -511,6 +508,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # So Long, 174th Street
@@ -652,7 +655,6 @@ No guest appearances recorded.
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Production Supervisor | Stone Widney |
 | Stage Manager | Bryan Young |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
 | production supervisor | Stone Widney |
 | stage manager | Bryan Young |

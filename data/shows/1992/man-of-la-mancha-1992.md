@@ -321,10 +321,6 @@ people:
       name: "Joe Darion"
       person_id: "56286"
     - department: "writing"
-      role: "source material (suggested by life and works)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Dale Wasserman"
       person_id: "20547"
@@ -413,9 +409,6 @@ people:
       name: "David F Shapiro"
       person_id: "21719"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
@@ -426,12 +419,6 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Betsy Nicholson"
       person_id: "10400"
@@ -746,12 +733,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Man of La Mancha
@@ -889,7 +880,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | The Mitch Leigh Company |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -904,11 +894,9 @@ No guest appearances recorded.
 | Musical Coordinator | Bill Meade |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Betsy Nicholson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Larry Bussard |
 | casting | Richard Shulman |
 | company manager | Lynn Landis |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Dennis Crowley |
 | musical coordinator | Bill Meade |
 | production stage manager | Patrick Horrigan |
@@ -939,7 +927,6 @@ No guest appearances recorded.
 | Lyrics | Joe Darion |
 | Music | Mitch Leigh |
 | Suggested by the life and works of | Miguel de Cervantes |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

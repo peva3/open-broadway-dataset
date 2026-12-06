@@ -282,6 +282,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -412,7 +418,6 @@ No orchestra credits recorded.
 | Produced in Association with | South Street Theater |
 | Production Conception | Crossroads Theatre Company |
 | This production was further nourished at | Peterborough Players |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

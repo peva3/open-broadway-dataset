@@ -222,9 +222,6 @@ people:
       name: "Cookie Jordan"
       person_id: "19665"
   producers:
-    - role: "producer (world premiere)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "David Mirvish"
       person_id: "22070"
@@ -256,9 +253,6 @@ people:
       name: "David Mirvish"
       person_id: "22070"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Ana M Garcia"
       person_id: "4466"
@@ -442,6 +436,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -555,7 +555,6 @@ No music credits recorded.
 | Producer | Bard Theatricals, Chase Mishkin, Lauren Class Schneider, Lawrence S Toppall, Leonard Soloway, Tony Cacciotti |
 | associate producer | David Mirvish |
 | producer | Lawrence S Toppall |
-| producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -571,7 +570,6 @@ No music credits recorded.
 | Production Stage Manager | Bess Marie Glorioso |
 | Production Supervisor | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Stage Manager | Ana M Garcia |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Jay Binder |
 | company manager | Judith Drasner |
 | general manager | Leonard Soloway |
@@ -592,7 +590,6 @@ No orchestra credits recorded.
 | General Management | Leonard Soloway |
 | Photographer | Carol Rosegg |
 | World Premiere Produced at | Pasadena Playhouse |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

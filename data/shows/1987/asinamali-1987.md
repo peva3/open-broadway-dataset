@@ -142,9 +142,6 @@ people:
       name: "Edward L Schuman"
       person_id: "28056"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Inc. Attisano Levine"
       person_id: "7556"
@@ -280,6 +277,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -379,7 +382,6 @@ No music credits recorded.
 | Stage Manager | Judith Binus |
 | advertising | Inc. Attisano Levine |
 | associate general manager | Karen Leahy |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Jeffrey Richards Associates |
 | production photographer | Pamela Frank |
 | production stage manager | Bruce Hoover |
@@ -397,7 +399,6 @@ No orchestra credits recorded.
 | Originally presented in the United States at | Roger Furman New Heritage Theatre |
 | Photographer | Pamela Frank |
 | Produced in association with | Duma Ndlovu, Hamilton Fish III, Harry Belafonte, Miriam Makeba, Paul Simon |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -1242,13 +1242,6 @@ people:
       end: null
       note: null
     - character: "Dancer"
-      performer: "William Elliott"
-      person_id: "110566"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dancer"
       performer: "Marie Gattman"
       person_id: "pbp-mariegattman"
       billing: null
@@ -1471,6 +1464,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Eternal Road
@@ -1516,7 +1515,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Sylvia Shane |
 | Dancer | Betty Lind |
 | Dancer | Victorie Moussaieff |
-| Dancer | William Elliott |
 | Dancer | William Elliott |
 | Dancer | William Howell |
 | Dancer | William M Miller |

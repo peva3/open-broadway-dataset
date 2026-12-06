@@ -993,10 +993,6 @@ people:
       name: "Serino Coyne, Inc."
       person_id: "ibdbp-serinocoyneinc"
   orchestra:
-    - instrument: "trumpet"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      chair: null
     - instrument: "french horn"
       performer: "Chris Komer"
       person_id: "17728"
@@ -2130,13 +2126,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2428,7 +2428,6 @@ No guest appearances recorded.
 | harp | Grace Paradise |
 | piano | Joel Fram |
 | trombone | Kenneth Finn |
-| trumpet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | violin | Paul Woodiel |
 | woodwinds | Chuck Wilson |
 
@@ -2470,7 +2469,6 @@ No guest appearances recorded.
 | Winthrop Paroo | Michael Phelan |
 | Zaneeta Shinn | Kate Levering |
 | management associate | Robert C Strickstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

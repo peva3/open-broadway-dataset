@@ -302,15 +302,6 @@ people:
       name: "James M Nederlander"
       person_id: "51839"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Jane E Neufeld"
       person_id: "52548"
@@ -598,13 +589,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -740,11 +734,8 @@ No guest appearances recorded.
 | General Press Representative | Marilynn LeVine, Meg Gordean, Merle Frimark, PR Partners |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Wm. Hare |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Lora Wiley |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leonard A Mulhern |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | PR Partners |
 | production photographer | Peter Cunningham |
 | production stage manager | Jane E Neufeld |

@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Arthur"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mordred"
       performer: "Robert Fox"
       person_id: "pbp-robertfox"
@@ -893,6 +886,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -931,7 +931,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Arthur | Richard Burton |
 | Arthur | Richard Burton |
 | Arthur | "ii" Richard Burton |
 | Dap; Ensemble | Robert Molnar |
@@ -1127,7 +1126,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by Arrangement with | James M Nederlander |
 | Special Effects | Robert Joyce |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

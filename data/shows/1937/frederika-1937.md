@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Girl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Girl"
       performer: "Alicia Parnahay"
       person_id: "3537"
       billing: null
@@ -599,9 +592,6 @@ people:
       name: "William Weaver"
       person_id: "111687"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -675,6 +665,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Frederika
@@ -744,7 +740,6 @@ No pre-Broadway engagement recorded.
 | Girl | Marilyn Duane |
 | Girl | Marvel Conheney |
 | Girl | Mary Rhodes |
-| Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Girl | Patricia Caron |
 | Girl | Katherine von den Knesebeck |
 | Goethe | Dennis King |
@@ -824,7 +819,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

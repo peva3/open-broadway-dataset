@@ -121,6 +121,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Frank Sinatra, Ella Fitzgerald, and Count Basie

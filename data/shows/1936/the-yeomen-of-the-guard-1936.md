@@ -130,13 +130,6 @@ people:
       end: null
       note: null
     - character: "Leonard Meryll"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Leonard Meryll"
       performer: "John Dean"
       person_id: "57254"
       billing: null
@@ -212,9 +205,6 @@ people:
       name: "Percy Anderson"
       person_id: "88834"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "D'Oyly Carte Opera Company"
       person_id: "pbp-doylycarteoperacompany"
@@ -276,6 +266,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Yeomen of the Guard
@@ -315,7 +311,6 @@ No pre-Broadway engagement recorded.
 | Kate | Kathleen Frances |
 | Kate | Margery Abbott |
 | Leonard Meryll | John Dean |
-| Leonard Meryll | Robert Wilson |
 | Leonard Meryll | Robert Wilson |
 | Phoebe Meryll | Marjorie Eyre |
 | Second Citizen | Frank Steward |
@@ -364,7 +359,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | D'Oyly Carte Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

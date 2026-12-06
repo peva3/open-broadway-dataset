@@ -155,9 +155,6 @@ people:
       name: "Paul Huntley Productions, Inc."
       person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Brent Peek"
       person_id: "12761"
@@ -344,12 +341,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Golden Age
@@ -441,7 +441,6 @@ No music credits recorded.
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
 | Producer | Brent Peek, Force Ten Productions, Inc., Nicholas Benton, Stanley Flink |
 | producer | Brent Peek |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

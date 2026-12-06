@@ -400,9 +400,6 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
@@ -413,15 +410,6 @@ people:
       name: "The Globe Theatres"
       person_id: "pbp-theglobetheatres"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Benny Burnett"
       person_id: "9493"
@@ -713,12 +701,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Imaginary Friends
@@ -858,7 +849,6 @@ No guest appearances recorded.
 | Original Producer | The Globe Theatres |
 | Producer | USA OSTAR Theatricals |
 | producer | USA OSTAR Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -886,9 +876,6 @@ No guest appearances recorded.
 | casting | Tara Rubin Casting |
 | company manager | LA Glassburn |
 | creative consultant | Mary Pat Walsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
 | press representative | The Publicity Office |
 | production photographer | Joan Marcus |
@@ -920,7 +907,6 @@ No guest appearances recorded.
 | Dance Arrangements | Ron Melrose |
 | Lyrics | Craig Carnelia |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

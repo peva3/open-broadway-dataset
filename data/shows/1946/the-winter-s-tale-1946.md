@@ -233,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cleomenes"
-      performer: "Charles Atkin"
-      person_id: "99413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Emilia"
       performer: "Genevieve Frizzell"
       person_id: "38101"
@@ -422,6 +415,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Winter's Tale
@@ -467,7 +466,6 @@ No pre-Broadway engagement recorded.
 | Autolycus | Romney Brent |
 | Autolycus; Prologue | Romney Brent |
 | Camillo | Colin Keith Johnston |
-| Cleomenes | Charles Atkin |
 | Cleomenes | Charles Atkin |
 | Clown | Kurt Richards |
 | Dancing Ewe | Lili Mann |

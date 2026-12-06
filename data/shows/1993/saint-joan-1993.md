@@ -535,9 +535,6 @@ people:
       name: "Susan Chute"
       person_id: "102059"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Duncan C Weldon"
       person_id: "25925"
@@ -554,9 +551,6 @@ people:
       name: "Manny Kladitis"
       person_id: "71881"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Bonnie Panson"
       person_id: "12441"
@@ -716,12 +710,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Saint Joan
@@ -876,7 +874,6 @@ No guest appearances recorded.
 | Executive Producer | Manny Kladitis |
 | Producer | National Actors Theatre, National Actors Theatre (Tony Randall, Founder and Artistic Director) |
 | executive producer | Manny Kladitis |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Duncan C Weldon |
 
 ## Stage Crew
@@ -893,7 +890,6 @@ No guest appearances recorded.
 | Stage Manager | Marjorie Horne |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Inc. Springer Associates |
 | production stage manager | Perry Cline |
 | production supervisor | Bonnie Panson |
@@ -909,7 +905,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Produced in association with | Duncan C Weldon |
 | technical advisor | Christopher C Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

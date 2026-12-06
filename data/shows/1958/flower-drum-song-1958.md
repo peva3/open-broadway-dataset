@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mei-Li in the ballet"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Night Club Singer"
       performer: "Anita Ellis"
       person_id: "5106"
@@ -906,10 +899,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -988,7 +985,6 @@ No pre-Broadway engagement recorded.
 | Madam Liang | Juanita Hall |
 | Mei-Li | Cely Carrillo |
 | Mei-Li | Miyoshi Umeki |
-| Mei-Li in the ballet | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mr. Huan | "ii" Jon Lee |
 | Mr. Huan | Jon Lee |
 | Mr. Lung | Harry Shaw Lowe |
@@ -1136,7 +1132,6 @@ No orchestra credits recorded.
 | Music | Richard Rodgers |
 | Produced in Association with | Joseph A Fields |
 | Scenic Production | Oliver Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

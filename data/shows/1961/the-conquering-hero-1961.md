@@ -394,13 +394,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mrs. Truesmith"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Richard Korthaze"
       person_id: "92889"
@@ -706,6 +699,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Conquering Hero
@@ -776,7 +776,6 @@ No pre-Broadway engagement recorded.
 | Mayor Noble | Fred Stewart |
 | MP; Singer | Burt Bier |
 | Mrs. Noble | Edith Gresham |
-| Mrs. Truesmith | Elizabeth Kerr |
 | Mrs. Truesmith | Elizabeth Kerr |
 | Nightclub Performer; Singer | Marilyn Stark |
 | Pfc. Doyle | Walter Farrell |

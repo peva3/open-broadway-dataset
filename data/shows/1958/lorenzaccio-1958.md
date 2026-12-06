@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Servant"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Servant"
       performer: "Andre Schlesser"
       person_id: "4554"
       billing: null
@@ -306,9 +299,6 @@ people:
       name: "Leon Gischia"
       person_id: "66211"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
@@ -416,7 +406,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lorenzaccio
@@ -475,7 +468,6 @@ No pre-Broadway engagement recorded.
 | Proveditor; Servant | Coussonneau |
 | Scoronconcolo | Georges Wilson |
 | Servant | Andre Schlesser |
-| Servant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Silk Merchant | Georges Riquier |
 | Sir Maurice | Pierre Garin |
 | Tebaldeo | Michel Petit |
@@ -529,7 +521,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | S Hurok |
 | producer | S Hurok |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -251,9 +251,6 @@ people:
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre of Action"
       person_id: "pbp-thetheatreofaction"
@@ -315,6 +312,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Young Go First
@@ -407,7 +410,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre of Action |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -478,9 +478,6 @@ people:
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Denny Martin Flinn"
       person_id: "23095"
@@ -598,7 +595,11 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Pal Joey
@@ -756,7 +757,6 @@ No guest appearances recorded.
 | Musical Coordinator | Earl Shendell |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | William Conn |
 | dance captain | Denny Martin Flinn |
 | musical coordinator | Earl Shendell |
@@ -777,7 +777,6 @@ No orchestra credits recorded.
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
 | Photographer | Inge Morath |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

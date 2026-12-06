@@ -277,9 +277,6 @@ people:
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew:
-    - role: "assistant stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Bernard Simon"
       person_id: "9686"
@@ -366,6 +363,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Twelfth Night
@@ -480,7 +481,6 @@ No guest appearances recorded.
 | General Manager | Richard Aldrich |
 | Press Representative | Bernard Simon |
 | Stage Manager | John E Sola |
-| assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Howard Smith |
 | general manager | Richard Aldrich |
 | press representative | Bernard Simon |

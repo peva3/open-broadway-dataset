@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Prince Albert"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Duchess of Pont-Au-Bronc"
       performer: "Helen Hayes"
       person_id: "pbp-helenhayes"
@@ -303,9 +296,6 @@ people:
       name: "Feder"
       person_id: "pbp-feder"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Milton Sperling"
       person_id: "80147"
@@ -494,7 +484,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-costume-designer-04"
+  - id: "tony-1958-costume-designer-04-bway-322949"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -528,7 +518,7 @@ awards:
     note: "by Jean Anouilh. English version by Patricia Moyes. Produced by the Playwrights Company, in association with Milton Sperling"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-04"
+  - id: "tony-1958-scenic-designer-04-bway-322949"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -591,6 +581,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -631,7 +627,6 @@ No pre-Broadway engagement recorded.
 | Footmen and Waiters | George Landolf |
 | Germain | Truman Gaige |
 | Lord Hector | Glenn Anders |
-| Prince Albert | Richard Burton |
 | Prince Albert | Richard Burton |
 | The Cellist | Emil Borsody |
 | The Duchess of Pont-Au-Bronc | Cavada Humphrey |
@@ -708,7 +703,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Milton Sperling |
 
 ## Stage Crew

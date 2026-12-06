@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Guest"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Assistant to Milo & Roger"
       performer: "Aroon Kalan"
       person_id: "6768"
@@ -189,10 +182,6 @@ people:
       name: "Ivana De Vert"
       person_id: "49141"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "André Heller"
       person_id: "4841"
@@ -257,15 +246,6 @@ people:
       name: "Norman E Rothstein"
       person_id: "85396"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production assistant"
       name: "Don Tango"
       person_id: "24119"
@@ -398,6 +378,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -433,7 +419,6 @@ No pre-Broadway engagement recorded.
 | Guest | Carlo Olds |
 | Guest | Ezio Bedin |
 | Guest | Marion Konyot |
-| Guest | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Guest | Milo  Roger |
 | Guest | Omar Pasha |
 | Guest | Prasanna Rao |
@@ -494,7 +479,6 @@ No guest appearances recorded.
 | Sound Design | T Richard Fitzgerald |
 | Sound Designer | T Richard Fitzgerald |
 | costume designer | Susanne Schmoegner |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | logo designer | Monica Gilsing |
 | scenic designer | André Heller |
 | sound designer | T Richard Fitzgerald |
@@ -523,10 +507,7 @@ No guest appearances recorded.
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | Technical Supervisor | Val Medina |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Julie Crosby |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Ellen Zeisler |
 | musical coordinator | "Red" Seymour Press |
 | production assistant | Don Tango |
@@ -550,7 +531,6 @@ No orchestra credits recorded.
 | Originally produced in Europe in association with | Vereinigte Bühnen Wien GmbH |
 | Produced in Association with | Jean D Weill |
 | Technical Staff | Val Medina |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

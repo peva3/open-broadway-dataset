@@ -378,9 +378,6 @@ people:
       name: "Edgar Bronfman"
       person_id: "ibdbp-edgarbronfman"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "sound consultant"
       name: "Abe Jacob"
       person_id: "562"
@@ -491,6 +488,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Stages
@@ -629,7 +632,6 @@ No guest appearances recorded.
 | casting | Scott Rudin |
 | company manager | Nancy Simmons |
 | general manager | Joseph Harris |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Roger Greenawalt |
 | production stage manager | D W Koehler |
 | sound consultant | Abe Jacob |
@@ -645,7 +647,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Roger Greenawalt |
 | Poster Design | Maurice Sendak |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

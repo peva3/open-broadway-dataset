@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Bobby Watson"
       person_id: "12350"
       billing: null
@@ -168,10 +161,6 @@ people:
       name: "Jack Haskell"
       person_id: "50316"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Melville Gideon"
       person_id: "78152"
@@ -268,6 +257,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Optimists
@@ -303,7 +298,6 @@ No pre-Broadway engagement recorded.
 | Performer | George Hassell |
 | Performer | Luella Gear |
 | Performer | Melville Gideon |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Richard Bold |
 | Performer | Sally Starr |
 | Performer | Evelyn De La Tour |
@@ -349,7 +343,6 @@ No guest appearances recorded.
 | Costume Designer | Josephs, Vanity Fair Costumes, Inc. |
 | Scenic Design | Melville Gideon, Watson Barratt |
 | Scenic Designer | Melville Gideon, Watson Barratt |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

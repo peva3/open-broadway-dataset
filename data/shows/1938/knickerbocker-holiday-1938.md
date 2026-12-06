@@ -282,23 +282,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Washington Irving"
-      performer: "Ray Middleton"
-      person_id: "99438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roosevelt; Vanderbilt"
       performer: "Francis Pierlot"
       person_id: "35063"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Tienhoven"
-      performer: "Mark Smith"
-      person_id: "82779"
       billing: null
       start: null
       end: null
@@ -565,6 +551,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Knickerbocker Holiday
@@ -640,12 +632,10 @@ No pre-Broadway engagement recorded.
 | Soldier | Matthias Ammann |
 | Tenpin | Clarence Nordstrom |
 | Tienhoven | Mark Smith |
-| Tienhoven | Mark Smith |
 | Tina Tienhoven | Jeanne Madden |
 | Van Cortlandt, Jr. | Richard Cowdery |
 | Van Rensselaer | James Phillips |
 | Vanderbilt | George Watts |
-| Washington Irving | Ray Middleton |
 | Washington Irving | Ray Middleton |
 
 Roles are alphabetical; the source does not preserve billing order.

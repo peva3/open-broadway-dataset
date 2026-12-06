@@ -1004,9 +1004,6 @@ people:
       name: "Albert Nocciolino"
       person_id: "ibdbp-albertnocciolino"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -2246,13 +2243,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2541,7 +2542,6 @@ No guest appearances recorded.
 | dance captain | Rusty Mowery |
 | dialect coach | Stephen Gabis |
 | general manager | Maggie Brohn |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
 | press representative | Barlow Hartman Public Relations |
 | production photographer | Paul Kolnik |

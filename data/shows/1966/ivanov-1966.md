@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nikolai Ivanov"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pyotr"
       performer: "Michael Miller"
       person_id: "pbp-michaelmiller"
@@ -448,6 +441,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -492,7 +492,6 @@ No pre-Broadway engagement recorded.
 | Maid; Maid | Anna Minot Warren |
 | Marfusha Babakina | Helen Christie |
 | Mikhail Borkin | Ronald Radd |
-| Nikolai Ivanov | John Gielgud |
 | Nikolai Ivanov | John Gielgud |
 | Old Lady | Betty Sinclair |
 | Pavel Lebedev | Roland Culver |

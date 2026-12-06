@@ -221,9 +221,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Gordon Davidson"
       person_id: "41263"
@@ -255,9 +252,6 @@ people:
       name: "Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director)"
       person_id: "ibdbp-centertheatregroupmarktaperforumgordondavidsonartisticdirect"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -399,6 +393,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -500,7 +500,6 @@ No music credits recorded.
 | Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director), Emanuel Azenberg, Gordon Davidson, The Shubert Organization |
 | associate producer | William P Wingate |
 | producer | Gordon Davidson |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -515,7 +514,6 @@ No music credits recorded.
 | Sound Consultant | Thomas Morse |
 | Stage Manager | Mary Michele Miner |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Linda Cohen |
 | casting | Johnson Liff Associates |
 | general manager | Jose Véga |
@@ -531,9 +529,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

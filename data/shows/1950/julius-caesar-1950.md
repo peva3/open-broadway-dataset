@@ -261,20 +261,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trebonius"
-      performer: "John Glendinning"
-      person_id: "82761"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Marc Antony"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -421,6 +407,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -483,7 +476,6 @@ No pre-Broadway engagement recorded.
 | Julius Caesar | Horace Braham |
 | Lucius | Martin Newman |
 | Marc Antony | Alfred Ryder |
-| Marc Antony | Alfred Ryder |
 | Marcus Brutus | Joseph Holland |
 | Messala | Milton Selzer |
 | Metellus Cimber | Winston Ross |
@@ -491,7 +483,6 @@ No pre-Broadway engagement recorded.
 | Pindarus | Richard Wilder |
 | Portia | Emily Lawrence |
 | Servant To Antony | Charles Vocalis |
-| Trebonius | John Glendinning |
 | Trebonius | John Glendinning |
 
 Roles are alphabetical; the source does not preserve billing order.

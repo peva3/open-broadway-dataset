@@ -360,12 +360,6 @@ people:
       name: "Martin Bandier"
       person_id: "pbp-martinbandier"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "creative consultant"
       name: "Dick Clark"
       person_id: "23449"
@@ -472,6 +466,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Rock 'N' Roll! The First 5,000 Years
@@ -607,11 +604,9 @@ No guest appearances recorded.
 | Production Stage Manager | Peter Lawrence |
 | Publicity and Marketing | The Merlin Group, Ltd. |
 | Stage Manager | Jim Woolley |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Sarah Whitham |
 | casting | Johnson Liff Associates |
 | creative consultant | Dick Clark |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
 | production assistant | Victor Lukas |
 | production associate | Robin Ullman |
@@ -635,7 +630,6 @@ No orchestra credits recorded.
 | Produced in Association with | Dick Clark Inc, Fred Disipio |
 | Supervising Film Editor for Media Presentation | Juliet Weber |
 | media | Gill  Rabinowitz |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

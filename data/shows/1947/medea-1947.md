@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jason"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Dennis King"
       person_id: "23046"
@@ -242,10 +235,6 @@ people:
       role: "Assistant to the Director"
       name: "Paul Morrison"
       person_id: "87854"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -414,6 +403,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -460,7 +455,6 @@ No pre-Broadway engagement recorded.
 | Child | Gene Lee |
 | Creon | Albert Hecht |
 | First Woman of Corinth | Grace Mills |
-| Jason | John Gielgud |
 | Jason | John Gielgud |
 | Jason's Slave | Richard Hylton |
 | Medea | Judith Anderson |
@@ -519,7 +513,6 @@ No guest appearances recorded.
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Ben Edwards |
 | Scenic Designer | Ben Edwards |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Ben Edwards |
 

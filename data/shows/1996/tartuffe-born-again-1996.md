@@ -368,6 +368,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Tartuffe: Born Again
@@ -503,7 +507,6 @@ No orchestra credits recorded.
 | Book Adaptor | Freyda Thomas |
 | Photographer | Gerry Goodstein |
 | Video Design | Ben Rubin |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

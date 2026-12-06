@@ -248,9 +248,6 @@ people:
       name: "Valerie Spradling"
       person_id: "106627"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Frederick M Zollo"
       person_id: "36981"
@@ -585,13 +582,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -703,7 +704,6 @@ No music credits recorded.
 | Original Producer | Steppenwolf Theatre Company |
 | Producer | Edwin W Schloss, Frederick M Zollo, Frederick Zollo, Gary Sinise, Jane Harmon, Liz Oliver, Nicholas Paleologos, Nina Keneally |
 | producer | Frederick M Zollo |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -737,7 +737,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | T Charles Erickson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

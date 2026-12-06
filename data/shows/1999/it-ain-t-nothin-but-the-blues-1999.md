@@ -249,9 +249,6 @@ people:
       name: "Curtis V. Hodge"
       person_id: "pbp-curtisvhodge"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Alabama Shakespeare Festival"
       person_id: "1725"
@@ -313,9 +310,6 @@ people:
       name: "Anne Squadron"
       person_id: "ibdbp-annesquadron"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Bob Reilly"
       person_id: "12125"
@@ -837,13 +831,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -961,7 +959,7 @@ No guest appearances recorded.
 | Original Producer | Alabama Shakespeare Festival, Crossroads Theatre Company, San Diego Repertory Theatre |
 | Producer | Anita Waxman, Anne Squadron, Anne Strickland Squadron, CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
 | associate producer | Murray Schwartz |
-| producer (in association with) | Crossroads Theater Company, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Crossroads Theater Company |
 | producer (original producer) | Alabama Shakespeare Festival |
 
 ## Stage Crew
@@ -984,7 +982,6 @@ No guest appearances recorded.
 | casting | Stephanie Klapper |
 | company manager | Bob Reilly |
 | general manager | Jonathan Shulman |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Emily Grishman |
 | press representative | James LL Morrison |
 | production associate | Ron Taylor |

@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Yeoman Herbert Quale"
-      performer: "Alan Gilbert"
-      person_id: "1823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alex Nicol"
       person_id: "2529"
@@ -811,10 +804,6 @@ people:
       role: "Assistant Casting Director"
       name: "Shirley Rich"
       person_id: "99948"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "settings/lighting"
       name: "Jo Mielziner"
@@ -1844,7 +1833,7 @@ synopsis:
   source: "playbill"
   url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
 awards:
-  - id: "tony-1949-scenic-designer-00"
+  - id: "tony-1949-scenic-designer-00-bway-7271"
     award: "tony"
     year: 1949
     category: "Scenic Designer"
@@ -2101,13 +2090,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2216,7 +2209,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Merle Muskal |
 | Unnamed role | Roger Rico |
 | Unnamed role | Steve Holland |
-| Yeoman Herbert Quale | Alan Gilbert |
 | Yeoman Herbert Quale | Alan Gilbert |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -2347,7 +2339,6 @@ No guest appearances recorded.
 | Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jo Mielziner |
 
 ## Producing and Management

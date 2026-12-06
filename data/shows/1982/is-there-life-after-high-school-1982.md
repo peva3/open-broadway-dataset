@@ -197,10 +197,6 @@ people:
       name: "Jeffrey Kindley"
       person_id: "54312"
     - department: "direction"
-      role: "assistant choreographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "director"
       name: "Robert Nigro"
       person_id: "94596"
@@ -310,9 +306,6 @@ people:
       name: "Twentieth Century-Fox Theatre Productions, Inc."
       person_id: "ibdbp-twentiethcenturyfoxtheatreproductionsinc"
   crew:
-    - role: "assistant stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -510,12 +503,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Is there life after high school?
@@ -608,7 +604,6 @@ No guest appearances recorded.
 | Drum Major Choreography | Gerald R. Teijelo, Jr., Harry Groener |
 | Drum Major Choreography by | Gerald R. Teijelo, Jr., Harry Groener |
 | Staging for Entire Production | Robert Nigro |
-| assistant choreographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | Robert Nigro |
 
 ## Design
@@ -652,7 +647,6 @@ No guest appearances recorded.
 | Production Stage Manager | Robert D Currie |
 | Stage Manager | Bernard Pollock |
 | advertising | Ash  LeDonne |
-| assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Shirley Rich |
 | company manager | Susan Bell |
 | general manager | James Walsh |
@@ -683,7 +677,6 @@ No guest appearances recorded.
 | Photographer | Peter Cunningham |
 | Suggested by the book of | Ralph Keyes |
 | World Premiere | Hartford Stage |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

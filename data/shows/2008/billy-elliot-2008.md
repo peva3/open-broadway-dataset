@@ -2402,10 +2402,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2810,7 +2811,6 @@ No guest appearances recorded.
 | Small Boy | Matthew Mindler, Mitchell Michaliszyn |
 | Tall Boy/Posh Boy | Keean Johnson, Tommy Batchelor |
 | Tony | Santino Fontana |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | videographer | Suspension Productions |
 
 ## Box Office

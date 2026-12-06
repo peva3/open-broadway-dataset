@@ -664,9 +664,6 @@ people:
       name: "Nick Borisjuk"
       person_id: "84646"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Daryl Roth"
       person_id: "21367"
@@ -1227,13 +1224,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1413,7 +1413,6 @@ No guest appearances recorded.
 | Producer | Allan S. Gordon, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black / Daryl Roth, Elan McAllister, Eric Falkenstein, Eric Falkenstein / Ralph Guild, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization, Élan McAllister / Allan S. Gordon |
 | producer | Daryl Roth |
 | producer (in association with) | JAM Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1475,7 +1474,6 @@ No guest appearances recorded.
 | Music | Adrian Sutton |
 | Music Coordinator | John Miller |
 | costume assistant | Brian Russman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

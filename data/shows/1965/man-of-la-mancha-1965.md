@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Innkeeper"
-      performer: "Ray Middleton"
-      person_id: "99438"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Ray Middleton"
       person_id: "99438"
@@ -660,10 +653,6 @@ people:
       name: "Music Makers, Inc."
       person_id: "pbp-musicmakersinc"
     - department: "writing"
-      role: "source material (suggested by life and works)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Dale Wasserman"
       person_id: "20547"
@@ -720,9 +709,6 @@ people:
       name: "Charles LoPresto"
       person_id: "16654"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
@@ -1211,10 +1197,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1279,7 +1266,6 @@ No pre-Broadway engagement recorded.
 | Tenorio | Fernando Grahal |
 | The Barber | Gino Conforti |
 | The Housekeeper | Eleanore Knapp |
-| The Innkeeper | Ray Middleton |
 | The Innkeeper | Ray Middleton |
 | The Padre | Ralph Farnworth |
 | The Padre | Robert Rounseville |
@@ -1433,7 +1419,6 @@ No guest appearances recorded.
 | Original Producer | The Goodspeed Opera House |
 | Producer | Albert Selden, Hal James |
 | producer | Albert W Selden |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1476,7 +1461,6 @@ No guest appearances recorded.
 | Suggested by the life and works of | Miguel de Cervantes |
 | Technical Advisor | John Higgins |
 | technical advisor | John Higgins |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

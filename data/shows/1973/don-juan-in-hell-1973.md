@@ -191,6 +191,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

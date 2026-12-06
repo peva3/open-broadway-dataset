@@ -1239,9 +1239,6 @@ people:
       name: "The Weinstein Company"
       person_id: "103957"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -2453,13 +2450,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2805,7 +2806,6 @@ No guest appearances recorded.
 | company manager | James Lawson |
 | dance captain | Marina Lazzaretto |
 | fight captain | Joshua Buscher |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Barlow Hartman Public Relations |
 | marketing | Scott A Moore |
 | moving light programmer | David Arch |

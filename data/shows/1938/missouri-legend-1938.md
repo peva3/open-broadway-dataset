@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charlie Johnson"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hosea \"Pop\" Hickey"
       performer: "Joseph F Sweeney"
       person_id: "59585"
@@ -302,6 +295,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Missouri Legend
@@ -334,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Aunt Belle | Clare Woodbury |
 | Billy Gashade | José Ferrer |
 | Bob Johnson | Dan Duryea |
-| Charlie Johnson | Karl Malden |
 | Charlie Johnson | Karl Malden |
 | Frank Howard | Richard Bishop |
 | Frank Howard | Richard S Bishop |

@@ -633,9 +633,6 @@ people:
       name: "T Richard Fitzgerald"
       person_id: "102831"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Nelle Nugent"
       person_id: "84247"
@@ -658,12 +655,6 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -853,13 +844,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1031,7 +1026,6 @@ No guest appearances recorded.
 | Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
 | executive producer | Nelle Nugent |
 | producer | Robert Fox Ltd |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1047,11 +1041,9 @@ No guest appearances recorded.
 | RSC Technical Supervisor | Geoff Locker |
 | Stage Manager | Michael Townsend |
 | U.S. Production Stage Manager | Zane Weiner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ian Barber |
 | company manager | Mario De Maria |
 | general manager | Brent Peek Productions |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Chris Davies |
 | stage manager | Michael Townsend+ Wright |
 
@@ -1068,7 +1060,6 @@ No orchestra credits recorded.
 | Music | Stephen Oliver |
 | Photographer | Chris Davies |
 | Produced by arrangement with | The Royal Shakespeare Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

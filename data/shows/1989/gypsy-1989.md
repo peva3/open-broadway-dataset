@@ -655,9 +655,6 @@ people:
       name: "Norbert U Kolb"
       person_id: "85247"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Fran Weissler"
       person_id: "34502"
@@ -1688,13 +1685,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1892,7 +1893,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Barry &amp; Fran Weissler, Barry M Brown, Kathy Levin |
 | producer | Fran Weissler |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1976,7 +1976,6 @@ No guest appearances recorded.
 | Produced in Association with | PACE Theatrical Group, Inc., Tokyo Broadcasting System Intl., Inc. |
 | Suggested by the memoirs of | Gypsy Rose Lee |
 | associate to ms. aldredge | Suzy Benzinger |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

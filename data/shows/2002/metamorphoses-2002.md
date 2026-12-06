@@ -340,9 +340,6 @@ people:
       name: "Ben Sussman"
       person_id: "9313"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Lookingglass Theatre Company"
       person_id: "68497"
@@ -947,13 +944,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1080,7 +1080,7 @@ No guest appearances recorded.
 | Original Producer | Lookingglass Theatre Company |
 | Producer | Allan S. Gordon, Dede Harris, Elan McAllister, Jane Bergère, Morton Swinsky, Randall L Wreghitt, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin, Élan V. McAllister |
 | producer | Randall L Wreghitt |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Second Stage Theatre |
+| producer (in association with) | Second Stage Theatre |
 | producer (original producer) | Lookingglass Theatre Company |
 
 ## Stage Crew
@@ -1120,7 +1120,6 @@ No orchestra credits recorded.
 | Based on a translation of Ovid's "Metamorphoses" | David Slavitt |
 | Photographer | Joan Marcus |
 | Produced in Association with | Second Stage Theater |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

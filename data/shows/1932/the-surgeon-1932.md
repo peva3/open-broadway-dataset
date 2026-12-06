@@ -244,10 +244,6 @@ people:
       name: "Stephen Van Gluck"
       person_id: "101425"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Ward and Harvey Studios"
       person_id: "pbp-wardandharveystudios"
@@ -320,6 +316,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Surgeon
@@ -408,7 +410,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Ward and Harvey Studios |
 | Scenic Designer | Ward and Harvey Studios |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

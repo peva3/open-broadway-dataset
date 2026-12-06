@@ -390,9 +390,6 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
@@ -754,13 +751,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -909,7 +910,6 @@ No guest appearances recorded.
 | Producer | Cameron Mackintosh |
 | executive producer | Martin McCallum |
 | producer | Cameron Mackintosh |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -982,7 +982,6 @@ No guest appearances recorded.
 | Produced Original 1993 New York City Production | Cameron Mackintosh |
 | Synthesizer | Nicholas Archer |
 | synthesizer | Nicholas Archer |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

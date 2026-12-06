@@ -42,9 +42,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Zionist Organization of America"
       person_id: "pbp-zionistorganizationofamerica"
@@ -106,6 +103,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Helen Waren
@@ -167,7 +167,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Zionist Organization of America |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

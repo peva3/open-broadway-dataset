@@ -153,9 +153,6 @@ people:
       name: "Allen Lee Hughes"
       person_id: "3786"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "J Arnold Nickerson"
       person_id: "49256"
@@ -334,6 +331,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -425,7 +428,6 @@ No guest appearances recorded.
 | Original Presenter | Alliance Theatre |
 | Producer | Cheryl Crawford, Paul B Berkowsky, Robert Franz |
 | producer | Robert Franz |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | J Arnold Nickerson |
 
 ## Stage Crew

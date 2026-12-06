@@ -129,9 +129,6 @@ people:
       name: "Neal Du Brock"
       person_id: "84008"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -232,6 +229,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -334,7 +337,6 @@ No guest appearances recorded.
 | General Press Representative | Joshua Ellis, Louise Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Feuer  Ritzer |
 | general press representative | Louise Ment |
 | production stage manager | Alan Hall |

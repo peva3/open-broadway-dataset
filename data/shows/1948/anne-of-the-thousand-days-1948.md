@@ -291,10 +291,6 @@ people:
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -502,7 +498,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
-  - id: "tony-1949-scenic-designer-00"
+  - id: "tony-1949-scenic-designer-00-bway-311718"
     award: "tony"
     year: 1949
     category: "Scenic Designer"
@@ -551,6 +547,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -675,7 +677,6 @@ No guest appearances recorded.
 | Miss Redman's Make-up designed by | William H Zauder |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 | make-up designer | Maurice Siederman |
 
@@ -711,7 +712,6 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

@@ -144,9 +144,6 @@ people:
       name: "Ronald Demann"
       person_id: "95743"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Melvin Parks"
       person_id: "78177"
@@ -274,7 +271,11 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fallen Angels
@@ -362,7 +363,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Charles Bowden, Richard Barr |
 | assistant to the producer | Melvin Parks |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

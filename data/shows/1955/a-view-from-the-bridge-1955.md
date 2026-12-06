@@ -276,7 +276,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1956-costume-designer-03"
+  - id: "tony-1956-costume-designer-03-bway-331509"
     award: "tony"
     year: 1956
     category: "Costume Designer"
@@ -295,7 +295,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-scenic-designer-01"
+  - id: "tony-1956-scenic-designer-01-bway-331509"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -344,6 +344,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

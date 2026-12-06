@@ -319,9 +319,6 @@ people:
       name: "Richard Nelson"
       person_id: "93005"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Moe Septee"
       person_id: "81460"
@@ -445,6 +442,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Zalmen or The Madness of God
@@ -556,7 +559,6 @@ No music credits recorded.
 | Original Producer | Arena Stage |
 | Producer | Moe Septee |
 | producer | Moe Septee |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -590,7 +592,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Stage Adaption | Marion Wiesel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

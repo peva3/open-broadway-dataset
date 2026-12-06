@@ -346,13 +346,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Meryll"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; First Yeoman"
       performer: "Hobson Young"
       person_id: "47107"
@@ -397,9 +390,6 @@ people:
       name: "Milton Aborn"
       person_id: "80047"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Civic Light Opera Company"
       person_id: "pbp-theciviclightoperacompany"
@@ -461,6 +451,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Yeomen of the Guard
@@ -533,7 +529,6 @@ No pre-Broadway engagement recorded.
 | Phoebe Meryll | Laura Ferguson |
 | Second Yeoman | Frederick Grieve |
 | Sergeant Meryll | Herbert Waterous |
-| Sergeant Meryll | Herbert Waterous |
 | Sir Richard Cholmondeley | Frederick Persson |
 | Wilfred Shadbolt | William Danforth |
 
@@ -573,7 +568,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Civic Light Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Coffman"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horace Elgin"
       performer: "Bruce Boxleitner"
       person_id: "13133"
@@ -329,7 +322,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Status Quo Vadis
@@ -361,7 +357,6 @@ No pre-Broadway engagement recorded.
 | Barbara | Lee Zara |
 | Choir Boys | Sue Renee |
 | Choir Boys | Diana Corto |
-| Coffman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Coffman | James S. Lukas Jr. |
 | Detective; Mr. Grammerky | John C Becher |
 | Don Walgren | Don Marston |

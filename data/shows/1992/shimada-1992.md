@@ -275,9 +275,6 @@ people:
       name: "Mike Weatherly"
       person_id: "79655"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Elissa Myers"
       person_id: "29459"
@@ -419,6 +416,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -542,7 +545,6 @@ No guest appearances recorded.
 | Production Stage Manager | Martin Gold |
 | Stage Manager | John C McNamara, John McNamara |
 | Technical Supervisor | Peter Fulbright |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | press associate | Joel Dein |
 | press representative | Keith Sherman Associates |
@@ -559,7 +561,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Sally Sears |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

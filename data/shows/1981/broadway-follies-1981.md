@@ -450,9 +450,6 @@ people:
       name: "Darrell Jonas"
       person_id: "ibdbp-darrelljonas"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Debbie Bier Prouty"
       person_id: "22627"
@@ -612,12 +609,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Broadway Follies
@@ -770,7 +770,6 @@ No guest appearances recorded.
 | Production Stage Manager | Robert Straus, Robert V Straus |
 | Production Supervisor | Robert Straus, Robert V Straus |
 | Stage Manager | John Actman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joel Tropper |
 | company manager | Sally Campbell |
 | dance captain | Debbie Bier Prouty |

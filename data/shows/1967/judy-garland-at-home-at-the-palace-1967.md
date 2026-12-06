@@ -127,9 +127,6 @@ people:
       name: "Sid Luft"
       person_id: "100033"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Paul Phillips"
       person_id: "87907"
@@ -195,6 +192,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Judy Garland 'At Home at the Palace'
@@ -282,7 +285,6 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Bill Doll &amp; Company, Inc. |
 | Stage Manager | Paul Phillips |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Paul Phillips |
 
 ## Orchestra

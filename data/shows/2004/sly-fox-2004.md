@@ -529,9 +529,6 @@ people:
       name: "Peter May"
       person_id: "pbp-petermay"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -825,12 +822,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Sly Fox
@@ -1000,7 +1000,6 @@ No music credits recorded.
 | casting | Amy Schecter |
 | company manager | Chris Morey |
 | general manager | Peter Bogyo |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | The Publicity Office |
 | production photographer | Carol Rosegg |
 | production stage manager | Marybeth Abel |
@@ -1020,7 +1019,6 @@ No orchestra credits recorded.
 | Photographer | Carol Rosegg |
 | logo artwork | Chava Ben Amos |
 | pre-show announcement | Don LaFontaine |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

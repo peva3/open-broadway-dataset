@@ -211,9 +211,6 @@ people:
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Arthur Shafman"
       person_id: "7294"
@@ -221,9 +218,6 @@ people:
       name: "Arthur Shafman"
       person_id: "7294"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Betty Valdes"
       person_id: "10836"
@@ -343,6 +337,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -447,7 +447,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Arthur Shafman |
 | producer | Arthur Shafman |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -461,7 +460,6 @@ No guest appearances recorded.
 | Production Stage Manager | Kitzi Becker |
 | Stage Manager | John Handy |
 | advertising | Betty Valdes |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | dance captain | Weyman Thompson |
 | general manager | Sherman Gross |
 | general press representative | Jeffrey Richards Associates |

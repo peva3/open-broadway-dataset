@@ -187,12 +187,6 @@ people:
       name: "Seattle Repertory Theatre"
       person_id: "99181"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "David Powers"
       person_id: "22154"
@@ -433,13 +427,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -551,8 +548,6 @@ No music credits recorded.
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Tammy Taylor |
 | advertising | The Golden Group |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David Powers |
 | press representative | David Roggensack |
 | production photographer | Gerry Goodstein |
@@ -568,7 +563,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Gerry Goodstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

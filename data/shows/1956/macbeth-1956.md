@@ -419,9 +419,6 @@ people:
       name: "Audrey Cruddas"
       person_id: "7606"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Old Vic"
       person_id: "85704"
@@ -560,7 +557,11 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Macbeth
@@ -684,7 +685,6 @@ No guest appearances recorded.
 | --- | --- |
 | Original Producer | The Old Vic Theatre |
 | Producer | Arts Council of Great Britain, Old Vic Trust, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Old Vic |
 
 ## Stage Crew

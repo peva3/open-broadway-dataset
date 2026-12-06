@@ -303,9 +303,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
@@ -387,6 +384,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Malcolm
@@ -495,7 +498,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theater 1966 (Richard Barr, Clinton Wilder), Theater 1968 |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

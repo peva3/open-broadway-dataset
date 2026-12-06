@@ -188,9 +188,6 @@ people:
       name: "Carl Fullerton"
       person_id: "pbp-carlfullerton"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -311,6 +308,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Mert & Phil
@@ -402,7 +402,6 @@ No music credits recorded.
 | Associate Producer | Bernard Gersten |
 | Producer | Joseph Papp, New York Shakespeare Festival |
 | associate producer | Bernard Gersten |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

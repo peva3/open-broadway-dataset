@@ -129,13 +129,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Street Performer"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Essie Whimple"
       performer: "Gwen Verdon"
       person_id: "42421"
@@ -600,9 +593,6 @@ people:
       name: "Ronald Demann"
       person_id: "95743"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
@@ -938,6 +928,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1017,7 +1013,6 @@ No pre-Broadway engagement recorded.
 | Singer | Mame Dennis |
 | Singer; The Tenor | Bob Dixon |
 | Sir Charles Willingham | Patrick Horgan |
-| Street Performer | Elizabeth Kerr |
 | Street Performer | Elizabeth Kerr |
 | Tom Baxter | Jerry LaZarre |
 | Tom Baxter | Richard Kiley |
@@ -1117,7 +1112,6 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Theatrical Interests Plan, Inc. |
 | Producer | Lawrence Carr, Robert Fryer |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Fryer |
 
 ## Stage Crew

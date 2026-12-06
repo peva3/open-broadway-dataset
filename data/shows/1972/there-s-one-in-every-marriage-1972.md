@@ -261,9 +261,6 @@ people:
       name: "Gil Wechsler"
       person_id: "40452"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Byron Goldman"
       person_id: "13634"
@@ -345,6 +342,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # There's One in Every Marriage
@@ -445,7 +448,6 @@ No music credits recorded.
 | Producer | David Merrick |
 | producer | David Merrick |
 | producer (in association with) | Byron Goldman |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

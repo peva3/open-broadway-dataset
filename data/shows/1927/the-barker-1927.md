@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Hawaiian Trio"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hap Spissell"
       performer: "Al Roberts"
       person_id: "1665"
@@ -247,6 +240,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Barker
@@ -287,7 +286,6 @@ No pre-Broadway engagement recorded.
 | Colonel Gowdy | George W Barbier |
 | Doc Rice | Raymond Bramley |
 | Hap Spissell | Al Roberts |
-| Hawaiian Trio | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Hawaiian Trio | Nakoloilani |
 | Hawaiian Trio | Pakalaka |
 | Hawaiian Trio | Pakuakini |

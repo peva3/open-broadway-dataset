@@ -199,9 +199,6 @@ people:
       name: "Warner Theatre Productions, Inc."
       person_id: "pbp-warnertheatreproductionsinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -303,6 +300,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -412,7 +415,6 @@ No music credits recorded.
 | General Press Representative | Bill Evans &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Cathy B Blaser |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jose Véga |
 | general press representative | Bill Evans +Associates |
 | production stage manager | Charles Blackwell |
@@ -427,7 +429,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Originally Produced by Ray Cooney, Ian Albery & J.F.H. Jay at | Bush Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

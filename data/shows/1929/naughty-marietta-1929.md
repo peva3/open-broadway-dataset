@@ -583,13 +583,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "James Gardner"
-      person_id: "76465"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lady of the Ensemble"
       performer: "Ida Goodrich"
       person_id: "48020"
@@ -670,13 +663,6 @@ people:
     - character: "Gentleman of the Ensemble"
       performer: "Bert Melrose"
       person_id: "9895"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gentleman of the Ensemble"
-      performer: "Roy Miller"
-      person_id: "96585"
       billing: null
       start: null
       end: null
@@ -861,6 +847,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Naughty Marietta
@@ -941,9 +933,7 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Homer Wright |
 | Gentleman of the Ensemble | James Gardner |
 | Gentleman of the Ensemble | Louis Diamond |
-| Gentleman of the Ensemble | James Gardner |
 | Gentleman of the Ensemble | Milton Gallagher |
-| Gentleman of the Ensemble | Roy Miller |
 | Gentleman of the Ensemble | Roy Miller |
 | Gentleman of the Ensemble | Bert Melrose |
 | Graziella | Ruth Sharpe |

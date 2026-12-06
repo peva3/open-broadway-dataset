@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Herself"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Horatio Drum"
       performer: "Arthur Allen"
       person_id: "6818"
@@ -184,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Orville"
-      performer: "Ezra Stone"
-      person_id: "99419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herself"
       performer: "Trilby"
       person_id: "pbp-trilby"
@@ -303,6 +289,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Horse Fever
@@ -334,7 +326,6 @@ No pre-Broadway engagement recorded.
 | City Marshall | John L Kearney |
 | Dr. Terganoff | Daniel Ocko |
 | Frank Drum | Joseph Pevney |
-| Herself | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Herself | Trilby |
 | Horatio Drum | Arthur Allen |
 | Hotel Manager | Seldon Bennett |
@@ -350,7 +341,6 @@ No pre-Broadway engagement recorded.
 | Mr. Hilton | Neil Moore |
 | Mrs. Drum | Zamah Cunningham |
 | Murphy | Clancy Cooper |
-| Orville | Ezra Stone |
 | Orville | Ezra Stone |
 | Photographer | Jack Arnold |
 | Race Track Steward | Peter Cusanelli |

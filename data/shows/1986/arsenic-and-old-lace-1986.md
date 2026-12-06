@@ -316,12 +316,6 @@ people:
       name: "Burton Kaiser"
       person_id: "ibdbp-burtonkaiser"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
@@ -560,6 +554,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -689,11 +690,9 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Wally Peterson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mitchell Brower |
 | general manager | Ralph Roseman |
 | general press representative | Jeffrey Richards Associates |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Elliott Woodruff |
 | stage manager | Wally Peterson |
 

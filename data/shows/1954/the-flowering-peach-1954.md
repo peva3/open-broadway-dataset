@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shem"
-      performer: "Martin Ritt"
-      person_id: "89529"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,10 +171,6 @@ people:
       role: "Director"
       name: "Clifford Odets"
       person_id: "19101"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
@@ -287,6 +276,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Flowering Peach
@@ -335,7 +330,6 @@ No pre-Broadway engagement recorded.
 | Rachel | Janice Rule |
 | Second Old Man | Sidney Kay |
 | Shem | Martin Ritt |
-| Shem | Martin Ritt |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -377,7 +371,6 @@ No guest appearances recorded.
 | Lighting Designer | Feder |
 | Scenic Design | Mordecai Gorelik |
 | Scenic Designer | Mordecai Gorelik |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management

@@ -150,9 +150,6 @@ people:
       name: "Tharon Musser"
       person_id: "103653"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theater 1967"
       person_id: "pbp-theater1967"
@@ -160,9 +157,6 @@ people:
       name: "Theater 1967 (Richard Barr, Clinton Wilder)"
       person_id: "ibdbp-theater1967richardbarrclintonwilder"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Alix Jeffry"
       person_id: "3628"
@@ -377,10 +371,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -472,7 +470,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theater 1967, Theater 1967 (Richard Barr, Clinton Wilder) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -487,7 +484,6 @@ No music credits recorded.
 | Prod. Assistant to Miss Musser | David F Segal |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Joseph Cali |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. ritman | Charles Bailey |
 | business manager | Michael Kasdan |
 | general manager | Michael Goldreyer |
@@ -506,7 +502,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Alix Jeffry |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

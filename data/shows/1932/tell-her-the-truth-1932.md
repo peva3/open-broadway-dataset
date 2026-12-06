@@ -225,10 +225,6 @@ people:
       name: "Henry Thomas"
       person_id: "46414"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Joseph Teichner Studios"
       person_id: "60053"
@@ -316,6 +312,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tell Her the Truth
@@ -403,7 +405,6 @@ No guest appearances recorded.
 | Costume Designer | Jay-Thorpe |
 | Scenic Design | Joseph Teichner Studios |
 | Scenic Designer | Joseph Teichner Studios |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Joseph Teichner Studios |
 
 ## Producing and Management

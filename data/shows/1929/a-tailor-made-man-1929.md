@@ -223,9 +223,6 @@ people:
       name: "Priestly Morrison"
       person_id: "90400"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "W. R. Kane, Inc"
       person_id: "pbp-wrkaneinc"
@@ -291,6 +288,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # A Tailor-Made Man
@@ -386,7 +386,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | W. R. Kane, Inc |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

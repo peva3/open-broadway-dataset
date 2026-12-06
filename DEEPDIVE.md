@@ -1,13 +1,15 @@
-# DEEPDIVE.md — Broadway Charts
+# DEEPDIVE.md — Open Broadway Dataset
 
 Living architecture narrative. Update it when the shape of the system changes.
 
 ## System overview
 
-Broadway Charts is a data project with a website attached, not the other way
-round. The canonical artefact is a directory of markdown files, one per Broadway
-production. Everything downstream — JSON exports, SQLite, the infographic site,
-the Docker image — is derived and disposable.
+The Open Broadway Dataset is a corpus first. The canonical artefact is a
+directory of markdown files, one per Broadway production. Everything downstream
+— JSON exports, SQLite, a relational store, a website — is derived and
+disposable. The read API and frontend live in the separate private
+`open-broadway-web` repository and import this corpus; they are not part of this
+repository.
 
 ```
 third-party extracts              pipeline                        outputs
@@ -75,11 +77,6 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
    writes front matter plus tables.
 12. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
    `data/shows/undated/`.
-13. `web.importer` loads those files into SQLAlchemy tables and then runs
-   `entity.plan_merges()`: person rows whose normalized names collide collapse
-   into the seed id (or the id with most credits), credits and award links are
-   reassigned, and the retired id is kept in `person_aliases` so old links still
-   resolve.
 
 ## Key decisions
 
@@ -351,7 +348,7 @@ Sources allocate ids independently, so the seed, Playbill and BroadwayWorld can
 each hold the same human under a different key. The importer merges rows whose
 normalized names match (case, accents, punctuation and generational suffixes
 folded) and picks the seed id, else the id with more credits. The retired id
-lands in `person_aliases`, so `/api/people/<old-id>` still returns the canonical
+lands in `person_aliases`, so a retired id can still resolve to the canonical
 person. This is deliberately coarse: two different people who share an exact
 name are merged too, and name variants such as *Max Hoffman Sr.* and
 *Max Hoffmann* stay apart. Aliases keep the merge reversible, and a curated
@@ -678,40 +675,12 @@ and the pre-1927 rows stay available in the raw extract for a later decision.
   (1990–2016) fills any week Playbill misses. If a series still stops early, the
   file says so under Box Office; it does not imply the run ended.
 
-### 2026-12-01 — Web layer keeps Markdown authoritative
+### 2026-12-06 — Web app and read API moved out
 
-The read API imports rendered Markdown into PostgreSQL-shaped tables
-(`src/broadway_charts/web/`) instead of making the database the seed. Markdown
-stays reviewable in git and downloadable as the published archive; a nightly
-export can rebuild the store from scratch. Typed relations cover queries
-(productions, credits, awards, weeks), while flags, gaps and source lists stay
-JSON. Guest appearances are their own table, never folded into cast. The
-frontend is a Next.js App Router shell that reads the API; charts and the
-proposal workflow build on top of this seam rather than changing the data model
-again.
-
-The wire format is described once, in `web/schemas.py` Pydantic models attached
-as `response_model`. Those models become the OpenAPI schema, and
-`scripts/generate_client.py` turns that schema into `web/lib/api-types.ts`; a
-test fails when the committed client is stale. This exists because two real
-bugs (a lost `synopsis` field and an `award` column that held the prize instead
-of the body) were shape drift between layers that a generated client makes
-impossible to introduce silently. `export-web` writes the same rows as compact
-JSON for static consumers and for diffing two imports.
-
-### 2026-12-01 — Search is a folded key, not Postgres FTS
-
-Every searchable row carries a `search_key`: the name or title with accents
-stripped, casefolded and reduced to `[a-z0-9 ]`. Search is a `LIKE '%q%'` over
-that column, with prefix matches ranked first. This replaces the planned
-`pg_trgm`/`tsvector` work for a concrete reason: the tables hold 7,360
-productions, 91,066 people and 223 venues, so a scan is microseconds, and the
-dictionary is names rather than prose — stemming and token ranks add nothing to
-"who played X". Folding in Python also keeps SQLite (tests, local dev) and
-PostgreSQL (deployment) byte-identical in behaviour, which a `tsvector` column
-cannot promise. The tradeoff is deliberate and reversible: `search_key` is
-derived, so a real FTS index can be added later from the same column without
-touching the API contract.
+The read API, relational importer, search index and Next.js frontend now live
+in the separate `open-broadway-web` repository. This repository keeps the
+markdown corpus, the generator, the source pipeline and the dataset docs; the
+web repository consumes the rendered files.
 
 ### 2026-12-02 — Printed programmes supply staff, but the archive barely holds Broadway ones
 

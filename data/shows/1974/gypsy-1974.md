@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chowsie"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rose"
       performer: "Angela Lansbury"
       person_id: "4963"
@@ -580,12 +573,6 @@ people:
       name: "Joseph Beruh"
       person_id: "59423"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Bonnie Walker"
       person_id: "12453"
@@ -834,10 +821,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -881,7 +872,6 @@ No pre-Broadway engagement recorded.
 | Balloon Girl | Donna Marie Asbury |
 | Boston; Bougeron-Cochon | Serhij Bohdan |
 | Bougeron-Cochon | Serhij Bohdan |
-| Chowsie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chowsie | Peewee |
 | Cigar | John C Becher |
 | Cigar; Kringelein; Uncle Jocko | John C Becher |
@@ -1023,8 +1013,6 @@ No guest appearances recorded.
 | assistant to mr. laurents | Robert W Pitman |
 | company manager | Charles Willard |
 | dance captain | Bonnie Walker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Earl Shendell |
 | production photographer | Martha Swope |
 | production stage manager | Kathleen A Sullivan |
@@ -1047,7 +1035,6 @@ No orchestra credits recorded.
 | Poster Design | Hilary Knight |
 | Suggested By The Memoirs | Gypsy Rose Lee |
 | associate to barry m. brown and fritz holt | Amos Abrams |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -276,12 +276,6 @@ people:
       name: "Eddie Kulukundis"
       person_id: "26769"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Alpert  LeVine"
       person_id: "4025"
@@ -403,7 +397,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Once a Catholic
@@ -528,10 +525,8 @@ No music credits recorded.
 | Press Representative | Mark Goldstaub |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Audrey Koran |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Linda Beckett |
 | company manager | Douglas C Baker |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Alpert  LeVine |
 | production photographer | Martha Swope |
 | production stage manager | Robert Vandergriff |

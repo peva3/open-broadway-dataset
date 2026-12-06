@@ -222,9 +222,6 @@ people:
       name: "Donald Flamm"
       person_id: "24239"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Herman Magidson"
       person_id: "46818"
@@ -291,6 +288,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # What Did We Do Wrong?
@@ -400,7 +403,6 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Bill Doll &amp; Company, Inc. |
 | Production Stage Manager | Herman Magidson |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Herman Magidson |
 
 ## Orchestra

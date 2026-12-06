@@ -43,9 +43,6 @@ people:
       name: "George H Corey"
       person_id: "38835"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Experimental Theatre, Inc."
       person_id: "pbp-theexperimentaltheatreinc"
@@ -110,6 +107,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Not in Our Stars
@@ -167,7 +167,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Experimental Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

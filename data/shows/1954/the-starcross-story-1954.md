@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Trenchard"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -226,6 +219,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Starcross Story
@@ -260,7 +256,6 @@ No pre-Broadway engagement recorded.
 | Christine Starcross | Lynn Bailey |
 | Ellen | Una O'Connor |
 | George Phillips | Christopher Plummer |
-| James Trenchard | Anthony Ross |
 | James Trenchard | Anthony Ross |
 | Jean Benson (Halliday) | Doris Patston |
 | Lady Starcross | Eva Le Gallienne |

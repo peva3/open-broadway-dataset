@@ -247,20 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Stag"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Maurice"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Patrolman Gray"
       performer: "Robert F Simon"
       person_id: "94080"
@@ -316,9 +302,6 @@ people:
       name: "Millia Davenport"
       person_id: "79970"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Elia Kazan"
       person_id: "29305"
@@ -408,6 +391,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill"
     fields:
       - "awards"
@@ -460,7 +446,6 @@ No pre-Broadway engagement recorded.
 | Man With a Pail | Lou Gilbert |
 | Matt | Louis A Florence |
 | Maurice | Kevin McCarthy |
-| Maurice | Kevin Mccarthy |
 | Mildred | June March |
 | Min | June Walker |
 | Mort | Richard Waring |
@@ -471,7 +456,6 @@ No pre-Broadway engagement recorded.
 | Second Man | Joseph Adams |
 | Second Woman | Rose Steiner |
 | Sissie | Leila Ernst |
-| Stag | Karl Malden |
 | Stag | Karl Malden |
 | Stew | John Sweet |
 | The Breadman | Peter Hobbs |
@@ -521,7 +505,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Elia Kazan, Harold Clurman, The Playwrights' Company |
 | producer | Elia Kazan |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Spooner"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Hirst; Spooner"
       performer: "Ron Randell"
@@ -133,9 +126,6 @@ people:
       name: "John Bury"
       person_id: "57003"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Frank Milton"
       person_id: "35778"
@@ -432,10 +422,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -475,7 +469,6 @@ No pre-Broadway engagement recorded.
 | Foster | Michael Kitchen |
 | Foster | "iii" Michael Miller |
 | Hirst | Ralph Richardson |
-| Spooner | John Gielgud |
 | Spooner | John Gielgud |
 | Spooner | Ron Randell |
 
@@ -523,7 +516,6 @@ No music credits recorded.
 | Producer | Robert Whitehead, Roger L Stevens |
 | producer | Robert Whitehead |
 | producer (in association with) | Frank Milton |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

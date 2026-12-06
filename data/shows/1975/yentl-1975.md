@@ -443,9 +443,6 @@ people:
       name: "Patrik Moreton"
       person_id: "87284"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Moe Septee"
       person_id: "81460"
@@ -468,9 +465,6 @@ people:
       name: "The Chelsea Theatre Center of Brooklyn"
       person_id: "ibdbp-thechelseatheatrecenterofbrooklyn"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Betty Lee Hunt"
       person_id: "10692"
@@ -720,10 +714,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -870,7 +867,6 @@ No guest appearances recorded.
 | Original Producer | The Chelsea Theatre Center of Brooklyn |
 | Producer | Cheryl Crawford, Moe Septee, Mrs. Victor H. Potamkin, The Chelsea Theater Center |
 | producer | Moe Septee |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -882,7 +878,6 @@ No guest appearances recorded.
 | General Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Clint Jakeman |
 | Stage Manager | Clint Jakeman, Richard Manheim |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | general manager | Paul B Berkowsky |
 | general press representative | Betty Lee Hunt |

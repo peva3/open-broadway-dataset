@@ -401,9 +401,6 @@ people:
       name: "Gary Labriola"
       person_id: "37728"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Alec Timerman"
       person_id: "2400"
@@ -751,6 +748,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -903,7 +906,6 @@ No guest appearances recorded.
 | casting | Jay Binder |
 | company manager | Judith Drasner |
 | dance captain | Alec Timerman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Richard Tyndall |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Karl Lengel |

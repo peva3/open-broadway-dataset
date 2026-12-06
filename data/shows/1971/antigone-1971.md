@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chorus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Choragos"
       performer: "Charles Cioffi"
       person_id: "16086"
@@ -215,10 +208,6 @@ people:
       name: "Lukas Foss"
       person_id: "70157"
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Sophocles"
       person_id: "pbp-sophocles"
@@ -267,9 +256,6 @@ people:
       name: "John Gleason"
       person_id: "57561"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -354,7 +340,11 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Antigone
@@ -388,7 +378,6 @@ No pre-Broadway engagement recorded.
 | Choragos | Charles Cioffi |
 | Chorus | David Little |
 | Chorus | Diana Kirkwood |
-| Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Chorus | Myra Rubin |
 | Chorus | George Van Den Houten |
 | Creon | Philip Bosco |
@@ -458,7 +447,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

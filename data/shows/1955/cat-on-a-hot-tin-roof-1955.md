@@ -400,7 +400,7 @@ awards:
     note: "by Tennessee Williams. Produced by The Playwrights' Company"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-scenic-designer-03"
+  - id: "tony-1956-scenic-designer-03-bway-11362"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -477,10 +477,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -624,7 +628,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | assistant (to mr. kazan) | Jean Stein |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

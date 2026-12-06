@@ -205,13 +205,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ben Gant"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Patience Cleveland"
       person_id: "86893"
@@ -315,10 +308,6 @@ people:
       role: "Director"
       name: "George Roy Hill"
       person_id: "39335"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -546,7 +535,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-costume-designer-02"
+  - id: "tony-1958-costume-designer-02-bway-322952"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -599,7 +588,7 @@ awards:
     note: "by Ketti Frings. Produced by Kermit Bloomgarden and Theatre 200, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-03"
+  - id: "tony-1958-scenic-designer-03-bway-322952"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -690,10 +679,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -724,7 +716,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Ben Gant | Arthur Hill |
 | Ben Gant | Arthur Hill |
 | Dr. McGuire | Victor Kilian |
 | Eliza Gant | Jo Van Fleet |
@@ -814,7 +805,6 @@ No music credits recorded.
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
 | lighting designer | Jo Mielziner |
 

@@ -697,12 +697,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Kat and the Kings
@@ -891,7 +895,6 @@ No guest appearances recorded.
 | Photographer | Jill Furmanovsky, Johan Wilke |
 | Produced by Special Arrangement with | Lee Menzies, Nick Salmon, Paul Elliott |
 | Produced in Association with | David Kramer, Kardana Productions, Marc Routh, Renaye Kramer, Richard Frankel, Taliep Petersen, Willette Murphy Klausner |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

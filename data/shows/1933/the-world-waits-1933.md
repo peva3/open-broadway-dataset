@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Kelly"
-      performer: "Donald Gallaher"
-      person_id: "76446"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "McGregor"
       performer: "Charles K Gerard"
       person_id: "16545"
@@ -268,6 +261,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The World Waits
@@ -308,7 +307,6 @@ No pre-Broadway engagement recorded.
 | Jenks | Victor Beecroft |
 | Jenks | Victor Beercroft |
 | Johansen | John Fredrik |
-| Kelly | Donald Gallaher |
 | Kelly | Donald Gallaher |
 | McGregor | Charles Gerrard |
 | McGregor | Charles K Gerard |

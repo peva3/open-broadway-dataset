@@ -261,9 +261,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Eve Skina"
       person_id: "32785"
@@ -295,12 +292,6 @@ people:
       name: "Robert Pesola"
       person_id: "94658"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -485,6 +476,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -601,7 +598,6 @@ No music credits recorded.
 | Producer | BMP Productions, Eve Skina, John Roach, Martin Markinson, Mike Merrick, Richmond Crinkley, Tina Chen |
 | associate producer | Robert Pesola |
 | producer | Eve Skina |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -615,11 +611,9 @@ No music credits recorded.
 | Production Associate | Scott Green |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Jody Boese |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mary Colquhoun |
 | company manager | David Hedges |
 | general manager | Brent Peek Productions |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production associate | Scott Green |
 | production photographer | Martha Swope |
 | production stage manager | Fred Reinglas |
@@ -637,7 +631,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The Royal Shakespeare Company |
 | Speech Consultant | Elizabeth Smith |
 | speech consultant | Elizabeth Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

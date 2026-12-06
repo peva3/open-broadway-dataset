@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Pete"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Helen"
       performer: "Denise Lute"
       person_id: "22971"
@@ -356,12 +349,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Monday After the Miracle
@@ -399,7 +395,6 @@ No pre-Broadway engagement recorded.
 | John | William Converse Roberts |
 | Pete | Matt McKenzie |
 | Pete | "ii" Matt Mckenzie |
-| Pete | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -489,7 +484,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Finger Spelling, Orientation and Mobility Consultant | Julie K. Balassa |
 | associate to mr. harris | Nancy Simmons |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

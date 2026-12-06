@@ -50,9 +50,6 @@ people:
       name: "Ruth Draper"
       person_id: "97131"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Bowden, Barr and Bullock"
       person_id: "pbp-bowdenbarrandbullock"
@@ -135,6 +132,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ruth Draper
@@ -200,7 +203,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Bowden, Barr and Bullock |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

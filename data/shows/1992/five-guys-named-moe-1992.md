@@ -337,9 +337,6 @@ people:
       name: "Marie Renee Foucher"
       person_id: "73672"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
@@ -882,13 +879,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1024,7 +1025,6 @@ No guest appearances recorded.
 | Original Producer | The Theatre Royal, Stratford East |
 | Producer | Cameron Mackintosh |
 | producer | Cameron Mackintosh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1121,7 +1121,6 @@ No guest appearances recorded.
 | Featured Songs with Lyrics ("What's the Use of Getting Sober") | Busby Meyers |
 | Lyrics | Louis Jordan |
 | Music | Louis Jordan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

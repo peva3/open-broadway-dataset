@@ -115,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Yeoman"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Yeoman"
       performer: "Samuel Mooney"
       person_id: "98393"
@@ -250,6 +243,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Yeomen of the Guard
@@ -282,7 +281,6 @@ No pre-Broadway engagement recorded.
 | Dame Carruthers | Dorothy Gill |
 | Elsie Maynard | Muriel Dickson |
 | First Citizen | C William Morgan |
-| First Yeoman | Robert Wilson |
 | First Yeoman | Robert Wilson |
 | Jack Point | Martyn Green |
 | Kate | Kathleen Frances |

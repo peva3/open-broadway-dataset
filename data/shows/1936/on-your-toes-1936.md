@@ -464,13 +464,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Vassilli"
-      performer: "Robert Sidney"
-      person_id: "99439"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lola; Lady of the Ballet"
       performer: "Betty Anne Smith"
       person_id: "pbp-bettyannesmith"
@@ -757,6 +750,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On Your Toes
@@ -862,7 +861,6 @@ No pre-Broadway engagement recorded.
 | Singer | Guy Stanion |
 | Snoopy | William Wadsworth |
 | Thug | Nick Dennis |
-| Vassilli | Robert Sidney |
 | Vassilli | Robert Sidney |
 | Vera Barnova | Tamara Geva |
 | Young Phil Dolan III | Tyrone Kearney |

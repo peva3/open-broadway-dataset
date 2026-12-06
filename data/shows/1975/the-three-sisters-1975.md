@@ -347,9 +347,6 @@ people:
       name: "John Quaglia"
       person_id: "58371"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Acting Company"
       person_id: "103661"
@@ -455,6 +452,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Three Sisters
@@ -574,7 +578,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Acting Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

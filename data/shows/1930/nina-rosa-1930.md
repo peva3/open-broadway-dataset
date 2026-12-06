@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Corinna"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "A Leadman"
       person_id: "265"
@@ -792,9 +785,6 @@ people:
       name: "Orry Kelly"
       person_id: "86174"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -867,6 +857,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Nina Rosa
@@ -902,7 +898,6 @@ No pre-Broadway engagement recorded.
 | Chinaman; Ensemble | Richard Koch |
 | Chiqita; Gaucho Dancer | Cortez and Peggy |
 | Choclo; Ensemble | Katherine Skidmore |
-| Corinna | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Corrina | Armida |
 | Dick | George Kirk |
 | Dolores | Evelyn King |
@@ -1044,7 +1039,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

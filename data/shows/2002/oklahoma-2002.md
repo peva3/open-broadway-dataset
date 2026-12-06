@@ -752,12 +752,6 @@ people:
       name: "Nancy Thun"
       person_id: "83600"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Matthew Dalco"
       person_id: "76678"
@@ -780,9 +774,6 @@ people:
       name: "Matthew Dalco"
       person_id: "76678"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Alan Wasser Associates"
       person_id: "1954"
@@ -1856,13 +1847,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2083,8 +2078,6 @@ No guest appearances recorded.
 | Producer | Cameron Mackintosh |
 | executive producer | Matthew Dalco |
 | producer | Theatre |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2120,7 +2113,6 @@ No guest appearances recorded.
 | general press representative | The Publicity Office |
 | music preparation | Miller Music Services |
 | musical coordinator | John Miller |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mahlon Kruse |
 | production supervisor | Mitchell Lemsky |
 | promotions | Hugh Hysell Communications |
@@ -2178,7 +2170,6 @@ No guest appearances recorded.
 | Rope Instructor (U.S.) | Angelo Iodice |
 | Set Design | Anthony Ward |
 | rehearsal pianist | Matthew Sklar |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

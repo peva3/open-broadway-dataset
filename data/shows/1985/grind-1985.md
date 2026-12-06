@@ -571,9 +571,6 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Beverley Randolph"
       person_id: "10917"
@@ -982,13 +979,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1166,7 +1167,6 @@ No guest appearances recorded.
 | Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | William Kirk |
 | company manager | Sally Campbell |
 | dance captain | Dwight Baxter |

@@ -995,7 +995,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-costume-designer-04"
+  - id: "tony-1958-costume-designer-04-bway-6327"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -1029,7 +1029,7 @@ awards:
     note: "Book by Al Morgan and José Ferrer, music and lyrics by Jay Livingston and Ray Evans. Produced by Howard Merrill and Theatre Corporation of America"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-scenic-designer-03"
+  - id: "tony-1958-scenic-designer-03-bway-6327"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -1109,10 +1109,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

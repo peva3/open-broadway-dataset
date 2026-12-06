@@ -272,10 +272,6 @@ people:
       name: "John Dexter"
       person_id: "57270"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
@@ -449,6 +445,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Unknown Soldier and His Wife
@@ -556,7 +559,6 @@ No guest appearances recorded.
 | Scenic Design | Motley |
 | Scenic Designer | Motley |
 | lighting designer | Jules Fisher |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

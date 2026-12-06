@@ -211,9 +211,6 @@ people:
       name: "Nick Scandalios"
       person_id: "84711"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Aurora Productions"
       person_id: "7773"
@@ -431,13 +428,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -552,7 +552,6 @@ No guest appearances recorded.
 | Stage Manager | Denise Yaney |
 | casting | Meg Simon |
 | company manager | Susan Sampliner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bill Evans +Associates |
 | production stage manager | Fred Reinglas |
 | production supervisor | Aurora Productions |
@@ -564,9 +563,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

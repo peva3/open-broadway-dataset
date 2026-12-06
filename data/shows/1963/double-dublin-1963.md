@@ -127,9 +127,6 @@ people:
       name: "Herbert Senn"
       person_id: "46718"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Josephine Forrestal"
       person_id: "pbp-josephineforrestal"
@@ -222,6 +219,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Double Dublin
@@ -295,7 +298,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Josephine Forrestal, Josephine Forrestal Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

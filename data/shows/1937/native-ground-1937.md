@@ -124,9 +124,6 @@ people:
       name: "Feder"
       person_id: "pbp-feder"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Experimental Theatre of the Federal Theatre Project of the WPA"
       person_id: "pbp-experimentaltheatreofthefederaltheatreprojectofthewpa"
@@ -188,6 +185,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Native Ground
@@ -265,7 +268,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Experimental Theatre of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

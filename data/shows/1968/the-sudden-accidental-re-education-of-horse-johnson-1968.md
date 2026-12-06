@@ -234,6 +234,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Sudden & Accidental Re-Education of Horse Johnson

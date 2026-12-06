@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "David Crampton"
-      performer: "Gary Merrill"
-      person_id: "90501"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Russell Nype"
       person_id: "96984"
@@ -313,12 +306,6 @@ people:
       name: "Ray Larsen"
       person_id: "pbp-raylarsen"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "sound consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Barbara Darwall"
       person_id: "8195"
@@ -979,13 +966,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1028,7 +1018,6 @@ No pre-Broadway engagement recorded.
 | Cora Swanson | Teresa Wright |
 | David Crampton | Gary Merrill |
 | David Crampton | Jonathan Farwell |
-| David Crampton | Gary Merrill |
 | Esther Crampton | Harriet Rogers |
 | Esther Crampton | Maureen O'Sullivan |
 | Homer Bolton | Daniel Ziske |
@@ -1117,12 +1106,10 @@ No music credits recorded.
 | Production Stage Manager | Marnel Sumner |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | Ellen Raphael |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | general manager | Barbara Darwall |
 | general press representative | Joshua Ellis |
 | production stage manager | Marnel Sumner |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Ellen Raphael |
 
 ## Orchestra
@@ -1134,7 +1121,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Poster Design | Gilbert Lesser |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -47,10 +47,7 @@ people:
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
-  producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  producers: []
   crew: []
   orchestra: []
   replacements: []
@@ -176,9 +173,7 @@ No design credits recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No producing and management credits recorded.
 
 ## Stage Crew
 

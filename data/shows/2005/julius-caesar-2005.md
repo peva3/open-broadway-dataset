@@ -936,6 +936,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1169,7 +1176,6 @@ No orchestra credits recorded.
 | Special Effects | Angelina Avallone, Gregory Meeh |
 | Vocal Consultant | Elizabeth Smith |
 | assistant (to stuart thompson) | Caroline Prugh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal consultant | Elizabeth Smith |
 
 ## Box Office

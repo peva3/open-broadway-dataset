@@ -65,10 +65,6 @@ people:
       name: "Michael Flanders"
       person_id: "78664"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "production designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -106,9 +102,6 @@ people:
       name: "Davina Crawford"
       person_id: "22460"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Angus McBean"
       person_id: "5055"
@@ -234,6 +227,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # At the Drop of Another Hat
@@ -305,7 +304,6 @@ No direction and choreography credits recorded.
 | Sound Design | Bishop Sound and Electrical Co., Ltd. |
 | Sound Designer | Bishop Sound and Electrical Co., Ltd. |
 | production designer | Ralph Alswang |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -337,7 +335,6 @@ No direction and choreography credits recorded.
 | advertising | Ingram Ash |
 | company manager | Seymour Herscher |
 | general manager | Roy A Somlyo |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Midori Tsuji |
 | production assistant | Jan Monkhouse |
 | production associate | Hildy Parks |

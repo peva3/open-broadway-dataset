@@ -58,9 +58,6 @@ people:
       name: "Jeanne Welty"
       person_id: "54054"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theatre Chapter of the Am. Veterans' Committee"
       person_id: "pbp-theatrechapteroftheamveteranscommittee"
@@ -123,6 +120,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Mystery of Theodosia Burr
@@ -187,7 +187,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Theatre Chapter of the Am. Veterans' Committee |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

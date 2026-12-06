@@ -211,9 +211,6 @@ people:
       name: "Aaron Spivey"
       person_id: "504"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
@@ -639,13 +636,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -751,7 +752,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Bill Rollnick, Bob Boyett, Donald Keough, Eric Falkenstein, JAM Theatricals, James D'Orta, Jon Avnet, Keough Partners, Lawrence Horowitz, Max OnStage, Nancy Ellison Rollnick, National Theatre, Ostar Productions, Philip Geier, Ralph Guild, Roy Furman, Thomas S. Murphy |
 | producer | JAM Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -790,7 +790,6 @@ No orchestra credits recorded.
 | --- | --- |
 | General Management | 101 Productions, Ltd. |
 | Production Staff | Actors' Equity Association |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

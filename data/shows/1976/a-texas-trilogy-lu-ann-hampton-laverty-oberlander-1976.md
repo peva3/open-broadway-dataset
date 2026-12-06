@@ -251,9 +251,6 @@ people:
       name: "Steve Atha"
       person_id: "101472"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -426,7 +423,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Texas Trilogy: Lu Ann Hampton Laverty Oberlander
@@ -529,7 +529,6 @@ No music credits recorded.
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
 | Producer | Robert Whitehead, Roger L Stevens |
 | producer | Robert Whitehead |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

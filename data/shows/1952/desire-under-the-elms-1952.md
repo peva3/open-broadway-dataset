@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ephraim Cabot"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -235,9 +228,6 @@ people:
       name: "Mordecai Gorelik"
       person_id: "81777"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
@@ -346,6 +336,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Desire Under the Elms
@@ -381,7 +377,6 @@ No pre-Broadway engagement recorded.
 | Abbie Putnam | Carol Stone |
 | Another Man | John McLiam |
 | Eben Cabot | Douglas Watson |
-| Ephraim Cabot | Karl Malden |
 | Ephraim Cabot | Karl Malden |
 | Fiddler | Mark Gordon |
 | Man | Charles Aidman |
@@ -445,7 +440,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

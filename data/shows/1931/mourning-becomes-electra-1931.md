@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lavinia Mannon"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ira Mackel; Everett Hills"
       performer: "Oliver Putnam"
       person_id: "85988"
@@ -226,9 +219,6 @@ people:
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
@@ -298,6 +288,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mourning Becomes Electra
@@ -344,7 +340,6 @@ No pre-Broadway engagement recorded.
 | Ira Mackel; Everett Hills | Oliver Putnam |
 | Joe Silva | Grant Gordon |
 | Josiah Borden | James Boshell |
-| Lavinia Mannon | Alice Brady |
 | Lavinia Mannon | Alice Brady |
 | Louisa Ames | Bernice Elliott |
 | Minnie | Emily Lorraine |
@@ -395,7 +390,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Theatre Guild |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

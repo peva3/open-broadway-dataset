@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Choral Group"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Danny Kaye"
       person_id: "21182"
@@ -202,6 +195,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Danny Kaye
@@ -230,7 +229,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Choral Group | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | The Dunhills |
 | Performer | Family |
 | Performer | Danny Kaye |
@@ -302,7 +300,6 @@ No producing and management credits recorded.
 | --- | --- |
 | Girls' Fashions | Mr. Mort |
 | Public Relations | Rogers &amp; Cowan, Inc. |
-| public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

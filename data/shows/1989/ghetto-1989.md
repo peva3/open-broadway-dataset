@@ -392,16 +392,10 @@ people:
       name: "Leslie McGovern"
       person_id: "66732"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "A Robert Scott"
       person_id: "319"
@@ -601,13 +595,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -738,7 +735,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -757,7 +753,6 @@ No guest appearances recorded.
 | Ventriloquism Coach | George Schindler |
 | advertising | The Golden Group |
 | associate company manager | William Schaeffer |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | Susan Elrod |
 | fight captain | William Verderber |
@@ -777,7 +772,6 @@ No orchestra credits recorded.
 | English Lyrics | Jeremy Sams |
 | Translation Commissioned by and London Premiere | National Theatre |
 | Translator | David Lan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

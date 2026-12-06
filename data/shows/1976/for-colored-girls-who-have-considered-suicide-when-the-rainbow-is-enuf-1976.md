@@ -259,12 +259,6 @@ people:
       name: "Judy Dearing"
       person_id: "60773"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
@@ -548,10 +542,14 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -671,8 +669,6 @@ No guest appearances recorded.
 | Producer | Joseph Papp, Woodie King, Woodie King Jr. |
 | associate producer | Bernard Gersten |
 | producer | Joseph Papp |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -706,7 +702,6 @@ No orchestra credits recorded.
 | Arranged and Directed | Oz Scott |
 | Music for "I Found God in Myself" | Diana Wharton |
 | Produced in Association with | The New Federal Theatre of New York |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

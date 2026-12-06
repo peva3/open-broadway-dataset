@@ -264,12 +264,6 @@ people:
       name: "Alan J Schuster"
       person_id: "1846"
   crew:
-    - role: "stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Chapman Roberts"
       person_id: "15817"
@@ -418,6 +412,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -551,13 +552,11 @@ No guest appearances recorded.
 | General Press Representative | Jacksina and Freedman |
 | Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | Stage Manager | William D. Buxton, Jr. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | David Brunetti |
 | casting | Chapman Roberts |
 | company manager | Paul Matwiow |
 | general press representative | Jacksina and Freedman |
 | production stage manager | Zoya Wyeth |
-| stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

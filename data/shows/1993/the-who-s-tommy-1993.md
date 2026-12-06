@@ -916,12 +916,6 @@ people:
       name: "Paul Vershbow"
       person_id: "88064"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Dodger Theatricals"
       person_id: "23694"
@@ -959,9 +953,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -2360,13 +2351,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2612,10 +2607,8 @@ No guest appearances recorded.
 | Original Producer | LaJolla Playhouse |
 | Producer | Dodger Productions, Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Scott Zeiger |
 | producer | Dodger Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2653,7 +2646,6 @@ No guest appearances recorded.
 | company manager | Sandy Carlson |
 | dance captain | Lisa Leguillou |
 | dialect coach | Elizabeth Smith |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | music preparation | Donald Oliver |
 | musical coordinator | John Miller |
@@ -2701,7 +2693,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus, Marc Bryan Brown |
 | Special Effects | Gregory Meeh |
 | Video Design | batwin + robin productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | video | Inc. Batwin & Robin Productions |
 
 ## Box Office

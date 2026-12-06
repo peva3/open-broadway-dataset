@@ -286,9 +286,6 @@ people:
       name: "Peter Larkin"
       person_id: "89287"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Schuyler Watts"
       person_id: "98917"
@@ -417,7 +414,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
-  - id: "tony-1954-scenic-designer-00"
+  - id: "tony-1954-scenic-designer-00-bway-322870"
     award: "tony"
     year: 1954
     category: "Scenic Designer"
@@ -492,10 +489,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -605,7 +605,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Schuyler Watts |
 
 ## Stage Crew

@@ -168,10 +168,6 @@ people:
       name: "Arthur Sircom"
       person_id: "7309"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Paul Morrison"
       person_id: "87854"
@@ -279,6 +275,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mrs. January and Mr. X
@@ -357,7 +359,6 @@ No music credits recorded.
 | Costume Designer | Adrian |
 | Scenic Design | Paul Morrison |
 | Scenic Designer | Paul Morrison |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management

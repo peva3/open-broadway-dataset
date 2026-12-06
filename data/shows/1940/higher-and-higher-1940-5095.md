@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sharkey"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dottie"
       performer: "Billie Worth"
       person_id: "11441"
@@ -757,6 +750,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Higher and Higher
@@ -849,7 +848,6 @@ No pre-Broadway engagement recorded.
 | Sandy Moore; Sandy Moore | Shirley Ross |
 | Scullery Maid | Marie Louise Quevli |
 | Scullery Maid; Scullery Maid; Singing Girl | Marie Louise Quevli |
-| Sharkey | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sharkey | Sharkey |
 | Singing Boy | William Geery |
 | Singing Boy; Soda Jerker; Soda Jerker; Truckman; Truckman | Robert Rounseville |

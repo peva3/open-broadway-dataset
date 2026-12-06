@@ -358,9 +358,6 @@ people:
       name: "J Roy Helland"
       person_id: "49744"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Bill Dyer"
       person_id: "11111"
@@ -398,9 +395,6 @@ people:
       name: "Dick De Benedictis"
       person_id: "23455"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -611,13 +605,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -750,7 +747,6 @@ No guest appearances recorded.
 | associate producer | Peter Neufeld |
 | executive producer | James L Stewart |
 | producer | Bill Dyer |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -771,7 +767,6 @@ No guest appearances recorded.
 | associate general manager | Douglas C Baker |
 | casting | Barry Moss |
 | company manager | Mark Andrews |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | music contractor | John Monaco |
 | production photographer | Peter Cunningham |

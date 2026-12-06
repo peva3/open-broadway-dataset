@@ -114,10 +114,6 @@ people:
       name: "Stuart Bishop"
       person_id: "101809"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Sara Brook"
       person_id: "98610"
@@ -146,9 +142,6 @@ people:
       name: "David R. \"Tex\" Ballou"
       person_id: "pbp-davidrtexballou"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "William F. De Seta"
       person_id: "pbp-williamfdeseta"
@@ -221,6 +214,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Candyapple
@@ -295,14 +294,12 @@ No music credits recorded.
 | Scenic Design | David R. "Tex" Ballou |
 | Scenic Designer | David R. "Tex" Ballou |
 | costume designer | Sara Brook |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Producer | William F. De Seta |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

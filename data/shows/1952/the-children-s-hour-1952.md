@@ -308,6 +308,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Children's Hour
@@ -431,7 +434,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Radio and TV Representative | Maxine Keith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

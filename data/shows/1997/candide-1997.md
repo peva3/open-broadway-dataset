@@ -558,10 +558,6 @@ people:
       name: "Jeffrey Huard"
       person_id: "54308"
     - department: "writing"
-      role: "source material (based on novel)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "adaptation"
       name: "Hugh Wheeler"
       person_id: "47748"
@@ -697,9 +693,6 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Beth Russell"
       person_id: "10340"
@@ -1258,13 +1251,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1467,7 +1463,6 @@ No guest appearances recorded.
 | Production Assistant | Erica Schwartz, Jason Brouillard, Joshua Halperin |
 | Production Supervisor | Clayton Phillips |
 | Stage Manager | Andrew Fenton, Bonnie Panson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robbie Young |
 | casting | Beth Russell |
 | company manager | Jim Brandeberry |
@@ -1525,7 +1520,6 @@ No guest appearances recorded.
 | Photographer | Catherine Ashmore, Michael Cooper |
 | Provided Acrobatic Dancers | Antigravity, Inc. |
 | Set Design | Clarke Dunham |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

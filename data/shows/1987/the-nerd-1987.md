@@ -294,9 +294,6 @@ people:
       name: "Susan Rose"
       person_id: "ibdbp-susanrose"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Daniel R Bauer"
       person_id: "21045"
@@ -693,6 +690,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -820,7 +823,6 @@ No music credits recorded.
 | General Press Representative | Adrian Bryan Brown, Josh Ellis, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Robert Bennett, Robert T Bennett |
 | Stage Manager | Daniel R Bauer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Deborah Brown |
 | company manager | Susan Gustafson |
 | general manager | Inc. Theatrepop |

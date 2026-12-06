@@ -229,9 +229,6 @@ people:
       name: "Richard Martini"
       person_id: "92962"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -580,12 +577,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Dame Edna: The Royal Tour
@@ -695,7 +695,6 @@ No direction and choreography credits recorded.
 | Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James W Gibbs |
 | Stage Manager | Michele M Trimble |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Soloway  Levy |
 | marketing | The Karpel Group |
 | press representative | Kevin P McAnarney |
@@ -718,7 +717,6 @@ No direction and choreography credits recorded.
 | Musical Arrangements | Andrew Ross |
 | Photographer | Joan Marcus |
 | Songs, Music & Lyrics | Barry Humphries |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

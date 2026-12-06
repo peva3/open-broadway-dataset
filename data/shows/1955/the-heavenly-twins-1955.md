@@ -197,7 +197,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1956-costume-designer-03"
+  - id: "tony-1956-costume-designer-03-bway-321244"
     award: "tony"
     year: 1956
     category: "Costume Designer"
@@ -239,6 +239,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

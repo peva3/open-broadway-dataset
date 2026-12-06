@@ -617,14 +617,6 @@ people:
       name: "Zoya Leporska"
       person_id: "112640"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Harry Green"
       person_id: "44003"
@@ -956,7 +948,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-stage-technician-00"
+  - id: "tony-1956-stage-technician-00-bway-4166"
     award: "tony"
     year: 1956
     category: "Stage Technician"
@@ -999,6 +991,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1172,8 +1171,6 @@ No guest appearances recorded.
 | Sound Designer | Harry Green |
 | assistant to the designer (costumes) | Hazel Roy |
 | assistant to the designer (scenery) | Klaus Holm |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/costumes | Jean Eckart |
 | sound designer | Harry Green |
 
@@ -1221,7 +1218,6 @@ No orchestra credits recorded.
 | From the novel "The Year the Yankees Lost the Pennant" | Douglass Wallop |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

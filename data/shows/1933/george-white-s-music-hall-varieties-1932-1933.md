@@ -674,10 +674,6 @@ people:
       name: "George White"
       person_id: "39604"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Charles LeMaire"
       person_id: "16631"
@@ -878,6 +874,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # George White's Music Hall Varieties [1932]
@@ -1061,7 +1063,6 @@ No guest appearances recorded.
 | Scenic Design | Dazian's, Inc. |
 | Scenic Designer | Dazian |
 | costume designer | Charles LeMaire |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

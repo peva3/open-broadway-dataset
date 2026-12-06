@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard Coburn"
-      performer: "Dick Hogan"
-      person_id: "90496"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -246,6 +239,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Time for Elizabeth
@@ -291,7 +287,6 @@ No pre-Broadway engagement recorded.
 | Mr. Jasper | Harlan Briggs |
 | Mr. McPherson | Leonard Mudie |
 | Mr. Robinson | Kenneth Patterson |
-| Richard Coburn | Dick Hogan |
 | Richard Coburn | Dick Hogan |
 | Vivian Morgan | Sheila Bromley |
 | Walter P. Schaeffer | Russell Hicks |

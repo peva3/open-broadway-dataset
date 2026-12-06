@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sir Arthur Chavender"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -193,9 +186,6 @@ people:
       name: "Edwin J Schruers"
       person_id: "28513"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Federal Theatre Project of The WPA"
       person_id: "pbp-federaltheatreprojectofthewpa"
@@ -262,6 +252,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On the Rocks
@@ -299,7 +295,6 @@ No pre-Broadway engagement recorded.
 | Lady Chavender | Muriel Starr |
 | Mr. Glenmorrison | Donald Arbury |
 | Old Hipney | Harry Irvine |
-| Sir Arthur Chavender | Philip Bourneuf |
 | Sir Arthur Chavender | Philip Bourneuf |
 | Sir Broadfoot Basham | Lyster Chambers |
 | Sir Dexter Rightside | Edward Forbes |
@@ -348,7 +343,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Federal Theatre Project of The WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

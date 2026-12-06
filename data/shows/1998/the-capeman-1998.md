@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Santero"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Children's Choir"
       performer: "Amanda A Vacharat"
       person_id: "4166"
@@ -909,9 +902,6 @@ people:
       person_id: "44265"
   producers:
     - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
       name: "DreamWorks Records"
       person_id: "25808"
     - role: "producer"
@@ -939,9 +929,6 @@ people:
       name: "Stephen Eich"
       person_id: "101253"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate company manager"
       name: "Amy Beth Jacobs"
       person_id: "4337"
@@ -1481,13 +1468,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1588,7 +1578,6 @@ No pre-Broadway engagement recorded.
 | Sal Agrón (age 16-20) | "ii" Marc Anthony |
 | Salvador Agrón (age 36-42) | Ruben Blades |
 | Salvi Agrón (age 7) | Evan Jay Newman |
-| Santero | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Santero; Doo-Wop Group; Ensemble | Ray De La Paz |
 | Tony Hernandez | Renoly Santiago |
 | Unnamed role | Marc Anthony |
@@ -1714,7 +1703,7 @@ No guest appearances recorded.
 | Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions |
 | producer | Plenaro Productions |
 | producer (co-producer) | Stephen Eich |
-| producer (in association with) | DreamWorks Records, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | DreamWorks Records |
 
 ## Stage Crew
 
@@ -1744,7 +1733,6 @@ No guest appearances recorded.
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Devin M Keudell |
 | dance captain | Raymond Rodriguez |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Marc Silag |
 | press associate | Amy Jacobs |
 | press representative | Boneau  Bryan Brown |
@@ -1808,7 +1796,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Hector Martignon |
 | Tres / Cuatro | Nelson González |
 | saxaphone | Tim Ries |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

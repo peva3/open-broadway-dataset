@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brom \"Bones\" Van Brunt"
-      performer: "Hayes Gordon"
-      person_id: "90507"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Annie Snodgrass (Upper Birth)"
       performer: "Marjorie Oldroyd"
       person_id: "74466"
@@ -681,7 +674,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1949-scenic-designer-00"
+  - id: "tony-1949-scenic-designer-00-bway-321041"
     award: "tony"
     year: 1949
     category: "Scenic Designer"
@@ -743,10 +736,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -781,7 +777,6 @@ No pre-Broadway engagement recorded.
 | Annie Snodgrass (Upper Birth) | Marjorie Oldroyd |
 | Balt | Ray Drakeley |
 | Bertha | Margaret Ritter |
-| Brom "Bones" Van Brunt | Hayes Gordon |
 | Brom "Bones" Van Brunt | Hayes Gordon |
 | Chris | John Ward |
 | Conscience | Tyrone Kearney |

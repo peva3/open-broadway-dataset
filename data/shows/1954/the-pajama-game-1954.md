@@ -338,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer; Eddie"
       performer: "Jim Hutchison"
       person_id: "55494"
@@ -898,10 +891,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -979,7 +976,6 @@ No pre-Broadway engagement recorded.
 | Singer | Mara Landi |
 | Singer | Mary Roche |
 | Singer | Mary Stanton |
-| Singer | John Ford |
 | Singer | Ralph Farnworth |
 | Singer | Rudy Adamo |
 | Singer | Sara Dillon |
@@ -1124,7 +1120,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Roger Adams |
 | Lyrics | Jerry Ross, Richard Adler |
 | Music | Jerry Ross, Richard Adler |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

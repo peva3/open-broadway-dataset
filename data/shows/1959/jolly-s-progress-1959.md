@@ -205,10 +205,6 @@ people:
       name: "Alex Segal"
       person_id: "2546"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Gene Coffin"
       person_id: "37914"
@@ -377,6 +373,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jolly's Progress
@@ -467,7 +469,6 @@ No music credits recorded.
 | Sound Designer | Masque Sound Engineering Company |
 | costume designer | Gene Coffin |
 | scenic designer | George Jenkins |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

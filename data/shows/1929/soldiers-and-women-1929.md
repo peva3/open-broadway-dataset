@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lieutenant Donaldson"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gerneral Sir Charles Conant, K.C.B., K.C.S.I., D.S.O."
       performer: "A E Anson"
       person_id: "164"
@@ -245,6 +238,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Soldiers and Women
@@ -287,7 +286,6 @@ No pre-Broadway engagement recorded.
 | Khitmagars | Frank De Silva |
 | Khitmagars | Sarat Lahiri |
 | Kiroth | Lota |
-| Lieutenant Donaldson | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lieutenant Donaldson | G. P. Huntley, Jr. |
 | Lieutenant Mason | Reginald Sheffield |
 | Marta | Ruth Rickaby |

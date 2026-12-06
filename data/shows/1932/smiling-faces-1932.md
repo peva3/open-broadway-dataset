@@ -366,13 +366,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Monument Spleen"
-      performer: "Fred Stone"
-      person_id: "82707"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Minister; Boy"
       performer: "Rex Coover"
       person_id: "92312"
@@ -474,9 +467,6 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Messrs Shubert"
       person_id: "78339"
@@ -545,6 +535,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Smiling Faces
@@ -617,7 +613,6 @@ No pre-Broadway engagement recorded.
 | Merriel Abbott Dancer | Rose Kirsner |
 | Mildred McKay | Doris Patston |
 | Monument Spleen | Fred Stone |
-| Monument Spleen | Fred Stone |
 | Peggy Post | Dorothy Stone |
 | Perkins | Boyd Davis |
 | Robert Bowington | Roy Royston |
@@ -681,7 +676,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Messrs Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

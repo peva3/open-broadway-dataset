@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Snider"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -264,6 +257,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Eight Bells
@@ -306,7 +302,6 @@ No pre-Broadway engagement recorded.
 | Pedro | Eric West |
 | Rastello | John Fraser |
 | Schill | Richard Hughes |
-| Snider | David Hughes |
 | Snider | David Hughes |
 | Volotsky | Paul Dietz |
 | Yetts | Donald Bruce |

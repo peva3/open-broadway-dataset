@@ -330,9 +330,6 @@ people:
       name: "Ben Edwards"
       person_id: "9169"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "George Schaefer"
       person_id: "39374"
@@ -416,6 +413,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -530,7 +533,6 @@ No music credits recorded.
 | Executive Producer | George Schaefer |
 | Producer | New York City Theatre Company |
 | executive producer | George Schaefer |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

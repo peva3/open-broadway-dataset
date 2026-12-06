@@ -1117,9 +1117,6 @@ people:
       name: "JR Conklin"
       person_id: "49976"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Alecia Parker"
       person_id: "2406"
@@ -1154,9 +1151,6 @@ people:
       name: "Judith Ann Abrams"
       person_id: "pbp-judithannabrams"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Schecter"
       person_id: "4431"
@@ -2543,13 +2537,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2834,7 +2832,7 @@ No guest appearances recorded.
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
-| producer (in association with) | Irving Welzer, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Irving Welzer |
 
 ## Stage Crew
 
@@ -2869,7 +2867,6 @@ No guest appearances recorded.
 | moving light programmer | Laura Frank |
 | music copyist | Emily Grishman Music Preparation |
 | musical coordinator | John Monaco |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production manager | Arthur Siccardi |
 | production stage manager | Richard Hester |
 | production supervisor | Peter Lawrence |
@@ -2942,7 +2939,6 @@ No guest appearances recorded.
 | Synthesizer | Nicholas Archer |
 | book revisions | Peter Stone |
 | rehearsal pianist | Matthew Sklar |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal/incidental arrangements | John McDaniel |
 
 ## Box Office

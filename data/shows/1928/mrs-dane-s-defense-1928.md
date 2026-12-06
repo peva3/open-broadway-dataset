@@ -139,9 +139,6 @@ people:
       name: "Mabel Brownell"
       person_id: "70936"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Chamberlain Brown Cosmopolitan Artists"
       person_id: "pbp-chamberlainbrowncosmopolitanartists"
@@ -203,6 +200,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Mrs. Dane's Defense
@@ -278,7 +278,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Chamberlain Brown Cosmopolitan Artists |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

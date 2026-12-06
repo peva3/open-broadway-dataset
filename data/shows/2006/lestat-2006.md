@@ -633,9 +633,6 @@ people:
       name: "Andrew Bauer"
       person_id: "4644"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Warner Brothers Theatre Ventures"
       person_id: "pbp-warnerbrotherstheatreventures"
@@ -643,12 +640,6 @@ people:
       name: "Warner Bros. Theatre Ventures Inc."
       person_id: "109457"
   crew:
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate general manager"
       name: "Aaron Lustbader"
       person_id: "490"
@@ -1101,13 +1092,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1290,7 +1284,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Warner Bros. Theatre Ventures Inc., Warner Brothers Theatre Ventures |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1327,8 +1320,6 @@ No guest appearances recorded.
 | dance captain | Sarah Solie |
 | fight captain | Steve Wilson |
 | general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |
 | production photographer | Paul Kolnik |
@@ -1387,7 +1378,6 @@ No guest appearances recorded.
 | Set Design | Derek McLane |
 | Technical Supervision | Juniper Street Productions |
 | Visual Concept Design | Dave McKean |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

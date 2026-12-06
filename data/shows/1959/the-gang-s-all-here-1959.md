@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bruce Bellingham"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge Corriglione"
       performer: "Victor Kilian"
       person_id: "107189"
@@ -327,6 +320,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gang's All Here
@@ -357,7 +353,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alex Maley | Bert Wheeler |
 | Arthur Anderson | Bram Nossen |
-| Bruce Bellingham | Arthur Hill |
 | Bruce Bellingham | Arthur Hill |
 | Charles Webster | Paul McGrath |
 | Cobb | Edwin Cooper |

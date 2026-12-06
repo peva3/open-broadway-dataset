@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Adeline Philson"
       person_id: "1071"
       billing: null
@@ -651,6 +644,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # This Year of Grace
@@ -720,7 +719,6 @@ No pre-Broadway engagement recorded.
 | Performer | Marjorie Moss |
 | Performer | Audrey Pointing |
 | Performer | Mervyn Pearce |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Mimi Hayes |
 | Performer | Muriel Montrose |
 | Performer | Nan Hearn |

@@ -208,9 +208,6 @@ people:
       name: "Zenobius Strzelecki"
       person_id: "112578"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harold Leventhal"
       person_id: "43349"
@@ -304,6 +301,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mother Courage and Her Children
@@ -401,7 +405,6 @@ No guest appearances recorded.
 | Original Producer | Jewish State Theater of Poland |
 | Producer | Harold Leventhal, Marie Desmarais |
 | producer | Harold Leventhal |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

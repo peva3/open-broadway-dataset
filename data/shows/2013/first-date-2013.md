@@ -818,12 +818,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # First Date
@@ -1039,7 +1043,6 @@ No guest appearances recorded.
 | Produced in Association with | Alhadeff Productions, Edward and Mimi Kirsch, Frank and Denise Phillips, Jeff and Julie Goldstein, John Yonover, Kevin and Lynn Foley, Land Line Productions, Laura Little Productions, Pat Halloran, Remmel T. Dickinson, ShadowCatcher Entertainment, Sheri Biller &amp; Les Biller, Steve &amp; Paula Reynolds, Tom and Connie Walsh, Tony Meola, Vijay and Sita Vashee, Yasuhiro Kawana |
 | Production Management | Juniper Street Productions |
 | Scenic and Media Design | David Gallo |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

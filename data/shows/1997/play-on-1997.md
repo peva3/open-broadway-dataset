@@ -506,9 +506,6 @@ people:
       name: "Peter Yesair"
       person_id: "89492"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Alan J Schuster"
       person_id: "1846"
@@ -570,9 +567,6 @@ people:
       name: "Mike Skipper"
       person_id: "79641"
   crew:
-    - role: "production supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Carol Rosegg"
       person_id: "14815"
@@ -884,13 +878,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1053,7 +1050,6 @@ No guest appearances recorded.
 | associate producer | James L Simon |
 | producer | Mike Skipper |
 | producer (in association with) | Alan J Schuster |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1084,7 +1080,6 @@ No guest appearances recorded.
 | production manager | Rhys Williams |
 | production photographer | Carol Rosegg |
 | production stage manager | Robert Mark Kalfin |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Matthew Aaron Stern |
 
 ## Orchestra
@@ -1107,7 +1102,6 @@ No guest appearances recorded.
 | Conducted | J Leonard Oxley |
 | Creative Historic Consultant | Frankie Manning |
 | Photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

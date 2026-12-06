@@ -235,9 +235,6 @@ people:
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
       person_id: "8536"
@@ -528,13 +525,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -651,7 +652,6 @@ No music credits recorded.
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
 | Royal Court Theatre Executive Producer | Lucy Davies |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement) | Group |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 | producer (executive producer, the royal court theatre) | Lucy Davies |

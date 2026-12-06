@@ -81,9 +81,6 @@ people:
       name: "Robert Ross"
       person_id: "94755"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "British and American Ambulance Corps"
       person_id: "pbp-britishandamericanambulancecorps"
@@ -148,6 +145,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Gratefully Yours
@@ -213,7 +216,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Theatre Wing War Service, British and American Ambulance Corps |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

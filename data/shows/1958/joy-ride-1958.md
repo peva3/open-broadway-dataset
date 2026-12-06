@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Aileen Stanley Jr."
       person_id: "1471"
       billing: null
@@ -344,7 +337,6 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Leroy White |
 | Performer | Louise Glenn |
 | Performer | Ludmilla Kiro |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Barbara Heller |
 | Performer | Muriel Landers |
 | Performer | Barbara Nichols |

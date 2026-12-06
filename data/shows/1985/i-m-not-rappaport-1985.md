@@ -340,9 +340,6 @@ people:
       name: "Martin Heinfling"
       person_id: "pbp-martinheinfling"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Charles Kindl"
       person_id: "16567"
@@ -1108,13 +1105,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1247,7 +1248,6 @@ No music credits recorded.
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Ellen Sorrin |
 | casting | Pat McCorkle |
 | company manager | Stanley Silver |
@@ -1271,7 +1271,6 @@ No orchestra credits recorded.
 | fight direction | BH Barry |
 | poster & logo design | Tony Walton |
 | technical coordinator | Robert Scales |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

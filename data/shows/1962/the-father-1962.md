@@ -133,9 +133,6 @@ people:
       name: "Sven Fahlstedt"
       person_id: "102422"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Roger L Stevens"
       person_id: "95407"
@@ -202,6 +199,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Father
@@ -279,7 +283,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Royal Dramatic Theatre of Sweden, Seattle World's Fair Performing Arts Division |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Roger L Stevens |
 
 ## Stage Crew

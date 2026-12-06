@@ -516,6 +516,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Madame Capet
@@ -662,7 +668,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | From the French of | Marcelle Maurette |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

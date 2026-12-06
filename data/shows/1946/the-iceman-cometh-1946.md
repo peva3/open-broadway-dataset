@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Harry Hope"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Willie Oban"
       performer: "EG Marshall"
       person_id: "26277"
@@ -239,9 +232,6 @@ people:
       name: "Robert Edmond Jones"
       person_id: "94044"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Armina Marshall"
       person_id: "6666"
@@ -342,7 +332,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Iceman Cometh
@@ -382,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Cora | Marcella Markham |
 | Don Parritt | Paul Crabtree |
 | Ed Mosher | Morton L Stevens |
-| Harry Hope | Dudley Digges |
 | Harry Hope | Dudley Digges |
 | Hugo Kalmar | Leo Chalzel |
 | James Cameron | Russell Collins |
@@ -443,7 +435,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | The Theatre Guild |
 | associate producer | Armina Marshall |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -466,7 +457,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Manager | Dixie French |
 | Production Design | Robert Edmond Jones |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

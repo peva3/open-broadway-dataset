@@ -275,6 +275,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Something Wonderful
@@ -389,7 +395,6 @@ No orchestra credits recorded.
 | Featured Songs | Georges Bizet, Jerome Kern, Richard Rodgers |
 | Lyrics | Oscar Hammerstein II |
 | Produced in Association with | Livent, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

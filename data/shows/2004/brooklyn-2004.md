@@ -495,9 +495,6 @@ people:
       name: "Lauren Doll"
       person_id: "65066"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -973,6 +970,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1159,7 +1163,6 @@ No guest appearances recorded.
 | casting | Dave Clemmons |
 | company manager | Seth Marquette |
 | dance captain | Julie Reiber |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production photographer | Joan Marcus |
 | production stage manager | Kimberly Russell |

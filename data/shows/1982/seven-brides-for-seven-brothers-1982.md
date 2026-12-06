@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Martha"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Townsperson"
       performer: "Cheryl Crandall"
       person_id: "17494"
@@ -638,9 +631,6 @@ people:
       name: "Bernard Hodes"
       person_id: "9617"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -775,6 +765,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -838,7 +834,6 @@ No pre-Broadway engagement recorded.
 | Lumberman | Russell Giesenschlag |
 | Lumberman; Matt; Townsperson | Gary Moss |
 | Lumberman; Townsperson; Zeke | Kevin McCready |
-| Martha | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Martha | Laurel van der Linde |
 | Milly | Debby Boone |
 | Mr. Bixby; Townsperson | Fred Curt |
@@ -965,7 +960,6 @@ No guest appearances recorded.
 | advertising | Ash  LeDonne |
 | assistant stage manager | Jack Ritschel |
 | dance captain | Fred Curt |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | David A Powers |
 | music contractor | Earl Shendell |
 | production stage manager | Larry Dean Harris |

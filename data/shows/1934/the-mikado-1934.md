@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lady of the Mikado's Suite"
-      performer: "Elizabeth Kerr"
-      person_id: "29643"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Frances Baviello"
       person_id: "34543"
@@ -381,13 +374,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pooh-Bah"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble; The Mikado's Bodyguard"
       performer: "John Willard"
       person_id: "58836"
@@ -495,6 +481,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Mikado
@@ -568,12 +558,10 @@ No pre-Broadway engagement recorded.
 | Ko-Ko | John Cherry |
 | Lady of the Mikado's Suite | Charlotte La Rose |
 | Lady of the Mikado's Suite | Elizabeth Kerr |
-| Lady of the Mikado's Suite | Elizabeth Kerr |
 | Nanki-Poo | Roy Cropper |
 | Peep-Bo | Laura Ferguson |
 | Pish-Tush | Allen Waterous |
 | Pitti-Sing | Vivian Hart |
-| Pooh-Bah | Herbert Waterous |
 | Pooh-Bah | Herbert Waterous |
 | The Mikado of Japan | William Danforth |
 | The Mikado's Bodyguard | Thomas Green |

@@ -235,9 +235,6 @@ people:
       name: "Imero Fiorentino"
       person_id: "48178"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Edgar Lansbury"
       person_id: "26920"
@@ -442,10 +439,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -557,7 +557,6 @@ No guest appearances recorded.
 | Assistant to the Producers | Darrell Jonas |
 | Producer | Edgar Lansbury, Joseph Beruh |
 | producer | Edgar Lansbury |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

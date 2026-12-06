@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sascha Noodleman"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cousin Doris"
       performer: "Barbara Brown"
       person_id: "8154"
@@ -379,6 +372,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Play, Genius, Play!
@@ -435,7 +434,6 @@ No pre-Broadway engagement recorded.
 | Pacci | Vaughn Godfrey |
 | Paul Carey | Hardie Albright |
 | Proprietor | Walter Armin |
-| Sascha Noodleman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sascha Noodleman | Saranoff |
 | Second Girl | Beverly Parker |
 | Second Man | "ii" Craig Williams |

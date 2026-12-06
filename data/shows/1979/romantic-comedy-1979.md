@@ -209,12 +209,6 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Ben Rosenberg"
       person_id: "9282"
@@ -406,6 +400,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -517,10 +517,8 @@ No music credits recorded.
 | General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Wayne Carson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
 | stage manager | Wayne Carson |
 
@@ -534,7 +532,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | Produced in association with | Thornhill Productions Inc |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

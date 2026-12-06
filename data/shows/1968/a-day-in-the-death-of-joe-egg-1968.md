@@ -220,9 +220,6 @@ people:
       name: "Memorial Ltd. (Michael Medwin, founder)"
       person_id: "ibdbp-memorialltdmichaelmedwinfounder"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Ben Janney"
       person_id: "9220"
@@ -360,6 +357,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Day in the Death of Joe Egg
@@ -472,7 +476,6 @@ No guest appearances recorded.
 | Press Representative | Jeanne Gibson Merrick |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Nelle Nugent |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. burlingame | Fred Allison |
 | company manager | Leonard Mulhern |
 | general manager | Robert Weiner |

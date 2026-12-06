@@ -287,10 +287,6 @@ people:
       name: "Monty Woolley"
       person_id: "81761"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -311,9 +307,6 @@ people:
       name: "Brooks"
       person_id: "82660"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
@@ -381,6 +374,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Champagne, Sec
@@ -479,7 +478,6 @@ No guest appearances recorded.
 | Costume Designer | Brooks |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
@@ -488,7 +486,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Dwight Deere Wiman, Lawrence Langner |
 | producer | Dwight Deere Wiman |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -35,9 +35,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "S Hurok"
       person_id: "97617"
@@ -104,6 +101,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Ballet Theatre
@@ -161,7 +161,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The New Opera Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | S Hurok |
 
 ## Stage Crew

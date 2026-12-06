@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "First Counsel"
-      performer: "David Durston"
-      person_id: "99416"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Delivery Man; Announcer; Second Counsel"
       performer: "Scott Hale"
       person_id: "98985"
@@ -312,6 +305,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # How to Make a Man
@@ -352,7 +351,6 @@ No pre-Broadway engagement recorded.
 | Ava; How-2 Co. Operator; Miss Jenkins | Monica May |
 | Beer Robot | Pepi Krisch |
 | Beer Robot; Second Legal Robot | Pepi Krisch |
-| First Counsel | David Durston |
 | First Counsel | David Durston |
 | Gardener Robot | Alois Sapik |
 | Gordon Knight | Tommy Noonan |

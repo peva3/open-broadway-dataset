@@ -267,9 +267,6 @@ people:
       name: "Charles Hawkins"
       person_id: "16458"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
@@ -335,6 +332,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # It Can't Happen Here
@@ -439,7 +442,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

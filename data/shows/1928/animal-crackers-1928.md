@@ -513,13 +513,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "John Elliott"
-      person_id: "90517"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Grace Carpenter"
       performer: "Beatrice Perkins"
       person_id: "ibdbp-beatriceperkins"
@@ -692,6 +685,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Animal Crackers
@@ -782,7 +778,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Pat O'Keefe |
 | Ensemble | Patricia Pursley |
 | Ensemble | Preston Lewis |
-| Ensemble | John Elliott |
 | Ensemble | Serrita Lorraine |
 | Grace Carpenter | Bobbie Perkins |
 | Grace Carpenter | Beatrice Perkins |

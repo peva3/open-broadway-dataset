@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Gerald Lyman"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Kent Smith"
       person_id: "63525"
@@ -288,7 +281,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-director-play-or-musical-02"
+  - id: "tony-1956-director-play-or-musical-02-bway-322901"
     award: "tony"
     year: 1956
     category: "Director [Play or Musical]"
@@ -322,7 +315,7 @@ awards:
     note: "by William Inge. Produced by Robert Whitehead and Roger L. Stevens"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-scenic-designer-01"
+  - id: "tony-1956-scenic-designer-01-bway-322901"
     award: "tony"
     year: 1956
     category: "Scenic Designer"
@@ -401,10 +394,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -443,7 +440,6 @@ No pre-Broadway engagement recorded.
 | Bo Decker | Albert Salmi |
 | Carl | Patrick McVey |
 | Cherie | Kim Stanley |
-| Dr. Gerald Lyman | Anthony Ross |
 | Dr. Gerald Lyman | Anthony Ross |
 | Elma Duckworth | Phyllis Love |
 | Grace Hoylard | Elaine Stritch |

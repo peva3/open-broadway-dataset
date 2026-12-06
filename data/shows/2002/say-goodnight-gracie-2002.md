@@ -164,9 +164,6 @@ people:
       name: "Eric Renschler"
       person_id: "31232"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jamie deRoy"
       person_id: "52368"
@@ -222,12 +219,6 @@ people:
       name: "Elsa Daspin Haft"
       person_id: "ibdbp-elsadaspinhaft"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting (additional casting)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Carol Rosegg"
       person_id: "14815"
@@ -623,13 +614,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -732,7 +726,6 @@ No guest appearances recorded.
 | Producer | Anne Gallagher, Bruce Lazarus, Elsa Daspin Haft, Elsa Daspin Suisman, Jae French, Jay H. Harris, Judith Resnick, Larry Spellman, Lawrence S Toppall, Libby Adler Mages, Louise Westergaard, Mari Glick, Martha R. Gasparian, William Franzblau |
 | associate producer | Jamie deRoy |
 | producer | Louise Westergaard |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -749,11 +742,9 @@ No guest appearances recorded.
 | Promotions | Leanne Schanzer Promotions |
 | Technical Supervisor | Larry Morley |
 | advertising | Triton Advertising |
-| casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Richards / Climan |
 | general manager richards / climan, inc. | Tamar Climan |
 | marketing | Leanne Schanzer Promotions |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Carol Rosegg |
 | production stage manager | Tina M Newhauser |
 | technical supervisor | Larry Morley |

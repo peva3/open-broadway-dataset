@@ -451,9 +451,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (by special arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Richenthal"
       person_id: "22200"
@@ -515,9 +512,6 @@ people:
       name: "Manocherian / Leve / Boyett"
       person_id: "ibdbp-manocherianleveboyett"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Daniel Swee"
       person_id: "21074"
@@ -942,13 +936,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1099,7 +1097,6 @@ No music credits recorded.
 | Producer | Adam Epstein, Allan S. Gordon, Bob Boyett, David Richenthal, Elan McAllister, Harriet Newman Leve, Jennifer Manocherian, Manocherian / Leve / Boyett, Margo Lion, Max Cooper, Nick Starr, Roy Furman, Us Productions, Vida Ulemek |
 | associate producer | Toby Simkin |
 | producer | David Richenthal |
-| producer (by special arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Morton Swinsky |
 
 ## Stage Crew
@@ -1120,7 +1117,6 @@ No music credits recorded.
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | company manager | Lisa M Poyer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Walton Group |
 | moving light programmer | Paul J Sonnleitner |
 | press representative | Don Summa |
@@ -1141,7 +1137,6 @@ No orchestra credits recorded.
 | Photographer | Inge Morath, Joan Marcus |
 | Produced by Special Arrangement with | Roundabout Theatre Company |
 | Produced in Association with | Clear Channel Entertainment, Dede Harris, Dori Berinstein, Gene R. Korf, Jeffrey Ash, Jujamcyn Theaters, Michael Skipper, Morton Swinsky, Old Ivy Productions, Peg McFeeley Golden, Robert Cole, Roni Selig |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Norma's Girl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Henri Labisse"
       performer: "Adam Heller"
       person_id: "786"
@@ -714,10 +707,6 @@ people:
       name: "BH Barry"
       person_id: "7994"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "associate scenic designer"
       name: "David Peterson"
       person_id: "22136"
@@ -950,12 +939,6 @@ people:
       name: "Henry Mancini"
       person_id: "46261"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "national press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -1897,13 +1880,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1979,7 +1966,6 @@ No pre-Broadway engagement recorded.
 | Madame Roget | Jennifer Smith |
 | Miss Selmer; Louis Says Ensemble | Cynthia Sophiea |
 | Norma Cassidy | Rachel York |
-| Norma's Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Norma's Girl | Pascale Faye |
 | Performer | Elizabeth Mozer |
 | Performer | Mark S Hoebee |
@@ -2133,7 +2119,6 @@ No guest appearances recorded.
 | associate costume designer | Frank Krenz |
 | associate scenic designer | David Peterson |
 | costume designer | Willa Kim |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
 | sound designer | Peter Fitzgerald |
@@ -2179,9 +2164,7 @@ No guest appearances recorded.
 | casting | Johnson Liff Associates |
 | company manager | Bruce Klinger |
 | dance captain | Mark S Hoebee |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Miller |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Carol Rosegg |
 | production stage manager | Arturo E Porazzi |
 | production supervisor | Arthur Siccardi |
@@ -2220,7 +2203,6 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg, Joan Marcus |
 | Special Effects | JC Brotherhood |
 | creative associate to mr. marshall | Kathleen Marshall |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -308,10 +308,6 @@ people:
       name: "Geoffrey Johnson"
       person_id: "38203"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -520,6 +516,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Don't Drink the Water
@@ -636,7 +638,6 @@ No music credits recorded.
 | Sound Design | Don Kurtis, Lincoln J Stulick |
 | Sound Designer | Lincoln J Stulick |
 | associate designer | Paul Trautvetter |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
 | sound designer | Lincoln J Stulick |
 

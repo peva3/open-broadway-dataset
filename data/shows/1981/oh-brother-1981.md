@@ -530,9 +530,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -693,6 +690,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -870,7 +873,6 @@ No guest appearances recorded.
 | company manager | Robb Lady |
 | dance captain | Steve Bourneuf |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | orchestra personnel manager | Earl Shendell |
 | production photographer | Martha Swope |
 | production stage manager | Nicholas Russiyan |
@@ -896,7 +898,6 @@ No guest appearances recorded.
 | Produced in Association with | Joan Cullman, Sidney Shlenker, The Fisher Theatre Foundation |
 | Suggested by <i>The Comedy of Errors</i> | William Shakespeare |
 | Suggested by the plays of | Plautus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

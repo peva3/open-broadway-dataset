@@ -841,12 +841,6 @@ people:
       name: "L. Everett Chase"
       person_id: "pbp-leverettchase"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Carol Schuberg"
       person_id: "14821"
@@ -1422,13 +1416,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1670,8 +1668,6 @@ No guest appearances recorded.
 | assistant stage manager | Jim Semmelman |
 | casting | Jay Binder |
 | dance captain | Carol Schuberg |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Martha Swope |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Jay Adler |
@@ -1720,7 +1716,6 @@ No guest appearances recorded.
 | book revisions | Hugh Wheeler |
 | drummer | John Redsucker |
 | film sequences | Ashley Lazarus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

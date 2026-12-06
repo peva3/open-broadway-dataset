@@ -183,10 +183,6 @@ people:
       name: "Frances Lockridge"
       person_id: "pbp-franceslockridge"
     - department: "direction"
-      role: "director"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "direction"
       role: "Director"
       name: "Alfred De Liagre, Jr."
       person_id: "pbp-alfreddeliagrejr"
@@ -268,6 +264,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mr. and Mrs. North
@@ -344,7 +346,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Alfred De Liagre, Jr. |
-| director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
 

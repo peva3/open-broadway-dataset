@@ -301,9 +301,6 @@ people:
       name: "Harry Rigby"
       person_id: "44342"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting consultant"
       name: "Elizabeth R Woodman"
       person_id: "29720"
@@ -402,6 +399,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Meeting by the River
@@ -525,7 +528,6 @@ No guest appearances recorded.
 | Press Representative | Bill Miller, Terry M. Lilly |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Andy Bew |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Ron Durbian |
 | casting consultant | Elizabeth R Woodman |
 | general press representative | Henry Luhrman Associates |

@@ -181,9 +181,6 @@ people:
       name: "Ben Murphree"
       person_id: "pbp-benmurphree"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Nicholas Vanoff"
       person_id: "84622"
@@ -283,6 +280,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Of Love Remembered
@@ -375,7 +378,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Arthur Cantor, Nicholas Vanoff, Nick Vanoff |
 | producer | Nicholas Vanoff |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

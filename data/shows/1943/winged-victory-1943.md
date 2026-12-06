@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colonel Blakely"
       performer: "Donald Beddoe"
       person_id: "84"
@@ -772,13 +765,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Thomas Charlesworth"
-      person_id: "89536"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "David Michaelson"
       performer: "Thomas Dillon"
       person_id: "89537"
@@ -814,13 +800,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Arthur Finne"
-      person_id: "90487"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jack Browning"
       performer: "Barry Mitchell"
       person_id: "90488"
@@ -838,13 +817,6 @@ people:
     - character: "Fred Cassidy"
       performer: "Bert Hicks"
       person_id: "90491"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Claude Stroud"
-      person_id: "90492"
       billing: null
       start: null
       end: null
@@ -1017,13 +989,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Julian Stockdale"
-      person_id: "90525"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Adams"
       performer: "Karl Malden"
       person_id: "90527"
@@ -1125,13 +1090,6 @@ people:
     - character: "Lt. Jules Hudson"
       performer: "Whitner Bissell"
       person_id: "90549"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "William Justice"
-      person_id: "90550"
       billing: null
       start: null
       end: null
@@ -1353,13 +1311,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Thomas Grace"
-      person_id: "99444"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lee"
       performer: "Victor Young"
       person_id: "99446"
@@ -1437,13 +1388,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "The Minister"
-      performer: "Richard Beach"
-      person_id: "92508"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Colonel Blakely"
       performer: "Don Beddoe"
       person_id: "pbp-donbeddoe"
@@ -1458,23 +1402,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lt. Jules Hudson"
-      performer: "Whitner Bissell"
-      person_id: "109799"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dick Talbert"
       performer: "Sgt. David Calvin"
       person_id: "pbp-sgtdavidcalvin"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Gordon Cantrell"
-      performer: "Ira Cirker"
-      person_id: "48352"
       billing: null
       start: null
       end: null
@@ -1584,13 +1514,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred Kelly"
-      performer: "Ray McDonald"
-      person_id: "91578"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mack Hall"
       performer: "Pfc. Edward McMahon"
       person_id: "pbp-pfcedwardmcmahon"
@@ -1601,13 +1524,6 @@ people:
     - character: "George Morse"
       performer: "Pvt. Ray Merrill"
       person_id: "pbp-pvtraymerrill"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Captain McIntyre"
-      performer: "Gary Merrill"
-      person_id: "90501"
       billing: null
       start: null
       end: null
@@ -1650,13 +1566,6 @@ people:
     - character: "Mark Walton; Choral Group"
       performer: "Donald Richards"
       person_id: "24359"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Glenn Barrows"
-      performer: "Archie Robbins"
-      person_id: "82648"
       billing: null
       start: null
       end: null
@@ -1963,13 +1872,6 @@ people:
       end: null
       note: null
     - character: "Ensemble"
-      performer: "Thomas Grace"
-      person_id: "104490"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Mrs. Thomas Grace"
       person_id: "pbp-mrsthomasgrace"
       billing: null
@@ -2070,13 +1972,6 @@ people:
     - character: "Bob Chapman; Choral Group"
       performer: "Stuart Langley"
       person_id: "101847"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "James Larmore"
-      person_id: "51787"
       billing: null
       start: null
       end: null
@@ -2231,13 +2126,6 @@ people:
     - character: "Ensemble"
       performer: "Mrs. Archie Robbins"
       person_id: "pbp-mrsarchierobbins"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
-      performer: "Robert Rose"
-      person_id: "94753"
       billing: null
       start: null
       end: null
@@ -2919,10 +2807,6 @@ people:
   standbys: []
   creative:
     - department: "music"
-      role: "musical director (choral)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "music"
       role: "choral director"
       name: "Leonard De Paur"
       person_id: "87"
@@ -3071,9 +2955,6 @@ people:
       name: "SSgt Ralph Alswang"
       person_id: "97719"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The U.S. Army Air Forces"
       person_id: "pbp-theusarmyairforces"
@@ -3251,6 +3132,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Winged Victory
@@ -3297,7 +3184,6 @@ No pre-Broadway engagement recorded.
 | Bobby Grills | Pvt. Barry Nelson |
 | Captain Elkton | Grant Richards |
 | Captain Elkton | Pvt. Grant Richards |
-| Captain McIntyre | Gary Merrill |
 | Captain McIntyre | Gary Merrill |
 | Captain McIntyre | Cpl. Gary Merrill |
 | Captain Payne | Edward Ashley |
@@ -3401,7 +3287,6 @@ No pre-Broadway engagement recorded.
 | Eddie Borden | Kenneth Forbes |
 | Eddie Borden | Pfc. Kenneth Forbes |
 | Ensemble | T5 Jay Hyde |
-| Ensemble | Thomas Grace |
 | Ensemble | David Sureck |
 | Ensemble | Donald Hultgren |
 | Ensemble | Etienne Bauer |
@@ -3418,13 +3303,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Florence Aquino |
 | Ensemble | Helen Eastman |
 | Ensemble | James Keogan |
-| Ensemble | James Larmore |
 | Ensemble | Joan Black |
 | Ensemble | Katherine Eames |
 | Ensemble | Laura Walker |
 | Ensemble | Margaret Parmentier |
 | Ensemble | Mathilde Baring |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Abe Feder |
 | Ensemble | Alan Baxter |
 | Ensemble | Archie Robbins |
@@ -3470,10 +3353,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robert Mauch |
 | Ensemble | Robert Rose |
 | Ensemble | Thomas Burdick |
-| Ensemble | Thomas Charlesworth |
 | Ensemble | William Mauch |
-| Ensemble | Arthur Finne |
-| Ensemble | Claude Stroud |
 | Ensemble | Dan Stanley |
 | Ensemble | Dave Gaber |
 | Ensemble | George Edwards |
@@ -3482,15 +3362,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | James Rafferty |
 | Ensemble | John Ford |
 | Ensemble | John Forsythe |
-| Ensemble | Julian Stockdale |
 | Ensemble | Milton Hultgren |
 | Ensemble | Robert Blakeman |
 | Ensemble | Robert Stevens |
 | Ensemble | Royce Blackburn |
-| Ensemble | William Justice |
 | Ensemble | Ramon Blackburn |
 | Ensemble | Robert Nash |
-| Ensemble | Robert Rose |
 | Ensemble | Carl Fredrickson |
 | Ensemble | Frank Whitmore |
 | Ensemble | Fred Weisberg |
@@ -3499,7 +3376,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jack Proctor |
 | Ensemble | Jerome Zimmerman |
 | Ensemble | Salvatore Randazzo |
-| Ensemble | Thomas Grace |
 | Ensemble | Wilbur Sheibels |
 | Ensemble | Shirley Chambers |
 | Ensemble | 2nd Lt. Frank Egan |
@@ -3587,7 +3463,6 @@ No pre-Broadway engagement recorded.
 | Fred Cassidy | Bert Hicks |
 | Fred Cassidy | Pvt. Bert Hicks |
 | Fred Kelly | Ray Mcdonald |
-| Fred Kelly | Ray McDonald |
 | Fred Kelly | Pfc. Ray McDonald |
 | George Morse | Ray Merrill |
 | George Morse | Pvt. Ray Merrill |
@@ -3595,9 +3470,7 @@ No pre-Broadway engagement recorded.
 | Gleason | Martin Ritt |
 | Gleason | Pfc. Martin Ritt |
 | Glenn Barrows | Archie Robbins |
-| Glenn Barrows | Archie Robbins |
 | Glenn Barrows | Pvt. Archie Robbins |
-| Gordon Cantrell | Ira Cirker |
 | Gordon Cantrell | Ira Cirker |
 | Gordon Cantrell | Cpl. Ira Cirker |
 | Gordon Williams | Pvt. Hayes Gordon |
@@ -3622,7 +3495,6 @@ No pre-Broadway engagement recorded.
 | Leo Nadler | Pfc. Donald Hanmer |
 | Lt. Johnson | William Neil |
 | Lt. Johnson | 1st Lt. William Neil |
-| Lt. Jules Hudson | Whitner Bissell |
 | Lt. Jules Hudson | Whitner Bissell |
 | Lt. Jules Hudson | Pvt. Whitner Bissell |
 | Lt. McCarthy | Paul Kaye |
@@ -3685,7 +3557,6 @@ No pre-Broadway engagement recorded.
 | The Mayor | Sidney Bassler |
 | The Mayor | Capt. Sidney Bassler |
 | The Minister | Richard Beach |
-| The Minister | Richard Beach |
 | The Minister | Pvt. Richard Beach |
 | Tommy Gregg | William Nash |
 | Tommy Gregg | Pvt. William Nash |
@@ -3721,7 +3592,6 @@ No guest appearances recorded.
 | conductor | David Rose |
 | music arranger | David Rose |
 | musical director | David Rose |
-| musical director (choral) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 
@@ -3755,7 +3625,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The U.S. Army Air Forces |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -305,6 +305,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -438,7 +444,6 @@ No guest appearances recorded.
 | --- | --- |
 | Originally Presented at Rich Forum | Stamford Center for the Arts |
 | Special Material for Ms. Loudon | Bruce Vilanch |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

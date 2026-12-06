@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "George Burton"
-      performer: "George Petrie"
-      person_id: "90503"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -354,6 +347,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Cafe Crown
@@ -395,7 +394,6 @@ No pre-Broadway engagement recorded.
 | Customer | Mervin Williams |
 | David Cole | Morris Carnovsky |
 | Florist | Michael Gorrin |
-| George Burton | George Petrie |
 | George Burton | George Petrie |
 | Hymie | Sam Jaffe |
 | Ida Polan | Mitzi Hajos |
@@ -484,7 +482,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Lighting Supervisor | Wil Washcoe |
 | Theatre Owner/Operator | 138 West 48th St. Theatre Co., Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -484,9 +484,6 @@ people:
       person_id: "101727"
   producers:
     - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
       name: "Goodspeed Opera House"
       person_id: "41225"
     - role: "executive producer"
@@ -511,12 +508,6 @@ people:
       name: "Sue Frost"
       person_id: "101922"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Donna Cooper Hilton"
       person_id: "24434"
@@ -673,12 +664,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Gentlemen Prefer Blondes
@@ -832,7 +826,7 @@ No guest appearances recorded.
 | Producer | National Actors Theatre |
 | executive producer | Manny Kladitis |
 | producer | Actors Theatre |
-| producer (in association with) | Goodspeed Opera House, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Goodspeed Opera House |
 
 ## Stage Crew
 
@@ -851,12 +845,10 @@ No guest appearances recorded.
 | Stage Manager | Kathy J Faul |
 | casting | Warren Pincus |
 | company manager | Erich Hamner |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Inc. Springer Associates |
 | production coordinator | Jennifer Gelick |
 | production manager | Rhys Williams |
 | production stage manager | Donna Cooper Hilton |
-| production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Kathy J Faul |
 
 ## Orchestra
@@ -873,7 +865,6 @@ No orchestra credits recorded.
 | In Association with | The Goodspeed Opera House |
 | Lyrics | Leo Robin |
 | Music | Jule Styne |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

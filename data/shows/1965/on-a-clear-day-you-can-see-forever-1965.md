@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Student"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Art Matthews"
       person_id: "6791"
@@ -697,9 +690,6 @@ people:
       name: "Alan Jay Lerner"
       person_id: "1849"
   crew:
-    - role: "dance captain"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Barry Kobrin"
       person_id: "8554"
@@ -955,10 +945,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1051,7 +1045,6 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Rudy Challenger |
 | Singing Ensemble | Stokely Gray |
 | Sir Hubert Insdale | Byron Webster |
-| Student | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | T.A.A. Official | "ii" David Thomas |
 | T.A.A. Official | David Thomas |
 | Themistocles Kriakos | Titos Vandis |
@@ -1174,7 +1167,6 @@ No guest appearances recorded.
 | assistant to mr. smith | David Guthrie |
 | assistant to mr. wittop | Mary McKinley |
 | business manager | Ronald Lee |
-| dance captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Irving Squires |
 | general press representative | Barry Kobrin |
 | music contractor | Sol Gusikoff |

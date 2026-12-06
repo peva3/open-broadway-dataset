@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cornelius Hackl"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joe Scanlon"
       performer: "Phil Leeds"
       person_id: "89594"
@@ -383,7 +376,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
-  - id: "tony-1956-director-play-or-musical-03"
+  - id: "tony-1956-director-play-or-musical-03-bway-322920"
     award: "tony"
     year: 1956
     category: "Director [Play or Musical]"
@@ -429,6 +422,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -468,7 +467,6 @@ No pre-Broadway engagement recorded.
 | Ambrose Kemper | Alexander Davion |
 | August | John Milligan |
 | Barnaby Tucker | Robert Morse |
-| Cornelius Hackl | Arthur Hill |
 | Cornelius Hackl | Arthur Hill |
 | Ermengarde | Prunella Scales |
 | Gertrude | Charity Grace |

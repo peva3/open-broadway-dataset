@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Reporter on the New York Times"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Timmy Tyler"
       performer: "Andrew Lawlor Jr."
       person_id: "4743"
@@ -252,6 +245,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # It's A Grand Life
@@ -293,7 +292,6 @@ No pre-Broadway engagement recorded.
 | Mercedes Dale | Germaine Giroux |
 | Nikolas Van Tyle | Gene Gowing |
 | Reporter on a Tabloid | Walter Kinsella |
-| Reporter on the New York Times | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Reporter on the New York Times | C. W. Van Voorhis |
 | Timmy Tyler | Andrew Lawlor Jr. |
 | Timmy Tyler | Andrew J. Lawlor, Jr. |

@@ -147,12 +147,6 @@ people:
       name: "John McKernon"
       person_id: "58124"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Jon Wilner"
       person_id: "59077"
@@ -169,12 +163,6 @@ people:
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -341,6 +329,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -437,8 +432,7 @@ No guest appearances recorded.
 | Original Producer | The Coconut Grove Playhouse |
 | Producer | Jon Wilner, Manny Kladitis |
 | producer | Jon Wilner |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Magicworks Entertainment |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Magicworks Entertainment |
 
 ## Stage Crew
 
@@ -454,9 +448,7 @@ No guest appearances recorded.
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rick Shulman |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | William Meade |
 | press representative | Cromarty and Company |
 | production stage manager | Jim Semmelman |
@@ -481,7 +473,6 @@ No guest appearances recorded.
 | Photographer | Carol Rosegg |
 | Produced in Association with | Magicworks Entertainment, PACE Theatrical Group, Inc. |
 | Set Design | Kenneth Foy |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

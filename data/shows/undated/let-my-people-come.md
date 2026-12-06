@@ -353,6 +353,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Let My People Come
@@ -489,7 +492,6 @@ No orchestra credits recorded.
 | Music | Earl Wilson Jr. |
 | Set Supervisor | Douglas W Schmidt |
 | lighting supervisor | John Gleason |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

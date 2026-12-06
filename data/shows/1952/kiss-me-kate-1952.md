@@ -374,13 +374,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred Graham / Petruchio"
-      performer: "Robert Wright"
-      person_id: "95018"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -552,6 +545,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -622,7 +621,6 @@ No pre-Broadway engagement recorded.
 | Ensemble; Hortensio (Second Suitor) | Alfred Homan |
 | Ensemble; Ralph | Emory Bass |
 | First Man | Hank Henry |
-| Fred Graham / Petruchio | Robert Wright |
 | Fred Graham / Petruchio | Robert Wright |
 | Fred Graham / Petruchio | "ii" Robert Wright |
 | Gremio (First Suitor) | Jim Howard |

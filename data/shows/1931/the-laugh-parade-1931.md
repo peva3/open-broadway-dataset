@@ -784,6 +784,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Laugh Parade
@@ -971,7 +977,6 @@ No orchestra credits recorded.
 | Conception | Ed Wynn |
 | Lyrics | Joseph Young, Mort Dixon |
 | Music | Harry Warren |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

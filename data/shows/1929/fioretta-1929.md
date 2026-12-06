@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Geranium"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Albert Sanchez"
       person_id: "2232"
@@ -1021,6 +1014,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fioretta
@@ -1126,7 +1125,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Russell McLelland |
 | Ensemble | Ruth Patterson |
 | Fioretta Pepoli | Dorothy Knapp |
-| Geranium | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Geranium | Geranium |
 | Giacomo | Frank Cullen |
 | Giacomo; Ensemble | Frank Cullen |

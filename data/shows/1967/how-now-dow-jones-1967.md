@@ -659,9 +659,6 @@ people:
       name: "Herb Cole"
       person_id: "46485"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
@@ -915,6 +912,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1098,7 +1101,6 @@ No guest appearances recorded.
 | Producer | David Merrick |
 | associate producer | Samuel Liff |
 | producer | David Merrick |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

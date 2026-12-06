@@ -15,9 +15,20 @@ venv/
 .coverage
 htmlcov/
 
-# Node (front end, later)
+# Node / frontend build artifacts
 node_modules/
 dist/
+.next/
+*.tsbuildinfo
+
+# Editor, agent, and CI state (not part of the dataset)
+.claude/
+.continue/
+.cursor/
+.windsurf/
+.github/
+.idea/
+.vscode/
 
 # Local scratch and generated artifacts
 tests/scripts/
@@ -31,22 +42,3 @@ data/raw/
 
 # Docker overrides
 docker-compose.override.yml
-
-# Vendored Anchor bundle (installed from the anchor-starter release, not project-owned).
-# Section 5.1: rule updates stay out of project history.
-AGENTS.md
-STARTUP.md
-routing.json
-skills/
-CLAUDE.md
-CLAUDE.desktop.md
-docs/AGENT_INSTRUCTIONS.md
-.claude/config.json
-.cursor/rules/project-rules.mdc
-.windsurf/config.md
-.continue/config.md
-.github/copilot-instructions.md
-.next/
-
-# TypeScript incremental build cache
-web/tsconfig.tsbuildinfo

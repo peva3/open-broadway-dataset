@@ -400,9 +400,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Alan R Markinson"
       person_id: "1911"
@@ -973,13 +970,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1132,7 +1133,6 @@ No music credits recorded.
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Brendan Smith |
 | Technical Supervisor | Gene O'Donovan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Matt Messinger |
 | company manager | Alan R Markinson |
 | general manager | Roy Gabay |
@@ -1155,7 +1155,6 @@ No orchestra credits recorded.
 | Originally Produced in Association with | RJK Productions |
 | Photographer | Carol Rosegg |
 | Roundabout Artistic Associate | Jim Carnahan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

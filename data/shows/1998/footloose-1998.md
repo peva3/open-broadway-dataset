@@ -903,9 +903,6 @@ people:
       name: "Kai Harada"
       person_id: "61692"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Dodger Endemol Theatricals"
       person_id: "23690"
@@ -952,9 +949,6 @@ people:
       name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
       person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -1892,13 +1886,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2146,7 +2144,6 @@ No guest appearances recorded.
 | Dodger Endemol Theatricals Lead Producer | Matt Olin |
 | Executive Producer | Amy Blumberg, Diana A. Brown, Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Robert C Strickstein, Sally Campbell Morse, Staci Levine, Tim Hawkins |
 | Producer | Dodger Endemol Theatricals, Endemol Theatre Productions |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Dodger Endemol Theatricals |
 | producer (in association with) | City Entertainment |
 
@@ -2175,7 +2172,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Marney Andersen |
 | assistant stage manager | J Philip Bassett |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sandra Carlson |
 | marketing consultant | Margery Singer |
 | musical coordinator | John Miller |
@@ -2223,7 +2219,6 @@ No guest appearances recorded.
 | Rehearsal Pianist | Lon Hoyt |
 | Synthesizer Programming | Joseph Baker |
 | management associate | Robert C Strickstein |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

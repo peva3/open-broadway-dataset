@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lancelot Zuckerman"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Bill"
       performer: "Anthony Saverino"
       person_id: "6260"
@@ -830,6 +823,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -901,7 +901,6 @@ No pre-Broadway engagement recorded.
 | J. Edward Sykes | Joe Hill |
 | J. Edward Sykes; Mr. Barney; Singer; Social Worker | Joe Hill |
 | Jack; Max Hillman; Sleeper | Gene Varrone |
-| Lancelot Zuckerman | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lancelot Zuckerman | Horase |
 | Lt. Pilsudski | Robert Howard |
 | Lt. Pilsudski; Relief Doorman; Singer; Station Guard | Robert Howard |

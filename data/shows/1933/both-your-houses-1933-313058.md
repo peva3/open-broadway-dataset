@@ -186,7 +186,7 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
 ---
 
 # Both Your Houses

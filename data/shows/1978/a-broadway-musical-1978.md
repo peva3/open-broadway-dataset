@@ -458,9 +458,6 @@ people:
       name: "Garth H Drabinsky"
       person_id: "37663"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -598,6 +595,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Broadway Musical
@@ -761,7 +764,6 @@ No guest appearances recorded.
 | assistant stage manager | Sherry Cohen |
 | casting | Barry Moss |
 | dance captain | Calvin McRae |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Warren Knowlton |
 | production coordinator | Barbara Mae Phillips |
 | production photographer | Martha Swope |

@@ -627,9 +627,6 @@ people:
       name: "Nancy Simmons"
       person_id: "83590"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barry Kobrin"
       person_id: "8554"
@@ -791,6 +788,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -985,7 +988,6 @@ No guest appearances recorded.
 | advertising | Matthew Serino |
 | assistant stage manager | Peter Stern |
 | business manager | Sam Pagliaro |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Barry Kobrin |
 | production stage manager | Terence Little |
 | stage manager | George Thorn |

@@ -193,12 +193,6 @@ people:
       name: "Greg Holland"
       person_id: "41886"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -593,13 +587,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -716,13 +711,11 @@ No music credits recorded.
 | associate general manager | David Auster |
 | casting | Jordan Thaler |
 | company manager | Bruce Klinger |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Jim Mannino |
 | press representative | Boneau  Bryan Brown |
 | production photographer | Michal Daniel |
 | production stage manager | Rick Steiger |
 | stage manager | Gwendolyn M Gilliam |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -737,7 +730,6 @@ No orchestra credits recorded.
 | Originally Produced in Association with | AT&amp;T OnStage ® |
 | Originally Produced in July 2001 by | The Joseph Papp Public Theater / New York Shakespeare Festival |
 | Photographer | Michal Daniel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

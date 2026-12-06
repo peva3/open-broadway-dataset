@@ -239,6 +239,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hilda Crane
@@ -348,7 +351,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Gowns executed by Bergdorf Goodman, supervised | Harriett Ames |
 | Production Design | Howard Bay |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

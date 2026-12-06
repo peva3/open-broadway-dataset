@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Carter"
-      performer: "George Petrie"
-      person_id: "90503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Johnny Tilley"
       performer: "Sid Stone"
       person_id: "100046"
@@ -426,6 +419,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mr. Big
@@ -457,7 +456,6 @@ No pre-Broadway engagement recorded.
 | Amy | Betty Furness |
 | Bill | Ray Mayer |
 | Broadway Sarah | Mitzi Hajos |
-| Carter | George Petrie |
 | Carter | George Petrie |
 | Charles G. Wakeshaw | Florenz Ames |
 | Check Room Boy | James Elliott |

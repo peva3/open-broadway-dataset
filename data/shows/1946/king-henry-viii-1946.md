@@ -345,13 +345,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "James Rafferty"
-      person_id: "90514"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Messenger; Lord Abergavenny"
       performer: "Robert Rawlings"
       person_id: "94707"
@@ -476,9 +469,6 @@ people:
       name: "David Ffolkes"
       person_id: "21728"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
@@ -586,6 +576,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -646,7 +642,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mary Alice Moore |
 | Ensemble | Michel Corhan |
 | Ensemble | Bart Henderson |
-| Ensemble | James Rafferty |
 | Ensemble | Robert Leser |
 | Ensemble | Ruth Neal |
 | Ensemble; Lady in Waiting to Katherine | Ruth Neal |
@@ -722,7 +717,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Repertory Theater, The American Repertory Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

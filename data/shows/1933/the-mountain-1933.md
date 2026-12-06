@@ -187,9 +187,6 @@ people:
       name: "Roy LaPaugh"
       person_id: "96566"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Provincetown Playhouse Guild Association"
       person_id: "pbp-provincetownplayhouseguildassociation"
@@ -251,6 +248,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Mountain
@@ -335,7 +338,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Provincetown Playhouse Guild Association |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

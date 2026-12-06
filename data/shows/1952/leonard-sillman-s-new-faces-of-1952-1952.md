@@ -464,12 +464,6 @@ people:
       name: "J M Stern"
       person_id: "49615"
   crew:
-    - role: "national press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "assistant to mr. becher"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Barkow"
       person_id: "6840"
@@ -600,7 +594,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Leonard Sillman's New Faces of 1952
@@ -742,10 +739,8 @@ No guest appearances recorded.
 | Production Supervisor | Leonard Sillman |
 | Stage Manager | Mortimer V Halpern, Morty Halpern |
 | assistant stage manager | Clark Ranger |
-| assistant to mr. becher | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. du bois | Mason Arvold |
 | general manager | Elias Goldin |
-| national press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Arthur Barkow |
 | production supervisor | Leonard Sillman |
 | stage manager | Morty Halpern |

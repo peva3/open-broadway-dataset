@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Black Eyed Susan"
       person_id: "11679"
       billing: null
@@ -289,6 +282,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hayride
@@ -333,7 +332,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lester Flatt |
 | Performer | Lilly May |
 | Performer | Mary Klick |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Paul Warren |
 | Performer | Quincy Snodgrass |
 | Performer | Ray Smith |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Second Generation - Singer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Generation - Guitarist"
       performer: "Antonio Moreno"
       person_id: "6371"
@@ -389,6 +382,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -431,7 +430,6 @@ No pre-Broadway engagement recorded.
 | Second Generation - Dancer | Carmen de la Jeroma |
 | Second Generation - Guitarist | Antonio Moreno |
 | Second Generation - Guitarist | Luis Moneo |
-| Second Generation - Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Second Generation - Singer | Pepe de la Joaquina |
 | Third Generation - Dancer | Estefania Aranda |
 | Third Generation - Dancer | Manuela Nuñez |
@@ -517,9 +515,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

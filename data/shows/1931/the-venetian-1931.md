@@ -202,9 +202,6 @@ people:
       name: "Ellen Van Volkenburg"
       person_id: "30021"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Maurice Browne"
       person_id: "77109"
@@ -279,6 +276,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Venetian
@@ -372,7 +372,6 @@ No design credits recorded.
 | Associated Producer | JJ Shubert, Lee Shubert |
 | Producer | Maurice Browne |
 | producer | Maurice Browne |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

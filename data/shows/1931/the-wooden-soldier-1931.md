@@ -146,9 +146,6 @@ people:
       name: "Victor Morley"
       person_id: "107212"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Arthur Lesser Productions, Inc."
       person_id: "pbp-arthurlesserproductionsinc"
@@ -210,6 +207,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Wooden Soldier
@@ -287,7 +290,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Arthur Lesser Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Sigurd's Man"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hjordis' Lady in Waiting"
       performer: "Adele Gilbert"
       person_id: "990"
@@ -332,6 +325,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Vikings
@@ -387,7 +386,6 @@ No pre-Broadway engagement recorded.
 | Sigurd | Warren William |
 | Sigurd's Man | Frank Ryan |
 | Sigurd's Man | Arthur Row |
-| Sigurd's Man | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Sigurd's Man | Thomas Rimshart Watkins, Jr. |
 | Thorolf | Edwin Philips |
 

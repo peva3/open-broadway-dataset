@@ -123,9 +123,6 @@ people:
       name: "Sean O'Casey"
       person_id: "99162"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "presenter"
       name: "Elbert A Wickes"
       person_id: "28947"
@@ -199,6 +196,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Juno and the Paycock
@@ -278,7 +281,6 @@ No design credits recorded.
 | Presenter | Elbert A Wickes |
 | Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
 | presenter | Elbert A Wickes |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

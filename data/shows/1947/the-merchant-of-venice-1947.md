@@ -200,9 +200,6 @@ people:
       name: "Sheila Jackson"
       person_id: "pbp-sheilajackson"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Hall Shelton"
       person_id: "42980"
@@ -270,6 +267,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Merchant of Venice
@@ -364,7 +367,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Hall Shelton |
 | producer | Hall Shelton |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

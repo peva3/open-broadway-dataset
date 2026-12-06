@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Baron Stein"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +214,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Diplomacy
@@ -255,7 +251,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Algie Fairfax | Antony Holles |
 | Antonio | Georges Renavent |
-| Baron Stein | Charles Coburn |
 | Baron Stein | Charles Coburn |
 | Capt. Julian Beauclerc | Rollo Peters |
 | Count Orloff | Jacob Ben Ami |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Manfred"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Young Spanish Man"
       performer: "Adrian Rosario"
       person_id: "1171"
@@ -614,9 +607,6 @@ people:
       name: "Joseph Harris"
       person_id: "59656"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Craig Jacobs"
       person_id: "19971"
@@ -1326,13 +1316,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1396,7 +1390,6 @@ No pre-Broadway engagement recorded.
 | Helene | Allison Williams |
 | Herman | Lee Wilkof |
 | Ice Cream Vendor; Ensemble | Kelly Patterson |
-| Manfred | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Manfred; Ensemble | Fred C. Mann III |
 | Married Couple | Quinn Baird |
 | Married Couple (woman) | Jan Horvath |
@@ -1524,7 +1517,6 @@ No guest appearances recorded.
 | casting | Howard Feuer |
 | company manager | Kathleen Lowe |
 | dance captain | Mimi Quillin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | music contractor | John Miller |
 | production manager | Phil Friedman |
@@ -1564,7 +1556,6 @@ No guest appearances recorded.
 | Book | Neil Simon |
 | Lyrics | Dorothy Fields |
 | Music | Cy Coleman |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Minskoff Organization |
 
 ## Box Office

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "One of The Dancers"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Al Monty"
       person_id: "1641"
@@ -970,6 +963,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The New Moon
@@ -1095,7 +1094,6 @@ No pre-Broadway engagement recorded.
 | Julie | Marie Callahan |
 | Marianne | Evelyn Herbert |
 | Monsieur Beaunoir | Pacie Ripple |
-| One of The Dancers | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | One of the Dancers | Ramon |
 | One of the Dancers | Rosita |
 | Performer | Thomas Dale |

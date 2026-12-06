@@ -452,10 +452,6 @@ people:
       name: "Wendy Toye"
       person_id: "pbp-wendytoye"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -484,9 +480,6 @@ people:
       name: "Motley"
       person_id: "pbp-motley"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "R L Stevens"
       person_id: "90706"
@@ -729,12 +722,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Peter Pan
@@ -875,7 +871,6 @@ No guest appearances recorded.
 | Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -884,7 +879,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Peter Lawrence, R L Stevens, Roger L Stevens, The Shubert Organization |
 | producer | R L Stevens |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

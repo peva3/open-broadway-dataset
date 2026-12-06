@@ -163,9 +163,6 @@ people:
       name: "Herbert Brodkin"
       person_id: "46539"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Leonard Field"
       person_id: "66369"
@@ -233,6 +230,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Virginia Reel
@@ -317,7 +320,6 @@ No music credits recorded.
 | Original Producer | The Experimental Theatre, Inc. |
 | Producer | Leonard Field |
 | producer | Leonard Field |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

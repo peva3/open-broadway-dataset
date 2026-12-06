@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mistress Evelyn Al Belle-Ans"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancing Girl"
       performer: "Bee Farnum"
       person_id: "8994"
@@ -623,6 +616,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "playbill-scan"
+    fields:
+      - "crew"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Connecticut Yankee
@@ -697,7 +699,6 @@ No pre-Broadway engagement recorded.
 | Lt. Martin Barrett | Dick Foran |
 | Maid Angela | Mimi Berry |
 | Mistress Evelyn Al Belle-Ans | Vera Ellen |
-| Mistress Evelyn Al Belle-Ans | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Vivienne Segal |
 | Performer | Robert Chisholm |
 | Queen Guinevere | Katherine Anderson |

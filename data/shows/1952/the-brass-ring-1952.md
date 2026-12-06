@@ -312,12 +312,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Brass Ring
@@ -438,7 +441,6 @@ No orchestra credits recorded.
 | Additional Music | John Barrows |
 | Legal Representation | Harold L. Schiff |
 | Produced in Association with | Donald Flamm |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

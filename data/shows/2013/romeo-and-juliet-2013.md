@@ -517,9 +517,6 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "moving light programmer"
       name: "Alex Fogel"
       person_id: "2486"
@@ -731,6 +728,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -901,7 +905,6 @@ No guest appearances recorded.
 | Technical Supervisor | Hudson Theatrical Associates |
 | Vocal Coach | Andrew Wade |
 | Voice Coach | Patsy Rodenberg, Patsy Rodenburg |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bobby Driggers |
 | general manager | Ltd. 101 Productions |
 | moving light programmer | Alex Fogel |
@@ -930,7 +933,6 @@ No guest appearances recorded.
 | Produced in Association with | Jonathan M Tisch, Manny Bello, Peter May |
 | Special Effects | J&amp;M Special Effects |
 | music | Jonathan Sanborn |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -56,9 +56,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Arthur Shafman International, Ltd."
       person_id: "pbp-arthurshafmaninternationalltd"
@@ -210,7 +207,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mummenschanz
@@ -287,7 +287,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Arthur Shafman International, Ltd. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

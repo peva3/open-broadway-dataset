@@ -250,7 +250,7 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
 ---
 
 # That Summer - That Fall

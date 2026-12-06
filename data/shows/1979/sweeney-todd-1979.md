@@ -668,12 +668,6 @@ people:
       name: "Sam Crothers"
       person_id: "98065"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -1305,13 +1299,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1519,7 +1517,6 @@ No guest appearances recorded.
 | Production Assistant | Fran Soeder, Tobias Beckwith |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Larry Mengden |
 | assistant to mr. billington | Marcia Madeira |
 | assistant to mr. lee | Darrell Keister |
@@ -1528,7 +1525,6 @@ No guest appearances recorded.
 | casting | Joanna Merlin |
 | company manager | Drew Murphy |
 | dance captain | Duane Bodin |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Mathilde Pincus |
 | press assistant | Philip Rinaldi |
 | press representative | Mary Bryant |

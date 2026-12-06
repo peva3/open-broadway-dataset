@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Featured Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Death in the Afternoon\" Performer"
       performer: "Andre Charise"
       person_id: "4524"
@@ -548,13 +541,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Roy Campbell's Continentals"
-      performer: "Joseph Meyer"
-      person_id: "99436"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -765,6 +751,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # At Home Abroad
@@ -822,7 +811,6 @@ No pre-Broadway engagement recorded.
 | Featured Performer | Eddie Foy Jr. |
 | Featured Performer | Herb Williams |
 | Featured Performer | James MacColl |
-| Featured Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Featured Performer | Paul Haakon |
 | Featured Performer | Roy Campbell's Continentals |
 | Henrietta | Vera Allen |
@@ -864,7 +852,6 @@ No pre-Broadway engagement recorded.
 | Roy Campbell's Continentals | Joseph Meyer |
 | Roy Campbell's Continentals | Arnold Lenhart |
 | Roy Campbell's Continentals | Neville Landor |
-| Roy Campbell's Continentals | Joseph Meyer |
 | The 6 Spirits of Rhythm | Theodor Bonn |
 | The 6 Spirits of Rhythm | Virgil Scoggins |
 | The 6 Spirits of Rhythm | Wilbur Daniels |

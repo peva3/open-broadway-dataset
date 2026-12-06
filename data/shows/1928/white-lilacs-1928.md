@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Juanita"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Luselle"
       performer: "Allan Rogers"
       person_id: "3709"
@@ -442,9 +435,6 @@ people:
       name: "Ernest Schrapps"
       person_id: "31577"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -514,6 +504,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # White Lilacs
@@ -576,7 +572,6 @@ No pre-Broadway engagement recorded.
 | Gaston de Flavigny | Maurice Holland |
 | Giacomo Meyerbeer | Charles Croker King |
 | Heinrich Heine | Ernest Lawford |
-| Juanita | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Juanita | Juanita |
 | Louison | Melba Alter |
 | Louison; One of Trio | Melba Alter |
@@ -637,7 +632,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -168,9 +168,6 @@ people:
       name: "Lucinda Ballard"
       person_id: "69975"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Surrey Theatre"
       person_id: "pbp-thesurreytheatre"
@@ -234,6 +231,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Three Sisters
@@ -316,7 +320,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Surrey Theatre, The Surrey Theatre (under the sponsorship of Dwight Deere Wiman) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

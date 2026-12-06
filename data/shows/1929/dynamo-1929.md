@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ramsay Fife"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "May Fife"
       performer: "Catherine Calhoun Doucet"
       person_id: "15327"
@@ -243,6 +236,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Dynamo
@@ -281,7 +280,6 @@ No pre-Broadway engagement recorded.
 | Jennings | Ross Forrester |
 | May Fife | Catherine Calhoun Doucet |
 | May Fife | Catherine Doucet |
-| Ramsay Fife | Dudley Digges |
 | Ramsay Fife | Dudley Digges |
 | Reuben Light | Glenn Anders |
 | Rocco | Edgar Kent |

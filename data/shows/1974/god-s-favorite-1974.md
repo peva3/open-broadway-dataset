@@ -271,9 +271,6 @@ people:
       name: "Eugene V Wolsk"
       person_id: "32461"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Bud Westman"
       person_id: "13392"
@@ -443,10 +440,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -584,7 +584,6 @@ No music credits recorded.
 | casting | Shirley Rich |
 | company manager | Martin Cohen |
 | general manager | Jose Véga |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bud Westman |
 | production assistant | Helen Kira |
 | production supervisor | Tom Porter |

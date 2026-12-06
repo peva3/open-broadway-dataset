@@ -335,9 +335,6 @@ people:
       name: "Steven C Kemp"
       person_id: "101634"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Jocko Productions"
       person_id: "56182"
@@ -722,7 +719,6 @@ No guest appearances recorded.
 | associate producer | Matt Murphy |
 | producer | Richard Winkler |
 | producer (in association with) | Jocko Productions |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -761,7 +757,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | sound intern | Stephanie Celustka |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

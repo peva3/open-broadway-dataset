@@ -394,10 +394,6 @@ people:
       name: "Nagle Jackson"
       person_id: "83324"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Charles Bellin"
       person_id: "15966"
@@ -450,9 +446,6 @@ people:
       name: "Charles Bellin"
       person_id: "15966"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Arthur Whitelaw"
       person_id: "7390"
@@ -594,6 +587,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Utter Glory of Morrissey Hall
@@ -722,7 +721,6 @@ No guest appearances recorded.
 | Sound Design | Charles Bellin |
 | Sound Designer | Charles Bellin |
 | costume designer | David Graden |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
 | sound designer | Charles Bellin |
 
@@ -736,7 +734,6 @@ No guest appearances recorded.
 | associate producer | Sandy Stern |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Marc Howard |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

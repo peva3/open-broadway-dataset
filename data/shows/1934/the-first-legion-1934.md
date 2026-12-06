@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Rev. Edward Quarterman, S.J."
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rev. José Maria Sierra, S.J."
       performer: "Pedro De Cordoba"
       person_id: "88433"
@@ -382,6 +375,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The First Legion
@@ -439,7 +438,6 @@ No pre-Broadway engagement recorded.
 | Novices and Choir | Robert Barrett |
 | Novices and Choir | Robert Payson |
 | Rev. Charles I. Keene, S.J. | Philip Wood |
-| Rev. Edward Quarterman, S.J. | Charles Coburn |
 | Rev. Edward Quarterman, S.J. | Charles Coburn |
 | Rev. John Fulton, S.J. | Harold Moulton |
 | Rev. José Maria Sierra, S.J. | Pedro De Cordoba |

@@ -331,13 +331,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "English Officer"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Market-woman; Old Lady"
       performer: "Marie Hunt"
       person_id: "73523"
@@ -472,6 +465,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Man Who Reclaimed His Head
@@ -513,7 +509,6 @@ No pre-Broadway engagement recorded.
 | Curly | Carleton Young |
 | Danglas | Richard Barrows |
 | Danglas; Jean | Richard Barrows |
-| English Officer | David Hughes |
 | English Officer | David Hughes |
 | Fernand Demoncey | Romaine Callender |
 | French Soldier | Richard Bowler |

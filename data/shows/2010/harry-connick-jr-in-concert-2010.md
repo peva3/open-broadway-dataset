@@ -310,6 +310,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Harry Connick, Jr. in Concert
@@ -433,7 +436,6 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Publicist | PMK-BNC |
 | Technical Supervision | Juniper Street Productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Madame Galvosier"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -233,6 +226,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mademoiselle
@@ -267,7 +263,6 @@ No pre-Broadway engagement recorded.
 | Helene | Lillian Savin |
 | Juliette | May Marshall |
 | Lucien Galvosier | A E Matthews |
-| Madame Galvosier | Alice Brady |
 | Madame Galvosier | Alice Brady |
 | Mademoiselle | Grace George |
 | Maurice Galvoiser | Thomas Beck |

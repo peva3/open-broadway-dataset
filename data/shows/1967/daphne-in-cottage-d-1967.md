@@ -147,9 +147,6 @@ people:
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Edward H Davis"
       person_id: "27936"
@@ -266,6 +263,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Daphne in Cottage D
@@ -368,7 +371,6 @@ No music credits recorded.
 | Production Stage Manager | Philip Mandelker |
 | Production Supervisor | Ralph O Willis |
 | Stage Manager | John Actman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Richard Foltz |
 | assistant to mr. mielziner | Leor C Warner |
 | company manager | Oliver W Nicoll |

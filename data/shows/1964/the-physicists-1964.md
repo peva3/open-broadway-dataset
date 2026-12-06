@@ -444,6 +444,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Physicists
@@ -590,7 +596,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Book Adaptor | James Kirkup |
 | Produced by arrangement with | Robert Whitehead |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

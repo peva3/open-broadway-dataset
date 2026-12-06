@@ -112,9 +112,6 @@ people:
       name: "Watson Barratt"
       person_id: "109569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Arnaud and Connors Associates"
       person_id: "pbp-arnaudandconnorsassociates"
@@ -177,6 +174,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Roman Servant
@@ -251,7 +254,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Arnaud and Connors Associates |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

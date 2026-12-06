@@ -407,9 +407,6 @@ people:
       name: "Susan A White"
       person_id: "102020"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Dodger Theatricals"
       person_id: "23694"
@@ -438,9 +435,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "casting consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production photographer"
       name: "Bob Marshak"
       person_id: "12081"
@@ -931,13 +925,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1077,7 +1074,6 @@ No music credits recorded.
 | associate producer | Lawrence J Wilker |
 | original producer | South Coast Repertory |
 | producer | Dodger Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1094,7 +1090,6 @@ No music credits recorded.
 | Production Stage Manager | James Harker |
 | Stage Manager | M A Howard |
 | advertising | LeDonne  Wilner |
-| casting consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Douglas C Baker |
 | general manager | Strong David Warner |
 | general press representative | The Joshua Ellis |

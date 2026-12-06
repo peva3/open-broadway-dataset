@@ -340,9 +340,6 @@ people:
       name: "Norman Kean"
       person_id: "85425"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Claudia Burk"
       person_id: "18825"
@@ -447,6 +444,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Boccaccio
@@ -578,7 +581,6 @@ No guest appearances recorded.
 | Production Stage Manager | Ron Abbott |
 | Stage Manager | John Beven |
 | Vocal Coach | Jim Litt |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Claudia Burk |
 | casting | Howard Feuer |
 | general manager | Inc. Theatre Now |

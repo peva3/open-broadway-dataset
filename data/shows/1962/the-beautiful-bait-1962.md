@@ -260,9 +260,6 @@ people:
       name: "Tsao Chun ling"
       person_id: "106280"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "China Institute of America"
       person_id: "pbp-chinainstituteofamerica"
@@ -344,6 +341,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # The Beautiful Bait
@@ -438,7 +438,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | China Institute of America, Wang Chen tsu |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

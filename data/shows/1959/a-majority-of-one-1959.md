@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Koichi Asano"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chauffeur; House Boy"
       performer: "Arsenio Trinidad"
       person_id: "6771"
@@ -201,10 +194,6 @@ people:
       role: "Director"
       name: "Dore Schary"
       person_id: "24571"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -455,10 +444,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -501,7 +493,6 @@ No pre-Broadway engagement recorded.
 | Eddie | Marc Marno |
 | House Boy | Arsenio Trinidad |
 | Jerome Black | Michael Tolan |
-| Koichi Asano | Cedric Hardwicke |
 | Koichi Asano | Cedric Hardwicke |
 | Lady Passenger | Selma Halpern |
 | Mrs. Jacoby | Gertrude Berg |
@@ -556,7 +547,6 @@ No music credits recorded.
 | Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management

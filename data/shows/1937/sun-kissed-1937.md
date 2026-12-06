@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gypsy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fay Carver"
       performer: "Barbara Brown"
       person_id: "8154"
@@ -156,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Humphrey Newberry"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,9 +186,6 @@ people:
       name: "John Root"
       person_id: "58457"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Bonfils &amp; Somnes, Inc."
       person_id: "pbp-bonfilsampsomnesinc"
@@ -264,6 +247,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sun Kissed
@@ -299,9 +288,7 @@ No pre-Broadway engagement recorded.
 | Fay Carver | Barbara Brown |
 | Frances Newberry | Francesca Bruning |
 | Geneva Twine | Marie Carroll |
-| Gypsy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Gypsy | Sylvia |
-| Humphrey Newberry | Charles Coburn |
 | Humphrey Newberry | Charles Coburn |
 | Ira Gilkey | Philip Wood |
 | Mattie Bowers | Jeanne Temple |
@@ -351,7 +338,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Bonfils &amp; Somnes, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

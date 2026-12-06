@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Louise"
       performer: "Bambi Linn"
       person_id: "8095"
@@ -586,9 +579,6 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Alan Green"
       person_id: "1828"
@@ -644,7 +634,7 @@ synopsis:
   source: "playbill"
   url: "https://playbill.com/production/carousel-city-center-vault-0000013231"
 awards:
-  - id: "tony-1958-scenic-designer-04"
+  - id: "tony-1958-scenic-designer-04-bway-3874"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -697,6 +687,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -757,7 +751,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Larry Fuller |
 | Dancer | Mickey Gunnersen |
 | Dancer | Mickey Gunnerson |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Patricia Birsh |
 | Dancer | Reby Howells |
 | Dancer | Robert St Clair |
@@ -852,7 +845,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | New York City Center Light Opera Company |
 | assistant to the producer | Alan Green |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

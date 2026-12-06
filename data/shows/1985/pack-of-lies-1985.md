@@ -436,6 +436,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -571,7 +574,6 @@ No orchestra credits recorded.
 | Photographer | Martha Swope |
 | Produced by arrangement with | Michael Redington |
 | Produced in association with | Bernard Sandler, Eddie Kulukundis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

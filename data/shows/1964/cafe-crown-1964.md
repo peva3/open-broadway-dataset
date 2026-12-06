@@ -666,6 +666,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Cafe Crown
@@ -853,7 +859,6 @@ No orchestra credits recorded.
 | Dance Arrangements | Albert Hague |
 | Lyrics | Marty Brill |
 | Music | Albert Hague |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

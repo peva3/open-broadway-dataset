@@ -183,10 +183,6 @@ people:
       name: "Clarence Derwent"
       person_id: "18605"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "August Vimnera Studios"
       person_id: "7677"
@@ -271,6 +267,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tales of Rigo
@@ -354,7 +356,6 @@ No guest appearances recorded.
 | Costume Designer | Mahieu |
 | Scenic Design | August Vimnera Studios |
 | Scenic Designer | August Vimnera Studios |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | August Vimnera Studios |
 
 ## Producing and Management

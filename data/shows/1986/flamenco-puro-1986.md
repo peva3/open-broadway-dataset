@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cantaor"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singer"
       performer: "Adela Chaqueta"
       person_id: "873"
@@ -260,12 +253,6 @@ people:
       name: "Marilynn LeVine"
       person_id: "73889"
   crew:
-    - role: "production stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Elizabeth Ireland McCann"
       person_id: "29623"
@@ -428,6 +415,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -473,7 +466,6 @@ No pre-Broadway engagement recorded.
 | Cantaor | Fernanda de Utrera |
 | Cantaor | Juan José Amador |
 | Cantaor | Antonio Núñez |
-| Cantaor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Cantaor (Singer) | Diego Camacho |
 | Cantaor (Singer) | Fernanda de Utrera |
 | Cantaor (Singer) | Juan Fernández |
@@ -536,12 +528,10 @@ No design credits recorded.
 | Production Stage Manager | Demetrio |
 | Sound Consultant | Richard Fitzgerald, Sound Associates, Inc. |
 | Stage Manager | Demetrio |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mary T Nealon |
 | general manager | Elizabeth Ireland McCann |
 | general press representative | PR Partners |
 | production photographer | Ray Fisher |
-| production stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound consultant | Inc. Sound Associates |
 
 ## Orchestra

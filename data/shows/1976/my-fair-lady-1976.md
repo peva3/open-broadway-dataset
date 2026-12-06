@@ -736,9 +736,6 @@ people:
       name: "Herman Levin"
       person_id: "46811"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Alisa Jill Adler"
       person_id: "3575"
@@ -1003,10 +1000,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1217,7 +1218,6 @@ No guest appearances recorded.
 | Stage Manager | Alisa Adler, Alisa Jill Adler |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Robert O'Rourke |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Malcolm Allen |
 | dance captain | Bonnie Walker |
 | general manager | Philip Adler |
@@ -1245,7 +1245,6 @@ No orchestra credits recorded.
 | Produced On The Screen | Gabriel Pascal |
 | Production Design | Oliver Smith |
 | Special Costume Assistant | W Robert LaVine |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

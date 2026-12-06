@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Grisha Ljubov"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Alexies Sánchez"
       person_id: "2799"
@@ -780,12 +773,6 @@ people:
       name: "The Broadway Fund"
       person_id: "103701"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -1137,12 +1124,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Red Shoes
@@ -1178,7 +1168,6 @@ No pre-Broadway engagement recorded.
 | Boris Lermontov | Steve Barton |
 | Dmitri | Charles Goff |
 | Dr. Copelias; The Company of The Ballet Lermontov | Daniel Wright |
-| Grisha Ljubov | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Grisha Ljubov | George de la Peña |
 | Irina Boronskaya | Leslie Browne |
 | Ivan Boleslavsky | Jon Marshall Sharp |
@@ -1356,12 +1345,10 @@ No guest appearances recorded.
 | Technical Supervisor | Kenneth G Keneally |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Richard Hester |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bruce Klinger |
 | dialect coach | Deborah Hecht |
 | general manager | Robert Kamlot |
 | musical coordinator | "Red" Seymour Press |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Martin Gold |
 | stage manager | Frank Lombardi |
 | technical supervisor | Kenneth G Keneally |
@@ -1405,7 +1392,6 @@ No guest appearances recorded.
 | Music | Jule Styne |
 | Produced in Association with | James M Nederlander, MCA/ Universal |
 | ballet and dance arrangements | Gordon Lowry Harrell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -510,9 +510,6 @@ people:
       name: "Robert Fletcher"
       person_id: "94108"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
@@ -618,6 +615,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Saint Joan
@@ -760,7 +761,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Jerome Friedman, MBM, Roger L Stevens, The Phoenix Theatre |
 | producer | Roger L Stevens |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

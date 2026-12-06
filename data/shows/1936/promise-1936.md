@@ -86,13 +86,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emile Delbar"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,6 +185,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Promise
@@ -221,7 +217,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Catherine | Jean Forbes Robertson |
-| Emile Delbar | Cedric Hardwicke |
 | Emile Delbar | Cedric Hardwicke |
 | Gustave | Henry Vincent |
 | Solange | Louise Platt |

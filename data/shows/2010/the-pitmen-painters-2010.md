@@ -297,9 +297,6 @@ people:
       name: "Asa Wember"
       person_id: "7450"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by special arrangement with)"
       name: "Bob Boyett"
       person_id: "11941"
@@ -516,6 +513,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -641,7 +645,6 @@ No music credits recorded.
 | Original Co-Producer | Live Theatre, Newcastle, National Theatre |
 | Producer | Manhattan+Theatre+Club |
 | mtc artistic line producer | Lisa McNulty |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Bob Boyett |
 | producer (original) | Newcastle Theatre |
 
@@ -684,7 +687,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Bob Boyett |
 | dialect consultant | Kate Wilson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

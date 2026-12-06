@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble"
       performer: "Al Guin"
       person_id: "1592"
       billing: null
@@ -533,6 +526,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mother Lode
@@ -592,7 +591,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | J James |
 | Ensemble | Jean Marwood |
 | Ensemble | Mary Reilly |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Barbara Brown |
 | Ensemble | Paul Porter |
 | Ensemble | Sam Worth |

@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Lucy Brown"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Charles Filch"
       performer: "Arne Hogsander"
       person_id: "6680"
@@ -122,13 +115,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Macheath"
-      performer: "Per Nielsen"
-      person_id: "88811"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jonathan Jeremiah Peachum"
       performer: "Ulf Hakan Jansson"
       person_id: "106392"
@@ -179,9 +165,6 @@ people:
       name: "Jules Fisher"
       person_id: "60857"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Jay K Hoffman"
       person_id: "53298"
@@ -285,8 +268,6 @@ No pre-Broadway engagement recorded.
 | Jake | Heinz Spira |
 | Jenny | Ellika Linden |
 | Jonathan Jeremiah Peachum | Ulf Hakan Jansson |
-| Lucy Brown | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| Macheath | Per Nielsen |
 | Macheath | Per Nielsen |
 | Mrs. Peachum | Zanza Lidums |
 | Sawtooth Bob | Folke Tragardh |
@@ -336,7 +317,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | producer | Jay K Hoffman |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

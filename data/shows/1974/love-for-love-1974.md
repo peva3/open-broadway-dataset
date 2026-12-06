@@ -358,16 +358,10 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New Phoenix Repertory Co."
       person_id: "pbp-newphoenixrepertoryco"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant press representative"
       name: "Bill Evans"
       person_id: "11120"
@@ -494,7 +488,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love for Love
@@ -618,7 +615,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New Phoenix Repertory Co. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -635,7 +631,6 @@ No guest appearances recorded.
 | Press Representative for The Phoenix Theatre | Mary Bryant |
 | Production Stage Manager | Robert Beard |
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant press representative | Bill Evans |
 | assistant to miss lee | Karen Roston |
 | assistant to mr. billington | Judith Binus |

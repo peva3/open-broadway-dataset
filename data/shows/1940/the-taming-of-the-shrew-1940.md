@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Lord"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Pantaloon; Tailor"
       performer: "Charles Bowden"
       person_id: "15994"
@@ -452,6 +445,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Taming of the Shrew
@@ -486,7 +483,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Lord | Philip Bourneuf |
 | A Lord | Philip Bourneuf |
 | A Pedant | William LeMassena |
 | A Prisoner; Haberdasher; Huntsman | Cameron Mitchell |

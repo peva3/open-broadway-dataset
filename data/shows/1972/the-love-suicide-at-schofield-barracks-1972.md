@@ -282,9 +282,6 @@ people:
       name: "John Gleason"
       person_id: "57561"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Robert Weinstein"
       person_id: "94981"
@@ -383,6 +380,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -489,7 +492,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Cheryl Crawford, Hale Matthews, Konrad Matthaei, Robert Weinstein |
 | producer | Robert Weinstein |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

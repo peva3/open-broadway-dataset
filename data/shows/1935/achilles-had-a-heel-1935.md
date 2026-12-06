@@ -324,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "School Boy"
-      performer: "Edwin Mills"
-      person_id: "76450"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -438,6 +431,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Achilles Had a Heel
@@ -501,7 +500,6 @@ No pre-Broadway engagement recorded.
 | Policeman | Eddie Garvie |
 | Ragamuffin | Harris Berger |
 | Rubbish Man | Meyer Berenson |
-| School Boy | Edwin Mills |
 | School Boy | Edwin Mills |
 | School Girl | June White |
 | Slats | John Wray |

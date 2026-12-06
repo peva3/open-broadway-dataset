@@ -411,12 +411,6 @@ people:
       name: "Judy Dearing"
       person_id: "60773"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "David A Rocker"
       person_id: "21470"
@@ -448,9 +442,6 @@ people:
       name: "George Street Playhouse"
       person_id: "pbp-georgestreetplayhouse"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Aurora Productions"
       person_id: "7773"
@@ -774,13 +765,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -925,8 +919,7 @@ No guest appearances recorded.
 | Producer | Angels of the Arts, Mary Burke Kramer, Paul B Berkowsky, Richard Seader |
 | associate producer | David A Rocker |
 | producer | Richard Seader |
-| producer (in association with) | Howard A Tullman, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Howard A Tullman |
 
 ## Stage Crew
 
@@ -943,7 +936,6 @@ No guest appearances recorded.
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | R Wade Jackson |
 | Technical Supervisor | Aurora Productions |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Daniel S Rosokoff |
 | casting | Tim Sutton |
 | company manager | Peter Bogyo |

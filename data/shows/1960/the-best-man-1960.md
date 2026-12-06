@@ -339,9 +339,6 @@ people:
       name: "Ming Cho Lee"
       person_id: "80250"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Lyn Austin"
       person_id: "70353"
@@ -575,6 +572,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -708,7 +712,6 @@ No music credits recorded.
 | Associate Producer | Lyn Austin |
 | Producer | The Playwrights' Company |
 | associate producer | Lyn Austin |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

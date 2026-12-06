@@ -288,12 +288,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Brian Meister"
       person_id: "12913"
@@ -600,13 +594,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -739,10 +737,8 @@ No guest appearances recorded.
 | Stage Manager | Brian Meister |
 | Technical Supervisor | Jeremiah J Harris |
 | advertising | Jon Wilner |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Michael Lonergan |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | national press representative | Charles Cinnamon |
 | production stage manager | Patrick Horrigan |
 | stage manager | Brian Meister |
@@ -759,7 +755,6 @@ No orchestra credits recorded.
 | Produced in Association with | Donald C Carter, Jon Cutler |
 | Speech Consultant | Edith Skinner |
 | speech consultant | Edith Skinner |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

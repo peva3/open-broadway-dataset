@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joseph Surface"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Careless; Sir Benjamin Backbite"
       performer: "Peter Barkworth"
       person_id: "89011"
@@ -424,6 +417,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -464,7 +464,6 @@ No pre-Broadway engagement recorded.
 | Charles Surface | Richard Easton |
 | Gentleman | Jonathan Newth |
 | Gentleman | Martin Friend |
-| Joseph Surface | John Gielgud |
 | Joseph Surface | John Gielgud |
 | Joseph's Servant | Michael Kent |
 | Lady Sneerwell | Meriel Forbes |

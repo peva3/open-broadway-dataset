@@ -302,9 +302,6 @@ people:
       name: "Zev Bufman"
       person_id: "112585"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barbara Schneider"
       person_id: "8380"
@@ -567,6 +564,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -709,7 +712,6 @@ No guest appearances recorded.
 | Production Supervisor | Ethel R Bayer |
 | Stage Manager | Barbara Schneider, Brenna Krupa, Brenna Krupa Holden, Larry Bussard |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mark Reiner |
 | company manager | Sally Campbell |
 | general manager | Inc. Theatre Now |
@@ -735,7 +737,6 @@ No orchestra credits recorded.
 | Music | Jerry Herman |
 | Onstage Pianist | Sue Anderson |
 | Photographer | Marc Raboy, Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

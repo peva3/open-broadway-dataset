@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James Allen"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -253,6 +246,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Frogs of Spring
@@ -288,7 +287,6 @@ No pre-Broadway engagement recorded.
 | Chris Allen | Kenneth Kakos |
 | Danny Shaw | Kevin Coughlin |
 | Dr. Lindquist | Roland Wood |
-| James Allen | Anthony Ross |
 | James Allen | Anthony Ross |
 | John Allen | Malcolm Brodrick |
 | Kay Allen | Haila Stoddard |

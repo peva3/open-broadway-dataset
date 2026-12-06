@@ -1161,13 +1161,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1444,7 +1447,6 @@ No guest appearances recorded.
 | Video Design | William Dudley |
 | animal trainer | Inc William Berloni Theatrical Animals |
 | music copying | Emily Grishman Music Preparation |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | u.k. movement associate | Paul Kemble |
 
 ## Box Office

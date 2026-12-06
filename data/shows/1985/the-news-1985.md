@@ -279,10 +279,6 @@ people:
       name: "Wesley Fata"
       person_id: "109744"
     - department: "design"
-      role: "hair and wig designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Gary Scott Peck"
       person_id: "37763"
@@ -544,6 +540,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -660,7 +662,6 @@ No guest appearances recorded.
 | Sound Designer | ATI, Gary Scott Peck |
 | Wig Design | Franko |
 | costume designer | Richard Hornung |
-| hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings | Jane Musky |
 | sound designer | Gary Scott Peck |
 

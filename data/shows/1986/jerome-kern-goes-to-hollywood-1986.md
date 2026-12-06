@@ -214,9 +214,6 @@ people:
       name: "Gerry Leddy"
       person_id: "40115"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Bonnie Nelson Schwartz"
       person_id: "12439"
@@ -388,13 +385,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -495,7 +495,7 @@ No guest appearances recorded.
 | Associate Producer | Harvey Elliott |
 | Producer | Arthur Cantor, Bonnie Nelson Schwartz |
 | producer | Bonnie Nelson Schwartz |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Peter Wilson |
+| producer (by arrangement with) | Peter Wilson |
 
 ## Stage Crew
 
@@ -535,7 +535,6 @@ No guest appearances recorded.
 | Music | Jerome Kern |
 | Photographer | Martha Swope |
 | Produced by arrangement with | Peter Wilson, Showpeople |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

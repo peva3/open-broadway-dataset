@@ -451,9 +451,6 @@ people:
       name: "Tom Lee"
       person_id: "105480"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ruth Selwyn"
       person_id: "97409"
@@ -520,6 +517,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Walk With Music
@@ -647,7 +650,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Ruth Selwyn |
 | producer | Ruth Selwyn |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

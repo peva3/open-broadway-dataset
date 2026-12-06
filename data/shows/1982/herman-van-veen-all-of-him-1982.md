@@ -83,10 +83,6 @@ people:
       name: "Michel La Faille"
       person_id: "79350"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Gerard Jongerius"
       person_id: "40037"
@@ -239,6 +235,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -315,7 +317,6 @@ No guest appearances recorded.
 | Scenic Designer | Ed De Boer, Gerard Jongerius |
 | Sound Design | Hans Van Der Linden |
 | Sound Designer | Hans Van Der Linden |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Rob Munnik |
 | scenic designer | Gerard Jongerius |
 

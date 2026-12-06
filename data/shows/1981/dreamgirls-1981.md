@@ -942,12 +942,6 @@ people:
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Brenda Braxton"
       person_id: "12704"
@@ -2602,13 +2596,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2883,11 +2881,9 @@ No guest appearances recorded.
 | Production Stage Manager | Jeff Hamlin |
 | Special Assistant to Ms. Aldredge | Suzy Benzinger, Woody Lane |
 | Stage Manager | Frank di Filia, Zane Weiner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. munderloh | Cynthia J Hawkins |
 | assistant to mr. wagner | Linda Hacker |
 | assistant to ms. musser | Gregg Marriner |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
 | dance captain | Brenda Braxton |
 | general manager | Gary Gunas |

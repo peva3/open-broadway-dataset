@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "\"Los Chavalillos\" Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Those Sons O' Fun\" Performer"
       performer: "Al Ganz"
       person_id: "1581"
@@ -998,9 +991,6 @@ people:
       name: "Edward Duryea Dowling"
       person_id: "27831"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
@@ -1011,9 +1001,6 @@ people:
       name: "Messrs. Shubert (Lee and J. J.)"
       person_id: "ibdbp-messrsshubertleeandjj"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. kaufman"
       name: "Archie Thomson"
       person_id: "6488"
@@ -1152,6 +1139,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Sons o' Fun
@@ -1213,7 +1207,6 @@ No pre-Broadway engagement recorded.
 | "Happy In Love" Performer; Divorcee; Jiver; Madame La Rue; Ensemble | Shannon Dean |
 | "Happy in Love" Performer; Jiver | Blackburn Twins |
 | "Lena" Performer; "More Fun In One" Performer; "Some More Fun In One" Performer; Lena | Catherine Johnson |
-| "Los Chavalillos" Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | "Los Chavalilos" Performer; Gypsy | Antonio |
 | "Los Chavalilos" Performer; Gypsy | Rosario |
 | "More Fun In One" Performer | Helen Magna |
@@ -1369,7 +1362,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1391,7 +1383,6 @@ No guest appearances recorded.
 | assistant to mr. alton | Roy Dodge |
 | assistant to mr. du bois | Joseph Fretwell III |
 | assistant to mr. kaufman | Archie Thomson |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | C P Greneker |
 | production supervisor | Harry Kaufman |
 | stage manager | Milton Stern |
@@ -1411,7 +1402,6 @@ No orchestra credits recorded.
 | Music | Jack Yellen, Sammy Fain |
 | Musical Arrangements | Charles C Cooke, Domenico Savino |
 | Technical Advisor to Mr. du Bois | Albert A Ostrander |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

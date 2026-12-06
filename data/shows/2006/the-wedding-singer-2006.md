@@ -1459,13 +1459,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1745,7 +1749,6 @@ No guest appearances recorded.
 | Produced in Association with | Adam Epstein, Allan S. Gordon, Dancap Productions, Inc., Elan McAllister, Gary Winnick, Jay Furman, Jujamcyn Theaters, Lawrence Horowitz, Marisa Sechrest, Michael Gill, Rhoda Mayerson |
 | Production Photography | Joan Marcus |
 | World Premiere of <i>The Wedding Singer</i> Presented by | The 5th Avenue Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

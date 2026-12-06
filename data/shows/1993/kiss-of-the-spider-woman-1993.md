@@ -737,9 +737,6 @@ people:
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Alan R Markinson"
       person_id: "1911"
@@ -2044,13 +2041,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2285,7 +2285,6 @@ No guest appearances recorded.
 | Production Stage Manager | Beverley Randolph, Bonnie Panson |
 | Stage Manager | Clayton Phillips, Michael Pule |
 | Technical Supervisor | Christopher C Smith |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant dance captain | Nancy Hess |
 | assistant stage manager | Bonnie Metzgar |
 | assistant to mr. prince | Ruth Mitchell |
@@ -2355,7 +2354,6 @@ No guest appearances recorded.
 | reed iii | Richard A Heckman |
 | reed iv | Ken Berger |
 | rehearsal pianist | Jason Robert Brown |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

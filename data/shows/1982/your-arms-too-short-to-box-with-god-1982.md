@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Cynthia Henry"
       person_id: "20205"
       billing: null
@@ -326,12 +319,6 @@ people:
       name: "Norma Harris"
       person_id: "pbp-normaharris"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (co-producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Jerry R Moore"
       person_id: "55007"
@@ -618,6 +605,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -672,7 +666,6 @@ No pre-Broadway engagement recorded.
 | Performer | Leslie Hardesty Sisson |
 | Performer | Linda James |
 | Performer | Marilynn Winbush |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nora Cole |
 | Performer | Patti LaBelle |
 | Performer | Ralf Paul Haze |
@@ -749,8 +742,6 @@ No guest appearances recorded.
 | Co-Producer | Urban Arts Theatre |
 | Producer | Barry &amp; Fran Weissler |
 | associate producer | Jerry R Moore |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

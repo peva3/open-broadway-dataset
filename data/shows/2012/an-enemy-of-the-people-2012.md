@@ -376,9 +376,6 @@ people:
       name: "Ken Elliott"
       person_id: "63155"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "MTC Artistic Line Producer"
       name: "Lisa McNulty"
       person_id: "68030"
@@ -573,6 +570,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -706,7 +710,6 @@ No guest appearances recorded.
 | MTC Artistic Producer | Mandy Greenfield |
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

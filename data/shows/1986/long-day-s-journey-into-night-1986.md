@@ -222,9 +222,6 @@ people:
       name: "Mona Berwald Schlachter"
       person_id: "81583"
   crew:
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -490,13 +487,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -622,7 +623,6 @@ No music credits recorded.
 | company manager | Leslie Butler |
 | general manager | Robert Kamlot |
 | general press representative | Bill Evans +Associates |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Barbara Mae Phillips |
 | technical supervisor | Inc. Theatrical Services |
 

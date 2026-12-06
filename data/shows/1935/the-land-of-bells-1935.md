@@ -475,9 +475,6 @@ people:
       name: "Alex Yakovleff"
       person_id: "2561"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Permanent Italian Theatre"
       person_id: "pbp-thepermanentitaliantheatre"
@@ -539,6 +536,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Land of Bells
@@ -667,7 +670,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Permanent Italian Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

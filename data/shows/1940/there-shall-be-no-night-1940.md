@@ -279,10 +279,6 @@ people:
       name: "Alfred Lunt"
       person_id: "3008"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Richard Whorf"
       person_id: "93261"
@@ -407,7 +403,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # There Shall Be No Night
@@ -507,7 +506,6 @@ No music credits recorded.
 | Costume Designer | Valentina |
 | Scenic Design | Richard Whorf |
 | Scenic Designer | Richard Whorf |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Richard Whorf |
 
 ## Producing and Management

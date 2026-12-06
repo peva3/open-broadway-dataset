@@ -46,9 +46,6 @@ people:
       name: "Eric Cornwell"
       person_id: "31135"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Endemol Theatre Productions"
       person_id: "pbp-endemoltheatreproductions"
@@ -56,9 +53,6 @@ people:
       name: "Dodger Endemol Theatricals"
       person_id: "23690"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -200,6 +194,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -266,7 +266,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Dodger Endemol Theatricals, Endemol Theatre Productions |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -279,7 +278,6 @@ No design credits recorded.
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Ellen Levene, Jackie Green, Susanne Tighe |
 | Sound Consultant | Otts Munderloh |
 | advertising | Inc. Serino Coyne |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing | Margery Singer |
 | sound consultant | Otts Munderloh |
@@ -299,7 +297,6 @@ No design credits recorded.
 | Exclusive Tour Direction | Dodger Touring Limited |
 | Manager | Dayna McCallum |
 | Sound Associate | Mary McGregor |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

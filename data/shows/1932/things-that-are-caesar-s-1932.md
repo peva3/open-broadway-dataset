@@ -106,9 +106,6 @@ people:
       name: "Paul Vincent Carroll"
       person_id: "88066"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Abbey Theatre of Dublin"
       person_id: "pbp-theabbeytheatreofdublin"
@@ -173,6 +170,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Things That Are Caesar's
@@ -242,7 +245,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Abbey Theatre Irish Players, The Abbey Theatre of Dublin |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

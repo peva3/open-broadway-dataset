@@ -475,12 +475,6 @@ people:
       name: "Gil Gerard"
       person_id: "pbp-gilgerard"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -631,6 +625,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -796,12 +796,10 @@ No guest appearances recorded.
 | Production Manager | Mortimer V Halpern |
 | Production Supervisor | Jeremiah J Harris |
 | Stage Manager | Dwight R. B. Cook, Sherry Lambert |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Charlotte W Wilcox |
 | casting | Lynda Watson |
 | company manager | Helen V Meier |
 | general manager | Inc. Theatre Now |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Inc. Sharp Music |
 | production manager | Mortimer V Halpern |
 | production supervisor | Jeremiah J Harris |

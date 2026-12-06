@@ -1120,9 +1120,6 @@ people:
       name: "Jason Strangfeld"
       person_id: "53194"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Bonnie Comley"
       person_id: "12408"
@@ -1187,12 +1184,6 @@ people:
       name: "Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Peg McFeely Golden, Douglas Teitelbaum)"
       person_id: "ibdbp-dramaticforcesdoriberinsteinjennifermanocherianpegmcfeelygol"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -2702,13 +2693,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2999,7 +2993,6 @@ No guest appearances recorded.
 | assistant to the producer | Bonnie Comley |
 | associate producer | Mike Isaacson |
 | producer | Fox Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -3030,9 +3023,7 @@ No guest appearances recorded.
 | casting | Jim Carnahan |
 | company manager | Ken Davenport |
 | dance captain | David Eggers |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Barlow Hartman Public Relations |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Emily Grishman Music Preparation |
 | musical coordinator | John Miller |
 | production manager | Theatresmith Inc |
@@ -3068,7 +3059,6 @@ No guest appearances recorded.
 | New Lyrics | Dick Scanlan |
 | New Music | Jeanine Tesori |
 | Rehearsal Pianist | Lawrence Yurman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -139,9 +139,6 @@ people:
       name: "Kieran Kelly"
       person_id: "63760"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Christopher Hart"
       person_id: "18088"
@@ -377,6 +374,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -478,7 +481,6 @@ No music credits recorded.
 | Producer | Estrin Rose Berman Productions, James B Freydberg, Lucille Lortel, Max Weitzenhoffer |
 | associate producer | Christopher Hart |
 | producer | Max Weitzenhoffer |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Yale Repertory Theatre |
 
 ## Stage Crew
@@ -511,7 +513,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Gerry Goodstein |
 | Produced in association with | F. W. M. Producing Group |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

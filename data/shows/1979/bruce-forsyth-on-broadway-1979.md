@@ -179,6 +179,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bruce Forsyth on Broadway!
@@ -278,7 +284,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Drummer | Freddie Adamson |
 | drummer | Freddie Adamson |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

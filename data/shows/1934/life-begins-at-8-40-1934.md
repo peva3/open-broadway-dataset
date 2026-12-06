@@ -1227,6 +1227,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Life Begins at 8:40
@@ -1478,7 +1481,6 @@ No orchestra credits recorded.
 | Entire Production Devised by | John Murray Anderson |
 | Lyrics | EY Harburg, Ira Gershwin |
 | Music | Harold Arlen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

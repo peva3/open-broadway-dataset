@@ -605,7 +605,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Merchant of Venice
@@ -782,7 +785,6 @@ No orchestra credits recorded.
 | Lincoln Center Public Relations Assistant | Norman J F Lombino |
 | Lincoln Center Public Relations Associate | William Schelble |
 | Photographer | Martha Swope |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

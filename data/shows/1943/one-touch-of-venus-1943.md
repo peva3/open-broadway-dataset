@@ -556,13 +556,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancing Ensemble"
-      performer: "Kevin Smith"
-      person_id: "63719"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Singing Ensemble"
       performer: "Betty Spain"
       person_id: "10817"
@@ -817,6 +810,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # One Touch of Venus
@@ -861,7 +860,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Ann Hutchinson |
 | Dancing Ensemble | Jean Houloose |
 | Dancing Ensemble | Jinx Heffelfinger |
-| Dancing Ensemble | Kevin Smith |
 | Dancing Ensemble | Kevin Smith |
 | Dancing Ensemble | Kirsten Valbor |
 | Dancing Ensemble | Lavina Nielsen |

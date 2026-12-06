@@ -406,7 +406,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1957-costume-designer-03"
+  - id: "tony-1957-costume-designer-03-bway-321266"
     award: "tony"
     year: 1957
     category: "Costume Designer"
@@ -423,7 +423,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-03"
+  - id: "tony-1957-scenic-designer-03-bway-321266"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -463,6 +463,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

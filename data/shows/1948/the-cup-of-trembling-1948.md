@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "William Lundeman"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -260,6 +253,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -306,7 +302,6 @@ No pre-Broadway engagement recorded.
 | Peewee | Herman Kluse |
 | Sheila Vane | Arlene Francis |
 | Walter Fowler | John Carradine |
-| William Lundeman | Anthony Ross |
 | William Lundeman | Anthony Ross |
 
 Roles are alphabetical; the source does not preserve billing order.

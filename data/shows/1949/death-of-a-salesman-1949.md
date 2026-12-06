@@ -670,7 +670,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
-  - id: "tony-1949-scenic-designer-00"
+  - id: "tony-1949-scenic-designer-00-bway-322755"
     award: "tony"
     year: 1949
     category: "Scenic Designer"
@@ -761,13 +761,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -919,7 +922,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musical Contractor | Joseph Haber |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

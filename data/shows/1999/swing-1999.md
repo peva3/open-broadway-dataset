@@ -757,12 +757,6 @@ people:
       name: "Thomas Viertel"
       person_id: "104792"
   crew:
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Donna A Drake"
       person_id: "24428"
@@ -1613,13 +1607,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1848,7 +1846,6 @@ No guest appearances recorded.
 | Technical Supervisor | Elliot Bertoni, Eric Hansen, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Donna A Drake |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
 | company manager | Kim Sellon |
 | general manager | Joe Watson |
@@ -1862,7 +1859,6 @@ No guest appearances recorded.
 | promotions | Keith Hurd |
 | rehearsal assistant to mr. zaks | Marc Bruni |
 | stage manager | Tripp Phillips |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Anna"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -210,6 +203,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Karl and Anna
@@ -239,7 +238,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Guard | Charles C Leatherbee |
-| Anna | Alice Brady |
 | Anna | Alice Brady |
 | Another Guard | Robert Norton |
 | First Prisoner | Claude Rains |

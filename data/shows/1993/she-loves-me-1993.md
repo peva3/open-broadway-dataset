@@ -564,9 +564,6 @@ people:
       name: "Amy Appleyard"
       person_id: "4332"
   producers:
-    - role: "producer (original production)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Herbert Wasserman"
       person_id: "46753"
@@ -595,12 +592,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dance captain"
       name: "Bill Badolato"
       person_id: "11029"
@@ -1364,13 +1355,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1554,7 +1549,6 @@ No guest appearances recorded.
 | associate producer | Nick Scandalios |
 | producer | James M Nederlander |
 | producer (in association with) | Herbert Wasserman |
-| producer (original production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1575,13 +1569,11 @@ No guest appearances recorded.
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
 | Technical Supervisor | Harris Production Services, Sam Gossard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael A Clarke |
 | casting | McCorkleCole Casting |
 | company manager | Erich Hamner |
 | dance captain | Bill Badolato |
 | dialect coach | KC Ligon |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 | marketing consultant | Margery Singer |
 | musical coordinator | "Red" Seymour Press |
@@ -1621,7 +1613,6 @@ No guest appearances recorded.
 | Roundabout Artistic Associate | Gloria Muzio |
 | Special Effects | Sebastian Schulherr |
 | Synthesizer | David Loud, Todd Ellison |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

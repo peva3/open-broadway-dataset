@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Traps"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Gladys"
       performer: "Anita Arden"
       person_id: "5078"
@@ -380,13 +373,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Buzz"
-      performer: "Kenneth Forbes"
-      person_id: "89527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lieut. Nelson"
       performer: "Cpl. Leonard A. Patrick"
       person_id: "pbp-cplleonardapatrick"
@@ -568,6 +554,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Strip for Action
@@ -599,7 +591,6 @@ No pre-Broadway engagement recorded.
 | Anita | Toni Crane |
 | Billy Miller | Billy Koud |
 | Brooklyn | Coby Ruskin |
-| Buzz | Kenneth Forbes |
 | Buzz | Kenneth Forbes |
 | Capt. Adams | Gordon Nelson |
 | Chief of Staff | Harry Bannister |
@@ -644,7 +635,6 @@ No pre-Broadway engagement recorded.
 | Squee | Eleanor Lynn |
 | Tex | Don Kohler |
 | Tony | Richard Sanders |
-| Traps | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Traps | Cpl. Tommy  Farrell |
 | Virginia | Jacqueline Paige |
 | Warts | Joseph Haworth |

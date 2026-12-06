@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Forbes"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Porter Wright"
       performer: "Robert Baines"
@@ -396,6 +389,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Scratch
@@ -436,7 +435,6 @@ No pre-Broadway engagement recorded.
 | Farm Hand/Juror | Philip Carling |
 | Farm Hand/Juror | Richard Hamilton |
 | Farm Hand/Juror | Robert Baines |
-| Forbes | Daniel Keyes |
 | Forbes | Daniel Keyes |
 | Jabez Stone | Will Mackenzie |
 | Judge Hathorne | Thomas Barbour |

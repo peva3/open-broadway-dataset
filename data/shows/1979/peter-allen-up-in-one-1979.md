@@ -211,12 +211,6 @@ people:
       name: "Vince Mauro"
       person_id: "107381"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "musical coordinator"
       name: "Earl Shendell"
       person_id: "26438"
@@ -315,6 +309,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Peter Allen: Up in One
@@ -424,11 +421,9 @@ No guest appearances recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Musical Coordinator | Earl Shendell |
 | Production Supervisor | Janet Beroza |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Gary Gunas |
 | company manager | Sam Pagliaro |
 | general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Earl Shendell |
 | production coordinator | Gregory Connell |
 | production photographer | Roger Greenawalt |

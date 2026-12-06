@@ -105,10 +105,6 @@ people:
       name: "Elbert Kuhn"
       person_id: "28952"
     - department: "design"
-      role: "special effects designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Jan Nebozenko"
       person_id: "52422"
@@ -176,15 +172,6 @@ people:
       name: "Douglas B Leeds"
       person_id: "25629"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "production photographer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production assistant"
       name: "Ann Harada"
       person_id: "5286"
@@ -312,6 +299,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -396,7 +389,6 @@ No music credits recorded.
 | lighting designer | Richard Nelson |
 | scenic designer | Loren Sherman |
 | sound designer | Jan Nebozenko |
-| special effects designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -422,14 +414,11 @@ No music credits recorded.
 | Production Photographer | Martha Swope and Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | R Nelson Barbee |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Marshall B Purdy |
 | general manager | Brent Peek Productions |
 | general press representative | Inc. Zarem |
 | production assistant | Ann Harada |
 | production associate | Martin Teitel |
-| production photographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 
@@ -444,7 +433,6 @@ No orchestra credits recorded.
 | Fight Direction | BH Barry |
 | Produced in association with | Jennifer Manocherian |
 | Special Effects | J&amp;M Special Effects |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

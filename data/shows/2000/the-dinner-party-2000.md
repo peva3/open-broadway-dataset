@@ -262,9 +262,6 @@ people:
       name: "Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director)"
       person_id: "ibdbp-centertheatregroupmarktaperforumgordondavidsonartisticdirect"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Abbie M Strassler"
       person_id: "521"
@@ -642,12 +639,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Dinner Party
@@ -768,7 +768,6 @@ No music credits recorded.
 | casting | Amy Lieberman |
 | company manager | Edward J Nelson |
 | general manager | Abbie M Strassler |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Bill Evans +Associates |
 | production stage manager | David O'Brien |
 | stage manager | Lisa J Snodgrass |

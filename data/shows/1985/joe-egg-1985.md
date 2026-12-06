@@ -201,9 +201,6 @@ people:
       name: "Charles LoPresto"
       person_id: "16654"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Inc. Mtm Enterprises"
       person_id: "70900"
@@ -229,9 +226,6 @@ people:
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Bruce Birkenhead"
       person_id: "13127"
@@ -563,13 +557,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -669,7 +667,6 @@ No music credits recorded.
 | Producer | Emanuel Azenberg, Ivan Bloch, Roger Berlind, The Shubert Organization |
 | associate producer | Inc. Mtm Enterprises |
 | producer | The Shubert Organization |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -684,7 +681,6 @@ No music credits recorded.
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Kathy J Faul |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | David Tochterman |
 | company manager | Lilli Afan |
 | general manager | Bruce Birkenhead |

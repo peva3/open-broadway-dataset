@@ -1000,12 +1000,6 @@ people:
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "synthesizer programmer"
       name: "Andrew Barrett"
       person_id: "4643"
@@ -1754,13 +1748,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2033,7 +2030,6 @@ No guest appearances recorded.
 | casting | Tara Rubin Casting |
 | company manager | Susan Bell |
 | fight captain | Rommy Sandhu |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Margery Singer Company |
 | moving light programmer | Andrew Voller |
 | musical coordinator | Michael Keller |
@@ -2044,7 +2040,6 @@ No guest appearances recorded.
 | production stage manager | Bonnie L Becker |
 | second assistant stage manager | Charles Underhill |
 | synthesizer programmer | Andrew Barrett |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -2089,7 +2084,6 @@ No guest appearances recorded.
 | Sponsorship | Rhino Enterprises |
 | book revisions | Thomas Meehan |
 | lyrics (additional) | David Yazbek |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

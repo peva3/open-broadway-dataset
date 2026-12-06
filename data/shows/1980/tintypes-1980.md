@@ -230,12 +230,6 @@ people:
       name: "Peg Schierholz"
       person_id: "88456"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (production)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Eve Skina"
       person_id: "32785"
@@ -264,15 +258,6 @@ people:
       name: "Arena Stage"
       person_id: "pbp-arenastage"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. lynch"
       name: "Adrianne Lobel"
       person_id: "1193"
@@ -638,13 +623,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -759,8 +747,6 @@ No guest appearances recorded.
 | Producer | Eve Skina, Ivan Bloch, Larry J. Silva, Richmond Crinkley, Royal Pardon Productions |
 | producer | Eve Skina |
 | producer (in association with) | Joan F Tobin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (production) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -779,14 +765,11 @@ No guest appearances recorded.
 | Production Coordinator | Brent Peek |
 | Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Bonnie Panson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Marie King |
 | assistant to mr. lynch | Adrianne Lobel |
 | casting | Deborah Brown |
 | company manager | James A Gerald |
 | dance captain | Wayne Bryan |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Dean Plank |
 | production coordinator | Brent Peek |
 | production photographer | Roger Greenawalt |
@@ -817,7 +800,6 @@ No guest appearances recorded.
 | Photographer | Roger Greenawalt, Susan Cook |
 | Produced in Association with | Joan F Tobin |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

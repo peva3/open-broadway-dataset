@@ -93,13 +93,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Knight Templar"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,6 +234,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Nathan the Wise
@@ -274,7 +273,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| A Knight Templar | Alfred Ryder |
 | A Knight Templar | Alfred Ryder |
 | A Lay Brother | Ross Matthew |
 | Daja | Bettina Cerf |

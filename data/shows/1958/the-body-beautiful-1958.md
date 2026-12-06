@@ -623,10 +623,6 @@ people:
       name: "Herbert Ross"
       person_id: "46704"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "settings/lighting"
       name: "Jean Eckart"
       person_id: "53529"
@@ -747,6 +743,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Body Beautiful
@@ -908,7 +910,6 @@ No guest appearances recorded.
 | Lighting Designer | Jean and William Eckart |
 | Scenic Design | William and Jean Eckart |
 | Scenic Designer | Jean and William Eckart |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | settings/lighting | Jean Eckart |
 
 ## Producing and Management

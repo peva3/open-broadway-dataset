@@ -160,9 +160,6 @@ people:
       name: "Paul Edouard Martin"
       person_id: "87579"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "L.A. and J. Hyman, Inc"
       person_id: "pbp-laandjhymaninc"
@@ -224,6 +221,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Let and Sub-Let
@@ -302,7 +305,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | L.A. and J. Hyman, Inc |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

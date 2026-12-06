@@ -186,9 +186,6 @@ people:
       name: "Traci Klainer McDonnell"
       person_id: "106053"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Inc. Livent"
       person_id: "68120"
@@ -199,9 +196,6 @@ people:
       name: "The Stratford Festival of Canada"
       person_id: "pbp-thestratfordfestivalofcanada"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Beth Russell"
       person_id: "10340"
@@ -527,13 +521,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,7 +631,6 @@ No guest appearances recorded.
 | Original Producer | The Stratford Festival of Canada |
 | Producer | Livent, Inc. |
 | producer | Inc. Livent |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -649,7 +645,6 @@ No guest appearances recorded.
 | Livent Tour Press Representative | Eleanor Goldhar |
 | Production Stage Manager | Susan Konynenburg |
 | Stage Manager | Jim Semmelman |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Beth Russell |
 | company manager | "ii" David Turner |
 | general manager | Frank P Scardino |

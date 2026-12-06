@@ -178,9 +178,6 @@ people:
       name: "Howard Werner"
       person_id: "47564"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Witzend Productions"
       person_id: "112060"
@@ -197,9 +194,6 @@ people:
       name: "The Landmark Entertainment Group"
       person_id: "pbp-thelandmarkentertainmentgroup"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Dianne Trulock"
       person_id: "23429"
@@ -377,12 +371,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Big Love
@@ -479,7 +476,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Lewis Allen Productions, Robert Fox Ltd, The Landmark Entertainment Group, Witzend Productions |
 | producer | Witzend Productions |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -498,7 +494,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | company manager | Tom Santopietro |
 | general manager | Stuart Thompson |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Dianne Trulock |
 | stage manager | Jane Grey |
 | technical supervisor | Gene O'Donovan |
@@ -515,7 +510,6 @@ No orchestra credits recorded.
 | Based on the book by | Florence Aadland, Tedd Thomey |
 | Originally Presented | The Coconut Grove Playhouse |
 | Produced in Association with | Home Box Office, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

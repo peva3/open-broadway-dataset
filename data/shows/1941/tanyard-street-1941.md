@@ -107,10 +107,6 @@ people:
       name: "Arthur Shields"
       person_id: "7300"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Mercedes"
       person_id: "pbp-mercedes"
@@ -186,6 +182,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tanyard Street
@@ -254,7 +256,6 @@ No music credits recorded.
 | --- | --- |
 | Scenic Design | Mercedes |
 | Scenic Designer | Mercedes |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

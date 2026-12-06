@@ -809,6 +809,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -987,7 +993,6 @@ No orchestra credits recorded.
 | Featured Songs | Paul Simon |
 | General Management | 321 Theatrical Management |
 | Movement Consultant | Karma Camp |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

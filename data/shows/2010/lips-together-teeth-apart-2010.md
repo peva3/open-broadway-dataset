@@ -79,10 +79,7 @@ people:
       role: "costume designer"
       name: "Tom Broecker"
       person_id: "105310"
-  producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  producers: []
   crew:
     - role: "marketing"
       name: "Allied Live"
@@ -223,9 +220,7 @@ No music credits recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No producing and management credits recorded.
 
 ## Stage Crew
 

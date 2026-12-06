@@ -555,13 +555,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Major Watts, M.D."
       performer: "Fred Manatt"
       person_id: "36532"
@@ -733,6 +726,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Flying High
@@ -820,7 +819,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Phil King |
 | Ensemble | Renee Johnson |
 | Ensemble | Rita Horgan |
-| Ensemble | Robert Lewis |
 | Ensemble | Robert Lewis |
 | Ensemble | Benjamin Tilberg |
 | Ensemble | Robert Silva |

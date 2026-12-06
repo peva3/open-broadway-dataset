@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Solo Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Czipra"
       performer: "Alice Howland"
       person_id: "3315"
@@ -226,9 +219,6 @@ people:
       name: "HA Condell"
       person_id: "42755"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "New York City Opera"
       person_id: "pbp-newyorkcityopera"
@@ -290,6 +280,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gypsy Baron
@@ -331,7 +327,6 @@ No pre-Broadway engagement recorded.
 | Ottokar | Arthur Ulisse |
 | Saffi | Marguerite Piazza |
 | Saffi | Polyna Stoska |
-| Solo Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Solo Dancer | Ruth Harris |
 | Solo Dancer | Tashamira |
 | Zsupan | Stanley Carlson |
@@ -382,7 +377,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | New York City Opera |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

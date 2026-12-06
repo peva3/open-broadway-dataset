@@ -349,9 +349,6 @@ people:
       name: "Kurt Fischer"
       person_id: "64212"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
@@ -359,9 +356,6 @@ people:
       name: "The Goodspeed Opera House (Michael P. Price, Executive Producer)"
       person_id: "ibdbp-thegoodspeedoperahousemichaelppriceexecutiveproducer"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -625,12 +619,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # By Jeeves
@@ -759,7 +757,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Goodspeed Opera House, The Goodspeed Opera House (Michael P. Price, Executive Producer) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -784,7 +781,6 @@ No guest appearances recorded.
 | casting | Warren Pincus |
 | company manager | Bruce Kagel |
 | dance captain | Ian Knauer |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Walton Group |
 | musical coordinator | John Miller |
 | press representative | Barlow Hartman Public Relations |

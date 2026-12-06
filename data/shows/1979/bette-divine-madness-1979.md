@@ -180,10 +180,6 @@ people:
       name: "Toni Basil"
       person_id: "105785"
     - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Lighting Design"
       name: "Chipmonck"
       person_id: "pbp-chipmonck"
@@ -199,9 +195,6 @@ people:
       name: "Ron Delsener"
       person_id: "95614"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production associate"
       name: "Bonnie Bruckheimer"
       person_id: "12403"
@@ -365,6 +358,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bette! Divine Madness
@@ -448,7 +447,6 @@ No guest appearances recorded.
 | --- | --- |
 | Lighting Design | Chipmonck |
 | Lighting Designer | Chipmonck |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -468,7 +466,6 @@ No guest appearances recorded.
 | Production Coordinator | Janet Beroza |
 | Stage Manager | David Baca |
 | advertising | Concerts on the Green Advertising |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Earl Shendell |
 | production associate | Bonnie Bruckheimer |
 | production coordinator | Janet Beroza |
@@ -506,8 +503,6 @@ No guest appearances recorded.
 | Special Material Written by | Bette Midler |
 | Special material written | Bruce Vilanch, Jerry Blatt |
 | Tour Manager | Steve Schulman |
-| public relations | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

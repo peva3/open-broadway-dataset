@@ -233,13 +233,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ajax"
-      performer: "Charles Coburn"
-      person_id: "82667"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Menelaus"
       performer: "PJ Kelly"
       person_id: "86510"
@@ -350,6 +343,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Troilus and Cressida
@@ -387,7 +383,6 @@ No pre-Broadway engagement recorded.
 | Achilles | Reynolds Evans |
 | Aeneas | Leo G Carroll |
 | Agamemnon | Eliot Cabot |
-| Ajax | Charles Coburn |
 | Ajax | Charles Coburn |
 | Alexander | Burford Hampden |
 | Andromache | Ivah Wills Coburn |

@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grand Duke Alexander"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -236,6 +229,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Patriot
@@ -277,7 +276,6 @@ No pre-Broadway engagement recorded.
 | Count Stroganoff | Clarence Derwent |
 | Count Valerian Zuboff | Lumsden Hare |
 | General Talyzin | Reginald Carrington |
-| Grand Duke Alexander | John Gielgud |
 | Grand Duke Alexander | John Gielgud |
 | Ivan | Bernard Savage |
 | Major Muravieff | Frank Elliott |

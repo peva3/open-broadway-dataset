@@ -254,13 +254,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Tom Johnson"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -373,6 +366,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # 200 Were Chosen
@@ -431,7 +430,6 @@ No pre-Broadway engagement recorded.
 | Per Solum | Frank Tweddell |
 | Riley | William H Chambers |
 | Shaw | John O'Shaughnessy |
-| Tom Johnson | Anthony Ross |
 | Tom Johnson | Anthony Ross |
 | Tommy | Ramon Blackburn |
 

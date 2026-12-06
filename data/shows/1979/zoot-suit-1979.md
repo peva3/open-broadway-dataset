@@ -488,9 +488,6 @@ people:
       name: "Ron De Mann"
       person_id: "95612"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Lou Adler"
       person_id: "68862"
@@ -643,10 +640,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -791,7 +791,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum, The Shubert Organization |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Lou Adler |
 
 ## Stage Crew

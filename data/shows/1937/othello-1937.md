@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cassio"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Duke of Venice"
       performer: "A P Kaye"
       person_id: "302"
@@ -331,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Emilia"
-      performer: "Natalie Hall"
-      person_id: "83813"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Cassio"
       performer: "G. P. Huntley, Jr."
       person_id: "pbp-gphuntleyjr"
@@ -444,6 +430,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Othello
@@ -478,11 +468,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brabantio | Edward Fielding |
-| Cassio | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Cassio | G. P. Huntley, Jr. |
 | Desdemona | Nan Sunderland |
 | Duke of Venice | A P Kaye |
-| Emilia | Natalie Hall |
 | Emilia | Natalie Hall |
 | Ensemble | Sidney Palmer |
 | Ensemble | Vincent Manz |

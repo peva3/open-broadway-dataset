@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Jack Granville"
-      performer: "Kenneth Forbes"
-      person_id: "89527"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fred"
       performer: "King Taylor"
       person_id: "pbp-kingtaylor"
@@ -291,6 +284,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Naughty Naught '00
@@ -325,7 +324,6 @@ No pre-Broadway engagement recorded.
 | Frank Plover | Leonard Hicks |
 | Fred | Taylor |
 | Fred | King Taylor |
-| Jack Granville | Kenneth Forbes |
 | Jack Granville | Kenneth Forbes |
 | Jim Pawling | Marshall Jamison |
 | Joe | Roy Wolvin |

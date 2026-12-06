@@ -198,9 +198,6 @@ people:
       name: "Ryan Powers"
       person_id: "97555"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Jonathan Burkhart"
       person_id: "59105"
@@ -211,9 +208,6 @@ people:
       name: "Showtime"
       person_id: "ibdbp-showtime"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Aurora Productions"
       person_id: "7773"
@@ -449,12 +443,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Laugh Whore
@@ -549,7 +547,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Showtime, Showtime Networks Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jonathan Burkhart |
 
 ## Stage Crew
@@ -573,7 +570,6 @@ No guest appearances recorded.
 | assistant to mr. brill | Dustin O'Neill |
 | assistant to mr. mantello | Jeffery Self |
 | company manager | Bruce Klinger |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production assistant | Dave Solomon |
 | production manager | Aurora Productions |
 | production stage manager | William Joseph Barnes |
@@ -601,7 +597,6 @@ No guest appearances recorded.
 | Lyrics | Harold Lubin, Jerry Dixon, Mario Cantone |
 | Set Design | Robert Brill |
 | Stylist | Rochelle Joseph |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

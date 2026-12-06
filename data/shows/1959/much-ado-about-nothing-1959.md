@@ -317,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Signior Benedick of Padua"
-      performer: "John Gielgud"
-      person_id: "100351"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Messenger; Verges"
       performer: "Donald Moffat"
       person_id: "24336"
@@ -372,9 +365,6 @@ people:
       name: "Louis A Lotito"
       person_id: "68977"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "The Producers Theatre"
       person_id: "103880"
@@ -518,6 +508,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -593,7 +590,6 @@ No pre-Broadway engagement recorded.
 | Second Watch | Graham Jarvis |
 | Sexton | Barry Macollum |
 | Signior Benedick of Padua | John Gielgud |
-| Signior Benedick of Padua | John Gielgud |
 | Ursula | Nancy Marchand |
 | Verges | Donald Moffat |
 | Watch | Theodore Tenley |
@@ -638,7 +634,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Cambridge Drama Festival, The Cambridge Drama Festival (William Morris Hunt, Executive Producer) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | The Producers Theatre |
 
 ## Stage Crew

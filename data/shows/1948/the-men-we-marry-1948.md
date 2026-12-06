@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Warren Throckmorton"
-      performer: "Robert Willey"
-      person_id: "99440"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -246,6 +239,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Men We Marry
@@ -285,7 +284,6 @@ No pre-Broadway engagement recorded.
 | Ned Snyder | Joseph Allen |
 | Peter Sterling | John Hudson |
 | Phillip | David Anderson |
-| Warren Throckmorton | Robert Willey |
 | Warren Throckmorton | Robert Willey |
 
 Roles are alphabetical; the source does not preserve billing order.

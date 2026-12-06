@@ -353,6 +353,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # Bobbi Boland
@@ -493,7 +497,6 @@ No orchestra credits recorded.
 | Pageant Consultant | Ann Willis Ratray |
 | Photographer | Joan Marcus |
 | pageant consultant | Ann Willis Ratray |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

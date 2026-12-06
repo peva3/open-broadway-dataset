@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Juliet Lapin"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sadie"
       performer: "Ann Guilbert"
       person_id: "5283"
@@ -458,6 +451,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -500,7 +499,6 @@ No pre-Broadway engagement recorded.
 | Elaine | Leslie Ayvazian |
 | Jeffrey Lapin | Ray Virta |
 | Jeffrey Lapin | Richard Thomas |
-| Juliet Lapin | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Juliet Lapin | Phyllis Johnson |
 | Juliet Lapin | Susan Kelechi Watson |
 | Sadie | Ann Guilbert |
@@ -606,7 +604,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | dialect consultant | Kate Maré |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

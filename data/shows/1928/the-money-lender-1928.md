@@ -156,13 +156,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ike Levi"
-      performer: "Lester Salkow"
-      person_id: "76472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Maid; Sister of Mercy"
       performer: "Nan Sheldon"
       person_id: "83379"
@@ -259,6 +252,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Money Lender
@@ -289,7 +288,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Capt. Harry Yarborough | Geoffrey Harwood |
 | Colonel Luttrell | Charles Esdale |
-| Ike Levi | Lester Salkow |
 | Ike Levi | Lester Salkow |
 | Jacob Dacosta | George Farren |
 | Letitia Lady Ingleby | Isabel O'Madigan |

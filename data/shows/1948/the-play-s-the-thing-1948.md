@@ -126,10 +126,6 @@ people:
       name: "Gilbert Miller"
       person_id: "40491"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Oliver Messel"
       person_id: "85981"
@@ -300,6 +296,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -400,7 +403,6 @@ No guest appearances recorded.
 | Lighting Designer | Ralph Alswang |
 | Scenic Design | Oliver Messel |
 | Scenic Designer | Oliver Messel |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 | scenic designer | Oliver Messel |
 
@@ -438,7 +440,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced In Association with | James Russo, Michael Ellis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

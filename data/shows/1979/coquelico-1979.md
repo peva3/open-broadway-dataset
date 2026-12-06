@@ -71,9 +71,6 @@ people:
       name: "Josef Svoboda"
       person_id: "59352"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Alan Jay Lerner"
       person_id: "1849"
@@ -154,6 +151,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Coquelico
@@ -225,7 +228,6 @@ No guest appearances recorded.
 | Producer | Olivier Coquelin |
 | producer | Olivier Coquelin |
 | producer (in association with) | Alan Jay Lerner |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

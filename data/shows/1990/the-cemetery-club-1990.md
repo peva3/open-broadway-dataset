@@ -219,9 +219,6 @@ people:
       name: "Yale Repertory Theatre"
       person_id: "112215"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
@@ -387,6 +384,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
@@ -504,7 +507,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | company manager | Robb Lady |
 | general manager | Charlotte W Wilcox |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 | production stage manager | Barbara Mae Phillips |
 | production supervisor | Mortimer Halpern |
@@ -523,7 +525,6 @@ No guest appearances recorded.
 | --- | --- |
 | Photographer | Joan Marcus |
 | Subsequently Produced | Cleveland Play House |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

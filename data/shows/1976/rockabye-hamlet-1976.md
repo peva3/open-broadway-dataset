@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Claudius"
       performer: "Alan Weeks"
       person_id: "1956"
@@ -536,9 +529,6 @@ people:
       name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
       person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Bethe Ward"
       person_id: "10365"
@@ -690,6 +680,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Rockabye Hamlet
@@ -763,7 +759,6 @@ No pre-Broadway engagement recorded.
 | Singer | Suzanne Lukather |
 | Singer | James Braet |
 | Singer | Judy De Angelis |
-| Singer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singer | Pat Gorman |
 | Singer | B. G. Gibson |
 | Swing Dancer | Chuck Thorpe |
@@ -874,7 +869,6 @@ No guest appearances recorded.
 | casting | Feuer  Ritzer |
 | dance captain | Mary Jane Houdina |
 | general manager | Leonard Soloway |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | Marty Grupp |
 | musical coordinator | Eron Tabor |
 | production stage manager | David Taylor |

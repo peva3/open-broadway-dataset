@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Bodo Muller"
-      performer: "Eric Roberts"
-      person_id: "31236"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Babette Muller"
       performer: "Vanessa Brown"
@@ -297,6 +290,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill"
     fields:
       - "awards"
@@ -335,7 +331,6 @@ No pre-Broadway engagement recorded.
 | Anise | Eda Heinemann |
 | Babette Muller | Vanessa Brown |
 | Babette Muller | Anne Blyth |
-| Bodo Muller | Eric Roberts |
 | Bodo Muller | Eric Roberts |
 | David Farrelly | John Lodge |
 | Fanny Farrelly | Lucile Watson |

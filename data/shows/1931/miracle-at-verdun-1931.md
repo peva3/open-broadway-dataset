@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Cardinal Dupin"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roubeau"
       performer: "Akim Tamiroff"
       person_id: "1524"
@@ -662,6 +655,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Miracle at Verdun
@@ -696,7 +695,6 @@ No pre-Broadway engagement recorded.
 | Bertolotti; Old Italian | Salvatore Zito |
 | Brohl | Max Willenz |
 | Brohl; General Von Gadenau | Max Willenz |
-| Cardinal Dupin | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Cardinal Dupin; First Priest; Pastor | Juan De La Cruz |
 | Charrier; Mazas; Interrupter; Policeman | George Magis |
 | Chief Rabbi Dr. Sorgenreich; Spaerlich | Sidney Stavro |

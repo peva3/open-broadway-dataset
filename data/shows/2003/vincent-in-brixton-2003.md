@@ -281,9 +281,6 @@ people:
       name: "Lazaro Arencibia"
       person_id: "65430"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Incidental Colman Tod"
       person_id: "48220"
@@ -636,13 +633,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -766,7 +766,6 @@ No guest appearances recorded.
 | LCT Executive Producer | Bernard Gersten |
 | Original Producer | National Theatre |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Incidental Colman Tod |
 
 ## Stage Crew
@@ -809,7 +808,6 @@ No orchestra credits recorded.
 | Music | Dominic Muldowney |
 | Photographer | Joan Marcus |
 | Production Staff | Actors' Equity Association |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

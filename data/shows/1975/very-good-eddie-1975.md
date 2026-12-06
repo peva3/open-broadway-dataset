@@ -352,12 +352,6 @@ people:
       name: "Karol Coeyman"
       person_id: "61951"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
@@ -628,10 +622,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -762,8 +759,6 @@ No guest appearances recorded.
 | Original Producer | The Goodspeed Opera House |
 | Producer | Byron Goldman, David Merrick, Max Brown, Max J. Brown |
 | producer | David Merrick |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -810,9 +805,7 @@ No orchestra credits recorded.
 | Musical Contractor | Felix Giglio |
 | Produced by Arrangement with | Tams-Witmark Music Library, Inc. |
 | Special Consultant | Alfred Simon |
-| by arrangement with_rights | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lyrics (additional) | P G Wodehouse |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

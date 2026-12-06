@@ -246,9 +246,6 @@ people:
       name: "Ford's Theatre"
       person_id: "pbp-fordstheatre"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Charlotte W Wilcox"
       person_id: "17391"
@@ -419,6 +416,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -550,7 +553,6 @@ No guest appearances recorded.
 | casting | Jillian Childers Hewitt |
 | dance captain | Lawrence Hamilton |
 | general manager | Charlotte W Wilcox |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music contractor | "Red" Seymour Press |
 | production photographer | Martha Swope |
 | production stage manager | Kenneth Hanson |
@@ -579,7 +581,6 @@ No guest appearances recorded.
 | Music | Esther Marrow |
 | Photographer | Eric Stephen Jacobs, Martha Swope |
 | Produced in Association with | Frankie Hewitt |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

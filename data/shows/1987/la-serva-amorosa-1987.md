@@ -133,9 +133,6 @@ people:
       name: "Sergio Rossi"
       person_id: "ibdbp-sergiorossi"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Italian Cultural Institute"
       person_id: "49074"
@@ -206,6 +203,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # La Serva Amorosa
@@ -285,7 +288,6 @@ No music credits recorded.
 | Original Producer | Audac-Umbria |
 | Producer | Consul General of Italy, Italian Cultural Institute |
 | producer | Italian Cultural Institute |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

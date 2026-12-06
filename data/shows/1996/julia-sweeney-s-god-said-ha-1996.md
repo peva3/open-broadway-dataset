@@ -114,9 +114,6 @@ people:
       name: "John Shivers"
       person_id: "58553"
   producers:
-    - role: "producer (co-producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lifetime Television"
       person_id: "67181"
@@ -303,12 +300,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Julia Sweeney's God Said "Ha!"
@@ -390,7 +390,6 @@ No music credits recorded.
 | Co-Producer | On The Fly Entertainment, Pachyderm Entertainment |
 | Producer | Caralyn Fuld, F. O. J. Productions, Gavin Polone, Georgia Frontiere, James B Freydberg, Jon Steingart, Lifetime Television, On The Fly Entertainment, Pachyderm Entertainment (Kenneth Feld, James B. Freydberg) |
 | producer | Lifetime Television |
-| producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -422,7 +421,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Claudia Kunin, Joan Marcus, Peter Tangen |
 | Producing Associate | Michelle Leslie, Ralph Sevush, Esq. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

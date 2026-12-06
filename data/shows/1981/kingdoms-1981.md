@@ -324,12 +324,6 @@ people:
       name: "Dana Matthow"
       person_id: "20802"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "creative consultant"
       name: "Tex Violet"
       person_id: "33486"
@@ -440,6 +434,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -569,10 +569,8 @@ No music credits recorded.
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Tom Aberger |
 | Stage Manager | Johnna Murray |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marjorie Martin |
 | creative consultant | Tex Violet |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Jeffrey Richards Associates |
 | production photographer | Peter Cunningham |
 | production stage manager | Tom Aberger |
@@ -588,7 +586,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Peter Cunningham |
 | Poster Design | Gilbert Lesser |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

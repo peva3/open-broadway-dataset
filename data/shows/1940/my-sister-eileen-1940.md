@@ -310,13 +310,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "A Street Arab"
-      performer: "Eric Roberts"
-      person_id: "31236"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Paul Porter Jr."
       person_id: "pbp-paulporterjr"
@@ -532,6 +525,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # My Sister Eileen
@@ -568,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Prospective Tenant | Eda Heinemann |
-| A Street Arab | Eric Roberts |
 | A Street Arab | Eric Roberts |
 | Another Street Arab | Robert White |
 | Captain Fletcher | Charles Martin |

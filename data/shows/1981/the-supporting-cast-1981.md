@@ -173,9 +173,6 @@ people:
       name: "20th Century Fox"
       person_id: "82"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -301,6 +298,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -402,7 +406,6 @@ No music credits recorded.
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Wayne Carson |
 | Technical Supervisor | Arthur P Siccardi, Arthur Siccardi |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Max Allentuck |
 | general press representative | Bill Evans +Associates |
 | production photographer | Martha Swope |
@@ -420,7 +423,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | theatre operator | The Messrs Nederlander |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

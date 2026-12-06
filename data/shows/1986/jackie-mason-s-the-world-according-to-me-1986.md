@@ -95,9 +95,6 @@ people:
       name: "Jyll Rosenfeld"
       person_id: "61634"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
@@ -479,12 +476,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Jackie Mason's The World According to Me!
@@ -569,7 +569,6 @@ No direction and choreography credits recorded.
 | General Press Representative | Patt Dale Associates |
 | Production Stage Manager | Don Myers |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Tom Santopietro |
 | general manager | Joseph Harris |
 | general press representative | Inc. Zarem |

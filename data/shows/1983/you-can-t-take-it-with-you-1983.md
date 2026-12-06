@@ -372,9 +372,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ken Marsolais"
       person_id: "63194"
@@ -720,12 +717,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # You Can't Take It With You
@@ -853,7 +853,6 @@ No music credits recorded.
 | Original Producer | Paper Mill Playhouse |
 | Producer | Bryan Bantry, Karl Allison, Ken Marsolais |
 | producer | Ken Marsolais |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -883,7 +882,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Cooperation with | The John F. Kennedy Center for the Performing Arts |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

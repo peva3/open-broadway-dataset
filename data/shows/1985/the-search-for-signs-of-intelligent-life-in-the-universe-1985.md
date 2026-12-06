@@ -129,9 +129,6 @@ people:
       name: "Cheryl Swannack"
       person_id: "17517"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Charles Bowden"
       person_id: "15994"
@@ -639,13 +636,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -748,7 +749,6 @@ No music credits recorded.
 | Production Stage Manager | Janet Beroza |
 | Production Supervisor | Charles Bowden |
 | Stage Manager | Pamela J Young |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Veronica Claypool |
 | general press representative | Inc. Domino Media |
 | press assistant | Valerie Weinstein |
@@ -766,7 +766,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Norman Seeff |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

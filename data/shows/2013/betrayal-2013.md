@@ -401,9 +401,6 @@ people:
       name: "SD Wagner"
       person_id: "97695"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting (uk)"
       name: "Anne McNulty"
       person_id: "5872"
@@ -612,6 +609,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -760,7 +764,6 @@ No guest appearances recorded.
 | Stage Manager | Kathryn L McKee, Morgan R Holbrook |
 | UK Casting | Anne McNulty |
 | US Casting | Cindy Tolan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting (uk) | Anne McNulty |
 | casting (us) | Cindy Tolan |
 | company manager | Penelope Daulton |
@@ -783,7 +786,6 @@ No orchestra credits recorded.
 | Original Music | James Murphy |
 | Production Management | Aurora Productions |
 | Rafe Spall appears with the support of | Actors' Equity Association |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

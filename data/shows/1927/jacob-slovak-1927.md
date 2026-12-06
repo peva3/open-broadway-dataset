@@ -125,9 +125,6 @@ people:
       name: "James Light"
       person_id: "51810"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Joseph P. Bickerton, Jr."
       person_id: "pbp-josephpbickertonjr"
@@ -188,6 +185,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jacob Slovak
@@ -262,7 +266,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Joseph P. Bickerton, Jr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Simon Harford"
-      performer: "Arthur Hill"
-      person_id: "7063"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Robert Earl Jones"
       person_id: "94037"
@@ -375,6 +368,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -425,7 +424,6 @@ No pre-Broadway engagement recorded.
 | Nora Melody | Helen Craig |
 | Sara | Colleen Dewhurst |
 | Sara | Jacqueline Brookes |
-| Simon Harford | Arthur Hill |
 | Simon Harford | Arthur Hill |
 | Unnamed role | Richard Bowler |
 | Unnamed role | Robert Earl Jones |

@@ -125,9 +125,6 @@ people:
       name: "Benrimo"
       person_id: "9508"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "DuRoy &amp; LeMiastre, Inc."
       person_id: "pbp-duroyamplemiastreinc"
@@ -190,6 +187,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Right of Happiness
@@ -263,7 +266,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | DuRoy &amp; LeMiastre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

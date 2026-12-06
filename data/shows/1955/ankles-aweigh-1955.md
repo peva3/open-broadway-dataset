@@ -599,9 +599,6 @@ people:
       name: "Reginald Hammerstein"
       person_id: "92043"
   crew:
-    - role: "assistant to mr. hoyt"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. finklehoffe"
       name: "Edward Clarke Lilley"
       person_id: "27770"
@@ -755,6 +752,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ankles Aweigh
@@ -944,7 +947,6 @@ No guest appearances recorded.
 | Stage Manager | Herman Shapiro, Neil Hartley |
 | assistant to mr. charmoli | Gloria Hamilton |
 | assistant to mr. finklehoffe | Edward Clarke Lilley |
-| assistant to mr. hoyt | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. walker | Seymour Ginzler |
 | assistant to mr. white | Elinor Robbins |
 | general manager | Jesse Long |

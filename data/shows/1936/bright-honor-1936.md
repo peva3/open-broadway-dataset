@@ -317,13 +317,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cadet Jack MacLean"
-      performer: "Edwin Mills"
-      person_id: "76450"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -428,6 +421,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bright Honor
@@ -465,7 +464,6 @@ No pre-Broadway engagement recorded.
 | Cadet George (Red) Johnson | Charles R Duncan |
 | Cadet Henry Metchik | Marshall L Buchwald |
 | Cadet Herbert Selton | Walter Ward |
-| Cadet Jack MacLean | Edwin Mills |
 | Cadet Jack MacLean | Edwin Mills |
 | Cadet James T. Kingston | George Makinson |
 | Cadet Joe Allen | Edward Wragge |

@@ -470,9 +470,6 @@ people:
       name: "Barbara Payne"
       person_id: "8349"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production manager"
       name: "Francis Spencer"
       person_id: "35084"
@@ -559,6 +556,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Three to Make Ready
@@ -703,7 +706,6 @@ No guest appearances recorded.
 | General Stage Manager | Francis Spencer |
 | Press Representative | Sol Jacobson |
 | Production Manager | Francis Spencer |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Sol Jacobson |
 | production manager | Francis Spencer |
 

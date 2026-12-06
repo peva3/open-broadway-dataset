@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Freddy Cameron"
-      performer: "Edwin Mills"
-      person_id: "76450"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,6 +189,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Air Minded
@@ -227,7 +226,6 @@ No pre-Broadway engagement recorded.
 | Butch Emery | Pat Collins |
 | Doctor Mitchell | Bernard Craney |
 | Emma Clements | Belle D'Arcy |
-| Freddy Cameron | Edwin Mills |
 | Freddy Cameron | Edwin Mills |
 | Joseph Clements | George MacQuarrie |
 | Joyce Cameron | Charlotte Wynters |

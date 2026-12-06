@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Larina"
       performer: "Yulia Abakumovskaya"
       person_id: "pbp-yuliaabakumovskaya"
@@ -394,6 +387,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -437,7 +436,6 @@ No pre-Broadway engagement recorded.
 | Olga [Alternate] | Nadejda Serduk |
 | Onegin | Mikhail Dyakov |
 | Onegin [Alternate] | Andrey Breus |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tatyana | Ekaterina Kichigina |
 | Tatyana [Alternate] | Lidiya Tokarskaya |
 | Trike | Dimitry Pyanov |
@@ -515,7 +513,6 @@ No guest appearances recorded.
 | --- | --- |
 | Based on the Verse Novel | Aleksander Pushkin |
 | Chorus Master | Nataliya Popovich, Sergey Lysenko |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

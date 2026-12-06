@@ -220,12 +220,6 @@ people:
       name: "Morton Gottlieb"
       person_id: "81933"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Ben Rosenberg"
       person_id: "9282"
@@ -349,10 +343,14 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -464,11 +462,9 @@ No music credits recorded.
 | General Press Representative | Solters &amp; Roskin, Inc. |
 | Press Representative | Fred Nathan |
 | Production Stage Manager | Warren Crane |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Tom Capps |
 | company manager | Martin Cohen |
 | general manager | Ben Rosenberg |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Fred Nathan |
 | production photographer | Martha Swope |
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "A Lamplighter"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Allen Knowles"
       person_id: "3781"
@@ -513,13 +506,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joseph Pulitzer"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Lover; A Minister; Singer"
       performer: "Ed Chappel"
       person_id: "26542"
@@ -882,10 +868,6 @@ people:
       name: "Fred Hearn"
       person_id: "36440"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Oliver Smith"
       person_id: "85993"
@@ -1222,6 +1204,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1267,7 +1255,6 @@ No pre-Broadway engagement recorded.
 | A Gendarme | Robert Penn |
 | A Gendarme; Singer | Robert Penn |
 | A Lamplighter | Johnny Thompson |
-| A Lamplighter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | A Lamplighter | Johnny V. R. Thompson |
 | A Lover; A Minister; Singer | Ed Chappel |
 | A Maid | Gloria Patrice |
@@ -1307,7 +1294,6 @@ No pre-Broadway engagement recorded.
 | Horace Miller | Eddie Albert |
 | Immigration Officer; Police Captain; Singer; The Policeman | Evans Thornton |
 | James Gordon Bennett | Charles Dingle |
-| Joseph Pulitzer | Philip Bourneuf |
 | Joseph Pulitzer | Philip Bourneuf |
 | Maisie Doll | Mary McCarty |
 | Model | Stephanie Augustine |
@@ -1423,7 +1409,6 @@ No guest appearances recorded.
 | Lighting Designer | Oliver Smith |
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

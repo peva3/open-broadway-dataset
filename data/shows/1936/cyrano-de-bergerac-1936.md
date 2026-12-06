@@ -628,6 +628,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
+  - id: "bestplays"
+    fields:
+      - "credits"
 ---
 
 # Cyrano de Bergerac

@@ -375,9 +375,6 @@ people:
       name: "David Brian Brown"
       person_id: "21564"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
@@ -388,9 +385,6 @@ people:
       name: "The Roundabout Theatre Company"
       person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Amy Christopher"
       person_id: "4348"
@@ -594,6 +588,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -728,7 +729,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -746,7 +746,6 @@ No guest appearances recorded.
 | Stage Manager | Michael Sisolak |
 | Technical Supervisor | Unitech II, Corp |
 | Vocal Coach | Kate Wilson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
 | company manager | Denys Baker |
 | general manager | Ellen Richard |
@@ -770,7 +769,6 @@ No orchestra credits recorded.
 | Set Design | James Noone |
 | Special Effects | Gregory Meeh |
 | Technical Supervision | Unitech II, Corp |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

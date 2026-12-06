@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Gwenny"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailor"
       performer: "Bill Harden"
       person_id: "11142"
@@ -668,10 +661,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -726,7 +722,6 @@ No pre-Broadway engagement recorded.
 | Flower of the Bar; Lily | Ellen Davalos |
 | George O'Neill | Noel Leslie |
 | George O'Neill; George O'Neill | Noel Leslie |
-| Gwenny | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Gwenny | Takayo |
 | Kay Fletcher | Sarah Marshall |
 | Lily | Ellen Davalos |
@@ -854,7 +849,6 @@ No orchestra credits recorded.
 | Paintings by | Wade Reynolds |
 | Special arrangements | Benny Goodman |
 | Speech Consultant | Dr. Simon R. Mitchneck |
-| speech consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

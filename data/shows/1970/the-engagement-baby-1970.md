@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Walter Whitney"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Nelson Longhurst; Rev. Henning"
       performer: "Angus Cairns"
@@ -327,6 +320,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Engagement Baby
@@ -369,7 +365,6 @@ No pre-Broadway engagement recorded.
 | Victor Bard | Tom Aldredge |
 | Vivian Whitney | Constance Towers |
 | Vivian Whitney | Marie Puma |
-| Walter Whitney | Barry Nelson |
 | Walter Whitney | Barry Nelson |
 | Wino in Alley | Gigi Cascio |
 

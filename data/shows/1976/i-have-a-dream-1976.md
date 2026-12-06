@@ -176,9 +176,6 @@ people:
       name: "Theatre Now, Inc."
       person_id: "pbp-theatrenowinc"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Carl Samrock"
       person_id: "14373"
@@ -282,6 +279,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # I Have a Dream
@@ -386,7 +389,6 @@ No guest appearances recorded.
 | Production Stage Manager | David Clive |
 | Stage Manager | Janyce Ann Wagner |
 | West Coast Casting | Julie Von Zerneck |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ronald Bruguiere |
 | general manager | James Walsh |
 | press representative | Carl Samrock |
@@ -408,7 +410,6 @@ No orchestra credits recorded.
 | Photographer | Earl Robbin, Martha Swope |
 | Produced by Arrangement with | Coretta Scott King, Martin Luther King, Jr. Center for Social Change |
 | Produced in Association with | Frankie Hewitt, The Shubert Organization |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

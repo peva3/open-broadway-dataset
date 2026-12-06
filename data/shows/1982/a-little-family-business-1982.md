@@ -218,9 +218,6 @@ people:
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harry Saltzman"
       person_id: "44369"
@@ -352,6 +349,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -453,7 +456,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Arthur Cantor, Harry Saltzman, Warner Theatre Productions, Inc. |
 | producer | Harry Saltzman |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -484,7 +486,6 @@ No orchestra credits recorded.
 | Book Adaptor | Jay Presson Allen |
 | From a play by | Jean Pierre Gredy, Pierre Barillet |
 | Produced in Association with | Center Theatre Group |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

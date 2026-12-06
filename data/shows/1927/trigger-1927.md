@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Zedrach"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mother"
       performer: "Catherine Gray"
       person_id: "15377"
@@ -221,6 +214,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Trigger
@@ -261,7 +260,6 @@ No pre-Broadway engagement recorded.
 | Sam | Sonny Collins |
 | Trigger Hicks | Claiborne Foster |
 | West Fry | Milton McGovern |
-| Zedrach | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Zedrach | Zeddie |
 
 Roles are alphabetical; the source does not preserve billing order.

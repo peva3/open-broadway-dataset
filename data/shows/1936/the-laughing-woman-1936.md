@@ -242,9 +242,6 @@ people:
       name: "Watson Barratt"
       person_id: "109569"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James R Ullman"
       person_id: "52056"
@@ -319,6 +316,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Laughing Woman
@@ -420,7 +423,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | JJ Shubert, James R Ullman, Lee Shubert |
 | producer | James R Ullman |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

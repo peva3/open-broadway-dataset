@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Grady Horn"
-      performer: "Augustus Smith Jr."
-      person_id: "7745"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -335,6 +328,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Long Way From Home
@@ -373,7 +372,6 @@ No pre-Broadway engagement recorded.
 | Dee | Harry Bolden |
 | Duke | Henry L Scott |
 | Four-Eyes | Catherine Ayers |
-| Grady Horn | Augustus Smith Jr. |
 | Grady Horn | Augustus Smith Jr. |
 | Joebuck | Josh White |
 | Lily | Mildred Joanne Smith |

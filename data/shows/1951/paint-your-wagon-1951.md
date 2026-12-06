@@ -734,10 +734,6 @@ people:
       name: "James Mitchell"
       person_id: "51925"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Design"
       name: "Oliver Smith"
       person_id: "85993"
@@ -1011,12 +1007,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Paint Your Wagon
@@ -1199,7 +1198,6 @@ No guest appearances recorded.
 | Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
 | Scenic Designer | Oliver Smith |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -1242,7 +1240,6 @@ No orchestra credits recorded.
 | Music | Frederick Loewe |
 | Orchestra Manager | Sol Gusikoff |
 | orchestra manager | Sol Gusikoff |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |
 
 ## Box Office

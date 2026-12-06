@@ -547,9 +547,6 @@ people:
       name: "Jon B. Platt / Roland Sturm"
       person_id: "ibdbp-jonbplattrolandsturm"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "automated lighting programmer"
       name: "Aland Henderson"
       person_id: "1974"
@@ -817,6 +814,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -1006,7 +1010,6 @@ No guest appearances recorded.
 | casting | Megan Larche |
 | company manager | James Lawson |
 | dance captain | Alexander Brady |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shaffer Coyle Public Relations |
 | musical coordinator | Howard Joines |
 | production assistant | James Valletti |
@@ -1041,7 +1044,6 @@ No guest appearances recorded.
 | Music | Bob Dylan |
 | Music Coordinator | Howard Joines |
 | World Premiere | The Old Globe Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

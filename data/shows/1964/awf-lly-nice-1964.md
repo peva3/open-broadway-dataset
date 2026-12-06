@@ -27,13 +27,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Al Bernie"
       person_id: "1542"
       billing: null
@@ -225,7 +218,6 @@ No pre-Broadway engagement recorded.
 | Performer | Joan Dexter |
 | Performer | Julie Gibson |
 | Performer | "ii" Marie Wilson |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 Roles are alphabetical; the source does not preserve billing order.
 

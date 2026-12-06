@@ -163,10 +163,6 @@ people:
       name: "Alfred Drake"
       person_id: "2918"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
@@ -194,9 +190,6 @@ people:
       name: "Alexander H Cohen"
       person_id: "2633"
   crew:
-    - role: "production associate"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
@@ -302,7 +295,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love Me Little
@@ -381,7 +377,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
@@ -401,7 +396,6 @@ No music credits recorded.
 | Production Stage Manager | Mary Ellen Hecht |
 | Stage Manager | Edmund Roney, Leonard Patrick, Marc Vinson |
 | press representative | Martin Shwartz |
-| production associate | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mary Ellen Hecht |
 | stage manager | Leonard Patrick |
 

@@ -637,9 +637,6 @@ people:
       name: "Susan MacNair"
       person_id: "102138"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "David Taylor"
       person_id: "22335"
@@ -999,10 +996,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1190,7 +1190,6 @@ No guest appearances recorded.
 | Press Representative | Leo Stern |
 | Production Stage Manager | Jeff Hamlin |
 | Stage Manager | David Taylor |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Pat Trott |
 | casting | Shirley Rich |
 | company manager | Sally Campbell |
@@ -1216,7 +1215,6 @@ No guest appearances recorded.
 | Music | Billy Goldenberg |
 | Technical Coordinator | Arthur P Siccardi |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

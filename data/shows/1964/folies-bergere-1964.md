@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Les Demoiselles Des Folies"
       performer: "Andree Hechner"
       person_id: "4618"
@@ -588,9 +581,6 @@ people:
       name: "Alvin Bojar"
       person_id: "pbp-alvinbojar"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press assistant"
       name: "Angela Nardelli"
       person_id: "4977"
@@ -701,6 +691,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Folies Bergere
@@ -793,7 +786,6 @@ No pre-Broadway engagement recorded.
 | Performer | Les Hoganas |
 | Performer | Liliane Montevecchi |
 | Performer | Marion Conrad |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nicole Croisille |
 | Performer | Paul Sydell |
 | Performer | Patachou |
@@ -860,7 +852,6 @@ No guest appearances recorded.
 | Press Representative | Arthur Solomon, Tony Geiss |
 | Production Stage Manager | Terence J. Little |
 | Stage Manager | Peter Stern |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. lesser | Jean Souchal |
 | assistant to mr. sharmat | Mary Sharmat |
 | company manager | Bill Levine |

@@ -621,9 +621,6 @@ people:
       name: "The Houston Grand Opera"
       person_id: "pbp-thehoustongrandopera"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -769,10 +766,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -960,7 +961,6 @@ No guest appearances recorded.
 | casting | Julie Hughes |
 | company manager | Morry Efron |
 | dance captain | Ron Crofoot |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Pat Tolson |
 | production supervisor | Jerry Herman |
 | stage manager | TL Boston |

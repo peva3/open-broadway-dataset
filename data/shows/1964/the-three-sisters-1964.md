@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Carnival person"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kulygin"
       performer: "Albert Paulson"
       person_id: "2190"
@@ -456,9 +449,6 @@ people:
       name: "Robert Darling"
       person_id: "93959"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Executive Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
@@ -466,9 +456,6 @@ people:
       name: "The Actors Studio"
       person_id: "103662"
   crew:
-    - role: "assistant stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Arthur Waxman"
       person_id: "7382"
@@ -567,6 +554,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Three Sisters
@@ -605,7 +599,6 @@ No pre-Broadway engagement recorded.
 | Carnival person | Brooks Morton |
 | Carnival person | James Tolkan |
 | Carnival person | Marcia Haufrecht |
-| Carnival person | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Carnival person | Nadyne Turney |
 | Carnival person | Sandra Kaufman |
 | Carnival person | Sandra Seacat |
@@ -699,7 +692,6 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | Cheryl Crawford |
 | Producer | The Actors Studio |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -714,7 +706,6 @@ No music credits recorded.
 | Production Stage Manager | Martin Fried |
 | Stage Manager | John Strasberg |
 | advertising | Fred Golden |
-| assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Arthur Waxman |
 | production assistant | Keith Cuerden |
 | production coordinator | Richard Blofson |

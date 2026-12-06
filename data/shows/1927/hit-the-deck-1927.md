@@ -580,10 +580,6 @@ people:
       name: "Seymour Felix"
       person_id: "99370"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Mark Mooring"
       person_id: "74735"
@@ -675,6 +671,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Hit the Deck
@@ -821,7 +823,6 @@ No guest appearances recorded.
 | Scenic Design | Ward and Harvey Studios |
 | Scenic Designer | Ward and Harvey Studios |
 | costume designer | Mark Mooring |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

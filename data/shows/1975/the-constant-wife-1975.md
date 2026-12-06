@@ -230,9 +230,6 @@ people:
       name: "Arthur Cantor"
       person_id: "6901"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "David Taylor"
       person_id: "22335"
@@ -350,7 +347,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Constant Wife
@@ -467,7 +467,6 @@ No music credits recorded.
 | Production Manager | Mitchell Erickson |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Joe Hill |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Sigourney Weaver |
 | company manager | Marshall Young |
 | costume supervisor | Jane Greenwood |

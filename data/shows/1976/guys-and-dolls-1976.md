@@ -857,10 +857,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1080,7 +1084,6 @@ No guest appearances recorded.
 | Music | Frank Loesser |
 | Produced In Association with | Beresford Productions, Ltd., Frank Enterprises, Victor Potamkin |
 | Promotion Consultant | Norman Kean |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

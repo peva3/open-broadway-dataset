@@ -318,9 +318,6 @@ people:
       name: "Nino Raffaello"
       person_id: "85010"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Leo Kerz"
       person_id: "66098"
@@ -545,10 +542,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -675,7 +676,6 @@ No music credits recorded.
 | Producer | Leo Kerz |
 | assistant to the producer | Louise Manning |
 | producer | Leo Kerz |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

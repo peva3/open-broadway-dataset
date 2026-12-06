@@ -388,9 +388,6 @@ people:
       name: "Sherman Ewing"
       person_id: "99787"
   crew:
-    - role: "company manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Doll"
       person_id: "11105"
@@ -629,6 +626,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -768,7 +771,6 @@ No guest appearances recorded.
 | Press Representative | Dick Williams, Michael O'Shea |
 | Stage Manager | Herman Glazer |
 | assistant stage manager | Ralph Douglas |
-| company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | William Herz Jr. |
 | general press representative | Bill Doll |
 | music contractor | Murray Shusterman |
@@ -786,7 +788,6 @@ No orchestra credits recorded.
 | Lyrics | Bob Hilliard, Carl Sigman |
 | Music | Bob Hilliard, Carl Sigman |
 | Musical Contractor | Murray Shusterman |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Mayberry"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Gene Garrison"
       performer: "Thomas Coley"
@@ -249,9 +242,6 @@ people:
       name: "Gilbert Cates"
       person_id: "40460"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Earl Sydnor"
       person_id: "26444"
@@ -397,6 +387,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -435,7 +431,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Teresa Wright |
-| Dr. Mayberry | Daniel Keyes |
 | Dr. Mayberry | Daniel Keyes |
 | Gene Garrison | Thomas Coley |
 | Gene Garrison | Hal Holbrook |
@@ -521,7 +516,6 @@ No music credits recorded.
 | Press Representative | Harry Nigro |
 | Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | William Callan |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Earl Sydnor |
 | assistant to alan schneider | Joy Small |
 | assistant to mr. mielziner | Leor C Warner |

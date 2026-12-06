@@ -50,9 +50,6 @@ people:
       name: "Michael Voysey"
       person_id: "79267"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ltd. Nicholas Vanoff"
       person_id: "84623"
@@ -140,6 +137,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # By George
@@ -207,7 +210,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | Arthur Cantor, Nicholas Vanoff, Ltd. |
 | producer | Ltd. Nicholas Vanoff |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

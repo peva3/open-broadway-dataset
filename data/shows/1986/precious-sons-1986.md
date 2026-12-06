@@ -230,12 +230,6 @@ people:
       name: "Michael Sanders"
       person_id: "79144"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Cindy Valk"
       person_id: "18271"
@@ -529,13 +523,17 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -653,10 +651,8 @@ No music credits recorded.
 | Stage Manager | Phil DiMaggio |
 | Technical Supervisor | Theatre Services, Inc., Theatrical Services, Inc. |
 | advertising | Fisher  Co |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
 | dialect coach | Timothy Monich |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Cindy Valk |
 | production photographer | Henry Grossman |
 | production stage manager | Steven Beckler |
@@ -672,7 +668,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Henry Grossman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

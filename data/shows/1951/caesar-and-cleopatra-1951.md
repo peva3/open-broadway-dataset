@@ -497,9 +497,6 @@ people:
       name: "Audrey Cruddas"
       person_id: "7606"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Gilbert Miller"
       person_id: "40491"
@@ -605,6 +602,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Caesar and Cleopatra
@@ -746,7 +750,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Gilbert Miller |
 | producer | Gilbert Miller |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

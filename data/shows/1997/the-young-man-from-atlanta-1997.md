@@ -258,9 +258,6 @@ people:
       name: "Joan Finkelstein"
       person_id: "55902"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
       person_id: "9698"
@@ -538,13 +535,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -672,7 +672,6 @@ No guest appearances recorded.
 | advertising | Grey Entertainment & Media |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Steven Chaikelson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Inc. Fourfront |
 | press representative | Jeffrey Richards Associates |
 | production stage manager | Susie Cordon |
@@ -691,7 +690,6 @@ No orchestra credits recorded.
 | Produced in Chicago in January 1997 | The Goodman Theatre |
 | Second Production in October 1995 | Huntington Theatre Company |
 | World Premiere Originally Produced by | Signature Theatre Company |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

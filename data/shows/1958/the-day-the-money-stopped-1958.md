@@ -65,13 +65,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard Morrow"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,7 +189,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1958-scenic-designer-03"
+  - id: "tony-1958-scenic-designer-03-bway-321317"
     award: "tony"
     year: 1958
     category: "Scenic Designer"
@@ -244,6 +237,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -280,7 +279,6 @@ No pre-Broadway engagement recorded.
 | Ellen Wells | Collin Wilcox |
 | Kathie Morrow | Mildred Natwick |
 | Richard Morrow | Kevin McCarthy |
-| Richard Morrow | Kevin Mccarthy |
 
 Roles are alphabetical; the source does not preserve billing order.
 

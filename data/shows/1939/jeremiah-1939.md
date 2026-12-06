@@ -415,13 +415,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Shephan"
-      performer: "George Petrie"
-      person_id: "90503"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "A Merchant; Third Assyrian Officer"
       performer: "David Rosen"
       person_id: "22211"
@@ -432,13 +425,6 @@ people:
     - character: "Ahab; Second Assyrian Officer"
       performer: "Byron Russell"
       person_id: "13654"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Baruch"
-      performer: "Alfred Ryder"
-      person_id: "90486"
       billing: null
       start: null
       end: null
@@ -574,6 +560,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jeremiah
@@ -611,7 +603,6 @@ No pre-Broadway engagement recorded.
 | Ahab; Second Assyrian Officer | Byron Russell |
 | Assyrian Captain | Mervin Williams |
 | Baruch | Alfred Ryder |
-| Baruch | Alfred Ryder |
 | Elder's Niece | Betty Young |
 | Elder's Niece's Husband | George Lee |
 | First Assyrian Solider; Solom's Son-in-Law | Theodore Paul |
@@ -647,7 +638,6 @@ No pre-Broadway engagement recorded.
 | Second Assyrian Officer | Byron Russell |
 | Second Guard | Harold Hoha |
 | Second Sentry | Byron McGrath |
-| Shephan | George Petrie |
 | Shephan | George Petrie |
 | Solom | Gordon Nelson |
 | Solom's Daughter | Katharine Bard |

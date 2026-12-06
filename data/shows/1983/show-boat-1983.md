@@ -816,9 +816,6 @@ people:
       name: "Richard Fitzgerald"
       person_id: "92720"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Douglas Urbanski"
       person_id: "25757"
@@ -844,15 +841,6 @@ people:
       name: "The Houston Grand Opera"
       person_id: "pbp-thehoustongrandopera"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Amy Pell"
       person_id: "4416"
@@ -1085,13 +1073,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1293,7 +1285,6 @@ No guest appearances recorded.
 | Producer | James M Nederlander, The Denver Center for the Performing Arts, The John F. Kennedy Center for the Performing Arts |
 | executive producer | Douglas Urbanski |
 | producer | James M Nederlander |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1309,13 +1300,10 @@ No guest appearances recorded.
 | General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Amy Pell |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Fred Tyson |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Martin Cohen |
 | dance captain | Joanna Beck |
 | general manager | Buckley  Urbanski |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Warren Crane |
 | stage manager | Amy Pell |
 

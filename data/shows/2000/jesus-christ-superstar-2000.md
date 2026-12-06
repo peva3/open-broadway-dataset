@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Apostle"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Adam Simmons"
       person_id: "829"
@@ -708,9 +701,6 @@ people:
       name: "The Really Useful Superstar Company, Inc."
       person_id: "ibdbp-thereallyusefulsuperstarcompanyinc"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -1209,13 +1199,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1260,7 +1254,6 @@ No pre-Broadway engagement recorded.
 | Apostle | Anthony Manough |
 | Apostle | Manoel Felciano |
 | Apostle | Michael Seelbach |
-| Apostle | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Apostle | D'Monroe |
 | Apostle/Disciple | David St Louis |
 | Apostle/Disciple | Alexander Selma |
@@ -1440,7 +1433,6 @@ No guest appearances recorded.
 | casting | Tara Rubin |
 | company manager | Susan Sampliner |
 | dance captain | Bernard Dotson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Karpel Group |
 | music preparation | Miller Music Services |
 | musical coordinator | David Lai |

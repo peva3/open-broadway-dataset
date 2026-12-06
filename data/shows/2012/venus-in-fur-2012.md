@@ -251,9 +251,6 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original)"
       name: "Classic Stage Company"
       person_id: "18746"
@@ -628,12 +625,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Venus in Fur
@@ -754,7 +755,6 @@ No music credits recorded.
 | Producer | Classic Stage Company, Jessica R Jenen, Jon B Platt, Manhattan+Theatre+Club, Scott Landis, Scott M. Delman |
 | mtc artistic line producer | Lisa McNulty |
 | mtc artistic producer | Mandy Greenfield |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Jon B Platt |
 | producer (original) | Classic Stage Company |
 
@@ -806,7 +806,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Produced by Special Arrangement with | Classic Stage Company, Jon B Platt, Scott Landis |
 | Technical Supervision | Hudson Theatrical Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

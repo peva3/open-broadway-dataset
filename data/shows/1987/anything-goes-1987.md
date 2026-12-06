@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Louie"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sailor"
       performer: "Alec Timerman"
       person_id: "2400"
@@ -903,9 +896,6 @@ people:
       name: "Vivien Leone"
       person_id: "108228"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -1999,13 +1989,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2074,7 +2068,6 @@ No pre-Broadway engagement recorded.
 | Hope Harcourt | Kathleen Mahony Bennett |
 | John | Toshi Toda |
 | Lord Evelyn Oakleigh | Anthony Heald |
-| Louie | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Luke | Stanford Egi |
 | Member of the Lady Fair Quartet | Dale Hensley |
 | Member of the Lady Fair Quartet; Reporter # 2 | Larry Cahn |
@@ -2227,7 +2220,6 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | Producer | Lincoln Center Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

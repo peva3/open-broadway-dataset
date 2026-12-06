@@ -826,9 +826,6 @@ people:
       name: "Phil Ciasullo Conard"
       person_id: "pbp-philciasulloconard"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Allan Williams"
       person_id: "3730"
@@ -1395,12 +1392,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # All Shook Up
@@ -1637,7 +1637,6 @@ No guest appearances recorded.
 | company manager | Mark D Shacket |
 | dance captain | Jennie Ford |
 | general manager | Allan Williams |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation | Kaye Houston Music |
 | musical coordinator | Michael Keller |
 | press representation | Media |

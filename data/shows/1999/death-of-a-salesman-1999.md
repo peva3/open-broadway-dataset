@@ -402,12 +402,6 @@ people:
       name: "Peter West"
       person_id: "89473"
   producers:
-    - role: "associate producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Fox Theatricals"
       person_id: "34476"
@@ -1099,13 +1093,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1246,9 +1244,8 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jerry Frankel, PACE Theatrical Group, Inc., Roundabout Theatre Company, The Goodman Theatre |
 | Producer | Allan S. Gordon, David Richenthal, Fox Theatricals, Jujamcyn Theaters |
-| associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fox Theatricals |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Roundabout Theatre Company |
+| producer (by arrangement with) | Roundabout Theatre Company |
 | producer (in association with) | Jerry Frankel |
 | producer (original producer) | Theatre |
 
@@ -1290,7 +1287,6 @@ No orchestra credits recorded.
 | Jujamcyn Theaters President | Rocco Landesman |
 | Original Production | The Goodman Theatre |
 | Photographer | Eric Y. Exit |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

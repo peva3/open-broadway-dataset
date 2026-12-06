@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Alexander Gemignani"
       person_id: "2622"
       billing: null
@@ -1558,6 +1551,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Children And Art
@@ -1702,7 +1701,6 @@ No pre-Broadway engagement recorded.
 | Performer | Michael McGurk |
 | Performer | Michele Pawk |
 | Performer | BD Wong |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Mitch Jarvis |
 | Performer | Mitchell Jarvis |
 | Performer | Barbara Cook |

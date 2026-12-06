@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Alika"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Hepsibah Burnham"
       performer: "Ann Hodges"
       person_id: "5299"
@@ -566,6 +559,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Heathen!
@@ -594,7 +593,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Alika | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Alika | Mokihana |
 | Boy in Jail | Quitman Fludd III |
 | Boy in Jail; Church Elder; One of the Girls and Boys of Past and Present | Michael Serrecchia |

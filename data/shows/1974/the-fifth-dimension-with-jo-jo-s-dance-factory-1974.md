@@ -153,6 +153,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Fifth Dimension with Jo Jo's Dance Factory

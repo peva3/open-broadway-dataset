@@ -158,9 +158,6 @@ people:
       name: "Noel Pearson"
       person_id: "85104"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
@@ -285,6 +282,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -391,7 +394,6 @@ No music credits recorded.
 | assistant stage manager | Hugh O'Connor |
 | casting | Barry Moss |
 | company manager | Steven H David |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Seymour Krawitz |
 | press representative | Robert Larkin |
 | production photographer | Martha Swope |

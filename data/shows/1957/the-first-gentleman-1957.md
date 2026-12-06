@@ -268,10 +268,6 @@ people:
       name: "Tyrone Guthrie"
       person_id: "106367"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
       person_id: "31438"
@@ -308,9 +304,6 @@ people:
       name: "Ernest Adler"
       person_id: "31438"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Alexander H Cohen"
       person_id: "2633"
@@ -422,7 +415,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
-  - id: "tony-1958-costume-designer-02"
+  - id: "tony-1958-costume-designer-02-bway-321290"
     award: "tony"
     year: 1958
     category: "Costume Designer"
@@ -518,10 +511,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -626,7 +622,6 @@ No music credits recorded.
 | Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
 | Scenic Designer | Ralph Alswang |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
 
 ## Producing and Management
@@ -635,7 +630,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Alexander H Cohen, Ralph Alswang |
 | producer | Alexander H Cohen |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

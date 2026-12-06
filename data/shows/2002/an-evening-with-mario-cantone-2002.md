@@ -174,6 +174,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # An Evening With Mario Cantone
@@ -269,7 +276,6 @@ No orchestra credits recorded.
 | Live Music | The Tom Kitt Band |
 | Lyrics | Harold Lubin, Jerry Dixon, Mario Cantone |
 | Music | Jerry Dixon |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Voices"
       performer: "Arthur Q Bryan"
       person_id: "7246"
@@ -227,9 +220,6 @@ people:
       name: "John Larabee"
       person_id: "57947"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Steven Goldberg"
       person_id: "101652"
@@ -342,6 +332,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bugs Bunny on Broadway
@@ -379,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Performer | Daffy Duck |
 | Performer | Elmer Fudd |
 | Performer | Giovanni Jones |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Baby Daffy Duck |
 | Performer | Porky Pig |
 | Performer | Bugs Bunny |
@@ -448,7 +443,6 @@ No guest appearances recorded.
 | Executive Producer for the Nederlander Corporation | Peter H Russell |
 | Producer | George Daugherty, Warner Brothers, Warner Brothers Theatre Ventures |
 | executive producer | Steven Goldberg |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -479,7 +473,6 @@ No orchestra credits recorded.
 | Produced in Association with | Industrial FX Productions, Inc. |
 | Production Tour Manager | Wilbert Turrel |
 | production consultant | Foote Kirkpatrick |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

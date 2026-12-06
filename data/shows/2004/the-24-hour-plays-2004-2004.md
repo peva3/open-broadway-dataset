@@ -332,9 +332,6 @@ people:
       name: "Mary Ryan"
       person_id: "76235"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (original producer)"
       name: "Planet Impact"
       person_id: "90241"
@@ -411,6 +408,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The 24 Hour Plays 2004
@@ -507,7 +510,6 @@ No design credits recorded.
 | --- | --- |
 | Original Producer | Planet Impact, The 24 Hour Plays |
 | Producer | Bloomingdale's, Details |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | moxie pictures |
 | producer (original producer) | Planet Impact |
 

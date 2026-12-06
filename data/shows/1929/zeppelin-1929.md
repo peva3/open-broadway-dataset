@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dr. Donald Vail"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Roger Bates"
       performer: "Alden Chase"
       person_id: "2357"
@@ -277,6 +270,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Zeppelin
@@ -310,7 +306,6 @@ No pre-Broadway engagement recorded.
 | Chief Mech. Heinrich | Bjorn Koefoed |
 | Connie Vail | Joan Marion |
 | Del Rodman | Edward Woods |
-| Dr. Donald Vail | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dr. Donald Vail | C. W. Van Voorhis |
 | Ed Totten | Raymond Walburn |
 | Hans | John Gruenwald |

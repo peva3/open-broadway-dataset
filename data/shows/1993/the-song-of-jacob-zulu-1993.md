@@ -474,9 +474,6 @@ people:
       name: "Rob Milburn"
       person_id: "93612"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Maurice Rosenfield"
       person_id: "77215"
@@ -797,13 +794,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -948,7 +948,6 @@ No guest appearances recorded.
 | Producer | Albert Poland, Bette Cerf Hill, Randall Arney, Stephen Eich, Steppenwolf Theatre Company, Susan Liederman, The Steppenwolf Theatre Company |
 | producer | Steppenwolf Theatre |
 | producer (in association with) | Maurice Rosenfield, Maurice Rosenheld |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -984,7 +983,6 @@ No orchestra credits recorded.
 | Music | Ladysmith Black Mambazo |
 | Produced in Association with | Maurice Rosenfield |
 | play | Tug Yourgrau |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -182,9 +182,6 @@ people:
       name: "Mike Nichols"
       person_id: "79625"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Friends in Deed"
       person_id: "pbp-friendsindeed"
@@ -249,6 +246,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Passion
@@ -340,7 +344,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Friends in Deed |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

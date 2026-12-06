@@ -325,9 +325,6 @@ people:
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Charles Whitehead"
       person_id: "17153"
@@ -604,12 +601,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Play What I Wrote
@@ -730,7 +730,6 @@ No guest appearances recorded.
 | Producer | Charles Whitehead, David Pugh, Hamilton South, Joan Cullman, Mike Nichols, Stuart Thompson |
 | executive producer | Dafydd Rogers |
 | producer | Charles Whitehead |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -774,7 +773,6 @@ No orchestra credits recorded.
 | Production Staff | Actors' Equity Association |
 | Set Design | Alice Power |
 | consultant | Gary Morecambe |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

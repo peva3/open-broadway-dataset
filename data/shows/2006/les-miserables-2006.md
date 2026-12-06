@@ -1880,12 +1880,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Les Miserables
@@ -2242,7 +2246,6 @@ No guest appearances recorded.
 | conception, book and original french lyrics | Alain Boublil |
 | movement consultant | Kate Flatt |
 | original text | Jean Marc Natel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -156,9 +156,6 @@ people:
       name: "Miles Lourie"
       person_id: "79937"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "David Lawlor"
       person_id: "21963"
@@ -242,6 +239,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Barry Manilow on Broadway
@@ -333,7 +336,6 @@ No guest appearances recorded.
 | Production Coordinator | Rick Gross |
 | advertising | Tract Advertising |
 | company manager | David Lawlor |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Joshua Ellis |
 | production coordinator | Rick Gross |
 

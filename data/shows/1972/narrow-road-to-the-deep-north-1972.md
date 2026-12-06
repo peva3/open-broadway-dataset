@@ -363,9 +363,6 @@ people:
       name: "John Gleason"
       person_id: "57561"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
       person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
@@ -439,6 +436,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Narrow Road to the Deep North
@@ -561,7 +561,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

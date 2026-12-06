@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Rutherford Dale"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Art Dobbs"
       performer: "Al Roberts"
       person_id: "1665"
@@ -307,6 +300,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ladies of the Jury
@@ -359,7 +358,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Livingston Baldwin Crane | Fiske |
 | Mrs. Livingston Baldwin Crane | Mrs. Fiske |
 | Mrs. Maguire | Marie Hunt |
-| Rutherford Dale | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Rutherford Dale | C. W. Van Voorhis |
 | Spencer B. Dazey | Sardis Lawrence |
 | Steve Bromm | Walter Kinsella |

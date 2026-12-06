@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Singer / Guitarist"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Narrator / Dancer"
       performer: "Carmen De Lavallade"
       person_id: "14611"
@@ -312,9 +305,6 @@ people:
       name: "Cassandra Reeves"
       person_id: "15266"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Danielides Communications"
       person_id: "21109"
@@ -416,6 +406,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -464,7 +460,6 @@ No pre-Broadway engagement recorded.
 | Rappers | Leaders New School |
 | Singer | Joyce Mathis |
 | Singer | Ex Girlfriend |
-| Singer / Guitarist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singer / Guitarist | Mike E |
 | Singers | Images USA |
 | Singers | Images |
@@ -543,7 +538,6 @@ No guest appearances recorded.
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | James Carter |
 | Technical Supervisor | Willard Shaffer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Leo K Cohen |
 | press representative | Danielides Communications |
 | production stage manager | Kenneth Hanson |
@@ -556,9 +550,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

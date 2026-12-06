@@ -181,9 +181,6 @@ people:
       name: "Edward Clarke Lilley"
       person_id: "27770"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lawrence Shubert Lawrence, Sr."
       person_id: "pbp-lawrenceshubertlawrencesr"
@@ -245,6 +242,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Congratulations
@@ -327,7 +330,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lawrence Shubert Lawrence, Sr. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

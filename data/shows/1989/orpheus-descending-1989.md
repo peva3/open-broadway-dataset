@@ -341,9 +341,6 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Duncan C Weldon"
       person_id: "25925"
@@ -375,9 +372,6 @@ people:
       name: "Thom Schilling"
       person_id: "104313"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Barbara Darwall"
       person_id: "8195"
@@ -606,13 +600,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -742,7 +740,6 @@ No guest appearances recorded.
 | associate producer | Nicki Frei |
 | producer | James M Nederlander |
 | producer (by arrangement with) | Duncan C Weldon |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -765,7 +762,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | general manager | Barbara Darwall |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | William Dodds |
 | stage manager | Steven Shaw |
 | vocal coach (u.k.) | Joan Washington |
@@ -787,7 +783,6 @@ No guest appearances recorded.
 | Electronic Score | Stephen Edwards |
 | Mask Design | Naomi Jeffries |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

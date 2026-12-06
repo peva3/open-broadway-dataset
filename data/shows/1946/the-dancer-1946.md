@@ -109,10 +109,6 @@ people:
       name: "Everett Sloane"
       person_id: "33076"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Scenic Designer"
       name: "Motley"
       person_id: "pbp-motley"
@@ -181,6 +177,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Dancer
@@ -250,7 +252,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Designer | Motley |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

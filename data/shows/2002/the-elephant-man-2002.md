@@ -368,12 +368,6 @@ people:
       name: "Alexander Fraser"
       person_id: "2620"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -654,13 +648,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -818,12 +816,10 @@ No guest appearances recorded.
 | casting | Ilene Starger |
 | company manager | Elie Landau |
 | dialect coach | Elizabeth A Smith |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Boneau  Bryan Brown |
 | production photographer | Joan Marcus |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -837,7 +833,6 @@ No orchestra credits recorded.
 | In Association with | Boston Court Theatre, Daniel H. Cohen, Eileen T'Kaye, Helen Ward, Hot Springs Ventures, Inc., June Curtis |
 | Original Music | Philip Glass |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -674,9 +674,6 @@ people:
       name: "Thomas Hall"
       person_id: "pbp-thomashall"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -1885,13 +1882,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2110,7 +2111,6 @@ No guest appearances recorded.
 | casting | Liz Woodman Casting |
 | company manager | Matthew Markoff |
 | dance captain | Denis Jones |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | The Walton Group |
 | music copyist | Emily Grishman Music Preparation |
 | press representative | Barlow Hartman Public Relations |
@@ -2144,7 +2144,6 @@ No guest appearances recorded.
 | Music | David Yazbek |
 | Music Copying | Emily Grishman Music Preparation |
 | World Premiere | The Old Globe Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

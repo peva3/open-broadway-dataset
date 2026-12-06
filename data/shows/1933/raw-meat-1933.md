@@ -137,9 +137,6 @@ people:
       name: "Hugh Mason"
       person_id: "47706"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Provincetown Playhouse Guild Association"
       person_id: "pbp-provincetownplayhouseguildassociation"
@@ -201,6 +198,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Raw Meat
@@ -278,7 +281,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Provincetown Playhouse Guild Association |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

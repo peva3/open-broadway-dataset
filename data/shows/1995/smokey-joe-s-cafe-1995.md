@@ -635,9 +635,6 @@ people:
       name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
       person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -2306,13 +2303,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2524,7 +2524,6 @@ No guest appearances recorded.
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | "i" Mary Macleod |
 | associate company manager | Nina Essman |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Laura Green |
 | general manager | Richard Frankel Productions |
 | marketing | Leanne Schanzer Promotions |
@@ -2575,7 +2574,6 @@ No guest appearances recorded.
 | Music Copying | Emily Grishman Music Preparation |
 | Synthesizer | David Keyes |
 | synthesizer | David Keyes |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

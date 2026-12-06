@@ -303,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Second Newsboy"
-      performer: "David Hughes"
-      person_id: "21867"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "First Newsboy"
       performer: "Walter Woolf King"
       person_id: "109378"
@@ -433,6 +426,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Red Planet
@@ -497,7 +496,6 @@ No pre-Broadway engagement recorded.
 | Member of Parliament | Richard Walsh |
 | Parliamentary Secretary to Mr. Randall | Wallace Widdecombe |
 | Ray Fanshawe | Bramwell Fletcher |
-| Second Newsboy | David Hughes |
 | Second Newsboy | David Hughes |
 | Sir James Valentine | Louis Hector |
 | Speaker | Edward Trevor |

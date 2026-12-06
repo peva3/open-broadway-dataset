@@ -92,10 +92,6 @@ people:
       name: "Peter Glenville"
       person_id: "89174"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
       person_id: "55771"
@@ -137,9 +133,6 @@ people:
       name: "Hardy Smith, Ltd."
       person_id: "ibdbp-hardysmithltd"
   crew:
-    - role: "stage manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production assistant"
       name: "Malcolm Wells"
       person_id: "71793"
@@ -243,7 +236,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Island of Goats
@@ -315,7 +311,6 @@ No music credits recorded.
 | Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
 | Scenic Designer | Jo Mielziner |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management
@@ -338,7 +333,6 @@ No music credits recorded.
 | press representative | William Fields |
 | production assistant | Malcolm Wells |
 | production stage manager | Seymour Milbert |
-| stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

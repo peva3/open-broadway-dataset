@@ -319,9 +319,6 @@ people:
       name: "Jack Mann"
       person_id: "50460"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Harold Prince"
       person_id: "43400"
@@ -540,10 +537,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -668,7 +669,7 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | Harold Prince |
 | producer | Harold Prince |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Ltd. Incomes Company |
+| producer (by arrangement with) | Ltd. Incomes Company |
 | producer (in association with) | Ruth Mitchell |
 
 ## Stage Crew

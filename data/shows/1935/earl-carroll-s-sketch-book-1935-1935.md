@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Musician"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Nurse"
       performer: "Agatha Hoff"
       person_id: "1265"
@@ -1090,6 +1083,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Earl Carroll's Sketch Book [1935]
@@ -1171,7 +1170,6 @@ No pre-Broadway engagement recorded.
 | Mr. Bayonne; Musician | Sassafrass |
 | Mrs. Smith | Beryl Wallace |
 | Mrs. Smith; "The President Is On The Air" Performer; American Girl; Annoucner; Dancer in "Moonlight and Mirrors"; Plaintiff; Squaw; The Girl in "Along the Potomac" | Beryl Wallace |
-| Musician | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Napoleon; A Man; Dancer in "Silver Gulch Saloon"; Mexican Soldier; The Grandson | Billy Revel |
 | Niece | Althea Elder |
 | Niece; The Lovely Ones | Althea Elder |
@@ -1320,7 +1318,6 @@ No guest appearances recorded.
 | Pianist | Johnny Broderick |
 | Supervisor of Dialogue | Charles Ashley |
 | Theatre Owner/Operator | 1634-1649 Broadway Realty Co., Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

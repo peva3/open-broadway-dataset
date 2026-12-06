@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mr. Burgess"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Eugene Marchbanks"
       performer: "Burgess Meredith"
       person_id: "pbp-burgessmeredith"
@@ -127,9 +120,6 @@ people:
       name: "Woodman Thompson"
       person_id: "pbp-woodmanthompson"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American Theatre Wing War Service"
       person_id: "pbp-americantheatrewingwarservice"
@@ -194,6 +184,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Candida
@@ -231,7 +227,6 @@ No pre-Broadway engagement recorded.
 | Eugene Marchbanks | Meredith |
 | Eugene Marchbanks | Burgess Meredith |
 | Miss Proserpine Garnett | Mildred Natwick |
-| Mr. Burgess | Dudley Digges |
 | Mr. Burgess | Dudley Digges |
 | The Reverend Alexander Mill | Stanley Bell |
 | The Reverend James Mavor Morell | Raymond Massey |
@@ -277,7 +272,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Theatre Wing War Service |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

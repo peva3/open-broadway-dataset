@@ -327,12 +327,6 @@ people:
       name: "Nancy Rosenthal"
       person_id: "83584"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Ben Strobach"
       person_id: "9311"
@@ -449,6 +443,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Harold and Maude
@@ -579,10 +579,8 @@ No guest appearances recorded.
 | Press Representative | Tom Trenkle |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Val Mayer, Valentine Mayer |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Doug Bergman |
 | company manager | Malcolm Allen |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Joshua Ellis |
 | music contractor | John Monaco |
 | production stage manager | Ben Strobach |
@@ -601,7 +599,6 @@ No orchestra credits recorded.
 | Scenery Supervisor | Lynn Pecktal |
 | Special Effects | Chic Silber |
 | Technical Coordinator | Arthur P Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

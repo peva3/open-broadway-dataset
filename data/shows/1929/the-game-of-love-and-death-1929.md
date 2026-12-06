@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sophie de Courvoisier"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -322,6 +315,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Game of Love and Death
@@ -376,7 +375,6 @@ No pre-Broadway engagement recorded.
 | Other in the Play | P Lapouchin |
 | Other in the Play | Paul Farber |
 | Peau d'Ane | Lizbeth Kennedy |
-| Sophie de Courvoisier | Alice Brady |
 | Sophie de Courvoisier | Alice Brady |
 | Timoleon | Robert Norton |
 

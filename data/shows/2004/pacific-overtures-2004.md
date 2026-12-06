@@ -630,9 +630,6 @@ people:
       name: "David Bullard"
       person_id: "21571"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Gorgeous Entertainment"
       person_id: "41375"
@@ -1019,13 +1016,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1211,7 +1212,6 @@ No guest appearances recorded.
 | Executive Producer | Sydney Beers |
 | Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | executive producer | Sydney Beers |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Gorgeous Entertainment |
 
 ## Stage Crew
@@ -1277,7 +1277,6 @@ No guest appearances recorded.
 | costume associate | Maiko Matsushima |
 | synthesizer #1 | Paul Ford |
 | synthesizer #2 | Mark Mitchell |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -35,9 +35,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Maharajah of Baroda"
       person_id: "pbp-maharajahofbaroda"
@@ -107,6 +104,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Nataraj Vashi, Pra-Veena
@@ -164,7 +167,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Indian Society of America, Maharajah of Baroda, The Indian Society of America |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

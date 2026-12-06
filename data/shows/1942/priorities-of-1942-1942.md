@@ -355,9 +355,6 @@ people:
       name: "Marjery Fielding"
       person_id: "74303"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
@@ -429,6 +426,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Priorities of 1942
@@ -540,7 +540,6 @@ No design credits recorded.
 | --- | --- |
 | Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

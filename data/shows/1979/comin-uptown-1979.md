@@ -815,6 +815,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -1029,7 +1035,6 @@ No orchestra credits recorded.
 | Lyrics | Peter Udell |
 | Music | Garry Sherman |
 | Produced in association with | Columbia Pictures |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

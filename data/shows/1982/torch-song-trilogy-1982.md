@@ -322,9 +322,6 @@ people:
       name: "Andre Tavernise"
       person_id: "4557"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Howard Perloff"
       person_id: "47508"
@@ -350,15 +347,6 @@ people:
       name: "The Glines"
       person_id: "pbp-theglines"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Billie McBride"
       person_id: "11394"
@@ -1347,13 +1335,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1488,7 +1479,6 @@ No guest appearances recorded.
 | Producer | John Glines, Kenneth Waissman, Lawrence Lane, Martin Markinson |
 | associate producer | Howard Perloff |
 | producer | Kenneth Waissman |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1501,11 +1491,8 @@ No guest appearances recorded.
 | Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Herb Vogler |
 | Technical Supervisor | Jeremiah J Harris |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Billie McBride |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Herb Vogler |
 | technical supervisor | Jeremiah J Harris |
 

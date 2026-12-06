@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Musical Interludes"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Salim"
       performer: "Aasif Mandvi"
       person_id: "512"
@@ -523,6 +516,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The 24 Hour Plays 2006
@@ -563,7 +562,6 @@ No pre-Broadway engagement recorded.
 | Man B | John Hawkes |
 | Man C | Matthew Lillard |
 | Mary | Nia Vardalos |
-| Musical Interludes | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Musical Interludes | They Might be Giants |
 | Natasha | Gaby Hoffman |
 | Neil | Fisher Stevens |

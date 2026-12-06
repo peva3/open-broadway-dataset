@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Humphrey Harrison"
-      performer: "Grant Richards"
-      person_id: "90505"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -281,6 +274,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Every Man for Himself
@@ -315,7 +314,6 @@ No pre-Broadway engagement recorded.
 | Elizabeth | Kay Linaker |
 | Grogan | Charles A Hughes |
 | Helen | Margaret Tallichet |
-| Humphrey Harrison | Grant Richards |
 | Humphrey Harrison | Grant Richards |
 | Janey | Beryl Vaughan |
 | Little Boy | Billy Curtis |

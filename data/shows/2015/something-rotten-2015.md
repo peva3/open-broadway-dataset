@@ -800,9 +800,6 @@ people:
       name: "Timothy Reed"
       person_id: "105094"
   producers:
-    - role: "producer (developed in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Broadway Global Ventures"
       person_id: "13040"
@@ -2230,13 +2227,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2456,7 +2457,6 @@ No guest appearances recorded.
 | Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, JAM Theatricals, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman |
 | associate producer | Lucas McMahon |
 | producer | Broadway Global Ventures |
-| producer (developed in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (president emeritus, jujamcyn theaters) | Rocco Landesman |
 | producer (president, jujamcyn theaters) | Jordan Roth |

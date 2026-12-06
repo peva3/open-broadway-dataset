@@ -202,10 +202,6 @@ people:
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
@@ -287,6 +283,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Highland Fling
@@ -371,7 +373,6 @@ No music credits recorded.
 | Costume Designer | Motley |
 | Scenic Design | John Root |
 | Scenic Designer | John Root |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Root |
 
 ## Producing and Management

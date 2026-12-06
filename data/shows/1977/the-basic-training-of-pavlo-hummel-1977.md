@@ -331,9 +331,6 @@ people:
       name: "David F Segal"
       person_id: "21718"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Carmen F Zollo"
       person_id: "14615"
@@ -350,9 +347,6 @@ people:
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Barbara Dilker"
       person_id: "8199"
@@ -511,10 +505,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -633,7 +630,6 @@ No music credits recorded.
 | Original Producer | New York Shakespeare Festival, The Theatre Company of Boston |
 | Producer | Carmen F Zollo, Moe Septee |
 | producer | Carmen F Zollo |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -646,7 +642,6 @@ No music credits recorded.
 | Press Representative | Barbara Glenn, Judy Jacksina |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Barbara Dilker |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Laurel Ann Wilson |
 | general press representative | Max Eisen |
 | press representative | Judy Jacksina |
@@ -665,7 +660,6 @@ No orchestra credits recorded.
 | Special Consultant for Music and Sound | Peter Judd |
 | Technical Coordinator | Arthur P Siccardi |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

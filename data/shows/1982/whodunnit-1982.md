@@ -322,9 +322,6 @@ people:
       name: "E. Gregg Wallace, Jr."
       person_id: "pbp-egreggwallacejr"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Alpert  LeVine"
       person_id: "4025"
@@ -572,12 +569,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Whodunnit
@@ -716,7 +717,6 @@ No music credits recorded.
 | Production Photographer | Martha Swope |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Judith Binus |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to mr. jackness | "iv" Robert Shaw |
 | casting | Johnson Liff Associates |
 | company manager | Max Allentuck |
@@ -737,7 +737,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Martha Swope |
 | theatre operator | The Messrs Nederlander |
-| theatre owner | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

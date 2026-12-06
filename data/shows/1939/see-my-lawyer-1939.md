@@ -149,13 +149,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Peter Russo"
-      performer: "Gary Merrill"
-      person_id: "90501"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -288,6 +281,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # See My Lawyer
@@ -329,7 +328,6 @@ No pre-Broadway engagement recorded.
 | Irving Frankel | Norman Tokar |
 | Joseph O'Rourke | Millard Mitchell |
 | Morris Schneerer | Teddy Hart |
-| Peter Russo | Gary Merrill |
 | Peter Russo | Gary Merrill |
 | Police Officer | Carroll Ashburn |
 | Robert Carlin | Eddie Nugent |

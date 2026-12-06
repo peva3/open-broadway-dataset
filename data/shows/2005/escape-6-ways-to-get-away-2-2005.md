@@ -163,9 +163,6 @@ people:
       name: "John G. Schultz"
       person_id: "pbp-johngschultz"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "MCC Theater"
       person_id: "70890"
@@ -227,6 +224,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Escape: 6 Ways to Get Away (2)
@@ -306,7 +306,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | MCC Theater |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

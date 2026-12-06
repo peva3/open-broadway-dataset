@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tom Tom Player"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Native Dancer"
       performer: "Ann Caruth"
       person_id: "5214"
@@ -250,6 +243,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Singapore
@@ -292,7 +291,6 @@ No pre-Broadway engagement recorded.
 | Ricksha Boy | Marshall De Silva |
 | Ricksha Boy | Richard Wang |
 | Sir Almoktasim | Edward Raquello |
-| Tom Tom Player | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tom Tom Player | J. Marshall De Silva |
 | Yvonne de Lacretelle | Elizabeth Mears |
 

@@ -96,9 +96,6 @@ people:
       name: "John Heyman"
       person_id: "57716"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Christopher C Smith"
       person_id: "18031"
@@ -212,6 +209,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -307,7 +310,6 @@ No music credits recorded.
 | advertising | Russek Advertising |
 | company manager | Joann Swanson |
 | general manager | Richard Martini |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Thomas P Carr |
 | stage manager | Newton Cole |
 | technical supervisor | Christopher C Smith |
@@ -323,7 +325,6 @@ No orchestra credits recorded.
 | Devised by | Leslie Megahey, Nicol Williamson |
 | Photographer | Craig Schwartz, Michael Tighe |
 | Produced in Association with | Freddie Hancock, Geffen Playhouse, Meridian Theatrical, Inc |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

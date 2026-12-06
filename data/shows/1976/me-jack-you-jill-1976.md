@@ -105,10 +105,6 @@ people:
       name: "Harold J Kennedy"
       person_id: "43324"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Jane Reisman"
       person_id: "52726"
@@ -152,9 +148,6 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "David Relyea"
       person_id: "22195"
@@ -263,6 +256,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Me Jack, You Jill
@@ -335,7 +331,6 @@ No music credits recorded.
 | Lighting Design | Jane Reisman |
 | Scenic Design | Lawrence S King, Michael Yeargan |
 | costume designer | Michael H Yeargan |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jane Reisman |
 | special effects designer | Ronald Vitelli |
 
@@ -359,7 +354,6 @@ No music credits recorded.
 | General Press Representative | Marilynn LeVine, Michael Alpert |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Tom Porter |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jeffrey Danneman |
 | assistant to messrs. king and yeargan | William Ivey Long |
 | casting | Leonard Finger |
@@ -378,7 +372,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Special Effects | Neil Schatz, Ronald Vitelli |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

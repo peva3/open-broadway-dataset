@@ -440,6 +440,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Vieux Carre
@@ -589,7 +595,6 @@ No orchestra credits recorded.
 | Lyrics ("Sugar in the Cane" and "Lonesome Man") | Tennessee Williams |
 | Produced in Association with | Ruth Hercolani |
 | Studio singer for "Sugar in the Cane" and "Lonesome Man" | David Lasley, Norman Matlock |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

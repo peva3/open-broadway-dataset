@@ -280,9 +280,6 @@ people:
       name: "Vladimir Urazbakhtin"
       person_id: "108278"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Rina Kovalyov"
       person_id: "93419"
@@ -404,6 +401,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -517,7 +521,6 @@ No guest appearances recorded.
 | Original Producer | The Moscow Sovremennik Theatre Company |
 | Producer | Marina Kovalyov, Moscow Arts Festival on Broadway under the patronage of the Mayor of Moscow, Yuri Luzhkov, Rina Kovalyov, The Russian-American Arts Foundation |
 | producer | Rina Kovalyov |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -541,7 +544,6 @@ No orchestra credits recorded.
 | --- | --- |
 | The Russian-American Arts Foundation President | Marina Kovalyov |
 | The Russian-American Arts Foundation Vice-President | Rina Kovalyov |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

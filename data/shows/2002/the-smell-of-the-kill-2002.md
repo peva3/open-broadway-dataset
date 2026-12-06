@@ -268,9 +268,6 @@ people:
       name: "Tony Smolenski IV"
       person_id: "105969"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
@@ -469,6 +466,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -590,7 +593,6 @@ No music credits recorded.
 | Original Producer | Cleveland Play House |
 | Producer | Elizabeth I McCann, Milton Maltz, Nelle Nugent, Tamar Maltz, USA OSTAR Theatricals |
 | producer | USA OSTAR Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

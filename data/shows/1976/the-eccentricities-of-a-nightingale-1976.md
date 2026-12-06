@@ -201,9 +201,6 @@ people:
       name: "Grayson Wideman"
       person_id: "41860"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Gloria Hope Sher"
       person_id: "41080"
@@ -308,6 +305,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Eccentricities of a Nightingale
@@ -406,7 +409,6 @@ No guest appearances recorded.
 | Producer | Gloria Hope Sher |
 | producer | Gloria Hope Sher |
 | producer (in association with) | Max W Jacobs |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -433,7 +435,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced in Association with | Max W Jacobs, Neal Du Brock |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

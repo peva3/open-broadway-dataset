@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Lieut. Anderson"
-      performer: "David Mann"
-      person_id: "22032"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Baron Von Mueller"
       performer: "Albert Dekker"
       person_id: "2062"
@@ -174,9 +167,6 @@ people:
       name: "Edward Clarke Lilley"
       person_id: "27770"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Spad Producing Co., Inc."
       person_id: "pbp-spadproducingcoinc"
@@ -241,6 +231,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Conflict
@@ -282,7 +278,6 @@ No pre-Broadway engagement recorded.
 | Chet Touteen | George Meeker |
 | Daisy Hall | Mabel Allyn |
 | Lieut. "Pop" Touso | Seth Arnold |
-| Lieut. Anderson | David Mann |
 | Lieut. Anderson | David Mann |
 | Lieut. Scott | Joseph Boland |
 | Lieut. Williams | Jack Mead |
@@ -327,7 +322,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Spad Producing Co., Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

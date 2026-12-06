@@ -105,10 +105,6 @@ people:
       name: "Paul Crabtree"
       person_id: "87529"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Patricia Montgomery"
       person_id: "87058"
@@ -264,7 +260,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Story for a Sunday Evening
@@ -343,7 +342,6 @@ No guest appearances recorded.
 | Sound Designer | Masque Sound Engineering Company |
 | costume designer | Patricia Montgomery |
 | scenic designer | Theodore Cooper |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

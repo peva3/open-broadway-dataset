@@ -94,9 +94,6 @@ people:
       name: "Doris S Einstein"
       person_id: "24746"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Dramatic Workshop of the New School at the President Theatre"
       person_id: "pbp-dramaticworkshopofthenewschoolatthepresidenttheatre"
@@ -164,6 +161,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Flies
@@ -244,7 +247,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Dramatic Workshop of The New School, Dramatic Workshop of the New School at the President Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -112,9 +112,6 @@ people:
       name: "Hy Saporta"
       person_id: "47832"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "D W Koehler"
       person_id: "20376"
@@ -233,6 +230,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bob and Ray - the Two and Only
@@ -327,7 +330,6 @@ No music credits recorded.
 | advertising | Fred Golden |
 | assistant to mr. skelton | Richard Nelson |
 | company manager | Dorothy Olim |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Lee Solters |
 | press representative | Leo Stern |
 | production assistant | Iris Merlis |

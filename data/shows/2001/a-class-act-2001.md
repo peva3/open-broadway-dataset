@@ -388,9 +388,6 @@ people:
       name: "Harry Nadal"
       person_id: "44265"
   producers:
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Chase Mishkin"
       person_id: "17432"
@@ -871,13 +868,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1023,7 +1023,6 @@ No guest appearances recorded.
 | Original Producer | Manhattan+Theatre+Club |
 | Producer | Arielle Tepper, Chase Mishkin, Manhattan+Theatre+Club, Marty Bell |
 | associate producer | Kumiko Yoshii |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Chase Mishkin |
 
 ## Stage Crew
@@ -1083,7 +1082,6 @@ No guest appearances recorded.
 | Music | Edward Kleban |
 | Photographer | Joan Marcus |
 | Previously Developed | Musical Theatre Works, Inc. |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

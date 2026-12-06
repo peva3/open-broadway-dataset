@@ -813,10 +813,6 @@ people:
       name: "Howard Deighton"
       person_id: "47390"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Costume Design"
       name: "Brymer"
       person_id: "pbp-brymer"
@@ -908,6 +904,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Murder at the Vanities
@@ -1088,7 +1090,6 @@ No guest appearances recorded.
 | Costume Designer | Brymer |
 | Scenery Projections | Max Teuber |
 | Scenery projections by | Max Teuber |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

@@ -111,6 +111,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "synopsis"
 ---
 
 # Freddie Jackson: Up Close & Personal

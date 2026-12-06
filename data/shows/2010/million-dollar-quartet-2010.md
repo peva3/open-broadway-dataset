@@ -442,12 +442,6 @@ people:
       name: "Jana Hoglund"
       person_id: "52443"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (developer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Relevant Theatricals"
       person_id: "92096"
@@ -1086,13 +1080,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1253,8 +1251,6 @@ No guest appearances recorded.
 | Producer | American Pop Anthology, Broadway+Across+America, James L Nederlander, John Cossette Productions, Relevant Theatricals |
 | UK Consulting Producers | Michael McCabeJoseph Smith |
 | producer | Relevant Theatricals |
-| producer (developer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1307,7 +1303,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus |
 | Production Management | Juniper Street Productions |
 | drummer | Larry Lelli |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

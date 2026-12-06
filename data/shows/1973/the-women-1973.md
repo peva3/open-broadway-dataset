@@ -412,9 +412,6 @@ people:
       name: "John Gleason"
       person_id: "57561"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Jeremy Ritzer"
       person_id: "54749"
@@ -536,7 +533,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Women
@@ -662,7 +662,6 @@ No music credits recorded.
 | Producer | Jeremy Ritzer, Joel Key Rice |
 | associate producer | William L Livingston |
 | producer | Jeremy Ritzer |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Milton Moss |
 
 ## Stage Crew

@@ -43,9 +43,6 @@ people:
       name: "Jean Jacques Bernard"
       person_id: "53827"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "French Theatre of New York"
       person_id: "pbp-frenchtheatreofnewyork"
@@ -109,6 +106,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Martine
@@ -166,7 +166,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | French Theatre of New York |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

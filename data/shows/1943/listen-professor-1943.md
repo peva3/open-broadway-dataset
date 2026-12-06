@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Professor Vassily Okayemov"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -240,6 +233,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Listen, Professor
@@ -275,7 +271,6 @@ No pre-Broadway engagement recorded.
 | Lyolya Spirina | Peggy Allardice |
 | Masha | Susan Robinson |
 | Nina Alexandrovna | Frances Reid |
-| Professor Vassily Okayemov | Dudley Digges |
 | Professor Vassily Okayemov | Dudley Digges |
 | Senya Marshak | Michael Dreyfuss |
 | Vera | Viola Frayne |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Emma Runitch"
       person_id: "30898"
       billing: null
@@ -193,6 +186,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Continental Varieties
@@ -226,7 +222,6 @@ No pre-Broadway engagement recorded.
 | Performer | Georges De Roze |
 | Performer | Lucienne Boyer |
 | Performer | Lydia Chaliapine |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nikita Balieff |
 | Performer | Sacre Monte Gypsies |
 | Performer | Carmita |

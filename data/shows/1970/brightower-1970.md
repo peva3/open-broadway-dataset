@@ -196,12 +196,6 @@ people:
       name: "Michael Byron"
       person_id: "pbp-michaelbyron"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Andy M Rasbury"
       person_id: "4885"
@@ -303,6 +297,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -407,9 +407,7 @@ No music credits recorded.
 | Press Representative | Midori Lederer |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Andy M Rasbury |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Richard Seader |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Midori Lederer |
 | production stage manager | Harry Young |
 | stage manager | Andy M Rasbury |

@@ -277,9 +277,6 @@ people:
       name: "Jane Cohen"
       person_id: "pbp-janecohen"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Charlie Gray"
       person_id: "17214"
@@ -376,6 +373,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Something Different
@@ -497,7 +500,6 @@ No music credits recorded.
 | advertising | Fred Golden |
 | company manager | Peter Neufeld |
 | general manager | Max Allentuck |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production supervisor | Jose Véga |
 | stage manager | Charlie Gray |
 

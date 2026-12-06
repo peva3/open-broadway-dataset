@@ -173,9 +173,6 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
@@ -272,6 +269,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # John Gabriel Borkman
@@ -364,7 +367,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | American Repertory Theater, The American Repertory Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

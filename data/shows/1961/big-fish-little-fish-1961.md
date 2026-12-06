@@ -107,13 +107,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "William Baker"
-      performer: "Jason Robards Jr."
-      person_id: "53181"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Ronnie Johnson"
       performer: "Stephen Bolster"
@@ -162,10 +155,6 @@ people:
       role: "ANTA Theatre Managing Director"
       name: "Louis A Lotito"
       person_id: "68977"
-    - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "costume designer"
       name: "Mary Grant"
@@ -406,10 +395,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -455,7 +447,6 @@ No pre-Broadway engagement recorded.
 | Paul Stumpfig | Pirie MacDonald |
 | Ronnie Johnson | Stephen Bolster |
 | Ronnie Johnson | George Grizzard |
-| William Baker | Jason Robards Jr. |
 | William Baker | Jason Robards Jr. |
 | William Baker | Addison Powell |
 
@@ -503,7 +494,6 @@ No music credits recorded.
 | Sound Design | Masque Sound Engineering Company |
 | Sound Designer | Masque Sound Engineering Company |
 | costume designer | Mary Grant |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -544,7 +534,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Mr. Allen is producing for | Allen-Hodgdon, Inc. |
 | Produced in Association with | Joseph I Levine |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

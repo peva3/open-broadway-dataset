@@ -274,10 +274,6 @@ people:
       name: "Jerry Arrow"
       person_id: "54882"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Christopher Nowak"
       person_id: "18128"
@@ -338,9 +334,6 @@ people:
       name: "Jose Anselmi"
       person_id: "59298"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Jay Broad"
       person_id: "53251"
@@ -522,7 +515,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Gemini
@@ -637,14 +633,12 @@ No music credits recorded.
 | hair designer | Jose Anselmi |
 | lighting designer | Larry Crimmins |
 | scenic designer | Christopher Nowak |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Producer | Jay Broad, PAF Playhouse, The Circle Repertory Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -399,9 +399,6 @@ people:
       name: "Ferris Goodson"
       person_id: "33728"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "The Actors Studio"
       person_id: "103662"
@@ -560,6 +557,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -689,7 +692,6 @@ No music credits recorded.
 | Original Producer | The Actors Studio |
 | Producer | The Actors Studio |
 | producer | The Actors Studio |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

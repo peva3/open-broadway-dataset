@@ -129,9 +129,6 @@ people:
       name: "Paul Arditti"
       person_id: "87427"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
@@ -537,13 +534,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,7 +635,6 @@ No music credits recorded.
 | Producer | Bill Kenwright, Carole Shorenstein Hays, Scott Rudin, Stuart Thompson |
 | Producer for Theatre de Complicite | Judith Dimant |
 | producer | Stuart Thompson |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -667,7 +667,6 @@ No orchestra credits recorded.
 | Design | Quay Brothers |
 | Photographer | Joan Marcus |
 | Translator | Martin Crimp |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

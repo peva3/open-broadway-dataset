@@ -135,13 +135,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Moses Taney"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ponette"
       performer: "Alfred A Hesse"
       person_id: "2855"
@@ -308,6 +301,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Searching Wind
@@ -349,7 +349,6 @@ No pre-Broadway engagement recorded.
 | First Waiter | Edgar Andrews |
 | Hotel Manager | Walter Kohler |
 | James Sears | Eugene Earl |
-| Moses Taney | Dudley Digges |
 | Moses Taney | Dudley Digges |
 | Ponette | Alfred A Hesse |
 | Ponette | Alfred Hesse |
@@ -422,9 +421,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

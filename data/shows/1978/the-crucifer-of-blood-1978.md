@@ -309,9 +309,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "John Wulp"
       person_id: "58865"
@@ -334,9 +331,6 @@ people:
       name: "Lester Osterman"
       person_id: "66856"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "dialect coach"
       name: "Elizabeth Smith"
       person_id: "29754"
@@ -570,10 +564,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -693,7 +690,6 @@ No music credits recorded.
 | Original Producer | The Studio Arena Theatre |
 | Producer | John Wulp, Lester Osterman, Lester Osterman Jr., Richard Horner, Terry Allen Kramer |
 | producer | John Wulp |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -710,7 +706,6 @@ No music credits recorded.
 | Stage Manager | Alisa Adler, Alisa Jill Adler, Robert Charles |
 | Stunt Work Coached | Martin LaPlatney |
 | Stunt work Coached by | Martin LaPlatney |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Terry Fay |
 | company manager | Malcolm Allen |
 | dialect coach | Elizabeth Smith |

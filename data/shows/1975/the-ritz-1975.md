@@ -336,9 +336,6 @@ people:
       name: "Adela Holzer"
       person_id: "875"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Larry Forde"
       person_id: "64695"
@@ -511,10 +508,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -651,7 +651,6 @@ No music credits recorded.
 | Production Stage Manager | Larry Forde |
 | Production Supervisor | Mitch Miller |
 | Stage Manager | Steve Beckler, Steven Beckler |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Steve Beckler |
 

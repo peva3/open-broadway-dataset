@@ -177,13 +177,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Hayes Gordon"
-      person_id: "90507"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -472,6 +465,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -523,7 +523,6 @@ No pre-Broadway engagement recorded.
 | Performer | Marilyn Day |
 | Performer | Mary McCarty |
 | Performer | Mort Marshall |
-| Performer | Hayes Gordon |
 | Performer | Scott Merrill |
 
 Roles are alphabetical; the source does not preserve billing order.

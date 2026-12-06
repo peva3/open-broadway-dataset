@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Mrs. Lintott"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lockwood"
       performer: "Andrew Knott"
       person_id: "4738"
@@ -401,9 +394,6 @@ people:
       name: "Daniel Walker"
       person_id: "pbp-danielwalker"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
@@ -1105,13 +1095,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1156,7 +1150,6 @@ No pre-Broadway engagement recorded.
 | Lockwood | Andrew Knott |
 | Make-up Lady | Pamela Merrick |
 | Make-Up Lady | Pamela Merrick |
-| Mrs. Lintott | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mrs. Lintott | Frances de la Tour |
 | Other Boy | Tom Attwood |
 | Other Boy | Joseph Attenborough |
@@ -1254,7 +1247,6 @@ No guest appearances recorded.
 | Original Producer | National Theatre |
 | Producer | Bob Boyett, Boyett Ostar Productions, Debra Black, Dede Harris, Eric Falkenstein, JAM Theatricals, Jon Avnet, Judith Resnick, Mort Swinsky, Morton Swinsky, Ostar Productions, Ralph Guild, Roger Berlind, Roy Furman, Scott Rudin, Stephanie McClelland, Stephanie P McClelland |
 | producer | JAM Theatricals |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1302,7 +1294,6 @@ No orchestra credits recorded.
 | General Management | 101 Productions, Ltd. |
 | Music | Richard Sisson |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

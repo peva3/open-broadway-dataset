@@ -199,13 +199,6 @@ people:
       end: null
       note: null
     - character: "Mr. May"
-      performer: "Robert Lewis"
-      person_id: "94419"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mr. May"
       performer: "Bob Lewis"
       person_id: "ibdbp-boblewis"
       billing: null
@@ -319,6 +312,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Paradise Lost
@@ -366,7 +365,6 @@ No pre-Broadway engagement recorded.
 | Libby Michaels | Blanche Gladstone |
 | Lucille | Julie Laurence |
 | Milton | Paul Morrison |
-| Mr. May | Robert Lewis |
 | Mr. May | Robert Lewis |
 | Mr. May | Bob Lewis |
 | Mr. Pike | Grover Burgess |

@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Ensemble/Other Roles"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Ensemble/Other Roles"
       performer: "Adele Goulding"
       person_id: "992"
       billing: null
@@ -1208,6 +1201,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Fine and Dandy
@@ -1296,7 +1295,6 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Marian Herson |
 | Ensemble/Other Roles | Marjorie Bailey |
 | Ensemble/Other Roles | Mildred Schroder |
-| Ensemble/Other Roles | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble/Other Roles | Odette Swan |
 | Ensemble/Other Roles | Peaches Dahl |
 | Ensemble/Other Roles | Peggy Timmons |

@@ -181,9 +181,6 @@ people:
       name: "Jo Graham"
       person_id: "55758"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lohmuller and Emery, Inc."
       person_id: "pbp-lohmullerandemeryinc"
@@ -245,6 +242,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Virtue's Bed
@@ -327,7 +330,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lohmuller and Emery, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

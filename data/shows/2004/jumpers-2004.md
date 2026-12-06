@@ -355,9 +355,6 @@ people:
       name: "Chris Cronin"
       person_id: "17689"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Boyett Ostar Productions"
       person_id: "12551"
@@ -392,9 +389,6 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -757,13 +751,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -893,7 +890,6 @@ No guest appearances recorded.
 | Original Producer | National Theatre |
 | Producer | Arielle Tepper, Bob Boyett, Boyett Ostar Productions, Freddy De Mann, Jean Doumanian, Nederlander Presentations Inc, Ostar Productions, Stephanie McClelland, Stephanie P McClelland |
 | producer | Boyett Ostar Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -921,7 +917,6 @@ No guest appearances recorded.
 | company manager | Brig Berney |
 | costume supervisor (uk) | Claire Murphy |
 | dance captain | Joseph P McDonnell |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
 | press associate | Juliana Hannett |
 | press representative | Boneau  Bryan Brown |
@@ -946,7 +941,6 @@ No guest appearances recorded.
 | --- | --- |
 | Playbill Cover Photo | Hugo Glendinning |
 | Video Design | Dick Straker, Mesmer, Sven Ortel |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

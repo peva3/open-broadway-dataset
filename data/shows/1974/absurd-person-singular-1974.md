@@ -193,10 +193,6 @@ people:
       name: "Eric Thompson"
       person_id: "31268"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Edward Burbridge"
       person_id: "27734"
@@ -237,9 +233,6 @@ people:
       name: "Thomas Skelton"
       person_id: "104756"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Michael Codron"
       person_id: "78543"
@@ -483,10 +476,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -585,7 +581,6 @@ No music credits recorded.
 | Scenic Design | Edward Burbridge |
 | Scenic Designer | Edward Burbridge |
 | costume designer | Levino Verna |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
 
@@ -594,7 +589,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The John F. Kennedy Center for the Performing Arts, The Theatre Guild, The Theatre Guild (Philip Langner and Armina Marshall) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Michael Codron |
 
 ## Stage Crew

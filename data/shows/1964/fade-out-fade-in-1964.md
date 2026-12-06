@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Approval"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Aileen Poe"
       person_id: "1464"
@@ -737,10 +730,6 @@ people:
       name: "Ernest O Flatt"
       person_id: "31552"
     - department: "design"
-      role: "scenic designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
       person_id: "24181"
@@ -872,6 +861,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -908,7 +901,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Approval | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Approval | Smaxie |
 | Arnold Governor; First Cowboy Extra; Singer | Steve Elmore |
 | Autograph Kid; Dancer | Charlene Mehl |
@@ -1050,7 +1042,6 @@ No guest appearances recorded.
 | Lighting Design | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
 | costume designer | Donald Brooks |
-| scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

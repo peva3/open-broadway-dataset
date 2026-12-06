@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Vocals"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Vocals"
       performer: "Alan Souza"
       person_id: "1936"
       billing: null
@@ -1031,9 +1024,6 @@ people:
       name: "Patrick Bywalski"
       person_id: "87153"
   crew:
-    - role: "fight captain"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Arthur Siccardi"
       person_id: "7303"
@@ -1841,12 +1831,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Saturday Night Fever
@@ -1949,7 +1943,6 @@ No pre-Broadway engagement recorded.
 | Vocals | Donna Vivino |
 | Vocals | Farah Alvin |
 | Vocals | Julie Danao |
-| Vocals | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Vocals | Scott Beck |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -2122,7 +2115,6 @@ No guest appearances recorded.
 | company manager | Dan Swartz |
 | dance captain | Marcia Urani |
 | dialect coach | Robert Blumenfeld |
-| fight captain | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Jeffrey Chrzczon |
 | marketing | The Karpel Group |
 | musical coordinator | William Meade |

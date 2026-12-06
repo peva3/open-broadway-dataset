@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Quentin"
-      performer: "Jason Robards Jr."
-      person_id: "53181"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Chairman [Alternate]"
       performer: "Lou Frizzell"
       person_id: "68886"
@@ -375,9 +368,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
@@ -514,10 +504,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -574,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Others | John Phillip Law |
 | Others | Barry Primus |
 | Porter | Jack Waltzer |
-| Quentin | Jason Robards Jr. |
 | Quentin | Jason Robards Jr. |
 | Quentin's Father | Paul Mann |
 | Quentin's Mother | Virginia Kaye |
@@ -643,7 +635,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -667,7 +658,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Assistant Manager | James Walsh |
 | Executive Consultant | Harold Clurman |
-| theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

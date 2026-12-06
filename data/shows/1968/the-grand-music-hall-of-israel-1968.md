@@ -113,10 +113,7 @@ people:
       role: "Costume Designer"
       name: "Hovav Kruvi"
       person_id: "47341"
-  producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  producers: []
   crew:
     - role: "production stage manager"
       name: "John Actman"
@@ -200,6 +197,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -279,9 +279,7 @@ No guest appearances recorded.
 
 ## Producing and Management
 
-| Role | Person |
-| --- | --- |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No producing and management credits recorded.
 
 ## Stage Crew
 

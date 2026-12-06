@@ -37,13 +37,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "Bill Shirley"
       person_id: "11275"
@@ -749,6 +742,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -810,7 +809,6 @@ No pre-Broadway engagement recorded.
 | Dancer | Jack Monts |
 | Dancer | Joan Bonomo |
 | Dancer | Joy Walker |
-| Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Dancer | Pepper Cole |
 | Dancer | Phil Gerard |
 | Dancer | Richard Cahill |

@@ -380,13 +380,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Male Saint"
-      performer: "Jesse Williams"
-      person_id: "55140"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -464,9 +457,6 @@ people:
       name: "Paul Morrison"
       person_id: "87854"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (in association with)"
       name: "Ethel Linder Reiner"
       person_id: "32100"
@@ -542,6 +532,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -601,7 +597,6 @@ No pre-Broadway engagement recorded.
 | Male Saint | Hugh Hurd |
 | Male Saint | Hugh L Hurd |
 | Male Saint | James Young |
-| Male Saint | Jesse Williams |
 | Male Saint | Jesse Williams |
 | Male Saint | "ii" Jesse Williams |
 | Male Saint | Kelsey Pharr |
@@ -674,7 +669,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ethel Linder Reiner |
 
 ## Stage Crew

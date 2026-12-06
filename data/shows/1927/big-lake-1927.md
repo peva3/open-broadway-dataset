@@ -132,9 +132,6 @@ people:
       name: "Lewis Barrington"
       person_id: "66993"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Four American Laboratory Theatre Company"
       person_id: "pbp-thefouramericanlaboratorytheatrecompany"
@@ -199,6 +196,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Big Lake
@@ -275,7 +278,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The American Laboratory Theatre Company, The Four American Laboratory Theatre Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

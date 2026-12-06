@@ -264,10 +264,6 @@ people:
       name: "Lloyd Richards"
       person_id: "68260"
     - department: "design"
-      role: "sound designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "Sound Design"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
@@ -502,10 +498,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -611,7 +611,6 @@ No music credits recorded.
 | Designer | Ralph Alswang |
 | Sound Design | Masque Sound Engineering Company |
 | Sound Designer | Masque Sound Engineering Company |
-| sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

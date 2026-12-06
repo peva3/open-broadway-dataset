@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Guildenstern"
-      performer: "John Wood"
-      person_id: "82765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Frank Georgianna"
       person_id: "pbp-frankgeorgianna"
@@ -481,12 +474,6 @@ people:
       name: "Richard Pilbrow"
       person_id: "93041"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
@@ -862,10 +849,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -925,7 +916,6 @@ No pre-Broadway engagement recorded.
 | Courtier, Ambassador, Soldier, Attendant | Mary Hara |
 | Gertrude | Anne Meacham |
 | Guildenstern | Garnett Smith |
-| Guildenstern | John Wood |
 | Guildenstern | John Wood |
 | Hamlet | Noel Craig |
 | Horatio | Michael Holmes |
@@ -1026,8 +1016,6 @@ No guest appearances recorded.
 | Associate Producer | Samuel Liff |
 | Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

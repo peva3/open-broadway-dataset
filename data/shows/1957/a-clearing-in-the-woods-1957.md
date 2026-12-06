@@ -238,7 +238,7 @@ synopsis:
   source: null
   url: null
 awards:
-  - id: "tony-1957-director-play-or-musical-01"
+  - id: "tony-1957-director-play-or-musical-01-bway-321280"
     award: "tony"
     year: 1957
     category: "Director [Play or Musical]"
@@ -255,7 +255,7 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
-  - id: "tony-1957-scenic-designer-05"
+  - id: "tony-1957-scenic-designer-05-bway-321280"
     award: "tony"
     year: 1957
     category: "Scenic Designer"
@@ -305,6 +305,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"

@@ -887,9 +887,6 @@ people:
       name: "Theater Associates-David Sonnenberg / Rami Evar"
       person_id: "ibdbp-theaterassociatesdavidsonnenbergramievar"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant company manager"
       name: "Austin Nathaniel"
       person_id: "7794"
@@ -1361,12 +1358,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # A Tale of Two Cities
@@ -1620,7 +1621,6 @@ No guest appearances recorded.
 | company manager | Robert Nolan |
 | dance captain | Randy Glass |
 | fight captain | Jay Lusteck |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Sharon A Fordham |
 | musical coordinator | James Neglia |
 | press representative | The Jacksina Company |
@@ -1675,7 +1675,6 @@ No guest appearances recorded.
 | Special Effects Design | Gregory Meeh |
 | Special Effects Design Assistant | James Milkey |
 | Synthesizer | Nicholas Archer, Paul Raiman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

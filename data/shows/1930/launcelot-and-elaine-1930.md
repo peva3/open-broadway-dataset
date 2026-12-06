@@ -170,9 +170,6 @@ people:
       name: "Calvin Thomas"
       person_id: "14026"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Round Table Productions"
       person_id: "pbp-roundtableproductions"
@@ -237,6 +234,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Launcelot and Elaine
@@ -317,7 +320,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Round Table Productions, Round Table Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

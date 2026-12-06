@@ -480,9 +480,6 @@ people:
       name: "Shirley Prendergast"
       person_id: "99946"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Irwin Meyer"
       person_id: "48836"
@@ -502,12 +499,6 @@ people:
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -822,10 +813,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -980,7 +974,6 @@ No guest appearances recorded.
 | Producer | Irwin Meyer, Stephen R. Friedman |
 | producer | Irwin Meyer |
 | producer (in association with) | Joseph Harris |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1002,8 +995,6 @@ No guest appearances recorded.
 | casting | Scott Rudin |
 | company manager | Douglas C Baker |
 | dance captain | Steven Boockvor |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Earl Shendell |
 | production photographer | Roger Greenawalt |
 | production stage manager | Alan Hall |
@@ -1024,7 +1015,6 @@ No orchestra credits recorded.
 | Technical Coordinator | Arthur P Siccardi |
 | associate to ms. white | Martin Allen |
 | technical coordinator | Arthur Siccardi |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

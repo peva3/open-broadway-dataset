@@ -775,12 +775,6 @@ people:
       name: "Janet Robinson"
       person_id: "52937"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "promotions"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Arturo E Porazzi"
       person_id: "7435"
@@ -977,12 +971,15 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Marilyn
@@ -1188,13 +1185,11 @@ No guest appearances recorded.
 | casting | Barry Moss |
 | company manager | Jean Rocco |
 | dance captain | Ivson Polk |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Shirley+Herz+Associates |
 | music contractor | "Red" Seymour Press |
 | press associate | Sam Rudy |
 | production photographer | Martha Swope |
 | production stage manager | Steve Zweigbaum |
-| promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | Arturo E Porazzi |
 | technical supervisor | Jeremiah J Harris |
 

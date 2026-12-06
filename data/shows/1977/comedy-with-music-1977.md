@@ -101,9 +101,6 @@ people:
       name: "Allison McLeod"
       person_id: "3876"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Press Representative"
       name: "Gurtman &amp; Murtha Associates"
       person_id: "pbp-gurtmanampmurthaassociates"
@@ -169,6 +166,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Comedy With Music
@@ -249,7 +252,6 @@ No direction and choreography credits recorded.
 | Company Manager | Richard Grayson |
 | Press Representative | Gurtman &amp; Murtha Associates |
 | Production Stage Manager | Don Judge |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

@@ -233,16 +233,10 @@ people:
       name: "Nancy Potts"
       person_id: "83569"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Anthony Manionis"
       person_id: "6208"
@@ -439,10 +433,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -552,7 +549,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Phoenix Theatre |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -564,7 +560,6 @@ No guest appearances recorded.
 | General Manager | Marilyn S Miller |
 | Press Associate | Ruth D Smuckler |
 | Production Stage Manager | Bob Beard |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Gintare Sileika |
 | assistant stage manager | Anthony Manionis |
 | general manager | Marilyn S Miller |

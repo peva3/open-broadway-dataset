@@ -310,23 +310,9 @@ people:
       start: null
       end: null
       note: null
-    - character: "Page"
-      performer: "Edwin Mills"
-      person_id: "76450"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Granville Bates"
       person_id: "41840"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Electrician"
-      performer: "Jack Williams"
-      person_id: "90513"
       billing: null
       start: null
       end: null
@@ -463,6 +449,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Once in a Lifetime
@@ -505,7 +497,6 @@ No pre-Broadway engagement recorded.
 | Coat Check Girl | Otis Schaefer |
 | Electrician | Jack Williams |
 | Electrician | John O Hewitt |
-| Electrician | Jack Williams |
 | Ernest | Marc Loebell |
 | Florabel Leigh | Eugenie Frontai |
 | George Lewis | Hugh O'Connell |
@@ -529,7 +520,6 @@ No pre-Broadway engagement recorded.
 | One of Three Scenario Writers | George Casselberry |
 | One of Three Scenario Writers | Kempton Race |
 | Page | Stanley Fitzpatrick |
-| Page | Edwin Mills |
 | Page | Edwin Mills |
 | Phyllis Fontaine | Janet Currie |
 | Porter | Oscar Polk |

@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Cesar"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Escartefigue"
       performer: "Herbert Druce"
       person_id: "ibdbp-herbertdruce"
@@ -250,6 +243,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marseilles
@@ -287,7 +283,6 @@ No pre-Broadway engagement recorded.
 | An Arab Rug Seller | Henry De Koven |
 | Arab | Hassan Farss |
 | Arab | Ris Hassan |
-| Cesar | Dudley Digges |
 | Cesar | Dudley Digges |
 | Engineer of Ferryboat | Theodore Fetter |
 | Escartefigue | Hubert Druce |

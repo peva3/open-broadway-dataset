@@ -143,9 +143,6 @@ people:
       name: "James F Ingalls"
       person_id: "51493"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Frederick M Zollo"
       person_id: "36981"
@@ -177,15 +174,6 @@ people:
       name: "Frederick M Zollo"
       person_id: "36981"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Jack Gianino"
       person_id: "50267"
@@ -640,13 +628,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -741,7 +732,6 @@ No music credits recorded.
 | Producer | Dann Byck, Frederick M Zollo, Frederick Zollo, Nicholas Paleologos, The Shubert Organization, Wendell Cherry |
 | associate producer | William P Suter |
 | producer | Frederick M Zollo |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -754,11 +744,8 @@ No music credits recorded.
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Jack Gianino |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mary Colquhoun |
 | company manager | Sam Pagliaro |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Richard Feldman |
 | production stage manager | Steven Beckler |
 | stage manager | Jack Gianino |
@@ -773,7 +760,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Photographer | Richard Feldman |
 | Special Effects | Chic Silber |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

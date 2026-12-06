@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Charles Pine"
-      performer: "Cedric Hardwicke"
-      person_id: "100346"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -197,6 +190,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Horses in Midstream
@@ -226,7 +222,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Visitor | Carol Goodner |
-| Charles Pine | Cedric Hardwicke |
 | Charles Pine | Cedric Hardwicke |
 | Ganna | Ludmilla Toretzka |
 | Marie Louise | Lili Darvas |

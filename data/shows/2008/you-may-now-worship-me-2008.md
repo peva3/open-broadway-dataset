@@ -158,9 +158,6 @@ people:
       name: "Kevin Adams"
       person_id: "63579"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Broadway Cares / Equity Fights AIDS"
       person_id: "pbp-broadwaycaresequityfightsaids"
@@ -282,6 +279,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # You May Now Worship Me
@@ -367,7 +370,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Broadway Cares / Equity Fights AIDS |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -404,7 +406,6 @@ No guest appearances recorded.
 | Conception | Dick Scanlan, Sherie Rene Scott |
 | Reed | Dan Willis |
 | reed | Dan Willis |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

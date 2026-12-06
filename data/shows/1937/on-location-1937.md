@@ -167,9 +167,6 @@ people:
       name: "Samuel Golding"
       person_id: "98344"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "East Coast Studios Inc."
       person_id: "pbp-eastcoaststudiosinc"
@@ -231,6 +228,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # On Location
@@ -310,7 +313,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | East Coast Studios Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

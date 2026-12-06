@@ -338,13 +338,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Joe Grey"
-      performer: "John Davis"
-      person_id: "57237"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lt. Col. Mathewson"
       performer: "Charles Rann Kennedy"
       person_id: "16879"
@@ -453,6 +446,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Too Many Boats
@@ -514,7 +513,6 @@ No pre-Broadway engagement recorded.
 | Private Isiah Crowle | Mack McCoy |
 | Private Jeff Wendel | Joseph Tiggs |
 | Private Jeff Woodbury | Joseph Martin |
-| Private Joe Grey | John Davis |
 | Private Joe Grey | John Davis |
 | Private Joe Tompkins | Louis Teague |
 | Private John Smith | John Ferguson |

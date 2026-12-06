@@ -179,9 +179,6 @@ people:
       name: "James Scott Productions, Inc."
       person_id: "pbp-jamesscottproductionsinc"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to ms. greenwood"
       name: "David Charles"
       person_id: "21614"
@@ -387,10 +384,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -505,7 +506,6 @@ No music credits recorded.
 | assistant to ms. greenwood | David Charles |
 | company manager | Terry Grossman |
 | general manager | Leonard Soloway |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mark Wright |
 | stage manager | Wayne Carson |
 

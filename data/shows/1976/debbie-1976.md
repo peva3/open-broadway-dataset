@@ -198,9 +198,6 @@ people:
       name: "Raymax Productions"
       person_id: "91660"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Joe Lorden"
       person_id: "56387"
@@ -296,6 +293,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Debbie
@@ -407,7 +411,6 @@ No guest appearances recorded.
 | Music Contractor | Richard Hurwitz |
 | Press Representative | Louis Sica |
 | Production Stage Manager | Joe Lorden |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
 | general press representative | John Springer Associates |
 | music contractor | Richard Hurwitz |

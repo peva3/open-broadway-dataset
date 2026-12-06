@@ -51,9 +51,6 @@ people:
       name: "Tamara Golovanova"
       person_id: "102988"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Euram"
       person_id: "106431"
@@ -128,6 +125,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Estrada
@@ -192,7 +192,6 @@ No design credits recorded.
 | Original Producer | The 1977 Music Dance Festival from The Soviet Union |
 | Producer | United Euram |
 | producer | Euram |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

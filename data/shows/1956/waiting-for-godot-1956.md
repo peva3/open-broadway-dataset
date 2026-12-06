@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Boy"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Lucky"
       performer: "Alvin Epstein"
       person_id: "4095"
@@ -230,6 +223,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Waiting for Godot
@@ -263,7 +263,6 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Boy | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Boy | Luchino Solito de Solis |
 | Estragon | Bert Lahr |
 | Estragon (Gogo) | Bert Lahr |

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Peter Wilson"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Thomas O. Harding"
       performer: "Bob Cummings"
       person_id: "11968"
@@ -138,10 +131,6 @@ people:
       role: "Director"
       name: "Richard Whorf"
       person_id: "93261"
-    - department: "design"
-      role: "lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "costume designer"
       name: "Barbara Barondess MacLean"
@@ -289,6 +278,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Faithfully Yours
@@ -318,7 +313,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Betty | Eileen Erskine |
-| Dr. Peter Wilson | Philip Bourneuf |
 | Dr. Peter Wilson | Philip Bourneuf |
 | Gracie | Florence Sundstrom |
 | Joyce | Beverly Whitney |
@@ -366,7 +360,6 @@ No music credits recorded.
 | Scenic Design | Paul Morrison |
 | Scenic Designer | Paul Morrison |
 | costume designer | Barbara Barondess MacLean |
-| lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management

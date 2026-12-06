@@ -143,9 +143,6 @@ people:
       name: "Sammy Lambert"
       person_id: "98280"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Michael Todd's Midnight Players"
       person_id: "pbp-michaeltoddsmidnightplayers"
@@ -207,6 +204,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Spook Scandals
@@ -287,7 +290,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Michael Todd's Midnight Players |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

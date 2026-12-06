@@ -214,12 +214,6 @@ people:
       name: "Elsa Daspin Haft"
       person_id: "ibdbp-elsadaspinhaft"
   crew:
-    - role: "press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Brent Peek Productions"
       person_id: "12762"
@@ -383,6 +377,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -495,12 +495,10 @@ No music credits recorded.
 | Production Stage Manager | Kelley Kirkpatrick |
 | Production Supervisor | Aurora Productions, Gene O'Donovan |
 | Stage Manager | Kirsten Mooney |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | company manager | Chris Morey |
 | general manager | Brent Peek Productions |
 | marketing | The Richards Group |
-| press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Kelley Kirkpatrick |
 | production supervisor | Gene O'Donovan |
 | stage manager | Kirsten Mooney |

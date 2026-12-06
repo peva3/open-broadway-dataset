@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Clara"
       performer: "Abbie Mitchell"
       person_id: "522"
@@ -378,6 +371,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Porgy and Bess
@@ -422,7 +418,6 @@ No pre-Broadway engagement recorded.
 | Crab Man; Nelson | Ray Yeates |
 | Crown | Warren Coleman |
 | Detective | Alexander Campbell |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | The Eva Jessye Choir |
 | Frazier | J Rosamond Johnson |
 | Jake | Edward Matthews |

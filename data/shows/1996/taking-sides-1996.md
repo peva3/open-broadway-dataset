@@ -226,9 +226,6 @@ people:
       name: "Minerva Theatre"
       person_id: "pbp-minervatheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Bob Borod"
       person_id: "11940"
@@ -452,12 +449,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Taking Sides
@@ -575,7 +576,6 @@ No music credits recorded.
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
 | dialect coach | Deborah Hecht |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | David Gersten |
 | production stage manager | Bob Borod |
 | stage manager | David Sugarman |
@@ -589,7 +589,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Photographer | Joan Marcus |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

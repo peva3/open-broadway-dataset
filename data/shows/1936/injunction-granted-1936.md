@@ -35,9 +35,6 @@ people:
   standbys: []
   creative: []
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
       person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
@@ -102,6 +99,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Injunction Granted
@@ -159,7 +159,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

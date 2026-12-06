@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Young Harpo"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Angela Robinson"
       person_id: "4986"
@@ -1023,9 +1016,6 @@ people:
       name: "Angelina Avallone"
       person_id: "5008"
   producers:
-    - role: "producer (world premiere)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Adam Zotovich"
       person_id: "841"
@@ -1090,9 +1080,6 @@ people:
       name: "Stephanie McClelland"
       person_id: "ibdbp-stephaniemcclelland"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
       person_id: "8447"
@@ -2537,13 +2524,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2648,7 +2639,6 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Teresa Stanley |
 | Unnamed role | Yolanda Wyns |
 | Unnamed role | Zonya Love |
-| Young Harpo | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Young Harpo; Young Adam; Ensemble | Leon G. Thomas III |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -2828,7 +2818,6 @@ No guest appearances recorded.
 | Lead Producer | Scott Sanders |
 | Producer | Adam Zotovich, Andrew Asnes, Anna Fantaci, Bob Weinstein, Cheryl Lachowicz, Creative Battery, David Lowy, Gary Winnick, Harvey Weinstein, Independent Presenters Network, Jan Kallish, Nederlander Presentations Inc, Oprah Winfrey, Quincy Jones, Roy Furman, Scott Sanders, Stephanie McClelland, Stephanie P McClelland, Todd Johnson |
 | producer | Adam Zotovich |
-| producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2864,7 +2853,6 @@ No guest appearances recorded.
 | dialect coach | Deborah Hecht |
 | fight captain | James Brown III |
 | general manager | Neveen Mahmoud |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | "Red" Seymour Press |
 | press representative | Barlow Hartman Public Relations |
 | production manager | Patrick Sullivan |
@@ -2917,7 +2905,6 @@ No guest appearances recorded.
 | Photographer | Joan Marcus, Paul Kolnik |
 | copyist | Emily Grishman Music Preparation |
 | original author | Alice Walker |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -269,9 +269,6 @@ people:
       name: "Mike Baldassari"
       person_id: "79566"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
@@ -291,9 +288,6 @@ people:
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
@@ -788,13 +782,16 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -909,7 +906,6 @@ No guest appearances recorded.
 | Original Producer | National Theatre |
 | Producer | Capital Cities / ABC Inc., Roger Berlind, Scott Rudin, The Shubert Organization |
 | producer | Scott Rudin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -924,7 +920,6 @@ No guest appearances recorded.
 | Stage Manager | David J O'Brien, David O'Brien |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Viator Associates |
 | production stage manager | Arthur Gaffin |
 | stage manager | David J O'Brien |
@@ -938,7 +933,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Translator | Jeremy Sams |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

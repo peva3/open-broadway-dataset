@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Rouge"
       performer: "Diana Grasselli"
       person_id: "23276"
@@ -258,12 +251,6 @@ people:
       name: "Barbara Burns"
       person_id: "8161"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alisa Adler"
       person_id: "3572"
@@ -392,7 +379,11 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Gilda Radner - Live From New York
@@ -424,7 +415,6 @@ No pre-Broadway engagement recorded.
 | Father Guido Sarducci | Don Novello |
 | Performer | Don Novello |
 | Performer | Gilda Radner |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nils Nichols |
 | Performer | Paul Shaffer |
 | Performer | The Candy Slice Group |
@@ -502,8 +492,6 @@ No guest appearances recorded.
 | Production Stage Manager | Alisa Adler |
 | advertising | Concerts on the Green Advertising |
 | associate general manager | Gary Gunas |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Earl Shendell |
 | production photographer | Edie Baskin |
 | production stage manager | Alisa Adler |
@@ -524,7 +512,6 @@ No guest appearances recorded.
 | Production Design | Akira Yoshimura, Eugene Lee |
 | Slide presentation | Kenneth Kneitel |
 | production design | Akira Yoshimura |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

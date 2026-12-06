@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Trinity"
-      performer: "Joe Keyes Jr."
-      person_id: "56367"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Washington"
       performer: "Joshie Jo Armstead"
       person_id: "60337"
@@ -352,6 +345,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -406,7 +405,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Bowser | Mabel King |
 | Mrs. Johnson | Jay Vanleer |
 | Mrs. Washington | Joshie Jo Armstead |
-| Trinity | Joe Keyes Jr. |
 | Trinity | Joe Keyes Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.

@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Laura Sargent"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Ted Badger"
       person_id: "pbp-tedbadger"
@@ -284,6 +277,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Most Immoral Lady
@@ -322,7 +321,6 @@ No pre-Broadway engagement recorded.
 | Humphrey Sargent | Austin Fairman |
 | Joan Porter | Blythe Daly |
 | John Williams | Robert Strange |
-| Laura Sargent | Alice Brady |
 | Laura Sargent | Alice Brady |
 | Maitre d'Hotel | Lawrence Adams |
 | Nancy | Helen Brooks |

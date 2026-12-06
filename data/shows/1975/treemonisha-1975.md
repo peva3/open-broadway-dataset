@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Treemonisha Dancer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Treemonisha Dancer"
       performer: "Anita Littleman"
       person_id: "5133"
       billing: null
@@ -582,9 +575,6 @@ people:
       name: "Nananne Porcher"
       person_id: "83394"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer ((chicago and westport) produced by arrangement with)"
       name: "Dramatic Publishing Company"
       person_id: "25806"
@@ -758,6 +748,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -853,7 +849,6 @@ No pre-Broadway engagement recorded.
 | Treemonisha Dancer | Louis Johnson |
 | Treemonisha Dancer | Mabel Robinson |
 | Treemonisha Dancer | Martial Roumain |
-| Treemonisha Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Treemonisha Dancer | Pamela Wilson |
 | Treemonisha Dancer | Reggie Jackson |
 | Treemonisha Dancer | Renee Brailsford |
@@ -918,7 +913,6 @@ No guest appearances recorded.
 | Producer | Adela Holzer, James M Nederlander, Victor Lurie |
 | producer | James M Nederlander |
 | producer ((chicago and westport) produced by arrangement with) | Dramatic Publishing Company |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

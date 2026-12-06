@@ -416,9 +416,6 @@ people:
       name: "Sara Brook"
       person_id: "98610"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Theater 1969"
       person_id: "pbp-theater1969"
@@ -441,9 +438,6 @@ people:
       name: "Theater 1969 (Edward Albee, Richard Barr, Charles Woodward)"
       person_id: "ibdbp-theater1969edwardalbeerichardbarrcharleswoodward"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "Bruce Blaine"
       person_id: "13128"
@@ -589,6 +583,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Front Page
@@ -723,7 +724,6 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Bruce Diamond, Fred Menowitz |
 | Producer | Albert Zuckerman, Jay H Fuchs, Jerry Schlossberg, Theater 1969, Theater 1969 (Edward Albee, Richard Barr, Charles Woodward) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -736,7 +736,6 @@ No music credits recorded.
 | General Press Representative | Howard Atlee, John Springer Associates, Louise Weiner |
 | Press Representative | David Roggensack, Stanley F Kamkinsky |
 | Production Stage Manager | Elissa Lane |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Blaine |
 | company manager | Oliver W Nicoll |
 | general manager | Michael Kasdan |

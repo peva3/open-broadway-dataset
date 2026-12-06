@@ -697,9 +697,6 @@ people:
       name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
       person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "music preparation"
       name: "Anixter+Rice+Music+Service"
       person_id: "5172"
@@ -1708,6 +1705,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1922,7 +1925,6 @@ No guest appearances recorded.
 | Stage Manager | Timothy Eaker |
 | Technical Supervisor | Geoffrey Quart, Neil Mazzella |
 | Vocal Coach | Shane Ann Younts |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Emily Powell |
 | assistant dance captain | Michael Fatica |
 | assistant stage manager | Becky Fleming |
@@ -1967,9 +1969,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

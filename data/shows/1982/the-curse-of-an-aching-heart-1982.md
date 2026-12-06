@@ -323,15 +323,6 @@ people:
       name: "Frederick C Venturelli"
       person_id: "36888"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
@@ -452,6 +443,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -581,12 +578,9 @@ No guest appearances recorded.
 | General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
 | General Press Representative | Fred Nathan &amp; Associates |
 | Production Stage Manager | Franklin Keysar |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mary E Baird |
 | assistant to the company manager | George Elmer |
 | casting | Johnson Liff Associates |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Terry O'Neill |
 | production stage manager | Franklin Keysar |
 
@@ -601,7 +595,6 @@ No orchestra credits recorded.
 | Photographer | Terry O'Neill |
 | Speech Consultant | Robert Neff Williams |
 | speech consultant | Robert Williams |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -492,9 +492,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Nelle Nugent"
       person_id: "84247"
@@ -520,12 +517,6 @@ people:
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "sound consultant"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Becky Flora"
       person_id: "8977"
@@ -1258,13 +1249,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1419,7 +1414,6 @@ No guest appearances recorded.
 | Producer | Elizabeth I McCann, Nelle Nugent, Richmond Crinkley |
 | associate producer | Ted Snowdon |
 | producer | Nelle Nugent |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1435,7 +1429,6 @@ No guest appearances recorded.
 | Production Supervisor | Brent Peek |
 | Sound Consultant | Erskine-Shapiro Theatre Technology, Inc. |
 | Stage Manager | William Chance |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Johnson Liff Associates |
 | company manager | Susan Gustafson |
 | general press representative | Joshua Ellis |
@@ -1443,7 +1436,6 @@ No guest appearances recorded.
 | press representative | Becky Flora |
 | production stage manager | William Dodds |
 | production supervisor | Brent Peek |
-| sound consultant | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | stage manager | William Chance |
 
 ## Orchestra
@@ -1458,7 +1450,6 @@ No orchestra credits recorded.
 | Originally Produced In London | Foco Novo Productions |
 | Originally Produced In New York By ANTA | St. Peter's Church |
 | Originally produced in London | The Hampstead Theatre |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

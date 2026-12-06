@@ -203,9 +203,6 @@ people:
       name: "David H Lawrence"
       person_id: "21808"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Ted Snowdon"
       person_id: "103282"
@@ -219,9 +216,6 @@ people:
       name: "Janice Montana"
       person_id: "pbp-janicemontana"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "\"ii\" Alex Finch"
       person_id: "2482"
@@ -423,13 +417,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -539,7 +537,6 @@ No guest appearances recorded.
 | Associate Producer | Janice Montana |
 | Producer | Ted Snowdon |
 | producer | Ted Snowdon |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | York Theatre Company |
 
 ## Stage Crew
@@ -556,7 +553,6 @@ No guest appearances recorded.
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Alex Finch |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to ms. christensen | Jonathan Solari |
 | casting | Barry Moss |
 | company manager | Bruce Klinger |
@@ -581,7 +577,6 @@ No orchestra credits recorded.
 | Produced by Arrangement with | The York Theatre Company |
 | Subsequently Presented by | Berkshire Theatre Festival |
 | photographer | Carol Rosegg |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

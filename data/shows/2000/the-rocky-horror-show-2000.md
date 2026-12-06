@@ -644,9 +644,6 @@ people:
       name: "Christine Field"
       person_id: "17921"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Greg Raby"
       person_id: "41901"
@@ -660,9 +657,6 @@ people:
       name: "Greg Raby"
       person_id: "41901"
   crew:
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. woolard"
       name: "Andrea Varga"
       person_id: "4603"
@@ -1403,13 +1397,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1597,7 +1595,6 @@ No guest appearances recorded.
 | Producer | Jordan Roth |
 | assistant to the producer | Greg Raby |
 | producer | Jordan Roth |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1637,7 +1634,6 @@ No guest appearances recorded.
 | production stage manager | Brian Meister |
 | promotions | Leanne Schanzer Promotions |
 | stage manager | Brendan Smith |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 

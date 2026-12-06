@@ -580,9 +580,6 @@ people:
       name: "Steven Leber"
       person_id: "101674"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -833,6 +830,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -1014,7 +1017,6 @@ No guest appearances recorded.
 | Production Manager | Martin Herzer |
 | Stage Manager | Robert LoBianco |
 | Technical Supervisor | Theatrical Services, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Lani Sundsten |
 | casting | Marilyn Szatmary |
 | company manager | Bruce Birkenhead |

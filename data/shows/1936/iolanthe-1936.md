@@ -108,13 +108,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Private Willis"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -204,6 +197,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Iolanthe
@@ -239,7 +235,6 @@ No pre-Broadway engagement recorded.
 | Leila | George Dieter |
 | Lord Tolloler | Roy Cropper |
 | Phyllis | Vivian Hart |
-| Private Willis | Herbert Waterous |
 | Private Willis | Herbert Waterous |
 | Queen of the Fairies | Vera Ross |
 | Strephon | John Eaton |

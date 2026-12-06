@@ -209,9 +209,6 @@ people:
       name: "Peggy Morrison"
       person_id: "88638"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
@@ -276,6 +273,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
 ---
 
 # The Pirates of Penzance
@@ -372,7 +373,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | SM Chartock |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

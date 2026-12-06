@@ -38,13 +38,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Reporter"
-      performer: "Alan Gilbert"
-      person_id: "1823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Allen Waine"
       person_id: "3829"
@@ -857,6 +850,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Billion Dollar Baby
@@ -946,7 +945,6 @@ No pre-Broadway engagement recorded.
 | Pa Jones | William David |
 | Photographer | Anthony Reed |
 | Photographer; Singer | Anthony Reed |
-| Reporter | Alan Gilbert |
 | Reporter | Alan Gilbert |
 | Rocky (who dances) | James Mitchell |
 | Rocky Barton | William Tabbert |
@@ -1072,7 +1070,6 @@ No orchestra credits recorded.
 | Rehearsal Pianist | Trude Rittman |
 | orchestra contractor | Gerald Rudy |
 | rehearsal pianist | Trude Rittman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

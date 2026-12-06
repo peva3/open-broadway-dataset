@@ -184,10 +184,6 @@ people:
       name: "Walter Greenough"
       person_id: "109084"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "scenic designer"
       name: "Edgar Bohlman"
       person_id: "26880"
@@ -269,6 +265,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Venetian Glass Nephew
@@ -353,7 +355,6 @@ No guest appearances recorded.
 | Costume Designer | Brooks |
 | Scenic Design | Edgar Bohlman |
 | Scenic Designer | Edgar Bohlman |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Edgar Bohlman |
 
 ## Producing and Management

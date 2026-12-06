@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "A Mendez"
       person_id: "292"
       billing: null
@@ -368,9 +361,6 @@ people:
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Spanish Theatre Repertory Company"
       person_id: "pbp-spanishtheatrerepertorycompany"
@@ -440,6 +430,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Don Juan Tenorio
@@ -507,7 +503,6 @@ No pre-Broadway engagement recorded.
 | Performer | Manuel Sanchez |
 | Performer | Maria Rollan |
 | Performer | Miguel Garcia |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Pedro Calis |
 | Performer | Pedro Gil |
 | Performer | Pilar Olivar |
@@ -555,7 +550,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Spanish Theatre Repertory Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

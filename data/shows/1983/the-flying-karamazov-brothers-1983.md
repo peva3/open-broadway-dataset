@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Performing Cat"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ivan"
       performer: "Howard Jay Patterson"
       person_id: "47443"
@@ -161,9 +154,6 @@ people:
       name: "Robert Courson"
       person_id: "93919"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Amy Richards"
       person_id: "4423"
@@ -360,6 +350,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -401,7 +397,6 @@ No pre-Broadway engagement recorded.
 | Fyodor | Timothy Daniel Furst |
 | Fyodor | Timothy Furst |
 | Ivan | Howard Jay Patterson |
-| Performing Cat | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performing Cat | Flutter |
 | Performing Cat | Wow |
 | Smerdyakov | Sam Williams |
@@ -474,7 +469,6 @@ No direction and choreography credits recorded.
 | assistant to mr. fletcher | David Sackeroff |
 | assistant to mr. weiss | Susan A White |
 | company manager | Leonard Soloway |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Henry Luhrman Associates |
 | music contractor | John Monaco |
 | press representative | Keith Sherman |
@@ -496,7 +490,6 @@ No direction and choreography credits recorded.
 | Other Music | Douglas Wieselman |
 | Public Relations Consultant | Zarem Inc. |
 | public relations consultant | Inc. Zarem |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -370,6 +370,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -504,7 +511,6 @@ No orchestra credits recorded.
 | Fight Direction | Erik Frederickson |
 | Miss Worth's Costume | Pauline Trigère |
 | Photographer | Martha Swope |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

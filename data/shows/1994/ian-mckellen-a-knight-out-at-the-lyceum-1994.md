@@ -78,16 +78,10 @@ people:
       name: "Richard Winkler"
       person_id: "93268"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Cultural Festival of Gay Games IV"
       person_id: "ibdbp-theculturalfestivalofgaygamesiv"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "technical supervisor"
       name: "Christopher C Smith"
       person_id: "18031"
@@ -185,6 +179,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -259,7 +259,6 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Cultural Festival of Gay Games IV |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -271,7 +270,6 @@ No direction and choreography credits recorded.
 | General Press Representative | Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Patrick Horrigan |
 | Technical Supervisor | Christopher C Smith |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Richard Grayson |
 | general manager | Joann Swanson |
 | general press representative | Cromarty and Company |
@@ -288,7 +286,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Devised especially for The Cultural Festival of Gay Games IV | Ian McKellen |
 | Ian McKellen's Assistant | Mig Kimpton |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

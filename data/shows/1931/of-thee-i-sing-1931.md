@@ -576,13 +576,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "David Lawrence"
-      person_id: "21966"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "The Jack Linton Band"
       performer: "Frank B Miller"
       person_id: "35190"
@@ -802,6 +795,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill"
     fields:
       - "awards"
@@ -854,7 +850,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bruce Barclay |
 | Ensemble | Charles Conklin |
 | Ensemble | Charles McClelland |
-| Ensemble | David Lawrence |
 | Ensemble | David Lawrence |
 | Ensemble | Dorothy Donnelly |
 | Ensemble | "ii" Dorothy Donnelly |

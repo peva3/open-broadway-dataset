@@ -261,12 +261,6 @@ people:
       name: "Bernie Sofronski"
       person_id: "9797"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
@@ -388,6 +382,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -504,10 +504,8 @@ No music credits recorded.
 | General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Jay B Jacobson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Marsha Kleinman |
 | fight captain | Wendell Pierce |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | The Jacksina Company |
 | production photographer | Martha Swope |
 | production stage manager | Herb Vogler |
@@ -529,7 +527,6 @@ No orchestra credits recorded.
 | Special Effects | Carrie F Robbins |
 | associate to mr. bloch | Mary Fisher |
 | associate to the production | Deborah D Mathews |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

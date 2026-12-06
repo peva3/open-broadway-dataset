@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Arthur Erickson"
       person_id: "6982"
       billing: null
@@ -1010,6 +1003,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -1070,7 +1069,6 @@ No pre-Broadway engagement recorded.
 | Performer | John Kasper |
 | Performer | John Walsh |
 | Performer | Arthur Erickson |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Nola Fairbanks |
 | Performer | Paul Castle |
 | Performer | Trixie |

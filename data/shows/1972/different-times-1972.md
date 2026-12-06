@@ -427,9 +427,6 @@ people:
       name: "Bowman Productions"
       person_id: "12529"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the general manager"
       name: "Audrey Koran"
       person_id: "7626"
@@ -549,6 +546,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Different Times
@@ -700,7 +703,6 @@ No guest appearances recorded.
 | Press Representative | David Powers |
 | Production Stage Manager | Jack Timmers |
 | Stage Manager | Mary Porter Hall |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Terry Nicholson |
 | assistant to the general manager | Audrey Koran |
 | general manager | Virigina Snow |

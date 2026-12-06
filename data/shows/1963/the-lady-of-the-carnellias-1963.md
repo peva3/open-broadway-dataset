@@ -220,9 +220,6 @@ people:
       name: "Norman Twain"
       person_id: "85512"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Eugene Wolsk"
       person_id: "32479"
@@ -392,7 +389,6 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
 | company manager | Eugene Wolsk |
 | general manager | Irving Cooper |

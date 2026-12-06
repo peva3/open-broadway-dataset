@@ -177,9 +177,6 @@ people:
       name: "Mary Merrill"
       person_id: "76110"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Studio Theatre of the Federal Theatre Project"
       person_id: "pbp-studiotheatreofthefederaltheatreproject"
@@ -241,6 +238,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tobias and the Angel
@@ -326,7 +329,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Studio Theatre of the Federal Theatre Project |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

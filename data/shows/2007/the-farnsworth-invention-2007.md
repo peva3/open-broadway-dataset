@@ -916,12 +916,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Farnsworth Invention
@@ -1141,7 +1144,6 @@ No orchestra credits recorded.
 | Originally presented in the "Page to Stage" Program | LaJolla Playhouse |
 | Photographer | Joan Marcus |
 | movement and protocol | Lisa Shriver |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

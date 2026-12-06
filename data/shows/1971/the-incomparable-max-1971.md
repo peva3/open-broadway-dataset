@@ -344,9 +344,6 @@ people:
       name: "Donald Sheff"
       person_id: "24371"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general manager"
       name: "Al Goldin"
       person_id: "1585"
@@ -455,6 +452,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Incomparable Max
@@ -591,7 +594,6 @@ No music credits recorded.
 | Press Representative | David Powers |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Mary Porter Hall |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stephen Schnetzer |
 | assistant to mr. abbott | Evelyn Petrillo |
 | assistant to mr. freedman | Kelly English |

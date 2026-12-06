@@ -247,13 +247,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Henry Yearling"
-      performer: "Eric Roberts"
-      person_id: "31236"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -383,6 +376,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Love's Old Sweet Song
@@ -423,7 +422,6 @@ No pre-Broadway engagement recorded.
 | Elsa Wax | Beatrice Newport |
 | Georgie Americanos | Peter Fernandez |
 | Harry Yearling | Michael Artist |
-| Henry Yearling | Eric Roberts |
 | Henry Yearling | Eric Roberts |
 | Jesse Yearling | Jackie Ayers |
 | Lemmie Yearling | Bob White |

@@ -561,9 +561,6 @@ people:
       name: "Fred Walker"
       person_id: "36696"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to mr. kidd"
       name: "Bonnie Evans"
       person_id: "12411"
@@ -710,12 +707,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # The Music Man
@@ -893,7 +894,6 @@ No guest appearances recorded.
 | company manager | David Hedges |
 | dance captain | Dennis Batutis |
 | general manager | James Walsh |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production assistant | Jay Binder |
 | production stage manager | Conwell S. Worthington II |
 | stage manager | John M Galo |

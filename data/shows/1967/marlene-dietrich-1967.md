@@ -220,6 +220,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Marlene Dietrich
@@ -332,7 +335,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Conducted | Burt Bacharach |
 | Musical Contractor | Julius Held |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

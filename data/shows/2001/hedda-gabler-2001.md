@@ -325,12 +325,6 @@ people:
     - role: "general manager"
       name: "Ltd. 101 Productions"
       person_id: "79"
-    - role: "technical supervisor"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing and promotions"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
@@ -598,13 +592,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -750,12 +747,10 @@ No guest appearances recorded.
 | casting | Amy Christopher |
 | company manager | Elie Landau |
 | general manager | Ltd. 101 Productions |
-| marketing and promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Kelley Kirkpatrick |
 | stage manager | Alex Lyu Volckhausen |
-| technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
 
@@ -768,7 +763,6 @@ No orchestra credits recorded.
 | East Coast Premiere | Bay Street Theatre, Huntington Theatre Company, The Williamstown Theatre Festival |
 | Original Music | Peter Golub |
 | Translation | Anne Charlotte Hanes Harvey |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

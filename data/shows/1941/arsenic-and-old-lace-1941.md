@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Officer O'Hara"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "Blaine Cordner"
       person_id: "11686"
@@ -413,6 +406,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Arsenic and Old Lace
@@ -461,7 +461,6 @@ No pre-Broadway engagement recorded.
 | Mr. Witherspoon | William Parke |
 | Officer Brophy | John Quigg |
 | Officer Klein | Bruce Gordon |
-| Officer O'Hara | Anthony Ross |
 | Officer O'Hara | Anthony Ross |
 | Teddy Brewster | John Alexander |
 | The Rev. Dr. Harper | Wyrley Birch |

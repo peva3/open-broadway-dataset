@@ -277,6 +277,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Charley's Aunt
@@ -396,7 +402,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Orchestra Direction | Morris Stonzek |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

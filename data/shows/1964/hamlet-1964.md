@@ -226,13 +226,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Hamlet"
-      performer: "Richard Burton"
-      person_id: "92567"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Fortinbras; Francisco"
       performer: "Michael Ebert"
       person_id: "78624"
@@ -615,6 +608,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "synopsis"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -671,7 +667,6 @@ No pre-Broadway engagement recorded.
 | Ghost | John Gielgud |
 | Ghost [Recorded voice only] | John Gielgud |
 | Guildenstern | William Redfield |
-| Hamlet | Richard Burton |
 | Hamlet | Richard Burton |
 | Horatio | Robert Milli |
 | Laertes | John Cullum |
@@ -792,7 +787,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Fencing Master | Charles Bellin |
 | Produced in Association with | Frenman Productions, John Heyman |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

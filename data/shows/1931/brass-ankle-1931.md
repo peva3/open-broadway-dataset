@@ -121,13 +121,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ruth Leamer"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Garrett"
       performer: "Caroline Newcomb"
       person_id: "14939"
@@ -231,6 +224,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Brass Ankle
@@ -273,7 +269,6 @@ No pre-Broadway engagement recorded.
 | Pink Jones | Bert Swor |
 | Rev. Latterby | Joseph F Sweeney |
 | Rev. Latterby | Joseph Sweeney |
-| Ruth Leamer | Alice Brady |
 | Ruth Leamer | Alice Brady |
 
 Roles are alphabetical; the source does not preserve billing order.

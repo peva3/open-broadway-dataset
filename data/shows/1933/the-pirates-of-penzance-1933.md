@@ -332,13 +332,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Richard"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -375,10 +368,6 @@ people:
       role: "Director"
       name: "Milton Aborn"
       person_id: "80047"
-    - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - department: "design"
       role: "Costume Design"
       name: "Brooks Costume Company"
@@ -452,6 +441,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Pirates of Penzance
@@ -527,7 +523,6 @@ No pre-Broadway engagement recorded.
 | Major General Stanley | Frank Moulan |
 | Major-General Stanley | Frank Moulan |
 | Richard | Herbert Waterous |
-| Richard | Herbert Waterous |
 | Ruth | Vera Ross |
 | Samuel | Allen Waterous |
 
@@ -565,7 +560,6 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Brooks Costume Company |
 | Costume Designer | Brooks |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 

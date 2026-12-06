@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "Ethel Norris"
       person_id: "32147"
       billing: null
@@ -195,6 +188,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Billy Rose's Crazy Quilt
@@ -232,7 +231,6 @@ No pre-Broadway engagement recorded.
 | Performer | Lew Brice |
 | Performer | Marian Bonnell |
 | Performer | Marion Bonnell |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Phil Baker |
 | Performer | Gomez &amp; Winona |
 | Performer | Tamara |

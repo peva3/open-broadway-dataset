@@ -324,13 +324,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Pylades"
-      performer: "Edmond O'Brien"
-      person_id: "89518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Orestes, as a child"
       performer: "Howard Sherman"
       person_id: "pbp-howardsherman"
@@ -465,6 +458,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Daughters of Atreus
@@ -534,7 +533,6 @@ No pre-Broadway engagement recorded.
 | Orestes, as a child | Howard Sherman |
 | Phaon | Cornel Wilde |
 | Polymnia | Maria Ouspenskaya |
-| Pylades | Edmond O'Brien |
 | Pylades | Edmond O'Brien |
 | Sharadha | Clara Mahr |
 | Thetis | Barbara Adams |

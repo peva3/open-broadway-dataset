@@ -163,13 +163,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Colonel Douglas"
-      performer: "Philip Bourneuf"
-      person_id: "90534"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies:
     - character: "Colonel Douglas"
       performer: "Alexander Clark Jr."
@@ -416,6 +409,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -458,7 +457,6 @@ No pre-Broadway engagement recorded.
 | Claire Marshall | Camila Ashland |
 | Cleary's Assistant | Tom Hammond |
 | Colonel Douglas | Alexander Clark Jr. |
-| Colonel Douglas | Philip Bourneuf |
 | Colonel Douglas | Philip Bourneuf |
 | Court Clerk | Douglas McLean |
 | Court Stenographer | William Hindman |

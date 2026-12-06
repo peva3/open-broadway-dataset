@@ -393,6 +393,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -525,7 +531,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Men's costumes | Brooks Costume Company |
 | Miss Fontanne's Dresses | Mainbocher |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

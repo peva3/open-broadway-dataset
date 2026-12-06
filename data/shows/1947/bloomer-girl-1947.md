@@ -219,13 +219,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Governor Newton"
-      performer: "Sidney Bassler"
-      person_id: "100062"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Herman Brasher (A Son-in-Law)"
       performer: "Victor Bender"
       person_id: "107132"
@@ -482,6 +475,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Bloomer Girl
@@ -527,7 +526,6 @@ No pre-Broadway engagement recorded.
 | Ebenezer Mimms | Lester Towne |
 | Evalina | Nanette Fabray |
 | Evelina | Nanette Fabray |
-| Governor Newton | Sidney Bassler |
 | Governor Newton | Sidney Bassler |
 | Governor Newton | Capt. Sidney Bassler |
 | Gus | John Call |

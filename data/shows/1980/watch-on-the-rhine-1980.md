@@ -176,9 +176,6 @@ people:
       name: "Paul Huntley"
       person_id: "87708"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Lester Osterman"
       person_id: "66856"
@@ -315,6 +312,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -412,7 +415,6 @@ No music credits recorded.
 | Producer | Lester Osterman, Lester Osterman Jr., Marc Howard, The John F. Kennedy Center for the Performing Arts |
 | producer | Lester Osterman |
 | producer (in association with) | Spencer H Berlin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -441,7 +443,6 @@ No orchestra credits recorded.
 | Dialect Consultant | Elizabeth Smith |
 | Produced in association with | Spencer H Berlin |
 | dialect consultant | Elizabeth Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

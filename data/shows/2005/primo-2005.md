@@ -146,9 +146,6 @@ people:
       name: "Bill Lewis"
       person_id: "11190"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Bill Kenwright"
       person_id: "11177"
@@ -412,12 +409,15 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Primo
@@ -513,7 +513,6 @@ No guest appearances recorded.
 | Original Producer | National Theatre |
 | Producer | Bill Kenwright, Thelma Holt |
 | producer | Bill Kenwright |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original) | Britain |
 
 ## Stage Crew

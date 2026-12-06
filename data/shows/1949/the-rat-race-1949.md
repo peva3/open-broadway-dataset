@@ -170,13 +170,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Gus Hammer"
-      performer: "Barry Nelson"
-      person_id: "90489"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mac"
       performer: "Joseph F Sweeney"
       person_id: "59585"
@@ -421,6 +414,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -464,7 +460,6 @@ No pre-Broadway engagement recorded.
 | Carl's Girl | Toni Tucci |
 | Edie Kerry | Dennie Moore |
 | Frankie Jay | Joe Bushkin |
-| Gus Hammer | Barry Nelson |
 | Gus Hammer | Barry Nelson |
 | Helen Brown | Betty Field |
 | Mac | Joseph F Sweeney |

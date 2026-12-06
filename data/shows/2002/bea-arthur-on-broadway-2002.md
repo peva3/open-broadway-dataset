@@ -265,6 +265,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -383,7 +390,6 @@ No direction and choreography credits recorded.
 | pianist | Billy Goldenberg |
 | production consultant | Mark Waldrop |
 | scenic consultant | Ray Klausen |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

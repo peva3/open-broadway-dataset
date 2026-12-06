@@ -95,9 +95,6 @@ people:
       name: "Jyll Rosenfeld"
       person_id: "61634"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Don Myers"
       person_id: "24053"
@@ -469,6 +466,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
@@ -556,7 +559,6 @@ No direction and choreography credits recorded.
 | General Press Representative | Patt Dale Associates, Zarem Inc. |
 | Production Stage Manager | Don Myers |
 | Technical Supervisor | Jeremiah Harris Associates, Jeremiah J. Harris Associates, Inc. |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Thomas P Santopietro |
 | general manager | Joseph Harris |
 | general press representative | Inc. Zarem |
@@ -573,7 +575,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Artwork | Al Hirschfeld |
 | Conception | Jackie Mason |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -191,13 +191,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Long"
-      performer: "Kevin Mccarthy"
-      person_id: "99437"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,9 +248,6 @@ people:
       name: "Lee Simonson"
       person_id: "65733"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Playwrights' Company"
       person_id: "103876"
@@ -379,6 +369,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -426,7 +419,6 @@ No pre-Broadway engagement recorded.
 | Kipner | Harry Irvine |
 | Les Ward | Romney Brent |
 | Long | Kevin McCarthy |
-| Long | Kevin Mccarthy |
 | Marie | Lotte Stavisky |
 | Mary Grey | Ingrid Bergman |
 | Miss Reeves | Ann Coray |
@@ -484,7 +476,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Playwrights' Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

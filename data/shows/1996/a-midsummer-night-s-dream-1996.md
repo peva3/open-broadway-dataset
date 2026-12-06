@@ -378,9 +378,6 @@ people:
       name: "Paul Slocombe"
       person_id: "87994"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "James L Nederlander"
       person_id: "51770"
@@ -403,9 +400,6 @@ people:
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production supervisor"
       name: "Alan Hall"
       person_id: "1834"
@@ -686,13 +680,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -822,7 +820,6 @@ No guest appearances recorded.
 | Original Producer | The Royal Shakespeare Company |
 | Producer | Carole Shorenstein Hays, Elizabeth I McCann, James L Nederlander, Terry Allen Kramer, The John F. Kennedy Center for the Performing Arts |
 | producer | James L Nederlander |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -843,7 +840,6 @@ No guest appearances recorded.
 | Stage Manager | Kate Vinnicombe |
 | U.S. Tour General Press Representative | Aperture Public Relations |
 | U.S. Tour Press Representative | Adrian Bryan Brown, Bob Fennell, Boneau  Bryan Brown, Cindy Valk |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Diana L Fairbanks |
 | general manager | Roy Gabay |
 | production manager | Geoff Locker |
@@ -865,7 +861,6 @@ No orchestra credits recorded.
 | Principal Sponsor of the RSC | Allied Domecq |
 | RSC Tour Manager | Charles Evans |
 | music | Michael Philip Ward |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

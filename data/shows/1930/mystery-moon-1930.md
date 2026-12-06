@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "James Boyd"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Don Bradley"
       performer: "Arthur Campbell"
       person_id: "6900"
@@ -514,6 +507,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Mystery Moon
@@ -568,7 +567,6 @@ No pre-Broadway engagement recorded.
 | Flash Darrell | Arthur Uttry |
 | Gladys St. James | Virginia Watts |
 | Goldie Del Monte | Pauline Dee |
-| James Boyd | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | James Boyd | Frank J. Marshall, Jr. |
 | Joe Hendricks | Frank Shannon |
 | Lee Foo | Curtis Karpe |

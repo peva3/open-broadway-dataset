@@ -416,13 +416,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sergeant Meryll"
-      performer: "Herbert Waterous"
-      person_id: "82734"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Second Yeoman; Ensemble"
       performer: "Solon West"
       person_id: "100503"
@@ -530,6 +523,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Yeomen of the Guard
@@ -610,7 +609,6 @@ No pre-Broadway engagement recorded.
 | Second Yeoman | William Venturo |
 | Second Yeoman; Ensemble | Solon West |
 | Second Yeoman; Ensemble | William Venturo |
-| Sergeant Meryll | Herbert Waterous |
 | Sergeant Meryll | Herbert Waterous |
 | Sir Richard Cholmondeley | Bertram Peacock |
 | The Headsman; Ensemble | John Cosby |

@@ -3461,9 +3461,6 @@ people:
       name: "Pam Young"
       person_id: "86605"
   crew:
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press associate"
       name: "Aaron Meier"
       person_id: "491"
@@ -13005,13 +13002,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -13915,7 +13916,6 @@ No guest appearances recorded.
 | dance captain | Kellen Stancil |
 | fight captain | Steven Evan Washington |
 | general manager | Alan Levey |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | Michael Keller |
 | press associate | Aaron Meier |
 | press representative | Boneau  Bryan Brown |

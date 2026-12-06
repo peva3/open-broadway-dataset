@@ -249,9 +249,6 @@ people:
       name: "Hassard Short"
       person_id: "44615"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Refugee Artists Group"
       person_id: "pbp-therefugeeartistsgroup"
@@ -318,6 +315,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # From Vienna
@@ -410,7 +413,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Refugee Artists Group |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

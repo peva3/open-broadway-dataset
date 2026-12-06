@@ -303,13 +303,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Nibs"
-      performer: "Lester Salkow"
-      person_id: "76472"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Jukes; Redskin"
       performer: "Herbert Shapiro"
       person_id: "46719"
@@ -388,9 +381,6 @@ people:
       name: "Aline Bernstein"
       person_id: "3554"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Civic Repertory Theatre, Inc."
       person_id: "pbp-civicrepertorytheatreinc"
@@ -481,6 +471,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Peter Pan
@@ -537,7 +533,6 @@ No pre-Broadway engagement recorded.
 | Mr. Darling | Donald Cameron |
 | Mrs. Darling | Mary Ward |
 | Nana | J Edward Bromberg |
-| Nibs | Lester Salkow |
 | Nibs | Lester Salkow |
 | Noodles | Walter Beck |
 | Peter Pan | Eva Le Gallienne |
@@ -603,7 +598,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Civic Repertory Theatre, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

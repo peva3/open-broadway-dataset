@@ -113,9 +113,6 @@ people:
       name: "Luther Yantis"
       person_id: "70262"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "F. A. D. Productions, Inc."
       person_id: "pbp-fadproductionsinc"
@@ -177,6 +174,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Chippies
@@ -247,7 +247,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | F. A. D. Productions, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

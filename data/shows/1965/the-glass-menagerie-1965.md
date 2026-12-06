@@ -223,9 +223,6 @@ people:
       name: "Angelo Del Rossi"
       person_id: "5021"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "business manager"
       name: "Alexander Holt"
       person_id: "2640"
@@ -340,6 +337,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Glass Menagerie
@@ -456,7 +460,6 @@ No guest appearances recorded.
 | Press Representative | Walter Alford |
 | Production Stage Manager | Wade Miller |
 | Stage Manager | Donald Bumgardner |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Alexander Holt |
 | company manager | Richard Grayson |
 | general manager | George Banyai |

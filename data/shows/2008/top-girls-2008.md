@@ -330,12 +330,6 @@ people:
       name: "Bray Poor"
       person_id: "12692"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
@@ -566,13 +560,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -705,8 +702,6 @@ No guest appearances recorded.
 | --- | --- |
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -751,7 +746,6 @@ No orchestra credits recorded.
 | Photographer | Joan Marcus |
 | Transferred to the Joseph Papp Public Theatre, New York on December 29, 1982 | New York Shakespeare Festival |
 | dialect consultant | Elizabeth Smith |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -827,14 +827,6 @@ people:
       name: "Ilse Challis"
       person_id: "48160"
     - department: "design"
-      role: "wig designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
-      role: "poster designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "David Hersey"
       person_id: "21841"
@@ -920,12 +912,6 @@ people:
       person_id: "89182"
   producers:
     - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "executive producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "producer (in association with)"
       name: "Inc. Mca"
       person_id: "70889"
     - role: "producer"
@@ -944,12 +930,6 @@ people:
       name: "Lord Lew Grade"
       person_id: "ibdbp-lordlewgrade"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Bill Evans +Associates"
       person_id: "11121"
@@ -1796,13 +1776,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2023,10 +2007,8 @@ No guest appearances recorded.
 | Wig Design | Paul Huntley |
 | Wig Designer | Paul Huntley Productions, Inc. |
 | lighting designer | David Hersey |
-| poster designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Napier |
 | sound designer | Martin Levan |
-| wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
@@ -2034,9 +2016,8 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Gatchell &amp; Neufeld, Ltd. |
 | Producer | Lew Grade, Lord Lew Grade, Martin Starger |
-| executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Martin Starger |
-| producer (in association with) | Inc. Mca, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| producer (in association with) | Inc. Mca |
 
 ## Stage Crew
 
@@ -2055,12 +2036,10 @@ No guest appearances recorded.
 | Skating Coach | Michal Fraley |
 | Stage Manager | Perry Cline |
 | Technical Supervisor | Peter Fulbright |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Randall Whitescarver |
 | casting | Johnson Liff Associates |
 | company manager | Roger Gindi |
 | dance captain | James Walski |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Bill Evans +Associates |
 | production stage manager | Frank Hartenstein |
 | stage manager | Perry Cline |

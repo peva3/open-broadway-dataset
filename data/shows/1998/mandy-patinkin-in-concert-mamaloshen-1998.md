@@ -74,9 +74,6 @@ people:
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Endemol Theatre Productions"
       person_id: "pbp-endemoltheatreproductions"
@@ -84,9 +81,6 @@ people:
       name: "Dodger Endemol Theatricals"
       person_id: "23690"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -222,6 +216,13 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -297,7 +298,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Dodger Endemol Theatricals, Endemol Theatre Productions |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -311,7 +311,6 @@ No guest appearances recorded.
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
 | advertising | Inc. Serino Coyne |
 | company manager | Staci Levine |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
@@ -330,7 +329,6 @@ No guest appearances recorded.
 | Management | Dodger Management Group |
 | Musical Arrangements | Eric Stern, Paul Ford |
 | scenic consultant | Eric Renschler |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

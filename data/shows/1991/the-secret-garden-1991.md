@@ -716,9 +716,6 @@ people:
       name: "Robert DiNiro"
       person_id: "93984"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "associate producer"
       name: "Rhoda Mayerson"
       person_id: "92386"
@@ -774,9 +771,6 @@ people:
       name: "Dodger Productions"
       person_id: "ibdbp-dodgerproductions"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "press representative"
       name: "Adrian Bryan Brown"
       person_id: "1156"
@@ -1983,13 +1977,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2190,7 +2188,6 @@ No guest appearances recorded.
 | Producer | Dodger Productions, Elizabeth Williams, Frederic H Mayerson, Heidi Ettinger, Heidi Landesman, Jujamcyn Theaters, Rick Steiner, TV Asahi, The+Dodgers |
 | Senior Associate Producer | Greg C. Mosher |
 | associate producer | Rhoda Mayerson |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -2212,7 +2209,6 @@ No guest appearances recorded.
 | advertising | Grey Entertainment & Media |
 | casting | Wendy Ettinger |
 | company manager | Sandy Carlson |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing consultant | Margery Singer |
 | musical coordinator | John Miller |
 | press representative | Adrian Bryan Brown |
@@ -2262,7 +2258,6 @@ No guest appearances recorded.
 | Music | Lucy Simon |
 | Rehearsal Pianist | John Boswell, Paul Ford |
 | rehearsal pianist | Paul Ford |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

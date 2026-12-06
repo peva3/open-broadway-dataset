@@ -123,9 +123,6 @@ people:
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Helen Nickerson"
       person_id: "45489"
@@ -253,6 +250,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Out Cry
@@ -338,7 +341,6 @@ No music credits recorded.
 | Assistant to the Producer | Helen Nickerson |
 | Producer | David Merrick Arts Foundation, The John F. Kennedy Center for the Performing Arts |
 | assistant to the producer | Helen Nickerson |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

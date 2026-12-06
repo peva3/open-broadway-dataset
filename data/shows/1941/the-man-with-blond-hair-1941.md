@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "John"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -221,6 +214,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Man With Blond Hair
@@ -257,7 +253,6 @@ No pre-Broadway engagement recorded.
 | Frank Connors | James Gregory |
 | Harry | Coby Ruskin |
 | Harvey | Owen Martin |
-| John | Alfred Ryder |
 | John | Alfred Ryder |
 | Matt | Robert Williams |
 | McCarthy | Francis De Sales |

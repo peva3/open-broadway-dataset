@@ -142,13 +142,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Brown"
-      performer: "Anthony Ross"
-      person_id: "89513"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,6 +242,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Riddle Me This
@@ -278,7 +274,6 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alcock | Edwin Redding |
-| Brown | Anthony Ross |
 | Brown | Anthony Ross |
 | Dr. Ernest Tindal | Franklyn Fox |
 | Dr. Scully | Earl Redding |

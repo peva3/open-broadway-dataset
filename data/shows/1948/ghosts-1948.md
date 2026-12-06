@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Oswald Alving"
-      performer: "Alfred Ryder"
-      person_id: "90486"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,6 +179,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Ghosts
@@ -225,7 +224,6 @@ No pre-Broadway engagement recorded.
 | Jacob Engstrand | Robert Emhardt |
 | Mrs. Helen Alving | Eva Le Gallienne |
 | Mrs. Helen Alving | Eva LeGallienne |
-| Oswald Alving | Alfred Ryder |
 | Oswald Alving | Alfred Ryder |
 | Pastor Manders | Herbert Berghof |
 | Regina Engstrand | Jean Hagen |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Dog in \"My Little Dog Has Ego\""
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "\"Finale\" Performer"
       performer: "Alan Ross"
       person_id: "1919"
@@ -769,6 +762,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "variety-weekly"
     fields:
       - "box_office"
@@ -850,7 +849,6 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Francine Bond |
 | Dancing Ensemble; Servant | Don Little |
 | Dog in "Average Family"; Dog in "My Little Dog Has Ego" | Silver |
-| Dog in "My Little Dog Has Ego" | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Drunkard | Donald Saddler |
 | Girl in "One Is A Lonely Number" | Heidi Krall |
 | Girl in "Paper!" | Joan McCracken |

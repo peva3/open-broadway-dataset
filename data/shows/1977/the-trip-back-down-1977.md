@@ -454,7 +454,10 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Trip Back Down
@@ -597,7 +600,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Technical Advisor | Mitch Miller |
 | technical advisor | Mitch Miller |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Marie-Louise Voysin"
-      performer: "Alice Brady"
-      person_id: "3166"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -181,6 +174,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Thief
@@ -213,7 +209,6 @@ No pre-Broadway engagement recorded.
 | Fernand Lagardes | Anthony Kemble Cooper |
 | Isabelle Lagardes | Mona Kingsley |
 | M. Zambault | Orlando Daly |
-| Marie-Louise Voysin | Alice Brady |
 | Marie-Louise Voysin | Alice Brady |
 | Raymond Lagardes | Gilbert Emery |
 | Richard Voysin | Lionel Atwill |

@@ -776,6 +776,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # I Married an Angel
@@ -974,7 +980,6 @@ No guest appearances recorded.
 | Book | Lorenz Hart, Richard Rodgers |
 | Lyrics | Lorenz Hart |
 | Music | Richard Rodgers |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

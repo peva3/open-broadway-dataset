@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Monsieur Cochon"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Kapitan Kost"
       performer: "Alexander Orfaly"
       person_id: "2683"
@@ -543,12 +536,6 @@ people:
       name: "Charlotte Dicker"
       person_id: "17296"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Bob Skerry"
       person_id: "12152"
@@ -739,10 +726,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -799,7 +790,6 @@ No pre-Broadway engagement recorded.
 | M. Clichy | David Thomas |
 | Madeleine | Millicent Martin |
 | Marie-Claire | Julia Shelley |
-| Monsieur Cochon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Monsieur Cochon | Wilbur |
 | Philippe | Bryan Nicholas |
 | Philippe | Navarre Matlovsky |
@@ -918,14 +908,12 @@ No guest appearances recorded.
 | Production Associate | Nan Pearlman |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Clint Jakeman, Robert Schear |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to wilbur | Howard Mammano |
 | associate general manager | Gary Gunas |
 | casting | Peter Cereghetti |
 | company manager | Bob Skerry |
 | dance captain | Spence Ford |
 | general manager | Marvin A Krauss |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Patt Dale |
 | production associate | Nan Pearlman |
 | production stage manager | Janet Beroza |

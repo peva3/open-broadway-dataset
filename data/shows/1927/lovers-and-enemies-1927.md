@@ -126,10 +126,6 @@ people:
   standbys: []
   creative:
     - department: "writing"
-      role: "playwright"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "writing"
       role: "Writer"
       name: "Artzybashell"
       person_id: "pbp-artzybashell"
@@ -146,9 +142,6 @@ people:
       name: "Agnes Morgan"
       person_id: "1355"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Grand Street Follies Company"
       person_id: "pbp-grandstreetfolliescompany"
@@ -211,6 +204,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Lovers and Enemies
@@ -288,7 +287,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Grand Street Follies Company |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

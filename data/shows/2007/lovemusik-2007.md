@@ -497,9 +497,6 @@ people:
       name: "Nathaniel Hare"
       person_id: "83967"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (by arrangement with)"
       name: "Ted Snowdon"
       person_id: "103282"
@@ -1161,13 +1158,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1331,7 +1331,6 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Barry Grove |
 | Producer | Aldo Scrofani, Bob Boyett, Chase Mishkin, Debra Black, Manhattan+Theatre+Club, Marty Bell, Ostar Productions, Roger Berlind, Ted Snowdon, Tracy Aron |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ted Snowdon |
 
 ## Stage Crew

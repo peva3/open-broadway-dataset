@@ -282,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Singer"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Porter; Professor Dubois; Singer"
       performer: "Henry Hamilton"
       person_id: "46168"
@@ -554,6 +547,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Maggie
@@ -622,7 +621,6 @@ No pre-Broadway engagement recorded.
 | Singer | John Ford |
 | Singer | Marion Lauer |
 | Singer | Oran Osburn |
-| Singer | John Ford |
 | Singer | Robert Busch |
 | Sybil Tenterdon | Celia Lipton |
 | Sybil Tenterdon in ballet | Kathryn Lee |

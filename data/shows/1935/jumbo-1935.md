@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Circus Specialty"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Performer"
       performer: "A P Kaye"
       person_id: "302"
@@ -1276,6 +1269,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Jumbo
@@ -1359,7 +1358,6 @@ No pre-Broadway engagement recorded.
 | Circus Specialty | Arthur La Fleur |
 | Circus Specialty | Arthur Sherwood |
 | Circus Specialty | Mary Jackson |
-| Circus Specialty | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Circus Specialty | Minnie LaPell |
 | Circus Specialty | Olivette Tyana |
 | Circus Specialty | Albert Dewbeery |

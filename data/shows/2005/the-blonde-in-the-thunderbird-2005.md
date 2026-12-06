@@ -94,10 +94,6 @@ people:
       name: "Ken Welch"
       person_id: "63247"
     - department: "design"
-      role: "hair designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "sound designer"
       name: "Robert Ludwig"
       person_id: "94459"
@@ -291,6 +287,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -370,7 +372,6 @@ No guest appearances recorded.
 | Scenic Designer | Roger Ball |
 | Sound Design | Robert Ludwig |
 | Sound Designer | Robert Ludwig |
-| hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound designer | Robert Ludwig |
 
 ## Producing and Management
@@ -420,7 +421,6 @@ No orchestra credits recorded.
 | Original Music and Lyrics | Ken Welch, Mitzie Welch |
 | Production Photography | Joan Marcus |
 | Technical Supervision | Overlap Productions, Tony Hauser |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

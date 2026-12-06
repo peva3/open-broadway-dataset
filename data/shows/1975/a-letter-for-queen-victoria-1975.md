@@ -114,13 +114,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Performer"
-      performer: "Robert Wilson"
-      person_id: "95006"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -214,9 +207,6 @@ people:
       name: "Carol Mullins"
       person_id: "14786"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Byrd Hoffman Foundation, Inc."
       person_id: "ibdbp-byrdhoffmanfoundationinc"
@@ -356,7 +346,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # A Letter for Queen Victoria
@@ -398,7 +391,6 @@ No pre-Broadway engagement recorded.
 | Performer | James Neu |
 | Performer | Julia Busto |
 | Performer | Kathryn Cation |
-| Performer | Robert Wilson |
 | Performer | Robert Wilson |
 | Performer | Scotty Snyder |
 | Performer | Sheryl Sutton |
@@ -457,7 +449,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Byrd Hoffman Foundation, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

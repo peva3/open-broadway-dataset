@@ -254,9 +254,6 @@ people:
       name: "Perry Watkins"
       person_id: "88952"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "The Negro Playwrights Company, Inc."
       person_id: "ibdbp-thenegroplaywrightscompanyinc"
@@ -321,6 +318,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Big White Fog
@@ -421,7 +421,6 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | The Negro Playwrights Company, Inc. |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -111,9 +111,6 @@ people:
       name: "John Bury"
       person_id: "57003"
   producers:
-    - role: "producer (in association with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer (co-producer)"
       name: "Robert Whitehead"
       person_id: "94992"
@@ -361,10 +358,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -451,7 +452,6 @@ No music credits recorded.
 | Producer | Roger L Stevens |
 | producer | Roger L Stevens |
 | producer (co-producer) | Robert Whitehead |
-| producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Malcom F.R. White, M.A."
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Mrs. Milligan"
       performer: "Annie Sutherland"
       person_id: "6090"
@@ -325,6 +318,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Houseparty
@@ -373,7 +372,6 @@ No pre-Broadway engagement recorded.
 | House Party Guest | Helen Oursler |
 | House Party Guest | Beatrice Holtby |
 | James | Lawrence Bolton |
-| Malcom F.R. White, M.A. | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Malcom F.R. White, M.A. | Edward J. Le Saint |
 | Marianne Guion | Edith Hargrave |
 | Mrs. Milligan | Annie Sutherland |

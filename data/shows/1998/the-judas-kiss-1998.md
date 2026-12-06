@@ -203,9 +203,6 @@ people:
       name: "Mike Baldassari"
       person_id: "79566"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
@@ -441,6 +438,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -544,7 +547,6 @@ No guest appearances recorded.
 | Original Producer | The Almeida Theatre |
 | Producer | Joan Cullman, Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
 | producer | Scott Rudin |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -581,7 +583,6 @@ No orchestra credits recorded.
 | General Management Associate | Lisa Patterson |
 | Music | George Fenton |
 | Photographer | Ivan Kyncl |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

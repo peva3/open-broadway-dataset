@@ -73,7 +73,7 @@ def render_show(
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
     broadway, pre_broadway = _venues(show, theatre)
-    cast, understudies, replacements, other = _split_credits(show)
+    cast, understudies, replacements, other = _split_credits(show, people)
     flags = _flags(show, theatre, broadway, cast, understudies, other, box_office, wiki)
     gaps = _gaps(
         show, theatre, broadway, cast, understudies, other, box_office, wiki, awards, synopsis
@@ -97,6 +97,11 @@ def render_show(
             people,
             awards,
             synopsis,
+            variety,
+            bestplays,
+            vault,
+            scan,
+            ibdb,
         )
     )
     lines.append(f"# {show.title}")
@@ -161,6 +166,7 @@ def _venues(
 
 def _split_credits(
     show: Show,
+    people: dict[str, Person],
 ) -> tuple[
         list[tuple[str, str, str]],
         list[tuple[str, str, str]],
@@ -171,9 +177,26 @@ def _split_credits(
     understudies: list[tuple[str, str, str]] = []
     replacements: list[tuple[str, str, str]] = []
     other: dict[str, list[tuple[str, str]]] = {}
+    seen: set[tuple[str, str, str, str]] = set()
     for credit in show.credits:
         bucket = department(credit.role)
-        if credit.role.lower().startswith("replacement"):
+        name = people.get(credit.person_id).name if credit.person_id in people else credit.person_id
+        replacement = credit.role.lower().startswith("replacement")
+        # Duplicate identities can carry separate ids for the same person. A
+        # repeated name in the same show and character is the same cast credit;
+        # cast rows do not render the seed role label, so two labels for one
+        # character would otherwise become identical rows. Replacement rows keep
+        # their role because they render it.
+        key = (
+            bucket,
+            name.casefold(),
+            credit.role if replacement or bucket != "cast" else "",
+            credit.character or "",
+        )
+        if key in seen:
+            continue
+        seen.add(key)
+        if replacement:
             replacements.append((credit.character or "Unnamed role", credit.person_id, credit.role))
         elif bucket == "cast":
             cast.append((credit.character or "Unnamed role", credit.person_id, credit.role))
@@ -205,6 +228,11 @@ def _front_matter(
     people: dict[str, Person],
     awards: list[Award],
     synopsis: Synopsis | None = None,
+    variety: tuple[str, str] | None = None,
+    bestplays: str | None = None,
+    vault: str | None = None,
+    scan: str | None = None,
+    ibdb: str | None = None,
 ) -> list[str]:
     data = {
         "schema_version": 4,
@@ -313,7 +341,14 @@ def _front_matter(
         },
         "awards": [
             {
-                "id": award.id,
+                # A shared ceremony record (for example a designer win credited
+                # to several productions) needs a per-production identity so
+                # award ids stay unique across the corpus.
+                "id": (
+                    award.id
+                    if len(award.production_ids) <= 1
+                    else f"{award.id}-{_public_id(show.id)}"
+                ),
                 "award": award.award,
                 "year": award.year,
                 "category": award.category,
@@ -334,7 +369,9 @@ def _front_matter(
         "recordings": [],
         "flags": flags,
         "gaps": gaps,
-        "sources": _sources(show, wiki, box_office, awards),
+        "sources": _sources(
+            show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan, ibdb
+        ),
     }
     lines = ["---"]
     lines.extend(_yaml(data))
@@ -439,6 +476,12 @@ def _sources(
     wiki: WikiMatch | None,
     box_office: BoxOffice | None,
     awards: list[Award],
+    synopsis: Synopsis | None = None,
+    variety: tuple[str, str] | None = None,
+    bestplays: str | None = None,
+    vault: str | None = None,
+    scan: str | None = None,
+    ibdb: str | None = None,
 ) -> list[dict]:
     sources: dict[str, list[str]] = {}
     if show.discovered:
@@ -449,6 +492,22 @@ def _sources(
         ]
     if wiki:
         sources["wikipedia"] = ["summary", "plot", "awards_text"]
+    if any(credit.person_id.startswith("pbp-") for credit in show.credits):
+        sources["playbill"] = ["credits"]
+    if synopsis and synopsis.text:
+        fields = sources.setdefault("playbill", [])
+        if "synopsis" not in fields:
+            fields.append("synopsis")
+    if variety:
+        sources["variety"] = ["cast"]
+    if bestplays:
+        sources["bestplays"] = ["credits"]
+    if vault:
+        sources["playbill-vault"] = ["credits"]
+    if scan:
+        sources["playbill-scan"] = ["crew"]
+    if ibdb:
+        sources["ibdb-wayback"] = ["credits"]
     if box_office:
         fields = sources.setdefault(box_office.source, [])
         if "box_office" not in fields:

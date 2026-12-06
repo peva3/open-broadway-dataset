@@ -468,12 +468,6 @@ people:
       name: "TCG Entertainment"
       person_id: "ibdbp-tcgentertainment"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "moving light programmer"
       name: "Alex Fogel"
       person_id: "2486"
@@ -844,13 +838,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1029,13 +1027,11 @@ No guest appearances recorded.
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Amber White, Jamie Greathouse |
 | Vocal Coach | Deborah Hecht |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Laura Stanczyk C.S.A. |
 | company manager | Roseanna M Sharrow |
 | creative consultant | Jack Viertel |
 | dance captain | Taprena Michelle Augustine |
 | general manager | Bespoke Theatricals |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | moving light programmer | Alex Fogel |
 | music contractor | Howard Joines |
 | press representative | Boneau  Bryan Brown |
@@ -1073,8 +1069,6 @@ No guest appearances recorded.
 | Originating Theatre | Arena Stage, Cleveland Play House |
 | Presented in Association with | Jeffrey Jampol, The Estate of Janis Joplin |
 | Production Management | Hudson Theatrical Associates |
-| digital outreach/website/video | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -395,13 +395,6 @@ people:
       end: null
       note: null
     - character: "Singer"
-      performer: "John Ford"
-      person_id: "90518"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Singer"
       performer: "Nancy Foster"
       person_id: "83482"
       billing: null
@@ -692,6 +685,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Donnybrook!
@@ -775,7 +774,6 @@ No pre-Broadway engagement recorded.
 | Singer | John Ford |
 | Singer | Maudeen Sullivan |
 | Singer | Nancy Foster |
-| Singer | John Ford |
 | Singer; Tim O'Connell | Darrell J Askey |
 | Singing Ensemble | Bob Murdock |
 | Singing Ensemble | Charles Rule |

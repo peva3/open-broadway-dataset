@@ -582,9 +582,6 @@ people:
       name: "Ben Hagen"
       person_id: "9199"
   producers:
-    - role: "producer (original)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "executive producer"
       name: "Alecia Parker"
       person_id: "2406"
@@ -1578,13 +1575,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly+ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1772,7 +1773,6 @@ No guest appearances recorded.
 | associate producer | Robert Driemeyer |
 | executive producer | Alecia Parker |
 | producer | INCHarvey Weinstein |
-| producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -1843,7 +1843,6 @@ No guest appearances recorded.
 | Original Theatre | The Menier Chocolate Factory |
 | Photographer | Joan Marcus |
 | UK General Management | Diane Benjamin, Pam Skinner, Tom Siracusa |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

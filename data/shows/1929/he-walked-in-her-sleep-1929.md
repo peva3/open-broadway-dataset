@@ -154,6 +154,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "bestplays"
+    fields:
+      - "credits"
 ---
 
 # He Walked in Her Sleep

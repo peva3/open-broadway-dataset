@@ -43,9 +43,6 @@ people:
       name: "Edward Hutchinson"
       person_id: "27989"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David H McIlwraith"
       person_id: "21811"
@@ -138,6 +135,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
 ---
 
 # Les Ballets Africains
@@ -202,7 +202,6 @@ No design credits recorded.
 | Producer | David H McIlwraith |
 | producer | David H McIlwraith |
 | producer (by arrangement with) | Stephen W Sharmat |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -632,10 +632,6 @@ people:
       name: "Johnny Anzalone"
       person_id: "58903"
     - department: "design"
-      role: "assistant to the lighting designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "assistant sound designer"
       name: "Allen Rowand"
       person_id: "3810"
@@ -780,12 +776,6 @@ people:
       name: "Gary Gunas"
       person_id: "37708"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Bruce Klinger"
       person_id: "13200"
@@ -2298,12 +2288,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "playbill"
-    fields:
-      - "awards"
 ---
 
 # Jekyll & Hyde
@@ -2496,7 +2487,6 @@ No guest appearances recorded.
 | assistant lighting designer | Katy Orrick |
 | assistant scenic designer | Jane Epperson |
 | assistant sound designer | Allen Rowand |
-| assistant to the lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the set designers | William Mozer |
 | costume designer | Ann Curtis |
 | lighting designer | Beverly Emmons |
@@ -2539,10 +2529,8 @@ No guest appearances recorded.
 | Technical Supervisor | Joseph Patria |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Suzie Tucker |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Bruce Klinger |
 | fight captain | David Koch |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | marketing | Nancy Richards |
 | musical coordinator | John Miller |
 | press representative | Don Summa |
@@ -2592,7 +2580,6 @@ No guest appearances recorded.
 | Special Effects Design | Gregory Meeh |
 | Special Effects Technical Assistant | Dominic McGill |
 | public relations | Richard Kornberg +Associates |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

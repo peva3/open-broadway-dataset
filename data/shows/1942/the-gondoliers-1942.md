@@ -31,13 +31,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Chorus"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Giuseppe Palmieri"
       performer: "Bertram Peacock"
       person_id: "10088"
@@ -190,9 +183,6 @@ people:
       name: "W S Gilbert"
       person_id: "108590"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
@@ -263,6 +253,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Gondoliers
@@ -299,7 +295,6 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Antonio | Edward Platt |
 | Casilda | Margaret Roy |
-| Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Don Alhambra Del Bolero | Robert Pitkin |
 | Ensemble | Boston Opera Company Ensemble |
 | Fiametta | Marie Valdez |
@@ -351,7 +346,6 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -273,16 +273,10 @@ people:
       name: "Linda Rice"
       person_id: "67813"
   producers:
-    - role: "producer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
   crew:
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "circle in the square press representative"
       name: "Leo Stern"
       person_id: "66144"
@@ -436,6 +430,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -543,7 +543,6 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Circle in the Square |
-| producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -562,7 +561,6 @@ No guest appearances recorded.
 | Sound Consultant | Leslie R Ginsberg |
 | advertising | The Golden Group |
 | assistant stage manager | Zoya Wyeth |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
 | circle in the square senior press agent | Merle Debuskey |
 | company manager | Susan Elrod |
@@ -579,7 +577,6 @@ No orchestra credits recorded.
 | --- | --- |
 | Costumes Realized by | Cynthia Doty |
 | Translator | Frank Dwyer, Nicholas Saunders |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

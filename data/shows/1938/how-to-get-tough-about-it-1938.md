@@ -128,13 +128,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Joe"
-      performer: "Karl Malden"
-      person_id: "90527"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,6 +241,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # How to Get Tough About It
@@ -285,7 +281,6 @@ No pre-Broadway engagement recorded.
 | Dan Grimshaw | Myron McCormick |
 | Dokey | George J Lewis |
 | Eldridge | George Nash |
-| Joe | Karl Malden |
 | Joe | Karl Malden |
 | Kitty | Katherine Locke |
 | Mannheim | Hans Hamsa |

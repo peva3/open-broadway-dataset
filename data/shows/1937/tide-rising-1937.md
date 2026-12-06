@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ruth Cogswell"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Ensemble"
       performer: "Alan Gilbert"
       person_id: "1822"
@@ -289,13 +282,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Ensemble"
-      performer: "Alan Gilbert"
-      person_id: "1823"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Tony"
       performer: "Guy J Sampsel"
       person_id: "42342"
@@ -410,6 +396,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Tide Rising
@@ -446,7 +438,6 @@ No pre-Broadway engagement recorded.
 | Edgar Lawrence | Joaquin Souther |
 | Ensemble | Warren Young |
 | Ensemble | Alan Gilbert |
-| Ensemble | Alan Gilbert |
 | Ensemble | Dee Lowrance |
 | Ensemble | Edwin Gordon |
 | Ensemble | Frederick Olmstead |
@@ -469,7 +460,6 @@ No pre-Broadway engagement recorded.
 | Mrs. Perkins | Irene Cattell |
 | Mrs. Tanner | Elinor Hopkinson |
 | Pete | Francis Grover Cleveland |
-| Ruth Cogswell | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ruth Cogswell | Tamara |
 | Sam | Charles Howard |
 | Spike Webb | Charles Jordan |

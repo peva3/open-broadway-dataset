@@ -365,6 +365,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Censored Scenes From King Kong
@@ -507,7 +513,6 @@ No orchestra credits recorded.
 | Lyrics | Howard Schuman |
 | Music | Andy Roberts |
 | graphic design | William Ricco |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

@@ -265,9 +265,6 @@ people:
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
@@ -452,6 +449,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -564,7 +567,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Bernard Miller, David Merrick, Joshua Logan, Norman Twain |
 | producer | Norman Twain |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

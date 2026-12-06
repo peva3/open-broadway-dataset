@@ -125,10 +125,6 @@ people:
       name: "Daniel Mann"
       person_id: "20996"
     - department: "design"
-      role: "costume designer"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - department: "design"
       role: "lighting designer"
       name: "Abe Feder"
       person_id: "558"
@@ -276,7 +272,10 @@ sources:
       - "awards_text"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Immoralist
@@ -357,7 +356,6 @@ No music credits recorded.
 | Lighting Designer | Abe Feder |
 | Scenic Design | George Jenkins |
 | Scenic Designer | George Jenkins |
-| costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Abe Feder |
 | scenic designer | George Jenkins |
 

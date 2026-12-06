@@ -79,20 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Dr. Ozmunian"
-      performer: "Paul Lipson"
-      person_id: "87787"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Peter Tyndall"
-      performer: "Edmond O'Brien"
-      person_id: "89518"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -207,6 +193,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # I've Got Sixpence
@@ -244,10 +233,8 @@ No pre-Broadway engagement recorded.
 | Carolyn | Lois Holmes |
 | Doreen | Vicki Cummings |
 | Dr. Ozmunian | Paul Lipson |
-| Dr. Ozmunian | Paul Lipson |
 | Inez Cabral | Viveca Lindfors |
 | Mrs. Entwhistle | Patricia Collinge |
-| Peter Tyndall | Edmond O'Brien |
 | Peter Tyndall | Edmond O'Brien |
 | Robert Gallagher | Bertram Thorn |
 

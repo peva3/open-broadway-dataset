@@ -79,13 +79,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Sidney Bruhl"
-      performer: "John Wood"
-      person_id: "82765"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Unnamed role"
       performer: "John Cullum"
       person_id: "57195"
@@ -1032,13 +1025,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1079,7 +1075,6 @@ No pre-Broadway engagement recorded.
 | Myra Bruhl | Jan Farrand |
 | Myra Bruhl | Marian Seldes |
 | Porter Milgrim | Richard Woods |
-| Sidney Bruhl | John Wood |
 | Sidney Bruhl | John Wood |
 | Unnamed role | Stacy Keach |
 | Unnamed role | Steve Bassett |

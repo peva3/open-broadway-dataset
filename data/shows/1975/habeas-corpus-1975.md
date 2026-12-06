@@ -254,9 +254,6 @@ people:
       name: "Michael Codron"
       person_id: "78543"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Feuer  Ritzer"
       person_id: "33737"
@@ -436,10 +433,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -563,7 +563,6 @@ No guest appearances recorded.
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Frank Bayer |
 | Stage Manager | Louis Pulvino |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Feuer  Ritzer |
 | company manager | James Turner |
 | general manager | Nelle Nugent |
@@ -582,9 +581,7 @@ No guest appearances recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

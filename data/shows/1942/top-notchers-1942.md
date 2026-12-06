@@ -31,13 +31,6 @@ venues:
 people:
   cast:
     - character: "Performer"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Performer"
       performer: "A Robins"
       person_id: "321"
       billing: null
@@ -331,9 +324,6 @@ people:
       name: "Frank W Stevens"
       person_id: "36063"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Clifford C Fischer"
       person_id: "19062"
@@ -400,6 +390,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Top-Notchers
@@ -460,7 +456,6 @@ No pre-Broadway engagement recorded.
 | Performer | Gracie Fields |
 | Performer | Jack Stanton |
 | Performer | Marguerite Adams |
-| Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Pablo Miquel |
 | Performer | Paul Hartman |
 | Performer | Phil Romano's Orchestra |
@@ -505,7 +500,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

@@ -280,9 +280,6 @@ people:
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
@@ -293,12 +290,6 @@ people:
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
@@ -477,10 +468,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -594,7 +588,6 @@ No guest appearances recorded.
 | --- | --- |
 | Producer | David Merrick, The John F. Kennedy Center for the Performing Arts |
 | producer | David Merrick |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -609,10 +602,8 @@ No guest appearances recorded.
 | Production Stage Manager | Alan Hall |
 | Production Supervisor | Lucia Victor |
 | Stage Manager | Claudia Wilkens |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
 | general manager | Helen L Nickerson |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production assistant | Sandra Mandel |
 | production photographer | Carl Samrock |
 | production stage manager | Alan Hall |
@@ -631,7 +622,6 @@ No orchestra credits recorded.
 | Lighting Supervisor | Jennifer Tipton |
 | Photographer | Carl Samrock |
 | lighting supervisor | Jennifer Tipton |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

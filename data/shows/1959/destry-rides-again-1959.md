@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Frenchy's Girl"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "One of Frenchy's Girls"
       performer: "Adriane Rogers"
       person_id: "1189"
@@ -901,6 +894,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "tonyawards"
     fields:
       - "awards"
@@ -958,7 +957,6 @@ No pre-Broadway engagement recorded.
 | Frenchy | Dolores Gray |
 | Frenchy's Girl | Betty Jenkins |
 | Frenchy's Girl | Maureen Hopkins |
-| Frenchy's Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Frenchy's Girl | Shelley Chaplan |
 | Gyp Watson | Marc Breaux |
 | Jack Tyndell; Prologue; Townsperson | Nolan Van+Way |

@@ -157,9 +157,6 @@ people:
       name: "Fred Walker"
       person_id: "36696"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "casting"
       name: "Barry Moss"
       person_id: "8577"
@@ -295,6 +292,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Murder at the Howard Johnson's
@@ -399,7 +402,6 @@ No music credits recorded.
 | Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Conwell S. Worthington II, Conwell Worthington II |
 | Technical Supervisor | Mitch Miller |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
 | company manager | Stephen H Arnold |
@@ -416,9 +418,7 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-| Role | Person |
-| --- | --- |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No other credits credits recorded.
 
 ## Box Office
 

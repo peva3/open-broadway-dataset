@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Embassy Boys"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Show Girl"
       performer: "Adele Smith"
       person_id: "1046"
@@ -445,6 +438,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Manhattan Mary
@@ -482,7 +481,6 @@ No pre-Broadway engagement recorded.
 | Bob Sterling | Harland Dixon |
 | Crickets | Ed Wynn |
 | Diana Day | Mary Farley |
-| Embassy Boys | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Embassy Boys | Messrs. Goff, Kerr and Barth |
 | Fritzie DeVere | Doree Leslie |
 | Helen King | Amy Revere |

@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Michael Trent"
-      performer: "Edward Ashley"
-      person_id: "82690"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -192,6 +185,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # The Happy Days
@@ -223,7 +222,6 @@ No pre-Broadway engagement recorded.
 | Bernard Gassin | Peter Scott |
 | Francine Gassin | Barbara Kent |
 | Marianne Gassin | Diana Barrymore |
-| Michael Trent | Edward Ashley |
 | Michael Trent | Edward Ashley |
 | Oliver Faber | Frederick Bradlee |
 | Pernette Faber | Joan Tetzel |

@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Rainath"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Dancer"
       performer: "Alan Peterson"
       person_id: "1907"
@@ -96,13 +89,6 @@ people:
     - character: "Dr. MacGowan"
       performer: "Daniel Keyes"
       person_id: "20967"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Dr. MacGowan"
-      performer: "Daniel Keyes"
-      person_id: "20968"
       billing: null
       start: null
       end: null
@@ -813,6 +799,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Christine
@@ -875,14 +867,12 @@ No pre-Broadway engagement recorded.
 | Dancing Ensemble | Sandra Bowman |
 | Dancing Ensemble; The Twin | Anajil Devi |
 | Dr. MacGowan | Daniel Keyes |
-| Dr. MacGowan | Daniel Keyes |
 | Dr. Rashil Singh | Morley Meredith |
 | Jaya | Leslye Hunter |
 | Krishna | Steve Curry |
 | Lady Christine FitzSimons | Maureen O'Hara |
 | Lakshmi | Jinja |
 | Mohan Roy | Jonathan Morris |
-| Rainath | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Rainath | Bhaskar |
 | Rajendra | Augie Rios |
 | Servant to Dr. Singh; Singing Ensemble | Tony Gardell |

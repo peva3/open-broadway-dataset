@@ -612,10 +612,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -809,7 +812,6 @@ No guest appearances recorded.
 | Songs edited | Buster Davis |
 | Speech Consultant | Robert Williams |
 | speech consultant | Robert Williams |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | Lester Osterman |
 
 ## Box Office

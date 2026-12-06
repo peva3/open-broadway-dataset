@@ -681,12 +681,6 @@ people:
       name: "Alan Eichler"
       person_id: "1808"
   crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "company manager"
       name: "Drew Murphy"
       person_id: "25829"
@@ -890,10 +884,14 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1088,10 +1086,8 @@ No guest appearances recorded.
 | Special Assistant to Mr. Calderon | Marilyn Lowey |
 | Special Assistant to Mr. Straiges | Kate Edmunds |
 | Stage Manager | Jeanna Belkin, Pat Trott |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Drew Murphy |
 | dance captain | Miguel Godreau |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Milly Schoenbaum |
 | musical coordinator | Earl Shendell |
 | production photographer | Martha Swope |

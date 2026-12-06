@@ -301,9 +301,6 @@ people:
       name: "Patricia Quinn Stuart"
       person_id: "87092"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant to the producer"
       name: "Erlinda Zetlin"
       person_id: "31407"
@@ -607,10 +604,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
-    fields:
-      - "awards"
   - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -744,7 +744,6 @@ No guest appearances recorded.
 | associate to the producer | Sidney Annis |
 | producer | Jeff Britton |
 | producer (in association with) | Inc. Sagittarius Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 

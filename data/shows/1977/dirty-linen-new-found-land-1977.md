@@ -194,9 +194,6 @@ people:
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
-    - role: "producer (by arrangement with)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "Elliot Martin"
       person_id: "30057"
@@ -336,7 +333,7 @@ sources:
       - "performances"
   - id: "playbill"
     fields:
-      - "awards"
+      - "credits"
 ---
 
 # Dirty Linen & New-Found-Land
@@ -425,7 +422,6 @@ No music credits recorded.
 | --- | --- |
 | Producer | Elliot Martin, Inter-Action's British American Repertory Company |
 | producer | Elliot Martin |
-| producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -460,7 +456,6 @@ No orchestra credits recorded.
 | Production Crew | Daniel Ostroff |
 | Scenery and Costumes Supervised | Lawrence S King |
 | Scenery and Costumes Supervisor | Michael Yeargan |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

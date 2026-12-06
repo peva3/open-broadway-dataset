@@ -149,9 +149,6 @@ people:
       name: "Roger Alan Gindi"
       person_id: "95340"
   crew:
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "stage manager"
       name: "Dan Hild"
       person_id: "20662"
@@ -263,6 +260,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -362,7 +365,6 @@ No music credits recorded.
 | General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Dan Hild |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Pat McCorkle |
 | company manager | Peter Bogyo |
 | general manager | Gindi Theatrical Management |
@@ -379,7 +381,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Produced under the auspices of | The Broadway Alliance |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

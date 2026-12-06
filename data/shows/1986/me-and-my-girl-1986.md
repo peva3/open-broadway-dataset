@@ -1030,9 +1030,6 @@ people:
       name: "Robert Neal Marshall"
       person_id: "ibdbp-robertnealmarshall"
   crew:
-    - role: "music preparation"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "synthesizer programmer"
       name: "Andrew Barrett"
       person_id: "4643"
@@ -2793,13 +2790,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3095,7 +3096,6 @@ No guest appearances recorded.
 | dialect coach | Elizabeth Smith |
 | general manager | Ralph Roseman |
 | general press representative | C George Willard |
-| music preparation | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | music preparation supervisor | Mathilde Pincus |
 | press assistant | Roger Lane |
 | production stage manager | Steven Zweigbaum |

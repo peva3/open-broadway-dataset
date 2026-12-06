@@ -198,13 +198,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Fred"
-      performer: "Daniel Keyes"
-      person_id: "20968"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -353,6 +346,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Only in America
@@ -386,7 +385,6 @@ No pre-Broadway engagement recorded.
 | Calvin | David Baker |
 | Chairman | Vincent Gardenia |
 | Dr. Leota Patterson | Flora Campbell |
-| Fred | Daniel Keyes |
 | Fred | Daniel Keyes |
 | Harry Golden | Nehemiah Persoff |
 | Helen Cheney | Lynn Hamilton |

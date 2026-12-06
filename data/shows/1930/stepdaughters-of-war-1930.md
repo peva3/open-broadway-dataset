@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Tony Farraday"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Sarah"
       performer: "Alice Belmore Cliffe"
       person_id: "3152"
@@ -249,6 +242,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Stepdaughters of War
@@ -293,7 +292,6 @@ No pre-Broadway engagement recorded.
 | Patricia Hammond | Ellen Lowe |
 | Sarah | Alice Belmore Cliffe |
 | The Commandant | Eda Heinemann |
-| Tony Farraday | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Tony Farraday | G. P. Huntley, Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.

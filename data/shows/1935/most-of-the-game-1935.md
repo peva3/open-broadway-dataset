@@ -222,6 +222,12 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Most of the Game
@@ -328,7 +334,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Theater Operator | 138 West 48th St. Theatre Co., Inc. |
-| theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | The Shubert Organization |
 
 ## Box Office

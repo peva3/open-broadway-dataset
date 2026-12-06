@@ -30,13 +30,6 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Ensemble"
-      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Acolyte"
       performer: "Alan Brasington"
       person_id: "1770"
@@ -593,15 +586,6 @@ people:
       name: "Joe Medjuck"
       person_id: "56426"
   crew:
-    - role: "general press representative"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "casting"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
-    - role: "advertising"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "assistant stage manager"
       name: "B J Allen"
       person_id: "7929"
@@ -1076,13 +1060,16 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "ibdb-grosses"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1142,7 +1129,6 @@ No pre-Broadway engagement recorded.
 | Ensemble | Iris Revson |
 | Ensemble | Joe Locarro |
 | Ensemble | Leslie Hicks |
-| Ensemble | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Ensemble | Ramon Galindo |
 | Ensemble | Robert Warners |
 | Ensemble | Robyn Lee |
@@ -1261,11 +1247,8 @@ No guest appearances recorded.
 | Production Stage Manager | Jeff Lee |
 | Production Supervisor | Jeff Hamlin |
 | Stage Manager | Bonnie Panson |
-| advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | B J Allen |
-| casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Gary Gunas |
-| general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | musical coordinator | John Monaco |
 | production photographer | Peter Cunningham |
 | production stage manager | Jeff Lee |

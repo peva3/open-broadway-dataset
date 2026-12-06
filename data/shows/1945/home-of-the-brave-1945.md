@@ -72,13 +72,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "Mingo"
-      performer: "Alan Baxter"
-      person_id: "90485"
-      billing: null
-      start: null
-      end: null
-      note: null
   understudies: []
   swings: []
   standbys: []
@@ -191,6 +184,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Home of the Brave
@@ -227,7 +223,6 @@ No pre-Broadway engagement recorded.
 | Coney | Joseph Pevney |
 | Finch | Henry Barnard |
 | Major Dennid Robinson, Jr. | Kendall Clark |
-| Mingo | Alan Baxter |
 | Mingo | Alan Baxter |
 | T. J. | Russell Hardie |
 

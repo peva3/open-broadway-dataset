@@ -373,9 +373,6 @@ people:
       name: "Jeffrey Sine / Frederick Zollo"
       person_id: "ibdbp-jeffreysinefrederickzollo"
   crew:
-    - role: "marketing"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
       person_id: "12374"
@@ -603,6 +600,13 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
@@ -759,7 +763,6 @@ No music credits recorded.
 | company manager | Kim Sellon |
 | dialect coach | Stephen Gabis |
 | general press representative | Boneau  Bryan Brown |
-| marketing | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production photographer | Joan Marcus |
 | production stage manager | Michael McGoff |
 | stage manager | Elizabeth Miller |
@@ -773,7 +776,6 @@ No orchestra credits recorded.
 | Role | Person |
 | --- | --- |
 | Production Staff | Actors' Equity Association |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

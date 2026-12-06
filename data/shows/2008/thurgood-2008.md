@@ -194,9 +194,6 @@ people:
       name: "Randolph S Briggs"
       person_id: "91337"
   producers:
-    - role: "producer (original producer)"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
@@ -543,13 +540,17 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "credits"
+      - "synopsis"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
   - id: "tonyawards"
-    fields:
-      - "awards"
-  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -656,7 +657,6 @@ No music credits recorded.
 | Producer | Amy Nederlander, Bill Rollnick, Bill Rollnick / Nancy Ellison Rollnick, Daryl Roth, Daryl Roth / Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
 | producer | JAM Theatricals |
 | producer (in association with) | Ostar Productions |
-| producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
@@ -692,7 +692,6 @@ No orchestra credits recorded.
 | Produced in Association with | Ostar Productions |
 | Produced in Association with/Originating Theatre | Westport Country Playhouse |
 | Technical Supervision | Juniper Street Productions |
-| theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
 

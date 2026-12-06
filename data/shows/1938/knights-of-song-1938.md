@@ -478,13 +478,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "James McNeil Whistler"
-      performer: "Charles Atkin"
-      person_id: "99413"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Judge; Major General; Singer; Sir Joseph Porter"
       performer: "Ralph Bunker"
       person_id: "91022"
@@ -537,13 +530,6 @@ people:
     - character: "Ensemble; Herald Reporter"
       performer: "Norman Gray"
       person_id: "85411"
-      billing: null
-      start: null
-      end: null
-      note: null
-    - character: "Mrs. Cynthia Bradley"
-      performer: "Natalie Hall"
-      person_id: "83813"
       billing: null
       start: null
       end: null
@@ -773,6 +759,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Knights of Song
@@ -857,7 +849,6 @@ No pre-Broadway engagement recorded.
 | James Caldwell Bradley | Bruce Evans |
 | James Caldwell Bradley; Perkins | Bruce Evans |
 | James McNeil Whistler | Charles Atkin |
-| James McNeil Whistler | Charles Atkin |
 | Judge | Ralph Bunker |
 | Judge; Major General; Singer; Sir Joseph Porter | Ralph Bunker |
 | Katisha | Mary Hoppel |
@@ -866,7 +857,6 @@ No pre-Broadway engagement recorded.
 | Maid | Carrie Glenn |
 | Mary Lou Simmons | Eva Paul |
 | McManus | John Adair |
-| Mrs. Cynthia Bradley | Natalie Hall |
 | Mrs. Cynthia Bradley | Natalie Hall |
 | Mrs. Gilbert | Rosalind Ivan |
 | Officer of the Deck | Karl Holly |

@@ -100,13 +100,6 @@ people:
       start: null
       end: null
       note: null
-    - character: "William P. Jordan"
-      performer: "Dudley Digges"
-      person_id: "82681"
-      billing: null
-      start: null
-      end: null
-      note: null
     - character: "Joseph Jordan"
       performer: "Edward M Favor"
       person_id: "28096"
@@ -207,6 +200,12 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "credits"
+  - id: "ibdb-wayback"
+    fields:
+      - "credits"
 ---
 
 # Man's Estate
@@ -245,7 +244,6 @@ No pre-Broadway engagement recorded.
 | Minnie Jordan | Elizabeth Patterson |
 | Rev. Dr. Eustace Potter | Louis Veda |
 | Sesaly Blaine | Margalo Gillmore |
-| William P. Jordan | Dudley Digges |
 | William P. Jordan | Dudley Digges |
 
 Roles are alphabetical; the source does not preserve billing order.

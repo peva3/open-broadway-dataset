@@ -269,10 +269,7 @@ people:
     - role: "producer"
       name: "Inc. Warner Bros.theatre Ventures"
       person_id: "109458"
-  crew:
-    - role: "general manager"
-      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
-      person_id: "80"
+  crew: []
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,6 +312,7 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -442,9 +440,7 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-| Role | Person |
-| --- | --- |
-| general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+No stage crew credits recorded.
 
 ## Orchestra
 
@@ -481,6 +477,7 @@ Emily and Michael find Buddy's letter and wish to retrieve him. Out of their apa
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
