@@ -1068,7 +1068,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
 
     body = f"""
 <div class="wrap">
-  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / {esc(as_text(year) or "Undated")}</nav>
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / <a href="../years/{esc(year_slug(year))}.html">{esc(as_text(year) or "Undated")}</a></nav>
   <header class="show-header">
     <div class="show-kicker">{esc(kicker)}</div>
     <h1>{esc(title)}</h1>
@@ -1154,7 +1154,8 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
 # --------------------------------------------------------------------------- #
 
 
-def index_page(stats: dict[str, Any]) -> str:
+def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str:
+    tiles = "".join(year_tile_html(entry) for entry in year_entries)
     body = f"""
 <div class="wrap">
   <section class="hero">
@@ -1165,20 +1166,21 @@ def index_page(stats: dict[str, Any]) -> str:
     </div>
     <aside class="hero-aside">
       <p class="stamp">Built {BUILD_DATE}</p>
-      <p>{fmt_int(stats['shows'])} productions. {fmt_int(stats['people'])} people. {fmt_int(stats['credits'])} credit rows. Search the productions, follow a person across their career, browse the theatres, or inspect the gaps by decade.</p>
+      <p>{fmt_int(stats['shows'])} productions. {fmt_int(stats['people'])} people. {fmt_int(stats['credits'])} credit rows. Start with a year, search the productions, follow a person across their career, or inspect the gaps by decade.</p>
       <p><a href="{REPO_URL}">Read the dataset on GitHub →</a></p>
     </aside>
   </section>
 
-  <section class="stats-strip" aria-label="Dataset totals">
-    <div class="stat"><b>{fmt_int(stats['shows'])}</b><span>Productions</span></div>
-    <div class="stat"><b>{fmt_int(stats['people'])}</b><span>People</span></div>
-    <div class="stat"><b>{fmt_int(stats['credits'])}</b><span>Credit rows</span></div>
-    <div class="stat"><b>{fmt_int(stats['weeks'])}</b><span>Box-office weeks</span></div>
-    <div class="stat"><b>{fmt_int(stats['venues'])}</b><span>Venues</span></div>
+  <section class="year-browser" id="year-browser" aria-labelledby="years-title">
+    <div class="section-head"><h2 id="years-title">Browse by year</h2><span class="note">Newest first</span></div>
+    <p class="year-intro">Every production is filed under the year it opened. Choose a year to see its complete production list, cast totals and award record.</p>
+    <div class="year-grid" id="year-grid">{tiles}</div>
+    <div class="year-sentinel" id="year-sentinel" aria-hidden="true"></div>
+    <p class="year-loading" id="year-loading" hidden>Loading more years…</p>
   </section>
 
-  <section aria-labelledby="search-title">
+  <section class="search-section" aria-labelledby="search-title">
+    <div class="section-head"><h2 id="search-title">Search the full record</h2><span class="note">Title, theatre or cast</span></div>
     <div class="panel search-panel">
       <div class="search-line">
         <label class="search-box" for="show-search">
@@ -1217,19 +1219,22 @@ def index_page(stats: dict[str, Any]) -> str:
       </div>
     </div>
 
-    <div class="results-head">
-      <h2 id="search-title">Production index</h2>
-      <span class="result-count" id="result-count">Loading…</span>
+    <div id="production-results" hidden>
+      <div class="results-head">
+        <h2>Production results</h2>
+        <span class="result-count" id="result-count">Loading…</span>
+        <button class="btn ghost" id="browse-years" type="button">Back to years</button>
+      </div>
+      <div class="show-list" id="show-list" aria-live="polite"></div>
+      <div class="empty" id="show-empty" hidden>No productions match those filters.</div>
+      <div class="more-wrap"><button class="btn ghost" id="show-more" type="button" hidden>Show more</button></div>
     </div>
-    <div class="show-list" id="show-list" aria-live="polite"></div>
-    <div class="empty" id="show-empty" hidden>No productions match those filters.</div>
-    <div class="more-wrap"><button class="btn ghost" id="show-more" type="button" hidden>Show more</button></div>
   </section>
 </div>
 """
     return shell(
         title="Open Broadway Dataset — every Broadway production since 1927",
-        description="Search 7,360 Broadway productions since 1927: full casts and credits, theatres, run dates, awards, weekly box office, plot summaries and sources. Free and open.",
+        description="Browse every Broadway production since 1927 by year, or search 7,360 shows: full casts and credits, theatres, run dates, awards, weekly box office, plot summaries and sources. Free and open.",
         root="",
         body=body,
         page="index",
@@ -1295,6 +1300,183 @@ def aggregate_venues(summaries: list[dict[str, Any]]) -> dict[str, list[dict[str
     for shows in venues.values():
         shows.sort(key=lambda show: (show.get("year") or 9999, show.get("opening") or "", show["title"]))
     return dict(sorted(venues.items(), key=lambda item: fold(item[0])))
+
+
+def year_slug(year: int | None) -> str:
+    return str(year) if year is not None else "undated"
+
+
+def short_date(value: Any) -> str:
+    text = as_text(value)
+    if not text:
+        return "—"
+    try:
+        parsed = dt.date.fromisoformat(text[:10])
+    except ValueError:
+        return text
+    return f"{parsed.strftime('%b')} {parsed.day}"
+
+
+def int_value(value: Any) -> int:
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return 0
+
+
+def show_row_html(show: dict[str, Any], root: str = "") -> str:
+    meta = [show.get("venue"), show.get("type"), show.get("production_type")]
+    meta_text = " · ".join(esc(part) for part in meta if part) or "Production record"
+    facts = [
+        f"{fmt_int(show.get('performances'))} perfs" if show.get("performances") else "",
+        f"{fmt_int(show.get('cast'))} cast" if show.get("cast") else "",
+        f"{fmt_int(show.get('awards'))} award{'s' if show.get('awards') != 1 else ''}" if show.get("awards") else "",
+    ]
+    fact_html = "".join(f"<span>{fact}</span>" for fact in facts if fact)
+    return (
+        f'<a class="show-row year-show-row" href="{root}shows/{esc(show["slug"])}.html">'
+        f'<span class="show-date">{esc(short_date(show.get("opening")))}</span>'
+        f'<span class="show-main"><strong>{esc(show["title"])}</strong>'
+        f'<span class="show-meta">{meta_text}</span></span>'
+        f'<span class="show-facts">{fact_html}</span>'
+        "</a>"
+    )
+
+
+def build_year_entries(
+    by_year: dict[int | None, list[dict[str, Any]]],
+    cast_people: dict[int | None, set[str]],
+    award_wins: Counter[int | None],
+    award_nominations: Counter[int | None],
+    tony_wins: Counter[int | None],
+) -> list[dict[str, Any]]:
+    ordered = sorted((year for year in by_year if year is not None), reverse=True)
+    if None in by_year:
+        ordered.append(None)
+    entries: list[dict[str, Any]] = []
+    for year in ordered:
+        shows = by_year[year]
+        venue_names = {
+            name
+            for show in shows
+            for name in show.get("venue_names", [])
+            if name
+        }
+        entries.append(
+            {
+                "year": year,
+                "label": str(year) if year is not None else "Undated",
+                "slug": year_slug(year),
+                "productions": len(shows),
+                "cast_people": len(cast_people.get(year, set())),
+                "award_wins": award_wins.get(year, 0),
+                "award_nominations": award_nominations.get(year, 0),
+                "tony_wins": tony_wins.get(year, 0),
+                "performances": sum(int_value(show.get("performances")) for show in shows),
+                "weeks": sum(int_value(show.get("weeks")) for show in shows),
+                "venues": len(venue_names),
+            }
+        )
+    return entries
+
+
+def year_tile_html(entry: dict[str, Any]) -> str:
+    count = entry["productions"]
+    awards = entry["award_wins"]
+    cast = entry["cast_people"]
+    return (
+        f'<a class="year-tile" href="years/{entry["slug"]}.html" data-year="{esc(entry["label"])}">'
+        f'<span class="year-number">{esc(entry["label"])}</span>'
+        f'<span class="year-count">{fmt_int(count)} {plural(count, "production")}</span>'
+        f'<span class="year-meta">{fmt_int(cast)} cast · {fmt_int(awards)} award{"s" if awards != 1 else ""}</span>'
+        "</a>"
+    )
+
+
+def year_page(entry: dict[str, Any], shows: list[dict[str, Any]]) -> str:
+    root = "../"
+    year = entry["year"]
+    label = entry["label"]
+    scope = f"that opened on Broadway in {label}" if year is not None else "without a recorded opening year"
+    rows = "".join(show_row_html(show, root) for show in shows)
+    stat_values = [
+        ("Productions", fmt_int(entry["productions"])),
+        ("Cast members", fmt_int(entry["cast_people"])),
+        ("Award wins", fmt_int(entry["award_wins"])),
+        ("Tony wins", fmt_int(entry["tony_wins"])),
+        ("Award nominations", fmt_int(entry["award_nominations"])),
+        ("Recorded performances", fmt_int(entry["performances"])),
+    ]
+    stats_html = "".join(
+        f'<div class="stat"><b>{value}</b><span>{label_text}</span></div>'
+        for label_text, value in stat_values
+    )
+    page_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": f"{SITE_URL}/years/{entry['slug']}.html#page",
+                "name": f"{label} Broadway productions",
+                "url": f"{SITE_URL}/years/{entry['slug']}.html",
+                "description": f"Broadway productions {scope}, with cast, award and run statistics.",
+                "isPartOf": {"@id": f"{SITE_URL}/#website"},
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "numberOfItems": len(shows),
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": position,
+                            "name": show["title"],
+                            "url": f"{SITE_URL}/shows/{show['slug']}.html",
+                        }
+                        for position, show in enumerate(shows[:100], start=1)
+                    ],
+                },
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Open Broadway Dataset", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Productions", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 3, "name": label, "item": f"{SITE_URL}/years/{entry['slug']}.html"},
+                ],
+            },
+        ],
+    }
+    body = f"""
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / {esc(label)}</nav>
+  <header class="year-header">
+    <p class="eyebrow">Broadway production year</p>
+    <h1>{esc(label)}</h1>
+    <p class="year-deck">{fmt_int(entry['productions'])} {plural(entry['productions'], 'production')} {scope}, across {fmt_int(entry['venues'])} {plural(entry['venues'], 'theatre')}.</p>
+  </header>
+  <section class="stats-strip year-stats" aria-label="Year totals">{stats_html}</section>
+  <p class="year-note">Cast members are unique people with at least one on-stage cast credit that year. Understudies, replacements, orchestra, creative teams and crew are excluded. Award counts include every award body in the dataset.</p>
+  <div class="section-head"><h2>Productions</h2><span class="note">Oldest first · {fmt_int(entry['productions'])} {plural(entry['productions'], 'record')}</span></div>
+  <div class="show-list year-show-list">{rows}</div>
+</div>
+{json_ld_script(page_ld)}
+"""
+    title = f"{label} Broadway productions — cast, credits and awards"
+    description = (
+        f"Every Broadway production that opened in {label}: casts, credits, theatres, awards, run dates and sources. "
+        f"{fmt_int(entry['cast_people'])} cast members and {fmt_int(entry['award_wins'])} award wins recorded."
+        if year is not None
+        else "Broadway productions without a recorded opening year, with their casts, credits, theatres and sources."
+    )
+    return shell(
+        title=title,
+        description=description,
+        root=root,
+        body=body,
+        page="year",
+        current="shows",
+        canonical=f"years/{entry['slug']}.html",
+        og_type="article",
+    )
 
 
 def venue_year_span(shows: list[dict[str, Any]]) -> str:
@@ -1897,6 +2079,7 @@ def write_sitemap(
     out: Path,
     summaries: list[dict[str, Any]],
     venues: dict[str, list[dict[str, Any]]],
+    year_entries: list[dict[str, Any]],
 ) -> None:
     urls = [
         f"{SITE_URL}/",
@@ -1910,6 +2093,7 @@ def write_sitemap(
         f"{SITE_URL}/data/dataset.jsonld",
     ]
     urls.extend(f"{SITE_URL}/shows/{summary['slug']}.html" for summary in summaries)
+    urls.extend(f"{SITE_URL}/years/{entry['slug']}.html" for entry in year_entries)
     urls.extend(f"{SITE_URL}/venues/{slugify(name)}.html" for name in venues)
     entries = "".join(
         f"<url><loc>{html.escape(url)}</loc><lastmod>{BUILD_DATE}</lastmod></url>" for url in urls
@@ -1944,7 +2128,7 @@ Schema.org dataset description: {SITE_URL}/data/dataset.jsonld
 
 ## Start here
 
-- [Production index]({SITE_URL}/index.html): search every production by title, year, type, venue and cast.
+- [Years]({SITE_URL}/index.html): browse Broadway one opening year at a time, newest first, with cast and award totals; search any production by title, year, type, venue or cast.
 - [People index]({SITE_URL}/people.html): search {fmt_int(stats['people'])} performers, writers, directors, designers, producers, musicians and crew.
 - [Venue index]({SITE_URL}/venues.html): {fmt_int(stats['venues'])} Broadway theatres and the productions at each one.
 - [Coverage]({SITE_URL}/coverage.html): what the record holds and what it does not, by decade and year.
@@ -1956,11 +2140,12 @@ Schema.org dataset description: {SITE_URL}/data/dataset.jsonld
 ## Data files
 
 - [Production index JSON]({SITE_URL}/data/shows.json): one summary object per production, suitable for search and linking.
+- [Year index JSON]({SITE_URL}/data/years.json): production, cast, award and performance totals by opening year.
 - [People index JSON]({SITE_URL}/data/people.json): names, credit counts and shard locations.
 - [Statistics JSON]({SITE_URL}/data/stats.json): totals, bucket coverage, decade and year coverage, source counts.
 - [People shards]({SITE_URL}/data/people/0.json): full credit lists, 128 files.
 - [Dataset JSON-LD]({SITE_URL}/data/dataset.jsonld): schema.org Dataset metadata.
-- [Sitemap]({SITE_URL}/sitemap.xml): every production, venue and index page.
+- [Sitemap]({SITE_URL}/sitemap.xml): every production, year, venue and index page.
 
 The canonical records are Markdown files with YAML front matter under
 `data/shows/<opening-year>/<slug>.md` in the GitHub repository. The website is a
@@ -2310,6 +2495,11 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     }
     decades: dict[int | None, dict[str, Any]] = {}
     years: dict[int | None, dict[str, Any]] = {}
+    by_year: dict[int | None, list[dict[str, Any]]] = defaultdict(list)
+    year_cast_people: dict[int | None, set[str]] = defaultdict(set)
+    year_award_wins: Counter[int | None] = Counter()
+    year_award_nominations: Counter[int | None] = Counter()
+    year_tony_wins: Counter[int | None] = Counter()
     source_counts: Counter[str] = Counter()
     status_counts: Counter[str] = Counter()
     type_counts: Counter[str] = Counter()
@@ -2346,6 +2536,20 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
             years[year_key] = new_group(str(year_key) if year_key is not None else "Undated")
         add_to_group(decades[decade_key], summary, credits)
         add_to_group(years[year_key], summary, credits)
+        by_year[year_key].append(summary)
+        for row in credits["cast"]:
+            identity = as_text(row.get("person_id")) or f"name:{fold(row.get('performer'))}"
+            if identity:
+                year_cast_people[year_key].add(identity)
+        for award in (row for row in as_list(show.get("awards")) if isinstance(row, dict)):
+            result = as_text(award.get("result")).casefold()
+            body = as_text(award.get("body")).casefold()
+            if result == "won":
+                year_award_wins[year_key] += 1
+                if body in {"tony", "tony-awards", "tonyawards"}:
+                    year_tony_wins[year_key] += 1
+            elif result:
+                year_award_nominations[year_key] += 1
 
         status_counts[summary["status"] or "unknown"] += 1
         type_counts[summary["type"] or "unknown"] += 1
@@ -2369,12 +2573,28 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     stats["venues"] = len(venues)
     stats["box_shows"] = sum(1 for summary in summaries if summary.get("weeks"))
     stats["award_shows"] = sum(1 for summary in summaries if summary.get("awards"))
+    for shows in by_year.values():
+        shows.sort(key=lambda item: (item.get("opening") or "9999", item["title"]))
+    year_entries = build_year_entries(
+        by_year,
+        year_cast_people,
+        year_award_wins,
+        year_award_nominations,
+        year_tony_wins,
+    )
     write_json(out / "data" / "shows.json", summaries)
     write_json(out / "data" / "stats.json", stats)
+    write_json(out / "data" / "years.json", year_entries)
     write_json(out / "data" / "dataset.jsonld", dataset_json_ld(stats))
     write_people(out, people)
 
-    (out / "index.html").write_text(index_page(stats), encoding="utf-8")
+    (out / "years").mkdir()
+    for entry in year_entries:
+        (out / "years" / f"{entry['slug']}.html").write_text(
+            year_page(entry, by_year[entry["year"]]), encoding="utf-8"
+        )
+
+    (out / "index.html").write_text(index_page(stats, year_entries), encoding="utf-8")
     (out / "people.html").write_text(people_page(stats), encoding="utf-8")
     (out / "venues.html").write_text(venues_page(venues), encoding="utf-8")
     (out / "venues").mkdir()
@@ -2384,7 +2604,7 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     (out / "submit.html").write_text(submit_page(), encoding="utf-8")
     (out / "about.html").write_text(about_page(stats), encoding="utf-8")
     write_404(out)
-    write_sitemap(out, summaries, venues)
+    write_sitemap(out, summaries, venues, year_entries)
     write_llms(out, stats)
     return stats
 

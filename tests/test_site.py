@@ -35,6 +35,17 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
     assert (out / "submit.html").exists()
     assert (out / ".nojekyll").exists()
     assert (out / "sitemap.xml").exists()
+    assert (out / "data" / "years.json").exists()
+    years = json.loads((out / "data" / "years.json").read_text())
+    assert years
+    assert years[0]["slug"] == "1927"
+    year_html = (out / "years" / "1927.html").read_text()
+    assert 'class="stats-strip year-stats"' in year_html
+    assert "year-show-row" in year_html
+    index_html = (out / "index.html").read_text()
+    assert 'id="year-grid"' in index_html
+    assert 'class="year-tile"' in index_html
+    assert "years/1927.html" in (out / "sitemap.xml").read_text()
     assert "submit.html" in (out / "sitemap.xml").read_text()
     assert "id=\"evidence-form\"" in (out / "submit.html").read_text()
     assert (out / "assets" / "submit.js").exists()

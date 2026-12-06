@@ -129,6 +129,7 @@ licence the compiled dataset does not have.
 
 - [x] Static generator (`scripts/build_site.py`) with no runtime framework
 - [x] Per-production pages with full credits, awards and weekly box office
+- [x] Lazy-loading year index with one statistics page per season
 - [x] Show search with filters, sorting and URL state
 - [x] People search across 102,081 credited identities, with credit side sheet
 - [x] Public evidence-submission page with a pre-written GitHub issue flow
