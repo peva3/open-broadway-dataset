@@ -1365,3 +1365,17 @@ dialog.person-sheet::backdrop { background: rgba(21, 18, 14, 0.54); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Venue history and recorded dark periods. */
+.venue-history { margin-top: 2.2rem; border-top: 3px solid var(--ink); }
+.venue-history .section-head { margin-top: 0; }
+.venue-history h3 { margin: 1.6rem 0 .6rem; font-family: var(--serif); font-size: 1.25rem; font-weight: 500; }
+.venue-history-notes, .venue-gaps { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.venue-history-notes li, .venue-gaps li { display: grid; grid-template-columns: minmax(9rem, .34fr) 1fr; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid var(--rule); }
+.venue-history-notes b, .venue-gaps b { font-family: var(--mono); font-size: .62rem; letter-spacing: .04em; text-transform: uppercase; color: var(--red); }
+.venue-history-notes span, .venue-gaps span { color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.venue-history-notes a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.venue-gaps i { color: var(--ink); }
+@media (max-width: 760px) {
+  .venue-history-notes li, .venue-gaps li { grid-template-columns: 1fr; gap: .25rem; }
+}
