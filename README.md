@@ -94,8 +94,8 @@ scripts/publish_site.sh                      # rebuild and force-push gh-pages
 ```
 
 `build_site.py` writes one page per production, a show index, a people index and
-person shards, a coverage dashboard, awards and box-office summaries, a sitemap
-and `.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
+person shards, a coverage dashboard, an about/source page, a sitemap and
+`.nojekyll`. `--limit N` builds a small preview. Publishing is intentionally
 manual; the repository does not use GitHub Actions. The generator, assets and
 tests are versioned on `main`, while the rendered output lives only on
 `gh-pages`.
