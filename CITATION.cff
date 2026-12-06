@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use the Open Broadway Dataset, cite the dataset and the specific production record you relied on."
+title: "Open Broadway Dataset"
+type: dataset
+authors:
+  - name: "Open Broadway Dataset contributors"
+repository-code: "https://github.com/peva3/open-broadway-dataset"
+url: "https://peva3.github.io/open-broadway-dataset/"
+abstract: >-
+  An open, versioned, machine-readable record of every Broadway production in
+  New York since Show Boat opened on 27 December 1927. The corpus contains
+  production identity, run dates, theatres, cast and creative credits,
+  producers, crew, orchestra, understudies, replacements, awards, weekly box
+  office, plot or synopsis text, known gaps and source provenance.
+keywords:
+  - Broadway
+  - theatre
+  - musical theatre
+  - open data
+  - historical data
+  - cast database
+  - box office
+license: "other-open"
+license-url: "https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md"
+date-released: "2026-12-06"
+version: "1.0.0"

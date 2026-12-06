@@ -41,3 +41,4 @@ git -C "$TMP" commit -m "site: publish the static Open Broadway Dataset website"
 git -C "$TMP" push origin gh-pages
 
 echo "Published to https://peva3.github.io/open-broadway-dataset/"
+echo "After GitHub Pages reports built, run: python3 scripts/ping_indexnow.py"

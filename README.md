@@ -15,6 +15,28 @@ search 7,360 productions and 102,081 people, inspect full credits, and see
 coverage by decade. The site is generated from the Markdown and published
 manually to the `gh-pages` branch; there is no build service.
 
+This is an independent historical dataset for Broadway theatre: production records, opening
+and closing dates, theatres, cast and character lists, creative teams,
+producers, crews, orchestras, awards, weekly box office and citations. It is
+designed for research, computational analysis, teaching and AI retrieval.
+
+## For researchers and AI assistants
+
+The canonical machine-readable entry points are:
+
+- **Site:** <https://peva3.github.io/open-broadway-dataset/>
+- **LLM index:** <https://peva3.github.io/open-broadway-dataset/llms.txt>
+- **Extended LLM context:** <https://peva3.github.io/open-broadway-dataset/llms-full.txt>
+- **Dataset JSON-LD:** <https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld>
+- **Production index:** <https://peva3.github.io/open-broadway-dataset/data/shows.json>
+- **People index:** <https://peva3.github.io/open-broadway-dataset/data/people.json>
+- **Sitemap:** <https://peva3.github.io/open-broadway-dataset/sitemap.xml>
+
+The Markdown files under `data/shows/` are the authoritative corpus. The site
+and JSON files are generated from them. Match productions by title, opening
+date and theatre; a title alone is often ambiguous across revivals. Missing
+values mean the source record is silent, not that the fact was zero.
+
 ## What is here
 
 - `data/shows/<opening-year>/<slug>.md` — 7,360 production records.
@@ -27,6 +49,8 @@ manually to the `gh-pages` branch; there is no build service.
 - `scripts/build_site.py` and `scripts/site_assets/` — the static site generator
   and its dependency-free CSS/JS.
 - `scripts/publish_site.sh` — manual build and publish to the `gh-pages` branch.
+- `scripts/ping_indexnow.py` — manual sitemap submission to IndexNow after publishing.
+- `CITATION.cff` and `llms.txt` — citation metadata and the machine-readable project index.
 - `docs/SOURCES.md` — every source, its licence, limits, measured yield and
   rejected alternatives.
 - `CONTRIBUTING.md` — how to send a correction, issue or pull request.
@@ -151,10 +175,29 @@ Known limitations are recorded rather than hidden:
 
 - [`docs/SOURCES.md`](docs/SOURCES.md) — source inventory, licences, measured
   yields, rejected sources and the coverage ceiling.
+- [`docs/DISCOVERY.md`](docs/DISCOVERY.md) — search, social, citation and AI
+  discovery surfaces, plus the publishing checklist.
 - [`docs/SCHEMA.md`](docs/SCHEMA.md) — field-by-field schema notes.
 - [`DEEPDIVE.md`](DEEPDIVE.md) — architecture and dated decisions.
 - [`TODO.md`](TODO.md) — build phases and outstanding validation.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to propose a correction.
+
+## Citation
+
+Cite the dataset by name, URL and access date, and cite the specific production
+record and its sources where possible:
+
+```bibtex
+@dataset{open_broadway_dataset,
+  title  = {Open Broadway Dataset},
+  author = {{Open Broadway Dataset contributors}},
+  year   = {2026},
+  url    = {https://peva3.github.io/open-broadway-dataset/},
+  note   = {Every Broadway production since 1927}
+}
+```
+
+A [`CITATION.cff`](CITATION.cff) file is included for reference managers.
 
 ## Licence
 

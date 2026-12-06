@@ -135,6 +135,7 @@ licence the compiled dataset does not have.
 - [x] Venue search index and one page per theatre
 - [x] Coverage dashboard by decade and year
 - [x] Sitemap, JSON-LD, `.nojekyll` and a 404 page
+- [x] SEO and AI discovery: Dataset/FAQ JSON-LD, Open Graph cards, `llms.txt`, AI-crawler policy and IndexNow submission
 - [x] Manual `gh-pages` publisher (`scripts/publish_site.sh`); no GitHub Actions
 - [x] Publish at <https://peva3.github.io/open-broadway-dataset/>
 

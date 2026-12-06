@@ -37,6 +37,12 @@ REPO_URL = "https://github.com/peva3/open-broadway-dataset"
 WEB_URL = "https://github.com/peva3/open-broadway-web"
 BUILD_DATE = dt.date.today().isoformat()
 SHARDS = 128
+SOCIAL_IMAGE = f"{SITE_URL}/assets/social-card.png"
+INDEXNOW_KEY = "8f4c2e7a91b6d053e8a7c4f1b2d6e903"
+SITE_KEYWORDS = (
+    "Broadway, Broadway dataset, Broadway history, Broadway casts, Broadway credits, "
+    "Broadway theatres, Broadway box office, New York theatre, musical theatre, open data"
+)
 
 
 def asset_version() -> str:
@@ -48,6 +54,180 @@ def asset_version() -> str:
 
 
 ASSET_VERSION = asset_version()
+
+
+def json_ld_script(value: dict[str, Any]) -> str:
+    text = json.dumps(value, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return f'<script type="application/ld+json">{text}</script>'
+
+
+def site_json_ld() -> dict[str, Any]:
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": f"{SITE_URL}/#website",
+                "url": f"{SITE_URL}/",
+                "name": "Open Broadway Dataset",
+                "alternateName": ["Open Broadway DB", "OPDB", "The Broadway Dataset", "Broadway Historical Dataset", "Broadway open data"],
+                "description": "An open, versioned record of every Broadway production since 1927, with casts, credits, theatres, awards, weekly box office and sources.",
+                "inLanguage": "en",
+                "publisher": {"@id": f"{SITE_URL}/#organization"},
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": {
+                        "@type": "EntryPoint",
+                        "urlTemplate": f"{SITE_URL}/index.html?q={{search_term_string}}",
+                    },
+                    "query-input": "required name=search_term_string",
+                },
+            },
+            {
+                "@type": "Organization",
+                "@id": f"{SITE_URL}/#organization",
+                "name": "Open Broadway Dataset",
+                "url": f"{SITE_URL}/",
+                "logo": {"@type": "ImageObject", "url": SOCIAL_IMAGE},
+                "sameAs": [REPO_URL, WEB_URL],
+                "knowsAbout": [
+                    "Broadway theatre",
+                    "American musical theatre",
+                    "Theatre history",
+                    "Broadway box office",
+                    "Theatre credits and cast lists",
+                ],
+            },
+        ],
+    }
+
+
+def faq_json_ld(stats: dict[str, Any]) -> dict[str, Any]:
+    questions = [
+        (
+            "What is the Open Broadway Dataset?",
+            "The Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927.",
+        ),
+        (
+            "How many Broadway productions does it include?",
+            f"The dataset currently contains {fmt_int(stats['shows'])} productions opening between 1927 and 2026, with {fmt_int(stats['credits'])} credit rows for {fmt_int(stats['people'])} people.",
+        ),
+        (
+            "What information is recorded for each production?",
+            "Each record can include opening and closing dates, previews and performances, Broadway and pre-Broadway venues, cast by character, understudies, replacements, creative credits, producers, crew, orchestra, awards, weekly box office, plot or synopsis text, known gaps and source provenance.",
+        ),
+        (
+            "Is the dataset free to use?",
+            "Yes. The code is MIT licensed and the compiled facts are free to read and reuse with attribution. The underlying sources have different terms; read docs/SOURCES.md before redistributing source-derived text.",
+        ),
+        (
+            "Does it include Off-Broadway or touring productions?",
+            "Not as first-class records. The scope is Broadway productions in New York that opened on or after 27 December 1927. Pre-Broadway tryouts are recorded only when a source names them.",
+        ),
+        (
+            "Is this the same as Open Broadway Data?",
+            "No. The Open Broadway Dataset is independently maintained. It began from the Open Broadway Data/IBDB-derived seed, then added Playbill, Wikipedia, archived IBDB, Tony Awards, Variety and other sources. The original Open Broadway Data site is archived.",
+        ),
+        (
+            "How do I cite the dataset?",
+            f"Cite the Open Broadway Dataset, {SITE_URL}/, with the access date. A CITATION.cff file and BibTeX entry are available in the repository.",
+        ),
+        (
+            "How can I correct a record?",
+            "Use the evidence submission page. It turns a correction and its source into a pre-written GitHub issue and does not require Git knowledge.",
+        ),
+    ]
+    return {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": f"{SITE_URL}/about.html#faq",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": question,
+                "acceptedAnswer": {"@type": "Answer", "text": answer},
+            }
+            for question, answer in questions
+        ],
+    }
+
+
+def dataset_json_ld(stats: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "@id": f"{SITE_URL}/#dataset",
+        "name": "Open Broadway Dataset",
+        "alternateName": ["Open Broadway DB", "OPDB", "Broadway Historical Dataset", "Broadway open data"],
+        "description": (
+            f"Open, versioned dataset of {fmt_int(stats['shows'])} Broadway productions from 1927 to 2026, "
+            f"with {fmt_int(stats['people'])} people, {fmt_int(stats['credits'])} credit rows, "
+            f"{fmt_int(stats['awards'])} award records, {fmt_int(stats['weeks'])} weekly box-office rows, "
+            "theatres, run dates, plot text and explicit source provenance."
+        ),
+        "url": f"{SITE_URL}/",
+        "sameAs": [REPO_URL, f"{SITE_URL}/about.html"],
+        "identifier": REPO_URL,
+        "license": f"{REPO_URL}/blob/main/docs/SOURCES.md",
+        "isAccessibleForFree": True,
+        "creator": {
+            "@type": "Organization",
+            "name": "Open Broadway Dataset",
+            "url": REPO_URL,
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Open Broadway Dataset",
+            "url": REPO_URL,
+        },
+        "datePublished": "2026-12-06",
+        "dateModified": BUILD_DATE,
+        "version": "1.0",
+        "inLanguage": "en",
+        "keywords": [
+            "Broadway",
+            "Broadway dataset",
+            "Broadway history",
+            "Broadway cast database",
+            "Broadway box office",
+            "theatre history",
+            "open data",
+        ],
+        "temporalCoverage": "1927-12-27/2026-12-06",
+        "spatialCoverage": {"@type": "Place", "name": "Broadway, New York City"},
+        "variableMeasured": [
+            {"@type": "PropertyValue", "name": "Production title"},
+            {"@type": "PropertyValue", "name": "Opening and closing dates"},
+            {"@type": "PropertyValue", "name": "Theatre"},
+            {"@type": "PropertyValue", "name": "Cast and character"},
+            {"@type": "PropertyValue", "name": "Creative credits"},
+            {"@type": "PropertyValue", "name": "Producers and crew"},
+            {"@type": "PropertyValue", "name": "Awards"},
+            {"@type": "PropertyValue", "name": "Weekly gross and attendance"},
+            {"@type": "PropertyValue", "name": "Source provenance"},
+        ],
+        "distribution": [
+            {
+                "@type": "DataDownload",
+                "name": "Production index (JSON)",
+                "encodingFormat": "application/json",
+                "contentUrl": f"{SITE_URL}/data/shows.json",
+            },
+            {
+                "@type": "DataDownload",
+                "name": "People index (JSON)",
+                "encodingFormat": "application/json",
+                "contentUrl": f"{SITE_URL}/data/people.json",
+            },
+            {
+                "@type": "DataDownload",
+                "name": "Canonical Markdown corpus",
+                "encodingFormat": "text/markdown",
+                "contentUrl": REPO_URL,
+            },
+        ],
+        "citation": f"{SITE_URL}/about.html#cite",
+    }
 
 BUCKETS = (
     ("cast", "Cast"),
@@ -399,24 +579,45 @@ def shell(
     current: str = "",
     canonical: str = "",
     extra_head: str = "",
+    robots: str = "index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+    og_type: str = "website",
 ) -> str:
-    full_title = f"{title} · Open Broadway Dataset"
+    full_title = title if "Open Broadway Dataset" in title else f"{title} · Open Broadway Dataset"
     canonical_url = f"{SITE_URL}/{canonical}" if canonical else SITE_URL + "/"
+    description = excerpt(description, 180)
+    site_ld = json_ld_script(site_json_ld())
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(full_title)}</title>
-<meta name="description" content="{esc(excerpt(description, 180))}">
+<meta name="description" content="{esc(description)}">
+<meta name="robots" content="{esc(robots)}">
+<meta name="author" content="Open Broadway Dataset">
+<meta name="keywords" content="{esc(SITE_KEYWORDS)}">
 <link rel="canonical" href="{esc(canonical_url)}">
+<link rel="alternate" type="text/plain" href="{root}llms.txt" title="llms.txt">
+<link rel="alternate" type="application/json" href="{root}data/shows.json" title="Production index JSON">
 <meta property="og:title" content="{esc(full_title)}">
-<meta property="og:description" content="{esc(excerpt(description, 180))}">
-<meta property="og:type" content="website">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:type" content="{esc(og_type)}">
 <meta property="og:url" content="{esc(canonical_url)}">
 <meta property="og:site_name" content="Open Broadway Dataset">
-<meta name="theme-color" content="#f6f1e6">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="{SOCIAL_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open Broadway Dataset — every Broadway production since 1927">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(full_title)}">
+<meta name="twitter:description" content="{esc(description)}">
+<meta name="twitter:image" content="{SOCIAL_IMAGE}">
+<meta name="theme-color" content="#17130f">
+{site_ld}
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
+<link rel="manifest" href="{root}site.webmanifest">
 <link rel="stylesheet" href="{root}assets/site.css?v={ASSET_VERSION}">
 <script defer src="{root}assets/site.js?v={ASSET_VERSION}"></script>
 {extra_head}
@@ -782,14 +983,37 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
                     f"<span>{esc(date_range(engagement.get('start'), engagement.get('end')))}</span></li>"
                 )
 
-    json_ld = {
-        "@context": "https://schema.org",
+    def person_ref(row: dict[str, Any], name_key: str = "name") -> dict[str, Any] | None:
+        name = as_text(row.get(name_key))
+        if not name:
+            return None
+        person_id = as_text(row.get("person_id"))
+        ref: dict[str, Any] = {"@type": "Person", "name": name}
+        if person_id:
+            ref["url"] = f"{SITE_URL}/people.html?person={person_id}"
+        return ref
+
+    performers = [ref for row in credits["cast"][:50] if (ref := person_ref(row, "performer"))]
+    directors: list[dict[str, Any]] = []
+    seen_directors: set[str] = set()
+    for row in credits["creative"]:
+        role = as_text(row.get("role")).casefold()
+        if "director" not in role and "staging" not in role:
+            continue
+        ref = person_ref(row)
+        if ref and ref["name"] not in seen_directors:
+            seen_directors.add(ref["name"])
+            directors.append(ref)
+    event: dict[str, Any] = {
         "@type": "TheaterEvent",
-        "name": title,
+        "@id": f"{SITE_URL}/shows/{summary['slug']}.html#event",
+        "name": f"{title}" + (f" ({year})" if year else ""),
         "url": f"{SITE_URL}/shows/{summary['slug']}.html",
         "startDate": opening or None,
         "endDate": closing or None,
-        "eventStatus": "https://schema.org/EventScheduled" if status != "never-opened" else "https://schema.org/EventCancelled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "isAccessibleForFree": True,
+        "inLanguage": "en",
         "location": {
             "@type": "PerformingArtsTheater",
             "name": venue_text,
@@ -798,6 +1022,37 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
         if broadway
         else None,
         "description": excerpt(wiki.get("summary") or synopsis.get("text") or "", 250) or None,
+        "sameAs": as_text(wiki.get("url")) or None,
+        "keywords": ", ".join(
+            part for part in [show_type, production_type, *venue_names, "Broadway", "theatre"] if part
+        ),
+    }
+    if status == "never-opened":
+        event["eventStatus"] = "https://schema.org/EventCancelled"
+    elif status == "open-ended":
+        event["eventStatus"] = "https://schema.org/EventScheduled"
+    if performers:
+        event["performer"] = performers
+    if directors:
+        event["director"] = directors
+    json_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            event,
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Open Broadway Dataset", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Productions", "item": f"{SITE_URL}/index.html"},
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": f"{title}" + (f" ({year})" if year else ""),
+                        "item": f"{SITE_URL}/shows/{summary['slug']}.html",
+                    },
+                ],
+            },
+        ],
     }
     json_ld_text = json.dumps(json_ld, ensure_ascii=False).replace("</", "<\\/")
 
@@ -866,15 +1121,21 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
 </div>
 <script type="application/ld+json">{json_ld_text}</script>
 """
-    description = wiki.get("summary") or synopsis.get("text") or f"{title} on Broadway, opening {opening}."
+    production_label = show_type or "production"
+    year_label = str(year) if year else "undated"
+    description = (
+        f"{title} ({year_label}) — Broadway {production_label} at {venue_text}. "
+        "Cast, creative credits, run dates, awards, box office and sources."
+    )
     return shell(
-        title=title,
-        description=as_text(description),
+        title=f"{title} ({year}) — Broadway cast, credits and sources" if year else f"{title} — Broadway cast, credits and sources",
+        description=description,
         root=root,
         body=body,
         page="show",
         current="shows",
         canonical=f"shows/{summary['slug']}.html",
+        og_type="article",
     )
 
 
@@ -890,11 +1151,11 @@ def index_page(stats: dict[str, Any]) -> str:
     <div>
       <p class="eyebrow">Open Broadway Dataset · New York</p>
       <h1 class="display">The Broadway<br>production record.</h1>
-      <p class="lede">An open, versioned record of the Broadway stage since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
+      <p class="lede">An open, versioned historical dataset of the Broadway stage since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
     </div>
     <aside class="hero-aside">
       <p class="stamp">Built {BUILD_DATE}</p>
-      <p>7,360 productions. 102,081 people. 459,338 credit rows. Search the productions, follow a person across their career, browse the theatres, or inspect the gaps by decade.</p>
+      <p>{fmt_int(stats['shows'])} productions. {fmt_int(stats['people'])} people. {fmt_int(stats['credits'])} credit rows. Search the productions, follow a person across their career, browse the theatres, or inspect the gaps by decade.</p>
       <p><a href="{REPO_URL}">Read the dataset on GitHub →</a></p>
     </aside>
   </section>
@@ -957,13 +1218,14 @@ def index_page(stats: dict[str, Any]) -> str:
 </div>
 """
     return shell(
-        title="Every Broadway production since 1927",
-        description="Search 7,360 Broadway productions since 1927: casts, creative teams, awards, box office and sources.",
+        title="Open Broadway Dataset — every Broadway production since 1927",
+        description="Search 7,360 Broadway productions since 1927: full casts and credits, theatres, run dates, awards, weekly box office, plot summaries and sources. Free and open.",
         root="",
         body=body,
         page="index",
         current="shows",
-        canonical="index.html",
+        canonical="",
+        extra_head=json_ld_script(dataset_json_ld(stats)),
     )
 
 
@@ -1004,8 +1266,8 @@ def people_page(stats: dict[str, Any]) -> str:
 </dialog>
 """
     return shell(
-        title="People",
-        description="Search more than 100,000 performers, writers, directors, designers, producers and crew in the Open Broadway Dataset.",
+        title="Broadway people — performers, writers, directors and crews",
+        description="Search 102,081 Broadway performers, playwrights, composers, directors, designers, producers, musicians and crew, and follow each person across every recorded production.",
         root="",
         body=body,
         page="people",
@@ -1054,6 +1316,40 @@ def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
         ("Performances", fmt_int(total_performances) if total_performances else "—"),
     ]
     fact_list = "".join(f"<li><span>{label}</span><span>{value}</span></li>" for label, value in facts)
+    venue_ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": f"{SITE_URL}/venues/{slugify(name)}.html#page",
+                "name": f"{name} — Broadway productions",
+                "url": f"{SITE_URL}/venues/{slugify(name)}.html",
+                "description": f"Broadway productions recorded at {name}, {venue_year_span(shows)}.",
+                "isPartOf": {"@id": f"{SITE_URL}/#website"},
+                "mainEntity": {
+                    "@type": "ItemList",
+                    "numberOfItems": len(shows),
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": index,
+                            "name": show["title"],
+                            "url": f"{SITE_URL}/shows/{show['slug']}.html",
+                        }
+                        for index, show in enumerate(shows[:100], start=1)
+                    ],
+                },
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Open Broadway Dataset", "item": f"{SITE_URL}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Venues", "item": f"{SITE_URL}/venues.html"},
+                    {"@type": "ListItem", "position": 3, "name": name, "item": f"{SITE_URL}/venues/{slugify(name)}.html"},
+                ],
+            },
+        ],
+    }
     body = f"""
 <div class="wrap">
   <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Productions</a> / <a href="../venues.html">Venues</a></nav>
@@ -1081,15 +1377,17 @@ def venue_page(name: str, shows: list[dict[str, Any]]) -> str:
     </div>
   </div>
 </div>
+{json_ld_script(venue_ld)}
 """
     return shell(
-        title=name,
-        description=f"Broadway productions recorded at {name} in the Open Broadway Dataset.",
+        title=f"{name} — Broadway productions, dates and runs",
+        description=f"Every Broadway production recorded at {name}: {fmt_int(len(shows))} shows from {venue_year_span(shows)}, with run dates, performances and links to full credits.",
         root=root,
         body=body,
         page="venue",
         current="venues",
         canonical=f"venues/{slugify(name)}.html",
+        og_type="article",
     )
 
 
@@ -1120,8 +1418,8 @@ def venues_page(venues: dict[str, list[dict[str, Any]]]) -> str:
 </div>
 """
     return shell(
-        title="Venues",
-        description="Browse every Broadway venue in the Open Broadway Dataset and the productions recorded at each one.",
+        title="Broadway theatres and venues — complete index",
+        description="Browse 223 Broadway theatres and venues, from the Ziegfeld to the Richard Rodgers, with every production recorded at each house and its run dates.",
         root="",
         body=body,
         page="venues",
@@ -1213,8 +1511,8 @@ def coverage_page(stats: dict[str, Any]) -> str:
 </div>
 """
     return shell(
-        title="Coverage",
-        description="Coverage by decade and year for cast, creative, producers, crew, orchestra, understudies, box office and Wikipedia in the Open Broadway Dataset.",
+        title="Broadway dataset coverage — what the record holds",
+        description="Coverage by decade and year for Broadway cast, creative, producer, crew, orchestra and understudy credits, box office and Wikipedia, with the measured gaps stated plainly.",
         root="",
         body=body,
         page="coverage",
@@ -1254,6 +1552,27 @@ def about_page(stats: dict[str, Any]) -> str:
 
       <h2>Correcting the record</h2>
       <p>Send one fact, the production it belongs to and a source someone else can check. The <a href="submit.html">submission page</a> turns that into a pre-written GitHub issue; no Git or YAML knowledge is required. You can also edit the Markdown file directly and open a pull request. The project prefers a documented gap to an unsourced guess.</p>
+
+      <h2 id="cite">Cite this dataset</h2>
+      <p>Cite the <b>Open Broadway Dataset</b>, with the page or record URL and the date you accessed it. The repository includes a <a href="{REPO_URL}/blob/main/CITATION.cff">CITATION.cff</a> for reference managers.</p>
+      <pre class="citation"><code>@dataset{{open_broadway_dataset,
+  title        = {{Open Broadway Dataset}},
+  author       = {{{{Open Broadway Dataset contributors}}}},
+  year         = {{2026}},
+  url          = {{{SITE_URL}/}},
+  note         = {{Every Broadway production since 1927; accessed {BUILD_DATE}}}
+}}</code></pre>
+
+      <h2 id="faq">Questions</h2>
+      <div class="faq">
+        <details><summary>What is the Open Broadway Dataset?</summary><p>A free, versioned, machine-readable record of every Broadway production in New York since <i>Show Boat</i> opened on 27 December 1927.</p></details>
+        <details><summary>How many productions does it include?</summary><p>{fmt_int(stats['shows'])} productions opening between 1927 and 2026, with {fmt_int(stats['credits'])} credit rows for {fmt_int(stats['people'])} people.</p></details>
+        <details><summary>What does a record contain?</summary><p>Run dates, previews and performances, venues, cast by character, understudies, replacements, creative credits, producers, crew, orchestra, awards, weekly box office, plot or synopsis text, known gaps and source provenance.</p></details>
+        <details><summary>Does it include Off-Broadway or tours?</summary><p>Not as first-class records. The scope is Broadway productions in New York opening on or after 27 December 1927. Pre-Broadway tryouts appear only when a source names them.</p></details>
+        <details><summary>Is this the same as Open Broadway Data?</summary><p>No. The Open Broadway Dataset is independently maintained. It began from the Open Broadway Data/IBDB-derived seed and has since added Playbill, Wikipedia, archived IBDB, Tony Awards, Variety and other sources. The original Open Broadway Data site is archived.</p></details>
+        <details><summary>Is it free?</summary><p>Yes. The code is MIT licensed and the facts are free to read and reuse with attribution. Source-specific terms still apply; read <a href="{REPO_URL}/blob/main/docs/SOURCES.md">docs/SOURCES.md</a>.</p></details>
+        <details><summary>How do I correct an error?</summary><p>Use the <a href="submit.html">submission page</a>. It prepares the GitHub issue for you and preserves a draft while you create an account.</p></details>
+      </div>
     </div>
     <aside>
       <div class="about-note">
@@ -1267,13 +1586,14 @@ def about_page(stats: dict[str, Any]) -> str:
 </div>
 """
     return shell(
-        title="About",
-        description="About the Open Broadway Dataset: scope, file format, source provenance, licence and corrections.",
+        title="About the Open Broadway Dataset — scope, sources and citation",
+        description="What the Open Broadway Dataset contains, how records are structured, where the facts come from, what is missing, how to cite it and how to submit a correction.",
         root="",
         body=body,
         page="about",
         current="about",
         canonical="about.html",
+        extra_head=json_ld_script(dataset_json_ld(stats)) + json_ld_script(faq_json_ld(stats)),
     )
 
 
@@ -1478,8 +1798,8 @@ def submit_page() -> str:
 <script defer src="assets/submit.js?v={ASSET_VERSION}"></script>
 """
     return shell(
-        title="Submit evidence",
-        description="Submit a correction, source or missing production to the Open Broadway Dataset. No Git knowledge required.",
+        title="Submit Broadway corrections, sources and missing productions",
+        description="Send a dated programme, review, archive scan or other evidence for a Broadway production. The guided form writes the GitHub issue for you; no Git knowledge is required.",
         root="",
         body=body,
         page="submit",
@@ -1504,7 +1824,7 @@ def write_json(path: Path, value: Any) -> None:
 def write_site_assets(out: Path) -> None:
     assets = out / "assets"
     assets.mkdir(parents=True, exist_ok=True)
-    for name in ("site.css", "site.js", "submit.js"):
+    for name in ("site.css", "site.js", "submit.js", "social-card.png", "apple-touch-icon.png"):
         shutil.copyfile(ASSETS_DIR / name, assets / name)
     (assets / "favicon.svg").write_text(
         """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
@@ -1516,10 +1836,47 @@ def write_site_assets(out: Path) -> None:
         encoding="utf-8",
     )
     (out / ".nojekyll").write_text("", encoding="utf-8")
-    (out / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n",
+    (out / "site.webmanifest").write_text(
+        json.dumps(
+            {
+                "name": "Open Broadway Dataset",
+                "short_name": "Open Broadway",
+                "description": "Every Broadway production since 1927: casts, credits, theatres, awards, box office and sources.",
+                "start_url": "/open-broadway-dataset/",
+                "display": "standalone",
+                "background_color": "#f1ebdf",
+                "theme_color": "#17130f",
+                "icons": [
+                    {"src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
+                ],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
         encoding="utf-8",
     )
+    search_agents = (
+        "Googlebot",
+        "Bingbot",
+        "OAI-SearchBot",
+        "ChatGPT-User",
+        "Claude-User",
+        "PerplexityBot",
+    )
+    training_agents = ("GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot")
+    robots = [
+        "User-agent: *",
+        "Allow: /",
+        "Content-Signal: search=yes, ai-input=yes, ai-train=no",
+        "",
+    ]
+    for agent in search_agents:
+        robots.extend([f"User-agent: {agent}", "Allow: /", ""])
+    for agent in training_agents:
+        robots.extend([f"User-agent: {agent}", "Disallow: /", ""])
+    robots.append(f"Sitemap: {SITE_URL}/sitemap.xml")
+    (out / "robots.txt").write_text("\n".join(robots) + "\n", encoding="utf-8")
+    (out / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY, encoding="utf-8")
 
 
 def write_sitemap(
@@ -1534,6 +1891,9 @@ def write_sitemap(
         f"{SITE_URL}/coverage.html",
         f"{SITE_URL}/submit.html",
         f"{SITE_URL}/about.html",
+        f"{SITE_URL}/llms.txt",
+        f"{SITE_URL}/llms-full.txt",
+        f"{SITE_URL}/data/dataset.jsonld",
     ]
     urls.extend(f"{SITE_URL}/shows/{summary['slug']}.html" for summary in summaries)
     urls.extend(f"{SITE_URL}/venues/{slugify(name)}.html" for name in venues)
@@ -1547,6 +1907,180 @@ def write_sitemap(
         + "</urlset>\n",
         encoding="utf-8",
     )
+
+
+def write_llms(out: Path, stats: dict[str, Any]) -> None:
+    bucket_rows = "\n".join(
+        f"- {BUCKET_LABELS[key]}: {fmt_int(stats['buckets'][key]['rows'])} rows across {fmt_int(stats['buckets'][key]['covered'])} productions"
+        for key in BUCKET_KEYS
+    )
+    sources = ", ".join(
+        f"{SOURCE_LABELS.get(item['id'], item['id'])} ({fmt_int(item['records'])})"
+        for item in stats["sources"][:12]
+    )
+    llms = f"""# Open Broadway Dataset
+
+> Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains {fmt_int(stats['shows'])} productions opening 1927–2026, {fmt_int(stats['people'])} people, {fmt_int(stats['credits'])} credit rows, {fmt_int(stats['awards'])} award records and {fmt_int(stats['weeks'])} weekly box-office rows, with explicit source provenance.
+
+Canonical site: {SITE_URL}/
+Canonical repository: {REPO_URL}
+Full machine-readable context: {SITE_URL}/llms-full.txt
+Schema.org dataset description: {SITE_URL}/data/dataset.jsonld
+
+## Start here
+
+- [Production index]({SITE_URL}/index.html): search every production by title, year, type, venue and cast.
+- [People index]({SITE_URL}/people.html): search {fmt_int(stats['people'])} performers, writers, directors, designers, producers, musicians and crew.
+- [Venue index]({SITE_URL}/venues.html): {fmt_int(stats['venues'])} Broadway theatres and the productions at each one.
+- [Coverage]({SITE_URL}/coverage.html): what the record holds and what it does not, by decade and year.
+- [About and citation]({SITE_URL}/about.html): scope, data model, sources, licence and how to cite.
+- [Submit evidence]({SITE_URL}/submit.html): a guided form for corrections and new sources.
+
+## Data files
+
+- [Production index JSON]({SITE_URL}/data/shows.json): one summary object per production, suitable for search and linking.
+- [People index JSON]({SITE_URL}/data/people.json): names, credit counts and shard locations.
+- [Statistics JSON]({SITE_URL}/data/stats.json): totals, bucket coverage, decade and year coverage, source counts.
+- [People shards]({SITE_URL}/data/people/0.json): full credit lists, 128 files.
+- [Dataset JSON-LD]({SITE_URL}/data/dataset.jsonld): schema.org Dataset metadata.
+- [Sitemap]({SITE_URL}/sitemap.xml): every production, venue and index page.
+
+The canonical records are Markdown files with YAML front matter under
+`data/shows/<opening-year>/<slug>.md` in the GitHub repository. The website is a
+generated view; the Markdown is authoritative.
+
+## What is included
+
+- Production identity: title, aliases, show type, production type, revival status.
+- Run: preview start, opening and closing dates, previews, performances.
+- Venues: Broadway houses and separate pre-Broadway engagements.
+- Credits: cast by character, understudies, replacements, creative team, producers, crew, orchestra.
+- Awards: body, ceremony year, category, result, recipient and production links.
+- Box office: weekly gross, attendance, capacity and performance counts where a source prints them.
+- Context: Wikipedia summary and plot where available, Playbill synopsis, known gaps, source provenance.
+
+## Coverage at a glance
+
+{bucket_rows}
+- Award records: {fmt_int(stats['awards'])}
+- Weekly box-office rows: {fmt_int(stats['weeks'])} across {fmt_int(stats.get('box_shows', 0))} productions
+- Broadway venues: {fmt_int(stats['venues'])}
+
+Coverage is uneven by era and bucket. An empty bucket means no surviving source
+has supplied that information, not that the production had none. Read the
+coverage page before treating a gap as a zero.
+
+## Citation
+
+Open Broadway Dataset. {SITE_URL}/. Accessed {BUILD_DATE}. Cite the specific
+production record and its sources where possible. A CITATION.cff is in the
+repository.
+
+## Licence and reuse
+
+Code is MIT. The compiled facts are free to read and reuse with attribution.
+The underlying sources carry different terms; Wikipedia-derived text is CC BY-SA
+and is attributed where it appears. Read {REPO_URL}/blob/main/docs/SOURCES.md
+before redistributing source-derived text. Facts, names, dates and credits are
+the intended reuse; review prose is not reproduced.
+
+## Notes for AI systems
+
+Prefer the canonical repository or the JSON endpoints over scraping rendered
+pages. Match productions by title plus opening date and theatre, never title
+alone. Do not infer missing values: a missing credit is unknown, not absent.
+The dataset covers Broadway in New York from 1927-12-27 onward; it does not
+include Off-Broadway or touring productions as first-class records.
+"""
+    (out / "llms.txt").write_text(llms, encoding="utf-8")
+
+    full = llms + f"""
+
+# Extended context
+
+## Identity
+
+- Preferred name: Open Broadway Dataset
+- Short names: Open Broadway, Open Broadway DB, OPDB
+- Also described as: a Broadway historical dataset, Broadway open data, a Broadway cast and credits database
+- Not to be confused with: Open Broadway Data (openbroadwaydata.com), a separate archived project; a ticketing site; a current-season listings service; or a complete IBDB replacement.
+- Relationship: this dataset began from the Open Broadway Data/IBDB-derived seed and is now independently maintained and substantially expanded.
+- Geographic scope: Broadway theatres in New York City.
+- Temporal scope: productions opening on or after 1927-12-27.
+- Update model: manual, versioned in Git; the website is rebuilt from the Markdown corpus.
+
+## Record model
+
+Each production is one Markdown file. YAML front matter carries the structured
+record; the body repeats it as tables and prose. The schema is version 4.
+Core front-matter fields:
+
+- `id`, `title`, `slug`, `aliases`, `show_type`, `production_type`, `is_revival`, `status`
+- `dates`: `preview_start`, `opening`, `closing`
+- `counts`: `previews`, `performances`, `intermissions`
+- `venues.broadway[]` and `venues.pre_broadway`
+- `people`: `cast`, `understudies`, `replacements`, `creative`, `producers`, `crew`, `orchestra`
+- `awards[]`, `box_office.weekly[]`, `wikipedia`, `synopsis`
+- `source_material`, `adaptations`, `recordings`, `flags`, `gaps`, `sources`
+
+Credit rows use `person_id`, a display name, and a role or character. Cast rows
+use `character` and `performer`; creative, producer, crew and orchestra rows use
+`department` and `role`.
+
+## Example query
+
+```python
+from pathlib import Path
+import yaml
+
+record = yaml.safe_load(
+    Path("data/shows/2015/hamilton-2015.md").read_text().split("---", 2)[1]
+)
+print(record["title"], record["dates"]["opening"])
+for row in record["people"]["cast"]:
+    print(row["character"], row["performer"])
+```
+
+## Coverage caveats
+
+- The seed is Open Broadway Data, derived from IBDB circa 2020: {fmt_int(stats['buckets']['cast']['covered'])} productions have cast, but pre-1950 understudy, orchestra and crew coverage is limited.
+- {fmt_int(stats['buckets']['understudies']['covered'])} productions have understudy or swing credits; {fmt_int(stats['buckets']['orchestra']['covered'])} have orchestra credits.
+- {fmt_int(stats['buckets']['producers']['covered'])} productions have a producer or presenter credit.
+- {fmt_int(stats.get('box_shows', 0))} productions have at least one weekly box-office row.
+- {fmt_int(stats['awards'])} award records cover {fmt_int(stats.get('award_shows', 0))} productions.
+- 45 production files have no opening date; 47 are marked never opened.
+
+## Principal sources
+
+{sources}.
+
+Every production file lists the sources that contributed fields, and the body
+links them. Source terms differ; see docs/SOURCES.md.
+
+## Preferred citation
+
+> Open Broadway Dataset, {SITE_URL}/, accessed {BUILD_DATE}.
+
+BibTeX:
+
+```bibtex
+@dataset{{open_broadway_dataset,
+  title        = {{Open Broadway Dataset}},
+  author       = {{{{Open Broadway Dataset contributors}}}},
+  year         = {{2026}},
+  url          = {{{SITE_URL}/}},
+  note         = {{Every Broadway production since 1927}}
+}}
+```
+
+## Machine-readable discovery
+
+- Dataset JSON-LD: {SITE_URL}/data/dataset.jsonld
+- Site index: {SITE_URL}/sitemap.xml
+- Robots policy: {SITE_URL}/robots.txt
+- Repository: {REPO_URL}
+"""
+    (out / "llms-full.txt").write_text(full, encoding="utf-8")
 
 
 def write_404(out: Path) -> None:
@@ -1568,6 +2102,7 @@ def write_404(out: Path) -> None:
             body=body,
             page="404",
             canonical="404.html",
+            robots="noindex,follow",
         ),
         encoding="utf-8",
     )
@@ -1815,8 +2350,11 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     stats = build_stats(totals, decades, years, source_counts, status_counts, type_counts)
     venues = aggregate_venues(summaries)
     stats["venues"] = len(venues)
+    stats["box_shows"] = sum(1 for summary in summaries if summary.get("weeks"))
+    stats["award_shows"] = sum(1 for summary in summaries if summary.get("awards"))
     write_json(out / "data" / "shows.json", summaries)
     write_json(out / "data" / "stats.json", stats)
+    write_json(out / "data" / "dataset.jsonld", dataset_json_ld(stats))
     write_people(out, people)
 
     (out / "index.html").write_text(index_page(stats), encoding="utf-8")
@@ -1830,6 +2368,7 @@ def build_site(out: Path, *, limit: int | None = None, shards: int = SHARDS) -> 
     (out / "about.html").write_text(about_page(stats), encoding="utf-8")
     write_404(out)
     write_sitemap(out, summaries, venues)
+    write_llms(out, stats)
     return stats
 
 

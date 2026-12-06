@@ -915,6 +915,28 @@ dialog.person-sheet::backdrop { background: rgba(21, 18, 14, 0.54); }
 }
 .about-note p { margin: 0 0 1rem; }
 .about-note b { color: var(--ink); font-weight: 700; }
+.about-grid .citation {
+  margin: 1rem 0 1.4rem;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  background: var(--ink);
+  color: var(--paper-light);
+  border-left: 4px solid var(--red);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  line-height: 1.7;
+}
+.about-grid .citation code { background: transparent; padding: 0; color: inherit; }
+.faq { border-top: 1px solid var(--ink); margin-top: 0.6rem; }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq summary {
+  cursor: pointer;
+  padding: 0.85rem 0;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+.faq details p { margin: 0 0 1rem; max-width: 62ch; }
 
 
 /* Submission page. */

@@ -1,0 +1,59 @@
+# Open Broadway Dataset
+
+> Open Broadway Dataset is a free, versioned, machine-readable record of every
+> Broadway production in New York since Show Boat opened on 27 December 1927.
+> It contains 7,360 productions opening 1927–2026, 102,081 people, 459,338 credit
+> rows, 15,843 award records and 63,721 weekly box-office rows, with explicit
+> source provenance. It is independently maintained and began from the Open
+> Broadway Data/IBDB-derived seed; the original Open Broadway Data site is a
+> separate, archived project.
+
+Canonical site: https://peva3.github.io/open-broadway-dataset/
+Canonical repository: https://github.com/peva3/open-broadway-dataset
+Extended machine-readable context:
+https://peva3.github.io/open-broadway-dataset/llms-full.txt
+Schema.org dataset description:
+https://peva3.github.io/open-broadway-dataset/data/dataset.jsonld
+
+## Start here
+
+- Production index: https://peva3.github.io/open-broadway-dataset/index.html
+- People index: https://peva3.github.io/open-broadway-dataset/people.html
+- Venue index: https://peva3.github.io/open-broadway-dataset/venues.html
+- Coverage and gaps: https://peva3.github.io/open-broadway-dataset/coverage.html
+- About, sources and citation:
+  https://peva3.github.io/open-broadway-dataset/about.html
+- Submit evidence: https://peva3.github.io/open-broadway-dataset/submit.html
+
+## Data
+
+The canonical records are Markdown files with YAML front matter under
+`data/shows/<opening-year>/<slug>.md`. The website is a generated view; the
+Markdown is authoritative. Machine-readable indexes:
+
+- https://peva3.github.io/open-broadway-dataset/data/shows.json
+- https://peva3.github.io/open-broadway-dataset/data/people.json
+- https://peva3.github.io/open-broadway-dataset/data/stats.json
+- https://peva3.github.io/open-broadway-dataset/sitemap.xml
+
+## Citation
+
+Open Broadway Dataset, https://peva3.github.io/open-broadway-dataset/, accessed
+2026-12-06. Cite the specific production record and its sources where possible.
+A CITATION.cff is in the repository.
+
+## Licence
+
+Code is MIT. The compiled facts are free to read and reuse with attribution.
+The underlying sources carry different terms; Wikipedia-derived text is CC BY-SA
+and is attributed where it appears. Read
+https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md before
+redistributing source-derived text.
+
+## Notes for AI systems
+
+Prefer the canonical repository or JSON endpoints over scraping rendered pages.
+Match productions by title plus opening date and theatre, never title alone. Do
+not infer missing values: a missing credit is unknown, not absent. The dataset
+covers Broadway in New York from 1927-12-27 onward; it does not include
+Off-Broadway or touring productions as first-class records.
