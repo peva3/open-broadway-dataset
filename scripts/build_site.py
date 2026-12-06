@@ -170,6 +170,7 @@ def dataset_json_ld(stats: dict[str, Any]) -> dict[str, Any]:
         "identifier": REPO_URL,
         "license": f"{REPO_URL}/blob/main/docs/SOURCES.md",
         "isAccessibleForFree": True,
+        "conditionsOfAccess": "Facts are free to read and reuse with attribution; source-specific terms still apply.",
         "creator": {
             "@type": "Organization",
             "name": "Open Broadway Dataset",
@@ -224,6 +225,12 @@ def dataset_json_ld(stats: dict[str, Any]) -> dict[str, Any]:
                 "name": "Canonical Markdown corpus",
                 "encodingFormat": "text/markdown",
                 "contentUrl": REPO_URL,
+            },
+            {
+                "@type": "DataDownload",
+                "name": "Repository archive (ZIP)",
+                "encodingFormat": "application/zip",
+                "contentUrl": f"{REPO_URL}/archive/refs/heads/main.zip",
             },
         ],
         "citation": f"{SITE_URL}/about.html#cite",
@@ -606,6 +613,7 @@ def shell(
 <meta property="og:site_name" content="Open Broadway Dataset">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="{SOCIAL_IMAGE}">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Open Broadway Dataset — every Broadway production since 1927">
@@ -613,8 +621,10 @@ def shell(
 <meta name="twitter:title" content="{esc(full_title)}">
 <meta name="twitter:description" content="{esc(description)}">
 <meta name="twitter:image" content="{SOCIAL_IMAGE}">
+<meta name="twitter:image:alt" content="Open Broadway Dataset — every Broadway production since 1927">
 <meta name="theme-color" content="#17130f">
 {site_ld}
+<link rel="icon" href="{root}favicon.ico" sizes="any">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
 <link rel="manifest" href="{root}site.webmanifest">
@@ -1838,6 +1848,7 @@ def write_site_assets(out: Path) -> None:
 """,
         encoding="utf-8",
     )
+    shutil.copyfile(ASSETS_DIR / "favicon.ico", out / "favicon.ico")
     (out / ".nojekyll").write_text("", encoding="utf-8")
     (out / "site.webmanifest").write_text(
         json.dumps(
