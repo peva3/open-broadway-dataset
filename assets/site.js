@@ -257,8 +257,15 @@
 
     const creditGroup = (credits) => {
       const groups = new Map();
-      credits.forEach((credit) => {
-        const key = credit.slug;
+      credits.forEach((raw) => {
+        const credit = {
+          slug: raw.s ?? raw.slug ?? "",
+          title: raw.t ?? raw.title ?? "Untitled production",
+          year: raw.y ?? raw.year ?? null,
+          bucket: raw.b ?? raw.bucket ?? "Credit",
+          role: raw.r ?? raw.role ?? raw.character ?? "",
+        };
+        const key = credit.slug || credit.title;
         if (!groups.has(key)) groups.set(key, { ...credit, roles: [] });
         groups.get(key).roles.push(credit);
       });
@@ -288,13 +295,12 @@
           .map((group) => {
             const rows = group.roles
               .map((credit) => {
-                const label = credit.character || credit.role || credit.bucket;
-                const detail = credit.role && credit.character && credit.role !== credit.character ? credit.role : "";
-                return `<li><b>${escapeHTML(label)}</b>${detail ? ` <span>${escapeHTML(detail)}</span>` : ""}<span> · ${escapeHTML(credit.bucket)}</span></li>`;
+                const label = credit.role || credit.bucket;
+                return `<li><b>${escapeHTML(label)}</b><span> · ${escapeHTML(credit.bucket)}</span></li>`;
               })
               .join("");
             return `<section class="person-credit-group">
-              <h3><a href="${ROOT}shows/${encodeURIComponent(group.slug)}.html">${escapeHTML(group.title)}</a> <span class="year">${group.year ?? ""}</span></h3>
+              <h3><a href="${ROOT}shows/${encodeURIComponent(group.slug)}.html">${escapeHTML(group.title)}</a> <span class="year">${escapeHTML(group.year ?? "")}</span></h3>
               <ul>${rows}</ul>
             </section>`;
           })
