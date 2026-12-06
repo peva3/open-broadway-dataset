@@ -37,6 +37,17 @@ WEB_URL = "https://github.com/peva3/open-broadway-web"
 BUILD_DATE = dt.date.today().isoformat()
 SHARDS = 128
 
+
+def asset_version() -> str:
+    digest = hashlib.sha256()
+    for name in ("site.css", "site.js"):
+        digest.update(name.encode("utf-8"))
+        digest.update((ASSETS_DIR / name).read_bytes())
+    return digest.hexdigest()[:10]
+
+
+ASSET_VERSION = asset_version()
+
 BUCKETS = (
     ("cast", "Cast"),
     ("creative", "Creative"),
@@ -404,11 +415,11 @@ def shell(
 <meta property="og:site_name" content="Open Broadway Dataset">
 <meta name="theme-color" content="#f6f1e6">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{root}assets/site.css">
-<script defer src="{root}assets/site.js"></script>
+<link rel="stylesheet" href="{root}assets/site.css?v={ASSET_VERSION}">
+<script defer src="{root}assets/site.js?v={ASSET_VERSION}"></script>
 {extra_head}
 </head>
-<body data-page="{esc(page)}" data-root="{esc(root)}">
+<body data-page="{esc(page)}" data-root="{esc(root)}" data-version="{ASSET_VERSION}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-rule"><span>New York · 1927–2026</span><span>A public record of the Broadway stage</span></div>

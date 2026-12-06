@@ -34,6 +34,10 @@ def test_limited_build_writes_pages_and_indexes(tmp_path: Path) -> None:
     assert (out / "venues.html").exists()
     assert (out / ".nojekyll").exists()
     assert (out / "sitemap.xml").exists()
+    people_html = (out / "people.html").read_text()
+    assert f"site.css?v={build_site.ASSET_VERSION}" in people_html
+    assert f"site.js?v={build_site.ASSET_VERSION}" in people_html
+    assert f'data-version="{build_site.ASSET_VERSION}"' in people_html
 
     summaries = json.loads((out / "data" / "shows.json").read_text())
     people = json.loads((out / "data" / "people.json").read_text())

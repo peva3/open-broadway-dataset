@@ -3,6 +3,7 @@
   "use strict";
 
   const ROOT = document.body.dataset.root || "";
+  const VERSION = document.body.dataset.version || "";
   const $ = (sel, root = document) => root.querySelector(sel);
 
   const escapeHTML = (value) =>
@@ -283,7 +284,7 @@
       try {
         let shard = shardCache.get(person.shard);
         if (!shard) {
-          const response = await fetch(`${ROOT}data/people/${person.shard}.json`);
+          const response = await fetch(`${ROOT}data/people/${person.shard}.json?v=${VERSION}`);
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           shard = await response.json();
           shardCache.set(person.shard, shard);
@@ -311,7 +312,7 @@
       }
     };
 
-    fetch(`${ROOT}data/people.json`)
+    fetch(`${ROOT}data/people.json?v=${VERSION}`)
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
