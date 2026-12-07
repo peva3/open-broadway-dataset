@@ -1,6 +1,6 @@
 # Open Broadway Dataset
 
-> Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains 7,360 productions opening 1927–2026, 102,081 people, 459,338 credit rows, 15,843 award records and 63,721 weekly box-office rows, with explicit source provenance.
+> Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains 7,360 productions opening 1927–2026, 102,607 people, 459,499 credit rows, 15,843 award records and 63,721 weekly box-office rows, with explicit source provenance.
 
 Last updated: 2026-12-07
 Canonical site: https://peva3.github.io/open-broadway-dataset/
@@ -11,8 +11,8 @@ Schema.org dataset description: https://peva3.github.io/open-broadway-dataset/da
 ## Start here
 
 - [Years](https://peva3.github.io/open-broadway-dataset/index.html): browse Broadway one opening year at a time, newest first, with cast and award totals; search any production by title, year, type, venue or cast.
-- [People index](https://peva3.github.io/open-broadway-dataset/people.html): search 102,081 performers, writers, directors, designers, producers, musicians and crew.
-- [Venue index](https://peva3.github.io/open-broadway-dataset/venues.html): 197 Broadway theatres and the productions at each one.
+- [People index](https://peva3.github.io/open-broadway-dataset/people.html): search 102,607 performers, writers, directors, designers, producers, musicians and crew.
+- [Venue index](https://peva3.github.io/open-broadway-dataset/venues.html): 193 Broadway theatres and the productions at each one.
 - [Coverage](https://peva3.github.io/open-broadway-dataset/coverage.html): what the record holds and what it does not, by decade and year.
 - [About and citation](https://peva3.github.io/open-broadway-dataset/about.html): scope, data model, sources, licence and how to cite.
 - [Submit evidence](https://peva3.github.io/open-broadway-dataset/submit.html): a guided form for corrections and new sources.
@@ -45,16 +45,16 @@ generated view; the Markdown is authoritative.
 
 ## Coverage at a glance
 
-- Cast: 173,229 rows across 7,081 productions
-- Creative: 128,767 rows across 7,229 productions
-- Producers: 33,570 rows across 7,115 productions
-- Crew: 73,724 rows across 4,282 productions
-- Orchestra: 14,140 rows across 938 productions
-- Understudies: 23,678 rows across 2,555 productions
-- Replacements: 12,230 rows across 1,058 productions
+- Cast: 172,937 rows across 7,081 productions
+- Creative: 128,901 rows across 7,229 productions
+- Producers: 34,060 rows across 7,115 productions
+- Crew: 73,772 rows across 4,282 productions
+- Orchestra: 14,140 rows across 939 productions
+- Understudies: 23,720 rows across 2,556 productions
+- Replacements: 11,969 rows across 1,053 productions
 - Award records: 15,843
 - Weekly box-office rows: 63,721 across 1,932 productions
-- Broadway venues: 197
+- Broadway venues: 193
 
 Coverage is uneven by era and bucket. An empty bucket means no surviving source
 has supplied that information, not that the production had none. Read the
