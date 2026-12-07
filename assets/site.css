@@ -222,21 +222,6 @@ a:hover {
   text-decoration: none;
 }
 
-.brand-mark {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  color: var(--accent);
-  flex: none;
-}
-
-.brand-mark svg {
-  display: block;
-  width: 32px;
-  height: 32px;
-}
-
 .brand-text {
   display: flex;
   align-items: baseline;
@@ -308,7 +293,7 @@ a:hover {
 
 .search-toggle:hover {
   background: var(--bg-soft);
-  border-color: #b8bec7;
+  border-color: var(--line-strong);
 }
 
 .search-toggle-icon {
@@ -552,7 +537,7 @@ a:hover {
 }
 
 .btn.ghost:hover {
-  border-color: #b8bec7;
+  border-color: var(--line-strong);
   background: var(--bg-soft);
   color: var(--ink);
 }
@@ -591,7 +576,7 @@ select.chip {
 }
 
 .chip:hover {
-  border-color: #b8bec7;
+  border-color: var(--line-strong);
   background: var(--bg-soft);
 }
 
@@ -610,7 +595,7 @@ select.chip:focus {
 }
 
 .chip:has(input:checked) {
-  border-color: #b6cdf7;
+  border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--accent-hover);
 }
@@ -860,7 +845,7 @@ kbd {
 }
 
 .year-tile:hover {
-  border-color: #b9cdf5;
+  border-color: var(--accent);
   box-shadow: 0 6px 20px rgba(11, 87, 208, 0.09);
   transform: translateY(-1px);
   color: inherit;
@@ -1553,8 +1538,8 @@ details.weekly .prose {
 }
 
 .person-row:hover {
-  border-color: #b9cdf5;
-  background: #f8faff;
+  border-color: var(--accent);
+  background: var(--bg-tint);
   box-shadow: var(--shadow-1);
 }
 
@@ -1625,8 +1610,8 @@ details.weekly .prose {
 }
 
 .venue-row:hover {
-  border-color: #b9cdf5;
-  background: #f8faff;
+  border-color: var(--accent);
+  background: var(--bg-tint);
   color: inherit;
   text-decoration: none;
 }
@@ -1860,7 +1845,7 @@ details.weekly .prose {
   height: 6px;
   margin-bottom: 5px;
   border-radius: 999px;
-  background: #e8eaed;
+  background: var(--bg-soft);
   overflow: hidden;
 }
 
@@ -2093,8 +2078,8 @@ details.weekly .prose {
 }
 
 .path-card:hover {
-  border-color: #b9cdf5;
-  background: #f8faff;
+  border-color: var(--accent);
+  background: var(--bg-tint);
   color: inherit;
   text-decoration: none;
 }
@@ -2452,7 +2437,7 @@ dialog.person-sheet[open] {
 }
 
 .sheet-close:hover {
-  background: #e8eaed;
+  background: var(--bg-soft);
 }
 
 .sheet-body {
@@ -3083,4 +3068,78 @@ dialog.person-sheet[open] {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+
+/* Theme switcher and dark appearance. */
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-2);
+  transition: background 0.15s var(--ease), border-color 0.15s var(--ease);
+}
+.theme-toggle:hover { background: var(--bg-soft); border-color: var(--line-strong); }
+.theme-icon { display: block; }
+.theme-moon { display: none; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0f1115;
+    --bg-soft: #16181d;
+    --bg-tint: #182338;
+    --surface: #15171c;
+    --surface-soft: #1a1d23;
+    --ink: #f4f5f7;
+    --ink-2: #d4d6da;
+    --muted: #a2a7ae;
+    --faint: #8c929a;
+    --line: #2a2e35;
+    --line-strong: #3a3f48;
+    --accent: #8ab4f8;
+    --accent-hover: #aecbfa;
+    --accent-soft: #1b2a44;
+    --green: #81c995;
+    --green-soft: #17301f;
+    --amber: #fdd663;
+    --amber-soft: #33290f;
+    --red: #f28b82;
+    --red-soft: #3a1a19;
+  }
+  :root:not([data-theme="light"]) .theme-sun { display: none; }
+  :root:not([data-theme="light"]) .theme-moon { display: block; }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1115;
+  --bg-soft: #16181d;
+  --bg-tint: #182338;
+  --surface: #15171c;
+  --surface-soft: #1a1d23;
+  --ink: #f4f5f7;
+  --ink-2: #d4d6da;
+  --muted: #a2a7ae;
+  --faint: #8c929a;
+  --line: #2a2e35;
+  --line-strong: #3a3f48;
+  --accent: #8ab4f8;
+  --accent-hover: #aecbfa;
+  --accent-soft: #1b2a44;
+  --green: #81c995;
+  --green-soft: #17301f;
+  --amber: #fdd663;
+  --amber-soft: #33290f;
+  --red: #f28b82;
+  --red-soft: #3a1a19;
+}
+:root[data-theme="dark"] .theme-sun { display: none; }
+:root[data-theme="dark"] .theme-moon { display: block; }
+@media (max-width: 900px) {
+  .theme-toggle { order: 2; margin-left: 0; }
 }

@@ -28,23 +28,30 @@
 <meta name="twitter:image" content="https://peva3.github.io/open-broadway-dataset/assets/social-card.png">
 <meta name="twitter:image:alt" content="Open Broadway Dataset — every Broadway production since 1927">
 <meta name="theme-color" content="#ffffff">
+<script>
+  (() => {
+    try {
+      const saved = localStorage.getItem("obd-theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+    } catch (error) {
+      // Storage can be unavailable in private browsing; the system preference still applies.
+    }
+  })();
+</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://peva3.github.io/open-broadway-dataset/#website","url":"https://peva3.github.io/open-broadway-dataset/","name":"Open Broadway Dataset","alternateName":["Open Broadway DB","OPDB","The Broadway Dataset","Broadway Historical Dataset","Broadway open data"],"description":"An open, versioned record of every Broadway production since 1927, with casts, credits, theatres, awards, weekly box office and sources.","inLanguage":"en","publisher":{"@id":"https://peva3.github.io/open-broadway-dataset/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://peva3.github.io/open-broadway-dataset/index.html?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://peva3.github.io/open-broadway-dataset/#organization","name":"Open Broadway Dataset","url":"https://peva3.github.io/open-broadway-dataset/","logo":{"@type":"ImageObject","url":"https://peva3.github.io/open-broadway-dataset/assets/social-card.png"},"sameAs":["https://github.com/peva3/open-broadway-dataset","https://github.com/peva3/open-broadway-web"],"knowsAbout":["Broadway theatre","American musical theatre","Theatre history","Broadway box office","Theatre credits and cast lists"]}]}</script>
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="stylesheet" href="assets/site.css?v=b9750ba654">
-<script defer src="assets/site.js?v=b9750ba654"></script>
+<link rel="stylesheet" href="assets/site.css?v=0bcbe7ce26">
+<script defer src="assets/site.js?v=0bcbe7ce26"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","@id":"https://peva3.github.io/open-broadway-dataset/#dataset","name":"Open Broadway Dataset","alternateName":["Open Broadway DB","OPDB","Broadway Historical Dataset","Broadway open data"],"description":"Open, versioned dataset of 7,360 Broadway productions from 1927 to 2026, with 102,607 people, 459,499 credit rows, 15,843 award records, 63,721 weekly box-office rows, theatres, run dates, plot text and explicit source provenance.","url":"https://peva3.github.io/open-broadway-dataset/","sameAs":["https://github.com/peva3/open-broadway-dataset","https://peva3.github.io/open-broadway-dataset/about.html"],"identifier":"https://github.com/peva3/open-broadway-dataset","license":"https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md","isAccessibleForFree":true,"conditionsOfAccess":"Facts are free to read and reuse with attribution; source-specific terms still apply.","creator":{"@type":"Organization","name":"Open Broadway Dataset","url":"https://github.com/peva3/open-broadway-dataset"},"publisher":{"@type":"Organization","name":"Open Broadway Dataset","url":"https://github.com/peva3/open-broadway-dataset"},"datePublished":"2026-12-06","dateModified":"2026-12-07","version":"1.0","inLanguage":"en","keywords":["Broadway","Broadway dataset","Broadway history","Broadway cast database","Broadway box office","theatre history","open data"],"temporalCoverage":"1927-12-27/2026-12-06","spatialCoverage":{"@type":"Place","name":"Broadway, New York City"},"variableMeasured":[{"@type":"PropertyValue","name":"Production title"},{"@type":"PropertyValue","name":"Opening and closing dates"},{"@type":"PropertyValue","name":"Theatre"},{"@type":"PropertyValue","name":"Cast and character"},{"@type":"PropertyValue","name":"Creative credits"},{"@type":"PropertyValue","name":"Producers and crew"},{"@type":"PropertyValue","name":"Awards"},{"@type":"PropertyValue","name":"Weekly gross and attendance"},{"@type":"PropertyValue","name":"Source provenance"}],"distribution":[{"@type":"DataDownload","name":"Production index (JSON)","encodingFormat":"application/json","contentUrl":"https://peva3.github.io/open-broadway-dataset/data/shows.json"},{"@type":"DataDownload","name":"People index (JSON)","encodingFormat":"application/json","contentUrl":"https://peva3.github.io/open-broadway-dataset/data/people.json"},{"@type":"DataDownload","name":"Canonical Markdown corpus","encodingFormat":"text/markdown","contentUrl":"https://github.com/peva3/open-broadway-dataset"},{"@type":"DataDownload","name":"Repository archive (ZIP)","encodingFormat":"application/zip","contentUrl":"https://github.com/peva3/open-broadway-dataset/archive/refs/heads/main.zip"}],"citation":"https://peva3.github.io/open-broadway-dataset/about.html#cite"}</script>
 </head>
-<body data-page="index" data-root="" data-version="b9750ba654">
+<body data-page="index" data-root="" data-version="0bcbe7ce26">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
   <div class="wrap masthead-inner">
     <a class="brand" href="index.html" aria-label="Open Broadway Dataset home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M9.5 22.5v-7a6.5 6.5 0 0 1 13 0v7M7 22.5h18" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
-      </span>
       <span class="brand-text"><strong>Open Broadway</strong><span>Dataset</span></span>
     </a>
     <nav class="nav" aria-label="Primary"><a href="index.html" aria-current="page">Productions</a><a href="people.html">People</a><a href="venues.html">Venues</a><a href="coverage.html">Coverage</a><a href="submit.html">Submit</a><a href="about.html">About</a></nav>
@@ -52,6 +59,10 @@
       <svg class="search-toggle-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
       <span class="search-toggle-text">Search</span>
       <span class="key" aria-hidden="true">/</span>
+    </button>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false">
+      <svg class="theme-icon theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+      <svg class="theme-icon theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5 8.5 8.5 0 1 0 20.5 14.5Z"></path></svg>
     </button>
   </div>
 </header>
