@@ -1,6 +1,6 @@
 # Open Broadway Dataset
 
-> Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains 7,360 productions opening 1927–2026, 102,607 people, 459,499 credit rows, 15,843 award records and 63,721 weekly box-office rows, with explicit source provenance.
+> Open Broadway Dataset is a free, versioned, machine-readable record of every Broadway production in New York since Show Boat opened on 27 December 1927. It contains 7,360 productions opening 1927–2026, 102,607 people, 442,290 credit rows, 15,843 award records and 63,721 weekly box-office rows, with explicit source provenance.
 
 Last updated: 2026-12-07
 Canonical site: https://peva3.github.io/open-broadway-dataset/
@@ -45,7 +45,7 @@ generated view; the Markdown is authoritative.
 
 ## Coverage at a glance
 
-- Cast: 172,937 rows across 7,081 productions
+- Cast: 155,728 rows across 7,081 productions
 - Creative: 128,901 rows across 7,229 productions
 - Producers: 34,060 rows across 7,115 productions
 - Crew: 73,772 rows across 4,282 productions
