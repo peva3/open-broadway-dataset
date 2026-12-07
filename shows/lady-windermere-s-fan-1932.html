@@ -33,18 +33,24 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
-<link rel="stylesheet" href="../assets/site.css?v=a9baa9a352">
-<script defer src="../assets/site.js?v=a9baa9a352"></script>
+<link rel="stylesheet" href="../assets/site.css?v=5957a80b7f">
+<script defer src="../assets/site.js?v=5957a80b7f"></script>
 
 </head>
-<body data-page="show" data-root="../" data-version="a9baa9a352">
+<body data-page="show" data-root="../" data-version="5957a80b7f">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="wrap masthead-rule"><span>New York · 1927–2026</span><span>A public record of the Broadway stage</span></div>
+  <div class="wrap masthead-rule">
+    <span class="masthead-motto">An open record of the Broadway stage</span>
+    <span class="masthead-place">New York</span>
+    <span class="masthead-edition">Edition of Monday, 7 December 2026</span>
+  </div>
   <div class="wrap masthead-inner">
     <a class="brand" href="../index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
-    <nav class="nav" aria-label="Primary"><a href="../index.html" aria-current="page">Productions</a><a href="../people.html">People</a><a href="../venues.html">Venues</a><a href="../coverage.html">Coverage</a><a href="../submit.html">Submit</a><a href="../about.html">About</a></nav>
-    <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search</button>
+    <div class="masthead-nav">
+      <nav class="nav" aria-label="Primary"><a href="../index.html" aria-current="page">Productions</a><a href="../people.html">People</a><a href="../venues.html">Venues</a><a href="../coverage.html">Coverage</a><a href="../submit.html">Submit</a><a href="../about.html">About</a></nav>
+      <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search <span class="key" aria-hidden="true">/</span></button>
+    </div>
   </div>
 </header>
 <main id="main">
@@ -53,7 +59,7 @@
   <header class="show-header">
     <div class="show-kicker">1932 · play · revival · revival</div>
     <h1>Lady Windermere&#x27;s Fan</h1>
-    <p class="show-deck"><a href="../venues/recital-theatre.html">Recital Theatre</a> <span class="show-run">· 1932-01-26 – 1932-01-31</span></p>
+    <p class="show-deck"><a href="../venues/recital-theatre.html">Recital Theatre</a> <span class="show-run">1932-01-26 – 1932-01-31</span></p>
     
     <div class="badges"><span class="badge">Closed</span></div>
   </header>
@@ -115,15 +121,25 @@
 </main>
 <footer class="footer">
   <div class="wrap footer-inner">
-    <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
-    <nav aria-label="Footer">
-      <a href="https://github.com/peva3/open-broadway-dataset">GitHub</a>
-      <a href="../submit.html">Submit evidence</a>
-      <a href="../coverage.html">Coverage</a>
-      <a href="../about.html">About &amp; sources</a>
-      <a href="https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md">Documentation</a>
-      <a href="https://github.com/peva3/open-broadway-web">API &amp; frontend</a>
-    </nav>
+    <div>
+      <p class="footer-mark">Open Broadway Dataset</p>
+      <p class="footer-provenance">An open, versioned record of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. Compiled from Playbill, the Tony Awards, archived IBDB, Wikipedia and the sources listed in <a href="https://github.com/peva3/open-broadway-dataset/blob/main/docs/SOURCES.md">docs/SOURCES.md</a>.</p>
+    </div>
+    <div>
+      <p class="footer-label">Sections</p>
+      <nav aria-label="Footer">
+        <a href="../index.html">Productions</a>
+        <a href="../people.html">People</a>
+        <a href="../venues.html">Venues</a>
+        <a href="../coverage.html">Coverage</a>
+        <a href="../submit.html">Submit evidence</a>
+        <a href="../about.html">About &amp; sources</a>
+      </nav>
+    </div>
+    <div>
+      <p class="footer-label">This edition</p>
+      <p class="footer-edition">Monday, 7 December 2026<br>Built 2026-12-07<br><a href="https://github.com/peva3/open-broadway-dataset">GitHub repository</a><br><a href="https://github.com/peva3/open-broadway-web">API &amp; frontend</a></p>
+    </div>
   </div>
 </footer>
 <dialog class="global-search" id="global-search" aria-labelledby="global-search-title">
