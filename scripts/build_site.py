@@ -36,6 +36,8 @@ SITE_URL = "https://peva3.github.io/open-broadway-dataset"
 REPO_URL = "https://github.com/peva3/open-broadway-dataset"
 WEB_URL = "https://github.com/peva3/open-broadway-web"
 BUILD_DATE = dt.date.today().isoformat()
+_BUILD_DAY = dt.date.fromisoformat(BUILD_DATE)
+EDITION_DATE = f"{_BUILD_DAY.strftime('%A')}, {_BUILD_DAY.day} {_BUILD_DAY.strftime('%B %Y')}"
 SHARDS = 128
 SOCIAL_IMAGE = f"{SITE_URL}/assets/social-card.png"
 INDEXNOW_KEY = "8f4c2e7a91b6d053e8a7c4f1b2d6e903"
@@ -756,25 +758,41 @@ def shell(
 <body data-page="{esc(page)}" data-root="{esc(root)}" data-version="{ASSET_VERSION}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead">
-  <div class="wrap masthead-rule"><span>New York · 1927–2026</span><span>A public record of the Broadway stage</span></div>
+  <div class="wrap masthead-rule">
+    <span class="masthead-motto">An open record of the Broadway stage</span>
+    <span class="masthead-place">New York</span>
+    <span class="masthead-edition">Edition of {EDITION_DATE}</span>
+  </div>
   <div class="wrap masthead-inner">
     <a class="brand" href="{root}index.html"><strong>Open Broadway</strong><span>Dataset</span></a>
-    {nav_html(root, current)}
-    <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search</button>
+    <div class="masthead-nav">
+      {nav_html(root, current)}
+      <button class="search-toggle" type="button" data-search-open aria-label="Search shows, people and venues">Search <span class="key" aria-hidden="true">/</span></button>
+    </div>
   </div>
 </header>
 <main id="main">{body}</main>
 <footer class="footer">
   <div class="wrap footer-inner">
-    <div><strong>Open Broadway Dataset</strong><br>Every Broadway production since 27 December 1927.</div>
-    <nav aria-label="Footer">
-      <a href="{REPO_URL}">GitHub</a>
-      <a href="{root}submit.html">Submit evidence</a>
-      <a href="{root}coverage.html">Coverage</a>
-      <a href="{root}about.html">About &amp; sources</a>
-      <a href="{REPO_URL}/blob/main/docs/SOURCES.md">Documentation</a>
-      <a href="{WEB_URL}">API &amp; frontend</a>
-    </nav>
+    <div>
+      <p class="footer-mark">Open Broadway Dataset</p>
+      <p class="footer-provenance">An open, versioned record of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. Compiled from Playbill, the Tony Awards, archived IBDB, Wikipedia and the sources listed in <a href="{REPO_URL}/blob/main/docs/SOURCES.md">docs/SOURCES.md</a>.</p>
+    </div>
+    <div>
+      <p class="footer-label">Sections</p>
+      <nav aria-label="Footer">
+        <a href="{root}index.html">Productions</a>
+        <a href="{root}people.html">People</a>
+        <a href="{root}venues.html">Venues</a>
+        <a href="{root}coverage.html">Coverage</a>
+        <a href="{root}submit.html">Submit evidence</a>
+        <a href="{root}about.html">About &amp; sources</a>
+      </nav>
+    </div>
+    <div>
+      <p class="footer-label">This edition</p>
+      <p class="footer-edition">{EDITION_DATE}<br>Built {BUILD_DATE}<br><a href="{REPO_URL}">GitHub repository</a><br><a href="{WEB_URL}">API &amp; frontend</a></p>
+    </div>
   </div>
 </footer>
 <dialog class="global-search" id="global-search" aria-labelledby="global-search-title">
@@ -1219,7 +1237,7 @@ def render_show_page(show: dict[str, Any], summary: dict[str, Any]) -> str:
   <header class="show-header">
     <div class="show-kicker">{esc(kicker)}</div>
     <h1>{esc(title)}</h1>
-    <p class="show-deck">{venue_html} <span class="show-run">· {esc(date_range(opening, closing))}</span></p>
+    <p class="show-deck">{venue_html} <span class="show-run">{esc(date_range(opening, closing))}</span></p>
     {official_link_html(summary.get("official"))}
     <div class="badges">{''.join(badges)}</div>
   </header>
@@ -1306,29 +1324,39 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
     tiles = "".join(year_tile_html(entry) for entry in year_entries)
     body = f"""
 <div class="wrap">
-  <section class="hero">
-    <div>
-      <p class="eyebrow">Open Broadway Dataset · New York</p>
-      <h1 class="display">The Broadway<br>production record.</h1>
-      <p class="lede">An open, versioned historical dataset of the Broadway stage since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
+  <section class="front">
+    <div class="front-lead">
+      <p class="edition-line"><span>New York</span><span>{EDITION_DATE}</span></p>
+      <h1 class="front-title">The Broadway record<br>1927–2026</h1>
+      <p class="standfirst">An open, versioned archive of every Broadway production since <i>Show Boat</i> opened on 27 December 1927: casts and creative teams, theatres and run dates, awards, weekly box office, and a source behind every field.</p>
+      <p class="front-provenance"><b>Compiled from</b> Playbill, the Tony Awards, archived IBDB, Wikipedia, Variety and the yearbooks and archives listed in the source inventory.</p>
     </div>
-    <aside class="hero-aside">
-      <p class="stamp">Built {BUILD_DATE}</p>
-      <p>{fmt_int(stats['shows'])} productions. {fmt_int(stats['people'])} people. {fmt_int(stats['credits'])} credit rows. Start with a year, search the productions, follow a person across their career, or inspect the gaps by decade.</p>
-      <p><a href="{REPO_URL}">Read the dataset on GitHub →</a></p>
+    <aside class="front-aside">
+      <p class="aside-kicker">From the record</p>
+      <p class="aside-note">A gap in this record is not a zero. Where a source did not survive, the dataset says so rather than inventing a name.</p>
+      <p class="aside-link"><a href="coverage.html">Read the coverage notes →</a></p>
+      <p class="aside-edition">Edited in New York<br>Corrections by readers<br><a href="submit.html">Send a note →</a></p>
     </aside>
   </section>
 
+  <dl class="ledger" aria-label="Totals in this edition">
+    <div><dt>Productions</dt><dd>{fmt_int(stats['shows'])}</dd></div>
+    <div><dt>People</dt><dd>{fmt_int(stats['people'])}</dd></div>
+    <div><dt>Credit rows</dt><dd>{fmt_int(stats['credits'])}</dd></div>
+    <div><dt>Award records</dt><dd>{fmt_int(stats['awards'])}</dd></div>
+    <div><dt>Box-office weeks</dt><dd>{fmt_int(stats['weeks'])}</dd></div>
+  </dl>
+
   <section class="year-browser" id="year-browser" aria-labelledby="years-title">
-    <div class="section-head"><h2 id="years-title">Browse by year</h2><span class="note">Newest first</span></div>
-    <p class="year-intro">Every production is filed under the year it opened. Choose a year to see its complete production list, cast totals and award record.</p>
+    <div class="section-head"><h2 id="years-title">The year index</h2><span class="note">1927–2026 · newest first</span></div>
+    <p class="year-intro">Productions are filed under the year they opened. Select a year for its complete production list, cast totals and award record.</p>
     <div class="year-grid" id="year-grid">{tiles}</div>
     <div class="year-sentinel" id="year-sentinel" aria-hidden="true"></div>
     <p class="year-loading" id="year-loading" hidden>Loading more years…</p>
   </section>
 
   <section class="search-section" aria-labelledby="search-title">
-    <div class="section-head"><h2 id="search-title">Search the full record</h2><span class="note">Title, theatre or cast</span></div>
+    <div class="section-head"><h2 id="search-title">Search the index</h2><span class="note">Title · theatre · cast</span></div>
     <div class="panel search-panel">
       <div class="search-line">
         <label class="search-box" for="show-search">
@@ -1398,17 +1426,17 @@ def index_page(stats: dict[str, Any], year_entries: list[dict[str, Any]]) -> str
 def people_page(stats: dict[str, Any]) -> str:
     body = f"""
 <div class="wrap">
-  <section class="coverage-hero">
+  <header class="page-head">
     <p class="eyebrow">People index</p>
     <h1>People of the<br>Broadway stage.</h1>
     <p>{fmt_int(stats['people'])} people appear in {fmt_int(stats['credits'])} credit rows across the dataset. Search performers, playwrights, directors, designers, producers, musicians and crews; open a name to see every recorded production.</p>
-  </section>
+  </header>
   <div class="panel search-panel">
     <div class="search-line">
       <label class="search-box" for="people-search">
         <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4.5 4.5"></path></svg>
         <span class="sr-only">Search people</span>
-        <input id="people-search" type="search" placeholder="Search 102,081 people…" autocomplete="off" spellcheck="false">
+        <input id="people-search" type="search" placeholder="Search the people index…" autocomplete="off" spellcheck="false">
       </label>
     </div>
   </div>
@@ -1433,7 +1461,7 @@ def people_page(stats: dict[str, Any]) -> str:
 """
     return shell(
         title="Broadway people — performers, writers, directors and crews",
-        description="Search 102,081 Broadway performers, playwrights, composers, directors, designers, producers, musicians and crew, and follow each person across every recorded production.",
+        description=f"Search {fmt_int(stats['people'])} Broadway performers, playwrights, composers, directors, designers, producers, musicians and crew, and follow each person across every recorded production.",
         root="",
         body=body,
         page="people",
@@ -1776,11 +1804,11 @@ def venues_page(venues: dict[str, list[dict[str, Any]]]) -> str:
         sections.append(f'<section class="venue-letter"><h2>{esc(initial)}</h2><div class="venue-list">{rows}</div></section>')
     body = f"""
 <div class="wrap">
-  <section class="coverage-hero venue-hero">
+  <header class="page-head page-head-venue">
     <p class="eyebrow">Theatres of the Broadway stage</p>
     <h1>Venue index</h1>
     <p>{fmt_int(len(venues))} theatres, halls and houses, listed under the names recorded in the production files. Open a venue to see every production the dataset places there.</p>
-  </section>
+  </header>
   {''.join(sections)}
 </div>
 """
@@ -1843,11 +1871,11 @@ def coverage_page(stats: dict[str, Any]) -> str:
 
     body = f"""
 <div class="wrap">
-  <section class="coverage-hero">
+  <header class="page-head">
     <p class="eyebrow">Coverage</p>
     <h1>What the record<br>holds — and what it does not.</h1>
     <p>The dataset is broad but deliberately uneven. This page reports the share of productions with at least one credit in each bucket, by decade and by year. Empty is not the same as zero: the corpus records a gap when a source does not survive.</p>
-  </section>
+  </header>
 
   <div class="metric-grid">
     <div class="metric"><b>{fmt_int(stats['shows'])}</b><span>Productions</span></div>
@@ -1892,11 +1920,11 @@ def coverage_page(stats: dict[str, Any]) -> str:
 def about_page(stats: dict[str, Any]) -> str:
     body = f"""
 <div class="wrap">
-  <section class="coverage-hero">
+  <header class="page-head">
     <p class="eyebrow">About</p>
-    <h1>The open Broadway<br>dataset.</h1>
+    <h1>About this<br>record.</h1>
     <p>Open Broadway Dataset is a flat-file, versioned corpus of every Broadway production since <i>Show Boat</i> opened on 27 December 1927. It is built to be read, queried, corrected and reused.</p>
-  </section>
+  </header>
   <div class="about-grid">
     <div>
       <h2>What is in a record</h2>
@@ -1999,25 +2027,25 @@ def submit_page() -> str:
     source_html = "".join(f'<option value="{value}">{esc(label)}</option>' for value, label in source_options)
     body = f"""
 <div class="wrap submit-page">
-  <section class="submit-hero">
+  <header class="page-head page-head-submit">
     <p class="eyebrow">Contribute</p>
     <h1>Send the evidence.<br>We will handle the format.</h1>
-    <p class="lede">A useful correction is one fact, the production it belongs to, and a source someone else can check. You do not need to know Git, YAML or the schema to send one.</p>
-    <div class="submit-paths">
-      <a class="path-card" href="#packet">
-        <b>Send a correction</b>
-        <span>Fill in the form. Open a pre-written GitHub issue in one click.</span>
-      </a>
-      <a class="path-card" href="#pull-request">
-        <b>Edit the record</b>
-        <span>For GitHub users: change the Markdown file and open a pull request.</span>
-      </a>
-      <a class="path-card" href="#no-account">
-        <b>New to GitHub</b>
-        <span>No Git experience needed. A free account is enough; the form keeps a draft.</span>
-      </a>
-    </div>
-  </section>
+    <p>A useful correction is one fact, the production it belongs to, and a source someone else can check. You do not need to know Git, YAML or the schema to send one.</p>
+  </header>
+  <div class="submit-paths">
+    <a class="path-card" href="#packet">
+      <b>Send a correction</b>
+      <span>Fill in the form. Open a pre-written GitHub issue in one click.</span>
+    </a>
+    <a class="path-card" href="#pull-request">
+      <b>Edit the record</b>
+      <span>For GitHub users: change the Markdown file and open a pull request.</span>
+    </a>
+    <a class="path-card" href="#no-account">
+      <b>New to GitHub</b>
+      <span>No Git experience needed. A free account is enough; the form keeps a draft.</span>
+    </a>
+  </div>
 
   <div class="submit-grid" id="packet">
     <form class="evidence-form" id="evidence-form">
@@ -2464,12 +2492,12 @@ BibTeX:
 def write_404(out: Path) -> None:
     body = """
 <div class="wrap">
-  <section class="coverage-hero">
-    <p class="eyebrow">404</p>
-    <h1>Page not found.</h1>
-    <p>The record may have moved, or the link may be wrong.</p>
-    <p><a class="btn" href="index.html">Search the productions</a></p>
-  </section>
+  <header class="page-head page-head-404">
+    <p class="eyebrow">404 · Not in the record</p>
+    <h1>Page not<br>found.</h1>
+    <p>The record may have moved, or the link may be wrong. Search the production index, or begin again with the year list.</p>
+  </header>
+  <p class="notfound-action"><a class="btn" href="index.html">Back to the year index</a></p>
 </div>
 """
     (out / "404.html").write_text(
